@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"പാസ്‌വേഡുകൾ, ക്രെഡിറ്റ് കാർഡ് നമ്പറുകൾ എന്നിവ പോലുള്ള വ്യക്തിഗതമായ ഡാറ്റയുൾപ്പെടെ നിങ്ങൾ ടൈപ്പുചെയ്യുന്ന എല്ലാ വാചകവും ഈ അക്ഷരത്തെറ്റ് പരിശോധനയ്‌ക്ക് ശേഖരിക്കാനായേക്കും. ഇത് <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> അപ്ലിക്കേഷനിൽ നിന്നും വരുന്നു. ഈ അക്ഷരത്തെറ്റ് പരിശോധന ഉപയോഗിക്കണോ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ക്രമീകരണം"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ഭാഷ"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"കീബോർഡ് സ്വിച്ചർ ബട്ടൺ കാണിക്കുക"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ഇൻപുട്ട് ഫീൽഡ് തിരഞ്ഞെടുക്കുമ്പോൾ, നാവിഗേഷൻ ബാറിൽ കീബോർഡ് സ്വിച്ചർ ബട്ടൺ കാണിക്കാൻ അനുവദിക്കുക"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"കീബോർഡ് ആപ്പുകൾ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> എന്നിവയ്ക്കുള്ള ഭാഷാ, ആപ്പ് ക്രമീകരണം"</string>
@@ -5902,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"കാർ"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"മറ്റുള്ളവ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"കാണുക"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ഉപകരണ തരം തിരഞ്ഞെടുക്കുക"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"ശരിയായ ഉപകരണ തരം തിരഞ്ഞെടുക്കുന്നത്, സ്വയമേവയുള്ള കണക്ഷൻ ലോജിക്കിൽ ഈ ഫോണിനെ സഹായിക്കുന്നു"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ഇന്റർനെറ്റ് കണക്റ്റിവിറ്റി നൽകുന്ന എല്ലാ നെറ്റ്‌വർക്കുകൾക്കും ബാധകമായ നെറ്റ്‌വർക്ക് ബാൻഡ്‌വിഡ്‌ത് ഇൻഗ്രസ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"നെറ്റ്‌വർക്ക് ഡൗൺലോഡ് നിരക്ക് പരിധി കോൺഫിഗർ ചെയ്യുക"</string>
@@ -6190,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ആപ്പ് പരിധികൾ"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"പേര്"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"അടുത്തിടെ അപ്ഡേറ്റ് ചെയ്‌തത്"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ആപ്പ് അനുവദിക്കുക"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6236,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"പിന്നീട് വീണ്ടും ശ്രമിക്കുക"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"മടങ്ങുക"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ലഭ്യമായ ആപ്പുകളും സേവനങ്ങളും"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ഒരു പരിശോധിച്ചുറപ്പിക്കൽ രീതി തിരഞ്ഞെടുക്കുക"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"നിങ്ങൾ രക്ഷിതാവാണെന്ന് പരിശോധിച്ചുറപ്പിക്കണം"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ഐഡന്റിറ്റി പരിശോധന കൂടുതൽ ആപ്പുകളിൽ പ്രവർത്തിക്കുന്നു"</string>

@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक केलेला"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"लॉक केलेल्या बूटलोडरमुळे या डिव्हाइसवर फक्त अधिकृत, स्वाक्षरी केलेली ऑपरेटिंग सिस्टीम लोड केली जाऊ शकेल याची खात्री केली जाते."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"अनलॉक केलेल्या बूटलोडरमुळे ऑपरेटिंग सिस्टीमच्या अनधिकृत आवृत्त्या इंस्टॉल करण्याची अनुमती दिली जाते, ज्यामुळे स्टार्टअपदरम्यान वापरल्या जाणाऱ्या सुरक्षा तपासण्या बायपास केल्या जातात."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"बूटची स्थिती"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"पडताळणी केलेली"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"पडताळणी केलेली बूट स्थिती ही अधिकृत आणि फेरबदल न केलेली ऑपरेटिंग सिस्टीम दर्शवते, जी तिच्या सेटिंग्जमधील अनधिकृत बदल रोखण्यात मदत करते."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"स्वतः स्वाक्षरी केलेली"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"स्वतः स्वाक्षरी केलेली बूट स्थिती ही अधिकृत उत्पादकाच्या कीऐवजी कस्टम की वापरून स्वाक्षरी केलेली ऑपरेटिंग सिस्टीम दर्शवते. तुम्ही इंस्टॉल केलेल्या कस्टम सॉफ्टवेअरसाठी हे सामान्य असले, तरी तुम्ही स्वतः याला परवानगी दिलेली नसल्यास, धोके उद्भवू शकतात."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"पडताळणी न केलेली"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"पडताळणी न केलेली बूट स्थिती सूचित करते, की तुमच्या डिव्हाइसचा बूटलोडर अनलॉक केलेला आहे, याचा अर्थ असा, की सुरक्षित हार्डवेअरद्वारे ऑपरेटिंग सिस्टीमच्या इंटेग्रिटीची पडताळणी केली जाऊ शकत नाही. बूटलोडर अनलॉक केल्यामुळे सिस्टीम सॉफ्टवेअरमध्ये फेरबदल करता येतात आणि यामुळे तुमच्या डेटासाठी सुरक्षेसंबंधित धोक्यांची जोखीम वाढते."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"पूर्ण झाले नाही"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"बूट अयशस्वी झाल्याची स्थिती सूचित करते, की तुमच्या डिव्हाइस सॉफ्टवेअरमध्ये फेरबदल केला गेला आहे, ते करप्ट झाले आहे किंवा त्यामध्ये छेडछाड केली गेली आहे. डिव्हाइस धोक्यात आलेले मानले जाते आणि तुमच्या डेटाचे संरक्षण करण्यासाठी सामान्यपणे सुरू होण्यास नकार देऊ शकते."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"दुसरे डिव्हाइस वापरून पडताळणी करा"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पडताळणी केलेला बूट हॅश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"तुम्ही दुसरे विश्वसनीय डिव्हाइस वापरून तुमच्या Android आवृत्तीची विश्वासार्हता पुन्हा तपासू शकता."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"या ॲपला या डिव्हाइसवरील किंवा कोणत्याही कनेक्ट केलेल्या स्टोरेज व्‍हॉल्‍यूममधील सर्व फाइल वाचण्याची, त्यात सुधारणा करण्याची आणि त्या हटवण्याची अनुमती द्या. अनुमती दिल्यास, ॲप कदाचित तुम्हाला न विचारता फाइल अ‍ॅक्सेस करू शकते."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सर्व फाइल अ‍ॅक्सेस करू शकते"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रीन ऑटोमेशन"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"तुम्हाला टास्क पूर्ण करण्यात मदत करण्यासाठी डिजिटल असिस्टंटना स्क्रीनवरील आशय पाहण्याची आणि त्याच्याशी संवाद साधण्याची अनुमती द्या"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"एखादे ॲप तुमचा डीफॉल्ट डिजिटल असिस्टंट म्हणून सेट केलेले असते, तेव्हा ते तुम्हाला टास्क पूर्ण करण्यात मदत करण्यासाठी तुम्ही अनुमती दिलेल्या ॲप्सच्या स्क्रीनवरील आशय पाहू शकते आणि त्याच्याशी संवाद साधू शकते."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"डीफॉल्ट डिजिटल असिस्टंट"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"इतर डिजिटल असिस्टंट"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"डिजिटल असिस्टंट"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"तुमच्याकडे स्क्रीन ऑटोमेशन वापरू शकणारी कोणतीही ॲप्स नाहीत"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"तुम्ही ज्या अ‍ॅप्सना टास्क पूर्ण करण्यात मदत करण्यासाठी अनुमती दिली आहे, त्यांच्या स्क्रीनवरील आशय <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ला पाहता येतो आणि त्यांच्याशी संवाद साधता येतो."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ला तुमचा डीफॉल्ट डिजिटल असिस्टंट म्हणून सेट केलेले असते, तेव्हा ते तुम्हाला टास्क पूर्ण करण्यात मदत करण्यासाठी तुम्ही अनुमती दिलेल्या ॲप्सच्या स्क्रीनवरील आशय पाहू शकते आणि त्याच्याशी संवाद साधू शकते."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ज्या ॲप्ससाठी तुम्ही परवानग्यांमध्ये &lt;strong&gt;नेहमी अनुमती द्या&lt;/strong&gt; निवडलेले आहे ती ॲप्स इथे दाखवली जातात. ज्या ॲप्ससाठी तुम्ही &lt;strong&gt;फक्त या वेळी&lt;/strong&gt; अनुमती दिलेली किंवा अनुमती दिलेली नाही ती ॲप्स दाखवली जात नाहीत."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"तुम्ही या स्क्रीनवरून अ‍ॅप काढून टाकल्यावरही, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ला <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> सह कनेक्ट केलेल्या अ‍ॅप्सशी इतर मार्गांनी संवाद साधता येतो."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"तुम्ही अ‍ॅपसाठी &lt;strong&gt;दर वेळी विचारा&lt;/strong&gt; किंवा &lt;strong&gt;अनुमती देऊ नका&lt;/strong&gt; निवडले, तरीही ते अ‍ॅप इतर मार्गांनी <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> शी कनेक्ट केलेले असल्यास, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ला त्या अ‍ॅपशी संवाद साधता येतो."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"तुम्ही अनुमती दिलेली अ‍ॅप्स"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"तुम्ही अद्याप <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ला कोणत्याही ॲपसह स्क्रीन ऑटोमेशन वापरण्याची अनुमती दिलेली नाही"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"तुम्ही तुमचे डीफॉल्ट डिजिटल असिस्टंट म्हणून सेट केलेले ॲपच स्क्रीन ऑटोमेशन वापरू शकते."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"अ‍ॅप काढून टाकले आहे"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"अ‍ॅप काढून टाकले"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"आणखी पर्याय"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"सर्व अ‍ॅप्स काढून टाका"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"नेहमी अनुमती दिलेले"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमती नाही"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"स्क्रीन ऑटोमेशन वापरण्यासाठी <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ला तुमचा असिस्टंट म्हणून सेट करा"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> हे तुमचा डीफॉल्ट डिजिटल असिस्टंट असेल, तेव्हा ही सेटिंग्ज लागू होतील"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant सेटिंग्ज"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"प्रत्येक वेळी विचारा"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"नेहमी अनुमती द्या"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमती देऊ नका"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> वर स्क्रीन ऑटोमेशन वापरत आहे"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"तुम्हाला टास्क पूर्ण करण्यात मदत करण्यासाठी <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ला <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> च्या स्क्रीनवरील आशय पाहण्याची आणि त्याच्याशी संवाद साधण्याची अनुमती द्या."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"तुम्ही &lt;strong&gt;दर वेळी विचारा&lt;/strong&gt; किंवा &lt;strong&gt;अनुमती देऊ नका&lt;/strong&gt; निवडले, तरीही हे अ‍ॅप इतर मार्गांनी <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> शी कनेक्ट केलेले असल्यास, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ला त्याच्याशी संवाद साधता येतो."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{१ ॲपला नेहमी अनुमती दिली आहे}other{# अ‍ॅप्सना नेहमी अनुमती दिली आहे}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{१ ॲपला अनुमती दिली आहे}other{# ॲपना अनुमती दिली आहे}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{१ डिजिटल असिस्टंट}other{# डिजिटल असिस्टंट}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"कोणत्याही अ‍ॅप्सना नेहमी अनुमती दिलेली नाही"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"कोणतेही डिजिटल असिस्टंट नाहीत"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"एखादे ॲप तुमचा डीफॉल्ट डिजिटल असिस्टंट म्हणून सेट केलेले असते, तेव्हा ते तुम्हाला टास्क पूर्ण करण्यात मदत करण्यासाठी <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> पाहू शकते आणि त्याच्याशी संवाद साधू शकते."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"तुमच्याकडे <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> सह स्क्रीन ऑटोमेशन वापरू शकणारी कोणतीही ॲप्स नाहीत"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"फुल-स्क्रीन नोटिफिकेशन"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"या ॲपवरील फुल-स्क्रीन नोटिफिकेशनना अनुमती द्या"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"डिव्‍हाइस लॉक असताना या ॲपला फुल स्क्रीन वापरणाऱ्या सूचना दाखवण्‍याची अनुमती द्या. ॲप्स यांचा वापर अलार्म, इनकमिंग कॉल किंवा इतर तातडीच्या सूचना हायलाइट करण्यासाठी करू शकतात."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ॲपच्या मर्यादा"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाव"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"अलीकडे इंस्टॉल केलेली"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"अ‍ॅपला अनुमती द्या"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"नंतर पुन्हा प्रयत्न करा"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"मागे जा"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"उपलब्ध ॲप्स आणि सेवा"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"पडताळणी पद्धत निवडा"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"तुम्ही पालक असल्याची पडताळणी करणे आवश्यक आहे"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ओळख तपासणी आणखी अ‍ॅप्ससह काम करते"</string>

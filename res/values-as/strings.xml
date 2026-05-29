@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"আনলক কৰা আছে"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"এটা লক কৰা বুটল’ডাৰে নিশ্চিত কৰে যে কেৱল আনুষ্ঠানিক, স্বাক্ষৰিত অপাৰেটিং ছিষ্টেমহে এই ডিভাইচটোত ল’ড কৰিব পাৰি।"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"এটা আনলক কৰা বুটল’ডাৰে অপাৰেটিং ছিষ্টেমৰ অনানুষ্ঠানিক সংস্কৰণসমূহ ইনষ্টল কৰাৰ অনুমতি দিয়ে, যিয়ে ষ্টাৰ্টআপৰ সময়ত ব্যৱহাৰ কৰা সুৰক্ষা পৰীক্ষাসমূহ বাইপাছ কৰে।"</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"বুটৰ স্থিতি"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"সত্যাপন কৰা হৈছে"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"এটা সত্যাপিত বুটৰ স্থিতিয়ে এটা চৰকাৰী আৰু অপৰিৱৰ্তিত অপাৰেটিং ছিষ্টেমক সূচায়, যিয়ে ইয়াৰ ছেটিঙত কৰা যিকোনো অননুমোদিত সালসলনি প্ৰতিৰোধ কৰাত সহায় কৰে।"</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"নিজেই স্বাক্ষৰ কৰা"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"বুটৰ স্বয়ং-স্বাক্ষৰিত স্থিতিৰ অৰ্থ হ’ল এনে এক অপাৰেটিং ছিষ্টেম, যিটো আনুষ্ঠানিক নিৰ্মাতাৰ কীৰ পৰিৱৰ্তে এটা কাষ্টম কীৰ জৰিয়তে স্বাক্ষৰ কৰা হৈছে। এইটো আপুনি ইনষ্টল কৰা কাষ্টম ছফ্টৱেৰৰ বাবে সাধাৰণ, কিন্তু যদি আপুনি ব্যক্তিগতভাৱে ইয়াক কৰ্তৃত্ব প্ৰদান কৰা নাই, তেন্তে ই বিপদাশংকা সৃষ্টি কৰিব পাৰে।"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"সত্যাপন নকৰা"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"এটা অসত্যাপিত বুটৰ স্থিতিৰ পৰা বুজা যায় যে আপোনাৰ ডিভাইচৰ বুটল’ডাৰ আনলক কৰা হৈছে, যাৰ অৰ্থ হৈছে সুৰক্ষিত হাৰ্ডৱেৰে অপাৰেটিং ছিষ্টেমৰ অখণ্ডতা সত্যাপন কৰিব নোৱাৰে। এটা আনলক কৰা বুটল’ডাৰে ছিষ্টেম ছফ্টৱেৰ সংশোধন কৰাৰ অনুমতি দিয়ে আৰু আপোনাৰ ডেটা সুৰক্ষা সম্পৰ্কীয় ভাবুকিৰ পৰা অধিক বিপদাশংকাত ৰাখে।"</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"বিফল হৈছে"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"বুট কৰিব নোৱৰা স্থিতিটোৱে আপোনাৰ ডিভাইচৰ ছফ্টৱেৰ সলনি কৰা হৈছে, সেয়া ব্যৱহাৰৰ অযোগ্য হৈছে বা সেইটোৰ সৈতে খেলিমেলি কৰা হৈছে বুলি সূচায়। ডিভাইচটো হেক হোৱা বুলি গণ্য কৰা হয় আৰু আপোনাৰ ডেটা সুৰক্ষিত কৰিবলৈ সাধাৰণভাৱে ষ্টাৰ্ট আপ কৰিবলৈ অস্বীকাৰ কৰিব পাৰে।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"অন্য এটা ডিভাইচৰ জৰিয়তে সত্যাপন কৰক"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"নিৰাপদ বুটৰ হেশ্ব"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"আপুনি এটা বিশ্বাসযোগ্য দ্বিতীয় ডিভাইচ ব্যৱহাৰ কৰি আপোনাৰ Androidৰ সংস্কৰণটো প্ৰকৃত হয়নে নহয় সেয়া পুনৰ পৰীক্ষা কৰিব পাৰে।"</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"এই এপ্‌টোক এই ডিভাইচটোত অথবা অন্য যিকোনো সংযুক্ত ষ্ট’ৰেজৰ ভলিউমসমূহত আটাইবোৰ ফাইল পঢ়িবলৈ, সংশোধন কৰিবলৈ আৰু মচিবলৈ অনুমতি দিয়ক। যদি অনুমতি দিয়ে, আপোনাৰ নিশ্চিত জ্ঞানৰ অবিহনে এপে ফাইলবোৰ এক্সেছ কৰিব পাৰে।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"আটাইবোৰ ফাইল এক্সেছ কৰিব পাৰে"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"স্ক্ৰীনৰ স্বয়ংক্ৰিয়কৰণ"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ ডিজিটেল সহায়কসমূহক স্ক্ৰীনৰ সমল চাবলৈ দিয়াৰ লগতে সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিবলৈ দিয়ক"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"কোনো এপ্‌ আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়ক হিচাপে ছেট কৰা হ’লে, সেইটোৱে আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ আপুনি অনুমতি দিয়া এপ্‌সমূহৰ স্ক্ৰীনত থকা সমল চাব পাৰে আৰু সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ডিফ’ল্ট ডিজিটেল সহায়ক"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"অন্য ডিজিটেল সহায়ক"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ডিজিটেল সহায়ক"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"আপোনাৰ ওচৰত স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিব পৰা কোনো এপ্‌ নাই"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>এ আপুনি অনুমতি দিয়া এপ্‌সমূহৰ স্ক্ৰীনত থকা সমল চাব পাৰে আৰু সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>ক আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়ক হিচাপে ছেট কৰা হ’লে, ই আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ আপুনি অনুমতি দিয়া এপ্‌সমূহৰ স্ক্ৰীনত থকা সমল চাব পাৰে আৰু সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"আপুনি অনুমতিত &lt;strong&gt;সদায় অনুমতি দিয়ক&lt;/strong&gt; বাছনি কৰা এপ্‌সমূহ ইয়াত দেখুওৱা হয়। আপুনি &lt;strong&gt;কেৱল এইবাৰ&lt;/strong&gt; অনুমতি দিয়া বা অনুমতি নিদিয়া এপ্‌সমূহ দেখুওৱা নহয়।"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"আপুনি এই স্ক্ৰীনখনত কোনো এপ্‌ আঁতৰালে, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>এ তথাপি অন্য উপায়েৰে <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>ৰ সৈতে সংযুক্ত এপ্‌সমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব।"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"আপুনি কোনো এপ্‌ৰ বাবে &lt;strong&gt;প্ৰতিবাৰে সোধক&lt;/strong&gt; বা &lt;strong&gt;অনুমতি নিদিব&lt;/strong&gt; বাছনি কৰিলেও, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>এ তথাপি সেই এপ্‌টোৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব যদিহে সেইটো অন্য উপায়েৰে <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>ৰ সৈতে সংযুক্ত হৈ থাকে।"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"আপুনি অনুমতি দিয়া এপ্‌সমূহ"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"আপুনি এতিয়ালৈকে <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>ক কোনো এপৰ সৈতে স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়া নাই"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"আপুনি আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়ক হিচাপে ছেট কৰা এপ্‌টোৱেহে স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিব পাৰে।"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"এপ্‌টো আঁতৰোৱা হৈছে"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"এপ্‌সমূহ আঁতৰোৱা হৈছে"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"অধিক বিকল্প"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"আটাইবোৰ এপ্‌ আঁতৰাওক"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"সদায় অনুমতি দিয়া হৈছে"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"অনুমতি দিয়া হোৱা নাই"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিবলৈ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>ক আপোনাৰ সহায়ক হিচাপে ছেট কৰক"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়ক হ’লে এই ছেটিংসমূহ প্ৰযোজ্য হ’ব"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistantৰ ছেটিং"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"প্ৰতিবাৰতে সোধক"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"সদায়ৰ বাবে অনুমোদন"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"অনুমতি নিদিব"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>ত স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰা"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>ক <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>ৰ স্ক্ৰীনত থকা সমল চাবলৈ আৰু সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিবলৈ অনুমতি দিয়ক।"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"আপুনি &lt;strong&gt;প্ৰতিবাৰে সোধক&lt;/strong&gt; বা &lt;strong&gt;অনুমতি নিদিব&lt;/strong&gt; বাছনি কৰিলেও, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>এ তথাপি এই এপ্‌টোৰ সৈতে ভাব-বিনিময় কৰিব পাৰিব যদিহে এইটো অন্য উপায়েৰে <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>ৰ সৈতে সংযুক্ত হৈ থাকে।"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{১ টা এপক সদায় অনুমতি দিয়া হৈছে}one{# টা এপক সদায় অনুমতি দিয়া হৈছে}other{# টা এপক সদায় অনুমতি দিয়া হৈছে}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{১ টা এপৰ অনুমতি আছে}one{# টা এপৰ অনুমতি আছে}other{# টা এপৰ অনুমতি আছে}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{১ টা ডিজিটেল সহায়ক}one{# টা ডিজিটেল সহায়ক}other{# টা ডিজিটেল সহায়ক}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"কোনো এপক সদায় অনুমতি দিয়া হোৱা নাই"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"কোনো ডিজিটেল সহায়ক নাই"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"কোনো এপ্‌ আপোনাৰ ডিফ’ল্ট ডিজিটেল সহায়ক হিচাপে ছেট কৰা হ’লে, সেইটোৱে আপোনাক কাৰ্যসমূহ সম্পূৰ্ণ কৰাত সহায় কৰিবলৈ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>ৰ স্ক্ৰীনত থকা সমল চোৱাৰ লগতে সেইসমূহৰ সৈতে ভাব-বিনিময় কৰিব পাৰে।"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"আপোনাৰ ওচৰত <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>ৰ সৈতে স্ক্ৰীন অট’মেশ্বন ব্যৱহাৰ কৰিব পৰা কোনো এপ্‌ নাই"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"পূৰ্ণ স্ক্ৰীনৰ জাননীসমূহ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"এই এপ্‌টোৰ পৰা পূৰ্ণ স্ক্ৰীনৰ জাননীৰ অনুমতি দিয়ক"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"এই এপ্‌টোক ডিভাইচ লক হৈ থাকোঁতে পূৰ্ণ স্ক্ৰীনত ওলোৱা জাননীসমূহ দেখুওৱাৰ অনুমতি দিয়ক। এপ্‌সমূহে এইবোৰ এলাৰ্ম, অন্তৰ্গামী কল অথবা অন্য জৰুৰী জাননীসমূহ হাইলাইট কৰিবলৈ ব্যৱহাৰ কৰিব পাৰে।"</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"এপৰ সীমা"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"নাম"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"শেহতীয়াকৈ ইনষ্টল কৰা"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"এপ্‌টোক অনুমতি দিয়ক"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"পাছত পুনৰ চেষ্টা কৰক"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"উভতি যাওক"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"উপলব্ধ এপ্‌ আৰু সেৱা"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"এটা সত্যাপনৰ পদ্ধতি বাছনি কৰক"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"আপুনি এগৰাকী অভিভাৱক বুলি সত্যাপন কৰিবই লাগিব"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"পৰিচয় পৰীক্ষা কৰাৰ সুবিধাটোৱে অধিক এপৰ সৈতে কাম কৰে"</string>

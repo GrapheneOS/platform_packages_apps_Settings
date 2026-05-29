@@ -4449,24 +4449,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Kuvuliwe"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Ibootloader ekhiyiwe iqinisekisa ukuthi isistimu yokusebenza esemthethweni, esayiniwe kuphela engalayishwa kule divayisi."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Ibootloader evuliwe ivumela izinhlobo ezingagunyaziwe zamasistimu okusebenza ukuthi zifakwe, okudlula ukuhlolwa kokuvikeleka okusetshenziswa ngesikhathi sokuqalisa."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Isimo se-boot"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Iqinisekisiwe"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Isimo sokuqalisa esiqinisekisiwe sibonisa isistimu yokusebenza esemthethweni nengashintshiwe esiza ukuvimbela izinguquko ezingagunyaziwe kumasethingi ayo."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Ukuzisayinela"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Isimo sebhuthi esisayinwe ngokwaso sibonisa isistimu yokusebenza esayinwe ngokhiye womuntu ngamunye kunokhiye womkhiqizi osemthethweni. Lokhu kuvamile kusofthiwe yomuntu ngamunye oyifakile, kodwa kungase kubeke ubungozi uma ungazange uyigunyaze ngokwakho."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Akuqinisekisiwe"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Isimo se-boot esingaqinisekisiwe siphakamisa ukuthi i-bootloader yedivayisi yakho ivuliwe, okusho ukuthi ihadiwe evikelekile ayikwazi ukuqinisekisa ubuqotho besistimu yokusebenza. I-bootloader evuliwe ivumela isofthiwe yesistimu ukuthi iguqulwe futhi ibeka idatha yakho engcupheni enkulu kusukela kuzinsongo zokuvikela."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Yehlulekile"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Isimo sokuqalisa esihlulekile siphakamisa ukuthi isofthiwe yedivayisi yakho ishintshiwe, yonakalisiwe noma yaphazanyiswa. Idivayisi ibhekwa njengeyengozini futhi ingase yenqabe ukuqala ngokujwayelekile ukuze ivikele idatha yakho."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Qinisekisa ngenye idivayisi"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"I-hash ye-boot eqinisekisiwe"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Ungahlolisisa ukuthi uhlobo lwe-Android yakho lungokoqobo yini ngokusebenzisa idivayisi yesibili ethenjwayo."</string>
@@ -4696,64 +4687,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Vumela lolu hlelo lokusebenza ukuthi lufunde, lulungise luphinde lususe wonke amafayela kule divayisi noma kwamanye amavolumu axhunyiwe esitoreji. Uma linikeziwe, uhlelo lokusebenza lungafinyelela kumafayela ngaphandle kokwazi kwakho okusobala."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Ingafinyelela kuwo wonke amafayela"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ukuzenzekela kwesikrini"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Vumela abasizi bedijithali ukuthi babone futhi baxhumane nekhontenti yesikrini ukuze bakusize uqedele imisebenzi"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Uma i-app isethwe njengomsizi wakho odijithali ozenzakalelayo, ingabona futhi ixhumane nekhontenti yesikrini sama-app owavumele ukuthi akusize uqedele imisebenzi."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Umsizi odijithali ozenzakalelayo"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Abanye abasizi abadijithali"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Abasizi abadijithali"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Awunawo ama-app angasebenzisa ukuziqalisa kweskrini"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"I-<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ingabona futhi ixhumane nekhontenti yesikrini sama-app owavumele ukuba akusize uqedele imisebenzi."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Uma i-<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> isethwe njengomsizi wakho odijithali ozenzakalelayo, ingabona futhi ixhumane nekhontenti yesikrini sama-app owavumele ukuthi akusize uqedele imisebenzi."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ama-app okhethe kuwo okuthi &lt;strong&gt;Vumela Njalo&lt;/strong&gt; ezimvumweni aboniswa lapha. Ama-app owavumele &lt;strong&gt;Kulesi sikhathi kuphela&lt;/strong&gt; noma ongawavumelanga awaboniswa."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Lapho ususa i-app kulesi sikrini, i-<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> isengakwazi ukuxhumana nama-app axhunywe ku-<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ngezinye izindlela."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Ngisho noma ukhetha okuthi &lt;strong&gt;Buza njalo&lt;/strong&gt; noma okuthi &lt;strong&gt;Ungavumeli&lt;/strong&gt; i-app, i-<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> isengakwazi ukuxhumana naleyo app uma ixhunywe ku-<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ngezinye izindlela."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Ama-app owavumele"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Awukakavumeli i-<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ukuthi isebenzise ukuziqalisa kwesikrini nganoma iyiphi i-app okwamanje"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"I-app oyisethe njengomsizi wakho odijithali ozenzakalelayo kuphela engasebenzisa ukuziqalisa kwesikrini."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"I-app isusiwe"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Izinhlelo zokusebenza zisusiwe"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Okungakhethwa kukho okuningi"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Susa wonke ama-app"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Ivunyelwe njalo"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Akuvunyelwe"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Setha i-<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> njengomsizi wakho ukuze usebenzise ukuziqalisa kwesikrini"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"La masethingi azosebenza uma i-<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ingumsizi wakho odijithali ozenzekelayo"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Amasethingi omsizi"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Buza njalo"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Vumela njalo"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ungavumeli"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Ukusebenzisa ukuziqalisa kwesikrini ku-<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Vumela i-<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ukuthi ibone futhi ixhumane nekhontenti yesikrini ye-<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ukuze ikusize uqedele imisebenzi."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Ngisho noma ukhetha okuthi &lt;strong&gt;Buza njalo&lt;/strong&gt; noma okuthi &lt;strong&gt;Ungavumeli&lt;/strong&gt;, i-<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> isengakwazi ukuxhumana nale app uma ixhunywe ku-<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ngezinye izindlela."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{I-app e-1 ivunyelwe njalo}one{Ama-app a-# avunyelwe njalo}other{Ama-app a-# avunyelwe njalo}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Kuvunyelwe i-app e-1}one{Kuvunyelwe ama-app angu-#}other{Kuvunyelwe ama-app angu-#}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 umsizi odijithali}one{# abasizi abadijithali}other{# abasizi abadijithali}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Awekho ama-app avunyelwe njalo"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Abekho abasizi abadijithali"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Uma i-app isethwe njengomsizi wakho odijithali ozenzakalelayo, ingabona futhi ixhumane ne-<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ukuze ikusize uqedele imisebenzi."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Awunawo ama-app angasebenzisa ukuziqalisa kwesikrini nge-<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Izaziso zesikrini esigcwele"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Vumela izaziso zesikrini esigcwele ukusuka kule app"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Vumela i-app ukuthi ibonise izaziso ezithatha isikrini esigcwele lapho idivayisi ikhiyiwe. Ama-app angasebenzisa lokhu ukuze agqamise ama-alamu, amakholi angenayo, noma ezinye izaziso eziphuthumayo."</string>
@@ -6222,6 +6191,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Imikhawulo ye-app"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Igama"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Okufakwe muva nje"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Vumela i-app"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6268,6 +6241,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Zama futhi kamuva"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Iya emuva"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Ama-app namasevisi atholakalayo"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Khetha indlela yokuqinisekisa"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Kufanele uqinisekise ukuthi ungumzali"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Ukuhlola Ubunikazi kusebenza nama-app amaningi"</string>

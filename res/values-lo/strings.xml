@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ປົດລັອກຢູ່"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"bootloader ທີ່ລັອກໄວ້ຈະຊ່ວຍໃຫ້ໝັ້ນໃຈໄດ້ວ່າມີພຽງລະບົບປະຕິບັດການຢ່າງເປັນທາງການທີ່ລົງຊື່ແລ້ວເທົ່ານັ້ນທີ່ສາມາດໂຫຼດຢູ່ອຸປະກອນເຄື່ອງນີ້ໄດ້."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Bootloader ທີ່ປົດລັອກແລ້ວຈະອະນຸຍາດໃຫ້ຕິດຕັ້ງລະບົບປະຕິບັດການເວີຊັນທີ່ບໍ່ເປັນທາງການ, ເຊິ່ງຈະຂ້າມການກວດສອບຄວາມປອດໄພທີ່ໃຊ້ໃນລະຫວ່າງການເລີ່ມຕົ້ນ."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ສະຖານະການເປີດເຄື່ອງ"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"ໄດ້ຮັບການຢັ້ງຢືນແລ້ວ"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"ສະຖານະການເປີດເຄື່ອງທີ່ໄດ້ຮັບການຢັ້ງຢືນແລ້ວຈະລະບຸລະບົບປະຕິບັດການຢ່າງເປັນທາງການ ແລະ ບໍ່ມີການແກ້ໄຂ ເຊິ່ງຊ່ວຍປ້ອງກັນການປ່ຽນແປງການຕັ້ງຄ່າໂດຍບໍ່ໄດ້ຮັບອະນຸຍາດ."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ເຊັນດ້ວຍຕົນເອງ"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ສະຖານະການເປີດເຄື່ອງແບບເຊັນດ້ວຍຕົນເອງຈະລະບຸລະບົບປະຕິບັດການທີ່ເຊັນດ້ວຍກະແຈທີ່ກຳນົດເອງແທນທີ່ຈະເປັນກະແຈຂອງຜູ້ຜະລິດຢ່າງເປັນທາງການ. ເຊິ່ງເປັນເລື່ອງປົກກະຕິສຳລັບຊອບແວທີ່ກຳນົດເອງທີ່ທ່ານຕິດຕັ້ງ, ແຕ່ອາດກໍ່ໃຫ້ເກີດຄວາມສ່ຽງໄດ້ຫາກທ່ານບໍ່ໄດ້ມອບສິດດ້ວຍຕົນເອງ."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ບໍ່ໄດ້ຮັບການຢັ້ງຢືນ"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"ສະຖານະການເປີດເຄື່ອງທີ່ບໍ່ໄດ້ຮັບການຢັ້ງຢືນສະແດງວ່າ bootloader ຂອງອຸປະກອນຂອງທ່ານປົດລັອກແລ້ວ, ເຊິ່ງໝາຍຄວາມວ່າຮາດແວທີ່ປອດໄພບໍ່ສາມາດຢັ້ງຢືນຄວາມສົມບູນຂອງລະບົບປະຕິບັດການໄດ້. bootloader ທີ່ປົດລັອກແລ້ວຈະອະນຸຍາດໃຫ້ແກ້ໄຂຊອບແວລະບົບ ແລະ ເຮັດໃຫ້ຂໍ້ມູນຂອງທ່ານມີຄວາມສ່ຽງຕໍ່ໄພຄຸກຄາມດ້ານຄວາມປອດໄພຫຼາຍຂຶ້ນ."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ບໍ່ສຳເລັດ"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ສະຖານະການເປີດເຄື່ອງບໍ່ສຳເລັດສະແດງວ່າຊອບແວຂອງອຸປະກອນຂອງທ່ານມີການປ່ຽນແປງ, ເສຍຫາຍ ຫຼື ຖືກດັດແປງ. ລະບົບຈະຖືວ່າອຸປະກອນຖືກບຸກຮຸກ ແລະ ອາດປະຕິເສດທີ່ຈະເລີ່ມຕົ້ນຕາມປົກກະຕິເພື່ອປົກປ້ອງຂໍ້ມູນຂອງທ່ານ."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ຢັ້ງຢືນດ້ວຍອຸປະກອນເຄື່ອງອື່ນ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ແຮຊການເປີດທີ່ຢັ້ງຢືນແລ້ວ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ທ່ານສາມາດກວດສອບຊ້ຳວ່າ Android ເວີຊັນຂອງທ່ານເປັນຂອງແທ້ຫຼືບໍ່ໂດຍໃຊ້ອຸປະກອນທີ່ເຊື່ອຖືໄດ້ອີກເຄື່ອງໜຶ່ງ."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ອະນຸຍາດໃຫ້ແອັບນີ້ອ່ານ, ແກ້ໄຂ ແລະ ລຶບໄຟລ໌ທັງໝົດຢູ່ອຸປະກອນນີ້ ຫຼື ບ່ອນຈັດເກັບຂໍ້ມູນໃດກໍຕາມທີ່ເຊື່ອມຕໍ່ໄວ້. ຫາກໄດ້ຮັບອະນຸຍາດແລ້ວ, ແອັບຈະສາມາດເຂົ້າເຖິງໄຟລ໌ໂດຍແຈ້ງໃຫ້ທ່ານຮັບຮູ້ຢ່າງຈະແຈ້ງໄດ້."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ສາມາດເຂົ້າເຖິງໄຟລ໌ທັງໝົດ"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍ"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"ອະນຸຍາດໃຫ້ຜູ້ຊ່ວຍດິຈິຕອນເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດ"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"ເມື່ອຕັ້ງຄ່າແອັບເປັນຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານ, ແອັບຈະສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບທີ່ທ່ານອະນຸຍາດເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນ"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ຜູ້ຊ່ວຍດິຈິຕອນອື່ນໆ"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ຜູ້ຊ່ວຍດິຈິຕອນ"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"ທ່ານບໍ່ມີແອັບທີ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍໄດ້"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບທີ່ທ່ານອະນຸຍາດໄວ້ເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"ເມື່ອຕັ້ງຄ່າ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ເປັນຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານ, ແອັບຈະສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງແອັບທີ່ທ່ານອະນຸຍາດເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ແອັບທີ່ທ່ານເລືອກ &lt;strong&gt;ອະນຸຍາດທຸກເທື່ອ&lt;/strong&gt; ໃນການອະນຸຍາດຈະສະແດງຢູ່ບ່ອນນີ້. ແອັບທີ່ທ່ານອະນຸຍາດ &lt;strong&gt;ເທື່ອນີ້ເທົ່ານັ້ນ&lt;/strong&gt; ຫຼື ບໍ່ໄດ້ອະນຸຍາດຈະບໍ່ສະແດງ."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"ເມື່ອທ່ານລຶບແອັບອອກໃນໜ້າຈໍນີ້, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ອາດຍັງຄົງສາມາດໂຕ້ຕອບກັບແອັບທີ່ເຊື່ອມຕໍ່ກັບ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ໃນຮູບແບບອື່ນໆໄດ້."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ເຖິງແມ່ນວ່າທ່ານຈະເລືອກ &lt;strong&gt;ຖາມທຸກເທື່ອ&lt;/strong&gt; ຫຼື &lt;strong&gt;ບໍ່ອະນຸຍາດ&lt;/strong&gt; ສຳລັບແອັບ, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ອາດຍັງຄົງສາມາດໂຕ້ຕອບກັບແອັບນັ້ນໄດ້ຫາກເຊື່ອມຕໍ່ກັບ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ໃນຮູບແບບອື່ນໆ."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ແອັບທີ່ທ່ານອະນຸຍາດແລ້ວ"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"ທ່ານຍັງບໍ່ໄດ້ອະນຸຍາດໃຫ້ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ໃຊ້ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍກັບແອັບໃດໆເທື່ອ"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ມີພຽງແອັບທີ່ທ່ານຕັ້ງຄ່າເປັນຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານເທົ່ານັ້ນທີ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຂອງໜ້າຈໍໄດ້."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ລຶບແອັບອອກແລ້ວ"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ລຶບແອັບອອກແລ້ວ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ຕົວເລືອກເພີ່ມເຕີມ"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ລຶບແອັບທັງໝົດອອກ"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ອະນຸຍາດທຸກເທື່ອ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ບໍ່ອະນຸຍາດ"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"ຕັ້ງ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ເປັນຜູ້ຊ່ວຍຂອງທ່ານເພື່ອໃຊ້ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"ການຕັ້ງຄ່າເຫຼົ່ານີ້ຈະມີຜົນເມື່ອ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ເປັນຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານ"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ການຕັ້ງຄ່າຜູ້ຊ່ວຍ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ຖາມທຸກເທື່ອ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ອະນຸຍາດທຸກເທື່ອ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ບໍ່ອະນຸຍາດ"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"ກຳລັງໃຊ້ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍໃນ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"ອະນຸຍາດໃຫ້ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ເບິ່ງ ແລະ ໂຕ້ຕອບກັບເນື້ອຫາຢູ່ໜ້າຈໍຂອງ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດ."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"ເຖິງແມ່ນວ່າທ່ານຈະເລືອກ &lt;strong&gt;ຖາມທຸກເທື່ອ&lt;/strong&gt; ຫຼື &lt;strong&gt;ບໍ່ອະນຸຍາດ&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ອາດຍັງຄົງສາມາດໂຕ້ຕອບກັບແອັບນີ້ໄດ້ຫາກເຊື່ອມຕໍ່ກັບ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ໃນຮູບແບບອື່ນໆ."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{ອະນຸຍາດທຸກເທື່ອ 1 ແອັບ}other{ອະນຸຍາດທຸກເທື່ອ # ແອັບ}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{ອະນຸຍາດ 1 ແອັບແລ້ວ}other{ອະນຸຍາດ # ແອັບແລ້ວ}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{ຜູ້ຊ່ວຍດິຈິຕອນ 1 ລາຍການ}other{ຜູ້ຊ່ວຍດິຈິຕອນ # ລາຍການ}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ບໍ່ມີແອັບທີ່ອະນຸຍາດທຸກເທື່ອ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ບໍ່ມີຜູ້ຊ່ວຍດິຈິຕອນ"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"ເມື່ອຕັ້ງຄ່າແອັບເປັນຜູ້ຊ່ວຍດິຈິຕອນເລີ່ມຕົ້ນຂອງທ່ານ, ແອັບຈະສາມາດເບິ່ງ ແລະ ໂຕ້ຕອບກັບ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ເພື່ອຊ່ວຍທ່ານເຮັດໜ້າວຽກຕ່າງໆໃຫ້ສຳເລັດໄດ້."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"ທ່ານບໍ່ມີແອັບທີ່ສາມາດໃຊ້ລະບົບອັດຕະໂນມັດຢູ່ໜ້າຈໍກັບ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ໄດ້"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ການແຈ້ງເຕືອນແບບເຕັມຈໍ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ອະນຸຍາດໃຫ້ແອັບນີ້ສະແດງການແຈ້ງເຕືອນແບບເຕັມຈໍ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ອະນຸຍາດໃຫ້ແອັບນີ້ສະແດງການແຈ້ງເຕືອນແບບເຕັມຈໍເມື່ອອຸປະກອນລັອກຢູ່. ແອັບອາດໃຊ້ການແຈ້ງເຕືອນເຫຼົ່ານີ້ເພື່ອໄຮໄລ້ໂມງປຸກ, ສາຍໂທເຂົ້າ ຫຼື ການແຈ້ງເຕືອນສຸກເສີນອື່ນໆ."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ຂີດຈຳກັດແອັບ"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ຊື່"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ຕິດຕັ້ງຫຼ້າສຸດ"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ອະນຸຍາດແອັບ"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ກັບຄືນ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ແອັບ ແລະ ບໍລິການທີ່ພ້ອມນຳໃຊ້"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ເລືອກວິທີການຢັ້ງຢືນ"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"ທ່ານຕ້ອງຢັ້ງຢືນວ່າທ່ານເປັນຜູ້ປົກຄອງ"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ການກວດສອບຕົວຕົນເຮັດວຽກຮ່ວມກັບແອັບອື່ນໆອີກ"</string>

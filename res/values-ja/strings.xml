@@ -1424,7 +1424,7 @@
     <string name="dark_ui_text_force_invert" msgid="3776487375947497387">"一部の画面で暗い背景を使用することで、目に優しい表示になり、バッテリーの使用量を減らせます。スケジュールを設定すると、画面が OFF のときにテーマが変更されます。"</string>
     <string name="dark_ui_bedtime_footer_summary" msgid="5576501833145170581">"ダークモードは現在、おやすみ時間モードのスケジュールに合わせた設定になっています"</string>
     <string name="dark_ui_bedtime_footer_action" msgid="1493095487994054339">"おやすみ時間モードの設定"</string>
-    <string name="dark_ui_modes_footer_summary" msgid="8510284128378660986">"{count,plural,offset:2 =0{モードを設定すると、ダークモードも ON になる場合があります。}=1{{mode_1} に設定すると、ダークモードも ON になります。}=2{{mode_1} と {mode_2} に設定すると、ダークモードも ON になります。}=3{{mode_1}、{mode_2}、{mode_3} に設定すると、ダークモードも ON になります。}other{{mode_1}、{mode_2}、他 # 個のモードに設定すると、ダークモードも ON になります。}}"</string>
+    <string name="dark_ui_modes_footer_summary" msgid="8510284128378660986">"{count,plural,offset:2 =0{モードを設定すると、ダークモードも ON になる場合があります。}=1{{mode_1} を設定すると、ダークモードも ON になります。}=2{{mode_1} や {mode_2} を設定すると、ダークモードも ON になります。}=3{{mode_1}、{mode_2}、{mode_3} に設定すると、ダークモードも ON になります。}other{{mode_1}、{mode_2}、他 # 個のモードを設定すると、ダークモードも ON になります。}}"</string>
     <string name="dark_ui_modes_footer_action" msgid="80671811848446248">"モードの設定"</string>
     <string name="hdr_brigtness_text" msgid="1912629316654528876">"ハイ ダイナミック レンジ（HDR）の画像や動画の明るさを補正し、色域を広げ、より鮮明にできます。HDR コンテンツがより明るく表示されます。"</string>
     <string name="screen_timeout" msgid="7709947617767439410">"画面自動消灯"</string>
@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"このスペルチェッカーを選択すると、入力する全文字列の収集をアプリ（<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>）に許可することになります。これにはパスワードやクレジットカード番号などの個人情報も含まれます。このスペルチェッカーを使用しますか？"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"設定"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"言語"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"キーボードの切り替えボタンを表示"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"入力フィールドが選択されているときに、ナビゲーション バーにキーボード切り替えボタンが表示されるようにします"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"キーボード アプリ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> の言語とアプリの設定"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ロック解除中"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"ブートローダーがロックされているため、このデバイスには公式の署名付きオペレーティング システムのみを読み込むことができます。"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"ブートローダーのロックが解除されているため、非公式バージョンのオペレーティング システムをインストールできます。これにより、起動時に使用されるセキュリティ チェックが回避されます。"</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ブート状態"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"確認済み"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"ブート状態が「確認済み」の場合、設定の不正な変更が起きにくい未改変の公式オペレーティング システムであることを示しています。"</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"自己署名"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ブート状態が「自己署名」の場合、オペレーティング システムがメーカーの公式鍵ではなくカスタム鍵で署名されていることを示しています。自分でインストールしたカスタム ソフトウェアであれば問題ありませんが、自分で承認したものでない場合はリスクが生じるおそれがあります。"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"未確認"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"ブート状態が「未確認」の場合、デバイスのブートローダーがロック解除されていることを示しています。セキュア ハードウェアがオペレーティング システムの完全性を確認できない状態です。ブートローダーがロック解除されていると、システム ソフトウェアの改変が可能で、ユーザーのデータがセキュリティ上の脅威にさらされるリスクが高まります。"</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"失敗"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ブート状態が「失敗」の場合、デバイスのソフトウェアが破損している、または変更、改ざんされていることを示しています。デバイスは不正使用されたものとみなされ、ユーザーのデータを保護するため、通常どおりに起動しない可能性があります。"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"別のデバイスで確認"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"確認付きブートのハッシュ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"信頼できる 2 台目のデバイスを使用して、Android のバージョンが正規のものかどうかを再確認できます。"</string>
@@ -4625,7 +4615,7 @@
     <string name="usb_switching" msgid="3654709188596609354">"切り替えています…"</string>
     <string name="usb_switching_failed" msgid="5721262697715454137">"切り替えができませんでした"</string>
     <string name="usb_summary_charging_only" msgid="678095599403565146">"このデバイスを充電しています"</string>
-    <string name="usb_summary_power_only" msgid="4901734938857822887">"接続デバイスの充電"</string>
+    <string name="usb_summary_power_only" msgid="4901734938857822887">"接続済みのデバイスの充電しています"</string>
     <string name="usb_summary_file_transfers" msgid="5498487271972556431">"ファイル転送"</string>
     <string name="usb_summary_tether" msgid="2554569836525075702">"USB テザリング"</string>
     <string name="usb_summary_photo_transfers" msgid="7331503733435780492">"PTP"</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"このアプリに対して、デバイス内または接続されているストレージ ボリューム内のファイルすべての参照、変更、削除を許可します。許可されている場合、アプリがユーザーの事前の承認なしにファイルにアクセスすることもあります。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"すべてのファイルにアクセス可能"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"画面の自動操作"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"デジタル アシスタントがユーザーの作業をサポートできるよう、画面内容を参照および操作することを許可します"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"デフォルトのデジタル アシスタントに設定されたアプリは、ユーザーの作業をサポートするため、ユーザーが許可したアプリの画面内容を参照および操作できます。"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"デフォルトのデジタル アシスタント"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"他のデジタル アシスタント"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"デジタル アシスタント"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"スクリーン オートメーションを使用できるアプリはありません"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> は、ユーザーの作業をサポートするため、ユーザーが許可したアプリの画面内容を参照および操作できます。"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"デフォルトのデジタル アシスタントに設定した場合、<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> は、ユーザーの作業をサポートするため、ユーザーが許可したアプリの画面内容を参照および操作できます。"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"権限で [&lt;strong&gt;常に許可&lt;/strong&gt;] を選択したアプリがここに表示されます。[&lt;strong&gt;今回のみ&lt;/strong&gt;] 許可したアプリや許可しなかったアプリは表示されません。"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"アプリをこの画面で削除しても、他の方法で <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> に接続されているアプリについては、<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> が操作できる可能性があります。"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"[&lt;strong&gt;毎回確認&lt;/strong&gt;] や [&lt;strong&gt;許可しない&lt;/strong&gt;] に設定したアプリであっても、他の方法で <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> に接続されていれば、<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> がそのアプリを操作できる可能性があります。"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"許可したアプリ"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> によるスクリーン オートメーションの使用を許可したアプリはまだありません"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"デフォルトのデジタル アシスタントとして設定したアプリのみが、スクリーン オートメーションを使用できます。"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"アプリは削除されました"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"アプリを削除しました"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"その他のオプション"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"すべてのアプリを削除"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"常に許可する"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"許可されてないアプリ"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"スクリーン オートメーションを使用するには、<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> をアシスタントに設定してください"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> をデフォルトのデジタル アシスタントにすると、これらの設定が適用されます"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"アシスタントの設定"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"毎回確認"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"常に許可"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"許可しない"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> でスクリーン オートメーションを使用しています"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> がユーザーの作業をサポートできるよう、<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> の画面内容を参照および操作することを許可します。"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"[&lt;strong&gt;毎回確認&lt;/strong&gt;] や [&lt;strong&gt;許可しない&lt;/strong&gt;] に設定しても、他の方法で <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> に接続されていれば、<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> がこのアプリを操作できる可能性があります。"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{常に許可されているアプリ: 1 個}other{常に許可されているアプリ: # 個}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 件のアプリが許可されています}other{# 件のアプリが許可されています}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{デジタル アシスタント: 1 個}other{デジタル アシスタント: # 個}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"常に許可されているアプリはありません"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"デジタル アシスタントはありません"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"デフォルトのデジタル アシスタントに設定されたアプリは、ユーザーの作業をサポートするため、<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> の画面内容を参照および操作できます。"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> でスクリーン オートメーションを使用できるアプリはありません"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"全画面通知"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"このアプリからの全画面通知を許可する"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"デバイスがロックされているときに通知を全画面に表示することを、このアプリに許可します。アプリは全画面表示を、アラーム、着信、緊急通知などを目立たせるために使用することがあります。"</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"車"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"その他"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"スマートウォッチ"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"デバイスタイプを選択"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"適切なデバイスの種類を選択すると、このスマートフォンの自動接続機能を適切に制御できるようになります"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ネットワーク ダウンロード速度制限"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"インターネット接続を提供するすべてのネットワークに対して、受信速度を制限します。"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ネットワーク ダウンロード速度制限の設定"</string>
@@ -6222,6 +6188,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"アプリの制限"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名前"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近インストールされたアプリ"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"アプリを許可"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6268,6 +6238,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"しばらくしてからもう一度お試しください"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"戻る"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"利用可能なアプリとサービス"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"確認方法の選択"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"保護者であることを確認する必要があります"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ID チェックがさらに多くのアプリで利用できるようになりました"</string>

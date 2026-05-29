@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Ovaj kontrolor pravopisa možda može da prikuplja sav tekst koji kucate, uključujući lične podatke kao što su lozinke i brojevi kreditnih kartica. Potiče od aplikacije <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Želite li da koristite ovaj kontrolor pravopisa?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Podešavanja"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Jezik"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Prikaži dugme za promenu tastature"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Dozvolite da se dugme za promenu tastature prikazuje na traci za navigaciju kada je izabrano polje za unos"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Aplikacije za tastaturu"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Podešavanja jezika i aplikacija za <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -5903,10 +5902,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Automobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Drugo"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Sat"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Izaberite tip uređaja"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Ako izaberete odgovarajući tip uređaja, to pomaže ovom telefonu sa logikom automatskog povezivanja"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ograničenje brzine preuzimanja na mreži"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurišite ograničenje brzine dolaznog propusnog opsega mreže koje se primenjuje na sve mreže koje pružaju internet vezu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurišite ograničenje brzine preuzimanja na mreži"</string>
@@ -6191,6 +6188,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ograničenja aplikacija"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Ime"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno instalirano"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dozvoli aplikaciju"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6237,6 +6238,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Probajte ponovo kasnije"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Nazad"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Dostupne aplikacije i usluge"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Izaberite metod verifikacije"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Morate da potvrdite da ste roditelj"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Provera identiteta radi sa više aplikacija"</string>

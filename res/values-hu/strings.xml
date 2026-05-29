@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Feloldva"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"A zárolt rendszerindító biztosítja, hogy csak a hivatalos, aláírt operációs rendszer töltődhessen be ezen az eszközön."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"A feloldott rendszerindító lehetővé teszi az operációs rendszerek nem hivatalos verzióinak telepítését, ami megkerüli az indítás során használt biztonsági ellenőrzéseket."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Rendszerindítási állapot"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Ellenőrzött"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Az Ellenőrzött rendszerindítási állapot hivatalos és módosítatlan operációs rendszert jelez, amely segít megelőzni a beállítások jogosulatlan módosítását."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Önaláíró"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Az Önaláíró rendszerindítási állapot olyan operációs rendszert jelez, amelyet nem a hivatalos gyártói kulccsal, hanem egyéni kulccsal írtak alá. Ez jellemző az Ön által telepített egyéni szoftverekre, de kockázatot jelenthet, ha nem Ön engedélyezte személyesen."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ellenőrizetlen"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Az Ellenőrizetlen rendszerindítási állapot arra utal, hogy az eszköz rendszerindítója fel van oldva, ami azt jelenti, hogy a biztonságos hardver nem tudja ellenőrizni az operációs rendszer integritását. A feloldott rendszerindító lehetővé teszi a rendszer szoftverének módosítását, és nagyobb biztonsági kockázatnak teszi ki az Ön adatait."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Sikertelen"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"A Sikertelen rendszerindítási állapot azt jelzi, hogy az eszköz szoftverét módosították, megbabrálták vagy manipulálták. Az eszköz feltörtnek minősül, és az Ön adatainak védelme érdekében megtagadhatja a normál indítást."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Ellenőrzés másik eszközzel"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Ellenőrzött rendszerbetöltés hash értéke"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Megbízható második eszköz használatával ellenőrizheti, hogy az Android-verzió eredeti-e."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Engedélyezi ennek az alkalmazásnak az eszközön és a csatlakoztatott tárolóköteteken található összes fájl olvasását, módosítását és törlését. Ha engedélyezve van, az alkalmazás anélkül férhet hozzá a fájlokhoz, hogy Önt külön tájékoztatná róla."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Minden fájlhoz hozzáférhet"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Képernyőautomatizálás"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Engedélyezheti, hogy a digitális asszisztensek lássák és használják a képernyő tartalmát, hogy segítsenek Önnek a feladatok elvégzésében."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Ha egy alkalmazás az Ön alapértelmezett digitális asszisztenseként van beállítva, akkor láthatja és használhatja az Ön által engedélyezett alkalmazások képernyőjének tartalmát, hogy segítsen Önnek a feladatok elvégzésében."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Alapértelmezett digitális asszisztens"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Egyéb digitális asszisztensek"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitális asszisztensek"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Nincsenek olyan alkalmazásai, amelyek képesek a képernyő-automatizálás használatára"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"A(z) <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> láthatja és használhatja az engedélyezett alkalmazások képernyőjének tartalmát, hogy segítsen Önnek a feladatok elvégzésében."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Ha a(z) <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> az Ön alapértelmezett digitális asszisztenseként van beállítva, akkor láthatja és használhatja az Ön által engedélyezett alkalmazások képernyőjének tartalmát, hogy segítsen Önnek a feladatok elvégzésében."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Itt jelennek meg azok az alkalmazások, amelyek engedélyeivel kapcsolatban az &lt;strong&gt;Engedélyezés mindig&lt;/strong&gt; lehetőséget választotta. Azok az alkalmazások, amelyeket &lt;strong&gt;Csak most&lt;/strong&gt; engedélyezett, vagy nem engedélyezett, nem jelennek meg."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Ha eltávolít egy alkalmazást ezen a képernyőn, a(z) <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> továbbra is képes lehet más módon interakcióba lépni a(z) <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> alkalmazással összekapcsolt alkalmazásokkal."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Még ha a &lt;strong&gt;Mindig kérdezzen rá&lt;/strong&gt; vagy a &lt;strong&gt;Tiltás&lt;/strong&gt; lehetőséget is választja egy alkalmazásnál, a(z) <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> továbbra is képes lehet interakcióba lépni az adott alkalmazással, ha az más módon össze van kapcsolva a(z) <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> alkalmazással."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Az Ön által engedélyezett alkalmazások"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Még nem engedélyezte a(z) <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> számára a képernyő-automatizálás használatát egyetlen alkalmazással sem"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Csak az az alkalmazás használhat képernyőautomatizálást, amelyet alapértelmezett digitális asszisztensként állított be."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Alkalmazás eltávolítva"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Alkalmazások eltávolítva"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"További lehetőségek"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Az összes alkalmazás eltávolítása"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Mindig engedélyezve"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nem engedélyezett"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"A képernyő-automatizálás használatához állítsa be a(z) <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> appot asszisztensként."</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Ezek a beállítások akkor lesznek érvényesek, ha a(z) <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> az alapértelmezett digitális asszisztens."</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Asszisztens beállításai"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Mindig kérdezzen rá"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Engedélyezés mindig"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Tiltás"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Képernyő-automatizálás használata itt: <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Engedélyezheti a(z) <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> számára, hogy lássa és használja a(z) <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> képernyőjének tartalmát, hogy segíthessen Önnek a feladatok elvégzésében."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Még ha a &lt;strong&gt;Mindig kérdezzen rá&lt;/strong&gt; vagy a &lt;strong&gt;Tiltás&lt;/strong&gt; lehetőséget is választja, a(z) <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> továbbra is képes lehet interakcióba lépni ezzel az alkalmazással, ha az más módon össze van kapcsolva a(z) <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> alkalmazással."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 alkalmazás mindig engedélyezve}other{# alkalmazás mindig engedélyezve}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 alkalmazás engedélyezve}other{# alkalmazás engedélyezve}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitális asszisztens}other{# digitális asszisztens}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nincsenek mindig engedélyezett alkalmazások"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Nincsenek digitális asszisztensek"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Ha egy alkalmazás az Ön alapértelmezett digitális asszisztenseként van beállítva, akkor láthatja és használhatja a(z) <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> képernyőjének tartalmát, hogy segíteni tudjon Önnek a feladatok elvégzésében."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Nincsenek olyan alkalmazásai, amelyek képesek a képernyő-automatizálás használatára a következővel: <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Teljes képernyős értesítések"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Teljes képernyős értesítések engedélyezése ettől az alkalmazástól"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Teljes képernyős értesítések megjelenítésének engedélyezése az alkalmazásnak, amikor az eszköz zárolva van. Az alkalmazások ébresztések, bejövő hívások vagy más sürgős értesítések kiemelésére használhatják ezt a funkciót."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Alkalmazáskorlátozások"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Név"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"A közelmúltban telepítve"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Alkalmazás engedélyezése"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Próbálja újra később"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Vissza"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Rendelkezésre álló alkalmazások és szolgáltatások"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Válasszon ellenőrzési módszert"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Igazolnia kell, hogy Ön szülő"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"A Személyazonosság-ellenőrzés több alkalmazással is működik"</string>

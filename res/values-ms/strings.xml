@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Penyemak ejaan ini mungkin mampu mengumpul semua teks yang anda taip, termasuk data peribadi seperti kata laluan dan nombor kad kredit. Ia datang dari aplikasi <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Gunakan penyemak ejaan ini?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Tetapan"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Bahasa"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Tunjukkan butang penukar papan kekunci"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Benarkan butang penukar papan kekunci dipaparkan dalam bar navigasi, apabila medan input dipilih"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Apl papan kekunci"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Tetapan bahasa dan apl untuk <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -5902,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Kereta"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Lain-lain"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Jam tangan"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Pilih jenis peranti"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Pemilihan jenis peranti yang betul membantu telefon ini membuat sambungan automatik secara logik"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Had kadar muat turun rangkaian"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Konfigurasikan had kadar kemasukan lebar jalur rangkaian yang digunakan pada semua rangkaian yang menyediakan kesambungan Internet."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurasikan had kadar muat turun rangkaian"</string>
@@ -6190,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Had apl"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nama"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Dipasang baru-baru ini"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Benarkan apl"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6236,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Cuba sebentar lagi"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Kembali"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Apl &amp; perkhidmatan yang tersedia"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pilih kaedah pengesahan"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Anda perlu mengesahkan bahawa anda seorang ibu atau bapa"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Semakan Identiti berfungsi dengan lebih banyak apl"</string>

@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Энэ алдаа шалгагч нууц үг болон зээлийн картын дугаар гэх мэт таны хувийн мэдээллийг оруулан таны бичсэн бүх текстийг цуглуулах боломжтой. Үүнийг <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> апп нийлүүлдэг. Энэ алдаа шалгагчийг ашиглах уу?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Тохиргоо"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Хэл"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Гарын сэлгэгчийн товчийг харуулах"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Оруулсан мэдээллийн талбарыг сонгосон үед навигацын самбарт товчлуурт гарын сэлгэгчийн товчийг харуулахыг зөвшөөрнө"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Гарын аппууд"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>-н хэл, аппын тохиргоо"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Түгжээг тайлсан"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Түгжээтэй эхэлж ачаалагч нь зөвхөн албан ёсны, гарын үсэг зурсан үйлдлийн системийг энэ төхөөрөмж дээр ачаалах боломжтой байхыг баталгаажуулдаг."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Түгжээг нь тайлсан эхэлж ачаалагч нь үйлдлийн системийн албан бус хувилбаруудыг суулгах боломжийг олгодог бөгөөд энэ нь эхлэх үеэр ашигладаг аюулгүй байдлын шалгалтыг алгасдаг."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Ачаалах төлөв"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Баталгаажуулсан"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Баталгаажсан ачаалах төлөв нь үйлдлийн систем албан ёсны бөгөөд өөрчлөгдөөгүй болохыг илтгэх ба энэ нь тохиргоонд зөвшөөрөлгүй өөрчлөлт орохоос сэргийлэхэд тусалдаг."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Өөрийн гарын үсэгтэй"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Өөрийн гарын үсэгтэй ачаалах төлөв нь албан ёсны үйлдвэрлэгчийн түлхүүрийн оронд захиалгат түлхүүрээр гарын үсэг зурсан үйлдлийн системийг илтгэнэ. Энэ нь таны суулгасан өөрчилсөн программ хангамжийн хувьд хэвийн үзэгдэл боловч хэрэв та өөрөө зөвшөөрөөгүй бол эрсдэл учруулж болзошгүй."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Баталгаажуулаагүй"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Баталгаажаагүй ачаалах төлөв нь таны төхөөрөмжийн эхэлж ачаалагчийн түгжээг тайлсан болохыг илтгэж байгаа бөгөөд энэ нь аюулгүй техник хангамж нь үйлдлийн системийн халдашгүй байдлыг баталгаажуулах боломжгүй гэсэн үг юм. Түгжээг нь тайлсан эхэлж ачаалагч нь системийн программ хангамжийг өөрчлөх боломжийг олгодог бөгөөд энэ нь таны өгөгдлийг аюулгүй байдлын заналхийлэлд өртөх өндөр эрсдэлд оруулдаг."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Амжилтгүй"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Амжилтгүй ачаалсан төлөв нь таны төхөөрөмжийн программ хангамжийг өөрчилсөн, гэмтээсэн, оролдсон болохыг илтгэнэ. Төхөөрөмжийг халдлагад өртсөн гэж үзсэн бөгөөд таны өгөгдлийг хамгаалахын тулд хэвийн эхлэхээс татгалзаж магадгүй."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Өөр төхөөрөмжөөр баталгаажуулах"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot-н хэш"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Та итгэмжлэгдсэн хоёр дахь төхөөрөмжийг ашиглан Android-н хувилбар тань жинхэнэ эсэхийг дахин шалгах боломжтой."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Энэ аппад энэ төхөөрөмж дээрх эсвэл холбогдсон дурын хадгалах сангийн бүх файлыг унших, өөрчлөх болон устгахыг зөвшөөрөх. Зөвшөөрөл олгогдсон бол апп нь танд тодорхойлон мэдэгдэлгүйгээр файлд хандаж болзошгүй."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Бүх файлд хандах боломжтой"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Дэлгэцийн автоматжуулалт"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Дижитал туслахуудад дэлгэцийн контентыг харах, харилцан үйлдэл хийхийг зөвшөөрснөөр танд ажил гүйцэтгэхэд туслах боломжтой болно"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Аппыг таны өгөгдмөл дижитал туслахаар тохируулсан үед тухайн апп нь танд ажил гүйцэтгэхэд туслахын тулд таны зөвшөөрсөн аппуудын дэлгэц дээрх контентыг харах, тэдгээртэй харилцан үйлдэл хийх боломжтой болно."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Өгөгдмөл дижитал туслах"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Бусад дижитал туслах"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Дижитал туслахууд"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Танд дэлгэцийн автоматжуулалтыг ашиглах боломжтой ямар ч апп байхгүй"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> танд ажил гүйцэтгэхэд туслахын тулд таны зөвшөөрсөн аппуудын дэлгэц дээрх контентыг харах, тэдгээртэй харилцан үйлдэл хийх боломжтой."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-г таны өгөгдмөл дижитал туслахаар тохируулахад энэ нь танд ажил гүйцэтгэхэд туслахын тулд таны зөвшөөрсөн аппуудын дэлгэцийн контентыг харах, харилцан үйлдэл хийх боломжтой."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Таны зөвшөөрөл хэсэгт &lt;strong&gt;Үргэлж зөвшөөрөхөөр&lt;/strong&gt; сонгосон аппууд энд харагдана. Таны &lt;strong&gt;Зөвхөн энэ удаа&lt;/strong&gt; зөвшөөрсөн эсвэл зөвшөөрөөгүй аппууд харагдахгүй."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Таныг энэ дэлгэцээс апп хасахад <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>-д бусад аргаар холбогдсон аппуудтай харилцан үйлдэл хийх боломжтой хэвээр байж магадгүй."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Та аппын хувьд &lt;strong&gt;Үргэлж асуух&lt;/strong&gt; эсвэл &lt;strong&gt;Бүү зөвшөөр&lt;/strong&gt; гэж сонгосон байсан ч <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> тэр апп <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>-д бусад аргаар холбогдсон бол тухайн апптай харилцан үйлдэл хийх боломжтой хэвээр байж магадгүй."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Таны зөвшөөрсөн аппууд"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Та <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-д ямар нэгэн аппад дэлгэцийн автоматжуулалт ашиглах зөвшөөрөл хараахан олгоогүй байна"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Зөвхөн өгөгдмөл дижитал туслахаараа тохируулсан апп тань дэлгэцийн автоматжуулалтыг ашиглах боломжтой."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Аппыг хассан"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Аппуудыг хассан"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Бусад сонголт"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Бүх аппыг хасах"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Үргэлж зөвшөөрсөн"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Зөвшөөрөөгүй"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Дэлгэцийн автоматжуулалтыг ашиглахын тулд <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-г туслахаараа тохируулна уу"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-г таны өгөгдмөл дижитал туслах байхад эдгээр тохиргоо хэрэгжинэ"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Туслахын тохиргоо"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Тухай бүрд асуух"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Үргэлж зөвшөөрөх"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Бүү зөвшөөр"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> дээр дэлгэцийн автоматжуулалтыг ашиглах"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-д танд ажил гүйцэтгэхэд туслахын тулд <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>-н дэлгэцийн контентыг харах, харилцан үйлдэл хийх зөвшөөрөл олгоно уу."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Та &lt;strong&gt;Үргэлж асуух&lt;/strong&gt; эсвэл &lt;strong&gt;Бүү зөвшөөр&lt;/strong&gt; гэж сонгосон байсан ч <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> энэ апп <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>-д бусад аргаар холбогдсон бол тухайн апптай харилцан үйлдэл хийх боломжтой хэвээр байж магадгүй."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 аппыг үргэлж зөвшөөрсөн}other{# аппыг үргэлж зөвшөөрсөн}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 аппыг зөвшөөрсөн}other{# аппыг зөвшөөрсөн}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 дижитал туслах}other{# дижитал туслах}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Үргэлж зөвшөөрсөн апп байхгүй"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Ямар ч дижитал туслах байхгүй"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Аппыг таны өгөгдмөл дижитал туслахаар тохируулахад энэ нь танд ажил гүйцэтгэхэд туслахын тулд <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-г харах, харилцан үйлдэл хийх боломжтой."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Танд <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-н хамт дэлгэцийн автоматжуулалтыг ашиглах боломжтой ямар ч апп байхгүй"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Бүтэн дэлгэцийн мэдэгдэл"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Энэ аппаас бүтэн дэлгэцийн мэдэгдлийг зөвшөөрөх"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Төхөөрөмжийг түгжээтэй үед энэ аппад бүтэн дэлгэцийг эзлэх мэдэгдэл харуулахыг зөвшөөрнө үү. Сэрүүлэг, ирсэн дуудлага эсвэл бусад яаралтай мэдэгдлийг онцлоход аппууд эдгээрийг ашиглаж магадгүй."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Машин"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Бусад"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Цаг"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Төхөөрөмжийн төрөл сонгох"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Төхөөрөмжийн төрлийг зөв сонгох нь энэ утсыг автоматаар холбогдох үйлдлийг илүү оновчтой гүйцэтгэхэд тусална"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Сүлжээг татаж авах үнэлгээний хязгаар"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Интернэт холболтоор хангадаг бүх сүлжээнд хэрэглэх сүлжээний зурвасын өргөн нэвтрэх хурдны хязгаарыг тохируулна уу."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Тохируулах сүлжээг татаж авах үнэлгээний хязгаар"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Апп ашиглах хязгаар"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Нэр"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Саяхан суулгасан"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Аппыг зөвшөөрөх"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Дараа дахин оролдоно уу"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Буцах"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Боломжтой апп, үйлчилгээ"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Баталгаажуулах аргыг сонгох"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Та эцэг эх гэдгээ баталгаажуулах ёстой"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Өөрөө мөн эсэхийг шалгах онцлог илүү олон апптай ажилладаг"</string>

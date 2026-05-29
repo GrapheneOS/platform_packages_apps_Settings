@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ਇਹ ਸਪੈੱਲ-ਚੈਕਰ ਤੁਹਾਡੇ ਵੱਲੋਂ ਟਾਈਪ ਕੀਤਾ ਜਾਣ ਵਾਲੀ ਸਾਰੀ ਲਿਖਤ ਇਕੱਤਰ ਕਰਨ ਵਿੱਚ ਸਮਰੱਥ ਹੋ ਸਕਦਾ ਹੈ, ਨਿੱਜੀ ਡਾਟਾ ਸਮੇਤ ਜਿਵੇਂ ਪਾਸਵਰਡ ਅਤੇ ਕ੍ਰੈਡਿਟ ਕਾਰਡ ਨੰਬਰ। ਇਹ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ਐਪ ਤੋਂ ਆਉਂਦਾ ਹੈ। ਕੀ ਇਸ ਸਪੈੱਲ-ਚੈਕਰ ਨੂੰ ਵਰਤਣਾ ਹੈ?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ਸੈਟਿੰਗਾਂ"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ਭਾਸ਼ਾ"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"ਕੀ-ਬੋਰਡ ਸਵਿੱਚਰ ਬਟਨ ਦਿਖਾਓ"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ਇਨਪੁੱਟ ਖੇਤਰ ਚੁਣੇ ਜਾਣ \'ਤੇ, ਕੀ-ਬੋਰਡ ਸਵਿੱਚਰ ਬਟਨ ਨੂੰ ਨੈਵੀਗੇਸ਼ਨ ਵਾਲੀ ਪੱਟੀ ਵਿੱਚ ਦਿਖਾਉਣ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"ਕੀ-ਬੋਰਡ ਐਪਾਂ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> ਲਈ ਭਾਸ਼ਾ ਅਤੇ ਐਪ ਸੈਟਿੰਗਾਂ"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ਅਣਲਾਕ ਹੈ"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"ਲਾਕ ਕੀਤਾ ਬੂਟਲੋਡਰ ਇਹ ਪੱਕਾ ਕਰਦਾ ਹੈ ਕਿ ਇਸ ਡੀਵਾਈਸ \'ਤੇ ਸਿਰਫ਼ ਅਧਿਕਾਰਿਤ, ਹਸਤਾਖਰ ਕੀਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨੂੰ ਹੀ ਲੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"ਅਣਲਾਕ ਕੀਤਾ ਬੂਟਲੋਡਰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮਾਂ ਦੇ ਗੈਰ-ਅਧਿਕਾਰਿਤ ਵਰਜਨਾਂ ਨੂੰ ਸਥਾਪਤ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ, ਜੋ ਸਟਾਰਟਅੱਪ ਦੌਰਾਨ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਸੁਰੱਖਿਆ ਜਾਂਚਾਂ ਨੂੰ ਬਾਈਪਾਸ ਕਰਦਾ ਹੈ।"</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ਬੂਟ ਸਥਿਤੀ"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"ਪੁਸ਼ਟੀਕਿਰਤ"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"ਪੁਸ਼ਟੀਕਿਰਤ ਬੂਟ ਸਥਿਤੀ ਅਧਿਕਾਰਿਤ ਅਤੇ ਅਣਸੋਧੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ, ਜੋ ਇਸਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਅਣਅਧਿਕਾਰਿਤ ਤਬਦੀਲੀਆਂ ਨੂੰ ਰੋਕਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ਸਵੈ-ਹਸਤਾਖਰਿਤ"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ਸਵੈ-ਹਸਤਾਖਰਿਤ ਬੂਟ ਸਥਿਤੀ ਕਿਸੇ ਅਜਿਹੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ, ਜਿਸ \'ਤੇ ਅਧਿਕਾਰਿਤ ਨਿਰਮਾਤਾ ਦੀ ਕੁੰਜੀ ਦੀ ਬਜਾਏ ਕਿਸੇ ਵਿਉਂਤਬੱਧ ਕੁੰਜੀ ਨਾਲ ਹਸਤਾਖਰ ਕੀਤੇ ਗਏ ਹਨ। ਇਹ ਤੁਹਾਡੇ ਵੱਲੋਂ ਸਥਾਪਤ ਕੀਤੇ ਗਏ ਵਿਉਂਤੇ ਸਾਫ਼ਟਵੇਅਰ ਲਈ ਆਮ ਗੱਲ ਹੈ, ਪਰ ਜੇ ਤੁਸੀਂ ਇਸਨੂੰ ਨਿੱਜੀ ਤੌਰ \'ਤੇ ਅਧਿਕਾਰਿਤ ਨਹੀਂ ਕੀਤਾ ਹੈ, ਤਾਂ ਇਹ ਜੋਖਮ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ।"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ਅਪ੍ਰਮਾਣਿਤ"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"ਗੈਰ-ਪੁਸ਼ਟੀਕਿਰਤ ਬੂਟ ਸਥਿਤੀ ਇਹ ਸੁਝਾਅ ਦਿੰਦੀ ਹੈ ਕਿ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਦਾ ਬੂਟਲੋਡਰ ਅਣਲਾਕ ਹੈ, ਜਿਸਦਾ ਮਤਲਬ ਹੈ ਕਿ ਸੁਰੱਖਿਅਤ ਹਾਰਡਵੇਅਰ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦੀ ਅਖੰਡਤਾ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਇੱਕ ਅਣਲਾਕ ਕੀਤਾ ਹੋਇਆ ਬੂਟਲੋਡਰ ਸਿਸਟਮ ਸਾਫ਼ਟਵੇਅਰ ਵਿੱਚ ਸੋਧ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਡਾਟੇ ਨੂੰ ਸੁਰੱਖਿਆ ਖਤਰਿਆਂ ਲਈ ਜ਼ਿਆਦਾ ਜੋਖਮ ਵਿੱਚ ਪਾ ਦਿੰਦਾ ਹੈ।"</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ਅਸਫਲ ਰਿਹਾ"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ਬੂਟ ਸਥਿਤੀ ਅਸਫਲ ਹੋਣ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਸਾਫ਼ਟਵੇਅਰ ਵਿੱਚ ਤਬਦੀਲੀ ਕੀਤੀ ਗਈ ਹੈ, ਇਹ ਖਰਾਬ ਹੋ ਗਿਆ ਹੈ ਜਾਂ ਇਸ ਨਾਲ ਛੇੜਛਾੜ ਕੀਤੀ ਗਈ ਹੈ। ਡੀਵਾਈਸ ਨਾਲ ਛੇੜਛਾੜ ਹੋਈ ਮੰਨੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਡਾਟੇ ਨੂੰ ਸੁਰੱਖਿਅਤ ਰੱਖਣ ਲਈ ਇਹ ਆਮ ਤੌਰ \'ਤੇ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਮਨ੍ਹਾ ਕਰ ਸਕਦਾ ਹੈ।"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ਕਿਸੇ ਹੋਰ ਡੀਵਾਈਸ ਨਾਲ ਪੁਸ਼ਟੀ ਕਰੋ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ਪੁਸ਼ਟੀਕਿਰਤ ਬੂਟ ਹੈਸ਼"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ਤੁਸੀਂ ਭਰੋਸੇਯੋਗ ਦੂਜੇ ਡੀਵਾਈਸ ਦੀ ਵਰਤੋਂ ਕਰ ਕੇ ਦੋਹਰੀ-ਜਾਂਚ ਕਰ ਸਕਦੇ ਹੋ ਕਿ ਤੁਹਾਡਾ Android ਵਰਜਨ ਪ੍ਰਮਾਣਿਕ ਹੈ ਜਾਂ ਨਹੀਂ।"</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ਇਸ ਐਪ ਨੂੰ ਇਸ ਡੀਵਾਈਸ ਜਾਂ ਇਸ ਨਾਲ ਕਨੈਕਟ ਕਿਸੇ ਵੀ ਸਟੋਰੇਜ ਭਾਗ ਦੀਆਂ ਸਾਰੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਪੜ੍ਹਨ, ਸੋਧਣ ਅਤੇ ਮਿਟਾਉਣ ਦੀ ਆਗਿਆ ਦਿਓ। ਜੇ ਇਜਾਜ਼ਤ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ, ਤਾਂ ਐਪ ਤੁਹਾਨੂੰ ਸੂਚਿਤ ਕੀਤੇ ਬਿਨਾਂ ਫ਼ਾਈਲਾਂ ਤੱਕ ਪਹੁੰਚ ਕਰ ਸਕਦੀ ਹੈ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ਇਹ ਸਾਰੀਆਂ ਫ਼ਾਈਲਾਂ ਤੱਕ ਪਹੁੰਚ ਕਰ ਸਕਦੀ ਹੈ"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟਾਂ ਨੂੰ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖਣ ਅਤੇ ਉਸ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"ਜਦੋਂ ਕਿਸੇ ਐਪ ਨੂੰ ਤੁਹਾਡੇ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ ਵਜੋਂ ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਹ ਕਾਰਜਾਂ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਉਨ੍ਹਾਂ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖ ਸਕਦੀ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ ਆਗਿਆ ਦਿੱਤੀ ਹੈ।"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ਹੋਰ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"ਤੁਹਾਡੇ ਕੋਲ ਅਜਿਹੀ ਕੋਈ ਐਪ ਨਹੀਂ ਹੈ, ਜੋ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕੇ"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਐਪ ਉਨ੍ਹਾਂ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖ ਸਕਦੀ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ ਆਗਿਆ ਦਿੱਤੀ ਹੈ।"</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"ਜਦੋਂ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਐਪ ਨੂੰ ਤੁਹਾਡੇ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ ਵਜੋਂ ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਹ ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ, ਉਨ੍ਹਾਂ ਐਪਾਂ ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖ ਸਕਦੀ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ ਆਗਿਆ ਦਿੱਤੀ ਹੈ।"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"ਉਹ ਐਪਾਂ ਜਿਨ੍ਹਾਂ ਲਈ ਤੁਸੀਂ ਇਜਾਜ਼ਤਾਂ ਵਿੱਚ &lt;strong&gt;ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ&lt;/strong&gt; ਨੂੰ ਚੁਣਿਆ ਹੈ, ਉਹ ਇੱਥੇ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ। ਉਹ ਐਪਾਂ ਦਿਖਾਈ ਨਹੀਂ ਦਿੰਦੀਆਂ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੁਸੀਂ &lt;strong&gt;ਸਿਰਫ਼ ਇਸ ਵਾਰ&lt;/strong&gt; ਆਗਿਆ ਦਿੱਤੀ ਹੈ ਜਾਂ ਆਗਿਆ ਨਹੀਂ ਦਿੱਤੀ ਹੈ।"</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"ਜਦੋਂ ਤੁਸੀਂ ਇਸ ਸਕ੍ਰੀਨ \'ਤੇ ਕਿਸੇ ਐਪ ਨੂੰ ਹਟਾਉਂਦੇ ਹੋ, ਤਾਂ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਨ੍ਹਾਂ ਐਪਾਂ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ, ਜੋ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਰਾਹੀਂ ਕਨੈਕਟ ਹਨ।"</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"ਭਾਵੇਂ ਤੁਸੀਂ ਕਿਸੇ ਐਪ ਲਈ &lt;strong&gt;ਹਰ ਵਾਰ ਪੁੱਛੋ&lt;/strong&gt; ਜਾਂ &lt;strong&gt;ਆਗਿਆ ਨਾ ਦਿਓ&lt;/strong&gt; ਨੂੰ ਚੁਣਦੇ ਹੋ, ਜੇ ਇਹ ਐਪ ਹੋਰ ਤਰੀਕਿਆਂ ਨਾਲ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ਨਾਲ ਕਨੈਕਟ ਹੈ, ਤਾਂ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਉਸ ਐਪ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ਤੁਹਾਡੇ ਵੱਲੋਂ ਆਗਿਆ ਦਿੱਤੀਆਂ ਐਪਾਂ"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"ਤੁਸੀਂ ਹਾਲੇ ਤੱਕ ਕਿਸੇ ਵੀ ਐਪ ਨਾਲ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਨੂੰ ਆਗਿਆ ਨਹੀਂ ਦਿੱਤੀ ਹੈ"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"ਸਿਰਫ਼ ਤੁਹਾਡੇ ਵੱਲੋਂ ਆਪਣੇ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ ਵਜੋਂ ਸੈੱਟ ਕੀਤੀ ਐਪ ਹੀ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੀ ਹੈ।"</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ਐਪ ਨੂੰ ਹਟਾਇਆ ਗਿਆ"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ਐਪਾਂ ਹਟਾਈਆਂ ਗਈਆਂ"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ਹੋਰ ਵਿਕਲਪ"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ਸਾਰੀਆਂ ਐਪਾਂ ਨੂੰ ਹਟਾਓ"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"ਆਗਿਆ ਨਹੀਂ ਹੈ"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਨੂੰ ਆਪਣੇ ਅਸਿਸਟੈਂਟ ਵਜੋਂ ਸੈੱਟ ਕਰੋ"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"ਇਹ ਸੈਟਿੰਗਾਂ ਉਦੋਂ ਲਾਗੂ ਹੋਣਗੀਆਂ ਜਦੋਂ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਐਪ ਤੁਹਾਡੀ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ ਹੋਵੇਗੀ"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant ਸੈਟਿੰਗਾਂ"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ਹਰ ਵਾਰ ਪੁੱਛੋ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਦਿਓ"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"ਆਗਿਆ ਨਾ ਦਿਓ"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> \'ਤੇ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰਨਾ"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ਨੂੰ <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ਦੀ ਸਕ੍ਰੀਨ ਸਮੱਗਰੀ ਨੂੰ ਦੇਖਣ ਅਤੇ ਉਸ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿਓ।"</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"ਭਾਵੇਂ ਤੁਸੀਂ &lt;strong&gt;ਹਰ ਵਾਰ ਪੁੱਛੋ&lt;/strong&gt; ਜਾਂ &lt;strong&gt;ਆਗਿਆ ਨਾ ਦਿਓ&lt;/strong&gt; ਨੂੰ ਚੁਣਦੇ ਹੋ, ਜੇ ਇਹ ਐਪ <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ਨਾਲ ਹੋਰ ਤਰੀਕਿਆਂ ਨਾਲ ਕਨੈਕਟ ਹੈ, ਤਾਂ <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ਵੱਲੋਂ ਹਾਲੇ ਵੀ ਇਸ ਐਪ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 ਐਪ ਨੂੰ ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ}one{# ਐਪ ਨੂੰ ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ}other{# ਐਪਾਂ ਨੂੰ ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਹੈ}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ਐਪ ਦੀ ਆਗਿਆ ਹੈ}one{# ਐਪ ਦੀ ਆਗਿਆ ਹੈ}other{# ਐਪਾਂ ਦੀ ਆਗਿਆ ਹੈ}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ}one{# ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ}other{# ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ਕਿਸੇ ਵੀ ਐਪ ਨੂੰ ਹਮੇਸ਼ਾਂ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੱਤੀ ਗਈ ਹੈ"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ਕੋਈ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ ਨਹੀਂ ਹੈ"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"ਜਦੋਂ ਕਿਸੇ ਐਪ ਨੂੰ ਤੁਹਾਡੇ ਪੂਰਵ-ਨਿਰਧਾਰਿਤ ਡਿਜੀਟਲ ਅਸਿਸਟੈਂਟ ਵਜੋਂ ਸੈੱਟ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਹ ਕਾਰਜ ਪੂਰੇ ਕਰਨ ਵਿੱਚ ਤੁਹਾਡੀ ਮਦਦ ਕਰਨ ਲਈ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ਨੂੰ ਦੇਖ ਸਕਦੀ ਹੈ ਅਤੇ ਉਸ ਨਾਲ ਅੰਤਰਕਿਰਿਆ ਕਰ ਸਕਦੀ ਹੈ।"</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"ਤੁਹਾਡੇ ਕੋਲ ਅਜਿਹੀ ਕੋਈ ਐਪ ਨਹੀਂ ਹੈ, ਜੋ <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ਨਾਲ ਸਕ੍ਰੀਨ ਆਟੋਮੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕੇ"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"ਪੂਰੀ-ਸਕ੍ਰੀਨ ਵਾਲੀਆਂ ਸੂਚਨਾਵਾਂ"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ਇਸ ਐਪ ਤੋਂ ਸੂਚਨਾਵਾਂ ਨੂੰ ਪੂਰੀ-ਸਕ੍ਰੀਨ \'ਤੇ ਦਿਖਾਉਣ ਦੀ ਆਗਿਆ ਦਿਓ"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ਇਸ ਐਪ ਨੂੰ ਉਹ ਸੂਚਨਾਵਾਂ ਦਿਖਾਉਣ ਦੀ ਆਗਿਆ ਦਿਓ ਜੋ ਡੀਵਾਈਸ ਲਾਕ ਹੋਣ \'ਤੇ ਪੂਰੀ ਸਕ੍ਰੀਨ ਵਿੱਚ ਦਿਖਾਈ ਦਿੰਦੀਆਂ ਹਨ। ਐਪਾਂ ਇਨ੍ਹਾਂ ਦੀ ਵਰਤੋਂ ਅਲਾਰਮਾਂ, ਇਨਕਮਿੰਗ ਕਾਲਾਂ ਜਾਂ ਹੋਰ ਜ਼ਰੂਰੀ ਸੂਚਨਾਵਾਂ ਨੂੰ ਉਜਾਗਰ ਕਰਨ ਲਈ ਕਰ ਸਕਦੀਆਂ ਹਨ।"</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"ਕਾਰ"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ਹੋਰ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ਘੜੀ"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ਡੀਵਾਈਸ ਦੀ ਕਿਸਮ ਚੁਣੋ"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"ਸਹੀ ਡੀਵਾਈਸ ਕਿਸਮ ਚੁਣਨ ਨਾਲ ਇਸ ਫ਼ੋਨ ਨੂੰ ਆਪਣੇ-ਆਪ ਕਨੈਕਟ ਹੋਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਪੂਰੀ ਕਰਨ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ਨੈੱਟਵਰਕ ਡਾਊਨਲੋਡ ਦਰ ਸੀਮਾ"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ਨੈੱਟਵਰਕ ਬੈਂਡਵਿਡਥ ਪ੍ਰਵੇਸ਼ ਦਰ ਸੀਮਾ ਦਾ ਸੰਰੂਪਣ ਕਰੋ ਜੋ ਇੰਟਰਨੈੱਟ ਕਨੈਕਟੀਵਿਟੀ ਮੁਹੱਈਆ ਕਰਵਾਉਣ ਵਾਲੇ ਸਾਰੇ ਨੈੱਟਵਰਕਾਂ \'ਤੇ ਲਾਗੂ ਹੁੰਦੀ ਹੈ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ਨੈੱਟਵਰਕ ਡਾਊਨਲੋਡ ਦਰ ਸੀਮਾ ਦਾ ਸੰਰੂਪਣ ਕਰੋ"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ਐਪ ਸਮਾਂ-ਸੀਮਾਵਾਂ"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ਨਾਮ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ਹਾਲ ਹੀ ਵਿੱਚ ਸਥਾਪਤ"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ਐਪ ਨੂੰ ਆਗਿਆ ਦਿਓ"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ਵਾਪਸ ਜਾਓ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ਉਪਲਬਧ ਐਪਾਂ ਅਤੇ ਸੇਵਾਵਾਂ"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ਪੁਸ਼ਟੀਕਰਨ ਵਿਧੀ ਚੁਣੋ"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"ਤੁਹਾਡਾ ਇਹ ਪੁਸ਼ਟੀ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ ਕਿ ਤੁਸੀਂ ਮਾਂ-ਪਿਓ ਹੋ"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"\'ਪਛਾਣ ਦੀ ਜਾਂਚ\' ਵਿਸ਼ੇਸ਼ਤਾ ਹੋਰ ਐਪਾਂ ਨਾਲ ਕੰਮ ਕਰਦੀ ਹੈ"</string>

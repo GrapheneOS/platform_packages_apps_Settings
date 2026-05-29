@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Avatud"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Lukustatud käivituslaadur tagab, et selles seadmes saab laadida ainult ametlikku allkirjastatud operatsioonisüsteemi."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Võrgulukuta käivituslaadur võimaldab installida operatsioonisüsteemide mitteametlikke versioone, mis mööduvad käivitamisel kasutatavatest turvakontrollidest."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Käivitusolek"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Kinnitatud"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Kontrollitud käivitusolek viitab ametlikule ja muutmata operatsioonisüsteemile, mis aitab vältida volitamata muudatusi selle seadetes."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Iseallkirjastatud"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Iseallkirjastatud käivitusolek viitab operatsioonisüsteemile, mis on tootja ametliku võtme asemel allkirjastatud kohandatud võtmega. See on teie paigaldatud eritarkvara puhul tavapärane, kuid võib olla ohtlik, kui te pole selleks ise luba andnud."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Kinnitamata"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Kinnitamata käivitusolek annab märku, et teie seadme käivituslaadur on avatud, mistõttu ei suuda turvariistvara operatsioonisüsteemi terviklust kontrollida. Avatud käivituslaadur võimaldab süsteemitarkvara muuta, mis ohustab teie andmete turvalisust."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Ebaõnnestunud"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Ebaõnnestunud käivitamise olek viitab sellele, et teie seadme tarkvara on muudetud, rikutud või sellega on manipuleeritud. Seadet peetakse ohustatuks ning teie andmete kaitsmiseks ei pruugi see tavapäraselt käivituda."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Teise seadmega kinnitamine"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Süsteemikontrolliga alglaadimise räsi"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Saate oma Androidi versiooni ehtsuse üle kontrollida, kasutades usaldusväärset teist seadet."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sellel rakendusel lubatakse lugeda, muuta ja kustutada kõiki selles seadmes ning ühendatud andmekandjatel olevaid faile. Loa andmisel võib rakendus failidele juurde pääseda ilma teie teadmata."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pääseb failidele juurde"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ekraani automatiseerimine"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Lubage digitaalsel assistendil vaadata ekraanisisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Kui rakendus on määratud teie digitaalseks vaikeassistendiks, saab see näha teie lubatud rakenduste ekraanisisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Digitaalse assistendi vaikerakendus"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Muud digitaalsed assistendid"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitaalsed assistendid"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Teil pole ühtegi rakendust, mis saaks kasutada ekraani automatiseerimist."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> saab vaadata teie lubatud rakenduste ekraanisisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Kui <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> on määratud teie digitaalseks vaikeassistendiks, saab see näha teie lubatud rakenduste ekraanisisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Siin kuvatakse rakendused, mille puhul tegite lubades valiku &lt;strong&gt;Luba alati&lt;/strong&gt;. Rakendusi, mille puhul tegite valiku &lt;strong&gt;Ainult see kord&lt;/strong&gt; või mille puhul te ei andnud luba, ei kuvata."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Kui eemaldate rakenduse sellel ekraanikuval, võib <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> siiski saada interakteeruda rakendustega, mis on rakendusega <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> ühendatud muudel viisidel."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Isegi kui teete rakenduse puhul valiku &lt;strong&gt;Küsi iga kord&lt;/strong&gt; või &lt;strong&gt;Ära luba&lt;/strong&gt;, võib <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> siiski selle rakendusega interakteeruda, kui see on rakendusega <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> muul viisil ühendatud."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Teie lubatud rakendused"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Te pole veel lubanud rakendusel <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ekraani automatiseerimist ühegi rakendusega kasutada."</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Ekraani automatiseerimist saab kasutada ainult rakendus, mille olete määranud oma digitaalse assistendi vaikerakenduseks."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Rakendus eemaldati."</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Rakendused eemaldati"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Rohkem valikuid"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Eemalda kõik rakendused"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Alati lubatud"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Pole lubatud"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ekraani automatiseerimiseks määrake <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> oma assistendiks"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Need seaded rakenduvad, kui <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> on teie digitaalne vaikeassistent."</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistendi seaded"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Küsi iga kord"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Luba alati"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ära luba"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Ekraani automatiseerimise kasutamine rakenduses <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Lubage rakendusel <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> näha rakenduse <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ekraanisisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Isegi kui teete valiku &lt;strong&gt;Küsi iga kord&lt;/strong&gt; või &lt;strong&gt;Ära luba&lt;/strong&gt;, võib <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> siiski selle rakendusega interakteeruda, kui see on rakendusega <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> muul viisil ühendatud."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 rakendus on alati lubatud}other{# rakendust on alati lubatud}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Üks rakendus on lubatud}other{# rakendust on lubatud}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitaalne assistent}other{# digitaalset assistenti}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Ükski rakendus pole alati lubatud."</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Digitaalseid assistente pole."</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Kui rakendus on määratud teie digitaalseks vaikeassistendiks, saab see näha rakenduse <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ekraanisisu ja sellega interakteeruda, et aidata teil toiminguid teha."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Teil pole ühtegi rakendust, mis saaks kasutada ekraani automatiseerimist rakendusega <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Kogu ekraani katvad märguanded"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Selle rakenduse kogu ekraani katvate märguannete lubamine"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Lubage sellel rakendusel kuvada kogu ekraani katvaid märguandeid, kui seade on lukustatud. Rakendused võivad selle abil tõsta esile alarme, sissetulevaid kõnesid või muid pakilisi märguandeid."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Rakenduste piirangud"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nimi"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Hiljuti installitud"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Luba rakendus"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Proovige hiljem uuesti."</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Mine tagasi"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Saadaolevad rakendused ja teenused"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Kinnitusmeetodi valimine"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Peate kinnitama, et olete vanem."</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identiteedikontroll töötab enamate rakendustega"</string>

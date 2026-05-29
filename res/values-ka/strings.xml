@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"This spell checker may be able to collect all the text you type, including personal data like passwords and credit card numbers. It comes from the app <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Use this spell checker?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"პარამეტრები"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ენა"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"კლავიატურის გადამრთველის ღილაკის ჩვენება"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"დაუშვით კლავიატურის გადამრთველის ღილაკის ჩვენება ნავიგაციის ზოლში, როდესაც არჩეულია შეყვანის ველი"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"კლავიატურის აპები"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"ენისა და აპის პარამეტრები <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>-ისთვის"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"განბლოკილი"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"დაბლოკილი ჩამტვირთავი უზრუნველყოფს, რომ ამ მოწყობილობაზე მხოლოდ ოფიციალური, დამოწმებული ოპერაციული სისტემის ჩატვირთვა იყოს შესაძლებელი."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"განბლოკილი ჩამტვირთავი საშუალებას იძლევა, დაინსტალირდეს ოპერაციული სისტემების არაოფიციალური ვერსიები, რაც გვერდს უვლის გაშვებისას გამოყენებულ უსაფრთხოების შემოწმებებს."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"ჩატვირთვა"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"დადასტურებული"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"დადასტურებული ჩატვირთვა მიუთითებს ოფიციალურ და უცვლელ ოპერაციულ სისტემაზე, რაც მის პარამეტრებში არაავტორიზებული ცვლილებების თავიდან აცილებას უწყობს ხელს."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"თვითდამოწმებული"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"თვითდამოწმებული ჩატვირთვა მიუთითებს ოპერაციულ სისტემაზე, რომელიც ხელმოწერილია მორგებული გასაღებით და არა მწარმოებლის ოფიციალური გასაღებით. ეს დამახასიათბელია თქვენ მიერ დაინსტალირებული მორგებული პროგრამული უზრუნველყოფისთვის, მაგრამ შეიძლება საფრთხეს წარმოადგენდეს, თუ პირადად არ განახორციელეთ ავტორიზაცია."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"დაუდასტურებელი"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"დაუდასტურებელი ჩატვირთვა მიუთითებს, რომ თქვენი მოწყობილობის ჩამტვირთავი განბლოკილია, რაც იმას ნიშნავს, რომ უსაფრთხო აპარატურა ვერ ადასტურებს ოპერაციული სისტემის მთლიანობას. განბლოკილი ჩამტვირთავი საშუალებას აძლევს სისტემურ პროგრამულ უზრუნველყოფას, შეიცვალოს და თქვენს მონაცემები დააყენოს მაღალი რისკის ქვეშ უსაფრთხოების კუთხით."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ვერ შესრულდა"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ჩატვირთვის წარუმატებლობა მიუთითებს, რომ განხორციელდა თქვენი მოწყობილობის პროგრამული უზრუნველყოფის შეცვლა, დაზიანება ან ხელყოფა. მოწყობილობა მიჩნეულია კომპრომეტირებულად და შესაძლოა თქვენი მონაცემების დასაცავად ნორმალურად არ ჩაირთოს."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"დადასტურება სხვა მოწყობილობის საშუალებით"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"დადასტურებული ჩატვირთვის ჰეში"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"შეგიძლიათ გადაამოწმოთ, არის თუ არა თქვენი Android-ის ვერსია ავთენტური, ამისთვის გამოიყენეთ მეორე სანდო მოწყობილობა."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"აპს აძლევს უფლებას, წაიკითხოს, შეცვალოს და წაშალოს ყველა ფაილი ამ მოწყობილობაზე და ნებისმიერ დაკავშირებულ მეხსიერებაზე. ამ უფლების მინიჭების შემთხვევაში, აპს შეიძლება ფაილებზე წვდომა ჰქონდეს ისე, რომ ამის შესახებ არ იცოდეთ."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"შეუძლია ჰქონდეს წვდომა ყველა ფაილზე"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"ეკრანის ავტომატიზაცია"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"ამოცანების შესრულებლაში დასახმარებლად ნება დართეთ ციფრულ ასისტენტებს, ნახონ ეკრანის კონტენტი და განახორციელონ მასთან ინტერაქცია"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"როდესაც აპი დაყენებულია თქვენს ნაგულისხმევ ციფრულ ასისტენტად, მას შეუძლია ნახოს და ინტერაქციაში შევიდეს იმ აპების ეკრანის კონტენტთან, რომლებსაც ამოცანების შესრულებაში დახმარების ნება დართეთ."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ნაგულისხმევი ციფრული ასისტენტი"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"სხვა ციფრული ასისტენტები"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"ციფრული ასისტენტები"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"თქვენ არ გაქვთ აპები, რომლებსაც შეუძლია ეკრანის ავტომატიზაციის გამოყენება"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-ს შეუძლია ნახოს და ინტერაქციაში შევიდეს იმ აპების ეკრანის კონტენტთან, რომლებსაც ნება დართეთ, დაგეხმაროთ ამოცანების შესრულებაში."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"როდესაც <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> დაყენებულია თქვენს ნაგულისხმევ ციფრულ ასისტენტად, მას შეუძლია ნახოს და ინტერაქციაში შევიდეს იმ აპების ეკრანის კონტენტთან, რომლებსაც ნება დართეთ, დაგეხმაროთ ამოცანების შესრულებაში."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"აპები, რომლებისთვისაც აირჩიეთ &lt;strong&gt;ყოველთვის დაშვება&lt;/strong&gt; ნებართვებში, აქ გამოჩნდება. აპები, რომლებისთვისაც დაუშვით &lt;strong&gt;მხოლოდ ამ ერთხელ&lt;/strong&gt; ან არ დაუშვით, არ გამოჩნდება."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"ამ ეკრანზე აპის ამოშლისას <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> მაინც შეძლებს <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>-თან დაკავშირებულ აპებთან ინტერაქციას სხვა გზებით."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"თუ აპისთვის აირჩევთ &lt;strong&gt;ყოველ ჯერზე კითხვას&lt;/strong&gt; ან &lt;strong&gt;არ დაშვებას&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> მაინც შეძლებს ამ აპთან ინტერაქციას, თუ ის <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>-თან სხვა გზებით არის დაკავშირებული."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"თქვენ მიერ დაშვებული აპები"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"თქვენ ჯერ არ დაგიშვიათ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-ისთვის ეკრანის ავტომატიზაციის გამოყენება რომელიმე აპთან"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"მხოლოდ იმ აპს შეუძლია ეკრანის ავტომატიზაციის გამოყენება, რომელიც თქვენ დააყენეთ ნაგულისხმევ ციფრულ ასისტენტად."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"აპი ამოიშალა"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"აპები ამოშლილია"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"სხვა ვარიანტები"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"ყველა აპის ამოშლა"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ყოველთვის დაშვებული"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"არ არის დაშვებული"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-ის დაყენება ასისტენტად ეკრ. ავტომატიზაციისთვის"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"პარამეტრები გავრცელდება, როცა <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ნაგულისხმევად ციფრული ასისტენტია"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"ასისტენტის პარამეტრები"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"ყოველთვის მკითხეთ"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"ყოველთვის დაშვება"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"არ დაიშვას"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"ეკრანის ავტომატიზაციის გამოყენება <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-ზე"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"ამოცანების შესრულებაში დასახმარებლად ნება დართეთ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>-ს, ნახოს და ინტერაქციაში შევიდეს <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>-ის ეკრანის კონტენტთან."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"თუ აირჩევთ &lt;strong&gt;ყოველ ჯერზე კითხვას&lt;/strong&gt; ან &lt;strong&gt;არ დაშვებას&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> მაინც შეძლებს ამ აპთან ინტერაქციას, თუ ის <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>-თან დაკავშირებულია სხვა გზებით."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{ყოველთვის დაშვებული ერთი აპი}other{ყოველთვის დაშვებული # აპი}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{დაშვებულია 1 აპი}other{დაშვებულია # აპი}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{ერთი ციფრული ასისტენტი}other{# ციფრული ასისტენტი}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ყოველთვის დაშვებული აპები არ არის"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ციფრული ასისტენტები არ არის"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"როდესაც აპი დაყენებულია თქვენს ნაგულისხმევ ციფრულ ასისტენტად, მას შეუძლია <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-ის ნახვა და მასთან ინტერაქცია, რათა დაგეხმაროთ ამოცანების შესრულებაში."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"თქვენ არ გაქვთ აპები, რომლებსაც შეუძლია ეკრანის ავტომატიზაციის გამოყენება <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>-თან"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"სრული ეკრანის შეტყობინებები"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"ამ აპიდან შეტყობინებების დაშვება სრულ ეკრანზე"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"ნება დართეთ ამ აპს, აჩვენოს შეტყობინებები, რომლებიც სრულ ეკრანს იკავებს, როდესაც მოწყობილობა ჩაკეტილია. აპმა ისინი შეიძლება გამოიყენოს გამაფრთხილებელი სიგნალების და შემომავალი ზარების გამოყოფისთვის ან სხვა გადაუდებელი შეტყობინებებისთვის."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"მანქანა"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"სხვა"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ყურება"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"აირჩიეთ მოწყობილობის ტიპი"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"მოწყობილობის სწორი ტიპის არჩევა ამ ტელეფონს ავტომატური დაკავშირების ლოგიკაში ეხმარება"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ქსელიდან ჩამოტვირთვისას სიჩქარის შეზღუდვა"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"დააყენეთ შემავალი ქსელის გამტარუნარიანობის შეზღუდვა, რომელიც ეხება ინტერნეტთან კავშირის უზრუნველმყოფ ყველა ქსელს."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"დააყენეთ ქსელიდან ჩამოტვირთვისას სიჩქარის შეზღუდვა"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"აპის ლიმიტები"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"სახელი"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ბოლოს დაყენებული"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"აპის დაშვება"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ცადეთ მოგვიანებით"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"უკან დაბრუნება"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ხელმისაწვდომი აპები და სერვისები"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"აირჩიეთ დადასტურების მეთოდი"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"თქვენ უნდა დაადასტუროთ, რომ მშობელი ხართ"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"იდენტობის შემოწმების ფუნქცია მეტ აპთან მუშაობს"</string>

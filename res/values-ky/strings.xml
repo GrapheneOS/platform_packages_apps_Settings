@@ -2451,9 +2451,9 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"Экран чычкан менен чогуу жылсын"</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"Экран жылганда чычкан анын ортосунда болсун"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"Чычкан экрандын четине тийгенде экран жылсын"</string>
-    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Толук экранды чоңойтуу режиминде экранды чычкан менен чогуу жылдыруу"</string>
-    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Толук экранды чоңойтуу режиминде чычканды ортосунда кармап, экранды жылдыруу"</string>
-    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Толук экранды чоңойтуу режиминде чычкан экрандын четине тийгенде экранды жылдыруу"</string>
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"Чоңойтуу режиминде курсор жылган сайын экран да жылат"</string>
+    <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"Чоңойтуу режиминде экранды жылдырганда курсор экрандын так ортосунда болот"</string>
+    <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"Чоңойтуу режиминде курсор экрандын четине тийгенде экран жылат"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"Терилген текстке жылуу"</string>
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Чоңойткуч терилип жаткан текстти ээрчип жыла берет"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Баскычтоптун фокусун ээрчү"</string>
@@ -3865,7 +3865,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"Өчүрүү"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"Аталышын өзгөртүү"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"Өчүрүү"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"\"<xliff:g id="MODE">%1$s</xliff:g>\" өчүрүлсүнбү?"</string>
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"\"<xliff:g id="MODE">%1$s</xliff:g>\" өчүрөсүзбү?"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Түзөтүү"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Ырааттамалар"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Ырааттама"</string>
@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Кулпусу ачылды"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Кулпуланган операциялык тутумду жүктөгүч бул түзмөккө расмий, тастыкталган операциялык тутумдун гана жүктөлүшүнө кепилдик берет."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Кулпусу ачылган операциялык тутумду жүктөгүч ишке киргизүү учурундагы коопсуздук текшерүүлөрүн кыйгап өткөн операциялык тутумдардын расмий эмес версияларын орнотууга мүмкүндүк берет."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Күйгүзүү абалы"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Текшерилди"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Текшерилген жүктөө абалы операциялык тутумдун расмий жана өзгөртүлбөгөн экенин билдирет, бул анын параметрлерине уруксатсыз өзгөртүүлөрдү киргизүүдөн коргоого жардам берет."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Өзүн-өзү тактыктоочу"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Өзүн-өзү тастыктыктоочу жүктөө абалы расмий өндүрүүчүн ачкычы эмес, ыңгайлаштырылган ачкыч менен тастыкталган операциялык тутумду көрсөтөт. Бул сиз орноткон ыңгайлаштырылган программа үчүн мүнөздүү, бирок ага өзүңүз уруксат бербесеңиз, коркунуч жаратышы мүмкүн."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ырастала элек"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Текшерилбеген жүктөө абалы түзмөгүңүздүн операциялык тутумду жүктөгүчүнүн кулпусу ачылганын билдирет. Бул коопсуз аппараттык камсыздоо операциялык тутумдун бүтүндүгүн тастыктай албайт дегенди түшүндүрөт. Кулпусу ачылган операциялык тутумду жүктөгүч системалык программаны өзгөртүүгө жол берет жана маалыматтарыңыздын коопсуздугуна чоң коркунуч жаратат."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Ишке ашкан жок"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Жүктөөнүн ийгиликсиз абалы түзмөгүңүздүн программалык камсыздоосу өзгөртүлгөнүн, бузулганын же ага кийлигишүү болгонун кабарлайт. Түзмөк зыянга учурады. Маалыматтарыңызды коргоо максатында ал кадимки режимде иштеп баштабашы мүмкүн."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Башка түзмөгүңүз менен ырастаңыз"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Текшерилген күйгүзүү хеши"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Ишенимдүү экинчи түзмөктү колдонуп, Android версияңыздын аныктыгын эки жолу текшере аласыз."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Бул колдонмого түзмөктөгү жана башка байланышкан сактагычтардагы бардык файлдарды көрүп, өзгөртүп жана өчүрүүгө уруксат бересизби? Колдонмо файлдарды сизге айтпай пайдалана алат."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Бардык файлдарга мүмкүнчүлүк бар"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Экранды автоматташтыруу"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Санариптик жардамчыларга тапшырмаларды аткарууга жардам үчүн экрандагы материалдарды көрүүгө жана алар менен аракеттешүүгө уруксат берүү"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Колдонмо демейки санариптик жардамчыңыз катары туураланганда, ал тапшырмаларды аткарууга жардам берүү үчүн сиз уруксат берген колдонмолордун экранындагы материалдарды көрүп, алар менен аракеттеше алат."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Демейки санариптик жардамчы"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Башка санариптик жардамчылар"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Санариптик жардамчылар"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Автоматтык аракеттерди колдоно ала турган колдонмолоруңуз жок"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> тапшырмаларды аткарууга жардам берүү үчүн сиз уруксат берген колдонмолордун экранындагы материалдарды көрүп, алар менен аракеттеше алат."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> демейки санариптик жардамчыңыз катары туураланганда, ал тапшырмаларды аткарууга жардам берүү үчүн сиз уруксат берген колдонмолордун экранындагы материалдарды көрүп, алар менен аракеттеше алат."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Уруксаттар жөндөөлөрүндө &lt;strong&gt;Ар дайым уруксат берүү&lt;/strong&gt; параметрин тандаган колдонмолор ушул жерде көрсөтүлөт. &lt;strong&gt;Ушул жолу гана&lt;/strong&gt; уруксат берилген же уруксат берилбеген колдонмолор бул жерде көрсөтүлбөйт."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Бул экрандагы колдонмону алып салсаңыз да, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> колдонмосуна байланышкан башка колдонмолор менен ал ар башка жолдор аркылуу иштей бериши мүмкүн."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Колдонмо үчүн &lt;strong&gt;Ар дайым суроо&lt;/strong&gt; же &lt;strong&gt;Уруксат берилбесин&lt;/strong&gt; параметрлерин тандасаңыз да, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> колдонмосуна башка жолдор менен байланышкан болсо, ал колдонмо менен иштей бериши мүмкүн."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Сиз уруксат берген колдонмолор"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Азырынча <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> колдонмосуна автоматтык аракеттерди колдонууга уруксат бере элексиз"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Автоматтык аракеттер функциясы демейки санарип жардамчысы катары коюлган колдонмо гана колдоно алат."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Колдонмо өчүрүлдү"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Колдонмолор өчүрүлдү"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Дагы параметрлер"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Бардык колдонмолорду өчүрүү"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Ар дайым уруксат берилген"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Тыюу салынган"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Автоматтык аракеттерди колдонуу үчүн <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> колдонмосун жардамчы катары тууралаңыз"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Бул параметрлер <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> демейки санариптик жардамчыңыз болгондо колдонулат"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Жардамчынын жөндөөлөрү"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Ар дайым суралсын"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Ар дайым уруксат берүү"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Тыюу салуу"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> колдонмосунда автоматтык аракеттерди колдонуу"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> колдонмосуна тапшырмаларды аткарууга жардам берүү үчүн <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> колдонмосунун экранындагы материалдарды көрүп, алар менен аракеттешүүгө уруксат бериңиз."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;Ар дайым суроо&lt;/strong&gt; же &lt;strong&gt;Уруксат бербөө&lt;/strong&gt; параметрлерин тандасаңыз да, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> колдонмосуна башка жолдор менен байланышкан болсо, ал колдонмо менен иштей бериши мүмкүн."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 колдонмого ар дайым уруксат берилет}other{# колдонмого ар дайым уруксат берилет}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 колдонмого уруксат бар}other{# колдонмого уруксат берилди}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 санариптик жардамчы}other{# санариптик жардамчы}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Ар дайым уруксат берилген колдонмолор жок"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Санариптик жардамчылар жок"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Колдонмо демейки санариптик жардамчыңыз катары туураланганда, ал тапшырмаларды аткарууга жардама берүү үчүн <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> менен аракеттеше алат."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> менен автоматтык аракеттерди колдоно турган колдонмолоруңуз жок"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Толук экрандагы билдирмелер"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Бул колдонмого толук экрандагы билдирмелерди көрсөтүүгө уруксат берүү"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Бул колдонмого түзмөк кулпуланып турганда толук экрандагы билдирмелерди көрсөтүүгө уруксат бериңиз. Колдонмолор муну ойготкучтарды, кирүүчү чалууларды же башка шашылыш билдирмелерди көрсөтүү үчүн колдонушат."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Колдонмолорду чектөө"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Аталышы"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Соңку орнотулган колдонмолор"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Уруксат берүү"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Бир аздан кийин кайталап көрүңүз"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Артка кайтуу"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Жеткиликтүү колдонмолор жана кызматтар"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Текшерүү ыкмасын тандаңыз"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Ата-эне экениңизди ырасташыңыз керек"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Өздүгүн текшерүү кызматы эми көбүрөөк колдонмолордо иштейт"</string>

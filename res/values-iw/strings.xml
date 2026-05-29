@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"פתוחה"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"תוכנת אתחול נעולה מבטיחה שרק מערכת ההפעלה הרשמית והחתומה תוכל להיטען במכשיר הזה."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"תוכנת אתחול פתוחה מאפשרת להתקין גרסאות לא רשמיות של מערכות הפעלה, שעוקפות את בדיקות האבטחה שמתבצעות במהלך ההפעלה."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"מצב ההפעלה"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"מאומתת"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"המצב \"הפעלה מאומתת\" מציין מערכת הפעלה רשמית שלא נערכו בה שינויים, ועוזרת למנוע שינויים לא מורשים בהגדרות שלה."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"חתימה עצמית"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"מצב הפעלה בחתימה עצמית מציין מערכת הפעלה שנחתמה באמצעות מפתח בהתאמה אישית ולא באמצעות המפתח הרשמי של היצרן. זה אופייני לתוכנה בהתאמה אישית שהתקנת, אבל עלול להיות מסוכן אם לא אישרת את ההתקנה באופן אישי."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"לא מאומתת"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"מצב הפעלה לא מאומתת מעיד שתוכנת האתחול של המכשיר פתוחה, כלומר החומרה המאובטחת לא יכולה לאמת את תקינות מערכת ההפעלה. תוכנת אתחול פתוחה מאפשרת ביצוע שינויים בתוכנת המערכת ומגבירה את הסיכון לאיומי אבטחה על הנתונים."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"נכשלה"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"מצב הפעלה שנכשל מצביע על כך שהתוכנה של המכשיר שונתה, שובשה או שבוצעו בה פעולות לא מורשות. המכשיר נחשב כמכשיר בסיכון ויכול להיות שהוא לא יופעל כרגיל כדי להגן על הנתונים שלך."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"אימות באמצעות מכשיר אחר"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"‏הגיבוב (hash) של ההפעלה המאומתת"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏אפשר לוודא שגרסת ה-Android מקורית באמצעות מכשיר שני מהימן."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל הקבצים במכשיר הזה או בכל אחסון שמחובר אליו. אם ההרשאה ניתנת, האפליקציה תורשה לגשת לקבצים מבלי ליידע אותך במפורש."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"יכולת גישה לכל הקבצים"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"אינטראקציה אוטומטית עם התוכן במסך"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"מתן הרשאה לעוזרים אישיים לראות את תוכן המסך ולקיים איתו אינטראקציה כדי לעזור לך במשימות"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"כשאפליקציה מוגדרת בתור העוזר האישי בברירת מחדל, היא יכולה לראות את תוכן המסך של אפליקציות שנתת להן הרשאה לעזור לך במשימות, וגם ולקיים איתו אינטראקציה."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"העוזר האישי שמוגדר כברירת מחדל"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"עוזרים אישיים אחרים"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"עוזרים אישיים"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"אין לך אף אפליקציה שיכולה להשתמש באינטראקציה אוטומטית עם התוכן במסך"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"האפליקציה <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> יכולה לראות את תוכן המסך של אפליקציות שנתת להן הרשאה לעזור לך במשימות, וגם לקיים איתו אינטראקציה."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"כשהאפליקציה <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> מוגדרת בתור העוזר האישי בברירת מחדל, היא יכולה לראות את תוכן המסך של אפליקציות שנתת להן הרשאה לעזור לך במשימות, וגם ולקיים איתו אינטראקציה."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏כאן מופיעות אפליקציות שהוגדרו &lt;strong&gt;בלי הגבלת שימוש&lt;/strong&gt; בהרשאות. אפליקציות שאישרת &lt;strong&gt;רק הפעם&lt;/strong&gt; או שלא אישרת לא מוצגות."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"כשמסירים אפליקציה מהמסך הזה, יכול להיות שעדיין תהיה לאפליקציה <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> אפשרות לקיים אינטראקציה עם אפליקציות שמחוברות אל <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> בדרכים אחרות."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"‏גם אם בוחרים באפשרות &lt;strong&gt;אני רוצה לבחור בכל פעם&lt;/strong&gt; או &lt;strong&gt;אין אישור&lt;/strong&gt; לאפליקציה מסוימת, יכול להיות שאפליקציית <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> עדיין תוכל לקיים אינטראקציה כזו עם אפליקציה שמחוברת אל <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> בדרכים אחרות."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"אפליקציות שנתת להן הרשאה"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"עדיין לא אישרת לאפליקציה <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> להשתמש באינטראקציה אוטומטית עם התוכן במסך של אף אפליקציה"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"רק אפליקציית העוזר האישי שהוגדרה כברירת מחדל יכולה להשתמש באינטראקציה אוטומטית עם התוכן במסך."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"האפליקציה הוסרה"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"האפליקציות הוסרו"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"אפשרויות נוספות"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"הסרה של כל האפליקציות"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"מותר תמיד"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"אסור"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"כדי להשתמש באינטראקציה אוטומטית עם התוכן במסך, צריך להגדיר את <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> בתור העוזר האישי"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"ההגדרות האלה יחולו כשאפליקציית <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> תוגדר בתור העוזר האישי בברירת המחדל"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"‏ההגדרות של ה-Assistant"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"אני רוצה לבחור בכל פעם"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"בלי הגבלת שימוש"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"אין אישור"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"שימוש באינטראקציה אוטומטית עם התוכן במסך של <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"אפשר לתת הרשאה לאפליקציה <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> לראות את תוכן המסך של <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ולקיים איתו אינטראקציה כדי לעזור לך במשימות."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"‏גם אם בוחרים באפשרות &lt;strong&gt;אני רוצה לבחור בכל פעם&lt;/strong&gt; או &lt;strong&gt;אין אישור&lt;/strong&gt;, יכול להיות שהאפליקציה <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> עדיין תוכל לקיים אינטראקציה כזו עם אפליקציה שמחוברת אל <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> בדרכים אחרות."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{אפליקציה אחת בלי הגבלת שימוש}one{# אפליקציות בלי הגבלת שימוש}two{# אפליקציות בלי הגבלת שימוש}other{# אפליקציות בלי הגבלת שימוש}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{אפליקציה אחת קיבלה הרשאה}one{‫# אפליקציות קיבלו הרשאה}two{‫# אפליקציות קיבלו הרשאה}other{‫# אפליקציות קיבלו הרשאה}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{עוזר אישי אחד}one{# עוזרים אישיים}two{# עוזרים אישיים}other{# עוזרים אישיים}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"אין אפליקציות בלי הגבלת שימוש"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"אין עוזרים אישיים"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"כשאפליקציה מוגדרת בתור העוזר האישי בברירת מחדל, היא יכולה לראות את <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ולקיים איתו אינטראקציה כדי לעזור לך במשימות."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"אין לך אף אפליקציה שיכולה להשתמש באינטראקציה אוטומטית עם התוכן במסך של <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"התראות במסך מלא"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"מתן הרשאה להצגת התראות במסך מלא מהאפליקציה הזו"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"מתן הרשאה לאפליקציה הזו להציג התראות במסך מלא כשהמכשיר נעול. אפליקציות יכולות להשתמש בהרשאה הזו כדי להציג התראות, שיחות נכנסות או הודעות דחופות אחרות."</string>
@@ -4972,7 +4941,7 @@
     <string name="display_cutout_emulation_keywords" msgid="4506580703807358127">"הצגת חיתוך תצוגה, חריץ"</string>
     <string name="overlay_option_device_default" msgid="7986355499809313848">"ברירת המחדל של המכשיר"</string>
     <string name="overlay_toast_failed_to_apply" msgid="4839587811338164960">"נכשלה החלה של שכבת-על"</string>
-    <string name="special_access" msgid="1767980727423395147">"גישה מיוחדת"</string>
+    <string name="special_access" msgid="1767980727423395147">"גישה מיוחדת לאפליקציות"</string>
     <string name="special_access_more" msgid="132919514147475846">"תכונות נוספות"</string>
     <string name="long_background_tasks_label" msgid="3169590134850226687">"משימות ארוכות ברקע"</string>
     <string name="long_background_tasks_switch_title" msgid="2491623894899492543">"ההגדרה הזו מאפשרת להריץ משימות ארוכות ברקע"</string>
@@ -6222,6 +6191,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"הגבלת זמן השימוש באפליקציות"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"שם"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"הותקנו לאחרונה"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"אישור האפליקציה"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6268,6 +6241,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"אפשר לנסות שוב אחר כך"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"חזרה"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"אפליקציות ושירותים זמינים"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"צריך לבחור שיטת אימות"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"עליך לאמת את הסטטוס שלך כהורה"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"התכונה \"בדיקת הזהות\" פועלת עם יותר אפליקציות"</string>
@@ -6374,7 +6349,7 @@
     <string name="unprovisioned_device_warning" msgid="1275456484320369400">"המכשיר שלך לא רשום לתקשורת לוויינית למצב חירום. כדי שהמכשיר ישלים את הרישום באופן אוטומטי, צריך לוודא שיש חיבור לאינטרנט."</string>
     <string name="enable_webapp_minter_title" msgid="1814043991443158736">"הפעלת שירות ההתקנה של אפליקציות אינטרנט"</string>
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"כדי להתקין אתרים ישירות במסך הבית ולהשתמש בהם כמו באפליקציות רגילות, צריך להפעיל את השירות הזה."</string>
-    <string name="access_hid_title" msgid="3937436196813998587">"גישה למכשיר ממשק אנושי"</string>
+    <string name="access_hid_title" msgid="3937436196813998587">"‏גישה למכשיר ממשק אנושי (HID)"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"‏האפליקציה תוכל לגלות מכשירי ממשק אנושי (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"‏אם הגישה תאושר, אפליקציות זדוניות עלולות לתכנת מחדש את מכשירי הממשק האנושי (HID) כדי לפגוע במערכת. לדוגמה, אפליקציות יכולות לדמות את קלט המקלדת או העכבר כדי לשלוט במערכת כשהיא לא פתוחה. לפני שנותנים גישה, חשוב לוודא שהאפליקציות מהימנות."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"‏hid, אנושי, גישה, מכשיר"</string>

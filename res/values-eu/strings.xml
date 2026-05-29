@@ -3277,7 +3277,7 @@
     <string name="sync_enabled" msgid="5794103781356455043">"Sinkronizazioa AKTIBATUTA"</string>
     <string name="sync_disabled" msgid="1636223106968593391">"Sinkronizazioa desaktibatuta"</string>
     <string name="sync_error" msgid="846923369794727644">"Sinkronizazio-errorea"</string>
-    <string name="last_synced" msgid="1527008461298110443">"Azken sinkronizazioa: <xliff:g id="LAST_SYNC_TIME">%1$s</xliff:g>"</string>
+    <string name="last_synced" msgid="1527008461298110443">"Azken sinkronizatze-data: <xliff:g id="LAST_SYNC_TIME">%1$s</xliff:g>"</string>
     <string name="sync_in_progress" msgid="6200093151211458977">"Sinkronizatzen…"</string>
     <string name="settings_backup" msgid="5357973563989458049">"Babeskopien ezarpenak"</string>
     <string name="settings_backup_summary" msgid="6803046376335724034">"Egin nire ezarpenen babeskopia"</string>
@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desblokeatuta"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Sistema eragilearen abiarazlea blokeatuta badago, sistema eragile ofizial eta sinatua soilik karga daiteke gailuan."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Sistema eragilearen abiarazlea desblokeatuta badago, sistema eragileen bertsio ez-ofizialak instala daitezke, eta abiaraztean erabiltzen diren segurtasun-egiaztapenak saihestu."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Abiarazte-egoera"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Egiaztatuta"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Abioko egiaztapenaren egoerak sistema eragilea ofiziala dela eta aldatu ez dela esan nahi du, eta ezarpenetan baimenik gabeko aldaketak egitea ekiditen duela."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Norberak sinatutakoa"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Abiarazte-egoera bat norberak sinatuta badago, sistema eragilea gako pertsonalizatu batekin sinatu izanaren seinale da, fabrikatzailearen gako ofizialarekin sinatu beharrean. Instalatu duzun software pertsonalizatuaren kasuan normala da hori, baina baliteke arriskuak sortzea zuk baimendu ez baduzu."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Egiaztatu gabe"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Abiarazte-egoera egiaztatu gabe egoteak gailuaren sistema eragilearen abiarazlea desblokeatuta dagoela esan nahi du, eta hardware seguruak ezin duela egiaztatu sistema eragilearen osotasuna. Sistema eragilearen abiarazlea desblokeatuta badago, sistemaren softwarea aldatu ahal izango da, eta segurtasun-mehatxuen aurrean arrisku handiagoa izango dute datuek."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Huts eginda"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Abiarazte-prozesuak huts egin izanak gailuaren softwarea aldatu, hondatu edo manipulatu dela iradokitzen du. Gailua arriskuan dagoela uste da, eta baliteke ohiko moduan abiarazteari uko egitea, zure datuak babesteko."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Egiaztatu beste gailu batekin"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Abioko egiaztapenaren hash-a"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Zure Android-en bertsioa benetakoa dela egiaztatzeko, erabili bigarren gailu fidagarri bat."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Eman gailuko edo konektatutako biltegiratze-unitateetako fitxategiak irakurtzeko, aldatzeko eta ezabatzeko baimena aplikazioari. Baimena emanez gero, baliteke aplikazioak fitxategiak atzitzea zuk jakin ez arren."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Fitxategi guztiak atzi ditzake"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Pantailaren automatizazioa"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Eman pantailako edukia ikusteko eta harekin interakzioan jarduteko baimena laguntzaile digitalei, zereginak osatzen laguntzeko"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Aplikazio bat laguntzaile digital lehenetsi gisa ezartzen duzunean, baimena eman diezun aplikazioen pantailako edukia ikusi, eta harekin interakzioan jardun ahalko du, zereginak osatzen laguntzeko."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Laguntzaile digital lehenetsia"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Beste laguntzaile digital batzuk"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Laguntzaile digitalak"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Ez daukazu pantailaren automatizazioa erabil dezakeen aplikaziorik"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> aplikazioak zereginak osatzen laguntzeko baimena eman diezun aplikazioen pantailako edukia ikusi, eta harekin interakzioan jardun ahalko du."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> laguntzaile digital lehenetsi gisa ezartzen duzunean, baimena eman diezun aplikazioen pantailako edukia ikusi, eta harekin interakzioan jardun ahalko du, zereginak osatzen laguntzeko."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Baimenetan &lt;strong&gt;Eman beti baimena&lt;/strong&gt; aukera duten aplikazioak hemen agertzen dira. &lt;strong&gt;Oraingo honetan soilik&lt;/strong&gt; baimena duten edo baimenik ez duten aplikazioak ez dira agertzen."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Pantaila honetatik aplikazio bat kentzen duzunean, baliteke <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> aplikazioak <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> aplikazioarekin konektatutako aplikazioekin beste modu batzuetan interakzioan jardun ahal izatea."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Aplikazio baterako &lt;strong&gt;Galdetu beti&lt;/strong&gt; edo &lt;strong&gt;Ez eman baimenik&lt;/strong&gt; aukeratzen baduzu ere, agian aplikazio horrekin interakzioan jardun ahalko du <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> aplikazioak, <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> aplikazioarekin beste modu batzuetan konektatuta badago."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Baimendu dituzun aplikazioak"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Oraindik ez diozu eman pantailaren automatizazioa inongo aplikaziorekin erabiltzeko baimenik <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> aplikazioari"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Laguntzaile digital lehenetsi gisa ezarri duzun aplikazioak soilik erabil dezake pantailaren automatizazioa."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Kendu da aplikazioa"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Kendu dira aplikazioak"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Aukera gehiago"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Kendu aplikazio guztiak"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Eman baimena beti"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Baimenik ez dutenak"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ezarri <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> laguntzaile gisa pantailaren automatizazioa erabiltzeko"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> laguntzaile digital lehenetsia denean aplikatuko dira ezarpenak"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Laguntzailea zerbitzuaren ezarpenak"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Galdetu beti"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Eman baimena beti"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Ez eman baimenik"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Pantailaren automatizazioa <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> aplikazioan erabiltzea"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Eman <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> aplikazioari <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> aplikazioaren pantailako edukia ikusteko eta harekin interakzioan jarduteko baimena, zereginak osatzen laguntzeko."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;Galdetu beti&lt;/strong&gt; edo &lt;strong&gt;Ez eman baimenik&lt;/strong&gt; aukeratzen baduzu ere, agian aplikazio honekin interakzioan jardun ahalko du <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> aplikazioak, <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> aplikazioarekin beste modu batzuetan konektatuta badago."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 aplikazio beti baimenduta}other{# aplikazio beti baimenduta}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplikazio baimendu da}other{# aplikazio baimendu dira}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 laguntzaile digital}other{# laguntzaile digital}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Ez dago beti baimendutako aplikaziorik"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Ez dago laguntzaile digitalik"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Aplikazio bat laguntzaile digital lehenetsi gisa ezartzen denean, <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ikusi, eta harekin interakzioan jardun ahalko du, zereginak osatzen laguntzeko."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Ez daukazu <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> aplikazioarekin pantailaren automatizazioa erabil dezakeen aplikaziorik"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Pantaila osoko jakinarazpenak"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Eman pantaila osoko jakinarazpenak erakusteko baimena aplikazioari"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Eman gailua blokeatuta dagoenean pantaila osoa hartzen duten jakinarazpenak erakusteko baimena aplikazioari. Alarmen, sarrerako deien edo bestelako premiazko jakinarazpenen berri emateko erabil dezakete aplikazioek."</string>
@@ -6221,6 +6190,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Aplikazioen mugak"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Izena"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Azkenaldian instalatutakoak"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Baimendu aplikazioa"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6240,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Saiatu berriro geroago"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Egin atzera"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Erabilgarri dauden aplikazio eta zerbitzuak"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Aukeratu egiaztapen-metodo bat"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Guraso bat zarela egiaztatu behar duzu"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identitate-egiaztapenak aplikazio gehiagorekin funtzionatzen du orain"</string>

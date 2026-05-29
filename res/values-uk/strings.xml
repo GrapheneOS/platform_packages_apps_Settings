@@ -4448,24 +4448,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Розблоковано"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Заблокований завантажувач операційної системи гарантує, що на пристрій можна завантажити лише офіційну, підписану операційну систему."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Якщо завантажувач операційної системи розблоковано, на пристрій можна встановлювати неофіційні версії ОС, які обходять перевірки безпеки під час запуску."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Стан запуску"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Перевірено"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Стан запуску \"Перевірено\" вказує на те, що операційна система офіційна й не змінена. Це допомагає запобігати неавторизованим змінам у її налаштуваннях."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самопідписано"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Стан запуску \"Самопідписано\" вказує на те, що операційну систему підписано власним ключем, а не офіційним ключем виробника. Це звичайна ситуація для спеціального програмного забезпечення, яке ви встановили, але вона може становити загрозу, якщо ви особисто не надавали на це дозвіл."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Не перевірено"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Стан запуску \"Не перевірено\" означає, що завантажувач операційної системи пристрою розблоковано, тому захищене апаратне забезпечення не може перевірити цілісність операційної системи. Якщо завантажувач операційної системи розблоковано, системне програмне забезпечення можна змінювати, що підвищує вразливість ваших даних до загроз безпеці."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Помилка"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Стан запуску \"Помилка\" вказує на те, що програмне забезпечення пристрою змінено, пошкоджено або зламано. Пристрій вважається зламаним і може не запуститися у звичайному режимі, щоб захистити ваші дані."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Підтвердження за допомогою іншого пристрою"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш перевірки під час запуску"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Ви можете перевірити, чи є ваша версія Android автентичною, за допомогою надійного другого пристрою."</string>
@@ -4695,64 +4686,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дозволити цьому додатку переглядати, змінювати й видаляти всі файли на цьому пристрої або інших підключених носіях пам\'яті. Після надання дозволу додаток може отримувати доступ до файлів без вашого відома."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Мають доступ до всіх файлів"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматичні дії"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Дозвольте цифровим помічникам переглядати контент на екрані й взаємодіяти з ним, щоб допомагати вам виконувати завдання"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Якщо ви вибрали додаток як цифрового помічника за умовчанням, він зможе переглядати контент на екрані в інших дозволених додатках і взаємодіяти з ним, щоб допомагати вам виконувати завдання."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Цифровий помічник за умовчанням"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Інші цифрові помічники"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Цифрові помічники"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"У вас немає додатків, які можуть використовувати автоматичні дії"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Додаток <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> може переглядати контент на екрані в інших дозволених додатках і взаємодіяти з ним, щоб допомагати вам виконувати завдання."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Якщо ви вибрали додаток <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> як цифрового помічника за умовчанням, він зможе переглядати контент на екрані в інших дозволених додатках і взаємодіяти з ним, щоб допомагати вам виконувати завдання."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Тут відображаються додатки, для яких ви вибрали параметр &lt;strong&gt;Завжди дозволяти&lt;/strong&gt;. Додатки, яким ви надали дозвіл &lt;strong&gt;Лише цього разу&lt;/strong&gt; або не надали його, не відображаються."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Якщо ви вилучите додаток на цьому екрані, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> усе одно зможе взаємодіяти з додатками, підключеними до агента <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>, іншим чином."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Навіть якщо ви виберете &lt;strong&gt;Запитувати щоразу&lt;/strong&gt; або &lt;strong&gt;Не дозволяти&lt;/strong&gt; для додатка, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> усе одно зможе взаємодіяти із цим додатком (якщо він підключений до агента <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>), іншим чином."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Дозволені додатки"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Ви ще не дозволили додатку <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> використовувати автоматичні дії з іншими додатками"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Автоматичні дії може використовувати лише додаток, який ви вибрали як цифрового помічника за умовчанням."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Додаток видалено"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Додатки вилучено"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Інші опції"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Вилучити всі додатки"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Завжди дозволено"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Без дозволу"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Щоб використовувати автоматичні ді, зробіть додаток <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> своїм помічником"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Ці налаштування застосовуватимуться, коли додаток <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> буде вибрано як ваш цифровий помічник за умовчанням"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Налаштування помічника"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Запитувати щоразу"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Завжди дозволяти"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Не дозволяти"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Використання автоматичних дій у додатку <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Дозвольте додатку <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> переглядати контент на екрані в додатку <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> і взаємодіяти з ним, щоб допомагати вам виконувати завдання."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Навіть якщо ви виберете &lt;strong&gt;Запитувати щоразу&lt;/strong&gt; або &lt;strong&gt;Не дозволяти&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> усе одно зможе взаємодіяти із цим додатком (якщо він підключений до агента <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>), іншим чином."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 завжди дозволений додаток}one{# завжди дозволений додаток}few{# завжди дозволені додатки}many{# завжди дозволених додатків}other{# завжди дозволеного додатка}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 дозволений додаток}one{# дозволений додаток}few{# дозволені додатки}many{# дозволених додатків}other{# дозволеного додатка}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 цифровий помічник}one{# цифровий помічник}few{# цифрові помічники}many{# цифрових помічників}other{# цифрового помічника}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Немає завжди дозволених додатків"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Немає цифрових помічників"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Якщо ви вибрали додаток як цифрового помічника за умовчанням, він зможе переглядати контент у додатку <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> і взаємодіяти з ним, щоб допомагати вам виконувати завдання."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"У вас немає додатків, які можуть використовувати автоматичні дії з додатком <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Сповіщення на весь екран"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Дозволити сповіщення на весь екран із цього додатка"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Цьому додатку буде дозволено показувати сповіщення на весь екран, коли пристрій заблоковано. Додатки можуть використовувати це налаштування, щоб показувати будильники, сповіщення про вхідні дзвінки або інші термінові сповіщення."</string>
@@ -6223,6 +6192,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Обмеження для додатків"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Назва"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Нещодавно встановлено"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволити додаток"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6269,6 +6242,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Спробуйте пізніше"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Назад"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Доступні додатки й сервіси"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Виберіть спосіб підтвердження"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Підтвердьте, що ви один із батьків"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Перевірка особи працює з більшою кількістю додатків"</string>

@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"يمكن أن يكون المدقق الإملائي هذا قادرًا على جمع كل النص الذي كتبته، بما في ذلك البيانات الشخصية مثل كلمات المرور وأرقام بطاقات الائتمان. يتم إحضار ذلك من التطبيق <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. هل تريد استخدام هذا المدقق الإملائي؟"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"الإعدادات"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"اللغة"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"عرض زر تبديل لوحة المفاتيح"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"السماح بعرض مفتاح التحكّم في لوحة المفاتيح على شريط التنقّل، عند اختيار حقل إدخال"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"تطبيقات لوحة المفاتيح"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"إعدادات اللغة والتطبيقات في <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"غير مُقفل"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"يضمن برنامج الإقلاع المُقفل ألا يتم تحميل سوى نظام التشغيل الرسمي المعتمَد على هذا الجهاز."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"يسمح برنامج الإقلاع غير المقفل بتثبيت إصدارات غير رسمية من أنظمة التشغيل، ما يؤدي إلى تجاوز عمليات التحقّق من الأمان التي يتم استخدامها أثناء بدء التشغيل."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"حالة التشغيل"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"تم التحقُّق منها"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"تشير حالة التشغيل المتحقّق منها إلى أنّ نظام التشغيل رسمي وغير معدَّل، ما يساعد في منع إجراء تغييرات غير مصرَّح بها على إعداداته."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"موقَّعة ذاتيًا"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"تشير حالة التشغيل الموقَّعة ذاتيًا إلى أنّ نظام التشغيل قد تم توقيعه باستخدام مفتاح مخصّص بدلاً من مفتاح الشركة المصنّعة الرسمي. وهذا معتاد بالنسبة إلى البرامج المخصّصة التي ثبَّتها، ولكن قد يشكّل مخاطر في حال عدم منح الإذن بنفسك."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"لم يتم التحقُّق منها"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"تشير حالة التشغيل غير المتحقّق منها إلى أنّ برنامج الإقلاع في جهازك غير مقفَل، ما يعني أنّ الأجهزة الآمنة لا يمكنها التحقّق من سلامة نظام التشغيل. ويسمح برنامج الإقلاع غير المقفَل بتعديل برنامج النظام، ما يجعل بياناتك أكثر عرضة للتهديدات الأمنية."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"تعذّر التشغيل"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"تشير حالة فشل التشغيل إلى احتمال تعرُّض برنامج جهازك للتعديل أو التلف أو التلاعب، ويُعدُّ الجهاز في هذه الحالة مُخترقًا، وقد يرفض بدء التشغيل بشكلٍ طبيعي لحماية بياناتك."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"التحقّق باستخدام جهاز آخر"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"تجزئة \"التشغيل المتحقّق منه\""</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏يمكنك التأكّد من أنّ إصدار Android أصلي باستخدام جهاز ثانٍ موثوق به."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"يسمح هذا الإعداد لهذا التطبيق بقراءة كل الملفات وتعديلها وحذفها من هذا الجهاز أو أي وحدات تخزين متصلة. في حال تفعيله، يمكن أن يصل التطبيق إلى الملفات بدون إعلامك بذلك."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"يمكن الوصول إلى كل الملفات"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"التشغيل الآلي للشاشة"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"السماح للمساعدين الرقميين بالاطّلاع على محتوى الشاشة والتفاعل معه لمساعدتك في إكمال المهام"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"عند ضبط أحد التطبيقات ليكون مساعدك الرقمي التلقائي، سيتمكن من الاطّلاع على محتوى شاشة التطبيقات التي سمحت بها والتفاعل معه، وذلك لمساعدتك في إنجاز المهام."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"المساعد الرقمي التلقائي"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"مساعدون رقميون آخرون"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"المساعدون الرقميون"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"ليس لديك أي تطبيقات يمكنها استخدام ميزة \"التفاعل الآلي مع الشاشة\""</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"بإمكان \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" الاطّلاع على محتوى شاشة التطبيقات التي سمحت بها والتفاعل معه لمساعدتك في إكمال المهام."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"عند ضبط \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" ليكون مساعدك الرقمي التلقائي، سيتمكن من الاطّلاع على محتوى شاشة التطبيقات التي سمحت بها والتفاعل معه، وذلك لمساعدتك في إنجاز المهام."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"‏تظهر هنا التطبيقات التي اخترت لها الإذن &lt;strong&gt;السماح دومًا&lt;/strong&gt; في الأذونات. ولا يتم عرض التطبيقات التي سمحت بها &lt;strong&gt;هذه المرّة فقط&lt;/strong&gt; أو غير المسموح بها."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"عند إزالة أحد التطبيقات من هذه الشاشة، قد يظل بإمكان \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" التفاعل مع التطبيقات المرتبطة بـ \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" بطرق أخرى."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"‏حتى إذا اخترت &lt;strong&gt;السؤال في كل مرة&lt;/strong&gt; أو &lt;strong&gt;عدم السماح&lt;/strong&gt; لأحد التطبيقات، فقد يظل بإمكان \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" التفاعل مع هذا التطبيق إذا كان مرتبطًا بـ \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" بطرق أخرى."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"التطبيقات المسموح بها"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"لم يتم السماح بعد لـ \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" باستخدام ميزة \"التفاعل الآلي مع الشاشة\" مع أي تطبيق"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"يمكن فقط للتطبيق الذي ضبطته ليكون مساعدك الرقمي التلقائي استخدام ميزة \"التفاعل الآلي مع الشاشة\"."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"تمت إزالة التطبيق"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"تمت إزالة التطبيقات"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"خيارات إضافية"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"إزالة كل التطبيقات"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"مسموح باستخدامه دومًا"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"التطبيقات غير المسموح لها"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"يجب ضبط \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" كمساعدك لاستخدام \"التفاعل الآلي مع الشاشة\""</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"ستُطبّق هذه الإعدادات عندما يكون \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" هو مساعدك الرقمي التلقائي"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"إعدادات المساعد"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"السؤال في كل مرّة"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"السماح دومًا"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"عدم السماح"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"استخدام ميزة \"التفاعل الآلي مع الشاشة\" على \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"يجب السماح لـ \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" بالاطّلاع على محتوى شاشة \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\" والتفاعل معه لمساعدتك في إكمال المهام."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"‏حتى إذا اخترت &lt;strong&gt;السؤال في كل مرة&lt;/strong&gt; أو &lt;strong&gt;عدم السماح&lt;/strong&gt;، فقد يظل بإمكان \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" التفاعل مع هذا التطبيق إذا كان مرتبطًا بـ \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" بطرق أخرى."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{تطبيق واحد مسموح باستخدامه دومًا}zero{‫# تطبيق مسموح باستخدامه دومًا}two{تطبيقان مسموح باستخدامهما دومًا}few{‫# تطبيقات مسموح باستخدامها دومًا}many{‫# تطبيقًا مسموح باستخدامها دومًا}other{‫# تطبيق مسموح باستخدامها دومًا}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{تم السماح بتطبيق واحد}zero{تم السماح بـ # تطبيق}two{تم السماح بتطبيقَين}few{تم السماح بـ # تطبيقات}many{تم السماح بـ # تطبيقًا}other{تم السماح بـ # تطبيق}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{مساعد رقمي واحد}zero{‫# مساعد رقمي}two{مساعدان رقميان}few{‫# مساعدين رقميين}many{‫# مساعدًا رقميًا}other{‫# مساعد رقمي}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ما مِن تطبيقات مسموح باستخدامها دومًا"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"ما مِن مساعدين رقميين"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"عند ضبط تطبيق ليكون مساعدك الرقمي التلقائي، يمكنه الاطّلاع على محتوى شاشة \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\" والتفاعل معه لمساعدتك في إكمال المهام."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"ليس لديك تطبيقات يمكنها استخدام ميزة \"التفاعل الآلي مع الشاشة\" مع \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\""</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"عرض الإشعارات بملء الشاشة"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"السماح بعرض الإشعارات ملء الشاشة من هذا التطبيق"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"يتم السماح لهذا التطبيق بعرض إشعارات بملء الشاشة عندما يكون الجهاز مُقفَلاً. قد تستخدم التطبيقات هذا الإذن لإبراز المنبّهات أو المكالمات الواردة أو غيرها من الإشعارات العاجلة."</string>
@@ -5937,10 +5905,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"سيارة"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"غير ذلك"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ساعة"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"اختيار نوع الجهاز"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"إنّ اختيار نوع الجهاز المناسب يساعد هذا الهاتف في إكمال عملية الاتصال التلقائي"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"الحد الأقصى لمعدّل تنزيل الشبكة"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ضبط الحد الأقصى لحركة البيانات الواردة في معدّل نقل البيانات للشبكة الذي يتم تطبيقه على جميع الشبكات التي توفّر اتصالاً بالإنترنت"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ضبط الحد الأقصى لمعدّل تنزيل الشبكة"</string>
@@ -6225,6 +6191,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"المدة القصوى لاستخدام التطبيقات"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"الاسم"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"التطبيقات المثبّتة مؤخرًا"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"السماح بالتطبيق"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6271,6 +6241,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"يُرجى إعادة المحاولة لاحقًا"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"رجوع"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"التطبيقات والخدمات المتاحة"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"اختيار طريقة للتحقّق"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"يجب إثبات أنّك أحد الوالدَين"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ميزة \"التحقّق من الهوية\" متوفرة الآن في المزيد من التطبيقات"</string>

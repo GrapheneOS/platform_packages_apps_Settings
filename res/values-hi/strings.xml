@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"यह स्पेलिंग जाँचने वाला निजी डेटा, जैसे पासवर्ड और क्रेडिट कार्ड नंबर के साथ आपके लिखे सभी लेख इकट्ठा कर सकता है. यह ऐप्‍लिकेशन <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> से आता है. इस स्पेलिंग जाँचने वाले का इस्तेमाल करें?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"सेटिंग"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"भाषा"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"कीबोर्ड स्विच करने का बटन दिखाएं"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"इनपुट फ़ील्ड चुने जाने पर, नेविगेशन बार में कीबोर्ड स्विच करने का बटन दिखाने की अनुमति दें"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"कीबोर्ड ऐप्लिकेशन"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> के लिए भाषा और ऐप्लिकेशन की सेटिंग"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक है"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"बूटलोडर लॉक होने पर, इस डिवाइस पर सिर्फ़ आधिकारिक और हस्ताक्षर किया गया ऑपरेटिंग सिस्टम लोड किया जा सकता है."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"बूटलोडर अनलॉक होने पर, ऑपरेटिंग सिस्टम के गैर-आधिकारिक वर्शन इंस्टॉल किए जा सकते हैं. ये स्टार्टअप के दौरान की जाने वाली सुरक्षा जांच को बाईपास कर देते हैं."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"बूट की स्थिति"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"पुष्टि हो गई"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"बूट की स्थिति \'पुष्टि होना\' का मतलब है कि आपके डिवाइस में आधिकारिक और असली ऑपरेटिंग सिस्टम इंस्टॉल है. यह सिस्टम की सेटिंग में बिना अनुमति के होने वाले बदलावों को रोकने में मदद करता है."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"खुद साइन किया हुआ"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"बूट की स्थिति \'खुद साइन होना\' का मतलब है कि ऑपरेटिंग सिस्टम को मैन्युफ़ैक्चरर की आधिकारिक कुंजी की बजाय, किसी कस्टम कुंजी से साइन किया गया है. इंस्टॉल किए गए आपके कस्टम सॉफ़्टवेयर के लिए यह सामान्य बात है, लेकिन अगर आपने खुद इसकी अनुमति नहीं दी है, तो इससे आपके डिवाइस को खतरा हो सकता है."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"पुष्टि नहीं हुई"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"बूट की स्थिति \'पुष्टि न होना\' का मतलब है कि आपके डिवाइस का बूटलोडर अनलॉक है. इसका मतलब है कि सुरक्षित हार्डवेयर, ऑपरेटिंग सिस्टम की सुरक्षा की पुष्टि नहीं कर सकता. बूटलोडर अनलॉक होने पर, सिस्टम सॉफ़्टवेयर में बदलाव किया जा सकता है. इससे आपके डेटा के साथ छेड़छाड़ होने का खतरा बढ़ जाता है."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"फ़ेल हो गया"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"बूट की स्थिति \'फ़ेल होना\' का मतलब है कि आपके डिवाइस के सॉफ़्टवेयर में बदलाव किया गया है, वह खराब हो गया है या उसके साथ छेड़छाड़ की गई है. ऐसे में डिवाइस को असुरक्षित माना जाता है. आपके डेटा को सुरक्षित रखने के लिए, हो सकता है कि डिवाइस सामान्य तरीके से चालू न हो."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"किसी दूसरे डिवाइस से पुष्टि करें"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"वेरिफ़ाइड बूट हैश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"किसी दूसरे भरोसेमंद डिवाइस का इस्तेमाल करके, इस बात की दोबारा जांच की जा सकती है कि आपके Android डिवाइस का वर्शन असली है या नहीं."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"इस ऐप्लिकेशन को अनुमति दें कि इस डिवाइस और इससे जुड़े स्टोरेज में मौजूद सभी फ़ाइलों को पढ़ सके, उनमें बदलाव कर सके, और उन्हें मिटा सके. अनुमति दिए जाने पर, यह ऐप्लिकेशन आपको सूचना दिए बिना उन फ़ाइलों को ऐक्सेस कर सकता है."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सभी फ़ाइलें ऐक्सेस कर सकते हैं"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रीन ऑटोमेशन"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"डिजिटल असिस्टेंट को स्क्रीन पर मौजूद कॉन्टेंट देखने और उससे इंटरैक्ट करने की अनुमति दें. इससे वे काम पूरे करने में आपकी मदद कर सकेंगे"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"जब किसी ऐप्लिकेशन को अपने डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरे करने में मदद के लिए अनुमति दी है."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"डिफ़ॉल्ट डिजिटल असिस्टेंट"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"अन्य डिजिटल असिस्टेंट"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"डिजिटल असिस्टेंट"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"आपके पास ऐसा कोई ऐप्लिकेशन नहीं है जो स्क्रीन ऑटोमेशन का इस्तेमाल कर सके"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरे करने के लिए मदद की अनुमति दी है."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"जब <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरे करने के लिए मदद की अनुमति दी है."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"जिन ऐप्लिकेशन के लिए आपने अनुमतियों में &lt;strong&gt;हमेशा के लिए अनुमति दें&lt;/strong&gt; को चुना है वे यहां दिखते हैं. जिन ऐप्लिकेशन के लिए आपने &lt;strong&gt;सिर्फ़ इस बार अनुमति दें&lt;/strong&gt; को चुना है या अनुमति नहीं दी है वे नहीं दिखते."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"यहां से किसी ऐप्लिकेशन को हटाने पर, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> अब भी उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"भले ही, आपने किसी ऐप्लिकेशन के लिए &lt;strong&gt;हर बार पूछें&lt;/strong&gt; या &lt;strong&gt;अनुमति न दें&lt;/strong&gt; को चुना हो, फिर भी <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> उस ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है. ऐसा तब हो सकता है, जब वह ऐप्लिकेशन <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट हो."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ऐसे ऐप्लिकेशन जिन्हें अनुमति दी गई है"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"आपने अब तक <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को किसी भी ऐप्लिकेशन के साथ स्क्रीन ऑटोमेशन का इस्तेमाल करने की अनुमति नहीं दी है"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"सिर्फ़ वह ऐप्लिकेशन स्क्रीन ऑटोमेशन का इस्तेमाल कर सकता है जिसे आपने डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया है."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ऐप्लिकेशन को हटाया गया"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ऐप्लिकेशन हटाए गए"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ज़्यादा विकल्प"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"सभी ऐप्लिकेशन हटाएं"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"हमेशा इस्तेमाल करने की अनुमति है"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"अनुमति नहीं है"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"स्क्रीन ऑटोमेशन का इस्तेमाल करने के लिए, <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को अपने असिस्टेंट के तौर पर सेट करें"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट करने पर, ये सेटिंग लागू होंगी"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant की सेटिंग"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"हर बार पूछें"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"हमेशा के लिए अनुमति दें"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"अनुमति न दें"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> के लिए स्क्रीन ऑटोमेशन का इस्तेमाल"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> की स्क्रीन पर मौजूद कॉन्टेंट देखने और उससे इंटरैक्ट करने की अनुमति दें. इससे आपको अपने काम पूरे करने में मदद मिलेगी."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"भले ही, आपने &lt;strong&gt;हर बार पूछें&lt;/strong&gt; या &lt;strong&gt;अनुमति न दें&lt;/strong&gt; को चुना हो, फिर भी <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> इस ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है. ऐसा तब हो सकता है, जब यह ऐप्लिकेशन <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट हो."</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 ऐप्लिकेशन के लिए हमेशा इस्तेमाल करने की अनुमति है}one{# ऐप्लिकेशन के लिए हमेशा इस्तेमाल करने की अनुमति है}other{# ऐप्लिकेशन के लिए हमेशा इस्तेमाल करने की अनुमति है}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ऐप्लिकेशन को अनुमति दी गई है}one{# ऐप्लिकेशन को अनुमति दी गई है}other{# ऐप्लिकेशन को अनुमति दी गई है}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 डिजिटल असिस्टेंट}one{# डिजिटल असिस्टेंट}other{# डिजिटल असिस्टेंट}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"किसी भी ऐप्लिकेशन के लिए हमेशा इस्तेमाल करने की अनुमति नहीं है"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"कोई डिजिटल असिस्टेंट नहीं है"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"जब किसी ऐप्लिकेशन को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है. इससे आपको अपने काम पूरे करने में मदद मिलेगी."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"आपके पास ऐसा कोई ऐप्लिकेशन नहीं है जो <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> के साथ स्क्रीन ऑटोमेशन का इस्तेमाल कर सके"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"पूरी स्क्रीन पर सूचनाएं दिखाने की अनुमति"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"इस ऐप्लिकेशन को पूरी स्क्रीन पर सूचनाएं दिखाने की अनुमति दें"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"डिवाइस लॉक रहने पर, इस ऐप्लिकेशन को सूचनाएं पूरी स्क्रीन पर दिखाने की अनुमति दें. ऐसा करने पर, अलार्म, इनकमिंग कॉल या अन्य ज़रूरी सूचनाएं पूरी स्क्रीन पर दिखाई जा सकती हैं."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"कार"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"अन्य"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"स्मार्टवॉच"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"डिवाइस का टाइप चुनें"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"सही डिवाइस टाइप चुनने से, इस फ़ोन को अपने-आप कनेक्ट होने की प्रोसेस पूरी करने में मदद मिलती है"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"नेटवर्क के लिए तय की गई डाउनलोड करने की दर की सीमा"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"नेटवर्क बैंडविड्थ के इन्ग्रेस डेटा ट्रैफ़िक की दर की सीमा को कॉन्फ़िगर करें. यह उन सभी नेटवर्क पर लागू होती है जो इंटरनेट कनेक्टिविटी देते हैं."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"नेटवर्क के लिए तय की गई डाउनलोड करने की दर की सीमा को कॉन्फ़िगर करें"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ऐप्लिकेशन इस्तेमाल करने की सीमाएं"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाम"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हाल ही में इंस्टॉल किए गए"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ऐप्लिकेशन को अनुमति दें"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"कुछ देर बाद कोशिश करें"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"वापस जाएं"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"उपलब्ध ऐप्लिकेशन और सेवाएं"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"पुष्टि करने का कोई तरीका चुनें"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"आपको यह पुष्टि करनी होगी कि आप माता-पिता हैं"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"पहचान की पुष्टि करने की सुविधा को अब ज़्यादा ऐप्लिकेशन में इस्तेमाल किया जा सकता है"</string>
@@ -6375,7 +6347,7 @@
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"वेबसाइटों को सीधे अपनी होम स्क्रीन पर इंस्टॉल करने के लिए, इस सेवा को चालू करें. इससे, वेबसाइटों को सामान्य ऐप्लिकेशन की तरह इस्तेमाल किया जा सकेगा."</string>
     <string name="access_hid_title" msgid="3937436196813998587">"ह्यूमन इंटरफ़ेस डिवाइस का ऐक्सेस"</string>
     <string name="permit_access_hid" msgid="870824396872060949">"ऐप्लिकेशन को ह्यूमन इंटरफ़ेस डिवाइसों को (एचआईडी) खोजने की अनुमति दें"</string>
-    <string name="allow_access_hid_description" msgid="5950783046013896271">"एचआईडी का ऐक्सेस देने पर, नुकसान पहुंचाने वाले ऐप्लिकेशन आपके सिस्टम को नुकसान पहुंचाने के लिए, एचआईडी फिर से प्रोग्राम कर सकते हैं. उदाहरण के लिए, ऐप्लिकेशन आपके कीबोर्ड या माउस इनपुट को सिम्युलेट करके, सिस्टम को कंट्रोल कर सकते हैं, भले ही ऐप्लिकेशन खुले न हों. ऐक्सेस की अनुमति देते समय, यह पक्का करें कि आपको ऐप्लिकेशन पर भरोसा हो."</string>
+    <string name="allow_access_hid_description" msgid="5950783046013896271">"एचआईडी का ऐक्सेस देने पर, नुकसान पहुंचाने वाले ऐप्लिकेशन एचआईडी के कोड में बदलाव कर सकते हैं, ताकि आपके सिस्टम को नुकसान पहुंचाया जा सके. उदाहरण के लिए, ये ऐप्लिकेशन आपके कीबोर्ड या माउस के इनपुट की नकल करके, आपके सिस्टम को कंट्रोल कर सकते हैं. भले ही, ये ऐप्लिकेशन खुले न हों. इसलिए, किसी ऐप्लिकेशन को एचआईडी ऐक्सेस करने की अनुमति देते समय, यह पक्का करें कि वह ऐप्लिकेशन भरोसेमंद हो."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"एचआईडी, ह्यूमन, ऐक्सेस, डिवाइस"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"इनपुट डिवाइस मैनेजमेंट"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ऐप्लिकेशन को आपके इनपुट डिवाइस ऐक्सेस करने की अनुमति दें"</string>

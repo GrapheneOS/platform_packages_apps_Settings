@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ఈ స్పెల్ చెకర్ మీరు టైప్ చేసే మొత్తం వచనాన్ని అలాగే పాస్‌వర్డ్‌లు మరియు క్రెడిట్ కార్డు నంబర్‌ల వంటి వ్యక్తిగత డేటాను సేకరించగలదు. ఇది యాప్ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>లో అందించబడుతుంది. ఈ స్పెల్ చెకర్‌ను ఉపయోగించాలా?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"సెట్టింగ్‌లు"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"భాష"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"కీబోర్డ్ స్విచర్ బటన్‌ను చూపండి"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచ్చర్ బటన్‌ను చూపడానికి అనుమతించండి"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన లాంగ్వేజ్ &amp; యాప్ సెట్టింగ్‌లు"</string>
@@ -4130,7 +4129,7 @@
     <string name="notif_type_silent" msgid="6273951794420331010">"సైలెంట్"</string>
     <string name="notif_type_silent_summary" msgid="7820923063105060844">"నోటిఫికేషన్‌లు ఎప్పుడూ సౌండ్ చేయవు లేదా వైబ్రేషన్ కలిగించవు"</string>
     <string name="notification_listener_allowed" msgid="5536962633536318551">"అనుమతి ఉంది"</string>
-    <string name="notification_listener_not_allowed" msgid="3352962779597846538">"అనుమతించబడలేదు"</string>
+    <string name="notification_listener_not_allowed" msgid="3352962779597846538">"అనుమతి లేదు"</string>
     <string name="notif_listener_excluded_app_title" msgid="6679316209330349730">"అన్ని యాప్‌లను చూడండి"</string>
     <string name="notif_listener_excluded_app_summary" msgid="2914567678047195396">"నోటిఫికేష‌న్‌ల‌ను పంపుతున్న‌ ప్ర‌తి యాప్‌న‌కు సంబంధించిన సెట్టింగ్‌ల‌ను మార్చండి"</string>
     <string name="notif_listener_excluded_app_screen_title" msgid="8636196723227432994">"పరికరంలో కనిపించే యాప్‌లు"</string>
@@ -4705,7 +4704,7 @@
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"మరిన్ని ఆప్షన్‌లు"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"యాప్‌లన్నింటినీ రిమూవ్ చేయండి"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"ఎల్లవేళలా అనుమతించబడుతుంది"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"అనుమతించబడలేదు"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"అనుమతి లేదు"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"స్క్రీన్ ఆటోమేషన్ వాడటానికి <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>‌ను మీ అసిస్టెంట్‌గా సెట్ చేయండి"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్ <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> అయితే, ఈ సెట్టింగ్స్ వర్తిస్తాయి"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Assistant సెట్టింగ్‌లు"</string>
@@ -4736,7 +4735,7 @@
     <string name="overlay_settings" msgid="2030836934139139469">"ఇతర యాప్‌ల పైన డిస్‌ప్లే"</string>
     <string name="filter_overlay_apps" msgid="2483998217116789206">"అనుమతి ఉన్న యాప్‌లు"</string>
     <string name="app_permission_summary_allowed" msgid="1155115629167757278">"అనుమతి ఉంది"</string>
-    <string name="app_permission_summary_not_allowed" msgid="2673793662439097900">"అనుమతించబడలేదు"</string>
+    <string name="app_permission_summary_not_allowed" msgid="2673793662439097900">"అనుమతి లేదు"</string>
     <string name="keywords_install_other_apps" msgid="563895867658775580">"తెలియని యాప్‌లను ఇన్‌స్టాల్ చేయి"</string>
     <string name="write_settings" msgid="6864794401614425894">"సిస్టమ్ సెట్టింగ్‌లను మార్చడం"</string>
     <string name="keywords_write_settings" msgid="6908708078855507813">"రాయండి ఎడిట్ చేయండి సిస్టమ్ సెట్టింగ్‌లు"</string>
@@ -5902,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"కారు"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ఇతరం"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"వాచ్"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"డివైజ్ రకాన్ని ఎంచుకోండి"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"సరైన డివైజ్ రకాన్ని ఎంచుకోవడం వల్ల ఆటో కనెక్షన్ లాజిక్‌తో ఈ ఫోన్‌కు సహాయపడుతుంది"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితి"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"నెట్‌వర్క్ బ్యాండ్‌విడ్త్ యొక్క ఎంటర్‌ రేట్ లిమిట్‌ను కాన్ఫిగర్ చేయండి. ఇంటర్నెట్ కనెక్టివిటీని అందించే అన్ని నెట్‌వర్క్‌లకు ఈ పరిమితి వర్తిస్తుంది."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"నెట్‌వర్క్ డౌన్‌లోడ్ రేట్ పరిమితిని కాన్ఫిగర్ చేయండి"</string>
@@ -6191,6 +6188,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"యాప్‌లపై పరిమితులు"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"పేరు"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ఇటీవల ఇన్‌స్టాల్ చేసినవి"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"యాప్‌ను అనుమతించండి"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6237,6 +6238,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"తర్వాత మళ్లీ ట్రై చేయండి"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"వెనుకకు వెళ్లండి"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"అందుబాటులో ఉన్న యాప్‌లు &amp; సర్వీస్‌లు"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"వెరిఫికేషన్ ప్రక్రియను ఎంచుకోండి"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"మీరు తల్లి/తండ్రి అని తప్పనిసరిగా వెరిఫై చేయాలి"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ఐడెంటిటీ చెక్ మరిన్ని యాప్‌లలో పని చేస్తుంది"</string>

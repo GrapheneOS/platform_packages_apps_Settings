@@ -2132,8 +2132,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Ushbu imlo tekshirgich barcha yozgan matnlaringizni to‘plab olishi mumkin, jumladan kredit karta raqamlari va parollar kabi shaxsiy ma‘lumotlarni ham. U <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ilovasi bilan o‘rnatiladi. Ushbu imlo tekshirgichdan foydalanilsinmi?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Sozlamalar"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Til"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Klaviaturani almashtirish tugmasini chiqarish"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Kiritish maydonchasi tanlanganda navigatsiya panelida klaviatura almashtirish tugmasi chiqishiga ruxsat berish"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Klaviatura ilovalari"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> uchun til va ilova sozlamalari"</string>
@@ -4448,24 +4447,15 @@
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Qulfi ochilgan"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Qulflangan bootloader bu qurilmada faqat rasmiy, imzolangan operatsion tizimning yuklanishini taʼminlaydi."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Bootloader qulfdan chiqarilgan boʻlsa, ishga tushirish vaqtida ishlatiladigan xavfsizlik tekshiruvlaridan oʻtmaydigan operatsion tizimlarning norasmiy versiyalarini oʻrnatish mumkin."</string>
-    <!-- no translation found for abt_boot_state_title (3318728960268795934) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_summary (2084979895518044615) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_verified_explanation (1729718553664114236) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_summary (6759343818656671410) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_self_signed_explanation (4995359435512134802) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_summary (1743339502783599454) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_unverified_explanation (7829582798698825930) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_summary (8394620559586145211) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_failed_explanation (2502567035068124290) -->
-    <skip />
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Ishga tushirish holati"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Tasdiqlangan"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Tasdiqlangan ishga tushirish holati rasmiy va oʻzgartirilmagan operatsion tizimni bildiradi, bu uning sozlamalariga ruxsatsiz oʻzgartirishlar kiritilishining oldini olishga yordam beradi."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Mustaqil imzolangan"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Mustaqil imzolangan ishga tushirish holati rasmiy ishlab chiqaruvchi kaliti emas, balki maxsus kalit bilan imzolangan operatsion tizimni bildiradi. Bu siz oʻrnatgan maxsus dastur uchun odatiy holat, lekin shaxsan ruxsat bermagan boʻlsangiz, xavf tugʻdirishi mumkin."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Tasdiqlanmagan"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Tasdiqlanmagan ishga tushirish holati qurilmangiz bootloader qulfi ochilganini bildiradi, bu esa xavfsiz qurilma operatsion tizim yaxlitligini tekshirolmasligini anglatadi. Qulfdan chiqarilgan bootloader tizim dasturini oʻzgartirish imkonini beradi va maʼlumotlaringizni xavfsizlik tahdidlariga nisbatan yuqori xavf ostiga qoʻyadi."</string>
+    <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Amalga oshmadi"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Ishga tushirishdagi xatolik qurilma dasturi oʻzgartirilgan, buzilgan yoki soxtalashtirilgan boʻlishi mumkinligini bildiradi. Qurilma buzilgan deb hisoblanadi va maʼlumotlaringizni himoyalash maqsadia odatiy ishga tushirish rad etilishi mumkin."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Boshqa qurilma bilan tasdiqlang"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Yuklanayotganda tekshirish heshi"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Ishonchli ikkinchi qurilma yordamida Android versiyasi haqiqiyligini qayta tekshirishingiz mumkin."</string>
@@ -4695,64 +4685,42 @@
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Bu ilovaga mazkur qurilmadagi yoki ulangan xotira qurilmalaridagi barcha fayllarni oʻqish, tahrirlash va oʻchirib tashlash uchun ruxsat beriladi. Ruxsat berilgandan keyin ilova fayllardan sizning xabaringizsiz foydalana oladi."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Barcha fayllarga ruxsati bor ilova"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Ekran avtomatizatsiyasi"</string>
-    <!-- no translation found for computer_control_automation_page_summary (262882368989620318) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_header (3361475487591797161) -->
-    <skip />
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Vazifalarni bajarishda yordam berish uchun raqamli asistentlarga ekrandagi kontentni koʻrib, ular bilan oʻzaro aloqa qilishga ruxsat bering"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Ilova standart raqamli assistent sifatida sozlansa, vazifalarni bajarishda yordam berish uchun ruxsat berilgan ilovalar ekran kontentini koʻrib, ular bilan oʻzaro aloqa qilishi mumkin."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Birlamchi raqamli yordamchi"</string>
-    <!-- no translation found for computer_control_automation_other_digital_assistants (6688427612561941996) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_digital_assistants (7750833327785497551) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_empty_title (3764525755697911537) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading (2677487096287090960) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_sub_heading_non_default_assistant (4859965351191667364) -->
-    <skip />
+    <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Boshqa raqamli assistentlar"</string>
+    <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Raqamli assistentlar"</string>
+    <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Ekran avtomatizatsiyasi ishlatiladigan ilovalar oʻrnatilmagan"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> vazifalarni bajarishda yordam berish uchun ruxsat berilgan ilovalar ekran kontentini koʻrib, ular bilan oʻzaro aloqa qilishi mumkin."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> standart raqamli assistent sifatida sozlanganida vazifalarni bajarishda yordam berish uchun ruxsat berilgan ilovalar ekran kontentini koʻrib, ular bilan oʻzaro aloqa qilishi mumkin."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Ruxsatlarda &lt;strong&gt;Doimiy ruxsat&lt;/strong&gt; tanlangan ilovalar shu yerda chiqadi. &lt;strong&gt;Faqat shu safar&lt;/strong&gt; ruxsat berilgan yoki ruxsat berilmagan ilovalar chiqmaydi."</string>
-    <!-- no translation found for computer_control_automation_footer_summary (4638056529580305912) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_footer_summary_flag_per_app_consent_v2 (7568335589988153019) -->
-    <skip />
+    <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Bu ekrandagi ilovani olib tashlasangiz, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> baribir boshqa usullar bilan <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> xizmatiga ulangan ilovalar bilan oʻzaro aloqa qilishi mumkin."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Ilova uchun &lt;strong&gt;Har safar soʻralsin&lt;/strong&gt; yoki &lt;strong&gt;Ruxsat berilmasin&lt;/strong&gt; bandini tanlasangiz ham, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> baribir <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> xizmatiga ulangan ilova bilan boshqa usullar orqali ulanishi mumkin."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Ruxsat berilgan ilovalar"</string>
-    <!-- no translation found for computer_control_automation_target_list_of_agent_empty_title (3366853103719143808) -->
-    <skip />
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Hali <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ilovasiga hech qanday ilova bilan ekran avtomatizatsiyasi ishlatishga ruxsat bermadingiz"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Ekran avtomatizatsiyasidan faqat birlamchi raqamli yordamchi sifatida sozlangan ilova foydalanishi mumkin."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Ilova olib tashlandi"</string>
-    <!-- no translation found for computer_control_automation_automatable_all_apps_removed (2262268497489997421) -->
-    <skip />
+    <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Ilovalar olib tashlandi"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Yana"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Barcha ilovalarni olib tashlash"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Doimiy ruxsat berilgan"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ruxsat berilmagan"</string>
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_title (8102597139137310802) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_banner_to_change_assistant_text (8819944593012730875) -->
-    <skip />
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ekran avtomatizatsiyasini ishlatish uchun <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ilovasini yordamchi sifatida sozlang"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Bu sozlamalar <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> standart raqamli assistentingiz boʻlganda amal qiladi"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Google Assistent sozlamalari"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Har safar soʻralsin"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Har doim ruxsat"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Rad etish"</string>
-    <!-- no translation found for computer_control_automation_target_app_sub_heading (3080405068213957107) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_content_heading (626081962746129185) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_app_footer_summary (3054966494571441743) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_apps_allowed (4270561215372482238) -->
-    <skip />
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> qurilmasida ekran avtomatizatsiyasi ishlatilmoqda"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Vazifalarni bajarishda yordam berish uchun <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>ga <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> ekran kontentini koʻrib, ular bilan oʻzaro aloqa qilishga ruxsat bering."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;Har safar soʻralsin&lt;/strong&gt; yoki &lt;strong&gt;Ruxsat berilmasin&lt;/strong&gt; bandini tanlasangiz ham, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> bu ilova bilan boshqa usullar orqali ulangan boʻlsa, baribir oʻzaro aloqaga kirishadi.<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 ta ilovaga doimiy ruxsat berilgan}other{# ta ilovaga doimiy ruxsat berilgan}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Ruxsat berilgan ilovalar: 1}other{Ruxsat berilgan ilovalar: #}}"</string>
-    <!-- no translation found for computer_control_automation_agents_allowed_flag_per_app_consent_v2 (1591576960356574827) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_apps_allowed (3160253742711397898) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_no_agents_allowed (2325494696019481624) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_target_list_header (8956761814111029312) -->
-    <skip />
-    <!-- no translation found for computer_control_automation_agent_list_of_target_empty_title (3062988514237536481) -->
-    <skip />
+    <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 ta raqamli assistent}other{# ta raqamli assistent}}"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Hech qanday ilovaga doimiy ruxsat berilmagan"</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Raqamli assistentlar yoʻq"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Ilova standart raqamli assistent sifatida sozlansa, vazifalarni bajarishda yordam berish uchun <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> ekran kontentini koʻrib, ular bilan oʻzaro aloqa qilishi mumkin."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> bilan ekran avtomatizatsiyasi ishlatiladigan ilovalar yoʻq"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Butun ekran bildirishnomalari"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Bu ilova bildirishnomalarini butun ekranda chiqishiga ruxsat berish"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Bu ilovaga qurilma qulflanganida butun ekranni egallaydigan bildirishnoma chiqarishga ruxsat berish. Ilovalar uning yordamida signallar, kiruvchi chaqiruv yoki boshqa shoshilinch bildirishnomalarni ajratib koʻrsatishi mumkin."</string>
@@ -5933,10 +5901,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Avtomobil"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Boshqa"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Soat"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Qurilma turini tanlang"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Kerakli qurilma turini tanlash telefonga avtomatik ulanishni osonlashtiradi"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Tarmoq uchun yuklab olish tezligi limiti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Tarmoq uchun kiruvchi tezlik limitini internet aloqasini taʼminlovchi barcha tarmoqlar uchun belgilash mumkin."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Tarmoq uchun yuklab olish tezligi limitini sozlash"</string>
@@ -6221,6 +6187,10 @@
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ilova limitlari"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nomi"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Yaqinda oʻrnatilgan"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
+    <skip />
+    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Ilovani tasdiqlash"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6267,6 +6237,8 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Keyinroq qayta urining"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Orqaga"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Mavjud ilova va xizmatlar"</string>
+    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
+    <skip />
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Tasdiqlash usulini tanlang"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Ota-ona ekaningizni tasdiqlashingiz kerak"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Kimlik tekshiruvi endi koʻproq ilovalarda ishlaydi"</string>
