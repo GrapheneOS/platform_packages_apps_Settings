@@ -163,6 +163,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_bubble_notification_settings_screen",
+      "purpose": "Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
@@ -407,6 +415,21 @@
       "screenKey": "app_battery_usage_list",
       "purpose": "Allows users to manage background power consumption for all installed applications. This allows configuring background usage, and disabling or force stopping an app.",
       "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "app_bubble_notification_settings",
+      "purpose": "Allows users to specify whether notifications from a specific app should always bubble, never bubble, or selectively bubble (assuming the app supports bubbles).",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": []
@@ -1966,6 +1989,28 @@
       }
     },
     {
+      "screenKey": "api_bubble_notification_settings_screen",
+      "prefKey": "global_bubbles_toggle",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support Bubbles."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support Bubbles."
+        ]
+      }
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "prefKey": "color_mode",
       "type": "GeneratedType:color_mode_options_purpose",
@@ -2931,6 +2976,35 @@
           "android.permission.TETHER_PRIVILEGED"
         ],
         "preconditions": []
+      }
+    },
+    {
+      "screenKey": "app_bubble_notification_settings",
+      "prefKey": "app_bubble_setting",
+      "type": "CustomEnum:com.android.settings.notification.app.AppBubbleNotificationSettingsApiScreen.BubbleOption",
+      "purpose": "Whether notifications from a specific app should always bubble, never bubble, or selectively bubble.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Bubbles need to be enabled on the device.",
+          "The device must support Bubbles."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Bubbles need to be enabled on the device.",
+          "The device must support Bubbles."
+        ]
       }
     },
     {
