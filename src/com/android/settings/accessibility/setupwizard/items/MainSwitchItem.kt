@@ -38,12 +38,5 @@ class MainSwitchItem : SwitchItem {
     override fun onBindView(view: View) {
         super.onBindView(view)
         view.setBackgroundResource(R.drawable.sud_card_view_container_background_selected)
-
-        // Disable switch interaction so row selection can intercept the toggle and show a
-        // confirmation dialog before the switch UI state actually changes.
-        view.findViewById<View>(R.id.sud_items_switch)?.apply {
-            isClickable = false
-            isFocusable = false
-        }
     }
 }

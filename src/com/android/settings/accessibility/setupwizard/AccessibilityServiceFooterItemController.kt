@@ -18,7 +18,6 @@ package com.android.settings.accessibility.setupwizard
 
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.a11yservice.ui.A11yServiceFooterPreference
 import com.android.settings.accessibility.setupwizard.items.FooterItem
@@ -46,6 +45,4 @@ class AccessibilityServiceFooterItemController(
             item.contentDescription = getContentDescription(intro, title)
         }
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 }

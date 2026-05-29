@@ -17,7 +17,6 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.colorinversion.ui.ColorInversionIllustrationPreference
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
@@ -34,6 +33,4 @@ class ColorInversionIllustrationItemController(
         item.imageResId = R.raw.accessibility_color_inversion_banner
         item.contentDescription = colorInversionIllustrationMetadata.getContentDescription(context)
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 }

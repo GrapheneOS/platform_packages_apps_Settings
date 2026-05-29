@@ -18,7 +18,6 @@ package com.android.settings.accessibility.setupwizard
 
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.a11yservice.ui.A11yServiceIllustrationPreference
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem
 import com.android.settings.accessibility.setupwizard.items.IllustrationItem.OnBindListener
@@ -43,6 +42,4 @@ class AccessibilityServiceIllustrationItemController(
             }
         }
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 }

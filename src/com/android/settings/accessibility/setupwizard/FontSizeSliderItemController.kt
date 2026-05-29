@@ -18,7 +18,6 @@ package com.android.settings.accessibility.setupwizard
 
 import android.app.settings.SettingsEnums
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.TextReadingPreferenceFragment
 import com.android.settings.accessibility.setupwizard.items.SliderItem
 import com.android.settings.accessibility.textreading.data.FontSize
@@ -92,8 +91,6 @@ internal class FontSizeSliderItemController(
             }
         }
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 
     companion object {
         /** Creates a new instance of [FontSizeSliderItemController]. */

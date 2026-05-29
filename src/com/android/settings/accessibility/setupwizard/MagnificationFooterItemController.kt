@@ -17,7 +17,6 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
-import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.screenmagnification.ui.MagnificationFooterPreference
 import com.android.settings.accessibility.setupwizard.items.FooterItem
 
@@ -34,6 +33,4 @@ class MagnificationFooterItemController(private val context: Context, item: Foot
         item.summary = title
         item.contentDescription = magnificationFooterMetadata.getContentDescription(intro, title)
     }
-
-    override fun onItemSelected(activity: FragmentActivity) {}
 }

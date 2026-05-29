@@ -93,7 +93,7 @@ abstract class BaseItemController<T : IItem>(val targetItem: T) {
      *
      * @param activity The activity currently handling the selection callback.
      */
-    abstract fun onItemSelected(activity: FragmentActivity)
+    open fun onItemSelected(activity: FragmentActivity) {}
 
     /**
      * Logs an event when a user directly modifies a setting or changes a state variable associated
