@@ -28,6 +28,7 @@ android_test {
         "androidx.test.rules",
         "flag-junit",
         "kotlin-test",
+        "kotlin-reflect",
         "mockito-kotlin2",
         "mockito-target-minus-junit4",
         "platform-test-annotations",
