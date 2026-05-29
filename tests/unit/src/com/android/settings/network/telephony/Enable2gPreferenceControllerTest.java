@@ -266,7 +266,6 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_KEY_CARRIER_2G_TOGGLE)
     public void setCheckedWithFalse_carrierDisabled2gNetwork() {
         mCarrierConfig.putBoolean(
                 CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL, true);
@@ -289,7 +288,6 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_KEY_CARRIER_2G_TOGGLE)
     public void setCheckedWithTrue_carrierDisabled2gNetwork() {
         when2gIsDisabledByAdmin(false);
         mCarrierConfig.putBoolean(
@@ -308,7 +306,6 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_KEY_CARRIER_2G_TOGGLE)
     @DisableFlags(Flags.FLAG_KEY_2G_TOGGLE_EMERGENCY)
     public void setCheckedWithTrue_disable2GToggleEmergency() {
         mController.displayPreference(mPreferenceScreen);
@@ -496,7 +493,6 @@ public final class Enable2gPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_KEY_CARRIER_2G_TOGGLE)
     public void onDialogResult_enableCarrier2GToogleFlag() {
         mCarrierConfig.putBoolean(
                 CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL, true);
