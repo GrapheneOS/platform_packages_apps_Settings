@@ -90,48 +90,12 @@ public class AudioStreamMediaService extends Service {
     private static final int STATIC_PLAYBACK_DURATION = 100;
     private static final int STATIC_PLAYBACK_POSITION = 30;
     private static final int ZERO_PLAYBACK_SPEED = 0;
-    @VisibleForTesting final PlaybackState.Builder mPlayStatePlayingBuilder =
-            new PlaybackState.Builder()
-                    .setActions(PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
-                    .setState(
-                            PlaybackState.STATE_PLAYING,
-                            STATIC_PLAYBACK_POSITION,
-                            ZERO_PLAYBACK_SPEED)
-                    .addCustomAction(
-                            LEAVE_BROADCAST_ACTION,
-                            LEAVE_BROADCAST_TEXT,
-                            com.android.settings.R.drawable.ic_clear);
-    @VisibleForTesting final PlaybackState.Builder mPlayStatePlayingNoActionBuilder =
-            new PlaybackState.Builder()
-                    .setState(
-                            PlaybackState.STATE_PLAYING,
-                            STATIC_PLAYBACK_POSITION,
-                            ZERO_PLAYBACK_SPEED)
-                    .addCustomAction(
-                            LEAVE_BROADCAST_ACTION,
-                            LEAVE_BROADCAST_TEXT,
-                            com.android.settings.R.drawable.ic_clear);
-    @VisibleForTesting final PlaybackState.Builder mPlayStatePausedBuilder =
-            new PlaybackState.Builder()
-                    .setActions(PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
-                    .setState(
-                            PlaybackState.STATE_PAUSED,
-                            STATIC_PLAYBACK_POSITION,
-                            ZERO_PLAYBACK_SPEED)
-                    .addCustomAction(
-                            LEAVE_BROADCAST_ACTION,
-                            LEAVE_BROADCAST_TEXT,
-                            com.android.settings.R.drawable.ic_clear);
-    @VisibleForTesting final PlaybackState.Builder mPlayStatePausedNoActionBuilder =
-            new PlaybackState.Builder()
-                    .setState(
-                            PlaybackState.STATE_PAUSED,
-                            STATIC_PLAYBACK_POSITION,
-                            ZERO_PLAYBACK_SPEED)
-                    .addCustomAction(
-                            LEAVE_BROADCAST_ACTION,
-                            LEAVE_BROADCAST_TEXT,
-                            com.android.settings.R.drawable.ic_clear);
+    @VisibleForTesting @Nullable AudioStreamCaptionController mCaptionController;
+    @VisibleForTesting @Nullable BluetoothDevice mActiveDevice;
+
+    @VisibleForTesting
+    static final String TOGGLE_LIVE_CAPTION_ACTION = "toggle_live_caption_action";
+    private static final String LIVE_CAPTION_TEXT = "Live Caption";
 
     private final MetricsFeatureProvider mMetricsFeatureProvider =
             FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
@@ -169,6 +133,9 @@ public class AudioStreamMediaService extends Service {
         }
         Log.d(TAG, "onCreate()");
         super.onCreate();
+        if (isBroadcastSinkProfileEnabled()) {
+            mCaptionController = createCaptionController();
+        }
         mLocalBtManager = Utils.getLocalBtManager(this);
         if (mLocalBtManager == null) {
             Log.w(TAG, "onCreate() : mLocalBtManager is null!");
@@ -220,7 +187,20 @@ public class AudioStreamMediaService extends Service {
 
                     mHysteresisModeFixAvailable =
                             BluetoothUtils.isAudioSharingHysteresisModeFixAvailable(this);
+
+                    if (mCaptionController != null) {
+                        mCaptionController.registerCallback(
+                                enabled -> {
+                                    Log.d(TAG, "onCaptionStateChanged: " + enabled);
+                                    getHandler().post(this::updateMediaSession);
+                                });
+                    }
                 });
+    }
+
+    @VisibleForTesting
+    AudioStreamCaptionController createCaptionController() {
+        return new AudioStreamCaptionController(this);
     }
 
     @VisibleForTesting
@@ -237,6 +217,7 @@ public class AudioStreamMediaService extends Service {
                         mStateByDevice.clear();
                         mStateByDevice = null;
                     }
+                    mActiveDevice = null;
                     if (mLocalSession != null) {
                         mLocalSession.release();
                         mLocalSession = null;
@@ -255,6 +236,9 @@ public class AudioStreamMediaService extends Service {
                         } catch (IllegalArgumentException e) {
                             Log.w(TAG, "VolumeControl unregister failed. " + e.getMessage());
                         }
+                    }
+                    if (mCaptionController != null) {
+                        mCaptionController.unregisterCallback();
                     }
                 });
         mHandlerThread.quitSafely();
@@ -332,6 +316,7 @@ public class AudioStreamMediaService extends Service {
         }
         mBroadcastId = broadcastId;
         mSourceId = sourceId;
+        mActiveDevice = device;
         mStateByDevice = new HashMap<>();
         mStateByDevice.put(device, state);
         cacheSelectedChannelIndex(selectedChannelIndex, device);
@@ -354,6 +339,7 @@ public class AudioStreamMediaService extends Service {
         }
         mBroadcastId = broadcastId;
         mSourceId = sourceId;
+        mActiveDevice = device;
         mStateByDevice = new HashMap<>();
         mStateByDevice.put(device, state);
         cacheSelectedChannelIndex(selectedChannelIndex, device);
@@ -363,6 +349,7 @@ public class AudioStreamMediaService extends Service {
     private void handleNewDeviceOrState(BluetoothDevice device,
             LocalBluetoothLeBroadcastSourceState state, int sourceId, String programInfo,
             Set<Integer> selectedChannelIndex) {
+        mActiveDevice = device;
         if (mStateByDevice != null) {
             mStateByDevice.put(device, state);
             cacheSelectedChannelIndex(selectedChannelIndex, device);
@@ -403,8 +390,11 @@ public class AudioStreamMediaService extends Service {
                 // action buttons (this could happen during multi-point).
                 boolean canPlayPause = deviceStreaming.stream().anyMatch(
                         mSelectedChannelCacheByDevice::containsKey);
-                return canPlayPause ? mPlayStatePlayingBuilder.build()
-                        : mPlayStatePlayingNoActionBuilder.build();
+                return canPlayPause
+                        ? createPlaybackState(
+                                PlaybackState.STATE_PLAYING,
+                                PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                        : createPlaybackState(PlaybackState.STATE_PLAYING, 0);
             }
             List<BluetoothDevice> deviceReceiverPaused = getDeviceReceiverPaused();
             if (!deviceReceiverPaused.isEmpty()) {
@@ -412,19 +402,28 @@ public class AudioStreamMediaService extends Service {
                 // we can potentially perform play/pause actions. Otherwise, we hide action buttons.
                 boolean canPlayPause = deviceReceiverPaused.stream().anyMatch(
                         mSelectedChannelCacheByDevice::containsKey);
-                return canPlayPause ? mPlayStatePausedBuilder.build()
-                        : mPlayStatePausedNoActionBuilder.build();
+                return canPlayPause
+                        ? createPlaybackState(
+                                PlaybackState.STATE_PAUSED,
+                                PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                        : createPlaybackState(PlaybackState.STATE_PAUSED, 0);
             }
             if (isAllDeviceHysteresis()) {
-                return mPlayStatePausedNoActionBuilder.build();
+                return createPlaybackState(PlaybackState.STATE_PAUSED, 0);
             }
             Log.w(TAG, "getPlaybackState() : devices in unexpected state: " + mStateByDevice);
-            return mPlayStatePausedNoActionBuilder.build();
+            return createPlaybackState(PlaybackState.STATE_PAUSED, 0);
         }
         if (isAllDeviceHysteresis()) {
-            return mPlayStatePausedNoActionBuilder.build();
+            return createPlaybackState(PlaybackState.STATE_PAUSED, 0);
         }
-        return mIsMuted ? mPlayStatePausedBuilder.build() : mPlayStatePlayingBuilder.build();
+        return mIsMuted
+                ? createPlaybackState(
+                        PlaybackState.STATE_PAUSED,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                : createPlaybackState(
+                        PlaybackState.STATE_PLAYING,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO);
     }
 
     private List<BluetoothDevice> getDeviceStreaming() {
@@ -689,6 +688,8 @@ public class AudioStreamMediaService extends Service {
                 mMetricsFeatureProvider.action(
                         getApplicationContext(),
                         SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_LEAVE_BUTTON_CLICK);
+            } else if (action.equals(TOGGLE_LIVE_CAPTION_ACTION)) {
+                toggleLiveCaption();
             }
         }
     }
@@ -762,6 +763,66 @@ public class AudioStreamMediaService extends Service {
             mSelectedChannelCacheByDevice.put(device, selectedChannelIndex);
             Log.d(TAG, "mSelectedChannelCacheByDevice:"
                     + mSelectedChannelCacheByDevice);
+        }
+    }
+
+    private PlaybackState.Builder createBaseBuilder(
+            int state, long actions, boolean showLiveCaption, int liveCaptionIconRes) {
+        PlaybackState.Builder builder = new PlaybackState.Builder()
+                .setState(state, STATIC_PLAYBACK_POSITION, ZERO_PLAYBACK_SPEED)
+                .addCustomAction(
+                        LEAVE_BROADCAST_ACTION,
+                        LEAVE_BROADCAST_TEXT,
+                        R.drawable.ic_clear);
+        if (actions != 0) {
+            builder.setActions(actions);
+        }
+        if (showLiveCaption) {
+            builder.addCustomAction(
+                    TOGGLE_LIVE_CAPTION_ACTION,
+                    LIVE_CAPTION_TEXT,
+                    liveCaptionIconRes);
+        }
+        return builder;
+    }
+
+    private PlaybackState createPlaybackState(int state, long actions) {
+        boolean showLiveCaption = mCaptionController != null
+                && mCaptionController.isCaptioningSupported();
+        int iconRes = 0;
+        if (showLiveCaption && mCaptionController != null) {
+            iconRes = mCaptionController.isLiveCaptionEnabled()
+                    ? R.drawable.ic_volume_odi_captions
+                    : R.drawable.ic_volume_odi_captions_disabled;
+        }
+        return createBaseBuilder(state, actions, showLiveCaption, iconRes).build();
+    }
+    private boolean isBroadcastSinkProfileEnabled() {
+        BluetoothAdapter adapter = BluetoothAdapter.getDefaultAdapter();
+        if (adapter == null) {
+            Log.i(TAG, "isBroadcastSinkProfileEnabled: adapter is null");
+            return false;
+        }
+        List<Integer> supported = adapter.getSupportedProfiles();
+        boolean enabled = supported.contains(BluetoothProfile.LE_AUDIO_BROADCAST_SINK);
+        Log.i(TAG, "isBroadcastSinkProfileEnabled: enabled=" + enabled
+                + ", supported=" + supported);
+        return enabled;
+    }
+
+    private void updateMediaSession() {
+        if (mActiveDevice != null) {
+            updateMediaSessionAndNotify(mActiveDevice, mSourceId, mCurrentProgramInfo);
+        } else {
+            if (mLocalSession != null) {
+                mLocalSession.setPlaybackState(getPlaybackState());
+            }
+        }
+    }
+
+    private void toggleLiveCaption() {
+        if (mCaptionController != null) {
+            mCaptionController.toggleLiveCaption();
         }
     }
 }

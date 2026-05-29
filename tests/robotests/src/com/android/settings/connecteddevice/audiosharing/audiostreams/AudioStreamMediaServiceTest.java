@@ -35,6 +35,7 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.when;
 import static org.mockito.kotlin.VerificationKt.times;
 
@@ -59,6 +60,7 @@ import android.content.res.Resources;
 import android.media.session.ISession;
 import android.media.session.ISessionController;
 import android.media.session.MediaSessionManager;
+import android.media.session.PlaybackState;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.IBinder;
@@ -133,13 +135,27 @@ public class AudioStreamMediaServiceTest {
     @Mock private ISessionController mISessionController;
     @Mock private PackageManager mPackageManager;
     @Mock private DisplayMetrics mDisplayMetrics;
+    @Mock private AudioStreamCaptionController mCaptionController;
     @Mock private Context mContext;
     @Mock private Handler mHandler;
     private FakeFeatureFactory mFeatureFactory;
     private AudioStreamMediaService mAudioStreamMediaService;
+    private boolean mCaptioningSupported = true;
+    private boolean mLiveCaptionEnabled = false;
+
+    private void setCaptioningSupported(boolean supported) {
+        mCaptioningSupported = supported;
+        when(mCaptionController.isCaptioningSupported()).thenReturn(supported);
+    }
+
+    private void setLiveCaptionEnabled(boolean enabled) {
+        mLiveCaptionEnabled = enabled;
+        when(mCaptionController.isLiveCaptionEnabled()).thenReturn(enabled);
+    }
 
     @Before
     public void setUp() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING);
         mFeatureFactory = FakeFeatureFactory.setupForTest();
         ShadowAudioStreamsHelper.setUseMock(mAudioStreamsHelper);
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(mLeBroadcastAssistant);
@@ -150,6 +166,7 @@ public class AudioStreamMediaServiceTest {
                 BluetoothStatusCodes.FEATURE_SUPPORTED);
         shadowBluetoothAdapter.setIsLeAudioBroadcastAssistantSupported(
                 BluetoothStatusCodes.FEATURE_SUPPORTED);
+        shadowBluetoothAdapter.addSupportedProfiles(BluetoothProfile.LE_AUDIO_BROADCAST_SINK);
         ShadowBluetoothUtils.sLocalBluetoothManager = mLocalBtManager;
         when(mLocalBtManager.getEventManager()).thenReturn(mBluetoothEventManager);
         when(mLocalBtManager.getProfileManager()).thenReturn(mLocalBluetoothProfileManager);
@@ -165,15 +182,11 @@ public class AudioStreamMediaServiceTest {
             return null;
         });
         when(mHandler.getLooper()).thenReturn(Looper.getMainLooper());
-        mAudioStreamMediaService = spy(new AudioStreamMediaService() {
-            @Override
-            Handler getHandler() {
-                return mHandler;
-            }
-        });
+        mAudioStreamMediaService = spy(new AudioStreamMediaService());
+        doReturn(mHandler).when(mAudioStreamMediaService).getHandler();
+        doReturn(mCaptionController).when(mAudioStreamMediaService).createCaptionController();
         ReflectionHelpers.setField(mAudioStreamMediaService, "mBase", mContext);
-        when(mAudioStreamMediaService.getSystemService(anyString()))
-                .thenReturn(mMediaSessionManager);
+        doReturn(mMediaSessionManager).when(mAudioStreamMediaService).getSystemService(anyString());
         when(mMediaSessionManager.createSession(any(), anyString(), any(), any()))
                 .thenReturn(mISession);
         try {
@@ -184,9 +197,11 @@ public class AudioStreamMediaServiceTest {
         doReturn(mNotificationManager)
                 .when(mAudioStreamMediaService)
                 .getSystemService(NotificationManager.class);
-        when(mAudioStreamMediaService.getApplicationInfo()).thenReturn(new ApplicationInfo());
-        when(mAudioStreamMediaService.getResources()).thenReturn(mResources);
-        when(mAudioStreamMediaService.getPackageManager()).thenReturn(mPackageManager);
+        setCaptioningSupported(true);
+        setLiveCaptionEnabled(false);
+        doReturn(new ApplicationInfo()).when(mAudioStreamMediaService).getApplicationInfo();
+        doReturn(mResources).when(mAudioStreamMediaService).getResources();
+        doReturn(mPackageManager).when(mAudioStreamMediaService).getPackageManager();
         when(mResources.getDisplayMetrics()).thenReturn(mDisplayMetrics);
         mDisplayMetrics.density = 1.5f;
     }
@@ -464,7 +479,7 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                mAudioStreamMediaService.mPlayStatePlayingNoActionBuilder.build().toString());
+                buildExpectedPlaybackState(PlaybackState.STATE_PLAYING, 0).toString());
     }
 
     @Test
@@ -475,7 +490,10 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                mAudioStreamMediaService.mPlayStatePlayingBuilder.build().toString());
+                buildExpectedPlaybackState(
+                        PlaybackState.STATE_PLAYING,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                        .toString());
     }
 
     @Test
@@ -487,7 +505,7 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                mAudioStreamMediaService.mPlayStatePausedNoActionBuilder.build().toString());
+                buildExpectedPlaybackState(PlaybackState.STATE_PAUSED, 0).toString());
     }
 
     @Test
@@ -499,7 +517,10 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                mAudioStreamMediaService.mPlayStatePausedBuilder.build().toString());
+                buildExpectedPlaybackState(
+                        PlaybackState.STATE_PAUSED,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                        .toString());
     }
 
     @Test
@@ -510,7 +531,7 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                mAudioStreamMediaService.mPlayStatePausedNoActionBuilder.build().toString());
+                buildExpectedPlaybackState(PlaybackState.STATE_PAUSED, 0).toString());
     }
 
     @Test
@@ -757,6 +778,36 @@ public class AudioStreamMediaServiceTest {
         assertThat(mAudioStreamMediaService.mLatestPositiveVolume).isEqualTo(100);
     }
 
+    private PlaybackState buildExpectedPlaybackState(int state, long actions) {
+        PlaybackState.Builder builder = new PlaybackState.Builder()
+                .setState(state, 30, 0)
+                .addCustomAction(
+                        "leave_broadcast_action",
+                        "Leave Broadcast",
+                        com.android.settings.R.drawable.ic_clear);
+        if (actions != 0) {
+            builder.setActions(actions);
+        }
+        if (isBroadcastSinkProfileEnabled() && mCaptioningSupported) {
+            int iconRes = mLiveCaptionEnabled
+                    ? com.android.settings.R.drawable.ic_volume_odi_captions
+                    : com.android.settings.R.drawable.ic_volume_odi_captions_disabled;
+            builder.addCustomAction(
+                    "toggle_live_caption_action",
+                    "Live Caption",
+                    iconRes);
+        }
+        return builder.build();
+    }
+
+    private boolean isBroadcastSinkProfileEnabled() {
+        BluetoothAdapter adapter = BluetoothAdapter.getDefaultAdapter();
+        if (adapter == null) {
+            return false;
+        }
+        return adapter.getSupportedProfiles().contains(BluetoothProfile.LE_AUDIO_BROADCAST_SINK);
+    }
+
     private Intent setupReceiveDataIntent(int broadcastId, BluetoothDevice device,
             LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState state,
             HashSet<Integer> selectedChannelIndex) {
@@ -766,5 +817,102 @@ public class AudioStreamMediaServiceTest {
                 new PrivateBroadcastReceiveData(device, 1, broadcastId, "programInfo", state,
                         selectedChannelIndex));
         return intent;
+    }
+
+    @Test
+    public void getPlayState_liveCaptionEnabled_returnsActiveIcon() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_AUDIO_STREAM_PLAY_PAUSE_BY_MODIFY_SOURCE);
+        setCaptioningSupported(true);
+        setLiveCaptionEnabled(true);
+        mAudioStreamMediaService.onCreate();
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
+                buildExpectedPlaybackState(
+                        PlaybackState.STATE_PLAYING,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                        .toString());
+    }
+
+    @Test
+    public void onCustomAction_toggleLiveCaption_callsController() {
+        mAudioStreamMediaService.onCreate();
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
+        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(
+                AudioStreamMediaService.TOGGLE_LIVE_CAPTION_ACTION, /* extras= */ null);
+        verify(mCaptionController).toggleLiveCaption();
+    }
+
+    @Test
+    public void captionCallbackTriggered_updatesMediaSession() throws Exception {
+        ArgumentCaptor<AudioStreamCaptionController.Callback> callbackCaptor =
+                ArgumentCaptor.forClass(AudioStreamCaptionController.Callback.class);
+        mAudioStreamMediaService.onCreate();
+        verify(mCaptionController).registerCallback(callbackCaptor.capture());
+        AudioStreamCaptionController.Callback callback = callbackCaptor.getValue();
+        assertThat(callback).isNotNull();
+
+        // Setup active device to trigger full updateMediaSessionAndNotify path
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Change caption state in mock to true and trigger callback
+        setLiveCaptionEnabled(true);
+        callback.onCaptionStateChanged(true);
+
+        // Verify media session setPlaybackState gets called with the updated status
+        // (which has active icon)
+        ArgumentCaptor<PlaybackState> stateCaptor = ArgumentCaptor.forClass(PlaybackState.class);
+        verify(mISession, atLeastOnce()).setPlaybackState(stateCaptor.capture());
+        List<PlaybackState> capturedStates = stateCaptor.getAllValues();
+        PlaybackState lastState = capturedStates.get(capturedStates.size() - 1);
+        assertThat(lastState.toString()).isEqualTo(
+                buildExpectedPlaybackState(
+                        PlaybackState.STATE_PLAYING,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
+                        .toString());
+    }
+
+    @Test
+    public void getPlayState_profileDisabled_noLiveCaptionAction() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_AUDIO_STREAM_PLAY_PAUSE_BY_MODIFY_SOURCE);
+        setCaptioningSupported(true);
+
+        // Disable the profile in shadow
+        ShadowBluetoothAdapter shadowBluetoothAdapter =
+                Shadow.extract(BluetoothAdapter.getDefaultAdapter());
+        shadowBluetoothAdapter.clearSupportedProfiles();
+
+        mAudioStreamMediaService.onCreate();
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        // Expect PlaybackState without Live Caption action even if streaming
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
+                buildExpectedPlaybackState(PlaybackState.STATE_PLAYING,
+                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO).toString());
+    }
+
+    @Test
+    public void onCustomAction_toggleLiveCaption_profileDisabled_doNothing() {
+        // Disable the profile in shadow
+        ShadowBluetoothAdapter shadowBluetoothAdapter =
+                Shadow.extract(BluetoothAdapter.getDefaultAdapter());
+        shadowBluetoothAdapter.clearSupportedProfiles();
+
+        mAudioStreamMediaService.onCreate();
+        Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
+        mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
+
+        assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
+        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(
+                AudioStreamMediaService.TOGGLE_LIVE_CAPTION_ACTION, /* extras= */ null);
+
+        // Verify toggleLiveCaption is NEVER called because profile is disabled
+        verify(mCaptionController, never()).toggleLiveCaption();
     }
 }
