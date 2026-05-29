@@ -18,6 +18,7 @@ package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
 import androidx.preference.Preference
+import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
 import com.android.settingslib.datastore.HandlerExecutor
@@ -31,10 +32,9 @@ import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.BooleanValuePreferenceBinding
 import com.android.settingslib.widget.SelectorWithWidgetPreference
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
 
 /**
  * Represents a preference for a specific color correction mode.
@@ -46,7 +46,7 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Preconditio
  * @property storage The [ColorCorrectionModeDataStore] used to persist the selected mode.
  */
 // LINT.IfChange
-sealed class ModePreference(private val storage: ColorCorrectionModeDataStore) :
+sealed class ModePreference(private val storage: KeyValueStore) :
     BooleanValuePreference,
     BooleanValuePreferenceBinding,
     SelectorWithWidgetPreference.OnClickListener,
@@ -90,6 +90,9 @@ sealed class ModePreference(private val storage: ColorCorrectionModeDataStore) :
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
     override fun isEnabled(context: Context): Boolean {
+        if (Flags.improveColorCorrectionNonDesktop()) {
+            return true
+        }
         return SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.KEY)
             ?: false
     }
@@ -116,12 +119,16 @@ sealed class ModePreference(private val storage: ColorCorrectionModeDataStore) :
 
     override fun onRadioButtonClicked(emiter: SelectorWithWidgetPreference) {
         emiter.isChecked = true
+        if (Flags.improveColorCorrectionNonDesktop()) {
+            SettingsSecureStore.get(emiter.context)
+                .setBoolean(ColorCorrectionMainSwitchPreference.KEY, true)
+        }
     }
 }
 
 // LINT.ThenChange(ColorCorrectionApiFirstScreen.kt)
 
-class DeuteranomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePreference(storage) {
+class DeuteranomalyModePreference(storage: KeyValueStore) : ModePreference(storage) {
     override val key: String
         get() = KEY
 
@@ -129,10 +136,20 @@ class DeuteranomalyModePreference(storage: ColorCorrectionModeDataStore) : ModeP
         get() = R.string.daltonizer_mode_deuteranomaly_purpose
 
     override val title: Int
-        get() = R.string.daltonizer_mode_deuteranomaly_title
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_deuteranomaly_title
+            } else {
+                R.string.daltonizer_mode_deuteranomaly_title
+            }
 
     override val summary: Int
-        get() = R.string.daltonizer_mode_deuteranomaly_summary
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_deuteranomaly_summary
+            } else {
+                R.string.daltonizer_mode_deuteranomaly_summary
+            }
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
@@ -142,7 +159,7 @@ class DeuteranomalyModePreference(storage: ColorCorrectionModeDataStore) : ModeP
     }
 }
 
-class ProtanomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePreference(storage) {
+class ProtanomalyModePreference(storage: KeyValueStore) : ModePreference(storage) {
     override val key: String
         get() = KEY
 
@@ -150,10 +167,20 @@ class ProtanomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePre
         get() = R.string.daltonizer_mode_protanomaly_purpose
 
     override val title: Int
-        get() = R.string.daltonizer_mode_protanomaly_title
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_protanomaly_title
+            } else {
+                R.string.daltonizer_mode_protanomaly_title
+            }
 
     override val summary: Int
-        get() = R.string.daltonizer_mode_protanomaly_summary
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_protanomaly_summary
+            } else {
+                R.string.daltonizer_mode_protanomaly_summary
+            }
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
@@ -163,7 +190,7 @@ class ProtanomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePre
     }
 }
 
-class TritanomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePreference(storage) {
+class TritanomalyModePreference(storage: KeyValueStore) : ModePreference(storage) {
     override val key: String
         get() = KEY
 
@@ -171,10 +198,20 @@ class TritanomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePre
         get() = R.string.daltonizer_mode_tritanomaly_purpose
 
     override val title: Int
-        get() = R.string.daltonizer_mode_tritanomaly_title
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_tritanomaly_title
+            } else {
+                R.string.daltonizer_mode_tritanomaly_title
+            }
 
     override val summary: Int
-        get() = R.string.daltonizer_mode_tritanomaly_summary
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_tritanomaly_summary
+            } else {
+                R.string.daltonizer_mode_tritanomaly_summary
+            }
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
@@ -184,7 +221,7 @@ class TritanomalyModePreference(storage: ColorCorrectionModeDataStore) : ModePre
     }
 }
 
-class GrayscaleModePreference(storage: ColorCorrectionModeDataStore) : ModePreference(storage) {
+class GrayscaleModePreference(storage: KeyValueStore) : ModePreference(storage) {
     override val key: String
         get() = KEY
 
@@ -192,7 +229,20 @@ class GrayscaleModePreference(storage: ColorCorrectionModeDataStore) : ModePrefe
         get() = R.string.daltonizer_mode_grayscale_purpose
 
     override val title: Int
-        get() = R.string.daltonizer_mode_grayscale_title
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_grayscale_title
+            } else {
+                R.string.daltonizer_mode_grayscale_title
+            }
+
+    override val summary: Int
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_grayscale_summary
+            } else {
+                0
+            }
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY

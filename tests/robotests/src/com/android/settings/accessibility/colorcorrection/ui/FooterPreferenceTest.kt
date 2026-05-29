@@ -17,22 +17,31 @@
 package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.text.Html
 import androidx.test.core.app.ApplicationProvider
+import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
 import com.android.settings.R
 import com.android.settingslib.R as SettingsLibR
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.google.common.truth.Truth.assertThat
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 
 @RunWith(RobolectricTestRunner::class)
 class FooterPreferenceTest {
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val preference: FooterPreference = FooterPreference()
 
     @Test
-    fun getTitle_returnsCorrectTitleText() {
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getTitle_flagOff_returnsLegacySubtitle() {
         val title = preference.getTitle(context)
 
         assertThat(title.toString())
@@ -41,6 +50,23 @@ class FooterPreferenceTest {
                         context.getString(
                             SettingsLibR.string.accessibility_display_daltonizer_preference_subtitle
                         ),
+                        Html.FROM_HTML_MODE_COMPACT,
+                        /* imageGetter= */ null,
+                        /* tagHandler= */ null,
+                    )
+                    .toString()
+            )
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getTitle_flagOn_returnsNewDescription() {
+        val title = preference.getTitle(context)
+
+        assertThat(title.toString())
+            .isEqualTo(
+                Html.fromHtml(
+                        context.getString(R.string.color_correction_footer_description),
                         Html.FROM_HTML_MODE_COMPACT,
                         /* imageGetter= */ null,
                         /* tagHandler= */ null,
@@ -69,5 +95,10 @@ class FooterPreferenceTest {
     @Test
     fun getKey_returnsCorrectKey() {
         assertThat(preference.key).isEqualTo(FooterPreference.KEY)
+    }
+
+    @Test
+    fun getTags_returnUiOnlyPreference() {
+        assertThat(preference.tags(context)).isEqualTo(arrayOf(UI_ONLY_PREFERENCE))
     }
 }

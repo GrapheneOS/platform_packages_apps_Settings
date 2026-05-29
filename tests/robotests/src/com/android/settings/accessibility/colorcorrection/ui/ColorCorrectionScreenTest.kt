@@ -25,16 +25,23 @@ import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.graphics.surfaceflinger.flags.Flags
+import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
 import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
+import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.R as SettingsLibR
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.PreferenceHierarchy
 import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.CoroutineScope
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -180,7 +187,7 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun onResume_shownAsContainer_promptStatusUnknown_doesNotChange() {
         val unknown = Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
         verifyOnResume(
@@ -191,7 +198,7 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun onResume_shownAsEntrypoint_promptStatusUnknown_setsUnnecessary() {
         verifyOnResume(
             screenKey = "other_screen_key",
@@ -203,7 +210,7 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun onResume_shownAsEntrypoint_promptStatusShown_doesNotChange() {
         val shown = Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_SHOWN
         verifyOnResume(
@@ -214,7 +221,7 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun onResume_flagOff_shownAsEntrypoint_promptStatusUnknown_doesNotChange() {
         val unknown = Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS_UNKNOWN
         verifyOnResume(
@@ -248,5 +255,206 @@ class ColorCorrectionScreenTest {
                 Settings.Secure.ACCESSIBILITY_COLOR_CORRECTION_PROMPT_STATUS,
             )
         assertThat(status).isEqualTo(expectedPromptStatus)
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_flagOff_containsOriginalPreferences() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+
+        // Should contain old intro and preview preferences
+        assertThat(hierarchy.find("top_intro")).isNotNull()
+        assertThat(hierarchy.find("daltonizer_preview")).isNotNull()
+        // Should contain the flat list of legacy modes directly
+        assertThat(hierarchy.find("daltonizer_mode_deuteranomaly")).isNotNull()
+        // Should NOT contain the new correction type category wrapper
+        assertThat(hierarchy.find("correction_type_category")).isNull()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_flagOn_containsRedesignedPreferences() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+
+        // Should NOT contain the old intro or legacy preview
+        assertThat(hierarchy.find("top_intro")).isNull()
+        assertThat(hierarchy.find("daltonizer_preview")).isNull()
+        // Should contain the redesigned categories
+        assertThat(hierarchy.find("correction_type_category")).isNotNull()
+        assertThat(hierarchy.find("general_categories")).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_switchOff_flagOn_sliderIsHidden() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, false)
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val intensityCategory =
+            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
+
+        assertThat(intensityCategory).isNotNull()
+        assertThat(intensityCategory!!.isAvailable(appContext)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_grayscaleMode_flagOn_sliderIsHidden() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        SettingsSecureStore.get(appContext)
+            .setInt(
+                android.provider.Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                android.view.accessibility.AccessibilityManager.DALTONIZER_SIMULATE_MONOCHROMACY,
+            )
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val intensityCategory =
+            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
+
+        assertThat(intensityCategory).isNotNull()
+        assertThat(intensityCategory!!.isAvailable(appContext)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_notGrayscaleMode_flagOn_sliderIsVisible() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        SettingsSecureStore.get(appContext)
+            .setInt(
+                android.provider.Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                android.view.accessibility.AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+            )
+
+        val hierarchy: PreferenceHierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val intensityCategory =
+            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
+
+        assertThat(intensityCategory).isNotNull()
+        assertThat(intensityCategory!!.isAvailable(appContext)).isTrue()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_switchOff_flagOn_modeCircleBecomesEmpty() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, false)
+        val modeStorage = ColorCorrectionModeDataStore(appContext)
+        modeStorage.setBoolean("daltonizer_mode_deuteranomaly", true)
+
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val deuteranomaly =
+            hierarchy.find("daltonizer_mode_deuteranomaly") as? DeuteranomalyModePreference
+
+        assertThat(deuteranomaly).isNotNull()
+        // Verify that the circle becomes empty by asserting the wrapped mode storage returns false.
+        val isChecked =
+            deuteranomaly!!.storage(appContext).getBoolean("daltonizer_mode_deuteranomaly")
+        assertThat(isChecked).isFalse()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getPreferenceHierarchy_switchOn_flagOn_modeCircleRestoresDatabaseValue() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        val modeStorage = ColorCorrectionModeDataStore(appContext)
+        modeStorage.setBoolean("daltonizer_mode_deuteranomaly", true)
+
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val deuteranomaly =
+            hierarchy.find("daltonizer_mode_deuteranomaly") as? DeuteranomalyModePreference
+
+        assertThat(deuteranomaly).isNotNull()
+        // Verify that the circle restores its checkmark by asserting wrapped storage returns true.
+        val isChecked =
+            deuteranomaly!!.storage(appContext).getBoolean("daltonizer_mode_deuteranomaly")
+        assertThat(isChecked).isTrue()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onCreateSliderCategory_flagOn_registersObservers() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val intensityCategory = hierarchy.find("intensity_category") as? PreferenceLifecycleProvider
+        assertThat(intensityCategory).isNotNull()
+
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { contentResolver } doReturn appContext.contentResolver
+            }
+
+        intensityCategory!!.onCreate(mockLifecycleContext)
+
+        // Change the setting
+        SettingsSecureStore.get(appContext)
+            .setBoolean(ColorCorrectionMainSwitchPreference.KEY, true)
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        // Should trigger the preference change notification
+        verify(mockLifecycleContext).notifyPreferenceChange("intensity_category")
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onDestroySliderCategory_flagOn_unregistersObservers() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val intensityCategory = hierarchy.find("intensity_category") as? PreferenceLifecycleProvider
+        assertThat(intensityCategory).isNotNull()
+
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { contentResolver } doReturn appContext.contentResolver
+            }
+
+        intensityCategory!!.onCreate(mockLifecycleContext)
+        intensityCategory.onDestroy(mockLifecycleContext)
+
+        // Change the setting
+        SettingsSecureStore.get(appContext)
+            .setBoolean(ColorCorrectionMainSwitchPreference.KEY, true)
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        // Verify that the preference change notification was NOT sent
+        verify(mockLifecycleContext, never()).notifyPreferenceChange("intensity_category")
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun sliderCategory_flagOn_availabilityMetadata() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        val intensityCategory =
+            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
+        assertThat(intensityCategory).isNotNull()
+
+        assertThat(intensityCategory!!.availabilityDescription)
+            .isEqualTo("Dynamic category availability")
+        assertThat(intensityCategory.getAvailabilityStability())
+            .isEqualTo(PreconditionStability.UNSTABLE)
+    }
+
+    @Test
+    fun getTags_returnsAppFunctionUncategorized() {
+        assertThat(preferenceScreenCreator.tags(appContext))
+            .isEqualTo(arrayOf(APP_FUNCTION_UNCATEGORIZED))
     }
 }

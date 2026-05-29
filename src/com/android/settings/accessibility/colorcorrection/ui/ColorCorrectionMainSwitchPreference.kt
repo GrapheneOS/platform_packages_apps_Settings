@@ -18,10 +18,12 @@ package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
 import android.provider.Settings
+import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.shared.data.ToggleFeatureDataStore
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
@@ -31,9 +33,10 @@ class ColorCorrectionMainSwitchPreference(context: Context) :
     SwitchPreference(
         key = KEY,
         purpose = R.string.accessibility_display_daltonizer_enabled_purpose,
-        title = R.string.accessibility_daltonizer_primary_switch_title
+        title = R.string.accessibility_daltonizer_primary_switch_title,
     ),
-    MainSwitchPreferenceBinding {
+    MainSwitchPreferenceBinding,
+    PreferenceSummaryProvider {
 
     private val storage by lazy {
         ToggleFeatureDataStore(
@@ -56,6 +59,13 @@ class ColorCorrectionMainSwitchPreference(context: Context) :
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
+
+    override fun getSummary(context: Context): CharSequence? {
+        if (Flags.improveColorCorrectionNonDesktop()) {
+            return context.getText(R.string.color_correction_main_switch_summary)
+        }
+        return null
+    }
 
     companion object {
         const val KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED

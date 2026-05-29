@@ -35,8 +35,10 @@ import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.utils.highlightPreference
 import com.android.settingslib.R as SettingsLibR
 import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
@@ -45,6 +47,7 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
@@ -139,35 +142,176 @@ class ColorCorrectionScreen :
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
-            +IntroPreference()
-            +ColorCorrectionPreviewPreference()
-            +ColorCorrectionMainSwitchPreference(context)
-            +IntensityPreference(context)
-            val modeStorage = ColorCorrectionModeDataStore(context.applicationContext)
-            +DeuteranomalyModePreference(modeStorage)
-            +ProtanomalyModePreference(modeStorage)
-            +TritanomalyModePreference(modeStorage)
-            +GrayscaleModePreference(modeStorage)
-            +PreferenceCategory(
-                key = "general_categories",
-                purpose = R.string.general_categories_purpose,
-                title = R.string.accessibility_screen_option,
-            ) +=
-                {
-                    +AccessibilityShortcutPreference(
-                        context = context,
-                        key = "daltonizer_shortcut_key",
-                        purpose = R.string.daltonizer_shortcut_key_purpose,
-                        title = R.string.accessibility_daltonizer_shortcut_title,
-                        componentName = DALTONIZER_COMPONENT_NAME,
-                        featureName =
-                            SettingsLibR.string.accessibility_display_daltonizer_preference_title,
-                        metricsCategory = metricsCategory,
-                    )
-                }
-            +FooterPreference()
-            +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                +ColorCorrectionMainSwitchPreference(context)
+
+                val appContext = context.applicationContext
+                val modeStorage = ColorCorrectionModeDataStore(appContext)
+                // Wrap the datastore so that when the main color correction switch is off,
+                // all individual color correction modes return false (unselected). This ensures
+                // the selection UI is displayed as cleared/empty when disabled.
+                val wrappedModeStorage =
+                    object : KeyValueStore by modeStorage {
+                        override fun <T : Any> getValue(key: String, valueType: Class<T>): T? =
+                            if (isMainSwitchOn(appContext)) {
+                                modeStorage.getValue(key, valueType)
+                            } else {
+                                getDisabledValue(valueType)
+                            }
+
+                        override fun getBoolean(key: String): Boolean? =
+                            if (isMainSwitchOn(appContext)) {
+                                modeStorage.getBoolean(key)
+                            } else {
+                                false
+                            }
+
+                        override fun <T : Any> getDefaultValue(
+                            key: String,
+                            valueType: Class<T>,
+                        ): T? =
+                            if (isMainSwitchOn(appContext)) {
+                                modeStorage.getDefaultValue(key, valueType)
+                            } else {
+                                getDisabledValue(valueType)
+                            }
+
+                        private fun <T : Any> getDisabledValue(valueType: Class<T>): T? {
+                            if (
+                                valueType == Boolean::class.javaObjectType ||
+                                    valueType == Boolean::class.java
+                            ) {
+                                @Suppress("UNCHECKED_CAST")
+                                return false as T
+                            }
+                            return null
+                        }
+                    }
+
+                +PreferenceCategory(
+                    key = "correction_type_category",
+                    title = R.string.color_correction_type_title,
+                    purpose = R.string.daltonizer_mode_deuteranomaly_purpose,
+                ) +=
+                    {
+                        +DeuteranomalyModePreference(wrappedModeStorage)
+                        +ProtanomalyModePreference(wrappedModeStorage)
+                        +TritanomalyModePreference(wrappedModeStorage)
+                        +GrayscaleModePreference(wrappedModeStorage)
+                    }
+
+                +AvailablePreferenceCategory(
+                    key = "intensity_category",
+                    purpose = R.string.accessibility_display_daltonizer_saturation_level_purpose,
+                    isAvailableProvider = { ctx -> IntensityPreference(ctx).isAvailable(ctx) },
+                ) +=
+                    {
+                        +IntensityPreference(context)
+                    }
+
+                +PreferenceCategory(
+                    key = "general_categories",
+                    purpose = R.string.general_categories_purpose,
+                    title = R.string.accessibility_screen_option,
+                ) +=
+                    {
+                        +AccessibilityShortcutPreference(
+                            context = context,
+                            key = "daltonizer_shortcut_key",
+                            purpose = R.string.daltonizer_shortcut_key_purpose,
+                            title = R.string.accessibility_daltonizer_shortcut_title,
+                            componentName = DALTONIZER_COMPONENT_NAME,
+                            featureName =
+                                SettingsLibR.string
+                                    .accessibility_display_daltonizer_preference_title,
+                            metricsCategory = metricsCategory,
+                        )
+                    }
+                +FooterPreference()
+                +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }
+            } else {
+                +IntroPreference()
+                +ColorCorrectionPreviewPreference()
+                +ColorCorrectionMainSwitchPreference(context)
+                +IntensityPreference(context)
+                val modeStorage = ColorCorrectionModeDataStore(context.applicationContext)
+                +DeuteranomalyModePreference(modeStorage)
+                +ProtanomalyModePreference(modeStorage)
+                +TritanomalyModePreference(modeStorage)
+                +GrayscaleModePreference(modeStorage)
+                +PreferenceCategory(
+                    key = "general_categories",
+                    purpose = R.string.general_categories_purpose,
+                    title = R.string.accessibility_screen_option,
+                ) +=
+                    {
+                        +AccessibilityShortcutPreference(
+                            context = context,
+                            key = "daltonizer_shortcut_key",
+                            purpose = R.string.daltonizer_shortcut_key_purpose,
+                            title = R.string.accessibility_daltonizer_shortcut_title,
+                            componentName = DALTONIZER_COMPONENT_NAME,
+                            featureName =
+                                SettingsLibR.string
+                                    .accessibility_display_daltonizer_preference_title,
+                            metricsCategory = metricsCategory,
+                        )
+                    }
+                +FooterPreference()
+                +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }
+            }
         }
+
+    private fun isMainSwitchOn(context: Context): Boolean =
+        SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.KEY)
+            ?: false
+
+    private class AvailablePreferenceCategory(
+        key: String,
+        purpose: Int,
+        private val isAvailableProvider: (Context) -> Boolean,
+    ) :
+        PreferenceCategory(key = key, purpose = purpose, title = 0),
+        PreferenceAvailabilityProvider,
+        PreferenceLifecycleProvider {
+
+        override val availabilityDescription = "Dynamic category availability"
+
+        override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
+        private var observer: KeyedObserver<String?>? = null
+
+        override fun isAvailable(context: Context): Boolean {
+            return isAvailableProvider(context)
+        }
+
+        override fun onCreate(context: PreferenceLifecycleContext) {
+            observer =
+                KeyedObserver<String?> { _, _ -> context.notifyPreferenceChange(key) }
+                    .apply {
+                        val store = SettingsSecureStore.get(context)
+                        store.addObserver(
+                            ColorCorrectionMainSwitchPreference.KEY,
+                            this,
+                            HandlerExecutor.main,
+                        )
+                        store.addObserver(
+                            Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                            this,
+                            HandlerExecutor.main,
+                        )
+                    }
+        }
+
+        override fun onDestroy(context: PreferenceLifecycleContext) {
+            observer?.let {
+                val store = SettingsSecureStore.get(context)
+                store.removeObserver(ColorCorrectionMainSwitchPreference.KEY, it)
+                store.removeObserver(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER, it)
+            }
+            observer = null
+        }
+    }
 
     companion object {
         const val KEY = "daltonizer_preference"
