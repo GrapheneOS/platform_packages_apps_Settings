@@ -25,8 +25,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.android.settings.R
-import com.android.settings.appfunctions.AppFunctionAccessUtil
-import com.android.settings.appfunctions.AppFunctionManagerWrapperImpl
+import com.android.settings.appinteraction.AppInteractionAccessUtil
+import com.android.settings.appinteraction.AppInteractionManagerWrapperImpl
 import com.android.settingslib.spa.widget.preference.Preference
 import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spaprivileged.model.app.userHandle
@@ -35,14 +35,14 @@ import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.flowOn
 
 @Composable
-fun ManageTargetAppFunctionAccessPreference(app: ApplicationInfo) {
+fun ManageTargetAppInteractionAccessPreference(app: ApplicationInfo) {
     val context = LocalContext.current
     val isAvailable =
         remember {
                 flow {
                         emit(
-                            AppFunctionAccessUtil.isAppFunctionAccessEnabled(context) &&
-                                AppFunctionManagerWrapperImpl(context)
+                            AppInteractionAccessUtil.isAppInteractionAccessEnabled(context) &&
+                                AppInteractionManagerWrapperImpl(context)
                                     .isValidTarget(app.packageName)
                         )
                     }
@@ -51,18 +51,18 @@ fun ManageTargetAppFunctionAccessPreference(app: ApplicationInfo) {
             .collectAsStateWithLifecycle(initialValue = false)
     if (!isAvailable.value) return
 
-    val summary = stringResource(R.string.manage_target_app_function_access_settings_summary)
+    val summary = stringResource(R.string.manage_target_app_interaction_access_settings_summary)
     Preference(
         object : PreferenceModel {
             override val title =
-                stringResource(R.string.manage_target_app_function_access_settings_title)
+                stringResource(R.string.manage_target_app_interaction_access_settings_title)
             override val summary = { summary }
-            override val onClick = { startManageAppFunctionAccessActivity(context, app) }
+            override val onClick = { startManageAppInteractionAccessActivity(context, app) }
         }
     )
 }
 
-private fun startManageAppFunctionAccessActivity(context: Context, app: ApplicationInfo) {
+private fun startManageAppInteractionAccessActivity(context: Context, app: ApplicationInfo) {
     val intent =
         Intent(AppFunctionManager.ACTION_MANAGE_TARGET_APP_FUNCTION_ACCESS)
             .putExtra(Intent.EXTRA_PACKAGE_NAME, app.packageName)

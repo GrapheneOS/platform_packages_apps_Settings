@@ -25,13 +25,13 @@ import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.preference.Preference
-import com.android.settings.appfunctions.AppFunctionAccessUtil
-import com.android.settings.appfunctions.AppFunctionManagerWrapper
-import com.android.settings.appfunctions.AppFunctionManagerWrapperImpl
+import com.android.settings.appinteraction.AppInteractionAccessUtil
+import com.android.settings.appinteraction.AppInteractionManagerWrapper
+import com.android.settings.appinteraction.AppInteractionManagerWrapperImpl
 import kotlinx.coroutines.launch
 
-/** A PreferenceController handling the logic for Agent access of an app settings. */
-class ManageTargetAppFunctionAccessPreferenceController(context: Context, key: String) :
+/** A PreferenceController handling the logic for Agent access settings. */
+class ManageAgentAppInteractionAccessPreferenceController(context: Context, key: String) :
     AppInfoPreferenceControllerBase(context, key) {
     // Initialize as unavailable to prevent ANR; the status will be updated asynchronously.
     private var availabilityStatus = CONDITIONALLY_UNAVAILABLE
@@ -41,17 +41,17 @@ class ManageTargetAppFunctionAccessPreferenceController(context: Context, key: S
     override fun onViewCreated(viewLifecycleOwner: LifecycleOwner) {
         viewLifecycleOwner.lifecycleScope.launch {
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                updateAvailability(AppFunctionManagerWrapperImpl(mContext))
+                updateAvailability(AppInteractionManagerWrapperImpl(mContext))
             }
         }
     }
 
     @VisibleForTesting
-    suspend fun updateAvailability(appFunctionManagerWrapper: AppFunctionManagerWrapper) {
+    suspend fun updateAvailability(appFunctionManagerWrapper: AppInteractionManagerWrapper) {
         availabilityStatus =
             if (
-                AppFunctionAccessUtil.isAppFunctionAccessEnabled(mContext) &&
-                    appFunctionManagerWrapper.isValidTarget(mAppEntry.info.packageName)
+                AppInteractionAccessUtil.isAppInteractionAccessEnabled(mContext) &&
+                    appFunctionManagerWrapper.isValidAgent(mAppEntry.info.packageName)
             ) {
                 AVAILABLE
             } else {
@@ -61,16 +61,16 @@ class ManageTargetAppFunctionAccessPreferenceController(context: Context, key: S
     }
 
     override fun handlePreferenceTreeClick(preference: Preference?): Boolean {
-        if (preferenceKey == preference!!.key) {
-            startManageAppFunctionAccessActivity()
+        if ((preferenceKey == preference!!.key)) {
+            startManageAppInteractionAccessActivity()
             return true
         }
         return false
     }
 
-    private fun startManageAppFunctionAccessActivity() {
+    private fun startManageAppInteractionAccessActivity() {
         val intent =
-            Intent(AppFunctionManager.ACTION_MANAGE_TARGET_APP_FUNCTION_ACCESS)
+            Intent(AppFunctionManager.ACTION_MANAGE_AGENT_APP_FUNCTION_ACCESS)
                 .putExtra(Intent.EXTRA_PACKAGE_NAME, mAppEntry.info.packageName)
         mContext.startActivityAsUser(intent, UserHandle.getUserHandleForUid(mAppEntry.info.uid))
     }

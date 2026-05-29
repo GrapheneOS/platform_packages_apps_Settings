@@ -41,7 +41,7 @@ import org.mockito.Spy
 import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
-class AppFunctionAccessPreferenceControllerTest {
+class AppInteractionAccessPreferenceControllerTest {
     @get:Rule val checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
     @Mock lateinit var packageManager: PackageManager
@@ -49,7 +49,7 @@ class AppFunctionAccessPreferenceControllerTest {
 
     @Spy private val context: Context = ApplicationProvider.getApplicationContext()
 
-    private var controller: AppFunctionAccessPreferenceController? = null
+    private var controller: AppInteractionAccessPreferenceController? = null
     private var mockitoSession: MockitoSession? = null
 
     @Before
@@ -66,7 +66,7 @@ class AppFunctionAccessPreferenceControllerTest {
         `when`(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
         Mockito.doReturn(false).`when`(userManager).isProfile
 
-        controller = AppFunctionAccessPreferenceController(context, PREFERENCE_KEY)
+        controller = AppInteractionAccessPreferenceController(context, PREFERENCE_KEY)
     }
 
     @After
@@ -76,7 +76,7 @@ class AppFunctionAccessPreferenceControllerTest {
 
     @Test
     @RequiresFlagsDisabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
-    fun whenAppFunctionsDisabled_thenPreferenceUnavailable() {
+    fun whenAppInteractionDisabled_thenPreferenceUnavailable() {
         Truth.assertThat(controller!!.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
@@ -86,7 +86,7 @@ class AppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun whenAppFunctionsEnabled_isProfile_thenPreferenceUnavailable() {
+    fun whenAppInteractionEnabled_isProfile_thenPreferenceUnavailable() {
         Mockito.doReturn(true).`when`(userManager).isProfile
         Truth.assertThat(controller!!.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
@@ -97,7 +97,7 @@ class AppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun whenAppFunctionsEnabled_andSupportedFormFactor_thenPreferenceAvailable() {
+    fun whenAppInteractionEnabled_andSupportedFormFactor_thenPreferenceAvailable() {
         Truth.assertThat(controller!!.availabilityStatus)
             .isEqualTo(BasePreferenceController.AVAILABLE)
     }
@@ -107,7 +107,7 @@ class AppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun whenAppFunctionsEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() {
+    fun whenAppInteractionEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() {
         for (formFactor in unsupportedFormFactors) {
             Mockito.doReturn(true)
                 .`when`(packageManager)

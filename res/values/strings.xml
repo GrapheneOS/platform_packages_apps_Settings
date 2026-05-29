@@ -11098,23 +11098,23 @@
     <!-- Summary for the entrypoint that navigates to the App Data Sharing Updates page. [CHAR LIMIT=130]-->
     <string name="app_data_sharing_updates_summary">Review apps that changed the way they may share your location data</string>
 
-    <!-- Title for the entrypoint that navigates to the App Function Access Settings page. [CHAR LIMIT=70]-->
-    <string name="app_function_access_settings_title">Agents</string>
+    <!-- Title for the entrypoint that navigates to the App Interaction Access Settings page. [CHAR LIMIT=70]-->
+    <string name="app_interaction_access_settings_title">Agents</string>
 
-    <!-- Summary for the entrypoint that navigates to the App Function Access Settings page. [CHAR LIMIT=130]-->
-    <string name="app_function_access_settings_summary">Agents that can access info or take actions in apps</string>
+    <!-- Summary for the entrypoint that navigates to the App Interaction Access Settings page. [CHAR LIMIT=130]-->
+    <string name="app_interaction_access_settings_summary">Agents that can access info or take actions in apps</string>
 
-    <!-- Title for the entrypoint that navigates to the Manage App Function Access for specific Agent Settings page. [CHAR LIMIT=70]-->
-    <string name="manage_agent_app_function_access_settings_title">App access</string>
+    <!-- Title for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=70]-->
+    <string name="manage_agent_app_interaction_access_settings_title">App access</string>
 
-    <!-- Summary for the entrypoint that navigates to the Manage App Function Access for specific Agent Settings page. [CHAR LIMIT=130]-->
-    <string name="manage_agent_app_function_access_settings_summary">Allow this agent to access info or take actions in apps</string>
+    <!-- Summary for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=130]-->
+    <string name="manage_agent_app_interaction_access_settings_summary">Allow this agent to access info or take actions in apps</string>
 
-    <!-- Title for the entrypoint that navigates to the App Function Access of this Target app Settings page. [CHAR LIMIT=70]-->
-    <string name="manage_target_app_function_access_settings_title">Agent access</string>
+    <!-- Title for the entrypoint that navigates to the App Interaction Access of this Target app Settings page. [CHAR LIMIT=70]-->
+    <string name="manage_target_app_interaction_access_settings_title">Agent access</string>
 
-    <!-- Summary for the entrypoint that navigates to the App Function Access  of this Target app Settings page. [CHAR LIMIT=130]-->
-    <string name="manage_target_app_function_access_settings_summary">Agents that can access info or take actions in this app</string>
+    <!-- Summary for the entrypoint that navigates to the App Interaction Access  of this Target app Settings page. [CHAR LIMIT=130]-->
+    <string name="manage_target_app_interaction_access_settings_summary">Agents that can access info or take actions in this app</string>
 
     <!-- Label for tap to wake setting [CHAR LIMIT=30] -->
     <string name="tap_to_wake">Tap to wake</string>

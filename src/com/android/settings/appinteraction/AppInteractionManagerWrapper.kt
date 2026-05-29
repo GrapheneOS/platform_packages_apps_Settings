@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.settings.appfunctions
+package com.android.settings.appinteraction
 
 import android.app.appfunctions.AppFunctionManager
 import android.content.Context
-import com.android.settings.appfunctions.AppFunctionAccessUtil.isAppFunctionAccessEnabled
+import com.android.settings.appinteraction.AppInteractionAccessUtil.isAppInteractionAccessEnabled
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -25,7 +25,7 @@ import kotlinx.coroutines.withContext
  * A helper class used for tests. AppFunctionManager cannot be mocked out because it's marked final.
  * This class can be mocked out instead.
  */
-interface AppFunctionManagerWrapper {
+interface AppInteractionManagerWrapper {
     /** Returns {@code true} when the packageName is a valid agent */
     suspend fun isValidAgent(packageName: String): Boolean
 
@@ -33,15 +33,15 @@ interface AppFunctionManagerWrapper {
     suspend fun isValidTarget(packageName: String): Boolean
 }
 
-/** [AppFunctionManagerWrapper] helper class implementation */
-class AppFunctionManagerWrapperImpl(context: Context) : AppFunctionManagerWrapper {
-    private val isAppFunctionAccessEnabled = isAppFunctionAccessEnabled(context)
+/** [AppInteractionManagerWrapper] helper class implementation */
+class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManagerWrapper {
+    private val isAppInteractionAccessEnabled = isAppInteractionAccessEnabled(context)
     private val appFunctionManager =
         context.getSystemService(Context.APP_FUNCTION_SERVICE) as AppFunctionManager?
 
     override suspend fun isValidAgent(packageName: String): Boolean =
         withContext(Dispatchers.IO) {
-            if (!isAppFunctionAccessEnabled) {
+            if (!isAppInteractionAccessEnabled) {
                 return@withContext false
             }
 
@@ -50,7 +50,7 @@ class AppFunctionManagerWrapperImpl(context: Context) : AppFunctionManagerWrappe
 
     override suspend fun isValidTarget(packageName: String): Boolean =
         withContext(Dispatchers.IO) {
-            if (!isAppFunctionAccessEnabled) {
+            if (!isAppInteractionAccessEnabled) {
                 return@withContext false
             }
 

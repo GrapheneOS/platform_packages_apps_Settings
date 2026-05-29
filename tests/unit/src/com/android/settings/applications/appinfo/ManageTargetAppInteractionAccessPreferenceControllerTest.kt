@@ -28,7 +28,7 @@ import android.platform.test.flag.junit.DeviceFlagsValueProvider
 import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.appfunctions.AppFunctionManagerWrapper
+import com.android.settings.appinteraction.AppInteractionManagerWrapper
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE
 import com.android.settingslib.applications.ApplicationsState
@@ -54,23 +54,25 @@ import org.mockito.kotlin.whenever
 import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
-class ManageTargetAppFunctionAccessPreferenceControllerTest {
+class ManageTargetAppInteractionAccessPreferenceControllerTest {
     @get:Rule val checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
-    @Mock private lateinit var appFunctionManagerWrapper: AppFunctionManagerWrapper
+    @Mock private lateinit var appInteractionManagerWrapper: AppInteractionManagerWrapper
     @Mock private lateinit var packageManager: PackageManager
     @Mock private lateinit var userManager: UserManager
 
     @Spy private val context: Context = ApplicationProvider.getApplicationContext()
 
-    private var controller: ManageTargetAppFunctionAccessPreferenceController? = null
+    private var controller: ManageTargetAppInteractionAccessPreferenceController? = null
     private var mockitoSession: MockitoSession? = null
 
     @Before
     fun setUp() {
         mockitoSession =
             Mockito.mockitoSession().initMocks(this).strictness(Strictness.LENIENT).startMocking()
-        appFunctionManagerWrapper.stub { onBlocking { isValidTarget(PACKAGE_NAME) }.doReturn(true) }
+        appInteractionManagerWrapper.stub {
+            onBlocking { isValidTarget(PACKAGE_NAME) }.doReturn(true)
+        }
         doReturn(packageManager).whenever(context).packageManager
         for (formFactor in unsupportedFormFactors) {
             doReturn(false)
@@ -80,7 +82,7 @@ class ManageTargetAppFunctionAccessPreferenceControllerTest {
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
         doReturn(false).whenever(userManager).isProfile
 
-        controller = ManageTargetAppFunctionAccessPreferenceController(context, PREFERENCE_KEY)
+        controller = ManageTargetAppInteractionAccessPreferenceController(context, PREFERENCE_KEY)
 
         // Controller gets app info packagename from the AppEntry
         val appEntry: ApplicationsState.AppEntry = mock(ApplicationsState.AppEntry::class.java)
@@ -95,8 +97,8 @@ class ManageTargetAppFunctionAccessPreferenceControllerTest {
 
     @Test
     @RequiresFlagsDisabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
-    fun whenAppFunctionsDisabled_thenPreferenceUnavailable() = runTest {
-        controller!!.updateAvailability(appFunctionManagerWrapper)
+    fun whenAppInteractionDisabled_thenPreferenceUnavailable() = runTest {
+        controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
@@ -106,22 +108,22 @@ class ManageTargetAppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun whenAppFunctionsEnabled_isInvalidTarget_thenPreferenceUnavailable() = runTest {
-        appFunctionManagerWrapper.stub {
+    fun whenAppInteractionEnabled_isInvalidTarget_thenPreferenceUnavailable() = runTest {
+        appInteractionManagerWrapper.stub {
             onBlocking { isValidTarget(PACKAGE_NAME) }.doReturn(false)
         }
 
-        controller!!.updateAvailability(appFunctionManagerWrapper)
+        controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
 
     @Test
     @RequiresFlagsEnabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
-    fun whenAppFunctionsEnabled_isProfile_thenPreferenceUnavailable() = runTest {
+    fun whenAppInteractionEnabled_isProfile_thenPreferenceUnavailable() = runTest {
         doReturn(true).whenever(userManager).isProfile
 
-        controller!!.updateAvailability(appFunctionManagerWrapper)
+        controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
@@ -131,8 +133,8 @@ class ManageTargetAppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun whenAppFunctionsEnabled_andSupportedFormFactor_thenPreferenceAvailable() = runTest {
-        controller!!.updateAvailability(appFunctionManagerWrapper)
+    fun whenAppInteractionEnabled_andSupportedFormFactor_thenPreferenceAvailable() = runTest {
+        controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(AVAILABLE)
     }
@@ -142,14 +144,14 @@ class ManageTargetAppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun whenAppFunctionsEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() = runTest {
+    fun whenAppInteractionEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() = runTest {
         for (formFactor in unsupportedFormFactors) {
             doReturn(true)
                 .whenever(packageManager)
                 .hasSystemFeature(ArgumentMatchers.eq(formFactor))
         }
 
-        controller!!.updateAvailability(appFunctionManagerWrapper)
+        controller!!.updateAvailability(appInteractionManagerWrapper)
 
         assertThat(controller!!.availabilityStatus).isEqualTo(CONDITIONALLY_UNAVAILABLE)
     }
@@ -160,7 +162,7 @@ class ManageTargetAppFunctionAccessPreferenceControllerTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
     fun handlePreferenceTreeClick() = runTest {
-        controller!!.updateAvailability(appFunctionManagerWrapper)
+        controller!!.updateAvailability(appInteractionManagerWrapper)
 
         val preference = mock(Preference::class.java)
         whenever(preference.getKey()).thenReturn(PREFERENCE_KEY)
