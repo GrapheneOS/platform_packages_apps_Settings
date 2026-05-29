@@ -983,4 +983,7 @@
     <!-- System Settings screen begin -->
     <string name="system_settings_screen_purpose" translatable="false">Allows users to modify settings that are directly available within the System Settings page. This includes modifying the circle to search toggle.</string>
     <!-- System Settings screen end -->
+    <!-- 3 Button Navigation Settings screen begin -->
+    <string name="three_button_nav_settings_screen_purpose" translatable="false">Allows users to configure Three Button Navigation settings such as the button order.</string>
+    <!-- 3 Button Navigation Settings screen end -->
 </resources>
