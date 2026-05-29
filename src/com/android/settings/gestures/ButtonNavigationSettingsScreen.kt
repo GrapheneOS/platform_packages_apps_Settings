@@ -31,7 +31,6 @@ import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 import kotlinx.coroutines.CoroutineScope
 
-// LINT.IfChange
 @ProvidePreferenceScreen(ButtonNavigationSettingsScreen.KEY)
 class ButtonNavigationSettingsScreen : PreferenceScreenMixin {
     // TODO(b/496489797): Remove UI ONLY tag after System > Navigation mode > Navigation Mode radio
@@ -93,4 +92,3 @@ class ButtonNavigationSettingsScreen : PreferenceScreenMixin {
                 else 0
     }
 }
-// LINT.ThenChange(ButtonNavigationSettingsFragment.java, ButtonNavigationSettingsApiScreen.kt)
