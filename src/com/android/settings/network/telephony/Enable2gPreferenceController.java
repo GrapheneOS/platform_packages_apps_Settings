@@ -15,6 +15,8 @@
  */
 package com.android.settings.network.telephony;
 
+import static com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchItem;
+import static com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchResult;
 import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.BUTTON_ACTION_KEY;
 import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.REQUEST_KEY;
 
@@ -34,6 +36,7 @@ import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.DefaultLifecycleObserver;
 import androidx.lifecycle.LifecycleOwner;
@@ -73,6 +76,7 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
     private static final String LOG_TAG = "Enable2gPreferenceController";
     public static final String REQUEST_CARRIER_DISABLE_2G_KEY = "request_carrier_disable_2g_key";
     public static final String REQUEST_CARRIER_ENABLE_2G_KEY = "request_carrier_enable_2g_key";
+    private static final String KEY_ENABLE_2G = "enable_2g";
     private static final long BITMASK_2G = TelephonyManager.NETWORK_TYPE_BITMASK_GSM
             | TelephonyManager.NETWORK_TYPE_BITMASK_GPRS
             | TelephonyManager.NETWORK_TYPE_BITMASK_EDGE
@@ -134,7 +138,7 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
      * @return this instance after initialization
      */
     public @NonNull Enable2gPreferenceController init(@NonNull Fragment host, int subId,
-                                                      boolean showSummaryAsSimName) {
+            boolean showSummaryAsSimName) {
         mShowSummaryAsSimName = showSummaryAsSimName;
         return init(host, subId);
     }
@@ -231,16 +235,24 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
      */
     @Override
     public int getAvailabilityStatus(int subId) {
-        if (mTelephonyManager == null) {
+        return getAvailabilityStatus(mTelephonyManager, subId);
+    }
+    /**
+     * Static method to standardize availability status checks across both
+     * the preference controller UI and the search indexer.
+     */
+
+    public static int getAvailabilityStatus(TelephonyManager telephonyManager, int subId) {
+        if (telephonyManager == null) {
             Log.w(LOG_TAG, "getAvailabilityStatus: Telephony manager not yet initialized");
             return CONDITIONALLY_UNAVAILABLE;
         }
-        if ((mTelephonyManager.getSupportedRadioAccessFamily() & BITMASK_2G) == 0) {
+        if ((telephonyManager.getSupportedRadioAccessFamily() & BITMASK_2G) == 0) {
             Log.w(LOG_TAG, "getAvailabilityStatus: 2G unsupported");
             return UNSUPPORTED_ON_DEVICE;
         }
-        if (!mTelephonyManager.isRadioInterfaceCapabilitySupported(
-                    mTelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK)) {
+        if (!telephonyManager.isRadioInterfaceCapabilitySupported(
+                TelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK)) {
             Log.w(LOG_TAG, "getAvailabilityStatus: allowed network types bitmask unsupported");
             return UNSUPPORTED_ON_DEVICE;
         }
@@ -419,6 +431,33 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
                     NotificationManager.class);
             notificationManager.cancel(
                     NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + mSubId);
+        }
+    }
+
+
+    public static class Enable2gSearchItem implements MobileNetworkSettingsSearchItem {
+        private final Context mContext;
+
+        public Enable2gSearchItem(Context context) {
+            mContext = context;
+        }
+
+        @Override
+        @Nullable
+        public MobileNetworkSettingsSearchResult getSearchResult(int subId) {
+            TelephonyManager telephonyManager = mContext.getSystemService(TelephonyManager.class)
+                    .createForSubscriptionId(subId);
+
+            if (Enable2gPreferenceController.getAvailabilityStatus(telephonyManager, subId)
+                    != AVAILABLE) {
+                return null;
+            }
+
+            return new MobileNetworkSettingsSearchResult(
+                    KEY_ENABLE_2G,
+                    mContext.getString(R.string.enable_2g_title),
+                    mContext.getString(R.string.enable_2g_summary)
+            );
         }
     }
 }
