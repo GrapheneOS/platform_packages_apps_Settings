@@ -53,6 +53,7 @@ class LiveSafetyCenterViewModel(app: Application) : SafetyCenterViewModel(app) {
     private val _safetyCenterLiveData = SafetyCenterLiveData()
     private val _errorLiveData = MutableLiveData<SafetyCenterErrorDetails>()
     private var changingConfigurations = false
+    override var hasExpandedActiveIssues = false
 
     override val safetyCenterUiLiveData: LiveData<SafetyCenterUiData> by this::_safetyCenterLiveData
 

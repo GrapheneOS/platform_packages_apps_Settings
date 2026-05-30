@@ -803,6 +803,50 @@ class SafetyCenterFragmentTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_SAFETY_CENTER_SHOW_ISSUES_API)
+    fun issuesBannerGroup_withExtraShowIssuesAndFlagEnabled_expandsBannerGroup() {
+        val activeIssue1 = createIssue(id = "issue1", title = "Issue 1", sourceIds = setOf("any"))
+        val activeIssue2 = createIssue(id = "issue2", title = "Issue 2", sourceIds = setOf("any"))
+
+        val intent =
+            Intent(Intent.ACTION_SAFETY_CENTER).apply {
+                putExtra(SafetyCenterManager.EXTRA_SHOW_ISSUES, true)
+            }
+
+        runTestWithIntent(
+            intent,
+            createScData(activeIssues = listOf(activeIssue1, activeIssue2)),
+        ) { fragment ->
+            val bannerGroup =
+                fragment.findPreference<BannerMessagePreferenceGroup>(SAFETY_ISSUES_BANNER_KEY)
+            assertThat(bannerGroup?.isVisible).isTrue()
+            assertThat(bannerGroup?.isActiveSectionExpanded).isTrue()
+        }
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_SAFETY_CENTER_SHOW_ISSUES_API)
+    fun issuesBannerGroup_withExtraShowIssuesAndFlagDisabled_doesNotExpandBannerGroup() {
+        val activeIssue1 = createIssue(id = "issue1", title = "Issue 1", sourceIds = setOf("any"))
+        val activeIssue2 = createIssue(id = "issue2", title = "Issue 2", sourceIds = setOf("any"))
+
+        val intent =
+            Intent(Intent.ACTION_SAFETY_CENTER).apply {
+                putExtra("android.safetycenter.extra.SHOW_ISSUES", true)
+            }
+
+        runTestWithIntent(
+            intent,
+            createScData(activeIssues = listOf(activeIssue1, activeIssue2)),
+        ) { fragment ->
+            val bannerGroup =
+                fragment.findPreference<BannerMessagePreferenceGroup>(SAFETY_ISSUES_BANNER_KEY)
+            assertThat(bannerGroup?.isVisible).isTrue()
+            assertThat(bannerGroup?.isActiveSectionExpanded).isFalse()
+        }
+    }
+
+    @Test
     fun issuesBannerGroup_clickPrimaryActionWithConfirmation_resolvesIssue() {
         val action =
             createIssueAction(
