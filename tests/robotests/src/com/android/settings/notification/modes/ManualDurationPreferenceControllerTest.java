@@ -71,6 +71,15 @@ public class ManualDurationPreferenceControllerTest {
     }
 
     @Test
+    public void testIsAvailable_notIfDisabled() {
+        assertThat(mPrefController.isAvailable(new TestModeBuilder()
+                .makeManualDnd()
+                .setEnabled(false)
+                .build()))
+                .isFalse();
+    }
+
+    @Test
     public void testUpdateState_durationSummary() {
         Settings.Secure.putInt(mContentResolver, Settings.Secure.ZEN_DURATION,
                 45 /* minutes */);

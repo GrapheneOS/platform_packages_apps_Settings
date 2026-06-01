@@ -116,6 +116,14 @@ public final class ZenModePeopleLinkPreferenceControllerTest {
     }
 
     @Test
+    public void testIsAvailable_notIfDisabled() {
+        assertThat(mController.isAvailable(new TestModeBuilder()
+                .setEnabled(false)
+                .build()))
+                .isFalse();
+    }
+
+    @Test
     public void updateState_dnd_enabled() {
         ZenMode dnd = TestModeBuilder.MANUAL_DND;
         mController.updateState(mPreference, dnd);

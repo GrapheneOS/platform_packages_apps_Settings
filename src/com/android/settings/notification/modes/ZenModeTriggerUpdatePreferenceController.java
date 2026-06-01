@@ -24,7 +24,6 @@ import static android.app.AutomaticZenRule.TYPE_TRANSIT;
 import static android.app.Flags.modesUiTransit;
 
 import android.annotation.SuppressLint;
-import android.app.AlertDialog;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.Intent;
@@ -42,7 +41,6 @@ import androidx.preference.Preference;
 
 import com.android.settings.R;
 import com.android.settings.Utils;
-import com.android.settingslib.PrimarySwitchPreference;
 import com.android.settingslib.notification.modes.ZenMode;
 import com.android.settingslib.notification.modes.ZenModeSchedules;
 import com.android.settingslib.notification.modes.ZenModesBackend;
@@ -56,8 +54,6 @@ class ZenModeTriggerUpdatePreferenceController extends AbstractZenModePreference
     private final PackageManager mPackageManager;
     private final ConfigurationActivityHelper mConfigurationActivityHelper;
     private final ZenServiceListing mServiceListing;
-
-    private String mModeName;
 
     ZenModeTriggerUpdatePreferenceController(Context context, String key,
             ZenModesBackend backend) {
@@ -79,7 +75,7 @@ class ZenModeTriggerUpdatePreferenceController extends AbstractZenModePreference
 
     @Override
     public boolean isAvailable(@NonNull ZenMode zenMode) {
-        return !zenMode.isCustomManual() && !zenMode.isManualDnd();
+        return !zenMode.isCustomManual() && !zenMode.isManualDnd() && zenMode.isEnabled();
     }
 
     @Override
@@ -88,14 +84,10 @@ class ZenModeTriggerUpdatePreferenceController extends AbstractZenModePreference
             return;
         }
 
-        mModeName = zenMode.getName();
-        PrimarySwitchPreference triggerPref = (PrimarySwitchPreference) preference;
-        triggerPref.setChecked(zenMode.isEnabled());
-        triggerPref.setOnPreferenceChangeListener(mSwitchChangeListener);
         if (zenMode.isSystemOwned()) {
-            setUpForSystemOwnedTrigger(triggerPref, zenMode);
+            setUpForSystemOwnedTrigger(preference, zenMode);
         } else {
-            setUpForAppTrigger(triggerPref, zenMode);
+            setUpForAppTrigger(preference, zenMode);
         }
     }
 
@@ -195,45 +187,5 @@ class ZenModeTriggerUpdatePreferenceController extends AbstractZenModePreference
         preference.setSummary(summary);
         preference.setIcon(icon);
         preference.setIntent(configurationIntent);
-    }
-
-    private final Preference.OnPreferenceChangeListener mSwitchChangeListener = (p, newValue) -> {
-        confirmChangeEnabled(p, (boolean) newValue);
-        return true;
-    };
-
-    private void confirmChangeEnabled(Preference preference, boolean enabled) {
-        @StringRes int titleFormat = enabled ? R.string.zen_mode_confirm_enable_mode_title
-                : R.string.zen_mode_confirm_disable_mode_title;
-        @StringRes int message = enabled ? R.string.zen_mode_confirm_enable_message
-                : R.string.zen_mode_confirm_disable_message;
-        @StringRes int confirmButton = enabled ? R.string.zen_mode_action_enable
-                : R.string.zen_mode_action_disable;
-
-        new AlertDialog.Builder(mContext)
-                .setTitle(mContext.getString(titleFormat, mModeName))
-                .setMessage(message)
-                .setPositiveButton(confirmButton,
-                        (dialog, which) -> setModeEnabled(enabled))
-                .setNegativeButton(R.string.cancel,
-                        (dialog, which) -> undoToggleSwitch(preference, enabled))
-                .setOnCancelListener(dialog -> undoToggleSwitch(preference, enabled))
-                .show();
-    }
-
-    private void setModeEnabled(boolean enabled) {
-        saveMode((zenMode) -> {
-            if (enabled != zenMode.isEnabled()) {
-                zenMode.setEnabled(enabled);
-            }
-            return zenMode;
-        });
-        getMetricsFeatureProvider().action(mContext, SettingsEnums.ACTION_ZEN_MODE_ENABLE_TOGGLE,
-                enabled);
-    }
-
-    private void undoToggleSwitch(Preference preference, boolean wasSwitchedTo) {
-        PrimarySwitchPreference switchPreference = (PrimarySwitchPreference) preference;
-        switchPreference.setChecked(!wasSwitchedTo);
     }
 }

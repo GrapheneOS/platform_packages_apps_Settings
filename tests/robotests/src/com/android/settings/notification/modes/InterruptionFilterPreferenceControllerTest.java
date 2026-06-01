@@ -66,6 +66,20 @@ public final class InterruptionFilterPreferenceControllerTest {
     }
 
     @Test
+    public void testIsAvailable_notForManualDnd() {
+        assertThat(mController.isAvailable(TestModeBuilder.EXAMPLE)).isTrue();
+        assertThat(mController.isAvailable(TestModeBuilder.MANUAL_DND)).isFalse();
+    }
+
+    @Test
+    public void testIsAvailable_notIfDisabled() {
+        assertThat(mController.isAvailable(new TestModeBuilder()
+                .setEnabled(false)
+                .build()))
+                .isFalse();
+    }
+
+    @Test
     public void updateState_dnd_enabled() {
         TwoStatePreference preference = mock(TwoStatePreference.class);
         ZenMode dnd = TestModeBuilder.MANUAL_DND;
