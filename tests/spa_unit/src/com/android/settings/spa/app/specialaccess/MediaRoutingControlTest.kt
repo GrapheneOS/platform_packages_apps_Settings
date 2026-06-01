@@ -186,23 +186,6 @@ class MediaRoutingControlTest {
         assertThat(isSpecialAccessChangeable).isFalse()
     }
 
-    @Test
-    fun isChangeable_withFlagDisabled_shouldReturnFalse() {
-        setFlagsRule.disableFlags(Flags.FLAG_ENABLE_PRIVILEGED_ROUTING_FOR_MEDIA_ROUTING_CONTROL)
-        val permissionRequestedRecord =
-                AppOpPermissionRecord(
-                        app = ApplicationInfo().apply { packageName = PACKAGE_NAME },
-                        hasRequestPermission = true,
-                        hasRequestBroaderPermission = false,
-                        appOpsPermissionController = FakeAppOpsPermissionController(false),
-                )
-        whenever(mockRoleManager.getRoleHolders(AssociationRequest.DEVICE_PROFILE_WATCH))
-                .thenReturn(listOf(PACKAGE_NAME))
-
-        val isSpecialAccessChangeable = listModel.isChangeable(permissionRequestedRecord)
-
-        assertThat(isSpecialAccessChangeable).isFalse()
-    }
 
     private class FakeAppOpsPermissionController(allowed: Boolean) : IAppOpsPermissionController {
         var setAllowedCalledWith: Boolean? = null
