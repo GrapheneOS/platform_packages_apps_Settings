@@ -114,7 +114,7 @@ flag {
 
 flag {
     name: "default_focus_dialog_fingerprint_enroll"
-    namespace: "android_oobe"
+    namespace: "biometrics_framework"
     description: "Enables setting default focus on the primary action button within dialogs shown by FingerprintEnrolll. This is primarily to ensure visibility with focus ring themes and improve keyboard navigation."
     bug: "505825168"
     metadata {
