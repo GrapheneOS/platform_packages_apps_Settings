@@ -54,6 +54,8 @@ public class ShadowRestrictedLockUtilsInternal {
     private static int sKeyguardDisabledFeatures;
     private static String[] sEcmRestrictedPkgs;
     private static boolean sAccessibilityServiceRestricted;
+    private static EnforcedAdmin sUninstallBlockedAdmin;
+    private static PolicyEnforcementInfo sUninstallBlockedPolicy;
 
     /**
      * Resets the shadow state.
@@ -69,6 +71,8 @@ public class ShadowRestrictedLockUtilsInternal {
         sMteOverridden = false;
         sEcmRestrictedPkgs = new String[0];
         sAccessibilityServiceRestricted = false;
+        sUninstallBlockedAdmin = null;
+        sUninstallBlockedPolicy = null;
     }
 
     @Implementation
@@ -254,5 +258,25 @@ public class ShadowRestrictedLockUtilsInternal {
      */
     public static void setMteIsDisabled(boolean isSet) {
         sMteOverridden = isSet;
+    }
+
+    @Implementation
+    protected static EnforcedAdmin checkIfUninstallBlocked(Context context,
+            String packageName, int userId) {
+        return sUninstallBlockedAdmin;
+    }
+
+    @Implementation
+    protected static PolicyEnforcementInfo checkIfUninstallBlockedByAdminOrSystem(Context context,
+            String packageName, int userId) {
+        return sUninstallBlockedPolicy;
+    }
+
+    public static void setUninstallBlockedAdmin(EnforcedAdmin admin) {
+        sUninstallBlockedAdmin = admin;
+    }
+
+    public static void setUninstallBlockedPolicy(PolicyEnforcementInfo policy) {
+        sUninstallBlockedPolicy = policy;
     }
 }
