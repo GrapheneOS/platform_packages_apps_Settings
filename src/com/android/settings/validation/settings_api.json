@@ -3517,6 +3517,37 @@
       }
     },
     {
+      "screenKey": "launch_by_default",
+      "prefKey": "app_launch_mode_selector",
+      "type": "CustomEnum:com.android.settings.applications.intentpicker.AppLaunchMode",
+      "purpose": "The app launch mode, either open in app or open in browser",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user's preference for those links.",
+          "The app must be installed and enabled, and must not be an instant app or a browser app."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.UPDATE_DOMAIN_VERIFICATION_USER_SELECTION"
+        ],
+        "preconditions": [
+          "The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user's preference for those links.",
+          "The app must be installed and enabled, and must not be an instant app or a browser app."
+        ]
+      }
+    },
+    {
       "screenKey": "long_press_power_pref_screen",
       "prefKey": "gesture_power_menu_long_press_category",
       "type": "CustomEnum:com.android.settings.gestures.LongPressPowerActions",
