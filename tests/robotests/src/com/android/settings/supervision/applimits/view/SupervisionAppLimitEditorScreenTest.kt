@@ -21,12 +21,16 @@ import android.app.settings.SettingsEnums
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.flags.Flags
 import android.content.Context
+import android.content.Intent
+import android.content.pm.InstallSourceInfo
+import android.content.pm.PackageManager
 import android.graphics.Color
 import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.Drawable
 import android.os.Looper.getMainLooper
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
@@ -58,6 +62,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Answers.CALLS_REAL_METHODS
 import org.mockito.kotlin.UseConstructor.Companion.withArguments
+import org.mockito.kotlin.any
 import org.mockito.kotlin.anyOrNull
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
@@ -161,6 +166,110 @@ class SupervisionAppLimitEditorScreenTest {
 
         assertThat(introPreference.title).isEqualTo(testLabel)
         assertThat(introPreference.icon).isEqualTo(testIcon)
+    }
+
+    @Test
+    fun onCreate_updatesAppDetailsPreference_whenAppStoreNotFound_setsFallbackIntent() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val appDetailsPreference = Preference(mockLifeCycleContext)
+        val mockInstallSourceInfo =
+            mock<InstallSourceInfo> { on { installingPackageName } doReturn null }
+        val mockPackageManager =
+            mock<PackageManager> {
+                on { getInstallSourceInfo(testPackageName) } doReturn mockInstallSourceInfo
+                on { resolveActivity(any(), eq(0)) } doReturn null
+            }
+        mockLifeCycleContext.stub {
+            on { packageManager } doReturn mockPackageManager
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppDetailsPreference.KEY)
+            } doReturn appDetailsPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(appDetailsPreference.intent).isNotNull()
+        assertThat(appDetailsPreference.intent?.action)
+            .isEqualTo(Settings.ACTION_APPLICATION_DETAILS_SETTINGS)
+        assertThat(appDetailsPreference.intent?.data.toString())
+            .isEqualTo("package:$testPackageName")
+    }
+
+    @Test
+    fun onCreate_updatesAppDetailsPreference_whenAppStoreFound_setsAppStoreIntent() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val appDetailsPreference = Preference(mockLifeCycleContext)
+        val mockInstallSourceInfo =
+            mock<InstallSourceInfo> { on { installingPackageName } doReturn "com.android.vending" }
+        val mockResolveInfo =
+            android.content.pm.ResolveInfo().apply {
+                activityInfo =
+                    android.content.pm.ActivityInfo().apply {
+                        packageName = "com.android.vending"
+                        name = "com.android.vending.AssetBrowserActivity"
+                    }
+            }
+        val mockPackageManager =
+            mock<PackageManager> {
+                on { getInstallSourceInfo(testPackageName) } doReturn mockInstallSourceInfo
+                on { resolveActivity(any(), eq(0)) } doReturn mockResolveInfo
+            }
+        mockLifeCycleContext.stub {
+            on { packageManager } doReturn mockPackageManager
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppDetailsPreference.KEY)
+            } doReturn appDetailsPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(appDetailsPreference.intent).isNotNull()
+        assertThat(appDetailsPreference.intent?.action).isEqualTo(Intent.ACTION_SHOW_APP_INFO)
+        assertThat(appDetailsPreference.intent?.component?.packageName)
+            .isEqualTo("com.android.vending")
+        assertThat(appDetailsPreference.intent?.getStringExtra(Intent.EXTRA_PACKAGE_NAME))
+            .isEqualTo(testPackageName)
+    }
+
+    @Test
+    fun onCreate_updatesAppDetailsPreference_whenInstallerNotFoundButAppStoreExists_setsFallbackIntent() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val appDetailsPreference = Preference(mockLifeCycleContext)
+        // App has no installer
+        val mockInstallSourceInfo =
+            mock<InstallSourceInfo> { on { installingPackageName } doReturn null }
+        // But Play Store is installed on device and handles ACTION_SHOW_APP_INFO generically
+        val mockResolveInfo =
+            android.content.pm.ResolveInfo().apply {
+                activityInfo =
+                    android.content.pm.ActivityInfo().apply {
+                        packageName = "com.android.vending"
+                        name = "com.android.vending.AssetBrowserActivity"
+                    }
+            }
+        val mockPackageManager =
+            mock<PackageManager> {
+                on { getInstallSourceInfo(testPackageName) } doReturn mockInstallSourceInfo
+                on { resolveActivity(any(), eq(0)) } doReturn mockResolveInfo
+            }
+        mockLifeCycleContext.stub {
+            on { packageManager } doReturn mockPackageManager
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorAppDetailsPreference.KEY)
+            } doReturn appDetailsPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        // Verify it falls back to system App Info instead of opening Play Store generically
+        assertThat(appDetailsPreference.intent).isNotNull()
+        assertThat(appDetailsPreference.intent?.action)
+            .isEqualTo(Settings.ACTION_APPLICATION_DETAILS_SETTINGS)
+        assertThat(appDetailsPreference.intent?.data.toString())
+            .isEqualTo("package:$testPackageName")
     }
 
     @Test
@@ -282,11 +391,7 @@ class SupervisionAppLimitEditorScreenTest {
 
         assertThat(switchPreference.isChecked).isFalse()
         assertThat(switchPreference.summaryOff)
-            .isEqualTo(
-                context.getString(
-                    R.string.supervision_app_limits_blocked_app_summary
-                )
-            )
+            .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
         assertThat(blockedTextPreference.isVisible).isTrue()
     }
 
@@ -437,11 +542,7 @@ class SupervisionAppLimitEditorScreenTest {
         assertThat(result).isTrue()
         assertThat(fragmentManager.findFragmentByTag(SystemAppWarningDialogFragment.TAG)).isNull()
         assertThat(switchPreference.summaryOff)
-            .isEqualTo(
-                context.getString(
-                    R.string.supervision_app_limits_blocked_app_summary
-                )
-            )
+            .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
         assertThat(blockedTextPreference.isVisible).isTrue()
     }
 
