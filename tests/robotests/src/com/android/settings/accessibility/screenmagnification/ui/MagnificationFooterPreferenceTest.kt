@@ -17,6 +17,7 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.content.pm.PackageManager
+import android.hardware.input.InputManager
 import android.icu.text.MessageFormat
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -27,20 +28,31 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityUtil
+import com.android.settings.accessibility.Flags as SettingsFlag
 import com.android.settings.testutils.inflateViewHolder
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.android.settings.testutils.shadow.ShadowInputDevice.makeFullKeyboardInputDevicebyId
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.FooterPreference
 import com.google.common.truth.Truth.assertThat
+import java.util.concurrent.TimeUnit
 import kotlin.toString
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.reset
+import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowPackageManager
 
 @Config(shadows = [SettingsShadowResources::class, ShadowInputDevice::class])
@@ -50,6 +62,7 @@ class MagnificationFooterPreferenceTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val preference = MagnificationFooterPreference(R.string.help_url_magnification)
+    private val mockInputManager = mock<InputManager>()
     private val oneFingerPanningOnDefaultSummary =
         Html.fromHtml(
                 MessageFormat.format(
@@ -132,6 +145,59 @@ class MagnificationFooterPreferenceTest {
     @Test
     fun key() {
         assertThat(preference.key).isEqualTo("html_description")
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER
+    )
+    fun onStart_inputDeviceAdded_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        ShadowLooper.idleMainLooper(1, TimeUnit.SECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @EnableFlags(
+        SettingsFlag.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER
+    )
+    fun onStart_multipleInputDeviceChanges_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        listener.onInputDeviceChanged(1)
+        // Less than DELAY_MS
+        ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS)
+        listener.onInputDeviceRemoved(1)
+        // Pass the full DELAY_MS
+        ShadowLooper.idleMainLooper(1000, TimeUnit.MILLISECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @DisableFlags(
+        SettingsFlag.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER
+    )
+    fun onStart_flagOff_neverRegisterInputDeviceListener() {
+        val mockLifecycleContext = createMockLifecycleContext()
+
+        preference.onStart(mockLifecycleContext)
+
+        verify(mockInputManager, never()).registerInputDeviceListener(any(), any())
     }
 
     @Test
@@ -289,4 +355,10 @@ class MagnificationFooterPreferenceTest {
 
     private fun createFooterPreferenceWidget(): FooterPreference =
         preference.createAndBindWidget<FooterPreference>(context).apply { inflateViewHolder() }
+
+    private fun createMockLifecycleContext(): PreferenceLifecycleContext = mock {
+        on { applicationContext } doReturn context
+        on { contentResolver } doReturn context.contentResolver
+        on { getSystemService(InputManager::class.java) } doReturn mockInputManager
+    }
 }

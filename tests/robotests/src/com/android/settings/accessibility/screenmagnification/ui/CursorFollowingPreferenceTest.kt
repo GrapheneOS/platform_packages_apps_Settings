@@ -18,6 +18,9 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.content.Intent
+import android.hardware.input.InputManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.provider.Settings.Secure.AccessibilityMagnificationCursorFollowingMode
@@ -29,6 +32,7 @@ import androidx.lifecycle.Lifecycle.State.INITIALIZED
 import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.MagnificationCapabilities
 import com.android.settings.accessibility.MagnificationCapabilities.MagnificationMode
 import com.android.settings.accessibility.screenmagnification.dialogs.CursorFollowingModeChooser
@@ -43,10 +47,12 @@ import com.android.settingslib.preference.createAndBindWidget
 import com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_SETUP_FLOW
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameters
+import java.util.concurrent.TimeUnit
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.never
@@ -66,6 +72,7 @@ class CursorFollowingPreferenceTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val preference = CursorFollowingPreference()
+    private val mockInputManager = mock<InputManager>()
 
     @Test
     fun key() {
@@ -230,6 +237,56 @@ class CursorFollowingPreferenceTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_inputDeviceAdded_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        ShadowLooper.idleMainLooper(1, TimeUnit.SECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_multipleInputDeviceChanges_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        listener.onInputDeviceChanged(1)
+        // Less than DELAY_MS
+        ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS)
+        listener.onInputDeviceRemoved(1)
+        // Pass the full DELAY_MS
+        ShadowLooper.idleMainLooper(1000, TimeUnit.MILLISECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_flagOff_neverRegisterInputDeviceListener() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+
+        preference.onStart(mockLifecycleContext)
+
+        verify(mockInputManager, never()).registerInputDeviceListener(any(), any())
+    }
+
+    @Test
     @TestParameters(
         "{inSetupWizard: false, hasConnectedMouse: false, expectedAvailable: false}",
         "{inSetupWizard: false, hasConnectedMouse: true, expectedAvailable: true}",
@@ -271,6 +328,7 @@ class CursorFollowingPreferenceTest {
     private fun createMockLifecycleContext(): PreferenceLifecycleContext = mock {
         on { applicationContext } doReturn context
         on { contentResolver } doReturn context.contentResolver
+        on { getSystemService(InputManager::class.java) } doReturn mockInputManager
     }
 
     private fun setCursorFollowingMode(@AccessibilityMagnificationCursorFollowingMode mode: Int) {
