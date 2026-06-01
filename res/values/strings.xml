@@ -9605,6 +9605,12 @@
     <string name="status_bar_agent_icon_precondition" translatable="false">Requires that the Agent Task feature be supported by the device.</string>
     <string name="status_bar_agent_icon_unsupported" translatable="false">The Agent Task feature is not supported on this device.</string>
 
+    <!-- Header for system icons section in Status Bar settings [CHAR LIMIT=30] -->
+    <string name="system_icons_category">System icons</string>
+
+    <!-- Summary for battery percentage toggle in Status Bar settings [CHAR LIMIT=NONE] -->
+    <string name="battery_percentage_summary_status_bar">Show battery level</string>
+
     <!-- App Info > Notifications: Title for section where notifications summaries can be configured [CHAR LIMIT=80]-->
     <string name="notification_summarization_title">Notification summaries</string>
     <string name="notification_summarization_summary">Get quick recaps of longer messages</string>

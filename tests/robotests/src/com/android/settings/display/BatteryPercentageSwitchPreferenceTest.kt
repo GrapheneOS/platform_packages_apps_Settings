@@ -15,17 +15,26 @@
  */
 package com.android.settings.display
 
+import android.app.Flags
+import android.app.admin.DevicePolicyManager
+import android.content.ComponentName
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.res.Resources
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
+import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.anyInt
@@ -35,9 +44,11 @@ import org.mockito.kotlin.stub
 import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
-@Config(shadows = [ShadowUtils::class])
+@Config(shadows = [ShadowUtils::class, ShadowDevicePolicyManager::class])
 // LINT.IfChange
 class BatteryPercentageSwitchPreferenceTest {
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     private val mockResources = mock<Resources>()
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
@@ -48,6 +59,14 @@ class BatteryPercentageSwitchPreferenceTest {
         }
 
     private val batteryPercentageSwitchPreference = BatteryPercentageSwitchPreference()
+    private lateinit var dpm: DevicePolicyManager
+    private lateinit var shadowDpm: ShadowDevicePolicyManager
+
+    @Before
+    fun setUp() {
+        dpm = appContext.getSystemService(DevicePolicyManager::class.java)!!
+        shadowDpm = ShadowDevicePolicyManager.getShadow()
+    }
 
     @After
     fun tearDown() {
@@ -113,13 +132,61 @@ class BatteryPercentageSwitchPreferenceTest {
         assertThat(switchPreference.isChecked).isFalse()
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun isEnabled_restricted_shouldReturnFalse() {
+        val componentName = ComponentName("test", "test")
+        shadowDpm.setDeviceOwner(componentName)
+        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
+        shadowDpm.setDeviceOwnerUserId(10)
+        dpm.setLockTaskFeatures(componentName, 0)
+
+        assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun isEnabled_notRestricted_shouldReturnTrue() {
+        val componentName = ComponentName("test", "test")
+        shadowDpm.setDeviceOwner(componentName)
+        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
+        shadowDpm.setDeviceOwnerUserId(10)
+        dpm.setLockTaskFeatures(componentName, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO)
+
+        assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isTrue()
+    }
+
+    @Test
+    fun isEnabled_restricted_flagOff_shouldReturnTrue() {
+        val componentName = ComponentName("test", "test")
+        shadowDpm.setDeviceOwner(componentName)
+        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
+        shadowDpm.setDeviceOwnerUserId(10)
+        dpm.setLockTaskFeatures(componentName, 0)
+
+        // Should return true because flag is off and restriction is not applied
+        assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun getEnabledDescription_flagOn_returnsControlledByAdmin() {
+        assertThat(batteryPercentageSwitchPreference.getEnabledDescription())
+            .isEqualTo("Controlled by admin")
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun getEnabledDescription_flagOff_returnsNull() {
+        assertThat(batteryPercentageSwitchPreference.getEnabledDescription()).isNull()
+    }
+
     private fun getSwitchPreferenceCompat(): SwitchPreferenceCompat =
         batteryPercentageSwitchPreference.createAndBindWidget(context)
 
     private fun showBatteryPercentage(on: Boolean) =
-        batteryPercentageSwitchPreference.storage(context).setBoolean(
-                Settings.System.SHOW_BATTERY_PERCENT,
-                on,
-            )
+        batteryPercentageSwitchPreference
+            .storage(context)
+            .setBoolean(Settings.System.SHOW_BATTERY_PERCENT, on)
 }
 // LINT.ThenChange(BatteryPercentagePreferenceControllerTest.java)

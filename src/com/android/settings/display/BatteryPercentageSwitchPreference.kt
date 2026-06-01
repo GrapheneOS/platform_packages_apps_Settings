@@ -15,6 +15,7 @@
  */
 package com.android.settings.display
 
+import android.app.admin.DevicePolicyManager
 import android.app.settings.SettingsEnums.OPEN_BATTERY_PERCENTAGE
 import android.content.Context
 import android.provider.Settings
@@ -26,10 +27,10 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyValueStoreDelegate
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 // LINT.IfChange
 class BatteryPercentageSwitchPreference :
@@ -37,7 +38,7 @@ class BatteryPercentageSwitchPreference :
         KEY,
         purpose = R.string.status_bar_show_battery_percent_purpose,
         R.string.battery_percentage,
-        R.string.battery_percentage_description
+        R.string.battery_percentage_description,
     ),
     PreferenceActionMetricsProvider,
     PreferenceAvailabilityProvider {
@@ -60,6 +61,24 @@ class BatteryPercentageSwitchPreference :
             context.resources.getBoolean(
                 com.android.internal.R.bool.config_battery_percentage_setting_available
             )
+
+    override fun isEnabled(context: Context): Boolean {
+        if (!android.app.Flags.statusBarSettings()) {
+            return super.isEnabled(context)
+        }
+        return Utils.checkIfLockTaskFeatureDisabled(
+            context,
+            DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO,
+            context.userId,
+        ) == null
+    }
+
+    override fun getEnabledDescription(): String? {
+        if (!android.app.Flags.statusBarSettings()) {
+            return super.getEnabledDescription()
+        }
+        return "Controlled by admin"
+    }
 
     override fun getReadPermissions(context: Context) = SettingsSystemStore.getReadPermissions()
 

@@ -133,6 +133,8 @@ import com.android.settings.dashboard.profileselector.ProfileSelectFragment.Prof
 import com.android.settings.flags.Flags;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
+import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.widget.ActionBarShadowController;
 import com.android.settingslib.widget.AdaptiveIcon;
 
@@ -1811,6 +1813,33 @@ public final class Utils extends com.android.settingslib.Utils {
             }
         }
         return str;
+    }
+
+    /**
+     * Checks whether a lock task feature is disabled by policy and returns the admin information.
+     */
+    @Nullable
+    public static EnforcedAdmin checkIfLockTaskFeatureDisabled(Context context,
+            int lockTaskFeature, int userId) {
+        DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+        if (dpm == null) {
+            return null;
+        }
+        EnforcedAdmin admin = RestrictedLockUtilsInternal.getDeviceOwner(context);
+        if (admin == null) {
+            ComponentName profileOwner = dpm.getProfileOwnerAsUser(userId);
+            if (profileOwner != null) {
+                admin = new EnforcedAdmin(profileOwner, null, UserHandle.of(userId));
+            }
+        }
+        if (admin != null) {
+            int flags = dpm.getLockTaskFeatures(admin.component);
+            boolean isRestricted = (flags & lockTaskFeature) == 0;
+            if (isRestricted) {
+                return admin;
+            }
+        }
+        return null;
     }
 
 }

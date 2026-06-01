@@ -18,13 +18,17 @@ package com.android.settings.notification
 
 import android.app.Flags
 import android.app.StatusBarManager
+import android.app.admin.DevicePolicyManager
 import android.provider.Settings
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
+import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 /** Screen API for the second entry point of Status Bar Settings from System settings. */
@@ -40,6 +44,7 @@ class StatusBarSettingsSystemApiScreen :
         // Feature flag check
         flag { Flags.statusBarSettings() || Flags.statusBarAgentIcon() }
 
+        // Agent Icon
         preference(
             key = "status_bar_agent_icon",
             type = AnyBoolean,
@@ -70,6 +75,48 @@ class StatusBarSettingsSystemApiScreen :
                     Settings.Secure.putInt(
                         context.contentResolver,
                         Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+                        if (value) 1 else 0,
+                    )
+                }
+            }
+        }
+
+        // Battery Percentage Toggle
+        preference(
+            key = "battery_percentage",
+            type = AnyBoolean,
+            purpose = R.string.battery_percentage_visibility_toggle_purpose,
+        ) {
+            flag { Flags.statusBarSettings() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            precondition(R.string.enterprise_lock_task_system_info_precondition) {
+                val admin =
+                    Utils.checkIfLockTaskFeatureDisabled(
+                        context,
+                        DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO,
+                        userId,
+                    )
+                if (admin != null) {
+                    EnterpriseRestriction(R.string.disabled_by_admin_summary_text)
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    Settings.System.getInt(
+                        context.contentResolver,
+                        Settings.System.SHOW_BATTERY_PERCENT,
+                        0,
+                    ) != 0
+                }
+            }
+            set {
+                execute { value ->
+                    Settings.System.putInt(
+                        context.contentResolver,
+                        Settings.System.SHOW_BATTERY_PERCENT,
                         if (value) 1 else 0,
                     )
                 }
