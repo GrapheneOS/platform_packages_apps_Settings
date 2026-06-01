@@ -17,6 +17,7 @@
 package com.android.settings.safetycenter
 
 import android.app.Application
+import android.app.KeyguardManager
 import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
@@ -24,11 +25,15 @@ import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricEnrollmentStatus
 import android.hardware.biometrics.BiometricManager
+import android.hardware.biometrics.BiometricPrompt
+import android.os.Bundle
+import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.text.Spannable
 import android.text.style.BulletSpan
+import android.view.View
 import androidx.core.net.toUri
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.lifecycle.Lifecycle
@@ -47,6 +52,7 @@ import com.android.settings.TestUtils
 import com.android.settings.safetycenter.ui.AppLockFragment
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
@@ -66,10 +72,19 @@ import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowKeyguardManager
 import org.robolectric.shadows.ShadowLooper
 
 @RunWith(RobolectricTestParameterInjector::class)
-@Config(shadows = [ShadowUtils::class, SettingsShadowResources::class])
+@Config(
+    shadows =
+        [
+            ShadowUtils::class,
+            SettingsShadowResources::class,
+            ShadowKeyguardManager::class,
+            ShadowAppLockAuthHelper::class,
+        ]
+)
 class AppLockFragmentTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
     @get:Rule val intentsRule = IntentsRule()
@@ -79,7 +94,7 @@ class AppLockFragmentTest {
 
     private lateinit var application: Application
     private lateinit var closeable: AutoCloseable
-    private lateinit var featureFactory: FakeFeatureFactory
+    private lateinit var shadowKeyguardManager: ShadowKeyguardManager
 
     @Before
     fun setUp() {
@@ -91,7 +106,11 @@ class AppLockFragmentTest {
         // implemented
         shadowOf(application).setSystemService(Context.BIOMETRIC_SERVICE, biometricManager)
 
-        featureFactory = FakeFeatureFactory.setupForTest()
+        val keyguardManager = application.getSystemService(KeyguardManager::class.java)!!
+        shadowKeyguardManager = shadowOf(keyguardManager)
+        ShadowAppLockAuthHelper.reset()
+
+        val featureFactory = FakeFeatureFactory.setupForTest()
         whenever(featureFactory.securityFeatureProvider.getLockPatternUtils(any()))
             .thenReturn(lockPatternUtils)
 
@@ -103,12 +122,16 @@ class AppLockFragmentTest {
     @After
     fun tearDown() {
         ShadowUtils.reset()
+        ShadowAppLockAuthHelper.reset()
         closeable.close()
     }
 
-    private fun runTest(testBlock: (AppLockFragment) -> Unit) {
+    private fun runTest(args: Bundle? = null, testBlock: (AppLockFragment) -> Unit) {
         val scenario =
-            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
         scenario.onFragment { fragment ->
             ShadowLooper.idleMainLooper()
             testBlock(fragment)
@@ -323,6 +346,120 @@ class AppLockFragmentTest {
             val expectedTitleFingerprint =
                 application.getString(R.string.app_lock_intro_auth_fp_pin)
             assertThat(introPreference?.title.toString()).isEqualTo(expectedTitleFingerprint)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun launch_preAuthenticated_doesNotShowBiometricPromptAndViewVisible() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        runTest(args) { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+    }
+
+    @Test
+    fun launch_notPreAuthenticated_showsBiometricPromptAndViewInvisible() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        runTest { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+            assertThat(ShadowAppLockAuthHelper.lastCallback).isNotNull()
+            assertThat(fragment.view?.visibility).isEqualTo(View.INVISIBLE)
+        }
+    }
+
+    @Test
+    fun onStop_resetsAuth_showsBiometricPromptAndViewInvisibleOnRestart() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            ShadowLooper.idleMainLooper()
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+            assertThat(fragment.view?.visibility).isEqualTo(View.INVISIBLE)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun rotation_preservesAuthAndViewVisible() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+
+        scenario.recreate()
+
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun launch_deviceInsecure_showsContentWithoutPrompt() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        ShadowAppLockAuthHelper.reset()
+
+        runTest { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+    }
+
+    @Test
+    fun onAuthError_finishesActivity() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+            assertThat(ShadowAppLockAuthHelper.lastCallback).isNotNull()
+
+            // Trigger error
+            ShadowAppLockAuthHelper.lastCallback!!.onAuthenticationError(
+                BiometricPrompt.BIOMETRIC_ERROR_USER_CANCELED,
+                "User cancelled",
+            )
+            ShadowLooper.idleMainLooper()
+
+            assertThat(fragment.activity?.isFinishing).isTrue()
         }
         scenario.close()
     }
