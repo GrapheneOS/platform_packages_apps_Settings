@@ -29,7 +29,9 @@ import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.view.View.AccessibilityDelegate;
 import android.view.ViewGroup;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.ArrayAdapter;
 import android.widget.TextView;
 
@@ -189,6 +191,15 @@ public class ChooseLockTypeDialogFragment extends InstrumentedDialogFragment
             textView.setText(mController.getTitle(lock));
             textView.setCompoundDrawablesRelativeWithIntrinsicBounds(
                     getIconForScreenLock(context, lock), null, null, null);
+
+            textView.setAccessibilityDelegate(new AccessibilityDelegate() {
+                @Override
+                public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                    super.onInitializeAccessibilityNodeInfo(host, info);
+                    info.setClassName(android.widget.Button.class.getName());
+                }
+            });
+
             return view;
         }
 
