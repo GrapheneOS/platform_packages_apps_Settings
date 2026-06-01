@@ -183,11 +183,20 @@
             settings:searchable="false"
             settings:controller="com.android.settings.accessibility.FlashNotificationsPreferenceController" />
 
+        <Preference
+            android:key="status_bar_settings"
+            android:order="23"
+            android:title="@string/status_bar_settings_title"
+            android:fragment="com.android.settings.notification.StatusBarSettings"
+            settings:controller="com.android.settings.notification.StatusBarSettingsPreferenceController" />
+
+
         <com.android.settingslib.RestrictedPreference
             android:key="app_and_notif_cell_broadcast_settings"
-            android:order="23"
+            android:order="24"
             android:title="@string/cell_broadcast_settings"
             settings:useAdminDisabledSummary="true">
+
             <intent
                 android:action="android.intent.action.MAIN"
                 android:targetPackage="@string/config_cell_broadcast_receiver_package"
