@@ -16,22 +16,27 @@
 
 package com.android.settings.applications.intentpicker
 
+import android.Manifest.permission.UPDATE_DOMAIN_VERIFICATION_USER_SELECTION
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.content.pm.verify.domain.DomainVerificationManager
 import android.os.UserHandle
+import android.util.Log
 import com.android.settings.R
 import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settingslib.applications.AppUtils
 import com.android.settingslib.metadata.ProvidePreferenceScreen
-import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
+import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 
 // LINT.IfChange
 @ProvidePreferenceScreen(AppLaunchApiScreen.KEY, parameterized = true)
@@ -45,9 +50,7 @@ class AppLaunchApiScreen :
     init {
         flag { Flags.catalystMigration26q2() }
 
-        // UI-only as this has no preferences and the OpenByDefaultStateSource provides this
-        // information.
-        tags(APP_FUNCTION_APPS, UI_ONLY_PREFERENCE)
+        tags(APP_FUNCTION_APPS)
 
         parameters {
             parameter(
@@ -112,10 +115,88 @@ class AppLaunchApiScreen :
                 else -> Allowed
             }
         }
+
+        preference(
+            key = RADIO_PREFERENCE_KEY,
+            purpose = R.string.app_launch_mode_selector_purpose,
+            type =
+                CustomEnum(
+                    AppLaunchMode::class,
+                    R.string.app_launch_mode_selector_customenum_description,
+                ),
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.app_launch_preference_preconditions) {
+                val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
+                val domainVerificationManager =
+                    context.getSystemService(DomainVerificationManager::class.java)
+                val userState =
+                    IntentPickerUtils.getDomainVerificationUserState(
+                        domainVerificationManager,
+                        packageName,
+                    )
+                if (userState != null) {
+                    Allowed
+                } else {
+                    Custom(
+                        R.string.app_launch_preference_disabled,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
+                }
+            }
+
+            get {
+                execute {
+                    val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
+                    val domainVerificationManager =
+                        context.getSystemService(DomainVerificationManager::class.java)
+                    val userState =
+                        IntentPickerUtils.getDomainVerificationUserState(
+                            domainVerificationManager,
+                            packageName,
+                        )
+                    if (userState?.isLinkHandlingAllowed == true) {
+                        AppLaunchMode.OPEN_IN_APP
+                    } else {
+                        AppLaunchMode.OPEN_IN_BROWSER
+                    }
+                }
+            }
+
+            set {
+                permissions(UPDATE_DOMAIN_VERIFICATION_USER_SELECTION)
+                execute { value ->
+                    val packageName = parameters.getRequired(ARG_PACKAGE_NAME)
+                    val domainVerificationManager =
+                        context.getSystemService(DomainVerificationManager::class.java)
+                    val allowed = value == AppLaunchMode.OPEN_IN_APP
+                    try {
+                        domainVerificationManager?.setDomainVerificationLinkHandlingAllowed(
+                            packageName,
+                            allowed,
+                        )
+                    } catch (e: PackageManager.NameNotFoundException) {
+                        Log.w(TAG, "setRadioPreference: ${e.message}")
+                    }
+                }
+            }
+        }
     }
 
     companion object {
+        private const val TAG = "AppLaunchApiScreen"
         const val KEY = "launch_by_default"
+        internal const val RADIO_PREFERENCE_KEY = "app_launch_mode_selector"
+        internal const val OPEN_IN_APP_VALUE = 0
+        internal const val OPEN_IN_BROWSER_VALUE = 1
     }
 }
+
 // LINT.ThenChange(AppLaunchSettings.java, ../appinfo/AppOpenByDefaultPreferenceController.java)
+
+internal enum class AppLaunchMode(override val asApiValue: Int, override val purpose: Int) :
+    EnumApiWithRes<Int> {
+    OPEN_IN_APP(AppLaunchApiScreen.OPEN_IN_APP_VALUE, R.string.app_launch_open_in_app),
+    OPEN_IN_BROWSER(AppLaunchApiScreen.OPEN_IN_BROWSER_VALUE, R.string.app_launch_open_in_browser),
+}

@@ -425,6 +425,8 @@
     <string name="see_all_apps_purpose" translatable="false">Provides a complete list of all installed applications, enabling users to find and access management settings for specific apps.</string>
     <string name="app_launch_screen_purpose" translatable="false">Allows the user to manage whether the app automatically intercepts and opens specific supported web links (URLs) directly, bypassing the web browser.</string>
     <string name="app_parameter_purpose" translatable="false">The package to configure.</string>
+    <string name="app_launch_mode_selector_purpose" translatable="false">The app launch mode, either open in app or open in browser</string>
+    <string name="app_launch_mode_selector_customenum_description" translatable="false">Options for app launch mode</string>
     <string name="alarm_volume_purpose" translatable="false">The system volume level for alarms. Higher is louder.</string>
     <string name="assistant_volume_purpose" translatable="false">The volume level for assistant. Higher is louder.</string>
     <string name="audio_category_purpose" translatable="false">audio_category</string>
