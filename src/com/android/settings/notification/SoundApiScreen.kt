@@ -16,28 +16,32 @@
 
 package com.android.settings.notification
 
+import android.app.admin.DevicePolicyManager
 import android.content.Context
 import android.os.Vibrator
 import android.provider.Settings.Secure
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SoundApiScreen.KEY)
-class SoundApiScreen : PreferencesApiScreen(
-    key = KEY,
-    topLevelSettingsCategory = Category.SOUND,
-    fragment = SoundSettings::class,
-    purpose = R.string.sound_screen_purpose_api,
-    alreadyPartiallyMigrated = SoundScreen::class,
-) {
+class SoundApiScreen :
+    PreferencesApiScreen(
+        key = KEY,
+        topLevelSettingsCategory = Category.SOUND,
+        fragment = SoundSettings::class,
+        purpose = R.string.sound_screen_purpose_api,
+        alreadyPartiallyMigrated = SoundScreen::class,
+    ) {
     init {
         flag { Flags.catalystMigration26q2() }
 
@@ -56,15 +60,37 @@ class SoundApiScreen : PreferencesApiScreen(
                 }
             }
 
+            precondition(R.string.enterprise_lock_task_system_info_precondition) {
+                val admin =
+                    Utils.checkIfLockTaskFeatureDisabled(
+                        context,
+                        DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO,
+                        userId,
+                    )
+                if (admin != null) {
+                    EnterpriseRestriction(R.string.disabled_by_admin_summary_text)
+                } else {
+                    Allowed
+                }
+            }
+
             get {
                 execute {
-                    Secure.getInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 0 /*default off*/) != 0
+                    Secure.getInt(
+                        context.contentResolver,
+                        Secure.STATUS_BAR_SHOW_VIBRATE_ICON,
+                        0, // Default off
+                    ) != 0
                 }
             }
 
             set {
                 execute { value ->
-                    Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, if (value) 1 else 0)
+                    Secure.putInt(
+                        context.contentResolver,
+                        Secure.STATUS_BAR_SHOW_VIBRATE_ICON,
+                        if (value) 1 else 0,
+                    )
                 }
             }
         }

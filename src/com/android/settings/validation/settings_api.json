@@ -3282,12 +3282,14 @@
       "get": {
         "permissions": [],
         "preconditions": [
+          "The IT admin's Lock Task Mode policy must allow showing system information in the status bar.",
           "This device must have a vibration motor."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
+          "The IT admin's Lock Task Mode policy must allow showing system information in the status bar.",
           "This device must have a vibration motor."
         ]
       }

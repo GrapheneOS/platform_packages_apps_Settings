@@ -9607,6 +9607,10 @@
     <string name="mute_icon_title_status_bar">Mute</string>
     <!-- Summary for mute icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
     <string name="mute_icon_summary_status_bar">Show when device is muted</string>
+    <!-- Title for vibrate icon toggle in Status Bar settings [CHAR LIMIT=30] -->
+    <string name="vibrate_icon_title_status_bar">Vibrate</string>
+    <!-- Summary for vibrate icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
+    <string name="vibrate_icon_summary_status_bar">Show when device is set to vibrate</string>
     <!-- App Info > Notifications: Title for section where notifications summaries can be configured [CHAR LIMIT=80]-->
     <string name="notification_summarization_title">Notification summaries</string>
     <string name="notification_summarization_summary">Get quick recaps of longer messages</string>
