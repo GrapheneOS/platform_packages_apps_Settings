@@ -249,11 +249,12 @@ public class SimPinToggleViewModel extends AndroidViewModel {
     private class IccLockCallback implements FutureCallback<PinResult> {
         @Override
         public void onSuccess(PinResult result) {
-            if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT) {
+            int attemptsRemaining = result.getAttemptsRemaining();
+            if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT
+                    && attemptsRemaining > 0) {
                 mUiActionRequest.setValue(
                         new SimPinViewModelEvent<>(
-                                new ActionRequest.ShowIncorrectPinDialog(
-                                        result.getAttemptsRemaining())));
+                                new ActionRequest.ShowIncorrectPinDialog(attemptsRemaining)));
             } else if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
                 finishFlow();
             } else {

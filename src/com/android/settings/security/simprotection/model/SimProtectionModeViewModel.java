@@ -257,12 +257,14 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                 new FutureCallback<PinResult>() {
                     @Override
                     public void onSuccess(PinResult result) {
-                        if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT) {
+                        int attemptsRemaining = result.getAttemptsRemaining();
+                        if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT
+                                && attemptsRemaining > 0) {
                             mUiActionRequest.setValue(
                                     new RoutedSimPinViewModelEvent<>(
                                             mActiveFlow,
                                             new ActionRequest.ShowIncorrectPinDialog(
-                                                    result.getAttemptsRemaining())));
+                                                    attemptsRemaining)));
                         } else if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
                             finishFlow();
                         } else {
@@ -286,12 +288,14 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                 new FutureCallback<PinResult>() {
                     @Override
                     public void onSuccess(PinResult result) {
-                        if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT) {
+                        int attemptsRemaining = result.getAttemptsRemaining();
+                        if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT
+                                && attemptsRemaining > 0) {
                             mUiActionRequest.setValue(
                                     new RoutedSimPinViewModelEvent<>(
                                             mActiveFlow,
                                             new ActionRequest.ShowIncorrectPinDialog(
-                                                    result.getAttemptsRemaining())));
+                                                    attemptsRemaining)));
                         } else if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
                             enrollToAutoPinManagement(pin);
                         } else {

@@ -157,12 +157,20 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
                     @Override
                     public void onSuccess(PinResult result) {
                         if (result.getResult() != PinResult.PIN_RESULT_TYPE_SUCCESS) {
+                            int attemptsRemaining = result.getAttemptsRemaining();
+                            if (attemptsRemaining < 1) {
+                                // At this point, the device would have automatically locked, no
+                                // need to show the dialog.
+                                handleEntryCancelled();
+                                return;
+                            }
+
                             mDialogRequest.setValue(
                                     new SimPinViewModelEvent<>(
                                             new DialogRequest(
                                                     State.ENTER_CURRENT_PIN,
                                                     ErrorType.INCORRECT_PIN,
-                                                    result.getAttemptsRemaining())));
+                                                    attemptsRemaining)));
                         } else {
                             mPinChangeResult.setValue(new SimPinViewModelEvent<>(result));
                         }
