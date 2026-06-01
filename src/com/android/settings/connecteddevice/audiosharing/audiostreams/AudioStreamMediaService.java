@@ -87,6 +87,8 @@ public class AudioStreamMediaService extends Service {
     private static final String LEAVE_BROADCAST_TEXT = "Leave Broadcast";
     private static final String CHANNEL_ID = "bluetooth_notification_channel";
     private static final String DEFAULT_DEVICE_NAME = "";
+    @VisibleForTesting
+    static final String EXTRA_BROADCAST_NAME = "com.android.bluetooth.extra.BROADCAST_NAME";
     private static final int STATIC_PLAYBACK_DURATION = 100;
     private static final int STATIC_PLAYBACK_POSITION = 30;
     private static final int ZERO_PLAYBACK_SPEED = 0;
@@ -145,7 +147,7 @@ public class AudioStreamMediaService extends Service {
     private boolean mHysteresisModeFixAvailable;
     private int mBroadcastId;
     private int mSourceId;
-    private String mCurrentProgramInfo;
+    private String mCurrentProgramInfo = "";
     @VisibleForTesting
     @Nullable
     Map<BluetoothDevice, LocalBluetoothLeBroadcastSourceState> mStateByDevice;
@@ -340,7 +342,7 @@ public class AudioStreamMediaService extends Service {
         mCurrentProgramInfo = resolvedProgramInfo;
 
         String broadcastName = getBroadcastName(device, sourceId, resolvedProgramInfo);
-        MediaSession.Token token = getOrCreateLocalMediaSession(broadcastName);
+        MediaSession.Token token = getOrCreateLocalMediaSession(resolvedProgramInfo, broadcastName);
         startForeground(NOTIFICATION_ID,
                 buildNotification(token, resolvedProgramInfo, broadcastName));
     }
@@ -375,17 +377,33 @@ public class AudioStreamMediaService extends Service {
         updateMediaSessionAndNotify(device, sourceId, programInfo);
     }
 
-    private MediaSession.Token getOrCreateLocalMediaSession(String title) {
+    private void updateMetadataAndExtras(String programInfo, String broadcastName) {
+        if (mLocalSession == null) {
+            return;
+        }
+        String title = programInfo;
+        if (title.isEmpty()) {
+            title = broadcastName;
+        }
+        mLocalSession.setMetadata(
+                new MediaMetadata.Builder()
+                        .putString(MediaMetadata.METADATA_KEY_TITLE, title)
+                        .putString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE, broadcastName)
+                        .putLong(MediaMetadata.METADATA_KEY_DURATION, STATIC_PLAYBACK_DURATION)
+                        .build());
+        Bundle extras = new Bundle();
+        extras.putString(EXTRA_BROADCAST_NAME, broadcastName);
+        mLocalSession.setExtras(extras);
+    }
+
+    private MediaSession.Token getOrCreateLocalMediaSession(
+            String programInfo, String broadcastName) {
         if (mLocalSession != null) {
             return mLocalSession.getSessionToken();
         }
         mLocalSession = new MediaSession(this, TAG);
-        mLocalSession.setMetadata(
-                new MediaMetadata.Builder()
-                        .putString(MediaMetadata.METADATA_KEY_TITLE, title)
-                        .putString(MediaMetadata.METADATA_KEY_DISPLAY_SUBTITLE, mCurrentProgramInfo)
-                        .putLong(MediaMetadata.METADATA_KEY_DURATION, STATIC_PLAYBACK_DURATION)
-                        .build());
+        updateMetadataAndExtras(programInfo, broadcastName);
+
         mLocalSession.setActive(true);
         mLocalSession.setPlaybackState(getPlaybackState());
         mMediaSessionCallback = new MediaSessionCallback();
@@ -470,7 +488,7 @@ public class AudioStreamMediaService extends Service {
     }
 
     private Notification buildNotification(
-            MediaSession.Token token, @Nullable String programInfo, String broadcastName) {
+            MediaSession.Token token, String programInfo, String broadcastName) {
         String deviceName = getDeviceName();
         Notification.MediaStyle mediaStyle = new Notification.MediaStyle().setMediaSession(token);
         if (deviceName != null && !deviceName.isEmpty()) {
@@ -479,7 +497,8 @@ public class AudioStreamMediaService extends Service {
         }
         boolean isStreaming = isAnyDeviceStreaming();
         CharSequence contentText;
-        if (isStreaming && programInfo != null && !Objects.equals(programInfo, broadcastName)) {
+        if (isStreaming && !programInfo.isEmpty()
+                && !Objects.equals(programInfo, broadcastName)) {
             contentText = programInfo;
         } else {
             int textResId =
@@ -490,6 +509,7 @@ public class AudioStreamMediaService extends Service {
                 new Notification.Builder(this, CHANNEL_ID)
                         .setSmallIcon(com.android.settingslib.R.drawable.ic_bt_le_audio_sharing)
                         .setStyle(mediaStyle)
+                        .setContentTitle(broadcastName)
                         .setContentText(contentText)
                         .setSilent(true);
         return notificationBuilder.build();
@@ -505,11 +525,7 @@ public class AudioStreamMediaService extends Service {
         mCurrentProgramInfo = resolvedProgramInfo;
 
         String broadcastName = getBroadcastName(device, sourceId, resolvedProgramInfo);
-        mLocalSession.setMetadata(new MediaMetadata.Builder()
-                .putString(MediaMetadata.METADATA_KEY_TITLE, broadcastName)
-                .putString(MediaMetadata.METADATA_KEY_DISPLAY_SUBTITLE, resolvedProgramInfo)
-                .putLong(MediaMetadata.METADATA_KEY_DURATION, STATIC_PLAYBACK_DURATION)
-                .build());
+        updateMetadataAndExtras(resolvedProgramInfo, broadcastName);
         mLocalSession.setPlaybackState(getPlaybackState());
         mNotificationManager.notify(NOTIFICATION_ID,
                 buildNotification(
@@ -518,7 +534,9 @@ public class AudioStreamMediaService extends Service {
 
     private String getBroadcastName(BluetoothDevice sink, int sourceId, String programInfo) {
         if (mLeBroadcastAssistant == null || sink == null) {
-            return programInfo;
+            return !programInfo.isEmpty()
+                    ? programInfo
+                    : DEFAULT_BROADCAST_NAME;
         }
         var metadata = mLeBroadcastAssistant.getSourceMetadata(sink, sourceId);
         if (metadata == null || metadata.getBroadcastId() != mBroadcastId

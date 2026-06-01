@@ -16,6 +16,7 @@
 
 package com.android.settings.connecteddevice.audiosharing.audiostreams;
 
+import static com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamMediaService.EXTRA_BROADCAST_NAME;
 import static com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamMediaService.LEAVE_BROADCAST_ACTION;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcast.EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA;
 import static com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState.DECRYPTION_FAILED;
@@ -28,6 +29,7 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyBoolean;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.anyLong;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
@@ -56,6 +58,7 @@ import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.content.res.Resources;
+import android.media.MediaMetadata;
 import android.media.session.ISession;
 import android.media.session.ISessionController;
 import android.media.session.MediaSessionManager;
@@ -118,6 +121,7 @@ public class AudioStreamMediaServiceTest {
     private static final String PROGRAM_INFO = "Test Program Info";
     private static final String PROGRAM_INFO_INITIAL = "Initial Program Info";
     private static final String PROGRAM_INFO_UPDATED = "Updated Program Info";
+    private static final String DEFAULT_BROADCAST_NAME = "Broadcast";
     @Mock private Resources mResources;
     @Mock private LocalBluetoothManager mLocalBtManager;
     @Mock private LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
@@ -280,7 +284,7 @@ public class AudioStreamMediaServiceTest {
     }
 
     @Test
-    public void onStartCommand_programInfoEqualsBroadcastName_fallbackNotificationText() {
+    public void onStartCommand_metadataNull_fallsBackToProgramInfo() {
         mAudioStreamMediaService.onCreate();
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(null);
         doReturn("Listening now").when(mAudioStreamMediaService)
@@ -298,6 +302,10 @@ public class AudioStreamMediaServiceTest {
                 ArgumentCaptor.forClass(Notification.class);
         verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
         var notification = notificationCapture.getValue();
+
+        CharSequence contentTitle = notification.extras.getCharSequence(Notification.EXTRA_TITLE);
+        assertThat(contentTitle).isNotNull();
+        assertThat(contentTitle.toString()).isEqualTo(programInfo);
 
         CharSequence contentText = notification.extras.getCharSequence(Notification.EXTRA_TEXT);
         assertThat(contentText).isNotNull();
@@ -326,9 +334,348 @@ public class AudioStreamMediaServiceTest {
         verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
         var notification = notificationCapture.getValue();
 
+        CharSequence contentTitle = notification.extras.getCharSequence(Notification.EXTRA_TITLE);
+        assertThat(contentTitle).isNotNull();
+        assertThat(contentTitle.toString()).isEqualTo(BROADCAST_NAME);
+
         CharSequence contentText = notification.extras.getCharSequence(Notification.EXTRA_TEXT);
+        assertThat(contentText).isNotNull();
         assertThat(contentText.toString()).isEqualTo(programInfo);
     }
+
+    @Test
+    public void onStartCommand_hasProgramInfo_setsTitleAndExtras() throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = PROGRAM_INFO;
+        Intent intent = new Intent();
+        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
+                        new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(programInfo);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(BROADCAST_NAME);
+
+        ArgumentCaptor<Bundle> extrasCaptor = ArgumentCaptor.forClass(Bundle.class);
+        verify(mISession).setExtras(extrasCaptor.capture());
+        Bundle capturedExtras = extrasCaptor.getValue();
+        assertThat(capturedExtras.getString(EXTRA_BROADCAST_NAME))
+                .isEqualTo(BROADCAST_NAME);
+    }
+
+    @Test
+    public void onStartCommand_emptyProgramInfo_fallsBackToBroadcastName() throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+        doReturn("Listening now").when(mAudioStreamMediaService)
+                .getString(com.android.settings.R.string.audio_streams_listening_now);
+
+        String programInfo = "";
+        Intent intent = new Intent();
+        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
+                        new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(BROADCAST_NAME);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(BROADCAST_NAME);
+
+        ArgumentCaptor<Bundle> extrasCaptor = ArgumentCaptor.forClass(Bundle.class);
+        verify(mISession).setExtras(extrasCaptor.capture());
+        Bundle capturedExtras = extrasCaptor.getValue();
+        assertThat(capturedExtras.getString(EXTRA_BROADCAST_NAME))
+                .isEqualTo(BROADCAST_NAME);
+
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
+        verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
+        var notification = notificationCapture.getValue();
+
+        CharSequence contentTitle = notification.extras.getCharSequence(Notification.EXTRA_TITLE);
+        assertThat(contentTitle).isNotNull();
+        assertThat(contentTitle.toString()).isEqualTo(BROADCAST_NAME);
+
+        CharSequence contentText = notification.extras.getCharSequence(Notification.EXTRA_TEXT);
+        assertThat(contentText).isNotNull();
+        assertThat(contentText.toString()).isEqualTo("Listening now");
+    }
+
+    @Test
+    public void onStartCommand_nullAssistantAndEmptyProgramInfo_fallsBackToDefault()
+            throws RemoteException {
+        when(mLocalBluetoothProfileManager.getLeAudioBroadcastAssistantProfile()).thenReturn(null);
+        mAudioStreamMediaService.onCreate();
+        doReturn("Listening now")
+                .when(mAudioStreamMediaService)
+                .getString(com.android.settings.R.string.audio_streams_listening_now);
+
+        String programInfo = "";
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
+        verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
+        var notification = notificationCapture.getValue();
+
+        CharSequence contentTitle = notification.extras.getCharSequence(Notification.EXTRA_TITLE);
+        assertThat(contentTitle).isNotNull();
+        assertThat(contentTitle.toString()).isEqualTo(DEFAULT_BROADCAST_NAME);
+    }
+
+    @Test
+    public void onStartCommand_nullAssistantHasProgramInfo_usesProgramInfo()
+            throws RemoteException {
+        when(mLocalBluetoothProfileManager.getLeAudioBroadcastAssistantProfile()).thenReturn(null);
+        mAudioStreamMediaService.onCreate();
+
+        String programInfo = PROGRAM_INFO;
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(programInfo);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(programInfo);
+
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
+        verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
+        var notification = notificationCapture.getValue();
+
+        CharSequence contentTitle = notification.extras.getCharSequence(Notification.EXTRA_TITLE);
+        assertThat(contentTitle).isNotNull();
+        assertThat(contentTitle.toString()).isEqualTo(programInfo);
+    }
+
+    @Test
+    public void onStartCommand_metadataNullAndEmptyProgramInfo_fallsBackToDefault()
+            throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(null);
+        doReturn("Listening now")
+                .when(mAudioStreamMediaService)
+                .getString(com.android.settings.R.string.audio_streams_listening_now);
+
+        String programInfo = "";
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+    }
+
+    @Test
+    public void onStartCommand_wrongBroadcastId_fallsBackToProgramInfo() throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(2); // Wrong ID
+        when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = PROGRAM_INFO;
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(programInfo);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(programInfo);
+    }
+
+    @Test
+    public void onStartCommand_wrongBroadcastIdAndEmptyProgramInfo_fallsBackToDefault()
+            throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(2); // Wrong ID
+        when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = "";
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+    }
+
+    @Test
+    public void onStartCommand_metadataNameNull_fallsBackToProgramInfo() throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn(null); // Null Name
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = PROGRAM_INFO;
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(programInfo);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(programInfo);
+    }
+
+    @Test
+    public void onStartCommand_metadataNameNullAndEmptyProgramInfo_fallsBackToDefault()
+            throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn(null); // Null Name
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = "";
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+    }
+
+    @Test
+    public void onStartCommand_metadataNameEmpty_fallsBackToProgramInfo() throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn(""); // Empty Name
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = PROGRAM_INFO;
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(programInfo);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(programInfo);
+    }
+
+    @Test
+    public void onStartCommand_metadataNameEmptyAndEmptyProgramInfo_fallsBackToDefault()
+            throws RemoteException {
+        mAudioStreamMediaService.onCreate();
+        BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
+        when(metadata.getBroadcastId()).thenReturn(1);
+        when(metadata.getBroadcastName()).thenReturn(""); // Empty Name
+        when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
+
+        String programInfo = "";
+        Intent intent = new Intent();
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
+
+        mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
+
+        ArgumentCaptor<MediaMetadata> metadataCaptor = ArgumentCaptor.forClass(MediaMetadata.class);
+        verify(mISession).setMetadata(metadataCaptor.capture(), anyLong(), anyString());
+        MediaMetadata capturedMetadata = metadataCaptor.getValue();
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+        assertThat(capturedMetadata.getString(MediaMetadata.METADATA_KEY_DISPLAY_TITLE))
+                .isEqualTo(DEFAULT_BROADCAST_NAME);
+    }
+
 
     @Test
     public void onStartCommand_decryptionFailed_stopSelf() {
