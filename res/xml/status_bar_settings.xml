@@ -20,6 +20,29 @@
     android:title="@string/status_bar_settings_title">
 
     <PreferenceCategory
+        android:key="notification_icons_category"
+        android:title="@string/notification_icons_category"
+        settings:controller="com.android.settings.notification.NotificationIconsPreferenceController">
+
+        <com.android.settingslib.RestrictedSelectorWithWidgetPreference
+            android:key="notification_icons_show_all"
+            android:title="@string/status_bar_notification_icons_show_all"
+            android:summary="@string/status_bar_notification_icons_show_all_summary" />
+
+        <com.android.settingslib.RestrictedSelectorWithWidgetPreference
+            android:key="notification_icons_hide_silent"
+            android:title="@string/status_bar_notification_icons_hide_silent"
+            android:summary="@string/status_bar_notification_icons_hide_silent_summary" />
+
+        <com.android.settingslib.RestrictedSelectorWithWidgetPreference
+            android:key="notification_icons_show_none"
+            android:title="@string/status_bar_notification_icons_show_none"
+            android:summary="@string/status_bar_notification_icons_show_none_summary" />
+
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:title="@string/system_icons_category">
 
         <SwitchPreferenceCompat

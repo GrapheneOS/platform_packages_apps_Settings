@@ -1020,6 +1020,7 @@
     <string name="battery_percentage_visibility_toggle_purpose" translatable="false">Control whether the battery percentage text is shown next to the battery icon in the status bar.</string>
     <string name="mute_icon_visibility_toggle_purpose" translatable="false">Control visibility of the mute icon, which indicates if the phone is set to silent or mute.</string>
     <string name="vibrate_icon_visibility_toggle_purpose" translatable="false">Control visibility of the vibrate icon, which indicates if the phone is set to vibrate mode.</string>
+    <string name="notification_icons_status_visibility_toggle_purpose" translatable="false">Control visibility of notification icons in the status bar (e.g. show all, hide silent, or show none).</string>
     <!-- Status Bar settings end -->
     <!-- App Pinning Screen API -->
     <string name="screen_pinning_settings_screen_purpose" translatable="false">Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.</string>

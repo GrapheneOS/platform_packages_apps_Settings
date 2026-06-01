@@ -4638,6 +4638,26 @@
       }
     },
     {
+      "screenKey": "status_bar_settings_notification_screen",
+      "prefKey": "notification_icons_status",
+      "type": "AnyInt",
+      "purpose": "Control visibility of notification icons in the status bar (e.g. show all, hide silent, or show none).",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Restricted by Lock Task Mode policy"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Restricted by Lock Task Mode policy"
+        ]
+      }
+    },
+    {
       "screenKey": "status_bar_settings_system_screen",
       "prefKey": "battery_percentage",
       "type": "AnyBoolean",

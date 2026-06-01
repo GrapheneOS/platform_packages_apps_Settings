@@ -17,10 +17,17 @@
 package com.android.settings.notification
 
 import android.app.Flags
+import android.app.admin.DevicePolicyManager
+import android.provider.Settings
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
+import com.android.settingslib.metadata.preferencesapi.types.AnyInt
 
 @ProvidePreferenceScreen(StatusBarSettingsNotificationApiScreen.KEY)
 class StatusBarSettingsNotificationApiScreen :
@@ -33,6 +40,48 @@ class StatusBarSettingsNotificationApiScreen :
     init {
         // Feature flag check
         flag { Flags.statusBarSettings() }
+
+        // Notification Icons Tri-State
+        preference(
+            key = "notification_icons_status",
+            type = AnyInt,
+            purpose = R.string.notification_icons_status_visibility_toggle_purpose,
+        ) {
+            flag { Flags.statusBarSettings() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            precondition(R.string.enterprise_lock_task_precondition) {
+                val admin =
+                    Utils.checkIfLockTaskFeatureDisabled(
+                        context,
+                        DevicePolicyManager.LOCK_TASK_FEATURE_NOTIFICATIONS,
+                        userId,
+                    )
+                if (admin != null) {
+                    EnterpriseRestriction(R.string.disabled_by_admin_summary_text)
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    Settings.Secure.getInt(
+                        context.contentResolver,
+                        Settings.Secure.NOTIFICATION_ICONS_STATUS,
+                        Settings.Secure.NOTIFICATION_ICONS_HIDE_SILENT,
+                    )
+                }
+            }
+            set {
+                execute { value ->
+                    Settings.Secure.putInt(
+                        context.contentResolver,
+                        Settings.Secure.NOTIFICATION_ICONS_STATUS,
+                        value,
+                    )
+                }
+            }
+        }
     }
 
     companion object {

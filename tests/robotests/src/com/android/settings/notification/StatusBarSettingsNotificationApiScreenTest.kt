@@ -17,22 +17,31 @@
 package com.android.settings.notification
 
 import android.app.Flags
+import android.app.admin.DevicePolicyManager
+import android.content.ComponentName
 import android.content.Context
+import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.EnterpriseRestrictionException
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(shadows = [ShadowDevicePolicyManager::class])
 class StatusBarSettingsNotificationApiScreenTest {
 
     @get:Rule val setFlagsRule = SetFlagsRule()
@@ -40,10 +49,15 @@ class StatusBarSettingsNotificationApiScreenTest {
     private lateinit var context: Context
     private lateinit var tester: ApiTester
     private lateinit var screen: StatusBarSettingsNotificationApiScreen
+    private lateinit var dpm: DevicePolicyManager
+    private lateinit var shadowDpm: ShadowDevicePolicyManager
 
     @Before
     fun setUp() {
         context = ApplicationProvider.getApplicationContext()
+        dpm = context.getSystemService(DevicePolicyManager::class.java)!!
+        shadowDpm = ShadowDevicePolicyManager.getShadow()
+
         screen = StatusBarSettingsNotificationApiScreen()
         tester = ApiTester(screen, context)
     }
@@ -78,5 +92,37 @@ class StatusBarSettingsNotificationApiScreenTest {
     @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun getScreen_flagOff_returnsNull() {
         assertThat(tester.getScreen()).isNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun get_notificationIconsStatus_returnsDefault() {
+        val value = tester.get("notification_icons_status") as Int
+        assertThat(value).isEqualTo(1) // Default hide silent
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun set_notificationIconsStatus_updatesSetting() {
+        tester.set("notification_icons_status", 2)
+        val setting =
+            Settings.Secure.getInt(
+                context.contentResolver,
+                Settings.Secure.NOTIFICATION_ICONS_STATUS,
+                -1,
+            )
+        assertThat(setting).isEqualTo(2)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun get_notificationIconsStatus_restricted_throwsException() {
+        val adminComponent = ComponentName("com.android.test", "TestAdminReceiver")
+        shadowDpm.setDeviceOwner(adminComponent)
+        shadowDpm.setDeviceOwnerComponentOnAnyUser(adminComponent)
+        shadowDpm.setDeviceOwnerUserId(UserHandle.myUserId())
+        dpm.setLockTaskFeatures(adminComponent, 0) // Disable notifications
+
+        assertFailsWith<EnterpriseRestrictionException> { tester.get("notification_icons_status") }
     }
 }
