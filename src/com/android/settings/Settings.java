@@ -686,6 +686,7 @@ public class Settings extends SettingsActivity {
     public static class FlashNotificationsActivity extends SettingsActivity { /* empty */ }
     public static class NotificationBundlesActivity extends SettingsActivity { /* empty */ }
     public static class NotificationSummarizationActivity extends SettingsActivity { /* empty */ }
+    public static class NotificationHighlightsActivity extends SettingsActivity { /* empty */ }
 
     public static class AudioStreamsDashboardActivity extends SettingsActivity { /* empty */ }
 
