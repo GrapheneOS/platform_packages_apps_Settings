@@ -23,7 +23,6 @@ import android.util.Log;
 import com.android.settings.applications.appcompat.UserAspectRatioBackupHelper;
 import com.android.settings.applications.appcompat.UserAspectRatioManager;
 import com.android.settings.flags.Flags;
-import com.android.settings.i18n.RegionalCustomizationFeatureProvider;
 import com.android.settings.inputmethod.TouchpadThreeFingerTapLaunchingAppBackupHelper;
 import com.android.settings.inputmethod.TouchpadThreeFingerTapUtils;
 import com.android.settings.onboarding.OnboardingFeatureProvider;
@@ -38,7 +37,6 @@ public class SettingsBackupHelper extends BackupAgentHelper {
     public static final String SOUND_BACKUP_HELPER = "SoundSettingsBackup";
     public static final String ACCESSIBILITY_APPEARANCE_BACKUP_HELPER =
             "AccessibilityAppearanceSettingsBackup";
-    public static final String MOVEMENT_BACKUP_HELPER = "MovementSettingsBackup";
     private static final String USER_ASPECT_RATIO_BACKUP_HELPER = "UserAspectRatioSettingsBackup";
     private static final String TOUCHPAD_THREE_FINGER_TAP_LAUNCHING_APP_BACKUP_HELPER =
             "TouchpadThreeFingerTapLaunchingAppBackup";
@@ -49,8 +47,7 @@ public class SettingsBackupHelper extends BackupAgentHelper {
         BackupRestoreStorageManager.getInstance(this).addBackupAgentHelpers(this);
         OnboardingFeatureProvider onboardingFeatureProvider =
                 FeatureFactory.getFeatureFactory().getOnboardingFeatureProvider();
-        RegionalCustomizationFeatureProvider regionalCustomizationFeatureProvider =
-                FeatureFactory.getFeatureFactory().getRegionalCustomizationFeatureProvider();
+
 
         if (onboardingFeatureProvider != null) {
             addHelper(SOUND_BACKUP_HELPER, onboardingFeatureProvider.
@@ -63,13 +60,6 @@ public class SettingsBackupHelper extends BackupAgentHelper {
                         this, this.getBackupRestoreEventLogger()));
         }
 
-        if (Flags.movementSettingsBackupEnabled()) {
-            if (regionalCustomizationFeatureProvider != null) {
-                addHelper(MOVEMENT_BACKUP_HELPER,
-                        regionalCustomizationFeatureProvider.getMovementBackupHelper(
-                            this, this.getBackupRestoreEventLogger()));
-            }
-        }
 
         if (UserAspectRatioManager.isFeatureEnabled(getApplicationContext())) {
             // Since the aconfig flag below is read-only, this class would not compile, and tests
