@@ -199,4 +199,24 @@ class StatusBarSettingsSystemApiScreenTest {
 
         assertFailsWith<EnterpriseRestrictionException> { tester.get("battery_percentage") }
     }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun get_muteIcon_returnsDefault() {
+        val value = tester.get("mute_icon") as Boolean
+        assertThat(value).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun set_muteIcon_updatesSetting() {
+        tester.set("mute_icon", false)
+        val setting =
+            Settings.Secure.getInt(
+                context.contentResolver,
+                Settings.Secure.STATUS_BAR_SHOW_MUTE_ICON,
+                -1,
+            )
+        assertThat(setting).isEqualTo(0)
+    }
 }
