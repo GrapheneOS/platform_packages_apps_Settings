@@ -19,7 +19,6 @@ package com.android.settings.accessibility.shortcuts.ui
 import android.content.Context
 import android.hardware.input.InputManager
 import android.view.KeyEvent
-import android.view.accessibility.Flags
 import androidx.preference.Preference
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
 import com.android.settings.R
@@ -59,10 +58,9 @@ class TopRowKeyShortcutPreference(context: Context, targets: Set<String>) :
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
-        // Should only be available if feature flag is available AND if there is an attached
-        // keyboard with an a11y key or the setting is enabled.
-        return Flags.enableA11yTopRowShortcut() &&
-            com.android.hardware.input.Flags.enableNew26q2Keycodes() &&
+        // Should only be available if there is an attached keyboard with an a11y key or the setting
+        // is enabled.
+        return com.android.hardware.input.Flags.enableNew26q2Keycodes() &&
             isTopRowKeyShortcutAvailable(context)
     }
 
