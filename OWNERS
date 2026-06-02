@@ -22,6 +22,7 @@ scottjonathan@google.com #{LAST_RESORT_SUGGESTION}
 lbill@google.com #{LAST_RESORT_SUGGESTION}
 liulinn@google.com #{LAST_RESORT_SUGGESTION}
 wengsu@google.com #{LAST_RESORT_SUGGESTION}
+tomhsu@google.com #{LAST_RESORT_SUGGESTION}
 zhibinliu@google.com #{LAST_RESORT_SUGGESTION}
 
 # Exempt resource files (because they are in a flat directory and too hard to manage via OWNERS)
