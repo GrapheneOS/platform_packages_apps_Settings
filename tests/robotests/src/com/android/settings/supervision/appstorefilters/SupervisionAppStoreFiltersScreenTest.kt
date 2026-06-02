@@ -115,23 +115,37 @@ class SupervisionAppStoreFiltersScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun preferenceGroupExists() {
+        addAppStoreActivity(
+            componentName = ComponentName("com.example.appstore", "Activity"),
+            label = "App Store",
+            hasInstallPackagesPermission = true,
+            iconId = R.drawable.ic_apps_library,
+        )
         supervisionAppStoreFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             val preferenceGroup =
                 fragment.findPreference<PreferenceGroup>(
                     SupervisionAppStoreFiltersScreen.SUPERVISION_APP_STORE_FILTERS_GROUP
                 )
             assertThat(preferenceGroup).isNotNull()
+            assertThat(preferenceGroup!!.isVisible).isTrue()
         }
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun footerPreference() {
+        addAppStoreActivity(
+            componentName = ComponentName("com.example.appstore", "Activity"),
+            label = "App Store",
+            hasInstallPackagesPermission = true,
+            iconId = R.drawable.ic_apps_library,
+        )
         supervisionAppStoreFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             val footerPreference: FooterPreference =
                 fragment.findPreference(SupervisionAppStoreFiltersFooterPreference.KEY)!!
 
             assertThat(footerPreference).isNotNull()
+            assertThat(footerPreference.isVisible).isTrue()
             val context = footerPreference.context
             val learnMoreLink =
                 context.getString(R.string.supervision_app_store_filters_learn_more_link)
@@ -171,6 +185,32 @@ class SupervisionAppStoreFiltersScreenTest {
             val intent = shadowOf(fragment.activity).nextStartedActivity
             assertThat(intent.dataString).isEqualTo(learnMoreLink)
             assertThat(intent.action).isEqualTo(Intent.ACTION_VIEW)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_ZERO_STATE_PREFERENCE)
+    fun noAppStores_showsZeroState_hidesGroupAndFooter() {
+        supervisionAppStoreFiltersScreen.launchFragmentScenario().onFragment { fragment ->
+            val preferenceGroup =
+                fragment.findPreference<PreferenceGroup>(
+                    SupervisionAppStoreFiltersScreen.SUPERVISION_APP_STORE_FILTERS_GROUP
+                )
+            val footerPreference =
+                fragment.findPreference<Preference>(SupervisionAppStoreFiltersFooterPreference.KEY)
+            val zeroStatePreference =
+                fragment.findPreference<Preference>(
+                    SupervisionAppStoreFiltersZeroStatePreference.KEY
+                )
+            val topIntroPreference =
+                fragment.findPreference<TopIntroPreference>(
+                    SupervisionAppStoreFiltersTopIntroPreference.KEY
+                )
+
+            assertThat(preferenceGroup?.isVisible).isFalse()
+            assertThat(footerPreference?.isVisible).isFalse()
+            assertThat(topIntroPreference?.isVisible).isFalse()
+            assertThat(zeroStatePreference?.isVisible).isTrue()
         }
     }
 

@@ -509,6 +509,7 @@
     <string name="supervision_app_store_filters_purpose" translatable="false">Allows parents or guardians to manage app content maturity filters for supervised accounts by providing links to relevant app stores.</string>
     <string name="supervision_app_store_filters_group_purpose" translatable="false">supervision_app_store_filters_group</string>
     <string name="supervision_app_store_filters_intro_purpose" translatable="false">supervision_app_store_filters_intro</string>
+    <string name="supervision_app_store_filters_zero_state_purpose" translatable="false">supervision_app_store_filters_zero_state</string>
     <string name="supervision_manage_all_apps_purpose" translatable="false">Allows parents to view and manage installed apps on a child\'s device.</string>
     <string name="supervision_manage_all_apps_sort_spinner_purpose" translatable="false">Allows parents to sort the list of installed apps on a child\'s device by name, installation time, or time spent today.</string>
     <string name="supervision_manage_all_apps_filter_spinner_purpose" translatable="false">Allows parents to filter the list of installed apps on a child\'s device by blocked and app limits set.</string>
