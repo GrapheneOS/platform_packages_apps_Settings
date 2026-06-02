@@ -497,8 +497,6 @@ class A11yActivityScreenTest {
         CatalystFlagProviderFactory.setProvider(
             object : CatalystFlagProvider {
                 override fun catalystUseKeyParameters() = value
-
-                override fun settingsCatalystInfraUpdate26q4() = false
             }
         )
     }

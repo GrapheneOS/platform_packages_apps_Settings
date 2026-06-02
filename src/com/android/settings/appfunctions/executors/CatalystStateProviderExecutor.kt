@@ -27,10 +27,8 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
-import com.android.settings.fuelgauge.AdvancedPowerUsageDetailScreen
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.getStorage
-import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceHierarchyNode
@@ -391,9 +389,7 @@ class CatalystStateProviderExecutor(
                 markStringAsExternalData(value as String)
             }
 
-            metadata.valueType == List::class.java &&
-                metadata is ApiPreference<*, *> &&
-                CatalystFlagProviderFactory.getInstance().settingsCatalystInfraUpdate26q4() -> {
+            metadata.valueType == List::class.java && metadata is ApiPreference<*, *> -> {
                 val apiPref = metadata as ApiPreference<List<Any>, List<Any>>
                 (value as? List<Any>)?.let(apiPref.type.externalType::toString)
             }
