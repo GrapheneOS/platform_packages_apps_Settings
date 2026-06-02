@@ -69,6 +69,13 @@
             android:title="@string/permissions_usage_title"
             settings:controller="com.android.settings.privacy.PrivacyHubPreferenceController"
             settings:keywords="@string/safety_center_permission_usage_search_terms"/>
+        <Preference
+            android:key="app_lock_page"
+            android:title="@string/app_lock_page_title"
+            android:summary="@string/app_lock_page_summary"
+            android:fragment="com.android.settings.safetycenter.ui.AppLockFragment"
+            settings:controller="com.android.settings.safetycenter.ui.AppLockPreferenceController"
+            settings:keywords="@string/app_lock_search_terms"/>
         <com.android.settingslib.safetycenter.SafetySourcePreference
             android:key="private_space"
             settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"

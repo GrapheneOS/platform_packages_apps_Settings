@@ -195,6 +195,7 @@ import com.android.settings.regionalpreferences.NumberingSystemLocaleListFragmen
 import com.android.settings.regionalpreferences.RegionPickerFragment;
 import com.android.settings.regionalpreferences.TemperatureUnitFragment;
 import com.android.settings.safetycenter.MoreSecurityPrivacyFragment;
+import com.android.settings.safetycenter.ui.AppLockFragment;
 import com.android.settings.safetycenter.ui.SafetyCenterFragment;
 import com.android.settings.safetycenter.ui.SafetyCenterQsFragment;
 import com.android.settings.security.ContentProtectionPreferenceFragment;
@@ -438,6 +439,7 @@ public class SettingsGateway {
             SafetyCenterQsFragment.class.getName(),
             AudioStreamsDashboardFragment.class.getName(),
             SystemHighlightPreferenceFragment.class.getName(),
+            AppLockFragment.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
