@@ -61,10 +61,7 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment
     public @NonNull Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
         String message = null;
         if (mSuccess) {
-            message =
-                    getContext().getResources().getString(R.string.sim_platform_managed_pin_value)
-                            + " "
-                            + mPin;
+            message = getContext().getString(R.string.sim_platform_managed_pin_value, mPin);
         } else {
             message =
                     getContext()

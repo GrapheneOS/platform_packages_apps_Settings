@@ -18,6 +18,9 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/sim_lock_settings">
 
+    <com.android.settingslib.widget.TopIntroPreference
+        android:title="@string/sim_protection_page_header" />
+
     <!-- First SIM Slot (slot_index = 0) -->
     <PreferenceCategory android:key="category_sim_card_slot_0">
         <SwitchPreferenceCompat
@@ -41,6 +44,7 @@
         <Preference
             android:key="esim_conversion_0"
             android:title="@string/convert_to_esim_title"
+            android:summary="@string/convert_to_esim_summary"
             settings:controller="com.android.settings.network.telephony.ConvertToEsimPreferenceController"/>
     </PreferenceCategory>
 
@@ -67,7 +71,11 @@
         <Preference
             android:key="esim_conversion_1"
             android:title="@string/convert_to_esim_title"
+            android:summary="@string/convert_to_esim_summary"
             settings:controller="com.android.settings.network.telephony.ConvertToEsimPreferenceController"/>
     </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:title="@string/sim_protection_page_footer" />
 
 </PreferenceScreen>

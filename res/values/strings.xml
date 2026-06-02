@@ -3499,11 +3499,21 @@
     <string name="sim_lock_settings">SIM lock settings</string>
     <!-- Security & screen lock settings screen, SIM lock setting option name  [CHAR LIMIT=40] -->
     <string name="sim_lock_settings_category">SIM lock</string>
+    <!-- Title of the page that offers manual and automatic SIM protection  [CHAR LIMIT=60] -->
+    <string name="sim_protection_title">SIM protection</string>
+    <!-- Header of the SIM protection settings page.  [CHAR LIMIT=NONE] -->
+    <string name="sim_protection_page_header">You can protect your SIM card with a PIN, so it can\u2019t be used if removed from this device</string>
+    <!-- Summary of the "Convert to eSim" preference in the SIM protection settings page  [CHAR LIMIT=80] -->
+    <string name="convert_to_esim_summary">eSIM can\u2019t be removed from this device</string>
+    <!-- Footer text for the SIM protection settings page  [CHAR LIMIT=NONE] -->
+    <string name="sim_protection_page_footer">When you protect your SIM card with a PIN, it will automatically lock when you restart or factory reset your device, or remove the card from your device.\n\nAn eSIM can only be protected using manual unlock.\n\nEmergency calling is available even if your SIM is locked.</string>
     <!-- Security & screen lock settings screen, SIM card lock setting summary when on [CHAR LIMIT=NONE] -->
     <!-- SIM lock settings screen, setting check box label  [CHAR LIMIT=40] -->
     <string name="sim_pin_toggle">Lock SIM</string>
     <!-- SIM card lock settings screen, setting option name to change the SIM PIN  [CHAR LIMIT=40] -->
     <string name="sim_pin_change">Change SIM PIN</string>
+    <!-- Summary of the preference for changing the SIM PIN  [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_change_summary">Set a new PIN for your SIM card</string>
     <!-- SIM card lock settings screen, SIM PIN dialog message instruction  [CHAR LIMIT=40] -->
     <string name="sim_enter_pin">SIM PIN</string>
     <!-- SIM lock settings screen, SIM PIN dialog message instruction  [CHAR LIMIT=40] -->
@@ -3533,12 +3543,12 @@
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_cancel">Cancel</string>
 
-    <!-- More security and Privacy, SIM protection setting option name  [CHAR LIMIT=40] -->
-    <string name="automatic_sim_lock_settings_title">Protect SIM card</string>
     <!-- More security and Privacy, SIM protection setting screen title  [CHAR LIMIT=40] -->
     <string name="automatic_sim_lock_protection">SIM lock protection mode</string>
     <!-- SIM protection settings screen, primary setting for turning on automatic PIN management. [CHAR LIMIT=40] -->
-    <string name="sim_auto_pin_management_toggle">Lock SIM</string>
+    <string name="sim_auto_pin_management_toggle">Require SIM PIN</string>
+    <!-- SIM protection settings screen, primary setting for turning on manual PIN management for an eSIM. [CHAR LIMIT=40] -->
+    <string name="esim_pin_management_toggle">Require eSIM PIN</string>
     <!-- SIM protection settings screen, primary setting, description for automatic PIN management on [CHAR LIMIT=NONE] -->
     <string name="sim_pin_auto_management_on">Managed by Android</string>
     <!-- SIM protection settings screen, primary setting, description for auto PIN management off [CHAR LIMIT=NONE] -->
@@ -3548,11 +3558,13 @@
     <!-- Enrollment into the automatic SIM card PIN management feature failed. [CHAR LIMIT=NONE] -->
     <string name="sim_enrollment_failed">Enrollment failed</string>
     <!-- Automatic SIM lock protection screen, preference to show the platform-managed PIN. [CHAR LIMIT=NONE] -->
-    <string name="sim_display_platform_managed_pin_title">Show Android-managed PIN</string>
+    <string name="sim_display_platform_managed_pin_title">View SIM PIN</string>
+    <!-- Automatic SIM lock protection screen, summary of the preference to show the platform-managed PIN. [CHAR LIMIT=NONE] -->
+    <string name="sim_display_platform_managed_pin_summary">View the PIN set by your device</string>
     <!-- Dialog for showing the platform-managed PIN, title. [CHAR LIMIT=40] -->
-    <string name="sim_display_platform_managed_pin">Android-managed PIN</string>
+    <string name="sim_display_platform_managed_pin">Your SIM is now protected</string>
     <!-- Dialog for showing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
-    <string name="sim_platform_managed_pin_value">Value of the Android-managed PIN: </string>
+    <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings.</string>
     <!-- Dialog for showing the platform-managed PIN, text when there's a failure. [CHAR LIMIT=NONE] -->
     <string name="sim_platform_managed_pin_failure">Failed getting PIN</string>
     <!-- Automatic SIM card lock protection screen, preference summary when nothing is set. [CHAR LIMIT=NONE] -->
@@ -3574,9 +3586,13 @@
     <!-- Protecting SIM card via PIN, enrolling into automatic or manual management. [CHAR LIMIT=NONE] -->
     <string name="choose_sim_pin_protection_mode">Choose SIM protection mode</string>
     <!-- Protecting SIM card via PIN, manual management mode. [CHAR LIMIT=NONE] -->
-    <string name="sim_pin_protection_mode_manual">Manual</string>
+    <string name="sim_pin_protection_mode_manual">Manual unlock</string>
+    <!-- Summary of the manual sim pin protection mode [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_protection_mode_manual_summary">You set a SIM PIN and enter it to unlock your SIM card</string>
     <!-- Protecting SIM card via PIN, automatic management mode. [CHAR LIMIT=NONE] -->
-    <string name="sim_pin_protection_mode_automatic">Automatic (Android-managed)</string>
+    <string name="sim_pin_protection_mode_automatic">Automatic unlock</string>
+    <!-- Summary of the automatic sim pin protection mode [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_protection_mode_automatic_summary">Your device sets a SIM PIN and unlocks the SIM card when you unlock the device</string>
     <!-- Dialog for entering the SIM PIN, title. [CHAR LIMIT=NONE] -->
     <string name="provide_new_sim_pin_title">Set a new SIM PIN</string>
     <!-- Dialog for entering the SIM PIN, text. [CHAR LIMIT=NONE] -->
@@ -3597,6 +3613,7 @@
     <string name="first_sim_card_slot_title">First SIM card slot</string>
     <!-- The title for the second SIM card slot preference. [CHAR LIMIT=NONE] -->
     <string name="second_sim_card_slot_title">Second SIM card slot</string>
+
 
     <!-- Title asking user if they wish to change the default sim for cellular data.  [CHAR LIMIT=40] -->
     <string name="sim_change_data_title">

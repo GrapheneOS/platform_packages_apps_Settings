@@ -32,6 +32,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.lifecycle.LifecycleOwner;
 import androidx.lifecycle.ViewModelProvider;
+import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreferenceCompat;
 
@@ -328,7 +329,9 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         // Automatic PIN management as well as manual PIN management: Show this preference as
         // available but not the other one.
         if (getPreferenceKey().startsWith(AUTO_PIN_KEY)
-                && Flags.enableAutoSimPinUi() && isAutoPinAllowed && !isEmbeddedSim) {
+                && Flags.enableAutoSimPinUi()
+                && isAutoPinAllowed
+                && !isEmbeddedSim) {
             return AVAILABLE;
         }
 
@@ -359,10 +362,14 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
+
+        Preference activePreference = null;
         if (getPreferenceKey().startsWith(AUTO_PIN_KEY)) {
             mPrimarySwitchPreference = screen.findPreference(getPreferenceKey());
+            activePreference = mPrimarySwitchPreference;
         } else if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY)) {
             mSwitchPreference = screen.findPreference(getPreferenceKey());
+            activePreference = mSwitchPreference;
         } else {
             Log.e(TAG, "Ambiguous preference key: " + getPreferenceKey());
             return;
@@ -371,6 +378,13 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         if (!mSubscriptionManager.isValidSubscriptionId(mSubId)) {
             Log.w(TAG, "invalid subscription, returning.");
             return;
+        }
+
+        if (activePreference != null) {
+            activePreference.setTitle(
+                    isEmbedded()
+                            ? R.string.esim_pin_management_toggle
+                            : R.string.sim_auto_pin_management_toggle);
         }
 
         setPreferenceSummary(getSummary());
