@@ -9,14 +9,6 @@ flag {
 }
 
 flag {
-    name: "movement_settings_backup_enabled"
-    namespace: "globalintl"
-    description: "Feature flag for B&R movement settings"
-    bug: "423570215"
-    is_fixed_read_only: true
-}
-
-flag {
     name: "owl_v2_enabled"
     namespace: "globalintl"
     description: "Feature flag for online wipe in Settings factory reset flow"
