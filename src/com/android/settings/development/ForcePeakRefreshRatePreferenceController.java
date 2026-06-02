@@ -105,7 +105,6 @@ public class ForcePeakRefreshRatePreferenceController extends DeveloperOptionsPr
         final float peakRefreshRate = Settings.System.getFloat(mContext.getContentResolver(),
             Settings.System.MIN_REFRESH_RATE, NO_CONFIG);
 
-        return Math.round(peakRefreshRate) == Math.round(mPeakRefreshRate)
-                || Float.isInfinite(peakRefreshRate);
+        return Math.round(peakRefreshRate) >= Math.round(mPeakRefreshRate);
     }
 }

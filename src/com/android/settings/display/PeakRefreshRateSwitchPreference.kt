@@ -30,13 +30,13 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyValueStoreDelegate
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlin.math.roundToInt
 
 // LINT.IfChange
@@ -78,8 +78,7 @@ class PeakRefreshRateSwitchPreference :
     override val sensitivityLevel
         get() = SensitivityLevel.NO_SENSITIVITY
 
-    override val availabilityDescription =
-        "The device must support smooth display settings."
+    override val availabilityDescription = "The device must support smooth display settings."
 
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
@@ -134,7 +133,7 @@ class PeakRefreshRateSwitchPreference :
         }
 
         private fun Float.refreshRateAsBoolean(context: Context) =
-            this.isInfinite() || roundToInt() == context.peakRefreshRate.roundToInt()
+            roundToInt() >= context.peakRefreshRate.roundToInt()
 
         override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) =
             when {

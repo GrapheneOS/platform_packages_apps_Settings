@@ -160,7 +160,7 @@ public class PeakRefreshRatePreferenceControllerTest {
     }
 
     @Test
-    public void isChecked_default_returnTrue() {
+    public void isChecked_defaultEqual_returnTrue() {
         mController.mPeakRefreshRate = 88f;
         when(mDeviceConfigDisplaySettings.getDefaultPeakRefreshRate())
                 .thenReturn(mController.mPeakRefreshRate);
@@ -169,11 +169,19 @@ public class PeakRefreshRatePreferenceControllerTest {
     }
 
     @Test
-    public void isChecked_default_returnFalse() {
+    public void isChecked_defaultLower_returnFalse() {
         mController.mPeakRefreshRate = 88f;
         when(mDeviceConfigDisplaySettings.getDefaultPeakRefreshRate()).thenReturn(60f);
 
         assertThat(mController.isChecked()).isFalse();
+    }
+
+    @Test
+    public void isChecked_defaultHigher_returnTrue() {
+        mController.mPeakRefreshRate = 88f;
+        when(mDeviceConfigDisplaySettings.getDefaultPeakRefreshRate()).thenReturn(1000f);
+
+        assertThat(mController.isChecked()).isTrue();
     }
 
     @Test

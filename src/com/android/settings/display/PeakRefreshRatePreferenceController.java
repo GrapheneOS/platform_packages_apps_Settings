@@ -102,8 +102,7 @@ public class PeakRefreshRatePreferenceController extends TogglePreferenceControl
                         mContext.getContentResolver(),
                         Settings.System.PEAK_REFRESH_RATE,
                         getDefaultPeakRefreshRate());
-        return Math.round(peakRefreshRate) == Math.round(mPeakRefreshRate)
-                || Float.isInfinite(peakRefreshRate);
+        return Math.round(peakRefreshRate) >= Math.round(mPeakRefreshRate);
     }
 
     @Override
