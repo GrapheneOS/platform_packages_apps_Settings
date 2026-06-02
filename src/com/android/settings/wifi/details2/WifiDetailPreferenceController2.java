@@ -51,6 +51,7 @@ import android.telephony.SubscriptionManager;
 import android.text.TextUtils;
 import android.util.Log;
 import android.widget.Toast;
+import android.widget.TextView;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.core.text.BidiFormatter;
@@ -944,6 +945,11 @@ public class WifiDetailPreferenceController2 extends AbstractPreferenceControlle
                 .setMessage(message)
                 .create();
         dialog.show();
+        // Ensure the dialog title is announced as a heading by TalkBack for accessibility.
+        final TextView titleView = dialog.findViewById(com.android.internal.R.id.alertTitle);
+        if (titleView != null) {
+            titleView.setAccessibilityHeading(true);
+        }
     }
 
     /**
