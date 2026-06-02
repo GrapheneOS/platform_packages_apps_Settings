@@ -114,6 +114,10 @@ public class AudioStreamMediaServiceTest {
     private static final String DEVICE_ADDRESS = "00:A1:A1:A1:A1:A1";
     private static final String CHANNEL_ID = "bluetooth_notification_channel";
     private static final String DEVICE_NAME = "name";
+    private static final String BROADCAST_NAME = "My Broadcast Name";
+    private static final String PROGRAM_INFO = "Test Program Info";
+    private static final String PROGRAM_INFO_INITIAL = "Initial Program Info";
+    private static final String PROGRAM_INFO_UPDATED = "Updated Program Info";
     @Mock private Resources mResources;
     @Mock private LocalBluetoothManager mLocalBtManager;
     @Mock private LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
@@ -282,7 +286,7 @@ public class AudioStreamMediaServiceTest {
         doReturn("Listening now").when(mAudioStreamMediaService)
                 .getString(com.android.settings.R.string.audio_streams_listening_now);
 
-        String programInfo = "Test Program Info";
+        String programInfo = PROGRAM_INFO;
         Intent intent = new Intent();
         intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
                 new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
@@ -306,10 +310,10 @@ public class AudioStreamMediaServiceTest {
 
         BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
         when(metadata.getBroadcastId()).thenReturn(1);
-        when(metadata.getBroadcastName()).thenReturn("Different Broadcast Name");
+        when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
 
-        String programInfo = "Test Program Info";
+        String programInfo = PROGRAM_INFO;
         Intent intent = new Intent();
         intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
                 new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
@@ -403,18 +407,18 @@ public class AudioStreamMediaServiceTest {
 
         Intent intent1 = new Intent();
         intent1.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, "Initial Program Info", STREAMING,
+                new PrivateBroadcastReceiveData(mDevice, 1, 1, PROGRAM_INFO_INITIAL, STREAMING,
                         new HashSet<>(List.of(1))));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         Intent intent2 = new Intent();
         intent2.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, "Updated Program Info", STREAMING,
+                new PrivateBroadcastReceiveData(mDevice, 1, 1, PROGRAM_INFO_UPDATED, STREAMING,
                         new HashSet<>(List.of(1))));
 
         BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
         when(metadata.getBroadcastId()).thenReturn(1);
-        when(metadata.getBroadcastName()).thenReturn("My Broadcast Name");
+        when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
 
         mAudioStreamMediaService.onStartCommand(intent2, /* flags= */ 0, /* startId= */ 0);
@@ -425,7 +429,7 @@ public class AudioStreamMediaServiceTest {
         Notification notification = notificationCapture.getValue();
 
         CharSequence contentText = notification.extras.getCharSequence(Notification.EXTRA_TEXT);
-        assertThat(contentText.toString()).isEqualTo("Updated Program Info");
+        assertThat(contentText.toString()).isEqualTo(PROGRAM_INFO_UPDATED);
     }
 
     @Test
