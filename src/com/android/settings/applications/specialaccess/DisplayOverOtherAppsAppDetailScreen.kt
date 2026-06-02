@@ -16,7 +16,6 @@
 
 package com.android.settings.applications.specialaccess
 
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import android.Manifest.permission.SYSTEM_ALERT_WINDOW
 import android.app.AppOpsManager
 import android.app.settings.SettingsEnums
@@ -34,7 +33,6 @@ import com.android.settings.applications.getPackageInfoWithPermissions
 import com.android.settings.applications.isPermissionRequested
 import com.android.settings.contract.TAG_DEVICE_STATE_PREFERENCE
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
-import com.android.settings.flags.Flags
 import com.android.settings.utils.highlightPreference
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.KeyParametersSchema
@@ -43,6 +41,7 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(DisplayOverOtherAppsAppDetailScreen.KEY, parameterized = true)
 open class DisplayOverOtherAppsAppDetailScreen : SpecialAccessAppDetailScreen {
@@ -63,7 +62,7 @@ open class DisplayOverOtherAppsAppDetailScreen : SpecialAccessAppDetailScreen {
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description: Int
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description: Int
     override val purpose
         get() = R.string.special_access_draw_overlay_app_detail_purpose
 
@@ -92,8 +91,6 @@ open class DisplayOverOtherAppsAppDetailScreen : SpecialAccessAppDetailScreen {
 
     override fun tags(context: Context) =
         arrayOf(TAG_DEVICE_STATE_SCREEN, TAG_DEVICE_STATE_PREFERENCE)
-
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
 
     override val availabilityDescription =
         "The user must not be a managed profile. The app must be enabled, and must have requested system alert window permission."

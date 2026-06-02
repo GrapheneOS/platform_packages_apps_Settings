@@ -15,20 +15,25 @@
  */
 package com.android.settings.datausage
 
+import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.os.Bundle
 import androidx.core.net.toUri
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.datausage.DataUsageAppDetailScreen.Companion.KEY_APP_PACKAGE_NAME
-import com.android.settings.flags.Flags
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
 
-class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
+@RunWith(AndroidJUnit4::class)
+class DataUsageAppDetailScreenTest {
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+
     init {
         val shadowPackageManager = shadowOf(appContext.packageManager)
         val packageInfo =
@@ -58,7 +63,7 @@ class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
             )
         }
 
-    override val preferenceScreenCreator =
+    private val preferenceScreenCreator =
         if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
             DataUsageAppDetailScreen(
                 appContext,
@@ -72,12 +77,6 @@ class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
                 Bundle().apply { putString("app", TEST_PACKAGE_NAME) },
             )
         }
-
-    override val flagName: String
-        get() = Flags.FLAG_DEEPLINK_APPS_25Q4
-
-    // TODO(b/427787504): enable when AppDataUsage fragment doesn't crash in a Robolectric test.
-    override fun migration() {}
 
     @Test
     fun key() {
@@ -153,5 +152,5 @@ class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
 private data class TestMetadata(
     override val bindingKey: String,
     override val key: String = "testKey",
-    override val purpose: Int = 0
+    override val purpose: Int = 0,
 ) : PreferenceMetadata

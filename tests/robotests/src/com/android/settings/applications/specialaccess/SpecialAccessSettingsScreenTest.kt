@@ -16,22 +16,19 @@
 
 package com.android.settings.applications.specialaccess
 
-import androidx.lifecycle.LifecycleOwner
+import android.content.Context
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.Settings
-import com.android.settings.flags.Flags
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
-import org.robolectric.annotation.Config
-import org.robolectric.annotation.Implementation
-import org.robolectric.annotation.Implements
+import org.junit.runner.RunWith
 
-class SpecialAccessSettingsScreenTest : SettingsCatalystTestCase() {
+@RunWith(AndroidJUnit4::class)
+class SpecialAccessSettingsScreenTest {
 
-    override val flagName: String
-        get() = Flags.FLAG_DEEPLINK_APPS_25Q4
-
-    override val preferenceScreenCreator = SpecialAccessSettingsScreen()
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val preferenceScreenCreator = SpecialAccessSettingsScreen()
 
     @Test
     fun key_isEqualToStatic() {
@@ -45,15 +42,4 @@ class SpecialAccessSettingsScreenTest : SettingsCatalystTestCase() {
         assertThat(underTest.component?.className)
             .isEqualTo(Settings.SpecialAccessSettingsActivity::class.java.getName())
     }
-
-    @Test
-    @Config(shadows = [ShadowDataSaverController::class])
-    override fun migration() {
-        super.migration()
-    }
-}
-
-@Implements(DataSaverController::class)
-class ShadowDataSaverController {
-    @Implementation fun onViewCreated(viewLifecycleOwner: LifecycleOwner) {}
 }

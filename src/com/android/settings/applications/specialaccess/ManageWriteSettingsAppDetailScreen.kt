@@ -16,7 +16,6 @@
 
 package com.android.settings.applications.specialaccess
 
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import android.Manifest
 import android.app.AppOpsManager
 import android.app.settings.SettingsEnums
@@ -30,7 +29,6 @@ import com.android.settings.R
 import com.android.settings.applications.CatalystAppListFragment.Companion.DEFAULT_SHOW_SYSTEM
 import com.android.settings.applications.getPackageInfoWithPermissions
 import com.android.settings.applications.isPermissionRequested
-import com.android.settings.flags.Flags
 import com.android.settings.utils.highlightPreference
 import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.KeyParametersSchema
@@ -38,6 +36,7 @@ import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFa
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(ManageWriteSettingsAppDetailScreen.KEY, parameterized = true)
 open class ManageWriteSettingsAppDetailScreen : SpecialAccessAppDetailScreen {
@@ -58,7 +57,7 @@ open class ManageWriteSettingsAppDetailScreen : SpecialAccessAppDetailScreen {
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_manage_write_settings_app_detail_purpose
 
@@ -81,8 +80,6 @@ open class ManageWriteSettingsAppDetailScreen : SpecialAccessAppDetailScreen {
         get() = R.string.write_settings_description
 
     override fun getMetricsCategory() = SettingsEnums.PAGE_UNKNOWN // TODO: correct page id
-
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
 
     override val availabilityDescription =
         "The app must be enabled, and must have requested write settings permission."

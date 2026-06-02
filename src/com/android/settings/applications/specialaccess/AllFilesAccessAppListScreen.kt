@@ -22,7 +22,6 @@ import android.content.Intent
 import android.provider.Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION
 import com.android.settings.R
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
-import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -35,12 +34,13 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Comp
  */
 @ProvidePreferenceScreen(AllFilesAccessAppListScreen.KEY)
 open class AllFilesAccessAppListScreen : SpecialAccessAppListScreen() {
-    override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED, TAG_DEVICE_STATE_SCREEN)
+    override fun tags(context: Context) =
+        arrayOf(APP_FUNCTION_UNCATEGORIZED, TAG_DEVICE_STATE_SCREEN)
 
     override val key: String
         get() = KEY
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_all_files_access_app_list_purpose
 
@@ -48,9 +48,6 @@ open class AllFilesAccessAppListScreen : SpecialAccessAppListScreen() {
         get() = R.string.manage_external_storage_title
 
     override fun getMetricsCategory() = SettingsEnums.PAGE_UNKNOWN // TODO: correct page id
-
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
-
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         if (metadata == null) Intent(ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION) else null

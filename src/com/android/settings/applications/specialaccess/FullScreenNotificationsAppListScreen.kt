@@ -22,7 +22,6 @@ import android.content.Context
 import android.content.Intent
 import com.android.settings.R
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
-import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
@@ -34,12 +33,13 @@ import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Comp
  */
 @ProvidePreferenceScreen(FullScreenNotificationsAppListScreen.KEY)
 open class FullScreenNotificationsAppListScreen : SpecialAccessAppListScreen() {
-    override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED, TAG_DEVICE_STATE_SCREEN)
+    override fun tags(context: Context) =
+        arrayOf(APP_FUNCTION_UNCATEGORIZED, TAG_DEVICE_STATE_SCREEN)
 
     override val key: String
         get() = KEY
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_full_screen_notifications_app_list_purpose
 
@@ -47,9 +47,6 @@ open class FullScreenNotificationsAppListScreen : SpecialAccessAppListScreen() {
         get() = R.string.full_screen_intent_title
 
     override fun getMetricsCategory() = SettingsEnums.PAGE_UNKNOWN // TODO: correct page id
-
-
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent =
         Intent().apply {

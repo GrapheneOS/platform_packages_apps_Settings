@@ -22,13 +22,12 @@ import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.SpecialAccessSettingsActivity
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SpecialAccessSettingsScreen.KEY)
@@ -38,7 +37,7 @@ open class SpecialAccessSettingsScreen : PreferenceScreenMixin {
     override val key: String
         get() = KEY
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_purpose
 
@@ -49,8 +48,6 @@ open class SpecialAccessSettingsScreen : PreferenceScreenMixin {
 
     override val highlightMenuKey
         get() = R.string.menu_key_apps
-
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
 
     override fun hasCompleteHierarchy() = false
 
