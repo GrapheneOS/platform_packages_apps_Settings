@@ -978,6 +978,7 @@
     <!-- Gesture Navigation Settings screen end -->
     <!-- Gesture Navigation Mode screen begin -->
     <string name="gesture_navigation_mode_screen_purpose" translatable="false">Allows users to manage the device\'s navigation mode. This includes choosing between Gesture Navigation and 3-Button Navigation.</string>
+    <string name="use_navigation_mode_purpose" translatable="false">Picker between available navigation modes.</string>
     <!-- Gesture Navigation Mode screen end -->
     <string name="keyboard_repeat_keys_screen_purpose" translatable="false">Allows users to manage physical keyboard repeat key settings, including enabling or disabling repeat keys, adjusting the delay before a key starts repeating, and setting the rate at which a key repeats.</string>
     <string name="keyboard_repeat_keys_toggle_purpose" translatable="false">Controls whether pressing and holding a key on a physical keyboard will repeatedly input that key.</string>

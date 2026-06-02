@@ -15921,4 +15921,10 @@
     <!-- Text for the help link about App Lock. [CHAR LIMIT=NONE] -->
     <string name="app_lock_page_learn_more" translatable="false">Learn more about app lock</string>
     <!-- App Lock settings end -->
+
+    <!-- Gesture Navigation Mode screen begin -->
+    <string name="navigation_mode_option_3button" translatable="false">Navigation option that has a navigation bar with 3 buttons. This navigation mode is only available if com.android.internal.systemui.navbar.threebutton package is available.</string>
+    <string name="navigation_mode_option_2button" translatable="false">Navigation option that has a navigation bar with 2 buttons.This navigation mode is only available if com.android.internal.systemui.navbar.twobutton package is available.</string>
+    <string name="navigation_mode_option_gestural" translatable="false">Navigation option that uses gesture-based navigation rather than a dedication navigation bar.This navigation mode is only available if com.android.internal.systemui.navbar.gestural package is available.</string>
+    <!-- Gesture Navigation Mode screen end -->
 </resources>

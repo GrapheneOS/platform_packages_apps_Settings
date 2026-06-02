@@ -4265,6 +4265,22 @@
       }
     },
     {
+      "screenKey": "system_navigation_gesture_settings_page",
+      "prefKey": "system_navigation_mode_pref",
+      "type": "CustomEnum:com.android.settings.gestures.NavigationModeOption",
+      "purpose": "Picker between available navigation modes.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "tap_screen_gesture",
       "prefKey": "gesture_tap",
       "type": "AnyBoolean",
