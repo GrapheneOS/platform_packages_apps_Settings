@@ -506,6 +506,16 @@
       ]
     },
     {
+      "screenKey": "binary_transparency_screen",
+      "purpose": "Allows users to verify the integrity of their device by validating its software information locally or via a trusted device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Requires OEM support for Android OS verification."
+      ]
+    },
+    {
       "screenKey": "bluetooth_always_scanning_screen",
       "purpose": "Allows users to enable or disable 'bluetooth scanning', which lets apps and services scan for nearby devices at any time, even when Bluetooth is off. This can be used, for example, to improve location-based features and services.",
       "parameters": [],
