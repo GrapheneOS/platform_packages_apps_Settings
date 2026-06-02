@@ -53,7 +53,6 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.android.settings.accessibility.AccessibilityFragmentUtils;
 import com.android.settings.core.InstrumentedPreferenceFragment;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
-import com.android.settings.core.OnActivityResultListener;
 import com.android.settings.flags.Flags;
 import com.android.settings.restriction.UserRestrictionBindingHelper;
 import com.android.settings.support.actionbar.HelpResourceProvider;
@@ -61,8 +60,6 @@ import com.android.settings.widget.HighlightablePreferenceGroupAdapter;
 import com.android.settings.widget.LoadingViewController;
 import com.android.settingslib.CustomDialogPreferenceCompat;
 import com.android.settingslib.CustomEditTextPreferenceCompat;
-import com.android.settingslib.RestrictedPreferenceHelper;
-import com.android.settingslib.RestrictedPreferenceHelperProvider;
 import com.android.settingslib.core.instrumentation.Instrumentable;
 import com.android.settingslib.metadata.PreferenceSearchIndexablesProvider;
 import com.android.settingslib.preference.PreferenceScreenBindingHelper;
@@ -79,7 +76,7 @@ import java.util.UUID;
  * Base class for Settings fragments, with some helper functions and dialog management.
  */
 public abstract class SettingsPreferenceFragment extends InstrumentedPreferenceFragment
-        implements DialogCreatable, HelpResourceProvider, Indexable, OnActivityResultListener {
+        implements DialogCreatable, HelpResourceProvider, Indexable {
 
     private static final String TAG = "SettingsPreferenceFragment";
 
@@ -817,33 +814,6 @@ public abstract class SettingsPreferenceFragment extends InstrumentedPreferenceF
     protected boolean isFinishingOrDestroyed() {
         final Activity activity = getActivity();
         return activity == null || activity.isFinishing() || activity.isDestroyed();
-    }
-
-    @Override
-    public void onActivityResult(int requestCode, int resultCode, Intent data) {
-        // We need to manually set the user restriction here because some restricted preferences
-        // do not have their internal 'mRestriction' explicitly defined in XML or by default.
-        // Re-setting it ensures that the RestrictedPreferenceHelper has the correct restriction
-        // context to accurately evaluate the supervision state before proceeding.
-        if (requestCode == RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION
-                && resultCode == Activity.RESULT_OK
-                && data != null) {
-            String prefKey = data.getStringExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY);
-            String restriction = data.getStringExtra(Settings.EXTRA_SUPERVISION_RESTRICTION);
-            if (!TextUtils.isEmpty(prefKey) && !TextUtils.isEmpty(restriction)) {
-                Preference preference = findPreference(prefKey);
-                if (preference instanceof RestrictedPreferenceHelperProvider) {
-                    RestrictedPreferenceHelper helper =
-                            ((RestrictedPreferenceHelperProvider) preference)
-                                    .getRestrictedPreferenceHelper();
-                    if (helper != null) {
-                        helper.setUserRestriction(restriction);
-                    }
-                    preference.performClick();
-                }
-            }
-        }
-        super.onActivityResult(requestCode, resultCode, data);
     }
 
     protected void replaceEnterprisePreferenceScreenTitle(String overrideKey, int resource) {
