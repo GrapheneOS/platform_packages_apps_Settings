@@ -329,20 +329,16 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                 .setConfirmationRequired(true)
                 .setAllowedAuthenticators(BiometricManager.Authenticators.DEVICE_CREDENTIAL)
 
-        if (com.android.systemui.Flags.largeScreenBp()) {
-            builder
-                .setTitle(getString(R.string.supervision_pin_verification_title))
-                .setSubtitle(getString(R.string.supervision_pin_verification_subtitle))
-                .setLogoBitmap(
-                    getTintedBitmap(
-                        R.drawable.ic_account_child_invert_48,
-                        com.android.internal.R.color.materialColorOnSurface,
-                    )
+        builder
+            .setTitle(getString(R.string.supervision_pin_verification_title))
+            .setSubtitle(getString(R.string.supervision_pin_verification_subtitle))
+            .setLogoBitmap(
+                getTintedBitmap(
+                    R.drawable.ic_account_child_invert_48,
+                    com.android.internal.R.color.materialColorOnSurface,
                 )
-                .setLogoDescription(getString(R.string.supervision_settings_title))
-        } else {
-            builder.setTitle(getString(R.string.supervision_full_screen_pin_verification_title))
-        }
+            )
+            .setLogoDescription(getString(R.string.supervision_settings_title))
 
         // Add fallback for each other available approval method
         if (Flags.enableSupervisionSettingsUiUpdates()) {
@@ -356,9 +352,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                 val activityInfo = resolveInfo.activityInfo
                 val componentName = ComponentName(activityInfo.packageName, activityInfo.name)
 
-                val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                    onApprovalMethodsClicked(componentName)
-                }
+                val listener =
+                    DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                        onApprovalMethodsClicked(componentName)
+                    }
                 // TODO(b/454404010): Use icon from resolveInfo once the arbitrary icon is
                 // supported.
                 builder.addFallbackOption(
@@ -379,9 +376,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             }
 
         if (supportSupervisionRecovery) {
-            val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                onForgotPinFallbackClicked()
-            }
+            val listener =
+                DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                    onForgotPinFallbackClicked()
+                }
 
             builder.addFallbackOption(
                 getString(R.string.supervision_auth_prompt_forgot_pin_button_label),
