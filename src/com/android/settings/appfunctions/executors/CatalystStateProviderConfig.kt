@@ -239,6 +239,7 @@ import com.android.settings.security.CredentialManagementAppScreenApi
 import com.android.settings.security.EncryptionAndCredentialScreenApi
 import com.android.settings.security.InstallCertificateFromStorageScreenApi
 import com.android.settings.security.LockScreenPreferenceScreen
+import com.android.settings.security.ScreenPinningScreenApi
 import com.android.settings.security.trustagent.TrustAgentApiScreen
 import com.android.settings.sound.MediaControlsScreen
 import com.android.settings.spa.app.appcompat.UserAspectRatioAppApiScreen
@@ -340,6 +341,7 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = BluetoothDashboardScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = LockScreenPreferenceScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = ScreenPinningScreenApi.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = DisplayScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = FirmwareVersionScreen.KEY),
         PerScreenCatalystConfig(
@@ -966,6 +968,9 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = BinaryTransparencyFragmentApiScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = BinaryTransparencyFragmentApiScreen.KEY,
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsApiScreen.KEY),
     )

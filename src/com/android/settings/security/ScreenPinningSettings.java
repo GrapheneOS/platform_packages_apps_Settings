@@ -55,6 +55,7 @@ import java.util.List;
 /**
  * Screen pinning settings.
  */
+// LINT.IfChange
 @SearchIndexable
 public class ScreenPinningSettings extends SettingsPreferenceFragment
         implements OnCheckedChangeListener, DialogInterface.OnClickListener {
@@ -111,7 +112,8 @@ public class ScreenPinningSettings extends SettingsPreferenceFragment
         mSwitchBar.hide();
     }
 
-    private static boolean isLockToAppEnabled(Context context) {
+    // Package-private to be accessible by ScreenPinningScreenApi
+    static boolean isLockToAppEnabled(Context context) {
         return Settings.System.getInt(context.getContentResolver(),
                 Settings.System.LOCK_TO_APP_ENABLED, 0) != 0;
     }
@@ -121,16 +123,16 @@ public class ScreenPinningSettings extends SettingsPreferenceFragment
                 isEnabled ? 1 : 0);
         if (isEnabled) {
             // Set the value to match what we have defaulted to in the UI.
-            setScreenLockUsedSetting(isScreenLockUsed());
+            setScreenLockUsedSetting(isScreenLockUsed(getContext(), mLockPatternUtils));
         }
     }
 
-    private boolean isScreenLockUsed() {
+    static boolean isScreenLockUsed(Context context, LockPatternUtils lockPatternUtils) {
         // This functionality should be kept consistent with
         // com.android.server.wm.LockTaskController (see b/127605586)
-        int defaultValueIfSettingNull = mLockPatternUtils.isSecure(UserHandle.myUserId()) ? 1 : 0;
+        int defaultValueIfSettingNull = lockPatternUtils.isSecure(UserHandle.myUserId()) ? 1 : 0;
         return Settings.Secure.getInt(
-                getContentResolver(),
+                context.getContentResolver(),
                 Settings.Secure.LOCK_TO_APP_EXIT_LOCKED,
                 defaultValueIfSettingNull) != 0;
     }
@@ -237,7 +239,7 @@ public class ScreenPinningSettings extends SettingsPreferenceFragment
                     return setScreenLockUsed((boolean) newValue);
                 }
             });
-            mUseScreenLock.setChecked(isScreenLockUsed());
+            mUseScreenLock.setChecked(isScreenLockUsed(getActivity(), mLockPatternUtils));
             mUseScreenLock.setTitle(getCurrentSecurityTitle(mLockPatternUtils));
         } else {
             mUseScreenLock.setEnabled(false);
@@ -285,3 +287,4 @@ public class ScreenPinningSettings extends SettingsPreferenceFragment
                 }
             };
 }
+// LINT.ThenChange(ScreenPinningScreenApi.kt)
