@@ -166,6 +166,11 @@ open class SupervisionAppLimitEditorScreen :
                 true
             }
         }
+        val appDetailsPreference =
+            context.findPreference<Preference>(SupervisionAppLimitEditorAppDetailsPreference.KEY)
+        appDetailsPreference?.let {
+            SupervisionAppLimitEditorAppDetailsPreference.setIntent(it, appItem.packageName)
+        }
     }
 
     private fun updateBlockingPolicy(isAllowed: Boolean) {
@@ -228,6 +233,7 @@ open class SupervisionAppLimitEditorScreen :
             +SupervisionAppLimitEditorIntroPreference()
             +SupervisionAppLimitEditorAllowSwitchPreference()
             +SupervisionAppLimitEditorAppBlockedTextPreference()
+            +SupervisionAppLimitEditorAppDetailsPreference()
         }
 
     companion object {

@@ -516,6 +516,7 @@
     <string name="supervision_app_limit_editor_intro_purpose" translatable="false">supervision_app_limit_editor_intro</string>
     <string name="supervision_app_limit_editor_allow_switch_purpose" translatable="false">supervision_app_limit_editor_allow_switch</string>
     <string name="supervision_app_limit_editor_app_blocked_text_purpose" translatable="false">supervision_app_limit_editor_app_blocked_text</string>
+    <string name="supervision_app_limit_editor_app_details_purpose" translatable="false">supervision_app_limit_editor_app_details</string>
     <string name="delete_pin_group_purpose" translatable="false">delete_pin_group</string>
     <string name="pin_management_footer_purpose" translatable="false">pin_management_footer</string>
     <string name="pin_management_group_purpose" translatable="false">pin_management_group</string>
