@@ -31,6 +31,7 @@ import static org.mockito.Mockito.reset;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.withSettings;
 import static org.robolectric.Shadows.shadowOf;
 
 import android.content.Context;
@@ -56,6 +57,7 @@ import android.view.View;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.AdapterView;
+import android.widget.Checkable;
 import android.widget.LinearLayout;
 import android.widget.Spinner;
 import android.widget.TextView;
@@ -1442,6 +1444,53 @@ public class WifiConfigController2Test {
         when(mockInfo.getText()).thenReturn("MyNetwork");
         delegate.onInitializeAccessibilityNodeInfo(mockHost, mockInfo);
         verify(mockInfo, never()).setText(any());
+    }
+
+    @Test
+    public void createController_withPskSecurity_setsPasswordToggleDelegate() {
+        when(mWifiEntry.getSecurity()).thenReturn(WifiEntry.SECURITY_PSK);
+
+        createController(mWifiEntry, WifiConfigUiBase2.MODE_CONNECT, false);
+
+        TextInputLayout passwordLayout = mView.findViewById(R.id.password_input_layout);
+        assertThat(passwordLayout).isNotNull();
+
+        View endIconView = passwordLayout.findViewById(
+                com.google.android.material.R.id.text_input_end_icon);
+        assertThat(endIconView).isNotNull();
+
+        assertThat(endIconView.getAccessibilityDelegate())
+                .isInstanceOf(WifiConfigController2.PasswordToggleIconAccessibilityDelegate.class);
+    }
+
+    @Test
+    public void passwordToggleIconAccessibilityDelegate_setsCorrectDescription() {
+        View mockHost = mock(View.class, withSettings().extraInterfaces(Checkable.class));
+        Checkable checkableHost = (Checkable) mockHost;
+        AccessibilityNodeInfo mockInfo = mock(AccessibilityNodeInfo.class);
+
+        String hidePassword = "Hide password";
+        String showPassword = "Show password";
+        when(mContext.getString(R.string.wifi_hide_password)).thenReturn(hidePassword);
+        when(mContext.getString(R.string.wifi_show_password)).thenReturn(showPassword);
+
+        WifiConfigController2.PasswordToggleIconAccessibilityDelegate delegate =
+                new WifiConfigController2.PasswordToggleIconAccessibilityDelegate(mContext);
+
+        when(checkableHost.isChecked()).thenReturn(true);
+        delegate.onInitializeAccessibilityNodeInfo(mockHost, mockInfo);
+
+        verify(mockInfo).setContentDescription(hidePassword);
+        verify(mockInfo).setStateDescription("");
+        verify(mockInfo).setText(null);
+
+        reset(mockInfo);
+        when(checkableHost.isChecked()).thenReturn(false);
+        delegate.onInitializeAccessibilityNodeInfo(mockHost, mockInfo);
+
+        verify(mockInfo).setContentDescription(showPassword);
+        verify(mockInfo).setStateDescription("");
+        verify(mockInfo).setText(null);
     }
 
     @Test
