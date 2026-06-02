@@ -1445,6 +1445,8 @@
     <string name="security_settings_fingerprint_description" product="default"></string>
     <!-- Description shown for fingerprint settings page. [CHAR LIMIT=22] -->
     <string name="security_settings_fingerprint_description" product="desktop"></string>
+    <!-- Description shown for fingerprint settings page when face unlock is not supported. [CHAR LIMIT=22] -->
+    <string name="security_settings_fingerprint_description_no_face"></string>
 
     <!-- Footer learn more URL shown on face settings page  [DO NOT TRANSLATE] -->
     <string name="security_settings_face_footer_learn_more_url" product="default" translatable="false"></string>
