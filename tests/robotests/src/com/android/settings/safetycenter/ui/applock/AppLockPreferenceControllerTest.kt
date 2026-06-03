@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.safetycenter
+package com.android.settings.safetycenter.ui.applock
 
 import android.app.supervision.SupervisionManager
 import android.content.ComponentName
@@ -26,7 +26,6 @@ import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.core.BasePreferenceController
-import com.android.settings.safetycenter.ui.AppLockPreferenceController
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settings.testutils.shadow.ShadowUtils

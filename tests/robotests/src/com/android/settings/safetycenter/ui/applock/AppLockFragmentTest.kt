@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.safetycenter
+package com.android.settings.safetycenter.ui.applock
 
 import android.app.Application
 import android.app.KeyguardManager
@@ -49,7 +49,6 @@ import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
 import com.android.settings.TestUtils
-import com.android.settings.safetycenter.ui.AppLockFragment
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper

@@ -19,7 +19,7 @@ package com.android.settings.testutils.shadow
 import android.content.Context
 import android.hardware.biometrics.BiometricPrompt
 import android.os.CancellationSignal
-import com.android.settings.safetycenter.ui.AppLockAuthHelper
+import com.android.settings.safetycenter.ui.applock.AppLockAuthHelper
 import java.util.concurrent.Executor
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements

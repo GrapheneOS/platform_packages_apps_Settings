@@ -2522,7 +2522,7 @@
                        android:value="com.android.settings.privacy.PrivacyControlsFragment" />
         </activity>
 
-        <activity android:name=".safetycenter.ui.AppLockAuthenticationActivity"
+        <activity android:name=".safetycenter.ui.applock.AppLockAuthenticationActivity"
                   android:featureFlag="android.security.app_lock_core"
                   android:exported="true"
                   android:theme="@*android:style/Theme.DeviceDefault.Settings.Dialog.NoActionBar"

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.safetycenter
+package com.android.settings.safetycenter.ui.applock
 
 import android.app.KeyguardManager
 import android.content.Context
@@ -31,8 +31,6 @@ import androidx.test.espresso.intent.Intents.intended
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasExtra
 import androidx.test.espresso.intent.rule.IntentsRule
 import com.android.settings.SettingsActivity
-import com.android.settings.safetycenter.ui.AppLockAuthenticationActivity
-import com.android.settings.safetycenter.ui.AppLockFragment
 import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
 import com.google.common.truth.Truth.assertThat
 import org.junit.After

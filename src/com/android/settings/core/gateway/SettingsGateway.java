@@ -195,9 +195,9 @@ import com.android.settings.regionalpreferences.NumberingSystemLocaleListFragmen
 import com.android.settings.regionalpreferences.RegionPickerFragment;
 import com.android.settings.regionalpreferences.TemperatureUnitFragment;
 import com.android.settings.safetycenter.MoreSecurityPrivacyFragment;
-import com.android.settings.safetycenter.ui.AppLockFragment;
 import com.android.settings.safetycenter.ui.SafetyCenterFragment;
 import com.android.settings.safetycenter.ui.SafetyCenterQsFragment;
+import com.android.settings.safetycenter.ui.applock.AppLockFragment;
 import com.android.settings.security.ContentProtectionPreferenceFragment;
 import com.android.settings.security.LockscreenDashboardFragment;
 import com.android.settings.security.MemtagPage;

@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.safetycenter.ui
+package com.android.settings.safetycenter.ui.applock
 
 import android.content.Context
 import android.hardware.biometrics.BiometricManager

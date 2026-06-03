@@ -73,7 +73,7 @@
             android:key="app_lock_page"
             android:title="@string/app_lock_page_title"
             android:summary="@string/app_lock_page_summary"
-            settings:controller="com.android.settings.safetycenter.ui.AppLockPreferenceController"
+            settings:controller="com.android.settings.safetycenter.ui.applock.AppLockPreferenceController"
             settings:keywords="@string/app_lock_search_terms">
             <intent android:action="android.settings.APP_LOCK_SETTINGS" />
         </Preference>
