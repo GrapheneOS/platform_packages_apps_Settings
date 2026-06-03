@@ -54,7 +54,7 @@ public final class BatteryUsageBroadcastReceiver extends BroadcastReceiver {
 
     @VisibleForTesting boolean mFetchBatteryUsageData = false;
 
-    private final ExecutorService mExecutor = Executors.newSingleThreadExecutor();
+    @VisibleForTesting ExecutorService mExecutor = Executors.newSingleThreadExecutor();
 
     @Override
     public void onReceive(Context context, Intent intent) {
@@ -67,7 +67,7 @@ public final class BatteryUsageBroadcastReceiver extends BroadcastReceiver {
             Log.w(TAG, "do nothing for an additional profile action=" + action);
             return;
         }
-        DatabaseUtils.recordDateTime(context, action);
+        mExecutor.execute(() -> DatabaseUtils.recordDateTime(context, action));
         final String fullChargeIntentAction =
                 FeatureFactory.getFeatureFactory()
                         .getPowerUsageFeatureProvider()
