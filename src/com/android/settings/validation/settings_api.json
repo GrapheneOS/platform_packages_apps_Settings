@@ -171,6 +171,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_button_navigation_settings_page",
+      "purpose": "Allows users to configure Three Button Navigation settings such as the button order.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
