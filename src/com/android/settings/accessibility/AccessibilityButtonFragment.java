@@ -16,25 +16,19 @@
 
 package com.android.settings.accessibility;
 
-import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE;
-
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
-import android.provider.Settings;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-import com.android.internal.accessibility.util.ShortcutUtils;
 import com.android.settings.R;
 import com.android.settings.accessibility.buttonshortcutsetting.ui.ButtonShortcutSettingScreen;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
 
+// TODO(b/445978289): Use CatalystFragment
 /** Settings fragment containing accessibility button properties. */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class AccessibilityButtonFragment extends DashboardFragment {
 
     private static final String TAG = "AccessibilityButtonFragment";
@@ -47,7 +41,7 @@ public class AccessibilityButtonFragment extends DashboardFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.accessibility_button_settings;
+        return 0;
     }
 
     @Override
@@ -64,17 +58,4 @@ public class AccessibilityButtonFragment extends DashboardFragment {
     public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
         return ButtonShortcutSettingScreen.KEY;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(
-                    Flags.catalystA11yButtonShortcutSetting() ? 0
-                            : R.xml.accessibility_button_settings) {
-                @Override
-                protected boolean isPageSearchEnabled(Context context) {
-                    // Page should be unsearchable if there are no active button targets
-                    String targets = Settings.Secure.getStringForUser(context.getContentResolver(),
-                            ShortcutUtils.convertToKey(SOFTWARE), context.getUserId());
-                    return targets != null && !targets.isEmpty();
-                }
-            };
 }

@@ -16,26 +16,16 @@
 
 package com.android.settings.accessibility;
 
-import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE;
-
 import static com.google.common.truth.Truth.assertThat;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
-import android.platform.test.annotations.RequiresFlagsDisabled;
-import android.platform.test.annotations.RequiresFlagsEnabled;
-import android.platform.test.flag.junit.CheckFlagsRule;
-import android.platform.test.flag.junit.DeviceFlagsValueProvider;
-import android.provider.SearchIndexableResource;
-import android.provider.Settings;
 
 import androidx.fragment.app.testing.FragmentScenario;
 import androidx.test.core.app.ApplicationProvider;
 
-import com.android.internal.accessibility.util.ShortcutUtils;
 import com.android.settings.R;
 import com.android.settings.accessibility.buttonshortcutsetting.ui.ButtonShortcutSettingScreen;
-import com.android.settings.testutils.XmlTestUtils;
 
 import org.junit.After;
 import org.junit.Rule;
@@ -45,13 +35,9 @@ import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 
-import java.util.List;
-
 /** Tests for {@link AccessibilityButtonFragment}. */
 @RunWith(RobolectricTestRunner.class)
 public class AccessibilityButtonFragmentTest {
-    @Rule
-    public CheckFlagsRule mCheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
 
     @Rule
     public MockitoRule mMockitoRule = MockitoJUnit.rule();
@@ -91,55 +77,6 @@ public class AccessibilityButtonFragmentTest {
     public void getPreferenceScreenBindingKey_returnsCorrespondingScreenKey() {
         assertThat(new AccessibilityButtonFragment().getPreferenceScreenBindingKey(mContext))
                 .isEqualTo(ButtonShortcutSettingScreen.KEY);
-    }
-
-    @RequiresFlagsDisabled(Flags.FLAG_CATALYST_A11Y_BUTTON_SHORTCUT_SETTING)
-    @Test
-    public void getNonIndexableKeys_noTargets_doesNotExistInXmlLayout() {
-        Settings.Secure.putStringForUser(mContext.getContentResolver(),
-                ShortcutUtils.convertToKey(SOFTWARE), "", mContext.getUserId());
-        final List<String> niks = AccessibilityButtonFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext);
-        final List<String> keys =
-                XmlTestUtils.getKeysFromPreferenceXml(mContext,
-                        R.xml.accessibility_button_settings);
-
-        assertThat(keys).isNotNull();
-        assertThat(niks).containsAtLeastElementsIn(keys);
-    }
-
-    @RequiresFlagsDisabled(Flags.FLAG_CATALYST_A11Y_BUTTON_SHORTCUT_SETTING)
-    @Test
-    public void getNonIndexableKeys_hasTargets_expectedKeys() {
-        Settings.Secure.putStringForUser(mContext.getContentResolver(),
-                ShortcutUtils.convertToKey(SOFTWARE), "Foo", mContext.getUserId());
-        final List<String> niks = AccessibilityButtonFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext);
-
-        // Some keys should show up anyway, as they're flagged as unsearchable in the xml.
-        assertThat(niks).containsAtLeast(
-                "accessibility_button_preview",
-                "accessibility_button_footer");
-    }
-
-    @RequiresFlagsDisabled(Flags.FLAG_CATALYST_A11Y_BUTTON_SHORTCUT_SETTING)
-    @Test
-    public void getSearchIndexDataProvider_verifyXmlResourcesToIndex() {
-        List<SearchIndexableResource> searchIndexableResource =
-                AccessibilityButtonFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(
-                        mContext, /* enabled= */ true);
-        assertThat(searchIndexableResource.getFirst().xmlResId)
-                .isEqualTo(R.xml.accessibility_button_settings);
-    }
-
-    @RequiresFlagsEnabled(Flags.FLAG_CATALYST_A11Y_BUTTON_SHORTCUT_SETTING)
-    @Test
-    public void getSearchIndexDataProvider_returnsNull() {
-        List<SearchIndexableResource> searchIndexableResource =
-                AccessibilityButtonFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(
-                        mContext, /* enabled= */ true);
-
-        assertThat(searchIndexableResource).isNull();
     }
 
     private FragmentScenario<AccessibilityButtonFragment> launchFragment() {
