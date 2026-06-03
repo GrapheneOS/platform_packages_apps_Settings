@@ -23,7 +23,6 @@ import android.view.InputDevice.SOURCE_MOUSE
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.AutoclickUtils
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.ToggleAutoclickPreferenceFragment
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.ShadowInputDevice
@@ -93,8 +92,8 @@ class AutoclickScreenTest {
     }
 
     @Test
-    fun isFlagEnabled_returnsCatalystAutoclickScreenFlag() {
-        assertThat(screen.isFlagEnabled(appContext)).isEqualTo(Flags.catalystAutoclickScreen())
+    fun isFlagEnabled_returnsTrue() {
+        assertThat(screen.isFlagEnabled(appContext)).isEqualTo(true)
     }
 
     @Test
