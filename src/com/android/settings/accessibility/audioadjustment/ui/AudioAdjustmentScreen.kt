@@ -21,12 +21,11 @@ import android.content.Context
 import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.accessibility.AudioAdjustmentFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
 /** Represents the Audio Adjustment screen in Settings. */
 @ProvidePreferenceScreen(AudioAdjustmentScreen.KEY)
@@ -53,8 +52,6 @@ open class AudioAdjustmentScreen : PreferenceScreenMixin {
 
     override val indexable: Boolean
         get() = true
-
-    override fun isFlagEnabled(context: Context): Boolean = Flags.catalystAudioAdjustmentScreen()
 
     override fun fragmentClass(): Class<out Fragment>? = AudioAdjustmentFragment::class.java
 

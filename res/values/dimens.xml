@@ -30,9 +30,6 @@
     <dimen name="data_usage_chart_height">228dip</dimen>
     <dimen name="usage_number_text_size">36sp</dimen>
 
-    <dimen name="balance_seekbar_center_marker_height">14dp</dimen>
-    <dimen name="balance_seekbar_center_marker_width">1dp</dimen>
-
     <dimen name="pager_tabs_title_padding">16dp</dimen>
     <dimen name="pager_tabs_selected_indicator_height">3dp</dimen>
 
