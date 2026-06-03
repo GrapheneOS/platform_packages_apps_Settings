@@ -21,6 +21,7 @@ import static com.android.settings.network.telephony.satellite.SatelliteAppListC
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
 import android.graphics.drawable.Drawable;
 import android.os.UserManager;
 import android.util.Log;
@@ -110,11 +111,15 @@ public class SatelliteAppListFragment extends RestrictedDashboardFragment {
             if (applicationInfoList.isEmpty()) {
                 return;
             }
+            PackageManager pm = mContext.getPackageManager();
+            if (pm == null) {
+                return;
+            }
             applicationInfoList.forEach(appInfo -> {
                 if (appInfo != null) {
                     Log.i(TAG, "Add preference to UI : " + appInfo.packageName);
                     Drawable icon = Utils.getBadgedIcon(mContext, appInfo);
-                    CharSequence name = appInfo.loadLabel(mContext.getPackageManager());
+                    CharSequence name = appInfo.loadLabel(pm);
                     Preference pref = new Preference(mContext);
                     pref.setIcon(icon);
                     pref.setTitle(name);
