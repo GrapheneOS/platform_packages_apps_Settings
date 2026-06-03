@@ -987,4 +987,7 @@
     <!-- System Settings screen begin -->
     <string name="system_settings_screen_purpose" translatable="false">Allows users to modify settings that are directly available within the System Settings page. This includes modifying the circle to search toggle.</string>
     <!-- System Settings screen end -->
+    <!-- Binary Transparency screen begin -->
+    <string name="binary_transparency_screen_purpose" translatable="false">Allows users to verify the integrity of their device by validating its software information locally or via a trusted device.</string>
+    <!-- Binary Transparency screen end -->
 </resources>
