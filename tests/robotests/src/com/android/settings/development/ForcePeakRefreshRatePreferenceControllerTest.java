@@ -105,7 +105,7 @@ public class ForcePeakRefreshRatePreferenceControllerTest {
     }
 
     @Test
-    public void onPreferenceChange_preferenceChecked_shouldEnableForcePeak_featureFlagOn() {
+    public void onPreferenceChange_preferenceChecked_shouldEnableForcePeak() {
         mController.mPeakRefreshRate = 88f;
 
         mController.onPreferenceChange(mPreference, true);
@@ -122,6 +122,12 @@ public class ForcePeakRefreshRatePreferenceControllerTest {
 
         assertThat(Settings.System.getFloat(mContext.getContentResolver(),
                 Settings.System.MIN_REFRESH_RATE, NO_CONFIG)).isEqualTo(NO_CONFIG);
+    }
+
+    @Test
+    public void isEnabled_default_returnFalse() {
+        mController.mPeakRefreshRate = 88f;
+        assertThat(mController.isForcePeakRefreshRateEnabled()).isFalse();
     }
 
     @Test
