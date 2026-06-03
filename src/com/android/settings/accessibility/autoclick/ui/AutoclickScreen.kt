@@ -24,7 +24,6 @@ import androidx.fragment.app.Fragment
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.AutoclickUtils
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.ToggleAutoclickPreferenceFragment
 import com.android.settings.accessibility.shared.ui.AccessibilityShortcutPreference
 import com.android.settings.core.PreferenceScreenMixin
@@ -34,7 +33,6 @@ import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -42,6 +40,7 @@ import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(AutoclickScreen.KEY)
@@ -67,8 +66,6 @@ open class AutoclickScreen :
 
     override val indexable: Boolean
         get() = true
-
-    override fun isFlagEnabled(context: Context) = Flags.catalystAutoclickScreen()
 
     override fun fragmentClass(): Class<out Fragment> =
         ToggleAutoclickPreferenceFragment::class.java
@@ -147,33 +144,33 @@ open class AutoclickScreen :
             featureName = R.string.accessibility_autoclick_preference_title,
             metricsCategory = metricsCategory,
         ) {
-        //not reviewed by security & privacy
+        // not reviewed by security & privacy
         override val sensitivityLevel = SensitivityLevel.DO_NOT_EXPOSE
     }
 
-    class AutoclickScreenPreference(
-        private val screenMetadata : AutoclickScreen
-    ) : PreferenceMetadata, PreferenceAvailabilityProvider, PreferenceSummaryProvider {
+    class AutoclickScreenPreference(private val screenMetadata: AutoclickScreen) :
+        PreferenceMetadata, PreferenceAvailabilityProvider, PreferenceSummaryProvider {
 
-        override val key : String
+        override val key: String
             get() = "autoclick_preference_preference"
 
-        override val purpose : Int
+        override val purpose: Int
             get() = screenMetadata.purpose
 
         override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
 
         override val indexable = false
 
-        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+        override fun isEnabled(context: Context): Boolean = screenMetadata.isEnabled(context)
 
-        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+        override fun getSummary(context: Context): CharSequence? =
+            screenMetadata.getSummary(context)
 
         override val availabilityDescription = screenMetadata.availabilityDescription
 
         override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
 
-        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
+        override fun isAvailable(context: Context): Boolean = screenMetadata.isAvailable(context)
 
         override val sensitivityLevel
             get() = SensitivityLevel.DEEP_LINK_ONLY
