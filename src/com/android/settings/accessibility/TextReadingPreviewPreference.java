@@ -17,11 +17,8 @@
 package com.android.settings.accessibility;
 
 import android.content.Context;
-import android.os.Bundle;
-import android.os.Parcelable;
 import android.util.AttributeSet;
 import android.view.View;
-import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
@@ -33,11 +30,15 @@ import androidx.viewpager.widget.ViewPager;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.internal.util.Preconditions;
 import com.android.settings.R;
+import com.android.settings.accessibility.shared.utils.PreviewPagerController;
+import com.android.settings.accessibility.shared.utils.PreviewPagerViewModel;
 import com.android.settings.accessibility.shared.utils.SetupWizardUtilKt;
 import com.android.settings.display.PreviewPagerAdapter;
 import com.android.settings.widget.DotsPageIndicator;
 import com.android.settings.widget.FocusIndicatorDrawable;
 import com.android.settingslib.widget.GroupSectionDividerMixin;
+
+import java.lang.ref.WeakReference;
 
 /**
  * A {@link Preference} that could show the preview related to the text and reading options.
@@ -47,30 +48,13 @@ public class TextReadingPreviewPreference extends Preference implements GroupSec
     private static final int FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP = 2;
     private static final int FOCUS_INDICATOR_CORNER_RADIUS_DP = 2;
 
-    private static final String KEY_LAST_INDEX = "last_preview_index";
-    private int mCurrentItem;
+    private final String mStateKey = getClass().getSimpleName();
     private int mLastLayerIndex;
     private PreviewPagerAdapter mPreviewAdapter;
+    private WeakReference<PreviewPagerController> mControllerRef;
 
     private int mLayoutMinHorizontalPadding = 0;
     private int mBackgroundMinHorizontalPadding = 0;
-    private final ViewPager.OnPageChangeListener mPageChangeListener =
-            new ViewPager.OnPageChangeListener() {
-                @Override
-                public void onPageScrolled(int i, float v, int i1) {
-                    // Do nothing
-                }
-
-                @Override
-                public void onPageSelected(int i) {
-                    mCurrentItem = i;
-                }
-
-                @Override
-                public void onPageScrollStateChanged(int i) {
-                    // Do nothing
-                }
-            };
 
     TextReadingPreviewPreference(Context context) {
         super(context);
@@ -102,44 +86,26 @@ public class TextReadingPreviewPreference extends Preference implements GroupSec
         adjustPaddings(previewLayout, backgroundView);
 
         ViewPager viewPager = (ViewPager) holder.findViewById(R.id.preview_pager);
-        if (SetupWizardUtilKt.shouldShowFocusRingsInSuw(getContext())) {
-            // These changes prevent elements within the text reading preview, which cannot be
-            // interacted with, from being focusable.
-            viewPager.setFocusable(false);
-            viewPager.setFocusableInTouchMode(false);
-            if (viewPager instanceof ViewGroup viewGroup) {
-                viewGroup.setDescendantFocusability(ViewGroup.FOCUS_BLOCK_DESCENDANTS);
-            }
-        }
-        viewPager.addOnPageChangeListener(mPageChangeListener);
         DotsPageIndicator pageIndicator =
                 (DotsPageIndicator) holder.findViewById(R.id.page_indicator);
-        updateAdapterIfNeeded(viewPager, pageIndicator, mPreviewAdapter);
-        updatePagerAndIndicator(viewPager, pageIndicator);
-        viewPager.setClipToOutline(true);
+        updateAdapterIfNeeded(viewPager, mPreviewAdapter);
 
-        int layoutDirection =
-                getContext().getResources().getConfiguration().getLayoutDirection();
-        int previousId = (layoutDirection == View.LAYOUT_DIRECTION_RTL)
-                ? R.id.preview_right_button : R.id.preview_left_button;
-        int nextId = (layoutDirection == View.LAYOUT_DIRECTION_RTL)
-                ? R.id.preview_left_button : R.id.preview_right_button;
-        ImageButton previousButton = previewLayout.findViewById(previousId);
-        ImageButton nextButton = previewLayout.findViewById(nextId);
+        ImageButton leftButton = previewLayout.findViewById(R.id.preview_left_button);
+        ImageButton rightButton = previewLayout.findViewById(R.id.preview_right_button);
 
         if (SetupWizardUtilKt.shouldShowFocusRingsInSuw(getContext())) {
             // These changes add the focus ring indicator to the "previous" and "next" buttons of
             // the text reading preview container.
-            if (previousButton != null) {
-                previousButton.setForeground(
+            if (leftButton != null) {
+                leftButton.setForeground(
                         new FocusIndicatorDrawable.Builder(getContext())
                                 .withVerticalPaddingAdjustment(
                                         FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP)
                                 .withCornerRadius(FOCUS_INDICATOR_CORNER_RADIUS_DP)
                                 .build());
             }
-            if (nextButton != null) {
-                nextButton.setForeground(
+            if (rightButton != null) {
+                rightButton.setForeground(
                         new FocusIndicatorDrawable.Builder(getContext())
                                 .withVerticalPaddingAdjustment(
                                         FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP)
@@ -148,34 +114,23 @@ public class TextReadingPreviewPreference extends Preference implements GroupSec
             }
         }
 
-        // These call ViewPager#setCurrentItem directly
-        // because that doesn't force a refresh through notifyChanged().
-        // We found this avoids a crash in SUW (See b/386906497).
-        previousButton.setOnClickListener((view) ->
-                viewPager.setCurrentItem(getCurrentItem() - 1));
-        previousButton.setContentDescription(getContext().getString(
-                R.string.preview_pager_previous_button));
-        nextButton.setOnClickListener((view) ->
-                viewPager.setCurrentItem(getCurrentItem() + 1));
-        nextButton.setContentDescription(getContext().getString(
-                R.string.preview_pager_next_button));
+        if (viewPager.getAdapter() != null) {
+            PreviewPagerController controller =
+                    mControllerRef != null ? mControllerRef.get() : null;
+            if (controller == null || controller.getViewPager() != viewPager) {
+                if (controller != null) {
+                    controller.destroy();
+                }
+                controller = new PreviewPagerController(
+                        viewPager, pageIndicator, leftButton, rightButton, mStateKey);
+                mControllerRef = new WeakReference<>(controller);
+            } else {
+                controller.update();
+            }
+        } else if (pageIndicator != null) {
+            pageIndicator.setVisibility(View.GONE);
+        }
     }
-
-    @Override
-    protected Parcelable onSaveInstanceState() {
-        Bundle state = new Bundle();
-        state.putParcelable(null, super.onSaveInstanceState());
-        state.putInt(KEY_LAST_INDEX, getCurrentItem());
-        return state;
-    }
-
-    @Override
-    protected void onRestoreInstanceState(Parcelable state) {
-        Bundle bundle = (Bundle) state;
-        super.onRestoreInstanceState(bundle.getParcelable(null));
-        setCurrentItem(bundle.getInt(KEY_LAST_INDEX));
-    }
-
 
     /**
      * Set the minimum preview layout horizontal inner padding.
@@ -219,31 +174,29 @@ public class TextReadingPreviewPreference extends Preference implements GroupSec
         }
     }
 
-    /**
-     * Set the current item in the preview pager.
-     *
-     * @param currentItem The index of the preview items to set as current.
-     * @throws NullPointerException if the preview adapter is null.
-     */
-    public void setCurrentItem(int currentItem) {
-        Preconditions.checkNotNull(mPreviewAdapter,
-                "Preview adapter is null, you should init the preview adapter first");
-
-        if (currentItem != mCurrentItem) {
-            mCurrentItem = currentItem;
-            notifyChanged();
-        }
-    }
-
     public void setLastLayerIndex(int lastLayerIndex) {
         mLastLayerIndex = lastLayerIndex;
     }
 
-    int getCurrentItem() {
-        return mCurrentItem;
+    private int getCurrentItem() {
+        PreviewPagerController controller =
+                mControllerRef != null ? mControllerRef.get() : null;
+        if (controller != null) {
+            return controller.getViewPager().getCurrentItem();
+        }
+        PreviewPagerViewModel viewModel = PreviewPagerViewModel.get(getContext());
+        if (viewModel != null) {
+            Integer savedIndex = viewModel.getPageIndex(mStateKey);
+            if (savedIndex != null) {
+                return savedIndex;
+            }
+        }
+        boolean isLayoutRtl = getContext().getResources().getConfiguration().getLayoutDirection()
+                == View.LAYOUT_DIRECTION_RTL;
+        return isLayoutRtl && mPreviewAdapter != null ? mPreviewAdapter.getCount() - 1 : 0;
     }
 
-    private void updateAdapterIfNeeded(ViewPager viewPager, DotsPageIndicator pageIndicator,
+    private void updateAdapterIfNeeded(ViewPager viewPager,
             PreviewPagerAdapter previewAdapter) {
         if (viewPager.getAdapter() == previewAdapter) {
             return;
@@ -251,24 +204,12 @@ public class TextReadingPreviewPreference extends Preference implements GroupSec
 
         viewPager.setAdapter(previewAdapter);
 
-        if (previewAdapter != null) {
-            pageIndicator.setViewPager(viewPager);
-        } else {
-            mCurrentItem = 0;
+        if (previewAdapter == null) {
+            PreviewPagerViewModel viewModel = PreviewPagerViewModel.get(getContext());
+            if (viewModel != null) {
+                viewModel.setPageIndex(mStateKey, 0);
+            }
         }
-    }
-
-    private void updatePagerAndIndicator(ViewPager viewPager, DotsPageIndicator pageIndicator) {
-        if (viewPager.getAdapter() == null) {
-            return;
-        }
-
-        if (viewPager.getCurrentItem() != mCurrentItem) {
-            viewPager.setCurrentItem(mCurrentItem);
-        }
-
-        pageIndicator.setVisibility(
-                viewPager.getAdapter().getCount() > 1 ? View.VISIBLE : View.GONE);
     }
 
     private void init() {

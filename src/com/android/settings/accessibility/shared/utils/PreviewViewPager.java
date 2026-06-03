@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2022 The Android Open Source Project
+ * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.accessibility;
+package com.android.settings.accessibility.shared.utils;
 
 import android.content.Context;
 import android.util.AttributeSet;
@@ -25,11 +25,12 @@ import androidx.annotation.Nullable;
 import androidx.viewpager.widget.ViewPager;
 
 /**
- * The view pager is used for displaying screen preview with different size configuration changes.
+ * A ViewPager that supports nested vertical scrolling, allowing scrollable content
+ * inside its pages to be scrolled without being intercepted by the ViewPager.
  */
-public class TextReadingPreviewPager extends ViewPager {
+public class PreviewViewPager extends ViewPager {
 
-    public TextReadingPreviewPager(@NonNull Context context, @Nullable AttributeSet attrs) {
+    public PreviewViewPager(@NonNull Context context, @Nullable AttributeSet attrs) {
         super(context, attrs);
     }
 

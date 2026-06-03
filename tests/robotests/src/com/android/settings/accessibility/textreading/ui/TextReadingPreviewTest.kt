@@ -18,7 +18,6 @@ package com.android.settings.accessibility.textreading.ui
 
 import android.content.Context
 import android.view.Display
-import android.view.View
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.TextReadingPreviewPreference
@@ -110,8 +109,6 @@ class TextReadingPreviewTest {
             val previews =
                 context.resources.obtainTypedArray(R.array.config_text_reading_preview_samples)
             val previewCount = previews.length()
-            val isLayoutRtl =
-                context.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
             val expectedConfigIndex =
                 fontSizeDataFlow.value.currentIndex * displaySizeDataFlow.value.values.size +
                     displaySizeDataFlow.value.currentIndex
@@ -125,7 +122,6 @@ class TextReadingPreviewTest {
                     }
                     .firstValue
             assertThat(previewPagerAdapter.count).isEqualTo(previewCount)
-            verify(previewPreference).setCurrentItem(if (isLayoutRtl) previewCount - 1 else 0)
             verify(previewPreference).setLastLayerIndex(expectedConfigIndex)
         }
 

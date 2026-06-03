@@ -20,9 +20,10 @@ import android.content.Context
 import android.util.AttributeSet
 import android.view.LayoutInflater
 import android.view.View
-import androidx.test.core.app.ApplicationProvider
+import androidx.fragment.app.FragmentActivity
 import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
+import com.android.settings.accessibility.shared.utils.PreviewPagerViewModel
 import com.android.settings.display.PreviewPagerAdapter
 import com.google.common.truth.Truth.assertThat
 import java.util.Locale
@@ -42,13 +43,13 @@ class TextReadingPreviewItemTest(private val direction: Int) {
 
     private lateinit var context: Context
     private lateinit var textReadingPreviewItem: TextReadingPreviewItem
-    private lateinit var rootView: View
 
     private val originalLocale: Locale = Locale.getDefault()
 
     @Before
     fun setUp() {
-        context = ApplicationProvider.getApplicationContext()
+        val activity = Robolectric.setupActivity(FragmentActivity::class.java)
+        context = activity
         val locale = if (direction == View.LAYOUT_DIRECTION_RTL) Locale("ar") else Locale.ENGLISH
         Locale.setDefault(locale)
         val config = context.resources.configuration
@@ -58,7 +59,6 @@ class TextReadingPreviewItemTest(private val direction: Int) {
         context.resources.updateConfiguration(config, context.resources.displayMetrics)
 
         textReadingPreviewItem = TextReadingPreviewItem()
-        rootView = LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
     }
 
     @After
@@ -93,81 +93,86 @@ class TextReadingPreviewItemTest(private val direction: Int) {
     }
 
     @Test
-    fun setCurrentItem_updatesValueAndTriggersChange() {
-        val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
-        textReadingPreviewItem.previewAdapter = mockAdapter
-        val newItemIndex = 2
-
-        textReadingPreviewItem.currentItem = newItemIndex
-        textReadingPreviewItem.onBindView(rootView)
-
-        val viewPager = rootView.findViewById<ViewPager>(R.id.preview_pager)
-        assertThat(viewPager.currentItem).isEqualTo(newItemIndex)
-    }
-
-    @Test
     fun setPreviewAdapter_updatesAdapterOnBinding() {
         val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
 
         textReadingPreviewItem.previewAdapter = mockAdapter
-        textReadingPreviewItem.onBindView(rootView)
+        val localView =
+            LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
+        textReadingPreviewItem.onBindView(localView)
 
-        val viewPager = rootView.findViewById<ViewPager>(R.id.preview_pager)
+        val viewPager = localView.findViewById<ViewPager>(R.id.preview_pager)
         assertThat(viewPager.adapter).isEqualTo(mockAdapter)
+    }
+
+    @Test
+    fun onBindView_noSavedState_defaultsToRtlAwareIndex() {
+        val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
+        textReadingPreviewItem.previewAdapter = mockAdapter
+
+        val localView =
+            LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
+        textReadingPreviewItem.onBindView(localView)
+
+        val viewPager = localView.findViewById<ViewPager>(R.id.preview_pager)
+        val expectedPage = if (direction == View.LAYOUT_DIRECTION_RTL) 2 else 0
+        assertThat(viewPager.currentItem).isEqualTo(expectedPage)
     }
 
     @Test
     fun onBindView_pagerIndicatorVisibility_dependsOnAdapterCount() {
         val mockAdapter = mock<PreviewPagerAdapter> { on { count } doReturn 3 }
-        val indicator = rootView.findViewById<View>(R.id.page_indicator)
 
         mockAdapter.stub { on { count } doReturn 2 }
         textReadingPreviewItem.previewAdapter = mockAdapter
-        textReadingPreviewItem.onBindView(rootView)
-        assertThat(indicator.visibility).isEqualTo(View.VISIBLE)
+        val viewForTwo =
+            LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
+        textReadingPreviewItem.onBindView(viewForTwo)
+        val indicatorForTwo = viewForTwo.findViewById<View>(R.id.page_indicator)
+        assertThat(indicatorForTwo.visibility).isEqualTo(View.VISIBLE)
 
         mockAdapter.stub { on { count } doReturn 1 }
         textReadingPreviewItem.previewAdapter = mockAdapter
-        textReadingPreviewItem.onBindView(rootView)
-        assertThat(indicator.visibility).isEqualTo(View.GONE)
+        val viewForOne =
+            LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
+        textReadingPreviewItem.onBindView(viewForOne)
+        val indicatorForOne = viewForOne.findViewById<View>(R.id.page_indicator)
+        assertThat(indicatorForOne.visibility).isEqualTo(View.GONE)
     }
 
     @Test
     fun onBindView_setsViewNonClickable() {
-        rootView.isClickable = true
+        val localView =
+            LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
+        localView.isClickable = true
 
-        textReadingPreviewItem.onBindView(rootView)
+        textReadingPreviewItem.onBindView(localView)
 
-        assertThat(rootView.isClickable).isFalse()
+        assertThat(localView.isClickable).isFalse()
     }
 
     @Test
     fun onBindView_navigationButtons_isEnabledDependsOnCurrentItem() {
-        val (viewPager, prevButton, nextButton) = bindViewWithAdapter(count = 3)
-
         // Page 0: prev disabled, next enabled
-        textReadingPreviewItem.currentItem = 0
-        textReadingPreviewItem.onBindView(rootView)
-        assertThat(prevButton.isEnabled).isFalse()
-        assertThat(prevButton.visibility).isEqualTo(View.VISIBLE)
-        assertThat(nextButton.isEnabled).isTrue()
-        assertThat(nextButton.visibility).isEqualTo(View.VISIBLE)
+        val (_, prevButton0, nextButton0) = bindViewWithAdapter(count = 3, initialPage = 0)
+        assertThat(prevButton0.isEnabled).isFalse()
+        assertThat(prevButton0.visibility).isEqualTo(View.VISIBLE)
+        assertThat(nextButton0.isEnabled).isTrue()
+        assertThat(nextButton0.visibility).isEqualTo(View.VISIBLE)
 
         // Page 1: prev enabled, next enabled
-        textReadingPreviewItem.currentItem = 1
-        textReadingPreviewItem.onBindView(rootView)
-        assertThat(prevButton.isEnabled).isTrue()
-        assertThat(prevButton.visibility).isEqualTo(View.VISIBLE)
-        assertThat(nextButton.isEnabled).isTrue()
-        assertThat(nextButton.visibility).isEqualTo(View.VISIBLE)
+        val (_, prevButton1, nextButton1) = bindViewWithAdapter(count = 3, initialPage = 1)
+        assertThat(prevButton1.isEnabled).isTrue()
+        assertThat(prevButton1.visibility).isEqualTo(View.VISIBLE)
+        assertThat(nextButton1.isEnabled).isTrue()
+        assertThat(nextButton1.visibility).isEqualTo(View.VISIBLE)
 
         // Page 2: prev enabled, next disabled
-        textReadingPreviewItem.currentItem = 2
-        textReadingPreviewItem.onBindView(rootView)
-        assertThat(prevButton.isEnabled).isTrue()
-        assertThat(prevButton.visibility).isEqualTo(View.VISIBLE)
-        assertThat(nextButton.isEnabled).isFalse()
-        assertThat(nextButton.visibility).isEqualTo(View.VISIBLE)
+        val (_, prevButton2, nextButton2) = bindViewWithAdapter(count = 3, initialPage = 2)
+        assertThat(prevButton2.isEnabled).isTrue()
+        assertThat(prevButton2.visibility).isEqualTo(View.VISIBLE)
+        assertThat(nextButton2.isEnabled).isFalse()
+        assertThat(nextButton2.visibility).isEqualTo(View.VISIBLE)
     }
 
     @Test
@@ -179,23 +184,19 @@ class TextReadingPreviewItemTest(private val direction: Int) {
         assertThat(nextButton.isEnabled).isTrue()
 
         // Page 1
-        viewPager.currentItem = 1
+        viewPager.setCurrentItem(1, false)
         assertThat(prevButton.isEnabled).isTrue()
         assertThat(nextButton.isEnabled).isTrue()
 
         // Page 2
-        viewPager.currentItem = 2
+        viewPager.setCurrentItem(2, false)
         assertThat(prevButton.isEnabled).isTrue()
         assertThat(nextButton.isEnabled).isFalse()
     }
 
     @Test
     fun navigationButtons_click_updatesCurrentItem() {
-        val (viewPager, prevButton, nextButton) = bindViewWithAdapter(count = 3)
-
-        // Start at Page 1
-        textReadingPreviewItem.currentItem = 1
-        textReadingPreviewItem.onBindView(rootView)
+        val (viewPager, prevButton, nextButton) = bindViewWithAdapter(count = 3, initialPage = 1)
 
         // Click prev
         prevButton.performClick()
@@ -209,14 +210,35 @@ class TextReadingPreviewItemTest(private val direction: Int) {
         assertThat(viewPager.currentItem).isEqualTo(2)
     }
 
-    private fun bindViewWithAdapter(count: Int): Triple<ViewPager, View, View> {
+    private fun bindViewWithAdapter(
+        count: Int,
+        initialPage: Int = 0,
+    ): Triple<ViewPager, View, View> {
+        val localRootView =
+            LayoutInflater.from(context).inflate(textReadingPreviewItem.layoutResource, null)
+        (context as FragmentActivity).setContentView(localRootView)
+        val viewModel = PreviewPagerViewModel.get(context)!!
+        viewModel.setPageIndex("TextReadingPreviewItem", initialPage)
+
         val mockAdapter = mock<PreviewPagerAdapter> { on { this.count } doReturn count }
         textReadingPreviewItem.previewAdapter = mockAdapter
-        textReadingPreviewItem.onBindView(rootView)
-        val viewPager = rootView.findViewById<ViewPager>(R.id.preview_pager)
+        textReadingPreviewItem.onBindView(localRootView)
+        val viewPager = localRootView.findViewById<ViewPager>(R.id.preview_pager)
         val isRtl = direction == View.LAYOUT_DIRECTION_RTL
-        val (prevId, nextId) = TextReadingPreviewItem.getNavigationButtonIds(isRtl)
-        return Triple(viewPager, rootView.findViewById(prevId), rootView.findViewById(nextId))
+        val (prevId, nextId) = getNavigationButtonIds(isRtl)
+        return Triple(
+            viewPager,
+            localRootView.findViewById(prevId),
+            localRootView.findViewById(nextId),
+        )
+    }
+
+    private fun getNavigationButtonIds(isRtl: Boolean): Pair<Int, Int> {
+        return if (isRtl) {
+            R.id.preview_right_button to R.id.preview_left_button
+        } else {
+            R.id.preview_left_button to R.id.preview_right_button
+        }
     }
 
     companion object {
