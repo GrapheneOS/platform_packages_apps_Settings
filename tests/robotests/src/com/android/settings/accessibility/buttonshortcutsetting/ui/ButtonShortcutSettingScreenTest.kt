@@ -17,33 +17,30 @@
 package com.android.settings.accessibility.buttonshortcutsetting.ui
 
 import android.app.settings.SettingsEnums
+import android.content.Context
 import android.view.accessibility.AccessibilityManager
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityButtonFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
 import org.robolectric.shadow.api.Shadow
 
 /** Test for [ButtonShortcutSettingScreen]. */
+@RunWith(AndroidJUnit4::class)
 @Config(shadows = [SettingsShadowResources::class, ShadowAccessibilityManager::class])
-class ButtonShortcutSettingScreenTest : SettingsCatalystTestCase() {
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_A11Y_BUTTON_SHORTCUT_SETTING
+class ButtonShortcutSettingScreenTest {
 
-    override val preferenceScreenCreator = ButtonShortcutSettingScreen()
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val preferenceScreenCreator = ButtonShortcutSettingScreen()
     private val shadowA11yManager: ShadowAccessibilityManager =
         Shadow.extract(appContext.getSystemService(AccessibilityManager::class.java))
-
-    override fun migration() {
-        shadowA11yManager.setAccessibilityShortcutTargets(SOFTWARE, listOf("Foo"))
-        super.migration()
-    }
 
     @Test
     fun verifyTitleResource() {

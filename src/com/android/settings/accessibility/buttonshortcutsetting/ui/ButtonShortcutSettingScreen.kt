@@ -22,16 +22,14 @@ import android.view.accessibility.AccessibilityManager
 import com.android.internal.accessibility.common.ShortcutConstants
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityButtonFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settingslib.metadata.PreferenceIndexableProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
+import kotlinx.coroutines.CoroutineScope
 
 /** Provides the preference screen for the Accessibility Button shortcut settings. */
 @ProvidePreferenceScreen(ButtonShortcutSettingScreen.KEY)
@@ -44,9 +42,6 @@ open class ButtonShortcutSettingScreen :
 
     override val highlightMenuKey: Int
         get() = R.string.menu_key_accessibility
-
-    override fun isFlagEnabled(context: Context): Boolean =
-        Flags.catalystA11yButtonShortcutSetting()
 
     override fun fragmentClass() = AccessibilityButtonFragment::class.java
 
@@ -76,7 +71,8 @@ open class ButtonShortcutSettingScreen :
             ?.isNotEmpty() ?: false
     }
 
-    override fun getEnabledDescription() = "At least one accessibility feature must be assigned to the accessibility button."
+    override fun getEnabledDescription() =
+        "At least one accessibility feature must be assigned to the accessibility button."
 
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
