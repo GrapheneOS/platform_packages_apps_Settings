@@ -15437,6 +15437,10 @@
     <string name="supervision_app_store_filters_learn_more_link" translatable="false">https://support.google.com/android?p=device_supervision_app_store_filters</string>
     <!--Summary for app store filters [CHAR LIMIT=NONE] -->
     <string name="supervision_app_store_filters_summary">Filter apps by content ratings</string>
+    <!-- Title for zero state in app store filters [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_store_filters_zero_state_title">No app stores enabled</string>
+    <!-- Summary for zero state in app store filters [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_store_filters_zero_state_summary">App store filters for content are unavailable because there are no app stores enabled on this device. To set content filters, re-enable app stores in Settings &gt; Apps</string>
     <!-- Title for app limits entry [CHAR LIMIT=60] -->
     <string name="supervision_manage_all_apps_title">App limits</string>
     <!-- Title for supervision app sorting option to sort apps by name. [CHAR LIMIT=30] -->
