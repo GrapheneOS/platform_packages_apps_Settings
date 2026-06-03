@@ -18,11 +18,10 @@ package com.android.settings.accessibility.actiontimeout.ui
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.actiontimeout.data.ActionTimeoutOptionDataStore
 import com.android.settings.accessibility.actiontimeout.data.ActionTimeoutOptionDataStore.Companion.DISCRETE_TIMEOUT_OPTIONS
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
@@ -40,11 +39,10 @@ import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.shadows.ShadowLooper
 
 @RunWith(RobolectricTestParameterInjector::class)
-class ActionTimeoutSettingsScreenTest : SettingsCatalystTestCase() {
+class ActionTimeoutSettingsScreenTest {
 
-    override val preferenceScreenCreator = ActionTimeoutSettingsScreen(appContext)
-
-    override val flagName = Flags.FLAG_CATALYST_TIME_TO_TAKE_ACTION_SCREEN
+    private val appContext = ApplicationProvider.getApplicationContext<Context>()
+    private val preferenceScreenCreator = ActionTimeoutSettingsScreen(appContext)
 
     @Test
     fun getMetricsCategory_returnsCorrectValue() {
