@@ -20,14 +20,13 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.Fragment
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.ShortcutsSettingsFragment
 import com.android.settings.accessibility.buttonshortcutsetting.ui.ButtonShortcutSettingScreen
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(ShortcutsSettingsScreen.KEY)
 open class ShortcutsSettingsScreen : PreferenceScreenMixin {
@@ -46,8 +45,6 @@ open class ShortcutsSettingsScreen : PreferenceScreenMixin {
         get() = R.string.menu_key_accessibility
 
     override fun fragmentClass(): Class<out Fragment>? = ShortcutsSettingsFragment::class.java
-
-    override fun isFlagEnabled(context: Context) = Flags.catalystA11yShortcutsSettings()
 
     override val indexable: Boolean = true
 

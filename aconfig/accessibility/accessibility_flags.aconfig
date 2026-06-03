@@ -4,13 +4,6 @@ container: "system_ext"
 # NOTE: Keep alphabetized to help limit merge conflicts from multiple simultaneous editors.
 
 flag {
-  name: "catalyst_a11y_shortcuts_settings"
-  namespace: "accessibility"
-  description: "Migrate a11y shortcuts settings screen to the Catalyst infrastructure"
-  bug: "440380982"
-}
-
-flag {
   name: "catalyst_caption_preferences_screen"
   namespace: "accessibility"
   description: "Migrate caption preferences screen to Catalyst infrastructure"

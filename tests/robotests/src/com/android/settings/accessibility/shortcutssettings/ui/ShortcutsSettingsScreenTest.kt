@@ -17,19 +17,18 @@
 package com.android.settings.accessibility.shortcutssettings.ui
 
 import android.app.settings.SettingsEnums
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.ShortcutsSettingsFragment
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
+import org.junit.runner.RunWith
 
 /** Test for [ShortcutsSettingsScreen]. */
-class ShortcutsSettingsScreenTest : SettingsCatalystTestCase() {
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_A11Y_SHORTCUTS_SETTINGS
+@RunWith(AndroidJUnit4::class)
+class ShortcutsSettingsScreenTest {
 
-    override val preferenceScreenCreator = ShortcutsSettingsScreen()
+    private val preferenceScreenCreator = ShortcutsSettingsScreen()
 
     @Test
     fun verifyKey() {
