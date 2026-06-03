@@ -9256,6 +9256,9 @@
     <!-- Modes: Caption of the button to turn off a currently active mode [CHAR LIMIT=20] -->
     <string name="zen_mode_action_deactivate">Turn off</string>
 
+    <!-- Modes: Title of the main switch to enable or disable a mode [CHAR LIMIT=50] -->
+    <string name="zen_mode_enable_switch">Allow <xliff:g id="mode" example="Exercise">%1$s</xliff:g> mode</string>
+
     <!-- Modes: Text to display if a mode isn't found [CHAR LIMIT=40] -->
     <string name="zen_mode_not_found_text">Mode not found</string>
 
@@ -9301,8 +9304,8 @@
     <!--  Do not disturb: Title for a specific zen mode automatic rule in settings. [CHAR LIMIT=30] -->
     <string name="zen_mode_automatic_rule_settings_page_title">Schedule</string>
 
-    <!-- Do not disturb: Title for settings section describing when the rule turns on automatically [CHAR LIMIT=30] -->
-    <string name="zen_mode_automatic_trigger_title">When to turn on automatically</string>
+    <!-- Do not disturb: Title for settings section containing a link for the user to configure extra mode settings [CHAR LIMIT=30] -->
+    <string name="zen_mode_automatic_trigger_title">Mode settings</string>
 
     <!-- Modes: Title prompting a user to choose a calendar to use for an automatic rule [CHAR LIMIT=30] -->
     <string name="zen_mode_set_calendar_title">Event schedule</string>

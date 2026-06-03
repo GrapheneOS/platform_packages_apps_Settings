@@ -48,7 +48,7 @@ public class ManualDurationPreferenceController extends AbstractZenModePreferenc
         if (!super.isAvailable(zenMode)) {
             return false;
         }
-        return zenMode.isManualDnd();
+        return zenMode.isManualDnd() && zenMode.isEnabled();
     }
 
     // Called by parent fragment onStart().

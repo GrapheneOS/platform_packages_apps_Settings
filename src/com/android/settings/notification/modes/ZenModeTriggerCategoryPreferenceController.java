@@ -34,7 +34,7 @@ class ZenModeTriggerCategoryPreferenceController extends AbstractZenModePreferen
 
     @Override
     public boolean isAvailable(@NonNull ZenMode zenMode) {
-        return !zenMode.isManualDnd();
+        return !zenMode.isManualDnd() && zenMode.isEnabled();
     }
 
     @Override

@@ -28,31 +28,25 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.never;
-import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
-import static org.robolectric.Shadows.shadowOf;
 
-import android.app.AlertDialog;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
-import android.os.Looper;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.service.notification.SystemZenRules;
 import android.service.notification.ZenModeConfig;
 import android.text.Spanned;
 import android.text.style.TtsSpan;
-import android.widget.TextView;
 
+import androidx.preference.Preference;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
-import com.android.settingslib.PrimarySwitchPreference;
 import com.android.settingslib.notification.modes.TestModeBuilder;
 import com.android.settingslib.notification.modes.ZenMode;
 import com.android.settingslib.notification.modes.ZenModesBackend;
@@ -61,12 +55,10 @@ import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.mockito.stubbing.Answer;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.shadows.ShadowAlertDialog;
 
 import java.util.Calendar;
 
@@ -77,7 +69,7 @@ public class ZenModeTriggerUpdatePreferenceControllerTest {
 
     private ZenModeTriggerUpdatePreferenceController mController;
 
-    private PrimarySwitchPreference mPreference;
+    private Preference mPreference;
     @Mock private ZenModesBackend mBackend;
     @Mock private PackageManager mPm;
     @Mock private ConfigurationActivityHelper mConfigurationActivityHelper;
@@ -89,7 +81,7 @@ public class ZenModeTriggerUpdatePreferenceControllerTest {
 
         PreferenceManager preferenceManager = new PreferenceManager(context);
         PreferenceScreen preferenceScreen = preferenceManager.inflateFromResource(context,
-                R.xml.modes_rule_settings, null);
+                R.xml.modes_rule_settings_expressive, null);
 
         mController = new ZenModeTriggerUpdatePreferenceController(context,
                 "zen_automatic_trigger_settings", mBackend, mPm,
@@ -150,106 +142,13 @@ public class ZenModeTriggerUpdatePreferenceControllerTest {
     }
 
     @Test
-    public void updateState_switchCheckedIfRuleEnabled() {
-        ZenMode zenMode = new TestModeBuilder().setEnabled(false).build();
-
-        // Update preference controller with a zen mode that is not enabled
-        mController.updateZenMode(mPreference, zenMode);
-        assertThat(mPreference.getCheckedState()).isFalse();
-
-        // Now with the rule enabled
-        zenMode.setEnabled(true);
-        mController.updateZenMode(mPreference, zenMode);
-        assertThat(mPreference.getCheckedState()).isTrue();
-    }
-
-    @Test
-    public void onPreferenceChange_toggleOn_enablesModeAfterConfirmation() {
-        // Start with a disabled mode
-        ZenMode zenMode = new TestModeBuilder().setName("The mode").setEnabled(false).build();
-        mController.updateZenMode(mPreference, zenMode);
-
-        // Flip the switch
-        mPreference.callChangeListener(true);
-        verify(mBackend, never()).updateMode(any());
-
-        AlertDialog confirmDialog = ShadowAlertDialog.getLatestAlertDialog();
-        assertThat(confirmDialog).isNotNull();
-        assertThat(confirmDialog.isShowing()).isTrue();
-        assertThat(((TextView) confirmDialog.findViewById(com.android.internal.R.id.alertTitle))
-                .getText()).isEqualTo("Enable The mode?");
-
-        // Oh wait, I forgot to confirm! Let's do that
-        confirmDialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
-        shadowOf(Looper.getMainLooper()).idle();
-
-        // Verify the backend got asked to update the mode to be enabled
-        ArgumentCaptor<ZenMode> captor = ArgumentCaptor.forClass(ZenMode.class);
-        verify(mBackend).updateMode(captor.capture());
-        assertThat(captor.getValue().isEnabled()).isTrue();
-        assertThat(ShadowAlertDialog.getLatestAlertDialog().isShowing()).isFalse();
-    }
-
-    @Test
-    public void onPreferenceChange_toggleOff_disablesModeAfterConfirmation() {
-        // Start with an enabled mode
-        ZenMode zenMode = new TestModeBuilder().setName("The mode").setEnabled(true).build();
-        mController.updateZenMode(mPreference, zenMode);
-
-        // Flip the switch
-        mPreference.callChangeListener(false);
-        verify(mBackend, never()).updateMode(any());
-
-        AlertDialog confirmDialog = ShadowAlertDialog.getLatestAlertDialog();
-        assertThat(confirmDialog).isNotNull();
-        assertThat(confirmDialog.isShowing()).isTrue();
-        assertThat(((TextView) confirmDialog.findViewById(com.android.internal.R.id.alertTitle))
-                .getText()).isEqualTo("Disable The mode?");
-
-        // Oh wait, I forgot to confirm! Let's do that
-        confirmDialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
-        shadowOf(Looper.getMainLooper()).idle();
-
-        // Verify the backend got asked to update the mode to be disabled
-        ArgumentCaptor<ZenMode> captor = ArgumentCaptor.forClass(ZenMode.class);
-        verify(mBackend).updateMode(captor.capture());
-        assertThat(captor.getValue().isEnabled()).isFalse();
-        assertThat(ShadowAlertDialog.getLatestAlertDialog().isShowing()).isFalse();
-    }
-
-    @Test
-    public void onPreferenceChange_ifPressCancelButton_doesNotUpdateMode() {
-        // Start with a disabled mode
-        ZenMode zenMode = new TestModeBuilder().setEnabled(false).build();
-        mController.updateZenMode(mPreference, zenMode);
-
-        // Flip the switch, then have second thoughts about it
-        mPreference.callChangeListener(true);
-        ShadowAlertDialog.getLatestAlertDialog()
-                .getButton(AlertDialog.BUTTON_NEGATIVE).performClick();
-        shadowOf(Looper.getMainLooper()).idle();
-
-        // Verify nothing changed, and the switch shows the correct (pre-change) value.
-        verify(mBackend, never()).updateMode(any());
-        assertThat(mPreference.isChecked()).isFalse();
-        assertThat(ShadowAlertDialog.getLatestAlertDialog().isShowing()).isFalse();
-    }
-
-    @Test
-    public void onPreferenceChange_ifExitingDialog_doesNotUpdateMode() {
-        // Start with a disabled mode
-        ZenMode zenMode = new TestModeBuilder().setEnabled(false).build();
-        mController.updateZenMode(mPreference, zenMode);
-
-        // Flip the switch, but close the dialog without selecting either button.
-        mPreference.callChangeListener(true);
-        ShadowAlertDialog.getLatestAlertDialog().dismiss();
-        shadowOf(Looper.getMainLooper()).idle();
-
-        // Verify nothing changed, and the switch shows the correct (pre-change) value.
-        verify(mBackend, never()).updateMode(any());
-        assertThat(mPreference.isChecked()).isFalse();
-        assertThat(ShadowAlertDialog.getLatestAlertDialog().isShowing()).isFalse();
+    public void testIsAvailable_notIfDisabled() {
+        assertThat(mController.isAvailable(new TestModeBuilder()
+                .setPackage("com.some.package")
+                .setType(TYPE_OTHER)
+                .setEnabled(false)
+                .build()))
+                .isFalse();
     }
 
     @Test

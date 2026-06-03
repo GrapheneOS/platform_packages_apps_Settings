@@ -34,7 +34,6 @@ import com.android.settings.R;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.notification.modes.ZenIconLoader;
 import com.android.settingslib.notification.modes.ZenMode;
-import com.android.settingslib.widget.SettingsThemeHelper;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -51,9 +50,7 @@ public class ZenModeFragment extends ZenModeFragmentBase {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return SettingsThemeHelper.isExpressiveTheme(requireContext())
-                ? R.xml.modes_rule_settings_expressive
-                : R.xml.modes_rule_settings;
+        return R.xml.modes_rule_settings_expressive;
     }
 
     @Override
@@ -94,6 +91,7 @@ public class ZenModeFragment extends ZenModeFragmentBase {
         prefControllers.add(
                 new ManualDurationPreferenceController(
                         context, "mode_manual_duration", this, mBackend));
+        prefControllers.add(new ZenModeMainSwitchPreferenceController(context, "mode_switch"));
         return prefControllers;
     }
 

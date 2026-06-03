@@ -38,7 +38,7 @@ class ZenModeTriggerAddPreferenceController extends AbstractZenModePreferenceCon
 
     @Override
     public boolean isAvailable(@NonNull ZenMode zenMode) {
-        return zenMode.isCustomManual();
+        return zenMode.isCustomManual() && zenMode.isEnabled();
     }
 
     @Override

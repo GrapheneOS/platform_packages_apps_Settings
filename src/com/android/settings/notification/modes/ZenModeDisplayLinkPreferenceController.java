@@ -39,6 +39,11 @@ class ZenModeDisplayLinkPreferenceController extends AbstractZenModePreferenceCo
     }
 
     @Override
+    public boolean isAvailable(ZenMode zenMode) {
+        return zenMode.isEnabled();
+    }
+
+    @Override
     void updateState(Preference preference, @NonNull ZenMode zenMode) {
         Bundle bundle = new Bundle();
         bundle.putString(EXTRA_AUTOMATIC_ZEN_RULE_ID, zenMode.getId());

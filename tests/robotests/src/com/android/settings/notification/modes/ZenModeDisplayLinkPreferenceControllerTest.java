@@ -18,6 +18,8 @@ package com.android.settings.notification.modes;
 
 import static android.app.NotificationManager.INTERRUPTION_FILTER_NONE;
 
+import static com.google.common.truth.Truth.assertThat;
+
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
@@ -60,6 +62,14 @@ public final class ZenModeDisplayLinkPreferenceControllerTest {
 
         mController = new ZenModeDisplayLinkPreferenceController(
                 mContext, "something", mBackend, mHelperBackend);
+    }
+
+    @Test
+    public void testIsAvailable_notIfDisabled() {
+        assertThat(mController.isAvailable(new TestModeBuilder()
+                .setEnabled(false)
+                .build()))
+                .isFalse();
     }
 
     @Test

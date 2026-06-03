@@ -39,7 +39,7 @@ class InterruptionFilterPreferenceController extends AbstractZenModePreferenceCo
 
     @Override
     public boolean isAvailable(ZenMode zenMode) {
-        return !zenMode.isManualDnd();
+        return !zenMode.isManualDnd() && zenMode.isEnabled();
     }
 
     @Override
