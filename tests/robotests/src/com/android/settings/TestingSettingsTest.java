@@ -16,6 +16,8 @@
 
 package com.android.settings;
 
+import static com.android.settingslib.spa.framework.util.SpaIntentKt.KEY_DESTINATION;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.doReturn;
@@ -24,7 +26,9 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.Activity;
 import android.content.Context;
+import android.content.Intent;
 import android.os.PersistableBundle;
 import android.os.UserManager;
 import android.telephony.CarrierConfigManager;
@@ -36,6 +40,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
 
 import org.junit.Before;
@@ -43,7 +48,7 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
-import org.robolectric.RuntimeEnvironment;
+import org.robolectric.Robolectric;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowBuild;
 import org.robolectric.shadows.ShadowSubscriptionManager;
@@ -67,7 +72,8 @@ public class TestingSettingsTest {
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
-        mContext = spy(RuntimeEnvironment.getApplication());
+        FakeFeatureFactory.setupForTest();
+        mContext = spy(Robolectric.setupActivity(Activity.class));
         mFragment = spy(new TestingSettings());
 
         doReturn(mUserManager).when(mContext).getSystemService(UserManager.class);
@@ -76,6 +82,8 @@ public class TestingSettingsTest {
 
         doReturn(mContext).when(mFragment).getContext();
         doReturn(mPreferenceScreen).when(mFragment).getPreferenceScreen();
+
+        mFragment.onAttach(mContext);
     }
 
     @Test
@@ -142,5 +150,34 @@ public class TestingSettingsTest {
 
         verify(mPreferenceScreen).removePreference(radioInfoPref);
         verify(mPreferenceScreen).removePreference(phoneInfoPref);
+    }
+
+    @Test
+    public void onPreferenceTreeClick_usageStatsPreference_shouldStartSpaActivity() {
+        Preference preference = mock(Preference.class);
+        when(preference.getKey()).thenReturn("usage_statistics");
+
+        boolean handled = mFragment.onPreferenceTreeClick(preference);
+
+        assertThat(handled).isTrue();
+        Intent intent = org.robolectric.Shadows.shadowOf((Activity) mContext)
+                .getNextStartedActivity();
+        assertThat(intent).isNotNull();
+        assertThat(intent.getComponent().getClassName())
+                .isEqualTo(com.android.settings.spa.SpaActivity.class.getName());
+        assertThat(intent.getStringExtra(KEY_DESTINATION)).isEqualTo("UsageStats");
+    }
+
+    @Test
+    public void onPreferenceTreeClick_otherPreference_shouldNotStartSpaActivity() {
+        Preference preference = mock(Preference.class);
+        when(preference.getKey()).thenReturn("other_key");
+
+        boolean handled = mFragment.onPreferenceTreeClick(preference);
+
+        assertThat(handled).isFalse();
+        Intent intent = org.robolectric.Shadows.shadowOf((Activity) mContext)
+                .getNextStartedActivity();
+        assertThat(intent).isNull();
     }
 }

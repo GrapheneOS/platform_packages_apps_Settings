@@ -34,6 +34,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.network.telephony.MobileNetworkUtils;
+import com.android.settings.spa.SpaActivity;
 import com.android.settingslib.utils.ThreadUtils;
 
 public class TestingSettings extends SettingsPreferenceFragment {
@@ -153,6 +154,15 @@ public class TestingSettings extends SettingsPreferenceFragment {
             }
         }
         return false;
+    }
+
+    @Override
+    public boolean onPreferenceTreeClick(Preference preference) {
+        if ("usage_statistics".equals(preference.getKey())) {
+            SpaActivity.startSpaActivity(getContext(), "UsageStats");
+            return true;
+        }
+        return super.onPreferenceTreeClick(preference);
     }
 
     @Override
