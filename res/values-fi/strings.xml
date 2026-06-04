@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Salasana (valinnainen)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Salasana on virheellinen"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Näytä salasana"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2,4 GHz:n taajuus"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5,0 GHz:n taajuus ensisijainen"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP-asetukset"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Tyyliasetukset"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM-lukituksen asetukset"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lukitus"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lukitse SIM-kortti"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Vaihda SIM-kortin PIN-koodi"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM-kortin PIN-koodi"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Lukitse SIM-kortti"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Avaa SIM-kortin lukitus"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PIN-koodin käyttöönotto epäonnistui."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Peru"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Suojaa SIM-kortti"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM-lukitussuojaustila"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Lukitse SIM-kortti"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Androidin hallinnoima"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Ei Androidin hallinnoima"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Rekisteröityminen onnistui"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Rekisteröityminen ei onnistunut"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Näytä Androidin hallinnoima PIN-koodi"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"Androidin hallinnoima PIN-koodi"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Androidin hallinnoiman PIN-koodin arvo:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN-koodin hakeminen ei onnistunut"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Puhelin avautuu PIN-koodilla"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-kortin PIN-koodia hallinnoi Android"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Poista SIM-lukitus PIN-koodilla"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operaattorin oletus"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Valitse SIM-kortin suojaustila"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manuaalinen"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automaattinen (Androidin hallinnoima)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Aseta uusi SIM-kortin PIN-koodi"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM-kortin PIN-koodissa on oltava 4–8 numeroa"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Lisää SIM-kortin PIN-koodi uudelleen"</string>
@@ -2132,8 +2157,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Tämä oikoluku voi ehkä kerätä kaiken kirjoittamasi tekstin, mukaan lukien henkilötiedot, kuten salasanat ja luottokorttien numerot. Se on lähtöisin sovelluksesta <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Käytetäänkö tätä oikolukua?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Asetukset"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Kieli"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Näytä näppäimistön vaihtopainike"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Salli näppäimistön vaihtopainikkeen näkyminen navigointipalkissa, kun syötekenttä on valittu"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Näppäimistösovellukset"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Kieli- ja sovellusasetukset: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -3854,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Oma"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Laita päälle nyt"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Laita pois päältä"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Tilaa ei löytynyt"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Keskeytysten rajoittaminen"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Estä keskeytykset ja häiriöt"</string>
@@ -3869,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Muokkaa"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Aikataulut"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Aikataulu"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Milloin automaattisesti päällä"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Tapahtuman aikataulu"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Päällä tapahtumien aikana:"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Jos kutsun vastaus on"</string>
@@ -5706,6 +5733,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Edellytä lukituksen avaamista pika-asetuksille"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Luvattomien muutosten estämiseksi sinun on avattava laitteen lukitus, jotta voit käyttää muita pika-asetuslaattoja kuin taskulamppua"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Viesti tekstiviesteillä puhelun aikana"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5833,7 +5862,7 @@
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Suojaus 2G-verkoilta on päällä"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Laita pois päältä asetuksista, mutta 2G on vähemmän turvallinen ja data voi vaarantua"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Asetukset"</string>
-    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Suojaus 2G-verkoilta on pois päältä"</string>
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Suojaus 2G-verkoilta on poissa päältä"</string>
     <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Voit laittaa tämän takaisin päälle, mutta hätäpuhelut eivät välttämättä yhdisty. Operaattorisi ei ehkä tue hätäpuheluita ilman 2G:tä."</string>
     <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Laitetaanko suojaus 2G-verkoilta päälle?"</string>
     <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Voit laittaa tämän takaisin päälle, mutta hätäpuhelut eivät välttämättä yhdisty. Operaattorisi ei ehkä tue hätäpuheluita ilman 2G:tä."</string>
@@ -5902,10 +5931,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Muu"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Kello"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Valitse laitteen tyyppi"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Oikean laitetyypin valitseminen auttaa puhelinta automaattisen yhteyden muodostamisessa"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Verkon latausnopeuden rajoitus"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Määritä verkon kaistanleveyden sisääntulonopeus, jota sovelletaan kaikkiin verkkoihin, jotka tarjoavat internetyhteyden"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Määritä verkon latausnopeuden rajoitus"</string>
@@ -6187,13 +6214,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Suodata sovelluksia niiden sisällön kohderyhmän mukaan"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Jokainen kauppa käyttää omanlaisiaan sisällön ikärajoituksia. Sovelluksen ikärajoitus voi vaihdella eri kaupoissa."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Suodata sovelluksia sisällön ikärajoitusten mukaan"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Sovellusrajoitukset"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nimi"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Äskettäin asennetut"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Estetty (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Kaikki sovellukset"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Salli sovellus"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6202,6 +6231,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jos estät sovelluksen, Android ja muut sovellukset eivät välttämättä enää toimi oikein. Muista, ettet voi poistaa sovellusta, sillä se tuli laitteen mukana. Estämällä sovelluksen käytön suljet sen ja piilotat sen laitteella."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Estä sovellus"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Peru"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Verkkosisällön suodattimet"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Verkkosivustojen suodattimet, Sivustojen estäminen, Selaimen suodattimet, Vain aikuisille tarkoitettujen sivustojen estäminen, Sivustojen suodattaminen, Hakutulosten estäminen, Vain aikuisille tarkoitettujen tulosten suodattaminen, Sisältörajoitukset"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Verkkosivustot"</string>
@@ -6356,4 +6387,30 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Salli sovellukselle pääsy syöttölaitteisiin"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Salli sovelluksen muuttaa syöttölaitteiden toimintaa. Jos sallit tämän, sovellus voi muokata näppäimiä tai painikkeita niin, että ne suorittavat vaarallisia toimintoja tietämättäsi."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"näppäimistö, hiiri, oheislaite, muokkaus"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

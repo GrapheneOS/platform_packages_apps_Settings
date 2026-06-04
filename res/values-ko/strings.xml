@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"비밀번호(선택사항)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"비밀번호가 잘못됨"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"비밀번호 표시"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4GHz 대역"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0GHz 대역 사용 선호"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP 설정"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"스타일 옵션"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM 잠금 설정"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 잠금"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM 잠금"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN 변경"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM 잠금"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM 잠금 해제"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PIN을 사용 설정할 수 없습니다."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"확인"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"취소"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"SIM 카드 보호"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM 잠금 보호 모드"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"SIM 잠금"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android에서 관리함"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android에서 관리하지 않음"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"등록에 성공함"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"등록에 실패함"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Android 관리 PIN 표시"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"Android 관리 PIN"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Android 관리 PIN 값:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN을 가져올 수 없음"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"휴대전화를 사용하려면 PIN 필요"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN을 Android에서 관리함"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM 잠금을 사용 중지하려면 PIN 입력"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"이동통신사 기본값 사용"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM 보호 모드 선택"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"수동"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"자동(Android 관리)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"새 SIM PIN 설정"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN은 4~8자리 숫자여야 합니다."</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN 다시 입력"</string>
@@ -2132,8 +2157,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"<xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> 앱에서 지원하는 이 맞춤법 검사기를 사용하면 비밀번호 및 신용카드 번호와 같은 개인 정보를 비롯하여 입력한 모든 텍스트가 수집될 수 있습니다. 사용하시겠습니까?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"설정"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"언어"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"키보드 전환 도구 표시 버튼"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"입력란이 선택되면 탐색 메뉴에 키보드 전환 버튼이 표시되도록 허용합니다."</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"키보드 앱"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>의 언어 및 앱 설정"</string>
@@ -3854,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"맞춤"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"지금 사용 설정"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"사용 중지"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"모드를 찾을 수 없음"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"방해 요소 제한"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"방해 요소 차단"</string>
@@ -3869,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"수정"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"예약"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"예약"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"자동으로 사용 설정되는 시간"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"일정 캘린더"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"다음 캘린더의 일정에 적용"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"다음 초대 응답에 적용"</string>
@@ -5706,6 +5733,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"빠른 설정을 사용하려면 잠금 해제 필요"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"무단 변경을 방지하기 위해 손전등을 제외한 다른 모든 빠른 설정 타일은 기기를 잠금 해제한 후에 사용할 수 있습니다"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"통화 중에 텍스트로 소통할 수 있습니다"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5902,10 +5931,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"자동차"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"기타"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"워치"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"기기 유형 선택"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"올바른 기기 유형을 선택하면 이 휴대전화에서 자동 연결 로직을 사용하는 데 도움이 됩니다"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"네트워크 다운로드 속도 제한"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"인터넷 연결을 제공하는 모든 네트워크에 적용할 네트워크 대역폭 인그레스 속도 제한을 설정합니다."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"네트워크 다운로드 속도 제한 설정"</string>
@@ -6187,13 +6214,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"콘텐츠 수위를 기준으로 앱 필터링"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"스토어마다 콘텐츠를 다르게 평가합니다. 앱의 등급은 스토어마다 다를 수 있습니다"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"콘텐츠 등급별로 앱 필터링"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"앱 제한"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"이름"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"최근 설치됨"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"차단된 앱(<xliff:g id="COUNT">%1$d</xliff:g>개)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"모든 앱"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6202,6 +6231,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"이 앱을 차단하면 Android와 다른 앱이 제대로 작동하지 않을 수도 있습니다. 기기에 사전 설치된 앱이므로 이 앱을 삭제할 수 없습니다. 차단하면 이 앱이 사용 중지되고 기기에서 숨겨집니다."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"앱 차단"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"취소"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"웹사이트 필터, 사이트 차단, 브라우저 필터, 선정적인 사이트 차단, 사이트 필터링, 검색 결과 차단, 선정적인 검색 결과 필터링, 콘텐츠 제한"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"웹사이트"</string>
@@ -6356,4 +6387,30 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"앱에서 입력 기기에 액세스하도록 허용"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"이 앱이 입력 기기의 동작을 변경하는 것을 허용합니다. 권한을 부여하면 앱이 사용자에게 명시적으로 알리지 않고도 키 또는 버튼을 수정하여 위험한 작업을 수행할 수 있습니다."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"키보드, 마우스, 주변기기, 맞춤설정"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

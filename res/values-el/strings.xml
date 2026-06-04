@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Κωδικός πρόσβασης (προαιρετικά)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Ο κωδικός πρόσβασης δεν είναι έγκυρος"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Εμφάνιση κωδικού πρόσβασης"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Ζώνη 2,4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Προτιμάται ζώνη 5,0 GHz"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Ρυθμίσεις IP"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Επιλογές στιλ"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Ρυθμίσεις κλειδώματος SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Κλείδωμα SIM"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Κλείδωμα SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Αλλαγή αριθμού PIN κάρτας SIM"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"Αριθμός PIN κάρτας SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Κλείδωμα SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Ξεκλείδωμα κάρτας SIM"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Δεν είναι δυνατή η ενεργοποίηση του PIN."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Ακύρωση"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Προστασία κάρτας SIM"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Λειτ. προστ. κλειδώμ. SIM"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Κλείδωμα SIM"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Διαχειρίζεται από το Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Δεν διαχειρίζεται από το Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Η εγγραφή ήταν επιτυχής"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Η εγγραφή απέτυχε"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Εμφάνιση PIN που διαχειρίζεται από το Android"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"PIN που διαχειρίζεται από το Android"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Τιμή του PIN που διαχειρίζεται από το Android:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Η λήψη του PIN απέτυχε"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Απαιτείται PIN για τη χρήση του τηλεφώνου"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN κάρτας SIM που διαχειρίζεται από το Android"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"PIN για απενεργοποίηση κλειδώματος SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Χρήση προεπιλογής εταιρείας κινητής τηλεφωνίας"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Επιλογή λειτουργίας προστασίας SIM"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Μη αυτόματη"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Αυτόματη (διαχείριση μέσω Android)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Ορισμός νέου PIN κάρτας SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Το PIN της SIM πρέπει να αποτελείται από 4 έως 8 ψηφία"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Εισαγάγετε ξανά το PIN της SIM"</string>
@@ -2132,8 +2157,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Αυτός ο ορθογραφικός έλεγχος που χρησιμοποιείτε ενδέχεται να έχει τη δυνατότητα να συλλέξει όλο το κείμενο που πληκτρολογείτε, συμπεριλαμβανομένων προσωπικών δεδομένων όπως κωδικών πρόσβασης και αριθμών πιστωτικών καρτών. Προέρχεται από την εφαρμογή <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Θέλετε να χρησιμοποιήσετε τον ορθογραφικό έλεγχο;"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Ρυθμίσεις"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Γλώσσα"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Εμφάνιση του κουμπιού εναλλαγής πληκτρολογίου"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Να επιτρέπεται η εμφάνιση του κουμπιού εναλλαγής πληκτρολογίου στη γραμμή πλοήγησης, όταν έχει επιλεγεί ένα πεδίο εισαγωγής"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Εφαρμογές πληκτρολογίου"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Ρυθμίσεις γλώσσας και εφαρμογών για <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -3854,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Προσαρμοσμένο"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Ενεργοποίηση τώρα"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Απενεργοποίηση"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Η λειτουργία δεν βρέθηκε"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Περιορισμός διακοπών"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Αποκλείστε διακοπές και περισπασμούς"</string>
@@ -3869,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Επεξεργασία"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Προγράμματα"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Πρόγραμμα"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Πότε ενεργοποιείται αυτόματα"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Χρονοδιάγραμμα συμβάντος"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Ενεργοποίηση σε συμβάντα για"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"\'Οπου η απάντ. πρόσκλ. είναι"</string>
@@ -5706,6 +5733,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Απαιτείται ξεκλείδωμα για τις Γρήγορες ρυθμίσεις"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Για να αποτρέψετε τις μη εξουσιοδοτημένες αλλαγές, πρέπει να ξεκλειδώσετε τη συσκευή σας για να χρησιμοποιήσετε οποιοδήποτε πλακάκι Γρήγορων ρυθμίσεων εκτός από το πλακακι Φακός"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Χρησιμοποιήστε κείμενο για να επικοινωνήσετε κατά τη διάρκεια μιας κλήσης"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5902,10 +5931,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Αυτοκίνητο"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Άλλο"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ρολόι"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Επιλογή τύπου συσκευής"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Η επιλογή του σωστού τύπου συσκευής απλοποιεί τη λογική αυτόματης σύνδεσης για αυτό το τηλέφωνο"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Όριο ρυθμού λήψης δικτύου"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Διαμορφώστε το όριο του ρυθμού εισόδου εύρους ζώνης του δικτύου που εφαρμόζεται σε όλα τα δίκτυα που παρέχουν συνδεσιμότητα στο διαδίκτυο."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Διαμόρφωση ορίου ρυθμού λήψης δικτύου"</string>
@@ -6187,13 +6214,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Φιλτράρισμα εφαρμογών με βάση το επίπεδο καταλληλότητας του περιεχομένου τους"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Κάθε κατάστημα αξιολογεί το περιεχόμενο διαφορετικά. Η αξιολόγηση μιας εφαρμογής μπορεί να διαφέρει μεταξύ των καταστημάτων."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Φιλτράρισμα εφαρμογών με βάση τις κατατάξεις περιεχομένου"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Όρια χρήσης εφαρμογών"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Όνομα"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Εγκαταστάθηκε πρόσφατα"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Αποκλεισμένες (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Όλες οι εφαρμογές"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Να επιτρέπεται η εφαρμογή"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6202,6 +6231,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Εάν αποκλείσετε αυτή την εφαρμογή, η λειτουργία του Android και άλλων εφαρμογών ενδέχεται να μην είναι η αναμενόμενη. Λάβετε υπόψη ότι δεν είναι δυνατή η διαγραφή αυτής της εφαρμογής καθώς ήταν προεγκαταστημένη σε αυτή τη συσκευή. Με την απενεργοποίηση, αυτή η εφαρμογή θα πάψει να λειτουργεί και θα αποκρυφθεί στη συσκευή σας."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Αποκλεισμός εφαρμογής"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Ακύρωση"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Φίλτρα περιεχομένου ιστού"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Φίλτρα ιστοτόπου, Αποκλεισμός ιστοτόπων, Φίλτρα προγράμματος περιήγησης, Αποκλεισμός ιστοτόπων με άσεμνο περιεχόμενο, Φιλτράρισμα ιστοτόπων, Αποκλεισμός αποτελεσμάτων αναζήτησης, Φιλτράρισμα αποτελεσμάτων αναζήτησης με άσεμνο περιεχόμενο, περιορισμοί περιεχομένου"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Ιστότοποι"</string>
@@ -6356,4 +6387,30 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Να επιτρέπεται στην εφαρμογή να έχει πρόσβαση στις συσκευές εισόδου"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Να επιτρέπεται σε αυτή την εφαρμογή να αλλάζει τη συμπεριφορά των συσκευών εισόδου. Αν εκχωρηθούν σχετικά δικαιώματα, η εφαρμογή θα μπορούσε να τροποποιήσει πλήκτρα ή κουμπιά για την εκτέλεση επικίνδυνων ενεργειών χωρίς τη ρητή συγκατάθεσή σας."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"πληκτρολόγιο, ποντίκι, περιφερειακό, προσαρμογή"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>
