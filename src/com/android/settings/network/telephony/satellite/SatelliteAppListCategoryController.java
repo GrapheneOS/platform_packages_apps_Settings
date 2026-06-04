@@ -76,12 +76,16 @@ public class SatelliteAppListCategoryController extends TelephonyBasePreferenceC
         super.displayPreference(screen);
         List<String> packageNameList = getSatelliteDataOptimizedApps();
         PreferenceCategory preferenceCategory = screen.findPreference(getPreferenceKey());
+        PackageManager pm = mContext.getPackageManager();
+        if (pm == null) {
+            return;
+        }
         for (int i = 0; i < packageNameList.size() && i < MAXIMUM_OF_PREFERENCE_AMOUNT; i++) {
             String packageName = packageNameList.get(i);
             ApplicationInfo appInfo = getApplicationInfo(mContext, packageName);
             if (appInfo != null) {
                 Drawable icon = Utils.getBadgedIcon(mContext, appInfo);
-                CharSequence name = appInfo.loadLabel(mContext.getPackageManager());
+                CharSequence name = appInfo.loadLabel(pm);
                 Preference pref = new Preference(mContext);
                 pref.setIcon(icon);
                 pref.setTitle(name);

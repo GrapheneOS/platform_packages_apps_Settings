@@ -174,6 +174,37 @@ public class SatelliteAppListCategoryControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
+    public void displayPreference_nullPackageManager_doesNotCrash() {
+        when(mContext.getPackageManager()).thenReturn(null);
+        mController = new SatelliteAppListCategoryController(mContext, KEY) {
+            @Override
+            protected boolean isSatelliteEligible() {
+                return true;
+            }
+
+            @Override
+            protected List<String> getSatelliteDataOptimizedApps() {
+                return PACKAGE_NAMES;
+            }
+        };
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(true, true,
+                SATELLITE_DATA_SUPPORT_BANDWIDTH_CONSTRAINED);
+        PreferenceManager preferenceManager = new PreferenceManager(mContext);
+        PreferenceScreen preferenceScreen = preferenceManager.createPreferenceScreen(mContext);
+        PreferenceCategory category = new PreferenceCategory(mContext);
+        category.setKey(mController.getPreferenceKey());
+        preferenceScreen.addPreference(category);
+
+        // Verifies that calling displayPreference with a null PackageManager does not crash
+        mController.displayPreference(preferenceScreen);
+
+        // Since PackageManager is null, it should return early and not add any preferences
+        assertThat(category.getPreferenceCount()).isEqualTo(0);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
     public void getAvailabilityStatus_hasSatSupportedApps_returnAvailable() {
         mController = new SatelliteAppListCategoryController(mContext, KEY) {
             @Override
