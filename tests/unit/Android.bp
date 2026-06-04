@@ -40,9 +40,13 @@ android_test {
         "SettingsLibPreference-testutils",
         "Settings-testutils2",
         "servicestests-utils",
+        "TestParameterInjector",
         // Don't add SettingsLib libraries here - you can use them directly as they are in the
         // instrumented Settings app.
     ],
+
+    javacflags: ["-parameters"],
+    kotlincflags: ["-java-parameters"],
 
     errorprone: {
         javacflags: ["-Xep:CheckReturnValue:WARN"],

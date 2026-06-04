@@ -186,6 +186,33 @@ class AppLockFragmentTest {
     }
 
     @Test
+    @EnableFlags(
+        android.security.Flags.FLAG_APP_LOCK_APIS,
+        android.security.Flags.FLAG_APP_LOCK_CORE,
+    )
+    fun onCreate_marksAppLockSettingsDiscovered() {
+        val testUserId = UserHandle.myUserId()
+        Settings.Secure.putIntForUser(
+            application.contentResolver,
+            Settings.Secure.APP_LOCK_SETTINGS_DISCOVERED,
+            Settings.Secure.APP_LOCK_SETTINGS_DISCOVERED_STATE_INITIAL,
+            testUserId,
+        )
+
+        runTest {
+            val state =
+                Settings.Secure.getIntForUser(
+                    application.contentResolver,
+                    Settings.Secure.APP_LOCK_SETTINGS_DISCOVERED,
+                    Settings.Secure.APP_LOCK_SETTINGS_DISCOVERED_STATE_INITIAL,
+                    testUserId,
+                )
+            assertThat(state)
+                .isEqualTo(Settings.Secure.APP_LOCK_SETTINGS_DISCOVERED_STATE_DISCOVERED)
+        }
+    }
+
+    @Test
     fun searchIndexProvider_xmlResourcesToIndex_containsSafetyCenterAppLockPage() {
         val resources =
             AppLockFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(

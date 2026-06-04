@@ -40,6 +40,7 @@ import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.overlay.FeatureFactory
+import com.android.settings.safetycenter.AppLockSafetySource
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settingslib.search.SearchIndexable
@@ -119,6 +120,12 @@ class AppLockFragment : DashboardFragment() {
             }
             logDebug("onCreate (new): arguments isAuthed=${AppLockAuthTracker.isAuthed}")
         }
+
+        // Mark the feature as discovered upon a direct visit to the settings page.
+        // This prevents future promotion cards from appearing in Safety Center or Launcher.
+        val context = requireContext()
+        val userId = UserHandle.myUserId()
+        AppLockSafetySource.setAppLockSettingsDiscovered(context, userId)
     }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
@@ -368,18 +375,16 @@ class AppLockFragment : DashboardFragment() {
             return context.getString(R.string.app_lock_intro_auth_missing_lock)
         }
 
-        val enrollmentStatus = biometricManager?.enrollmentStatus ?: emptyMap()
-        val fingerprintStatus = enrollmentStatus[BiometricManager.TYPE_FINGERPRINT]
         val hasFingerprint =
-            fingerprintStatus != null &&
-                fingerprintStatus.strength == BiometricManager.Authenticators.BIOMETRIC_STRONG &&
-                fingerprintStatus.enrollmentCount > 0
-
-        val faceStatus = enrollmentStatus[BiometricManager.TYPE_FACE]
+            AppLockAuthHelper.hasStrongBiometricsEnrolled(
+                biometricManager,
+                BiometricManager.TYPE_FINGERPRINT,
+            )
         val hasFace =
-            faceStatus != null &&
-                faceStatus.strength == BiometricManager.Authenticators.BIOMETRIC_STRONG &&
-                faceStatus.enrollmentCount > 0
+            AppLockAuthHelper.hasStrongBiometricsEnrolled(
+                biometricManager,
+                BiometricManager.TYPE_FACE,
+            )
 
         val stringRes =
             when (credentialType) {
