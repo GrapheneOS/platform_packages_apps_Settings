@@ -35,17 +35,19 @@
             />
     </PreferenceCategory>
 
-    <Preference
-        android:key="change_manually_managed_sim_pin"
-        android:title="@string/sim_pin_change"
-        android:summary="@string/sim_pin_change_summary"
-        settings:controller="com.android.settings.security.simprotection.ChangeSimPinPreferenceController"
-        />
+    <com.android.settingslib.widget.UntitledPreferenceCategory>
+        <Preference
+            android:key="change_manually_managed_sim_pin"
+            android:title="@string/sim_pin_change"
+            android:summary="@string/sim_pin_change_summary"
+            settings:controller="com.android.settings.security.simprotection.ChangeSimPinPreferenceController"
+            />
 
-    <Preference
-        android:key="show_platform_managed_sim_pin_key"
-        android:title="@string/sim_display_platform_managed_pin_title"
-        android:summary="@string/sim_display_platform_managed_pin_summary"
-        settings:controller="com.android.settings.security.simprotection.ShowAutoManagedSimPinController"
-        />
+        <Preference
+            android:key="show_platform_managed_sim_pin_key"
+            android:title="@string/sim_display_platform_managed_pin_title"
+            android:summary="@string/sim_display_platform_managed_pin_summary"
+            settings:controller="com.android.settings.security.simprotection.ShowAutoManagedSimPinController"
+            />
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
 </PreferenceScreen>
