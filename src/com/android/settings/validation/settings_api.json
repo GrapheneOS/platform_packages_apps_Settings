@@ -2997,6 +2997,24 @@
       }
     },
     {
+      "screenKey": "api_top_level_system",
+      "prefKey": "search_gesture_press_hold",
+      "type": "AnyBoolean",
+      "purpose": "Whether touch and hold of the home button or the navigation handle will enter circle to search mode.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "app_bubble_notification_settings",
       "prefKey": "app_bubble_setting",
       "type": "CustomEnum:com.android.settings.notification.app.AppBubbleNotificationSettingsApiScreen.BubbleOption",
