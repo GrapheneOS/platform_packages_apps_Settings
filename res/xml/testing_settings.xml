@@ -26,12 +26,9 @@
                 android:targetClass="com.android.phone.settings.hiddenmenu.PhoneInformationV2" />
     </PreferenceScreen>
 
-    <PreferenceScreen
-            android:title="@string/testing_usage_stats">
-        <intent android:action="android.intent.action.MAIN"
-                android:targetPackage="com.android.settings"
-                android:targetClass="com.android.settings.UsageStatsActivity" />
-    </PreferenceScreen>
+    <Preference
+            android:key="usage_statistics"
+            android:title="@string/testing_usage_stats" />
 
     <PreferenceScreen
             android:title="@string/testing_wifi_info" >
