@@ -33,10 +33,10 @@ import com.android.settingslib.metadata.DiscreteIntValue
 import com.android.settingslib.metadata.DiscreteStringValue
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 
 /** Mixin for preferences only available when custom caption style is selected. */
@@ -50,7 +50,6 @@ interface CustomCaptionPreference : PreferenceMetadata, PreferenceAvailabilityPr
         arrayOf(CustomCaptionOptionsPreference.KEY)
 }
 
-// LINT.IfChange(caption_font_family_pref)
 class CaptionFontFamilyPreference(context: Context) :
     PersistentPreference<String>,
     PreferenceBinding,
@@ -93,8 +92,7 @@ class CaptionFontFamilyPreference(context: Context) :
     override fun getSummary(context: Context): CharSequence? =
         summaryMap.getSummary(context, storage(context).getString(key))
 
-    override val availabilityDescription =
-        "The device must have a custom caption style selected."
+    override val availabilityDescription = "The device must have a custom caption style selected."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
@@ -103,9 +101,6 @@ class CaptionFontFamilyPreference(context: Context) :
     }
 }
 
-// LINT.ThenChange()
-
-// LINT.IfChange(caption_edge_type_pref)
 class CaptionEdgeTypePreference(context: Context) :
     PersistentPreference<Int>,
     PreferenceBinding,
@@ -130,8 +125,7 @@ class CaptionEdgeTypePreference(context: Context) :
     override val valueType: Class<Int>
         get() = Int::class.javaObjectType
 
-    override val availabilityDescription =
-        "The device must have a custom caption style selected."
+    override val availabilityDescription = "The device must have a custom caption style selected."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
@@ -158,16 +152,12 @@ class CaptionEdgeTypePreference(context: Context) :
     }
 }
 
-// LINT.ThenChange()
-
-// LINT.IfChange(caption_edge_color_pref)
 class CaptionEdgeColorPreference(context: Context) :
     PersistentPreference<Int>, PreferenceBinding, DiscreteIntValue, CustomCaptionPreference {
     override val key: String
         get() = KEY
 
-    override val availabilityDescription =
-        "The device must have a custom caption style selected."
+    override val availabilityDescription = "The device must have a custom caption style selected."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
@@ -200,7 +190,8 @@ class CaptionEdgeColorPreference(context: Context) :
     override fun createWidget(context: Context): Preference =
         createColorWidget(context, values, valuesDescription)
 
-    override fun getEnabledDescription(): String = "A caption edge type other than 'None' must be selected."
+    override fun getEnabledDescription(): String =
+        "A caption edge type other than 'None' must be selected."
 
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
@@ -214,4 +205,3 @@ class CaptionEdgeColorPreference(context: Context) :
         const val KEY = "captioning_edge_color"
     }
 }
-// LINT.ThenChange()

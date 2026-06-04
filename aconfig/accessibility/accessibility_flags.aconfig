@@ -4,13 +4,6 @@ container: "system_ext"
 # NOTE: Keep alphabetized to help limit merge conflicts from multiple simultaneous editors.
 
 flag {
-  name: "catalyst_caption_preferences_screen"
-  namespace: "accessibility"
-  description: "Migrate caption preferences screen to Catalyst infrastructure"
-  bug: "440381963"
-}
-
-flag {
   name: "catalyst_flash_notifications"
   namespace: "accessibility"
   description: "Migrate flash notification screen to the Catalyst infrastructure"

@@ -17,14 +17,15 @@
 package com.android.settings.accessibility.captionpreferences.ui
 
 import android.app.settings.SettingsEnums
+import android.content.Context
 import android.provider.Settings
 import android.provider.Settings.ACTION_CAPTIONING_SETTINGS
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
 import com.android.settings.accessibility.CaptioningPropertiesFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.SettingsStoreRule
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -32,6 +33,7 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.clearInvocations
 import org.mockito.kotlin.doReturn
@@ -42,14 +44,13 @@ import org.mockito.kotlin.verify
 import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [CaptioningPropertiesScreen] */
-class CaptioningPropertiesScreenTest : SettingsCatalystTestCase() {
+@RunWith(AndroidJUnit4::class)
+class CaptioningPropertiesScreenTest {
 
     @get:Rule val settingsStoreRule = SettingsStoreRule()
     private lateinit var settingsSecureStore: SettingsSecureStore
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_CAPTION_PREFERENCES_SCREEN
-
-    override val preferenceScreenCreator = CaptioningPropertiesScreen()
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val preferenceScreenCreator = CaptioningPropertiesScreen()
 
     @Before
     fun setUp() {
@@ -177,11 +178,6 @@ class CaptioningPropertiesScreenTest : SettingsCatalystTestCase() {
         assertThat(launchIntent).isNotNull()
         assertThat(launchIntent.action).isEqualTo(ACTION_CAPTIONING_SETTINGS)
         assertThat(launchIntent.getStringExtra(EXTRA_FRAGMENT_ARG_KEY)).isEqualTo(prefKey)
-    }
-
-    override fun migration() {
-        // Because we're planning to do full migration (not a hybrid migration),
-        // temporarily disable the migration test until the full migration is done
     }
 
     private fun setCaptioningEnabled(enabled: Boolean) {

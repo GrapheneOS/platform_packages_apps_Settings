@@ -18,7 +18,6 @@ package com.android.settings.accessibility.captionpreferences.ui
 
 import android.app.settings.SettingsEnums
 import android.content.Context
-import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.preference.ListPreference
@@ -28,11 +27,9 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.internal.app.LocalePicker
 import com.android.settings.R
 import com.android.settings.accessibility.CaptioningMoreOptionsFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
-import com.google.testing.junit.testparameterinjector.TestParameters
 import org.junit.Assume.assumeTrue
 import org.junit.Rule
 import org.junit.Test
@@ -43,7 +40,6 @@ import org.robolectric.shadows.ShadowLooper
 /** Test for [CaptioningMoreOptionsScreen] */
 @RunWith(RobolectricTestParameterInjector::class)
 class CaptioningMoreOptionsScreenTest {
-    @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext = ApplicationProvider.getApplicationContext<Context>()
     private val preferenceScreenCreator = CaptioningMoreOptionsScreen()
 
@@ -72,9 +68,8 @@ class CaptioningMoreOptionsScreenTest {
     }
 
     @Test
-    fun isFlagEnabled_returnsCorrectValue() {
-        assertThat(preferenceScreenCreator.isFlagEnabled(appContext))
-            .isEqualTo(Flags.catalystCaptionPreferencesScreen())
+    fun isFlagEnabled_returnsTrue() {
+        assertThat(preferenceScreenCreator.isFlagEnabled(appContext)).isTrue()
     }
 
     @Test
@@ -105,10 +100,8 @@ class CaptioningMoreOptionsScreenTest {
         assertThat(preferenceScreenCreator.isIndexable(appContext)).isFalse()
     }
 
-    @TestParameters("{flagEnabled: false}", "{flagEnabled: true}")
     @Test
-    fun launchFragment_verifyOptionFooterOrder(flagEnabled: Boolean) {
-        setFlagValue(flagEnabled)
+    fun launchFragment_verifyOptionFooterOrder() {
         launchFragment { fragment ->
             val localePreference = requireNotNull(getLocalePreference(fragment))
             val footerPreference = requireNotNull(getFooterPreference(fragment))
@@ -117,10 +110,8 @@ class CaptioningMoreOptionsScreenTest {
         }
     }
 
-    @TestParameters("{flagEnabled: false}", "{flagEnabled: true}")
     @Test
-    fun launchFragment_verifyFooterTitle(flagEnabled: Boolean) {
-        setFlagValue(flagEnabled)
+    fun launchFragment_verifyFooterTitle() {
         launchFragment { fragment ->
             val footerPreference = requireNotNull(getFooterPreference(fragment))
 
@@ -131,10 +122,8 @@ class CaptioningMoreOptionsScreenTest {
         }
     }
 
-    @TestParameters("{flagEnabled: false}", "{flagEnabled: true}")
     @Test
-    fun launchFragment_verifyDefaultLanguageTitleAndSummary(flagEnabled: Boolean) {
-        setFlagValue(flagEnabled)
+    fun launchFragment_verifyDefaultLanguageTitleAndSummary() {
         launchFragment { fragment ->
             val localePreference = requireNotNull(getLocalePreference(fragment))
 
@@ -146,10 +135,8 @@ class CaptioningMoreOptionsScreenTest {
         }
     }
 
-    @TestParameters("{flagEnabled: false}", "{flagEnabled: true}")
     @Test
-    fun launchFragment_changeLocale_verifySettingSavedAndSummaryUpdated(flagEnabled: Boolean) {
-        setFlagValue(flagEnabled)
+    fun launchFragment_changeLocale_verifySettingSavedAndSummaryUpdated() {
         launchFragment { fragment ->
             val localePreference = requireNotNull(getLocalePreference(fragment)) as ListPreference
             val localeInfos =
@@ -180,11 +167,7 @@ class CaptioningMoreOptionsScreenTest {
     }
 
     private fun getLocalePreference(fragment: PreferenceFragmentCompat): Preference? {
-        return fragment.findPreference(
-            if (Flags.catalystCaptionPreferencesScreen())
-                Settings.Secure.ACCESSIBILITY_CAPTIONING_LOCALE
-            else "captioning_locale"
-        )
+        return fragment.findPreference(Settings.Secure.ACCESSIBILITY_CAPTIONING_LOCALE)
     }
 
     private fun launchFragment(action: (PreferenceFragmentCompat) -> Unit) =
@@ -193,15 +176,4 @@ class CaptioningMoreOptionsScreenTest {
                 preferenceScreenCreator.fragmentClass() as Class<PreferenceFragmentCompat>
             )
             .use { it.onFragment(action) }
-
-    private val flagName: String = Flags.FLAG_CATALYST_CAPTION_PREFERENCES_SCREEN
-
-    @Suppress("DEPRECATION")
-    private fun setFlagValue(enabled: Boolean) {
-        if (enabled) {
-            setFlagsRule.enableFlags(flagName)
-        } else {
-            setFlagsRule.disableFlags(flagName)
-        }
-    }
 }

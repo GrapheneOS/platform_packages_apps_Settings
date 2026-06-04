@@ -17,19 +17,21 @@
 package com.android.settings.accessibility.captionpreferences.ui
 
 import android.app.settings.SettingsEnums
+import android.content.Context
 import android.provider.Settings
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.accessibility.CaptioningAppearanceFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.captionpreferences.data.CaptionFontSizeDataStore
 import com.android.settings.accessibility.captionpreferences.data.CaptionStyleDataStore
 import com.android.settings.testutils.SettingsStoreRule
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.clearInvocations
 import org.mockito.kotlin.doReturn
@@ -40,13 +42,11 @@ import org.mockito.kotlin.verify
 import org.robolectric.shadows.ShadowLooper
 
 /** Test for [CaptioningAppearanceScreen] */
-class CaptioningAppearanceScreenTest : SettingsCatalystTestCase() {
+@RunWith(AndroidJUnit4::class)
+class CaptioningAppearanceScreenTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
-
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_CAPTION_PREFERENCES_SCREEN
-
-    override val preferenceScreenCreator = CaptioningAppearanceScreen(appContext)
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val preferenceScreenCreator = CaptioningAppearanceScreen(appContext)
 
     @Test
     fun key_returnsCorrectValue() {
@@ -185,10 +185,5 @@ class CaptioningAppearanceScreenTest : SettingsCatalystTestCase() {
 
         verify(mockLifecycleContext, never())
             .notifyPreferenceChange(preferenceScreenCreator.bindingKey)
-    }
-
-    override fun migration() {
-        // Because we're planning to do full migration (not a hybrid migration),
-        // temporarily disable the migration test until the full migration is done
     }
 }

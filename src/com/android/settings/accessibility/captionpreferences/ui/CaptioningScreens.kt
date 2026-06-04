@@ -28,14 +28,12 @@ import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.CaptioningAppearanceFragment
 import com.android.settings.accessibility.CaptioningMoreOptionsFragment
 import com.android.settings.accessibility.CaptioningPropertiesFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.utils.highlightPreference
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceIndexableProvider
 import com.android.settingslib.metadata.PreferenceLifecycleContext
@@ -44,10 +42,10 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.CoroutineScope
 
 /** Main settings screen for caption preferences. */
-// LINT.IfChange(caption_properties_screen)
 @ProvidePreferenceScreen(CaptioningPropertiesScreen.KEY)
 open class CaptioningPropertiesScreen :
     PreferenceScreenMixin, PreferenceLifecycleProvider, PreferenceSummaryProvider {
@@ -74,8 +72,6 @@ open class CaptioningPropertiesScreen :
     override fun getMetricsCategory(): Int = SettingsEnums.ACCESSIBILITY_CAPTION_PROPERTIES
 
     override fun fragmentClass(): Class<out Fragment>? = CaptioningPropertiesFragment::class.java
-
-    override fun isFlagEnabled(context: Context): Boolean = Flags.catalystCaptionPreferencesScreen()
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         Intent(Settings.ACTION_CAPTIONING_SETTINGS).apply { highlightPreference(metadata?.key) }
@@ -122,10 +118,8 @@ open class CaptioningPropertiesScreen :
         private const val MAIN_SETTING_KEY = Settings.Secure.ACCESSIBILITY_CAPTIONING_ENABLED
     }
 }
-// LINT.ThenChange()
 
 /** Screens where the user can customize the size and style of the caption. */
-// LINT.IfChange(caption_appearance_screen)
 @ProvidePreferenceScreen(CaptioningAppearanceScreen.KEY)
 open class CaptioningAppearanceScreen(context: Context) :
     PreferenceScreenMixin, PreferenceSummaryProvider, PreferenceLifecycleProvider {
@@ -148,8 +142,6 @@ open class CaptioningAppearanceScreen(context: Context) :
     private val captionStyleSizeMetadata by lazy { CaptionStylePreference(context) }
 
     private var appearanceChangeObserver: KeyedObserver<String?>? = null
-
-    override fun isFlagEnabled(context: Context): Boolean = Flags.catalystCaptionPreferencesScreen()
 
     override fun fragmentClass(): Class<out Fragment>? = CaptioningAppearanceFragment::class.java
 
@@ -206,10 +198,8 @@ open class CaptioningAppearanceScreen(context: Context) :
         const val KEY = "captioning_appearance"
     }
 }
-// LINT.ThenChange()
 
 /** Displays "More options" in captioning settings. */
-// LINT.IfChange(more_options_screen)
 @ProvidePreferenceScreen(CaptioningMoreOptionsScreen.KEY)
 open class CaptioningMoreOptionsScreen : PreferenceScreenMixin, PreferenceIndexableProvider {
     override val highlightMenuKey: Int
@@ -223,8 +213,6 @@ open class CaptioningMoreOptionsScreen : PreferenceScreenMixin, PreferenceIndexa
 
     override val purpose: Int
         get() = R.string.caption_preferences_more_options_screen_purpose
-
-    override fun isFlagEnabled(context: Context): Boolean = Flags.catalystCaptionPreferencesScreen()
 
     override fun fragmentClass(): Class<out Fragment>? = CaptioningMoreOptionsFragment::class.java
 
@@ -244,9 +232,7 @@ open class CaptioningMoreOptionsScreen : PreferenceScreenMixin, PreferenceIndexa
         const val KEY = "captioning_more_options"
     }
 }
-// LINT.ThenChange()
 
-// LINT.IfChange(custom_options_category)
 /** Category container for custom captioning options. */
 class CustomCaptionOptionsPreference :
     PreferenceCategory(
@@ -279,8 +265,7 @@ class CustomCaptionOptionsPreference :
         }
     }
 
-    override val availabilityDescription =
-        "The device must have a custom caption style selected."
+    override val availabilityDescription = "The device must have a custom caption style selected."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
@@ -292,4 +277,3 @@ class CustomCaptionOptionsPreference :
         const val KEY = "captioning_custom_options_category"
     }
 }
-// LINT.ThenChange()

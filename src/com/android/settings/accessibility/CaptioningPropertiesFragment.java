@@ -22,15 +22,12 @@ import android.content.Context;
 import com.android.settings.R;
 import com.android.settings.accessibility.captionpreferences.ui.CaptioningPropertiesScreen;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
 
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
+// TODO(b/445978289): Use CatalystFragment
 /** Settings fragment containing captioning properties. */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
-// LINT.IfChange
 public class CaptioningPropertiesFragment extends DashboardFragment {
 
     private static final String TAG = "CaptioningPropertiesFragment";
@@ -42,7 +39,7 @@ public class CaptioningPropertiesFragment extends DashboardFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return Flags.catalystCaptionPreferencesScreen() ? 0 : R.xml.captioning_settings;
+        return 0;
     }
 
     @Override
@@ -59,9 +56,4 @@ public class CaptioningPropertiesFragment extends DashboardFragment {
     public int getHelpResource() {
         return R.string.help_url_caption;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(
-                    Flags.catalystCaptionPreferencesScreen() ? 0 : R.xml.captioning_settings);
 }
-// LINT.ThenChange(captionpreferences/ui/CaptioningPropertiesScreen.kt)

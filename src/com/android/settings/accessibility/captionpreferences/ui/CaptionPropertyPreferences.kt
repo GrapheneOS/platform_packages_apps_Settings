@@ -34,7 +34,6 @@ import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.preference.PreferenceBinding
 
 /** Preference for caption font size. */
-// LINT.IfChange(caption_font_size_pref)
 class CaptionFontSizePreference(context: Context) :
     PersistentPreference<String>,
     PreferenceBinding,
@@ -81,10 +80,7 @@ class CaptionFontSizePreference(context: Context) :
     }
 }
 
-// LINT.ThenChange()
-
 /** Preference for caption style. */
-// LINT.IfChange(caption_style_pref)
 class CaptionStylePreference(context: Context) :
     PersistentPreference<Int>, DiscreteIntValue, PreferenceBinding, PreferenceSummaryProvider {
     override val key: String
@@ -140,4 +136,3 @@ class CaptionStylePreference(context: Context) :
         const val KEY = "captioning_preset"
     }
 }
-// LINT.ThenChange()
