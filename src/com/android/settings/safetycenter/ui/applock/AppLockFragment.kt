@@ -14,19 +14,24 @@
  * limitations under the License.
  */
 
-package com.android.settings.safetycenter.ui
+package com.android.settings.safetycenter.ui.applock
 
+import android.app.KeyguardManager
 import android.app.settings.SettingsEnums
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.hardware.biometrics.BiometricManager
+import android.hardware.biometrics.BiometricPrompt
+import android.os.Build
 import android.os.Bundle
+import android.os.CancellationSignal
 import android.os.UserHandle
 import android.text.Spannable
 import android.text.SpannableString
 import android.text.style.BulletSpan
 import android.util.Log
+import android.view.View
 import androidx.core.net.toUri
 import androidx.core.text.HtmlCompat
 import com.android.internal.widget.LockPatternUtils
@@ -38,7 +43,14 @@ import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
 
-/** Fragment that hosts Settings UI for the App Lock feature. */
+/**
+ * Fragment that hosts Settings UI for the App Lock feature.
+ *
+ * Note: This fragment dynamically modifies the host activity's recents screenshot capability. Since
+ * the activity is shared, this can lead to conflicts if other fragments also attempt to manage this
+ * state. If other fragments need to manage this capability, coordination should be moved to the
+ * Activity level.
+ */
 @SearchIndexable
 class AppLockFragment : DashboardFragment() {
 
@@ -46,12 +58,33 @@ class AppLockFragment : DashboardFragment() {
     private var footerPreference: FooterPreference? = null
     private var biometricManager: BiometricManager? = null
     private var lockPatternUtils: LockPatternUtils? = null
+    private var keyguardManager: KeyguardManager? = null
+    private var cancellationSignal: CancellationSignal? = null
+    private var isAuthed = false
+    private var isContentVisible: Boolean? = null
+
+    private val isDeviceSecure: Boolean
+        get() = keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
+
+    private val isChangingConfig: Boolean
+        get() = activity?.isChangingConfigurations ?: false
 
     override fun getPreferenceScreenResId(): Int = R.xml.safety_center_app_lock_page
 
     override fun getLogTag(): String = TAG
 
     override fun getMetricsCategory(): Int = SettingsEnums.APP_LOCK_SETTINGS
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        if (savedInstanceState != null) {
+            isAuthed = savedInstanceState.getBoolean(KEY_IS_AUTHED, false)
+            if (DEBUG) Log.d(TAG, "onCreate (recreated): restored isAuthed=$isAuthed")
+        } else {
+            isAuthed = arguments?.getBoolean(KEY_PRE_AUTHED, false) ?: false
+            if (DEBUG) Log.d(TAG, "onCreate (new): arguments isAuthed=$isAuthed")
+        }
+    }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         super.onCreatePreferences(savedInstanceState, rootKey)
@@ -60,6 +93,7 @@ class AppLockFragment : DashboardFragment() {
 
         val context = requireContext()
         biometricManager = context.getSystemService(BiometricManager::class.java)
+        keyguardManager = context.getSystemService(KeyguardManager::class.java)
 
         lockPatternUtils =
             FeatureFactory.featureFactory.securityFeatureProvider.getLockPatternUtils(context)
@@ -70,6 +104,111 @@ class AppLockFragment : DashboardFragment() {
     override fun onResume() {
         super.onResume()
         updateIntroPreference()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        if (isChangingConfig && isAuthed) {
+            outState.putBoolean(KEY_IS_AUTHED, true)
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        // Secure the host activity against screenshot capture in the Recents screen while this
+        // sensitive fragment is active and visible. This is restored in onStop.
+        activity?.setRecentsScreenshotEnabled(false)
+        if (DEBUG) Log.d(TAG, "onStart: isSecure=$isDeviceSecure, isAuthed=$isAuthed")
+
+        if (isDeviceSecure) {
+            if (!isAuthed) {
+                if (DEBUG) Log.d(TAG, "onStart: secure & not authed, showing biometric prompt")
+                setContentVisible(false)
+                cancellationSignal = CancellationSignal()
+                val context = requireContext()
+                AppLockAuthHelper.showBiometricPrompt(
+                    context,
+                    cancellationSignal!!,
+                    context.mainExecutor,
+                    authenticationCallback,
+                )
+            } else {
+                if (DEBUG) Log.d(TAG, "onStart: secure & authed, showing content")
+                setContentVisible(true)
+            }
+        } else {
+            if (DEBUG) Log.d(TAG, "onStart: insecure, showing warning about missing lock screen")
+            setContentVisible(true)
+            // TODO(b/509863788): Hide app preferences and show warning about missing lock screen.
+        }
+    }
+
+    override fun onStop() {
+        super.onStop()
+        if (DEBUG) Log.d(TAG, "onStop: isChangingConfig=$isChangingConfig")
+
+        cancellationSignal?.cancel()
+        cancellationSignal = null
+
+        if (!isChangingConfig) {
+            if (DEBUG) Log.d(TAG, "onStop: resetting auth")
+            isAuthed = false
+            // Hide the content and reset auth onStop rather than onPause. This ensures that in
+            // multi-window mode, the content remains visible when the app loses focus (paused) but
+            // is still visible. Recents preview protection is handled separately via
+            // setRecentsScreenshotEnabled.
+            setContentVisible(false)
+            // Restore the screenshot capability for the host activity so other shared fragments
+            // aren't affected. Ideally, we would restore it to the original value, but the Activity
+            // API doesn't provide a getter to read the current state. We assume the default state
+            // is true (framework default), and that any other shared fragment requiring this
+            // capability to be disabled will manage it in its own lifecycle.
+            activity?.setRecentsScreenshotEnabled(true)
+        }
+    }
+
+    override fun onDestroyView() {
+        super.onDestroyView()
+        // Reset the tracker so that if the view is recreated (e.g., fragment restored from
+        // backstack), the next call to setContentVisible will always execute and apply to the new
+        // views.
+        isContentVisible = null
+    }
+
+    private val authenticationCallback =
+        object : BiometricPrompt.AuthenticationCallback() {
+            override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+                super.onAuthenticationSucceeded(result)
+                if (DEBUG) Log.d(TAG, "Authentication succeeded, showing app preferences")
+                isAuthed = true
+                setContentVisible(true)
+            }
+
+            override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
+                super.onAuthenticationError(errorCode, errString)
+                if (DEBUG) Log.d(TAG, "Authentication error: $errorCode ($errString), finishing")
+                activity?.finish()
+            }
+        }
+
+    /**
+     * Toggles the visibility of the fragment root view and the activity top bar. Uses
+     * [isContentVisible] to skip redundant calls and avoid layout overhead.
+     */
+    private fun setContentVisible(visible: Boolean) {
+        if (isContentVisible == visible) {
+            if (DEBUG) Log.d(TAG, "setContentVisible: already $visible, skipping")
+            return
+        }
+        isContentVisible = visible
+
+        val visibility = if (visible) View.VISIBLE else View.INVISIBLE
+
+        view?.visibility = visibility
+        activity
+            ?.findViewById<View>(com.android.settingslib.collapsingtoolbar.R.id.collapsing_toolbar)
+            ?.visibility = visibility
+        activity?.findViewById<View>(R.id.action_bar)?.visibility = visibility
     }
 
     private fun updateIntroPreference() {
@@ -197,9 +336,20 @@ class AppLockFragment : DashboardFragment() {
     companion object {
         private const val TAG = "AppLockFragment"
         private const val BULLET_SPAN_GAP_WIDTH = 40
+        private val DEBUG = Build.isDebuggable() && Log.isLoggable(TAG, Log.DEBUG)
 
         const val KEY_APP_LOCK_INTRO = "app_lock_intro"
         const val KEY_APP_LOCK_FOOTER = "app_lock_footer"
+        /**
+         * Key used to persist the authenticated state in [onSaveInstanceState] across configuration
+         * changes (e.g. screen rotation).
+         */
+        private const val KEY_IS_AUTHED = "is_authed"
+        /**
+         * Key used to pass the pre-authenticated state from [AppLockAuthenticationActivity] as a
+         * boolean extra in the fragment arguments bundle.
+         */
+        const val KEY_PRE_AUTHED = "pre_authed"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER =

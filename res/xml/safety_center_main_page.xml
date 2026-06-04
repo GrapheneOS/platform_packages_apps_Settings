@@ -73,9 +73,10 @@
             android:key="app_lock_page"
             android:title="@string/app_lock_page_title"
             android:summary="@string/app_lock_page_summary"
-            android:fragment="com.android.settings.safetycenter.ui.AppLockFragment"
-            settings:controller="com.android.settings.safetycenter.ui.AppLockPreferenceController"
-            settings:keywords="@string/app_lock_search_terms"/>
+            settings:controller="com.android.settings.safetycenter.ui.applock.AppLockPreferenceController"
+            settings:keywords="@string/app_lock_search_terms">
+            <intent android:action="android.settings.APP_LOCK_SETTINGS" />
+        </Preference>
         <com.android.settingslib.safetycenter.SafetySourcePreference
             android:key="private_space"
             settings:controller="com.android.settings.safetycenter.ui.SafetySourcePreferenceController"

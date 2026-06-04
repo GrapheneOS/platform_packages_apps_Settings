@@ -2522,18 +2522,15 @@
                        android:value="com.android.settings.privacy.PrivacyControlsFragment" />
         </activity>
 
-        <activity android:name="Settings$AppLockSettingsActivity"
+        <activity android:name=".safetycenter.ui.applock.AppLockAuthenticationActivity"
                   android:featureFlag="android.security.app_lock_core"
-                  android:label="@string/app_lock_page_title"
                   android:exported="true"
-                  android:configChanges="orientation|keyboard|keyboardHidden|screenSize|screenLayout|smallestScreenSize"
-                  android:icon="@drawable/ic_settings_privacy">
+                  android:theme="@*android:style/Theme.DeviceDefault.Settings.Dialog.NoActionBar"
+                  android:configChanges="orientation|keyboard|keyboardHidden|screenSize|screenLayout|smallestScreenSize">
             <intent-filter android:priority="1">
                 <action android:name="android.settings.APP_LOCK_SETTINGS" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
-            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
-                       android:value="com.android.settings.safetycenter.ui.AppLockFragment" />
             <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
                        android:value="@string/menu_key_safety_center"/>
             <meta-data android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"

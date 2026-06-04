@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-package com.android.settings.safetycenter.ui
+package com.android.settings.safetycenter.ui.applock
 
 import android.app.admin.DevicePolicyManager
 import android.app.supervision.SupervisionManager
