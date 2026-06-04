@@ -11,13 +11,6 @@ flag {
 }
 
 flag {
-  name: "catalyst_audio_adjustment_screen"
-  namespace: "accessibility"
-  description: "Migrate audio adjustment screen to the Catalyst infrastructure"
-  bug: "421227414"
-}
-
-flag {
   name: "catalyst_caption_preferences_screen"
   namespace: "accessibility"
   description: "Migrate caption preferences screen to Catalyst infrastructure"
