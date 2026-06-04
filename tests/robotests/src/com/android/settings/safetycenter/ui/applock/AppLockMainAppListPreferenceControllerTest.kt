@@ -1,0 +1,821 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.safetycenter.ui.applock
+
+import android.app.usage.UsageStats
+import android.app.usage.UsageStatsManager
+import android.content.ComponentName
+import android.content.Context
+import android.content.pm.ApplicationInfo
+import android.content.pm.PackageInfo
+import android.content.pm.PackageManager
+import android.content.pm.ResolveInfo
+import android.os.UserHandle
+import android.os.UserManager
+import androidx.fragment.app.FragmentActivity
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
+import androidx.preference.Preference
+import androidx.preference.PreferenceCategory
+import androidx.preference.PreferenceScreen
+import androidx.preference.SwitchPreferenceCompat
+import androidx.test.core.app.ActivityScenario
+import androidx.test.core.app.ApplicationProvider
+import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
+import com.android.settingslib.applications.ApplicationsState
+import com.android.settingslib.widget.ZeroStatePreference
+import com.google.common.truth.Truth.assertThat
+import java.util.ArrayList
+import java.util.concurrent.Executor
+import org.junit.After
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.eq
+import org.mockito.Mock
+import org.mockito.Mockito.anyBoolean
+import org.mockito.Mockito.anyLong
+import org.mockito.Mockito.anyString
+import org.mockito.Mockito.clearInvocations
+import org.mockito.Mockito.doReturn
+import org.mockito.Mockito.mock
+import org.mockito.Mockito.never
+import org.mockito.Mockito.reset
+import org.mockito.Mockito.spy
+import org.mockito.Mockito.verify
+import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.whenever
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowLooper
+import org.robolectric.shadows.ShadowPackageManager
+
+@RunWith(RobolectricTestRunner::class)
+@Config(shadows = [ShadowApplicationPackageManager::class])
+class AppLockMainAppListPreferenceControllerTest {
+
+    @Mock lateinit var mAppState: ApplicationsState
+    @Mock lateinit var mPreferenceScreen: PreferenceScreen
+    @Mock lateinit var mCategory: PreferenceCategory
+    @Mock lateinit var mSeeAllPref: Preference
+    private lateinit var mZeroStatePref: ZeroStatePreference
+    @Mock lateinit var mSession: ApplicationsState.Session
+
+    private lateinit var mContext: Context
+    private lateinit var mController: AppLockMainAppListPreferenceController
+    private val mMainExecutor = Executor { runnable -> runnable.run() }
+    private lateinit var mSessionCallbacks: ApplicationsState.Callbacks
+    private lateinit var mCloseable: AutoCloseable
+    private lateinit var mScenario: ActivityScenario<FragmentActivity>
+
+    private lateinit var mSpyPackageManager: PackageManager
+    private lateinit var mShadowPackageManager: ShadowPackageManager
+    @Mock lateinit var mUsageStatsManager: UsageStatsManager
+    private val mUsageStatsList = mutableListOf<UsageStats>()
+    private val mAllMockApps = mutableListOf<ApplicationsState.AppEntry>()
+
+    @Before
+    fun setUp() {
+        mCloseable = MockitoAnnotations.openMocks(this)
+
+        val appContext = ApplicationProvider.getApplicationContext<Context>()
+        mShadowPackageManager = shadowOf(appContext.packageManager)
+        mShadowPackageManager.addActivityIfNotPresent(
+            ComponentName(appContext, FragmentActivity::class.java)
+        )
+
+        // Launch FragmentActivity to obtain a valid Context.
+        mScenario = ActivityScenario.launch(FragmentActivity::class.java)
+        var activity: FragmentActivity? = null
+        mScenario.onActivity { act -> activity = act }
+        val realActivity = activity!!
+
+        // We spy on the real Activity context so we can override system services (like
+        // PackageManager).
+        mContext = spy(realActivity)
+        mZeroStatePref = ZeroStatePreference(mContext)
+
+        // Spy on the real PackageManager to stub package App Lock state mutations.
+        val realPackageManager = realActivity.packageManager
+        mSpyPackageManager = spy(realPackageManager)
+        doReturn(true)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(anyString(), anyBoolean())
+        doReturn(ResolveInfo())
+            .whenever(mSpyPackageManager)
+            .resolveActivityAsUser(any(), anyInt(), anyInt())
+        doReturn(mSpyPackageManager).whenever(mContext).packageManager
+
+        whenever(mUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
+            .thenReturn(mUsageStatsList)
+        doReturn(mUsageStatsManager)
+            .whenever(mContext)
+            .getSystemService(Context.USAGE_STATS_SERVICE)
+
+        mAllMockApps.clear()
+        mUsageStatsList.clear()
+
+        whenever(mAppState.newSession(any(), any())).thenAnswer { invocation ->
+            mSessionCallbacks = invocation.getArgument(0)
+            mSession
+        }
+
+        whenever(mSession.rebuild(any(), any(), anyBoolean())).thenAnswer { invocation ->
+            val filter = invocation.getArgument<ApplicationsState.AppFilter>(0)
+            val comparator = invocation.getArgument<Comparator<ApplicationsState.AppEntry>>(1)
+            val filtered = mAllMockApps.filter { filter.filterApp(it) }
+            val sorted = filtered.sortedWith(comparator)
+            mSessionCallbacks.onRebuildComplete(ArrayList(sorted))
+            null
+        }
+
+        whenever(
+                mPreferenceScreen.findPreference<PreferenceCategory>(
+                    eq(AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY)
+                )
+            )
+            .thenReturn(mCategory)
+        whenever(
+                mPreferenceScreen.findPreference<Preference>(
+                    eq(AppLockMainAppListPreferenceController.KEY_SEE_ALL_PREF)
+                )
+            )
+            .thenReturn(mSeeAllPref)
+        whenever(
+                mPreferenceScreen.findPreference<Preference>(
+                    eq(AppLockMainAppListPreferenceController.KEY_ZERO_STATE_PREF)
+                )
+            )
+            .thenReturn(mZeroStatePref)
+        whenever(mCategory.context).thenReturn(mContext)
+
+        mController =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        mController.displayPreference(mPreferenceScreen)
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+
+        // Clear invocations from setUp lifecycle (displayPreference registration)
+        clearInvocations(mCategory, mSeeAllPref)
+    }
+
+    @After
+    fun tearDown() {
+        if (::mScenario.isInitialized) {
+            mScenario.close()
+        }
+        if (::mCloseable.isInitialized) {
+            mCloseable.close()
+        }
+    }
+
+    @Test
+    fun displayPreference_initialState_isInvisible() {
+        // Since setUp() cleared invocations, we call displayPreference again to capture its calls
+        mController.displayPreference(mPreferenceScreen)
+
+        verify(mCategory).isVisible = false
+        verify(mSeeAllPref).isVisible = false
+        assertThat(mZeroStatePref.isVisible).isFalse()
+    }
+
+    @Test
+    fun onResume_withoutPause_doesNotTriggerRebuild() {
+        reset(mSession)
+
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+
+        verify(mSession, never()).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun onResume_afterPause_triggersRebuild() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+        reset(mSession)
+
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
+
+        verify(mSession).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun displayApps_loadsAppsAndTogglesAppLockState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = true)
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size).isEqualTo(2)
+        verify(mCategory).isVisible = true
+        assertThat(mZeroStatePref.isVisible).isFalse()
+
+        val prefA =
+            capturedPrefs.find {
+                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+            }!!
+        val prefB =
+            capturedPrefs.find {
+                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_B
+            }!!
+
+        assertThat(prefA.isChecked).isTrue()
+        assertThat(prefB.isChecked).isFalse()
+
+        prefB.onPreferenceChangeListener!!.onPreferenceChange(prefB, true)
+        verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_B, true)
+    }
+
+    @Test
+    fun displayApps_filtersUnsupportedApps() {
+        setupMockApp("pkg.supported", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.unsupported", isSupported = false, isEnabled = false)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size).isEqualTo(1)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.supported")
+    }
+
+    @Test
+    fun displayApps_emptyAppsList_showsZeroStateAndHidesCategory() {
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        verify(mCategory, never()).isVisible = true
+        assertThat(mZeroStatePref.isVisible).isTrue()
+    }
+
+    @Test
+    fun displayApps_moreThanMax_limitsToMax() {
+        (1..5).forEach { setupMockApp("pkg.$it", isSupported = true, isEnabled = false) }
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size)
+            .isEqualTo(AppLockMainAppListPreferenceController.SHOW_APP_COUNT)
+    }
+
+    @Test
+    fun displayApps_sortsLockedAppsFirstThenAlphabetically() {
+        // pkg.C (unlocked), pkg.A (locked), pkg.D (unlocked), pkg.B (locked)
+        // Expected sorted order: pkg.A (locked), pkg.B (locked), pkg.C (unlocked), pkg.D (unlocked)
+        setupMockApp("pkg.C", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.A", isSupported = true, isEnabled = true)
+        setupMockApp("pkg.D", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.B", isSupported = true, isEnabled = true)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size).isEqualTo(4)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.A")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.B")
+        assertThat(capturedPrefs[2].title).isEqualTo("pkg.C")
+        assertThat(capturedPrefs[3].title).isEqualTo("pkg.D")
+    }
+
+    @Test
+    fun displayApps_combinesRecentsAndFallbackAndLimitsToMax() {
+        // Recents: R1 (locked), R2 (unlocked)
+        setupMockApp("pkg.R1", isSupported = true, isEnabled = true)
+        setupMockApp("pkg.R2", isSupported = true, isEnabled = false)
+
+        val now = System.currentTimeMillis()
+        addUsageStats("pkg.R1", now - 1000)
+        addUsageStats("pkg.R2", now - 2000)
+
+        // Fallbacks: F1 (locked), F2 (unlocked), F3 (unlocked)
+        // R1 and R2 are also in fallback list (installed apps).
+        setupMockApp("pkg.F1", isSupported = true, isEnabled = true)
+        setupMockApp("pkg.F2", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.F3", isSupported = true, isEnabled = false)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size)
+            .isEqualTo(AppLockMainAppListPreferenceController.SHOW_APP_COUNT)
+
+        // Expected final list: R1, F1, R2, F2 (sorted locked first, then recency)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.R1")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.F1")
+        assertThat(capturedPrefs[2].title).isEqualTo("pkg.R2")
+        assertThat(capturedPrefs[3].title).isEqualTo("pkg.F2")
+    }
+
+    @Test
+    fun displayApps_recentAppNotFoundInAppState_skipsRecentApp() {
+        // Recents: R1 (uninstalled -> not in AppState), R2 (installed)
+        setupMockApp("pkg.R2", isSupported = true, isEnabled = false)
+
+        val now = System.currentTimeMillis()
+        addUsageStats("pkg.R1", now)
+        addUsageStats("pkg.R2", now - 1000)
+
+        // Fallbacks: F1
+        setupMockApp("pkg.F1", isSupported = true, isEnabled = false)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Expected final list: R2, F1 (R1 skipped because it's not found in AppState)
+        assertThat(capturedPrefs.size).isEqualTo(2)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.R2")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.F1")
+    }
+
+    @Test
+    fun displayApps_recentAppNotSupported_excludesRecentApp() {
+        // App A is in recents but does NOT support App Lock
+        setupMockApp(TEST_PKG_A, isSupported = false, isEnabled = false)
+        addUsageStats(TEST_PKG_A, System.currentTimeMillis())
+
+        // App B is in recents and supports App Lock
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
+        addUsageStats(TEST_PKG_B, System.currentTimeMillis() - 1000)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify only App B is added to category (App A is excluded because it's not supported)
+        val packageNames =
+            capturedPrefs.map {
+                it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
+            }
+        assertThat(packageNames).containsExactly(TEST_PKG_B)
+    }
+
+    @Test
+    fun displayApps_fallbackAppNotSupported_excludesFallbackApp() {
+        // App A supports App Lock
+        val appA = setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        // App B does NOT support App Lock
+        val appB = setupMockApp(TEST_PKG_B, isSupported = false, isEnabled = false)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        // Call onRebuildComplete directly with both apps (simulating B bypassing the filter
+        // somehow)
+        val apps = arrayListOf(appA, appB)
+        mSessionCallbacks.onRebuildComplete(apps)
+        ShadowLooper.idleMainLooper()
+
+        // Verify only App A is added to category
+        val packageNames =
+            capturedPrefs.map {
+                it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
+            }
+        assertThat(packageNames).containsExactly(TEST_PKG_A)
+    }
+
+    @Test
+    fun displayApps_packageInRecentsAndFallback_notDuplicated() {
+        // Recents: R1
+        setupMockApp("pkg.R1", isSupported = true, isEnabled = false)
+        val now = System.currentTimeMillis()
+        addUsageStats("pkg.R1", now)
+
+        // Fallbacks: R1, F1
+        setupMockApp("pkg.F1", isSupported = true, isEnabled = false)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Expected final list: R1, F1 (R1 is not duplicated)
+        assertThat(capturedPrefs.size).isEqualTo(2)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.R1")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.F1")
+    }
+
+    @Test
+    fun displayApps_rebuildReusesPreferenceInstances() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+
+        val capturedPrefs1 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs1.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs1.size).isEqualTo(1)
+        val firstPrefInstance = capturedPrefs1[0]
+
+        val capturedPrefs2 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs2.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs2.size).isEqualTo(1)
+        val secondPrefInstance = capturedPrefs2[0]
+
+        assertThat(secondPrefInstance).isSameInstanceAs(firstPrefInstance)
+    }
+
+    @Test
+    fun packageMonitor_onPackageAppLockEnabled_updatesCheckedState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            capturedPrefs.find {
+                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+            }!!
+        assertThat(prefA.isChecked).isFalse()
+
+        mController.packageMonitor.onPackageAppLockEnabled(TEST_PKG_A)
+
+        assertThat(prefA.isChecked).isTrue()
+    }
+
+    @Test
+    fun packageMonitor_onPackageAppLockDisabled_updatesCheckedState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = true)
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            capturedPrefs.find {
+                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+            }!!
+        assertThat(prefA.isChecked).isTrue()
+
+        mController.packageMonitor.onPackageAppLockDisabled(TEST_PKG_A)
+
+        assertThat(prefA.isChecked).isFalse()
+    }
+
+    @Test
+    fun onRebuildComplete_totalCountGreaterThanShowCount_showsSeeAllPref() {
+        val apps = ArrayList<ApplicationsState.AppEntry>()
+        // SHOW_APP_COUNT is 4 in test config, so we add 5 apps.
+        for (i in 1..5) {
+            apps.add(setupMockApp("pkg.$i", isSupported = true, isEnabled = false))
+        }
+
+        mSessionCallbacks.onRebuildComplete(apps)
+        ShadowLooper.idleMainLooper()
+
+        verify(mSeeAllPref).isVisible = true
+        verify(mSeeAllPref).title = anyString()
+        verify(mCategory).addPreference(mSeeAllPref)
+    }
+
+    @Test
+    fun onRebuildComplete_totalCountLessThanOrEqualToShowCount_hidesSeeAllPref() {
+        val apps = ArrayList<ApplicationsState.AppEntry>()
+        // SHOW_APP_COUNT is 4 in test config, so we add 3 apps.
+        for (i in 1..3) {
+            apps.add(setupMockApp("pkg.$i", isSupported = true, isEnabled = false))
+        }
+
+        mSessionCallbacks.onRebuildComplete(apps)
+        ShadowLooper.idleMainLooper()
+
+        verify(mSeeAllPref).isVisible = false
+        verify(mCategory, never()).addPreference(mSeeAllPref)
+    }
+
+    @Test
+    fun onStop_unregistersPackageMonitor() {
+        // Clear invocations from ON_START in setUp
+        clearInvocations(mContext)
+        reset(mSession)
+
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        verify(mSpyPackageManager).unregisterPackageMonitorCallback(any())
+    }
+
+    @Test
+    fun displayApps_appRemovedAndReAdded_createsNewPreferenceInstance() {
+        // 1. Setup App A and load it
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+
+        val capturedPrefs1 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs1.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs1.size).isEqualTo(1)
+        val firstPrefInstance = capturedPrefs1[0]
+
+        // 2. Clear apps, setup App B (A is now removed) and load it
+        mAllMockApps.clear()
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
+
+        val capturedPrefs2 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs2.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs2.size).isEqualTo(1)
+        assertThat(capturedPrefs2[0].title).isEqualTo(TEST_PKG_B)
+
+        // 3. Clear apps, setup App A again (re-added) and load it
+        mAllMockApps.clear()
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+
+        val capturedPrefs3 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs3.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs3.size).isEqualTo(1)
+        val thirdPrefInstance = capturedPrefs3[0]
+
+        // Verify that the new preference for A is a NEW instance, indicating it was cleared from
+        // cache
+        assertThat(thirdPrefInstance).isNotEqualTo(firstPrefInstance)
+    }
+
+    @Test
+    fun onDestroy_clearsAppPreferencesCache() {
+        // 1. Setup App A and load it to populate cache
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+
+        val capturedPrefs1 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs1.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs1.size).isEqualTo(1)
+        val firstPrefInstance = capturedPrefs1[0]
+
+        // 2. Trigger ON_DESTROY
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_DESTROY)
+
+        // 3. Load A again. It should create a new instance because cache was cleared.
+        val capturedPrefs2 = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs2.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs2.size).isEqualTo(1)
+        val secondPrefInstance = capturedPrefs2[0]
+
+        assertThat(secondPrefInstance).isNotEqualTo(firstPrefInstance)
+    }
+
+    @Test
+    fun displayApps_excludesWorkProfileRecents() {
+        val workUser = UserHandle(10)
+        val shadowUserManager = shadowOf(mContext.getSystemService(UserManager::class.java)!!)
+        shadowUserManager.addUserProfile(workUser)
+
+        val workContext = mock(Context::class.java)
+        val workUsageStatsManager = mock(UsageStatsManager::class.java)
+        doReturn(workContext).whenever(mContext).createContextAsUser(eq(workUser), anyInt())
+        doReturn(workUsageStatsManager)
+            .whenever(workContext)
+            .getSystemService(UsageStatsManager::class.java)
+
+        // Setup 3 apps: pkg.primary (recent), pkg.fallback (fallback), pkg.work (work recent ->
+        // should be fallback)
+        setupMockApp("pkg.primary", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.fallback", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.work", isSupported = true, isEnabled = false)
+
+        // Primary recents: primary
+        val now = System.currentTimeMillis()
+        addUsageStats("pkg.primary", now)
+
+        // Work recents: work
+        val workStats = mutableListOf<UsageStats>()
+        val workStat = createUsageStats("pkg.work", now - 100)
+        workStats.add(workStat)
+        whenever(workUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
+            .thenReturn(workStats)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Expected order: pkg.primary (recent), pkg.fallback (fallback, alpha), pkg.work (fallback,
+        // alpha)
+        // If pkg.work was NOT excluded, it would be treated as recent and sorted before
+        // pkg.fallback:
+        // (primary, work, fallback)
+        assertThat(capturedPrefs.size).isEqualTo(3)
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.primary")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.fallback")
+        assertThat(capturedPrefs[2].title).isEqualTo("pkg.work")
+    }
+
+    private fun setupMockApp(
+        packageName: String,
+        isSupported: Boolean,
+        isEnabled: Boolean,
+    ): ApplicationsState.AppEntry {
+        val appEntry = mock(ApplicationsState.AppEntry::class.java)
+        val appInfo =
+            ApplicationInfo().apply {
+                this.packageName = packageName
+                this.uid = UserHandle.getUid(UserHandle.myUserId(), 12345)
+                this.isAppLockSupported = isSupported
+                this.isAppLockEnabled = isEnabled
+            }
+        appEntry.info = appInfo
+        appEntry.label = packageName
+        whenever(mAppState.getEntry(packageName, UserHandle.myUserId())).thenReturn(appEntry)
+
+        val packageInfo =
+            PackageInfo().apply {
+                this.packageName = packageName
+                this.applicationInfo = appInfo
+            }
+        mShadowPackageManager.installPackage(packageInfo)
+
+        mAllMockApps.add(appEntry)
+        return appEntry
+    }
+
+    private fun createUsageStats(packageName: String, lastTimeUsed: Long): UsageStats {
+        return UsageStats().apply {
+            mPackageName = packageName
+            mLastTimeUsed = lastTimeUsed
+        }
+    }
+
+    private fun addUsageStats(packageName: String, lastTimeUsed: Long) {
+        val stats = createUsageStats(packageName, lastTimeUsed)
+        mUsageStatsList.add(stats)
+    }
+
+    companion object {
+        private const val TEST_PKG_A = "pkg.A"
+        private const val TEST_PKG_B = "pkg.B"
+    }
+}

@@ -25,6 +25,27 @@
         android:key="app_lock_intro"
         settings:searchable="false" />
 
+    <com.android.settingslib.widget.UntitledPreferenceCategory
+        android:key="app_lock_apps_category"
+        android:visible="false"
+        settings:controller="com.android.settings.safetycenter.ui.applock.AppLockMainAppListPreferenceController"
+        settings:searchable="false">
+
+        <Preference
+            android:key="app_lock_see_all_apps_pref"
+            android:icon="@drawable/ic_chevron_right_24dp"
+            android:visible="false"
+            settings:searchable="false" />
+
+    </com.android.settingslib.widget.UntitledPreferenceCategory>
+
+    <com.android.settingslib.widget.ZeroStatePreference
+        android:key="app_lock_zero_state"
+        android:title="@string/app_lock_zero_state_title"
+        android:icon="@drawable/ic_apps"
+        android:visible="false"
+        settings:searchable="false" />
+
     <com.android.settingslib.widget.FooterPreference
         android:key="app_lock_footer"
         settings:searchable="false" />
