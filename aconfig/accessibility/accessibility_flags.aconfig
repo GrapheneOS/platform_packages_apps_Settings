@@ -39,13 +39,6 @@ flag {
 }
 
 flag {
-  name: "catalyst_time_to_take_action_screen"
-  namespace: "accessibility"
-  description: "Migrate time to take action screen to Catalyst infrastructure"
-  bug: "440382902"
-}
-
-flag {
   name: "catalyst_timing_controls_screen"
   namespace: "accessibility"
   description: "Migrate timing controls screen to Catalyst infrastructure"

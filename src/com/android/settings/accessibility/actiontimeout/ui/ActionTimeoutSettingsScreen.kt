@@ -21,21 +21,18 @@ import android.content.Context
 import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityControlTimeoutPreferenceFragment
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.actiontimeout.data.ActionTimeoutOptionDataStore
 import com.android.settings.accessibility.actiontimeout.data.ActionTimeoutOptionDataStore.Companion.DISCRETE_TIMEOUT_OPTIONS
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyedObserver
-import com.android.settingslib.metadata.METADATA_IN_UI
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
-import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
 /** Preference screen for "Time to take action (Accessibility timeout)" settings. */
 @ProvidePreferenceScreen(ActionTimeoutSettingsScreen.KEY)
@@ -66,8 +63,6 @@ open class ActionTimeoutSettingsScreen(context: Context) :
 
     override fun fragmentClass(): Class<out Fragment> =
         AccessibilityControlTimeoutPreferenceFragment::class.java
-
-    override fun isFlagEnabled(context: Context): Boolean = Flags.catalystTimeToTakeActionScreen()
 
     override val indexable: Boolean
         get() = true
