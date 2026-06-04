@@ -28,7 +28,6 @@ import com.android.settings.applications.getApplicationInfo
 import com.android.settings.contract.TAG_DEVICE_STATE_PREFERENCE
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.datastore.HandlerExecutor
 import com.android.settingslib.datastore.KeyedObserver
@@ -36,7 +35,6 @@ import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -45,13 +43,14 @@ import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.spaprivileged.model.app.AppListRepositoryImpl
 import com.android.settingslib.utils.applications.PackageObservable
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.map
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 
 /** Preference screen for Apps -> Individual App Info -> Mobile data usage. */
 @ProvidePreferenceScreen(DataUsageAppDetailScreen.KEY, parameterized = true)
@@ -69,13 +68,15 @@ private constructor(
     PreferenceLifecycleProvider,
     PreferenceAvailabilityProvider {
 
-    override fun tags(context: Context) = arrayOf(
-        APP_FUNCTION_MOBILE_DATA,
-        TAG_DEVICE_STATE_SCREEN,
-        TAG_DEVICE_STATE_PREFERENCE,
-        // exclude this screen from api result since we have the same data in api_app_data_usage_screen
-        UI_ONLY_PREFERENCE
-    )
+    override fun tags(context: Context) =
+        arrayOf(
+            APP_FUNCTION_MOBILE_DATA,
+            TAG_DEVICE_STATE_SCREEN,
+            TAG_DEVICE_STATE_PREFERENCE,
+            // exclude this screen from api result since we have the same data in
+            // api_app_data_usage_screen
+            UI_ONLY_PREFERENCE,
+        )
 
     private lateinit var keyedObserver: KeyedObserver<String>
 
@@ -104,7 +105,7 @@ private constructor(
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.app_data_usage_screen_purpose
 
@@ -119,14 +120,10 @@ private constructor(
 
     override fun getMetricsCategory() = SettingsEnums.APP_DATA_USAGE
 
-
     override fun getTitle(context: Context): CharSequence? =
         appInfo?.loadLabel(context.packageManager)
 
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
-
-    override val availabilityDescription =
-        "The app must be enabled."
+    override val availabilityDescription = "The app must be enabled."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
@@ -187,7 +184,12 @@ private constructor(
 
         @JvmStatic
         override val parametersSchema = KeyParametersSchema {
-            parameter(KEY_APP_PACKAGE_NAME, "The package name of the app", required = true, type = InstalledPackageName)
+            parameter(
+                KEY_APP_PACKAGE_NAME,
+                "The package name of the app",
+                required = true,
+                type = InstalledPackageName,
+            )
         }
 
         @JvmStatic

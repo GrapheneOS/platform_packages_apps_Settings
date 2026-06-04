@@ -32,7 +32,6 @@ import com.android.settings.applications.specialaccess.interactacrossprofiles.In
 import com.android.settings.contract.TAG_DEVICE_STATE_PREFERENCE
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.NoOpKeyedObservable
 import com.android.settingslib.metadata.BooleanValuePreference
@@ -40,13 +39,13 @@ import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.KeyParametersSchema
 import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
@@ -95,7 +94,7 @@ private constructor(
     override val keyParametersSchema: KeyParametersSchema
         get() = parametersSchema
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_interact_across_profiles_app_detail_purpose
 
@@ -127,8 +126,6 @@ private constructor(
             // Only one switch so no need to highlight it with [IntentUtils.highlightPreference].
         }
 
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
-
     override val availabilityDescription = "The app must be enabled."
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
@@ -157,7 +154,12 @@ private constructor(
 
         @JvmStatic
         override val parametersSchema = KeyParametersSchema {
-            parameter(KEY_APP_PACKAGE_NAME, "The package name of the app", required = false, type = InstalledPackageName)
+            parameter(
+                KEY_APP_PACKAGE_NAME,
+                "The package name of the app",
+                required = false,
+                type = InstalledPackageName,
+            )
         }
 
         @JvmStatic

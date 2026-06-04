@@ -4317,8 +4317,7 @@
         <activity
             android:name="Settings$SpecialAccessSettingsActivity"
             android:label="@string/special_access"
-            android:exported="true"
-            android:featureFlag="com.android.settings.flags.deeplink_apps_25q4">
+            android:exported="true">
             <intent-filter android:priority="1">
                 <action android:name="android.settings.SPECIAL_ACCESS_SETTINGS"/>
                 <category android:name="android.intent.category.DEFAULT"/>

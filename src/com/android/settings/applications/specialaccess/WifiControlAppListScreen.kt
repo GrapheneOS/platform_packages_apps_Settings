@@ -20,7 +20,6 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import com.android.settings.R
 import com.android.settings.Settings.ChangeWifiStateActivity
-import com.android.settings.flags.Flags
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
@@ -38,7 +37,7 @@ open class WifiControlAppListScreen : SpecialAccessAppListScreen() {
     override val key: String
         get() = KEY
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_wifi_control_app_list_purpose
 
@@ -46,8 +45,6 @@ open class WifiControlAppListScreen : SpecialAccessAppListScreen() {
         get() = R.string.change_wifi_state_title
 
     override fun getMetricsCategory() = SettingsEnums.PAGE_UNKNOWN // TODO: correct page id
-
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         makeLaunchIntent(context, ChangeWifiStateActivity::class.java, metadata?.key)

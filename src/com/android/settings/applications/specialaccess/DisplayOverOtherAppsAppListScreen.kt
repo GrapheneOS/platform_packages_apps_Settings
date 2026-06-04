@@ -25,23 +25,23 @@ import com.android.settings.R
 import com.android.settings.Utils.isSystemAlertWindowEnabled
 import com.android.settings.applications.CatalystAppListFragment
 import com.android.settings.contract.TAG_DEVICE_STATE_SCREEN
-import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
 @ProvidePreferenceScreen(DisplayOverOtherAppsAppListScreen.KEY)
 open class DisplayOverOtherAppsAppListScreen :
     SpecialAccessAppListScreen(), PreferenceAvailabilityProvider {
-    override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED, TAG_DEVICE_STATE_SCREEN)
+    override fun tags(context: Context) =
+        arrayOf(APP_FUNCTION_UNCATEGORIZED, TAG_DEVICE_STATE_SCREEN)
 
     override val key: String
         get() = KEY
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.special_access_draw_overlay_app_list_purpose
 
@@ -53,10 +53,7 @@ open class DisplayOverOtherAppsAppListScreen :
 
     override val sensitivityLevel = SensitivityLevel.DO_NOT_EXPOSE
 
-    override fun isFlagEnabled(context: Context) = Flags.deeplinkApps25q4()
-
     override fun getMetricsCategory() = SettingsEnums.SYSTEM_ALERT_WINDOW_APPS
-
 
     override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?) =
         if (metadata == null) Intent(ACTION_MANAGE_OVERLAY_PERMISSION) else null

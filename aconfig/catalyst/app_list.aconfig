@@ -7,10 +7,3 @@ flag {
   description: "Basic support for App List pages"
   bug: "404280548"
 }
-
-flag {
-  name: "deeplink_apps_25q4"
-  namespace: "android_settings"
-  description: "Flag using for all common deeplink migration in 25Q4"
-  bug: "405344827"
-}
