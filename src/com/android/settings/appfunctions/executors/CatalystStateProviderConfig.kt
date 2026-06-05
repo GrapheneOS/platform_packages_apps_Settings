@@ -74,9 +74,7 @@ import com.android.settings.applications.specialaccess.ManageWriteSettingsAppDet
 import com.android.settings.applications.specialaccess.ManageWriteSettingsAppListScreen
 import com.android.settings.applications.specialaccess.SpecialAccessSettingsScreen
 import com.android.settings.applications.specialaccess.WifiControlAppDetailApiFirstScreen
-import com.android.settings.applications.specialaccess.WifiControlAppDetailScreen
 import com.android.settings.applications.specialaccess.WifiControlAppListApiScreen
-import com.android.settings.applications.specialaccess.WifiControlAppListScreen
 import com.android.settings.applications.specialaccess.WriteSystemPreferencesAppDetailScreen
 import com.android.settings.applications.specialaccess.WriteSystemPreferencesAppListScreen
 import com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminApiScreen
@@ -459,7 +457,6 @@ private fun getCatalystScreenConfigs() =
             enabled = true,
             screenKey = WriteSystemPreferencesAppDetailScreen.KEY,
         ),
-        PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppDetailScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PictureInPictureAppDetailScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ManageWriteSettingsAppDetailScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = InstallUnknownAppsAppDetailScreen.KEY),
@@ -642,8 +639,6 @@ private fun getCatalystScreenConfigs() =
             screenKey = WifiControlAppDetailApiFirstScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-        PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppListScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppDetailScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = WriteSystemPreferencesAppListScreen.KEY,
@@ -948,6 +943,9 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = BinaryTransparencyFragmentApiScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = BinaryTransparencyFragmentApiScreen.KEY,
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsApiScreen.KEY),
     )
