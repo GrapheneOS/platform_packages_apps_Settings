@@ -4489,6 +4489,8 @@
     <string name="lockpassword_forgot_pattern">Forgot your pattern?</string>
     <!-- Text for button that the user should tap when they forgot their work profile PIN [CHAR LIMIT=40] -->
     <string name="lockpassword_forgot_pin">Forgot your PIN?</string>
+    <string name="lockpassword_enter_pin_to_continue">Enter your PIN to continue</string>
+    <string name="lockpassword_enter_password_to_continue">Enter your password to continue</string>
 
     <!-- Message to be used to explain the users that they need to enter their pattern to continue a
          particular operation. [CHAR LIMIT=70]-->
