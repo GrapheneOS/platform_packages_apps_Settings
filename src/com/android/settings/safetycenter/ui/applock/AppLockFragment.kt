@@ -27,6 +27,7 @@ import android.os.Build
 import android.os.Bundle
 import android.os.CancellationSignal
 import android.os.UserHandle
+import android.provider.Settings
 import android.text.Spannable
 import android.text.SpannableString
 import android.text.style.BulletSpan
@@ -40,6 +41,7 @@ import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.overlay.FeatureFactory
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
+import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
 
@@ -55,6 +57,7 @@ import com.android.settingslib.widget.TopIntroPreference
 class AppLockFragment : DashboardFragment() {
 
     private var introPreference: TopIntroPreference? = null
+    private var bannerPreference: BannerMessagePreference? = null
     private var footerPreference: FooterPreference? = null
     private var biometricManager: BiometricManager? = null
     private var lockPatternUtils: LockPatternUtils? = null
@@ -68,6 +71,29 @@ class AppLockFragment : DashboardFragment() {
 
     private val isChangingConfig: Boolean
         get() = activity?.isChangingConfigurations ?: false
+
+    /**
+     * Whether the biometric promotion banner should be displayed.
+     *
+     * This returns true if the device supports strong biometrics but none are enrolled, and the
+     * user has not previously dismissed the promotion.
+     *
+     * The dismissal preference is tracked via a boolean flag ([KEY_BIOMETRIC_BANNER_DISMISSED])
+     * persisted in shared preferences ([SHARED_PREFS_NAME]). If the user removes biometrics while
+     * the fragment is paused and navigates back to the UI, the banner visibility is re-evaluated in
+     * [onResume] (via [updateBanner]) and will resurface unless it has been previously dismissed.
+     */
+    private val shouldShowBiometricPromoBanner: Boolean
+        get() {
+            val sharedPrefs =
+                requireContext().getSharedPreferences(SHARED_PREFS_NAME, Context.MODE_PRIVATE)
+            val isDismissed =
+                sharedPrefs.getBoolean(KEY_BIOMETRIC_BANNER_DISMISSED, /* defValue= */ false)
+            return !isDismissed &&
+                biometricManager?.canAuthenticate(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG
+                ) == BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED
+        }
 
     override fun getPreferenceScreenResId(): Int = R.xml.safety_center_app_lock_page
 
@@ -89,6 +115,7 @@ class AppLockFragment : DashboardFragment() {
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         super.onCreatePreferences(savedInstanceState, rootKey)
         introPreference = findPreference(KEY_APP_LOCK_INTRO)
+        bannerPreference = findPreference(KEY_APP_LOCK_BANNER)
         footerPreference = findPreference(KEY_APP_LOCK_FOOTER)
 
         val context = requireContext()
@@ -104,6 +131,7 @@ class AppLockFragment : DashboardFragment() {
     override fun onResume() {
         super.onResume()
         updateIntroPreference()
+        updateBanner()
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -137,9 +165,7 @@ class AppLockFragment : DashboardFragment() {
                 setContentVisible(true)
             }
         } else {
-            if (DEBUG) Log.d(TAG, "onStart: insecure, showing warning about missing lock screen")
             setContentVisible(true)
-            // TODO(b/509863788): Hide app preferences and show warning about missing lock screen.
         }
     }
 
@@ -181,6 +207,7 @@ class AppLockFragment : DashboardFragment() {
                 super.onAuthenticationSucceeded(result)
                 if (DEBUG) Log.d(TAG, "Authentication succeeded, showing app preferences")
                 isAuthed = true
+                updateBanner()
                 setContentVisible(true)
             }
 
@@ -190,6 +217,111 @@ class AppLockFragment : DashboardFragment() {
                 activity?.finish()
             }
         }
+
+    private fun updateBanner() {
+        if (isDeviceSecure) {
+            if (shouldShowBiometricPromoBanner) {
+                showBiometricPromoBanner()
+            } else {
+                hideBanner()
+            }
+        } else {
+            resetBiometricBannerDismissed()
+            showMissingLskfBanner()
+        }
+    }
+
+    /**
+     * Resets the dismissed state of the biometric promotion banner in shared preferences.
+     *
+     * This ensures that if the user removes their screen lock, the biometric promo banner dismissal
+     * state is cleared, allowing it to potentially be shown again if biometrics are not enrolled
+     * after a screen lock is re-established.
+     */
+    private fun resetBiometricBannerDismissed() {
+        val sharedPrefs =
+            requireContext().getSharedPreferences(SHARED_PREFS_NAME, Context.MODE_PRIVATE)
+        if (sharedPrefs.getBoolean(KEY_BIOMETRIC_BANNER_DISMISSED, /* defValue= */ false)) {
+            sharedPrefs
+                .edit()
+                .putBoolean(KEY_BIOMETRIC_BANNER_DISMISSED, /* value= */ false)
+                .apply()
+        }
+    }
+
+    /**
+     * Configures the warning banner when the device does not have a secure screen lock set up.
+     *
+     * This displays a warning banner directing the user to add a PIN, pattern, or password.
+     */
+    private fun showMissingLskfBanner() {
+        if (DEBUG) Log.d(TAG, "showMissingLskfBanner: showing warning about missing lock screen")
+        val banner = bannerPreference ?: return
+        banner.setTitle(R.string.app_lock_missing_lskf_banner_title)
+        banner.setSummary(R.string.app_lock_missing_lskf_banner_summary)
+        banner.setAttentionLevel(BannerMessagePreference.AttentionLevel.MEDIUM)
+        banner.setPositiveButtonText(R.string.app_lock_missing_lskf_banner_positive_button)
+        banner.setPositiveButtonOnClickListener {
+            val enrollCredentialIntent =
+                Intent(Settings.ACTION_BIOMETRIC_ENROLL).apply {
+                    putExtra(
+                        Settings.EXTRA_BIOMETRIC_AUTHENTICATORS_ALLOWED,
+                        BiometricManager.Authenticators.DEVICE_CREDENTIAL,
+                    )
+                }
+            try {
+                startActivity(enrollCredentialIntent)
+            } catch (e: ActivityNotFoundException) {
+                Log.e(TAG, "Unable to start screen lock setup: $e")
+            }
+        }
+        // Remove negative button if it was set by the promo banner state.
+        banner.setNegativeButtonText(null)
+        banner.setNegativeButtonOnClickListener(null)
+        banner.isVisible = true
+    }
+
+    /**
+     * Configures the promotion banner when biometrics are not enrolled.
+     *
+     * This displays a promotion banner directing the user to add face or fingerprint unlock.
+     */
+    private fun showBiometricPromoBanner() {
+        if (DEBUG) {
+            Log.d(TAG, "showBiometricPromoBanner: showing promotion about missing biometrics")
+        }
+        val banner = bannerPreference ?: return
+        banner.setTitle(R.string.app_lock_promote_biometrics_banner_title)
+        banner.setSummary(R.string.app_lock_promote_biometrics_banner_summary)
+        banner.setAttentionLevel(BannerMessagePreference.AttentionLevel.LOW)
+        banner.setPositiveButtonText(R.string.app_lock_promote_biometrics_banner_positive_button)
+        banner.setPositiveButtonOnClickListener {
+            val enrollBiometricsIntent =
+                Intent(Settings.ACTION_BIOMETRIC_ENROLL).apply {
+                    putExtra(
+                        Settings.EXTRA_BIOMETRIC_AUTHENTICATORS_ALLOWED,
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG,
+                    )
+                }
+            try {
+                startActivity(enrollBiometricsIntent)
+            } catch (e: ActivityNotFoundException) {
+                Log.e(TAG, "Unable to start biometric enrollment: $e")
+            }
+        }
+        banner.setNegativeButtonText(R.string.app_lock_promote_biometrics_banner_negative_button)
+        banner.setNegativeButtonOnClickListener {
+            val sharedPrefs =
+                requireContext().getSharedPreferences(SHARED_PREFS_NAME, Context.MODE_PRIVATE)
+            sharedPrefs.edit().putBoolean(KEY_BIOMETRIC_BANNER_DISMISSED, /* value= */ true).apply()
+            hideBanner()
+        }
+        banner.isVisible = true
+    }
+
+    private fun hideBanner() {
+        bannerPreference?.isVisible = false
+    }
 
     /**
      * Toggles the visibility of the fragment root view and the activity top bar. Uses
@@ -350,6 +482,9 @@ class AppLockFragment : DashboardFragment() {
          * boolean extra in the fragment arguments bundle.
          */
         const val KEY_PRE_AUTHED = "pre_authed"
+        internal val SHARED_PREFS_NAME = AppLockFragment::class.java.name + "_prefs"
+        internal const val KEY_APP_LOCK_BANNER = "app_lock_banner"
+        internal const val KEY_BIOMETRIC_BANNER_DISMISSED = "app_lock_biometric_banner_dismissed"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER =

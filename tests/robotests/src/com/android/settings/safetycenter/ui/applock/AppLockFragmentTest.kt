@@ -31,10 +31,12 @@ import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import android.text.Spannable
 import android.text.style.BulletSpan
 import android.view.View
 import androidx.core.net.toUri
+import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
@@ -42,10 +44,13 @@ import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.action.ViewActions.click
 import androidx.test.espresso.action.ViewActions.scrollTo
 import androidx.test.espresso.assertion.ViewAssertions.doesNotExist
+import androidx.test.espresso.assertion.ViewAssertions.matches
 import androidx.test.espresso.intent.Intents.intended
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasData
+import androidx.test.espresso.intent.matcher.IntentMatchers.hasExtra
 import androidx.test.espresso.intent.rule.IntentsRule
+import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
@@ -56,10 +61,12 @@ import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.android.settingslib.applications.ApplicationsState
+import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameter
+import kotlin.test.assertNotNull
 import org.hamcrest.Matchers.allOf
 import org.junit.After
 import org.junit.Before
@@ -145,6 +152,26 @@ class AppLockFragmentTest {
             testBlock(fragment)
         }
         scenario.close()
+    }
+
+    private fun runTestPreAuthed(testBlock: (AppLockFragment) -> Unit) {
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+        runTest(args, testBlock)
+    }
+
+    private fun launchFragmentPreAuthed(): FragmentScenario<AppLockFragment> {
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+        return launchFragmentInContainer<AppLockFragment>(
+            fragmentArgs = args,
+            themeResId = R.style.Theme_Settings,
+        )
+    }
+
+    private fun triggerAuthenticationSuccess() {
+        assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+        val mockResult = org.mockito.Mockito.mock(BiometricPrompt.AuthenticationResult::class.java)
+        ShadowAppLockAuthHelper.lastCallback!!.onAuthenticationSucceeded(mockResult)
+        ShadowLooper.idleMainLooper()
     }
 
     @Test
@@ -307,8 +334,7 @@ class AppLockFragmentTest {
     @Test
     fun onCreatePreferences_footerHasFormattedBulletPoints() {
         runTest { fragment ->
-            val footerPreference =
-                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_APP_LOCK_FOOTER)
+            val footerPreference = fragment.findFooter()
             val summary = footerPreference?.summary
             assertThat(summary).isInstanceOf(Spannable::class.java)
             val spannable = summary as Spannable
@@ -383,16 +409,283 @@ class AppLockFragmentTest {
     }
 
     @Test
+    fun launch_deviceInsecure_showsContentWithoutPromptAndMissingLskfBanner() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        ShadowAppLockAuthHelper.reset()
+
+        runTest { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+
+            fragment.assertMissingLskfBanner(/* shown= */ true)
+        }
+    }
+
+    @Test
+    fun launch_deviceInsecure_missingLskfBannerPositiveClick_startsScreenLockSetup() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        ShadowAppLockAuthHelper.reset()
+
+        runTest { fragment ->
+            fragment.assertMissingLskfBanner(/* shown= */ true)
+
+            val buttonText =
+                application.getString(R.string.app_lock_missing_lskf_banner_positive_button)
+            onView(withText(buttonText)).perform(click())
+
+            intended(
+                allOf(
+                    hasAction(Settings.ACTION_BIOMETRIC_ENROLL),
+                    hasExtra(
+                        Settings.EXTRA_BIOMETRIC_AUTHENTICATORS_ALLOWED,
+                        BiometricManager.Authenticators.DEVICE_CREDENTIAL,
+                    ),
+                )
+            )
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_showsBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+        runTestPreAuthed { fragment -> fragment.assertBiometricPromoBanner(/* shown= */ true) }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_biometricPromoPositiveClick_startsBiometricEnroll() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+        runTestPreAuthed { fragment ->
+            val buttonText =
+                application.getString(R.string.app_lock_promote_biometrics_banner_positive_button)
+            onView(withText(buttonText)).perform(click())
+
+            intended(
+                allOf(
+                    hasAction(Settings.ACTION_BIOMETRIC_ENROLL),
+                    hasExtra(
+                        Settings.EXTRA_BIOMETRIC_AUTHENTICATORS_ALLOWED,
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG,
+                    ),
+                )
+            )
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_biometricPromoNegativeClick_dismissesBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+        runTestPreAuthed { fragment ->
+            val banner = fragment.findBanner()
+            assertNotNull(banner)
+            assertThat(banner.isVisible).isTrue()
+
+            val buttonText =
+                application.getString(R.string.app_lock_promote_biometrics_banner_negative_button)
+            onView(withText(buttonText)).perform(click())
+
+            assertThat(banner.isVisible).isFalse()
+
+            // Verify state is saved in shared preferences.
+            val sharedPrefs =
+                fragment
+                    .requireContext()
+                    .getSharedPreferences(AppLockFragment.SHARED_PREFS_NAME, Context.MODE_PRIVATE)
+            val isDismissed =
+                sharedPrefs.getBoolean(
+                    AppLockFragment.KEY_BIOMETRIC_BANNER_DISMISSED,
+                    /* defValue= */ false,
+                )
+
+            assertThat(isDismissed).isTrue()
+        }
+    }
+
+    @Test
+    fun launch_deviceSecure_biometricsEnrolled_doesNotShowBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_SUCCESS)
+
+        runTestPreAuthed { fragment -> fragment.assertBiometricPromoBanner(/* shown= */ false) }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometricHardware_doesNotShowBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NO_HARDWARE)
+
+        runTestPreAuthed { fragment -> fragment.assertBiometricPromoBanner(/* shown= */ false) }
+    }
+
+    @Test
+    fun launch_deviceSecure_noBiometrics_biometricPromoDismissed_doesNotShowBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+        val sharedPrefs =
+            application.getSharedPreferences(
+                AppLockFragment.SHARED_PREFS_NAME,
+                Context.MODE_PRIVATE,
+            )
+        sharedPrefs.edit().putBoolean(AppLockFragment.KEY_BIOMETRIC_BANNER_DISMISSED, true).apply()
+
+        runTestPreAuthed { fragment -> fragment.assertBiometricPromoBanner(/* shown= */ false) }
+    }
+
+    @Test
+    fun launch_deviceInsecure_resetsBiometricPromoDismissed() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        val sharedPrefs =
+            application.getSharedPreferences(
+                AppLockFragment.SHARED_PREFS_NAME,
+                Context.MODE_PRIVATE,
+            )
+        sharedPrefs.edit().putBoolean(AppLockFragment.KEY_BIOMETRIC_BANNER_DISMISSED, true).apply()
+
+        runTest { fragment ->
+            val isDismissed =
+                sharedPrefs.getBoolean(
+                    AppLockFragment.KEY_BIOMETRIC_BANNER_DISMISSED,
+                    /* defValue= */ false,
+                )
+
+            assertThat(isDismissed).isFalse()
+        }
+    }
+
+    @Test
+    fun lifecycle_fromStoppedToResumed_deviceInsecureToSecure_showsBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        ShadowAppLockAuthHelper.reset()
+
+        val scenario = launchFragmentPreAuthed()
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            fragment.assertMissingLskfBanner(/* shown= */ true)
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+            whenever(
+                    biometricManager.canAuthenticate(
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG
+                    )
+                )
+                .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+            triggerAuthenticationSuccess()
+
+            fragment.assertBiometricPromoBanner(/* shown= */ true)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun lifecycle_fromStoppedToResumed_deviceSecureToInsecure_showsMissingLskfBanner() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+        val scenario = launchFragmentPreAuthed()
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            fragment.assertBiometricPromoBanner(/* shown= */ true)
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+
+            fragment.assertMissingLskfBanner(/* shown= */ true)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun lifecycle_fromStoppedToResumed_biometricsEnrolledWhileStopped_hidesBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+        val scenario = launchFragmentPreAuthed()
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            fragment.assertBiometricPromoBanner(/* shown= */ true)
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            whenever(
+                    biometricManager.canAuthenticate(
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG
+                    )
+                )
+                .thenReturn(BiometricManager.BIOMETRIC_SUCCESS)
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+            triggerAuthenticationSuccess()
+
+            fragment.assertBiometricPromoBanner(/* shown= */ false)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun lifecycle_fromStoppedToResumed_biometricsUnenrolledWhileStopped_showsBiometricPromo() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        whenever(biometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG))
+            .thenReturn(BiometricManager.BIOMETRIC_SUCCESS)
+
+        val scenario = launchFragmentPreAuthed()
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            fragment.assertBiometricPromoBanner(/* shown= */ false)
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            whenever(
+                    biometricManager.canAuthenticate(
+                        BiometricManager.Authenticators.BIOMETRIC_STRONG
+                    )
+                )
+                .thenReturn(BiometricManager.BIOMETRIC_ERROR_NONE_ENROLLED)
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+            triggerAuthenticationSuccess()
+
+            fragment.assertBiometricPromoBanner(/* shown= */ true)
+        }
+        scenario.close()
+    }
+
+    @Test
     fun onStop_resetsAuth_showsBiometricPromptAndViewInvisibleOnRestart() {
         shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
         ShadowAppLockAuthHelper.reset()
-        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
 
-        val scenario =
-            launchFragmentInContainer<AppLockFragment>(
-                fragmentArgs = args,
-                themeResId = R.style.Theme_Settings,
-            )
+        val scenario = launchFragmentPreAuthed()
         scenario.onFragment { fragment ->
             ShadowLooper.idleMainLooper()
             assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
@@ -414,13 +707,8 @@ class AppLockFragmentTest {
     fun rotation_preservesAuthAndViewVisible() {
         shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
         ShadowAppLockAuthHelper.reset()
-        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
 
-        val scenario =
-            launchFragmentInContainer<AppLockFragment>(
-                fragmentArgs = args,
-                themeResId = R.style.Theme_Settings,
-            )
+        val scenario = launchFragmentPreAuthed()
         scenario.onFragment { fragment ->
             ShadowLooper.idleMainLooper()
             assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
@@ -435,17 +723,6 @@ class AppLockFragmentTest {
             assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
         }
         scenario.close()
-    }
-
-    @Test
-    fun launch_deviceInsecure_showsContentWithoutPrompt() {
-        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
-        ShadowAppLockAuthHelper.reset()
-
-        runTest { fragment ->
-            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
-            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
-        }
     }
 
     @Test
@@ -470,6 +747,63 @@ class AppLockFragmentTest {
             assertThat(fragment.activity?.isFinishing).isTrue()
         }
         scenario.close()
+    }
+
+    private fun AppLockFragment.findBanner(): BannerMessagePreference? {
+        return preferenceScreen.findPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
+    }
+
+    private fun AppLockFragment.findFooter(): FooterPreference? {
+        return preferenceScreen.findPreference(AppLockFragment.KEY_APP_LOCK_FOOTER)
+    }
+
+    /** Asserts the state of the Missing LSKF (Screen Lock) warning banner. */
+    private fun AppLockFragment.assertMissingLskfBanner(shown: Boolean) {
+        val banner = findBanner()
+        assertNotNull(banner)
+        if (!shown) {
+            assertThat(banner.isVisible).isFalse()
+            return
+        }
+        assertThat(banner.isVisible).isTrue()
+        assertThat(banner.title)
+            .isEqualTo(application.getString(R.string.app_lock_missing_lskf_banner_title))
+
+        // Positive button should be displayed.
+        val positiveButtonText =
+            application.getString(R.string.app_lock_missing_lskf_banner_positive_button)
+        onView(withText(positiveButtonText)).check(matches(isDisplayed()))
+
+        // Negative button should not exist for this banner state.
+        onView(
+                withText(
+                    application.getString(
+                        R.string.app_lock_promote_biometrics_banner_negative_button
+                    )
+                )
+            )
+            .check(doesNotExist())
+    }
+
+    /** Asserts the state of the Biometric Promotion banner. */
+    private fun AppLockFragment.assertBiometricPromoBanner(shown: Boolean) {
+        val banner = findBanner()
+        assertNotNull(banner)
+        if (!shown) {
+            assertThat(banner.isVisible).isFalse()
+            return
+        }
+        assertThat(banner.isVisible).isTrue()
+        assertThat(banner.title)
+            .isEqualTo(application.getString(R.string.app_lock_promote_biometrics_banner_title))
+
+        // Verify both buttons are displayed for the promotion.
+        val positiveButtonText =
+            application.getString(R.string.app_lock_promote_biometrics_banner_positive_button)
+        val negativeButtonText =
+            application.getString(R.string.app_lock_promote_biometrics_banner_negative_button)
+        onView(withText(positiveButtonText)).check(matches(isDisplayed()))
+        onView(withText(negativeButtonText)).check(matches(isDisplayed()))
     }
 
     private fun registerHelpLinkMockResolution(url: String) {
