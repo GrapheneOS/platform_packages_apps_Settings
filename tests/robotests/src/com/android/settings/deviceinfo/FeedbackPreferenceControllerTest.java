@@ -28,12 +28,14 @@ import static org.mockito.Mockito.when;
 import android.app.admin.DevicePolicyManager;
 import android.content.Context;
 import android.content.Intent;
+import android.view.View;
 
 import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
+import com.android.settingslib.widget.ButtonPreference;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -112,5 +114,40 @@ public class FeedbackPreferenceControllerTest {
 
         final Intent intent = captor.getValue();
         assertThat(intent.getFlags() & Intent.FLAG_ACTIVITY_NEW_TASK).isEqualTo(0);
+    }
+
+    @Test
+    public void displayPreference_isButtonPreference_setsOnClickListener() {
+        final FeedbackPreferenceController controller = spy(mController);
+        final ButtonPreference buttonPreference = mock(ButtonPreference.class);
+        when(mScreen.findPreference(controller.getPreferenceKey())).thenReturn(buttonPreference);
+
+        controller.displayPreference(mScreen);
+
+        verify(buttonPreference).setOnClickListener(any(View.OnClickListener.class));
+    }
+
+    @Test
+    public void buttonPreferenceClicked_delegatesToHandlePreferenceTreeClick() {
+        final FeedbackPreferenceController controller = spy(mController);
+        final ButtonPreference buttonPreference = mock(ButtonPreference.class);
+        when(mScreen.findPreference(controller.getPreferenceKey())).thenReturn(buttonPreference);
+        doReturn(true).when(controller).handlePreferenceTreeClick(buttonPreference);
+        controller.displayPreference(mScreen);
+        final ArgumentCaptor<View.OnClickListener> captor =
+                ArgumentCaptor.forClass(View.OnClickListener.class);
+        verify(buttonPreference).setOnClickListener(captor.capture());
+
+        captor.getValue().onClick(null);
+
+        verify(controller).handlePreferenceTreeClick(buttonPreference);
+    }
+
+    @Test
+    public void displayPreference_isNotButtonPreference_doesNotThrowException() {
+        final Preference regularPreference = mock(Preference.class);
+        when(mScreen.findPreference(mController.getPreferenceKey())).thenReturn(regularPreference);
+
+        mController.displayPreference(mScreen);
     }
 }
