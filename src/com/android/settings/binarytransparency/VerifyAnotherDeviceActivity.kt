@@ -91,7 +91,6 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
     companion object {
         private const val TAG = "VerifyAnotherDeviceActivity"
 
-        // TODO(b/480983004) - Update the URL to the prod URL once it is available.
-        const val WEB_APP_URL = "https://abt-webapp-186767687372.us-west1.run.app"
+        const val WEB_APP_URL = "https://verify.android"
     }
 }
