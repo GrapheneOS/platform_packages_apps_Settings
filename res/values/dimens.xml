@@ -84,6 +84,7 @@
     <dimen name="search_bar_title_padding_start">-4dp</dimen>
     <dimen name="search_bar_title_padding_start_regular_two_pane">8dp</dimen>
     <dimen name="search_bar_container_top_padding">8dp</dimen>
+    <dimen name="search_bar_min_height">72dp</dimen>
 
     <!-- Avatar -->
     <dimen name="multiple_users_avatar_size">20dp</dimen>

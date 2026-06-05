@@ -113,3 +113,13 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "fixed_embedded_header_size"
+    namespace: "android_settings"
+    description: "Guards the fix to make the embedded Settings page header fixed size."
+    bug: "514463518"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
