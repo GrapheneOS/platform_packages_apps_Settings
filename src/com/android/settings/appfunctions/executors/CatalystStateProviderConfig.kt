@@ -219,6 +219,7 @@ import com.android.settings.notification.modes.ZenModesListScreen
 import com.android.settings.print.PrintJobScreenApi
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
+import com.android.settings.privatespace.PrivateSpaceAuthenticationApiScreen
 import com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen
 import com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen
 import com.android.settings.regionalpreferences.NumberingSystemLocaleListApiFirstScreen
@@ -961,6 +962,10 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = PrivateSpaceAuthenticationApiScreen.KEY,
+        ),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = BinaryTransparencyFragmentApiScreen.KEY,
