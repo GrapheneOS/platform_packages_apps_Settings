@@ -10755,7 +10755,7 @@
     <string name="suggestion_button_close">Close</string>
 
     <!-- [CHAR LIMIT=35] Feedback on the device -->
-    <string name="device_feedback">Send feedback about this device</string>
+    <string name="device_feedback">Send feedback</string>
 
     <!-- Full package name of OEM preferred device feedback reporter [DO NOT TRANSLATE] -->
     <string name="oem_preferred_feedback_reporter" translatable="false"></string>
