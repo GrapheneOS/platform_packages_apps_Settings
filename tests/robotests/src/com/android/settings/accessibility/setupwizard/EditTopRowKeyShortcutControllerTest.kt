@@ -22,7 +22,6 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.testing.TestableContext
 import android.view.KeyEvent
-import android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT
 import androidx.test.platform.app.InstrumentationRegistry
 import com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
@@ -87,7 +86,7 @@ class EditTopRowKeyShortcutControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT, FLAG_ENABLE_NEW_26Q2_KEYCODES)
+    @EnableFlags(FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun bindData_showsItem() {
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
 
@@ -97,7 +96,7 @@ class EditTopRowKeyShortcutControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT, FLAG_ENABLE_NEW_26Q2_KEYCODES)
+    @EnableFlags(FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun bindData_hasNoAccessibilityKey_hidesItem() {
         stubKeyCheck(exists = false)
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
@@ -108,7 +107,7 @@ class EditTopRowKeyShortcutControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT, FLAG_ENABLE_NEW_26Q2_KEYCODES)
+    @EnableFlags(FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun bindData_hasNoKeyboard_hidesItem() {
         setHardwareKeyboard(false)
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
@@ -119,7 +118,7 @@ class EditTopRowKeyShortcutControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT, FLAG_ENABLE_NEW_26Q2_KEYCODES)
+    @DisableFlags(FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun bindData_flagOff_hidesItem() {
         val controller = createController(setOf(MAGNIFICATION_CONTROLLER_NAME))
 

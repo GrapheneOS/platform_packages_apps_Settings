@@ -79,10 +79,7 @@ class TopRowKeyShortcutPreferenceTest {
     }
 
     @Test
-    @EnableFlags(
-        android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT,
-        com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES,
-    )
+    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun hasAccessibilityKey_isAvailable() {
         whenever(inputManager.deviceHasKeys(intArrayOf(KeyEvent.KEYCODE_ACCESSIBILITY)))
             .thenReturn(booleanArrayOf(true))
@@ -91,10 +88,7 @@ class TopRowKeyShortcutPreferenceTest {
     }
 
     @Test
-    @EnableFlags(
-        android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT,
-        com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES,
-    )
+    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun hasNoAccessibilityKey_settingDisabled_isNotAvailable() {
         a11yManager.enableShortcutsForTargets(
             /* enable= */ false,
@@ -109,10 +103,7 @@ class TopRowKeyShortcutPreferenceTest {
     }
 
     @Test
-    @EnableFlags(
-        android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT,
-        com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES,
-    )
+    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun hasNoKeyboard_settingDisabled_isNotAvailable() {
         setHardwareKeyboard(false)
         a11yManager.enableShortcutsForTargets(
@@ -128,10 +119,7 @@ class TopRowKeyShortcutPreferenceTest {
     }
 
     @Test
-    @DisableFlags(
-        android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT,
-        com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES,
-    )
+    @DisableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun hasAccessibilityKey_flagOff_isNotAvailable() {
         whenever(inputManager.deviceHasKeys(intArrayOf(KeyEvent.KEYCODE_ACCESSIBILITY)))
             .thenReturn(booleanArrayOf(true))
@@ -140,10 +128,7 @@ class TopRowKeyShortcutPreferenceTest {
     }
 
     @Test
-    @EnableFlags(
-        android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT,
-        com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES,
-    )
+    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun hasNoKeyboard_settingEnabled_isAvailable() {
         setHardwareKeyboard(false)
         a11yManager.enableShortcutsForTargets(
@@ -159,10 +144,7 @@ class TopRowKeyShortcutPreferenceTest {
     }
 
     @Test
-    @EnableFlags(
-        android.view.accessibility.Flags.FLAG_ENABLE_A11Y_TOP_ROW_SHORTCUT,
-        com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES,
-    )
+    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_NEW_26Q2_KEYCODES)
     fun hasNoA11yKey_settingEnabled_isAvailable() {
         a11yManager.enableShortcutsForTargets(
             /* enable= */ true,
