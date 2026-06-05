@@ -141,8 +141,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
             DeviceStateAppFunctionType.GET_APPS to deviceStateProviderAggregator,
             DeviceStateAppFunctionType.GET_METADATA to deviceStateMetadataProviderAggregator,
             DeviceStateAppFunctionType.GET_DEVICE_STATE to deviceStateItemProviderAggregator,
-            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS to
-                deviceStateItemProviderAggregator,
+            DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS to deviceStateItemProviderAggregator,
             DeviceStateAppFunctionType.SET_DEVICE_STATE to deviceStateSetterAggregator,
             DeviceStateAppFunctionType.ADJUST_DEVICE_STATE_BY_PERCENTAGE to
                 deviceStateSetterAggregator,
@@ -245,7 +244,6 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                                 )
 
                             val response = buildResponse(responseData)
-                            callback.onResult(response)
 
                             val executeDurationMs = SystemClock.elapsedRealtime() - startMs
                             Log.d(TAG, "app function ${request.functionIdentifier} fulfilled.")
@@ -256,6 +254,8 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
                                 executeDurationMs,
                                 applicationContext,
                             )
+
+                            callback.onResult(response)
                         }
                     }
                 }
