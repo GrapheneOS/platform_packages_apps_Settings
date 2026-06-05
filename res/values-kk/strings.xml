@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Құпия сөз (міндетті емес)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Құпия сөз жарамсыз"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Құпия сөзді көрсету"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2,4 ГГц диапазоны"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5,0 ГГц диапазоны таңдалды"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP параметрлері"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Стиль опциялары"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM картасы құлпының параметрлері"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM картасының құлпы"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM картасын құлыптау"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN кодын өзгерту"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN коды"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM картасын құлыптау"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM картасының құлпын ашу"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PIN кодын қосу мүмкін емес."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"Жарайды"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Бас тарту"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"SIM картасын қорғау"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM картасы құлпының қорғаныс режимі"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"SIM картасын құлыптау"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android басқарады"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android басқармайды"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Тіркелді"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Тіркелмеді"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Android басқаратын PIN кодын көрсету"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"Android басқаратын PIN коды"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Android басқаратын PIN кодының мәні:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN коды алынбады."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Телефонды қолдану үшін PIN талап ету"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN кодын Android басқарады."</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM карта құлпын өшіруге PIN коды керек"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Әдепкі кодты қолдану"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM картасын қорғау режимін таңдау"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Қолмен"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Автоматты (Android басқарады)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"SIM картасына жаңа PIN кодын орнату"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM картасының PIN коды 4–8 цифрдан тұруы керек."</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM картаңыздың PIN кодын қайта енгізіңіз"</string>
@@ -3853,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Арнаулы"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Қазір қосу"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Өшіру"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Режим табылмады."</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Хабарландыруларды шектеу"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Кедергілер мен алаңдататын нәрселерді блоктау"</string>
@@ -3868,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Өзгерту"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Кестелер"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Кесте"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Автоматты түрде қосу уақыты"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Іс-шаралар кестесі"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Іс-шаралар кезінде қосу"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Шақыруға берілген жауап"</string>
@@ -5705,6 +5733,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"\"Жылдам параметрлер\" үшін құрылғы құлпын ашуды талап ету"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Рұқсатсыз өзгерістердің алдын алу үшін, \"Жылдам параметрлер\" бөлшегінің кез келгенін (қолшамнан басқа) пайдалану үшін құрылғының құлпын ашуыңыз керек."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Қоңырау кезінде байланысу үшін мәтіндік хабар пайдалану"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6184,13 +6214,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Қолданбаларға контентке арналған жас шектеуі бойынша сүзгі қолданыңыз."</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Әр дүкен жас шектеуін әртүрлі белгілейді. Қолданбаның жас шектеуі дүкендерде әртүрлі болуы мүмкін."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Қолданбаларды жас шектеулері бойынша іріктеу"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Қолданба шектеулері"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Аты"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Соңғы орнатылған"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Блокталған (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Барлық қолданба"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Қолданбаға рұқсат беру"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6199,6 +6231,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Бұл қолданбаны блоктасаңыз, Android жүйесі мен басқа қолданбалар тиісінше істемеуі мүмкін. Бұл қолданба құрылғыға алдын ала орнатылатындықтан, оны жою мүмкін еместігін ескеріңіз. Блоктау арқылы бұл қолданбаны өшіріп, құрылғыда жасыра аласыз."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Қолданбаны блоктау"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Бас тарту"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Веб-контент сүзгілері"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Веб-сайт сүзгілері, сайттарды блоктау, браузер сүзгілері, цензурасыз сайттарды блоктау, сайттарды іріктеу, іздеу нәтижелерін блоктау, цензурасыз іздеу нәтижелерін іріктеу, контент шектеулері"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Веб-сайттар"</string>
@@ -6353,4 +6387,30 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Қолданбаға кіріс құрылғыларын пайдалануға рұқсат беру"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Бұл қолданбаға кіріс құрылғыларының жұмысын өзгертуге рұқсат беріңіз. Рұқсат берілсе, бұл қолданба сізге ескертпестен, қауіпті әрекеттерді орындау үшін кілттер мен түймелердің қызметін өзгерте алады."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"пернетақта, тінтуір, перифериялық құрылғы, бейімдеу"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

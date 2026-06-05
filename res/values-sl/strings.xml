@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Geslo (izbirno)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Geslo ni veljavno"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Pokaži geslo"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2,4-GHz pas"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5,0-GHz pas (prednostno)"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Nastavitve naslova IP"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Možnosti sloga"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Nastavitve zaklepanja kartice SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Zaklepanje kartice SIM"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zakleni kartico SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Sprememba kode PIN kartice SIM"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"Koda PIN za kartico SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Zaklenite kartico SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Odklenite kartico SIM"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Kode PIN ni mogoče omogočiti."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"V redu"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Prekliči"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Zaščita kartice SIM"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Način zaščite zaklepanja kartice SIM"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Zakleni kartico SIM"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Upravlja Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Ne upravlja Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Včlanitev je uspela"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Včlanitev ni uspela"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Prikaz kode PIN, ki jo upravlja Android"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"Koda PIN, ki jo upravlja Android"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Vrednost kode PIN, ki jo upravlja Android:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Pridobivanje kode PIN ni uspelo"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Zahtevaj kodo PIN za uporabo telefona"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Kodo PIN za kartico SIM upravlja Android"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Vnesite kodo PIN za izklop zaklepanja kartice SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Uporabi privzeto kodo operaterja"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Izbira načina zaščite kartice SIM"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Ročno"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Samodejno (upravlja Android)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nastavitev nove kode PIN za kartico SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Koda PIN za kartico SIM mora imeti 4–8 števk"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znova vnesite kodo PIN za kartico SIM"</string>
@@ -3853,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Po meri"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Vklopi zdaj"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Izklopi"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Način ni najden"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Omejitev prekinitev"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Blokiranje prekinitev in motenj"</string>
@@ -3868,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Uredi"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Razporedi"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Razpored"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Kdaj naj se samodejno vklopi"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Razpored dogodka"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Vklop med dogodki za"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Kjer je odgovor na povabilo"</string>
@@ -5707,6 +5735,8 @@
       <item quantity="few"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Zahtevaj odklepanje za dostop do hitrih nastavitev"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Za preprečevanje nepooblaščenih sprememb boste morali napravo odkleniti pred uporabo katere koli ploščice v hitrih nastavitvah razen svetilke"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Uporaba besedila za komunikacijo med klicem"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6186,21 +6216,23 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtriranje aplikacij glede na starostno primernost njihove vsebine"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Vsaka trgovina vsebino ocenjuje drugače. Kategorija vsebine aplikacije se lahko razlikuje med trgovinami."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtriranje aplikacij po kategorijah vsebine"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Omejitve uporabe aplikacij"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Ime"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno nameščeno"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokirano (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Vse aplikacije"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dovoli aplikacijo"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blokirano"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ta aplikacija je zdaj blokirana v tej napravi. Ni na voljo za ogled ali uporabo."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Če blokirate to aplikacijo, Android in druge aplikacije morda ne bodo več delovali, kot bi morali. Upoštevajte, da te aplikacije ni mogoče izbrisati, ker je bila vnaprej nameščena v tej napravi. Če jo blokirate, jo boste izklopili in skrili v napravi."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokiraj aplikacijo"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Prekliči"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri spletne vsebine"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filtri spletnih mest, blokiranje spletnih mest, filtri v brskalniku, blokiranje eksplicitnih spletnih mest, filtriranje spletnih mest, blokiranje rezultatov iskanja, filtriranje eksplicitnih rezultatov iskanja, omejitve vsebine"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Spletna mesta"</string>
@@ -6239,8 +6271,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Poskusite znova pozneje"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Nazaj"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Razpoložljive aplikacije in storitve"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Aplikacije staršev"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Izberite način preverjanja"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Potrditi morate, da ste starš"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Preverjanje identitete deluje z več aplikacijami"</string>
@@ -6352,7 +6383,33 @@
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Če dovolite dostop, lahko zlonamerne aplikacije preprogramirajo vaše vnosne naprave (HID) in ogrozijo sistem. Aplikacije lahko na primer simulirajo vnose s tipkovnico ali miško za upravljanje sistema, ko ni odprt. Preden odobrite dostop, se prepričajte, da zaupate aplikacijam."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"vnosna naprava, hid, človeški vnos, dostop, naprava"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Upravljanje vnosnih naprav"</string>
-    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Aplikaciji dovoli dostop do vhodnih naprav"</string>
-    <string name="peripheral_customization_description" msgid="4750094560110006252">"Tej aplikaciji dovolite spreminjanje delovanja vhodnih naprav. Če je dovoljenje odobreno, lahko spreminja tipke ali gumbe za izvajanje nevarnih dejanj brez vaše izrecne vednosti."</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Aplikaciji dovoli dostop do vnosnih naprav"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Tej aplikaciji dovolite spreminjanje delovanja vnosnih naprav. Če je dovoljenje odobreno, lahko spreminja tipke ali gumbe za izvajanje nevarnih dejanj brez vaše izrecne vednosti."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tipkovnica, miška, zunanja naprava, prilagajanje"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

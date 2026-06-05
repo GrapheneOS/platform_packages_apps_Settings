@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Пароль (необов’язково)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Недійсний пароль"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Показати пароль"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Діапазон 2,4 ГГц"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Діапазон 5,0 ГГц (рекомендовано)"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Налаштування IP"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Параметри стилю"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Блокування SIM-карти"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Блокування SIM-карти"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Заблокувати SIM-карту"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Змінити PIN-код SIM-карти"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN-код SIM-карти"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Заблокувати SIM-карту"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Розблокуйте SIM-карту"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Не вдається ввімкнути PIN-код."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Скасувати"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Захистити SIM-карту"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Режим захисту SIM-карти"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Заблокувати SIM-карту"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Під керуванням Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Не під керуванням Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Реєстрацію виконано"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Не вдалося зареєструвати"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Показати PIN-код, яким керує Android"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"PIN-код, яким керує Android"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Значення PIN-коду, яким керує Android:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Не вдалось отримати PIN-код"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Налаштуйте PIN-код для захисту телефона"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-кодом SIM-карти керує Android"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Введіть PIN-код, щоб вимкнути прив’язку до оператора"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Використовувати PIN-код оператора"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Виберіть режим захисту SIM-карти"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Вручну"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Автоматично (під керуванням Android)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Установіть новий PIN-код SIM-карти"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-код SIM-карти має містити від 4 до 8 цифр"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Введіть PIN-код SIM-карти ще раз"</string>
@@ -2132,8 +2157,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Цей засіб перевірки правопису може збирати весь введений вами текст, зокрема такі особисті дані, як паролі та номери кредитних карток. Він походить від програми <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Використати цей засіб перевірки правопису?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Налаштування"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Мова"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Показувати кнопку перемикача клавіатури"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Показувати кнопку перемикача клавіатури на панелі навігації, коли вибрано поле введення"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Додатки клавіатури"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Налаштування мови й додатків для <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -3854,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Спеціальний"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Увімкнути зараз"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Вимкнути"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Режим не знайдено"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Обмеження сповіщень"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Блокування сповіщень"</string>
@@ -3869,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Редагувати"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Розклад"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Розклад"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Коли вмикати автоматично"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Розклад на основі подій"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Вмикати під час таких подій:"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Коли відповідь на запрошення:"</string>
@@ -5708,6 +5735,8 @@
       <item quantity="many"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Вимагати розблокування екрана для швидких налаштувань"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Щоб використовувати будь-яку плитку швидких налаштувань, крім ліхтарика, потрібно розблокувати пристрій. Це допомагає запобігати несанкціонованим змінам."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Обмінюйтеся текстовими повідомленнями під час викликів"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5904,10 +5933,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Автомобіль"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Інше"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Годинник"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Виберіть тип пристрою"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Правильний вибір типу пристрою допоможе телефону підключатись автоматично"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Ліміт швидкості завантаження в мережі"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Налаштуйте ліміт вхідної пропускної спроможності мережі, який застосовуватиметься до всіх мереж, що забезпечують інтернет-з’єднання."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Налаштувати ліміт швидкості завантаження в мережі"</string>
@@ -6189,13 +6216,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Фільтруйте додатки за віковими обмеженнями контенту"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Кожен магазин класифікує контент по-своєму. Категорія додатка може відрізнятися залежно від магазину."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Фільтрувати додатки за віковими обмеженнями"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Обмеження для додатків"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Назва"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Нещодавно встановлено"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Заблоковані (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Усі додатки"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволити додаток"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6204,6 +6233,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Якщо заблокувати цей додаток, додатки Android і інші застосунки можуть працювати неналежним чином. Важливо: ви не можете видалити цей додаток, оскільки він був попередньо встановлений на пристрої. Заблокований додаток буде вимкнено й приховано."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Заблокувати додаток"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Скасувати"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фільтри вебконтенту"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фільтри вебсайтів, блокувати сайти, фільтри вебпереглядача, блокувати сайти з відвертим контентом, фільтрувати сайти, блокувати результати пошуку, блокувати результати пошуку з відвертим контентом, обмеження контенту"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Вебсайти"</string>
@@ -6358,4 +6389,30 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Дозволити додатку доступ до пристроїв введення"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Дозволити додатку змінювати поведінку пристроїв введення. Додаток із цим дозволом зможе налаштовувати клавіші або кнопки так, щоб вони виконували небезпечні дії без вашого відома."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавіатура, миша, периферійний пристрій, налаштування"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"ପାସୱାର୍ଡ (ଇଚ୍ଛାଧୀନ)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"ପାସୱାର୍ଡଟି ଅବୈଧ ଅଟେ"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"ପାସୱାର୍ଡ ଦେଖାନ୍ତୁ"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 GHz ବ୍ୟାଣ୍ଡ"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0 GHz ବ୍ୟାଣ୍ଡକୁ ପ୍ରାଥମିକତା ଦିଆଯାଇଛି"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP ସେଟିଂସ"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"ଷ୍ଟାଇଲ ବିକଳ୍ପ"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM ଲକ ସେଟିଂସ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM ଲକ"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM ଲକ କରନ୍ତୁ"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN ବଦଳାନ୍ତୁ"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM ଲକ କରନ୍ତୁ"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM ଅନଲକ କରନ୍ତୁ"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PIN ସକ୍ଷମ କରିହେବ ନାହିଁ।"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ଠିକ ଅଛି"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ବାତିଲ କରନ୍ତୁ"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"SIM କାର୍ଡକୁ ସୁରକ୍ଷିତ ରଖନ୍ତୁ"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM ଲକ ସୁରକ୍ଷା ମୋଡ"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"SIM ଲକ କରନ୍ତୁ"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android ଦ୍ୱାରା ପରିଚାଳିତ"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android ଦ୍ୱାରା ପରିଚାଳିତ ନୁହେଁ"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ପଞ୍ଜିକରଣ ସଫଳ ହୋଇଛି"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"ପଞ୍ଜିକରଣ ବିଫଳ ହୋଇଛି"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Android-ପରିଚାଳିତ PIN ଦେଖାନ୍ତୁ"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"Android-ପରିଚାଳିତ PIN"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Android-ପରିଚାଳିତ PINର ମୂଲ୍ୟ:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN ପାଇବାରେ ବିଫଳ ହୋଇଛି"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ଫୋନ ବ୍ୟବହାର କରିବାକୁ PIN ଆବଶ୍ୟକ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ଦ୍ୱାରା ପରିଚାଳନା କରାଯାଇଥିବା SIMର PIN"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM ଲକ ବନ୍ଦ କରିବାକୁ PIN ଲେଖନ୍ତୁ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"କେରିଅର ଡିଫଲ୍ଟ ବ୍ୟବହାର କର"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ସୁରକ୍ଷା ମୋଡ ବାଛନ୍ତୁ"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ମାନୁଆଲ"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ସ୍ୱତଃ (Android-ପରିଚାଳିତ)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ଏକ ନୂଆ SIM PIN ସେଟ କରନ୍ତୁ"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN 4ରୁ 8 ଅଙ୍କ ବିଶିଷ୍ଟ ହେବା ଆବଶ୍ୟକ"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ଆପଣଙ୍କ SIM PIN ପୁଣି-ଲେଖନ୍ତୁ"</string>
@@ -2132,8 +2157,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ, ଯେପରି ପାସୱର୍ଡ ଓ କ୍ରେଡିଟ କାର୍ଡ ନମ୍ୱର ସମେତ ଆପଣ ଯାହା ସବୁ ବି ଟାଇପ କରିବେ, ତାହାକୁ ଏହି ବନାନ ଚେକର ସଂଗ୍ରହ କରିପାରେ। ଏହା, ଏପ <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ରୁ ଆସିଥାଏ। ଏହି ବନାନ ଚେକର ବ୍ୟବହାର କରିବେ କି?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"ସେଟିଂସ"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"ଭାଷା"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"କୀବୋର୍ଡ ସ୍ୱିଚର ବଟନ ଦେଖାନ୍ତୁ"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ଏକ ଇନପୁଟ ଫିଲ୍ଡ ଚୟନ କରାଗଲେ ନାଭିଗେସନ ବାରରେ କୀବୋର୍ଡ ସ୍ୱିଚର ବଟନ ଦେଖାଇବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"କୀବୋର୍ଡ ଆପ୍ସ"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> ପାଇଁ ଭାଷା ଏବଂ ଆପ ସେଟିଂସ"</string>
@@ -3854,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"କଷ୍ଟମ"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"ଏବେ ଚାଲୁ କରନ୍ତୁ"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"ବନ୍ଦ କରନ୍ତୁ"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"ମୋଡ ମିଳିଲା ନାହିଁ"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"ବ୍ୟାଘାତଗୁଡ଼ିକୁ ସୀମିତ କରନ୍ତୁ"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"ବାଧା ଏବଂ ବିଭ୍ରାନ୍ତିକୁ ବ୍ଲକ କରନ୍ତୁ"</string>
@@ -3869,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ଏଡିଟ"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ସିଡୁଲ୍"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ସିଡୁଲ୍"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"ସ୍ୱତଃ ଚାଲୁ ହେବାର ସମୟ"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"ଇଭେଣ୍ଟ ସିଡୁଲ"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"ଏଥିପାଇଁ ଇଭେଣ୍ଟ ମଧ୍ୟରେ ଚାଲୁ କର"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"ଯେଉଁଠି ଆମନ୍ତ୍ର‍ଣର ଉତ୍ତର ଥାଏ"</string>
@@ -5706,6 +5733,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"କ୍ୱିକ ସେଟିଂସ ପାଇଁ ଅନଲକ କରିବା ଆବଶ୍ୟକ"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"ଅନଧିକୃତ ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ପ୍ରତିରୋଧ କରିବା ପାଇଁ ଫ୍ଲାସଲାଇଟ ବ୍ୟତୀତ ଯେ କୌଣସି କ୍ୱିକ ସେଟିଂସ ଟାଇଲ ବ୍ୟବହାର କରିବାକୁ ଆପଣଙ୍କୁ ଆପଣଙ୍କର ଡିଭାଇସକୁ ଅନଲକ କରିବା ଆବଶ୍ୟକ"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"କଲ ସମୟରେ ଯୋଗାଯୋଗ କରିବାକୁ ଟେକ୍ସଟ ବ୍ୟବହାର କରନ୍ତୁ"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5902,10 +5931,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"କାର"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"ଅନ୍ୟ"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"ୱାଚ"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"ଡିଭାଇସର ପ୍ରକାରକୁ ଚୟନ କରନ୍ତୁ"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"ସଠିକ ଡିଭାଇସ ପ୍ରକାର ଚୟନ କରିବା ଫଳରେ ଏହା ସ୍ୱତଃ କନେକ୍ସନ ଲଜିକ ସହ ଏହି ଫୋନକୁ ସାହାଯ୍ୟ କରେ"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମା"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"ଇଣ୍ଟର୍ନେଟ କନେକ୍ଟିଭିଟି ପ୍ରଦାନ କରୁଥିବା ସମସ୍ତ ନେଟୱାର୍କରେ ଲାଗୁ ହେଉଥିବା ନେଟୱାର୍କ ବ୍ୟାଣ୍ଡୱିଡଥ ଇନଗ୍ରେସ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ।"</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"ନେଟୱାର୍କ ଡାଉନଲୋଡ ରେଟ ସୀମାକୁ କନଫିଗର କରନ୍ତୁ"</string>
@@ -6187,13 +6214,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ଆପ୍ସକୁ ସେଗୁଡ଼ିକର ବିଷୟବସ୍ତୁର ପରିପକ୍ୱତା ଆଧାରରେ ଫିଲ୍ଟର କରନ୍ତୁ"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ପ୍ରତ୍ୟେକ ଷ୍ଟୋର ବିଷୟବସ୍ତୁକୁ ଭିନ୍ନ ଭାବରେ ରେଟିଂ ଦିଏ। ଗୋଟିଏ ଆପର ରେଟିଂ ସମଗ୍ର ଷ୍ଟୋରରେ ଭିନ୍ନ ହୋଇପାରେ।"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ବିଷୟବସ୍ତୁ ରେଟିଂ ଅନୁସାରେ ଆପ୍ସକୁ ଫିଲ୍ଟର କରନ୍ତୁ"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ଆପର ସୀମା"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ନାମ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ବର୍ତ୍ତମାନ ଇନଷ୍ଟଲ କରାଯାଇଛି"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ବ୍ଲକ କରାଯାଇଛି (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ସମସ୍ତ ଆପ୍ସ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6202,6 +6231,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ଯଦି ଆପଣ ଏହି ଆପକୁ ବ୍ଲକ କରନ୍ତି, ତେବେ Android ଓ ଅନ୍ୟ ଆପ୍ସ ଆଉ ଆଶାନୁରୂପେ କାର୍ଯ୍ୟ କରିନପାରେ। ମନେ ରଖନ୍ତୁ, ଏହା ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରି-ଇନଷ୍ଟଲ ଥିବା ଯୋଗୁଁ ଆପଣ ଏହି ଆପକୁ ଡିଲିଟ କରିପାରିବେ ନାହିଁ। ଏହାକୁ ବ୍ଲକ କରି, ଏହି ଆପକୁ ଆପଣ ବନ୍ଦ କରିବେ ଏବଂ ଆପଣଙ୍କର ଡିଭାଇସରେ ଲୁଚାଇବେ।"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ଆପକୁ ବ୍ଲକ କରନ୍ତୁ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ବାତିଲ କରନ୍ତୁ"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ୱେବ ବିଷୟବସ୍ତୁ ଫିଲ୍ଟର"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ୱେବସାଇଟ ଫିଲ୍ଟର, ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ବ୍ରାଉଜର ଫିଲ୍ଟର, ଏକ୍ସପ୍ଲିସିଟ ସାଇଟଗୁଡ଼ିକୁ ବ୍ଲକ କରନ୍ତୁ, ସାଇଟଗୁଡ଼ିକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ବ୍ଲକ କରନ୍ତୁ, ଏକ୍ସପ୍ଲିସିଟ ସର୍ଚ୍ଚ ଫଳାଫଳକୁ ଫିଲ୍ଟର କରନ୍ତୁ, ବିଷୟବସ୍ତୁ ପ୍ରତିବନ୍ଧକ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ୱେବସାଇଟ"</string>
@@ -6356,4 +6387,30 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ଆପଣଙ୍କ ଇନପୁଟ ଡିଭାଇସ(ଗୁଡ଼ିକୁ) ଆକ୍ସେସ କରିବା ପାଇଁ ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"ଆପଣଙ୍କ ଇନପୁଟ ଡିଭାଇସଗୁଡ଼ିକର ବ୍ୟବହାରକୁ ପରିବର୍ତ୍ତନ କରିବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଯଦି ଅନୁମତି ଦିଆଯାଏ, ତେବେ ଏହା ଆପଣଙ୍କ ଏକ୍ସପ୍ଲିସିଟ ଜ୍ଞାନ ବିନା ବିପଦଜନକ କାର୍ଯ୍ୟ କରିବାକୁ କୀ କିମ୍ବା ବଟନଗୁଡ଼ିକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"କୀବୋର୍ଡ, ମାଉସ, ପେରିଫେରାଲ, କଷ୍ଟମାଇଜେସନ"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

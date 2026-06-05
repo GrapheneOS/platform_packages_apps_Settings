@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"ពាក្យ​សម្ងាត់ (មិនតម្រូវ)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"ពាក្យ​សម្ងាត់​មិន​ត្រឹមត្រូវទេ"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"បង្ហាញ​ពាក្យ​សម្ងាត់"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"កម្រិតបញ្ជូន 2.4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"ប្រើ​រលកសញ្ញា 5.0 GHz ជា​អាទិភាព"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"ការ​កំណត់ IP"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"ជម្រើស​រចនាបថ"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"ការកំណត់ការចាក់សោស៊ីម"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"ការចាក់សោស៊ីម"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ចាក់សោស៊ីម"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"ប្ដូរ​កូដ PIN ស៊ីម​កាត"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"កូដ​ PIN ស៊ីម​កាត"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"ចាក់សោស៊ីម"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"ដោះសោ​ស៊ីម"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"មិន​អាច​បើក​កូដ PIN បានទេ។"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"យល់​ព្រម​"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"បោះ​បង់​"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"ការពារស៊ីមកាត"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"មុខងារការពារការចាក់សោស៊ីម"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"ចាក់សោស៊ីម"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"គ្រប់គ្រងដោយ Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"មិនស្ថិតក្រោមការគ្រប់គ្រងរបស់ Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ការចុះឈ្មោះបានជោគជ័យ"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"មិន​អាច​ចុះឈ្មោះបាន​ទេ​"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"បង្ហាញកូដ PIN ដែលគ្រប់គ្រងដោយ Android"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"កូដ PIN ដែលគ្រប់គ្រងដោយ Android"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"តម្លៃកូដ PIN ដែលគ្រប់គ្រងដោយ Android៖"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"មិនអាចយកកូដ PIN បានទេ"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"តម្រូវឱ្យផ្ដល់​កូដ PIN ដើម្បី​ប្រើ​ទូរសព្ទ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"កូដ PIN របស់ស៊ីមដែលគ្រប់គ្រងដោយ Android"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"បញ្ចូលកូដ PIN ដើម្បីបិទការចាក់សោស៊ីម"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ប្រើលំនាំដើមរបស់ក្រុមហ៊ុន​សេវាទូរសព្ទ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ជ្រើសរើសមុខងារការពារស៊ីម"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"ដោយផ្ទាល់ដៃ"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"ស្វ័យប្រវត្តិ (គ្រប់គ្រងដោយ Android)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"កំណត់កូដ PIN របស់ស៊ីមថ្មី"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"កូដ PIN របស់ស៊ីមត្រូវតែមាន 4 ទៅ 8 ខ្ទង់"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នកឡើងវិញ"</string>
@@ -3853,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"ផ្ទាល់ខ្លួន"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"បើក​ឥឡូវនេះ"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"បិទ"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"រកមិនឃើញមុខងារនេះទេ"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"កាត់បន្ថយ​ការរំខាន"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"​ទប់ស្កាត់កត្តារំខាន ឬការរំខាន"</string>
@@ -3868,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"កែ"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"កាលវិភាគ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"កាលវិភាគ"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"ពេលដែលត្រូវបើកដោយស្វ័យប្រវត្តិ"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"កាលវិភាគព្រឹត្តិការណ៍"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"បើកក្នុងអំឡុងព្រឹត្តិការណ៍សម្រាប់"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"កន្លែងឆ្លើយតបការអញ្ជើញ"</string>
@@ -5705,6 +5733,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"តម្រូវឱ្យដោះសោសម្រាប់ការកំណត់រហ័ស"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"ដើម្បីទប់ស្កាត់ការផ្លាស់ប្ដូរដោយគ្មានការអនុញ្ញាត អ្នកត្រូវតែដោះសោឧបករណ៍របស់អ្នក ដើម្បីប្រើប្រអប់​ការកំណត់រហ័ស លើកលែងតែពិល"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"ប្រើ​អក្សរ ដើម្បី​ធ្វើទំនាក់ទំនងក្នុងអំឡុងពេលហៅទូរសព្ទ"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6184,21 +6214,23 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ត្រងកម្មវិធីដោយផ្អែកលើចំណាត់ថ្នាក់ខ្លឹមសាររបស់កម្មវិធី"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ហាងនីមួយៗវាយតម្លៃខ្លឹមសារខុសៗគ្នា។ ការវាយតម្លៃរបស់កម្មវិធីអាចខុសៗគ្នាទៅតាមហាង។"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ត្រងកម្មវិធីតាមការធ្វើចំណាត់ថ្នាក់ខ្លឹមសារ"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"រយៈពេលកំណត់ក្នុងការប្រើប្រាស់កម្មវិធី"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ឈ្មោះ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"បាន​ដំឡើង​ថ្មីៗ"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"បាន​ទប់ស្កាត់ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"កម្មវិធី​ទាំងអស់"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"អនុញ្ញាត​កម្មវិធី"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"បាន​ទប់ស្កាត់"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ឥឡូវនេះ កម្មវិធីនេះត្រូវបាន​ទប់ស្កាត់នៅលើឧបករណ៍នេះ។ មិនអាចមើលឃើញ ឬប្រើកម្មវិធីនេះបានទេ។"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ប្រសិនបើអ្នកទប់ស្កាត់កម្មវិធីនេះ Android និងកម្មវិធីផ្សេងទៀតអាចនឹងលែងដំណើរការតាមការគ្រោងទុក។ សូមចាំថា អ្នក​មិនអាច​លុបកម្មវិធី​នេះ​បាន​ទេ ដោយសារកម្មវិធី​នេះត្រូវបាន​ដំឡើងជាមុន​នៅលើឧបករណ៍​នេះ។ ប្រសិនបើ​ទប់ស្កាត់ មានន័យថាអ្នក​បិទកម្មវិធីនេះ ហើយលាក់វានៅលើឧបករណ៍​របស់អ្នក។"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ទប់ស្កាត់កម្មវិធី"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"បោះបង់"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"តម្រងខ្លឹមសារលើបណ្ដាញ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"តម្រងគេហទំព័រ, ទប់ស្កាត់គេហទំព័រ, តម្រងកម្មវិធីរុករកតាមអ៊ីនធឺណិត, ទប់ស្កាត់គេហទំព័រស្ដែងជ្រុល, ត្រងគេហទំព័រ, ទប់ស្កាត់លទ្ធផលស្វែងរក, ត្រងលទ្ធផលស្វែងរកស្ដែងជ្រុល, ការរឹតបន្តឹង​ខ្លឹមសារ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"គេហទំព័រ"</string>
@@ -6237,8 +6269,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ព្យាយាម​ម្ដងទៀត​នៅពេលក្រោយ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ថយ​ក្រោយ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"កម្មវិធី និងសេវាកម្មដែលមានផ្ដល់ជូន"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"កម្មវិធីមាតាបិតារបស់អ្នក"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ជ្រើសរើសវិធីផ្ទៀតផ្ទាត់"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"អ្នកត្រូវតែផ្ទៀងផ្ទាត់ថាអ្នកជាមាតាបិតា"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ការពិនិត្យអត្តសញ្ញាណដំណើរការជាមួយកម្មវិធីច្រើនទៀត"</string>
@@ -6345,12 +6376,38 @@
     <string name="unprovisioned_device_warning" msgid="1275456484320369400">"ឧបករណ៍របស់អ្នកមិនត្រូវបានចុះឈ្មោះសម្រាប់ការប្រកាសអាសន្នតាមផ្កាយរណបទេ។ សូមប្រាកដថា អ្នកបានភ្ជាប់ទៅអ៊ីនធឺណិតដើម្បីឱ្យឧបករណ៍របស់អ្នកបញ្ចប់ការចុះឈ្មោះដោយស្វ័យប្រវត្តិ"</string>
     <string name="enable_webapp_minter_title" msgid="1814043991443158736">"បើកសេវាកម្មកម្មវិធីដំឡើងកម្មវិធីបណ្ដាញ"</string>
     <string name="enable_webapp_minter_summary" msgid="333269694933213570">"បើកសេវាកម្មនេះ ដើម្បីដំឡើងគេហទំព័រដោយផ្ទាល់ទៅអេក្រង់ដើមរបស់អ្នក ដើម្បីប្រើគេហទំព័រទាំងនោះដូចជាកម្មវិធីធម្មតា។"</string>
-    <string name="access_hid_title" msgid="3937436196813998587">"សិទ្ធិចូលប្រើឧបករណ៍ធ្វើអន្តរកម្ម"</string>
-    <string name="permit_access_hid" msgid="870824396872060949">"អនុញ្ញាតឱ្យកម្មវិធីស្វែងរកឧបករណ៍ធ្វើអន្តរកម្ម (HID)"</string>
+    <string name="access_hid_title" msgid="3937436196813998587">"សិទ្ធិចូលប្រើឧបករណ៍ផ្ទៃអន្តរកម្ម"</string>
+    <string name="permit_access_hid" msgid="870824396872060949">"អនុញ្ញាតឱ្យកម្មវិធីស្វែងរកឧបករណ៍ផ្ទៃអន្តរកម្ម (HID)"</string>
     <string name="allow_access_hid_description" msgid="5950783046013896271">"ប្រសិនបើអ្នកអនុញ្ញាតឱ្យចូលប្រើ កម្មវិធីគ្រោះថ្នាក់អាចប្រើកូដកែប្រែ HID របស់អ្នក ដើម្បីលុកលុយប្រព័ន្ធរបស់អ្នក។ ឧទាហរណ៍ កម្មវិធីអាចធ្វើត្រាប់តាមការបញ្ចូលពីក្ដារចុច ឬម៉ៅស៍របស់អ្នក ដើម្បីគ្រប់គ្រងប្រព័ន្ធរបស់អ្នក នៅពេលវាមិនបើក។ សូមប្រាកដថា អ្នកទុកចិត្តកម្មវិធី នៅពេលផ្ដល់សិទ្ធិចូលប្រើ។"</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"បានលាក់, មនុស្ស, សិទ្ធិចូលប្រើ, ឧបករណ៍"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"ការគ្រប់គ្រងឧបករណ៍បញ្ចូល"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"អនុញ្ញាតឱ្យកម្មវិធីចូលប្រើឧបករណ៍បញ្ចូលរបស់អ្នក"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"អនុញ្ញាតឱ្យកម្មវិធីនេះផ្លាស់ប្ដូរទង្វើឧបករណ៍បញ្ចូលរបស់អ្នក។ ប្រសិនបើផ្ដល់ការអនុញ្ញាត កម្មវិធីនេះអាចកែប្រែគ្រាប់ចុច ឬប៊ូតុង ដើម្បីធ្វើសកម្មភាពគ្រោះថ្នាក់ដោយអ្នកមិនដឹងច្បាស់។"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ក្ដារចុច, ម៉ៅស៍, ឧបករណ៍ខាងក្រៅ, ការប្ដូរ​តាមបំណង"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

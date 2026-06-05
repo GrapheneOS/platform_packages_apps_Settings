@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Password (opsyonal)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Invalid ang password"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Ipakita ang password"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 GHz Band"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Mas gusto ang 5.0 GHz Band"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Mga setting ng IP"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Mga opsyon sa istilo"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Mga setting ng pag-lock ng SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Pag-lock ng SIM"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"I-lock ang SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Palitan ang PIN ng SIM"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN ng SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"I-lock ang SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"I-unlock ang SIM"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Hindi ma-enable ang PIN."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Kanselahin"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Protektahan ang SIM card"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Protection mode ng pag-lock ng SIM"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"I-lock ang SIM"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Pinapamahalaan ng Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Hindi pinapamahalaan ng Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Na-enroll"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Hindi na-enroll"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Ipakita ang PIN na pinapamahalaan ng Android"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"PIN na pinapamahalaan ng Android"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Value ng PIN na pinapamahalaan ng Android:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Hindi nakuha ang PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Mag-require ng PIN para magamit ang telepono"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pinapamahalaan ng Android ang PIN ng SIM"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Ilagay ang PIN para i-off ang pag-lock ng SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gamit ang carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Piliin ang protection mode ng SIM"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manual"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Awtomatiko (Pinapamahalaan ng Android)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Magtakda ng bagong PIN ng SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Dapat 4 hanggang 8 digit ang PIN ng SIM"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ilagay ulit ang iyong PIN ng SIM"</string>
@@ -3853,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Custom"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"I-on na"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"I-off"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Hindi nakita ang mode"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Limitahan ang mga pagkaantala"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"I-block ang mga pagkaantala at abala"</string>
@@ -3868,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"I-edit"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Mga Iskedyul"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Iskedyul"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Kailan awtomatikong io-on"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Iskedyul ng event"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"I-on kapag mga event para sa"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Kapag ang sagot sa invite ay"</string>
@@ -5705,6 +5733,8 @@
       <item quantity="one"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Kailanganin ang pag-unlock para sa Mga Mabilisang Setting"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Para maiwasan ang mga hindi awtorisadong pagbabago, dapat mong i-unlock ang iyong device para magamit ang anumang tile ng Mga Mabilisang Setting maliban sa Flashlight"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Gumamit ng text para makipag-usap habang may tawag"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6184,13 +6214,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Fini-filter ang mga app batay sa maturity ng kanilang content"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Iba ang rating ng bawat store sa content. Posibleng mag-iba-iba ang rating ng isang app sa iba\'t ibang store."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"I-filter ang mga app ayon sa mga rating ng content"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Mga limitasyon ng app"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Pangalan"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Kamakailang na-install"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Naka-block (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Lahat ng app"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Payagan ang app"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6199,6 +6231,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Kung iba-block mo ang app na ito, posibleng hindi na gumana ang Android at iba pang app gaya ng inaasahan. Tandaan, hindi mo made-delete ang app na ito dahil naka-preinstall ito sa device na ito. Sa pamamagitan ng pag-block, io-off mo ang app na ito at itatago ito sa iyong device."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"I-block ang app"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Kanselahin"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Mga filter ng content sa web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Mga filter ng website, I-block ang mga site, Mga filter ng browser, I-block ang mga explicit na site, I-filter ang mga site, I-block ang mga resulta ng paghahanap, I-filter ang mga explicit na resulta ng paghahanap, mga paghihigpit sa content"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Mga Website"</string>
@@ -6351,6 +6385,32 @@
     <string name="keywords_access_hid" msgid="682455265293135353">"hid, human, access, device"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Pamamahala ng input device"</string>
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Payagan ang app na i-access ang (mga) input device mo"</string>
-    <string name="peripheral_customization_description" msgid="4750094560110006252">"Payagan ang app na ito na baguhin ang gawi ng iyong mga input device. Kung papayagan ito, puwede nitong baguhin ang mga key o button para magsagawa ng mga mapanganib na pagkilos nang hindi mo nalalaman."</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Payagan ang app na ito na baguhin ang gawi ng iyong mga input device. Kung papayagan ito, puwede nitong baguhin ang mga key o button para magsagawa ng mapapanganib na aksyon nang hindi mo nalalaman."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"keyboard, mouse, peripheral, pag-customize"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>

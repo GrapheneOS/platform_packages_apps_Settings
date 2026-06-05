@@ -1086,6 +1086,8 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Heslo (nepovinné)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Heslo je neplatné."</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Zobrazovať heslo"</string>
+    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
+    <skip />
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Pásmo 2,4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Preferuje sa pásmo 5 GHz"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Nastavenia adresy IP"</string>
@@ -1487,8 +1489,18 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Možnosti štýlu"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Nastavenia zámky SIM karty"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Zámka SIM karty"</string>
+    <!-- no translation found for sim_protection_title (5847083181754796539) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
+    <skip />
+    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
+    <skip />
+    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zamykať SIM kartu"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Zmeniť PIN SIM karty"</string>
+    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
+    <skip />
     <string name="sim_enter_pin" msgid="8235202785516053253">"Kód PIN SIM karty"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Uzamykať SIM kartu"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Odomknite SIM kartu"</string>
@@ -1503,16 +1515,23 @@
     <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Kód PIN sa nedá aktivovať."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Zrušiť"</string>
-    <string name="automatic_sim_lock_settings_title" msgid="744044872158962782">"Chrániť SIM kartu"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Ochrana zámkou SIM karty"</string>
-    <string name="sim_auto_pin_management_toggle" msgid="3119834807997704128">"Uzamknúť SIM kartu"</string>
+    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
+    <skip />
+    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
+    <skip />
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Spravované Androidom"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Nespravuje Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registrácia bola úspešná"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Registrácia sa nepodarila"</string>
-    <string name="sim_display_platform_managed_pin_title" msgid="6889806433509624620">"Zobraziť kód PIN spravovaný Androidom"</string>
-    <string name="sim_display_platform_managed_pin" msgid="8315071204210521632">"PIN spravovaný Androidom"</string>
-    <string name="sim_platform_managed_pin_value" msgid="3041833119193596268">"Hodnota kódu PIN spravovaného Androidom:"</string>
+    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
+    <skip />
+    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
+    <skip />
+    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
+    <skip />
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN sa nepodarilo získať"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Na použitie telefónu vyžadovať PIN"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN SIM karty spravuje Android"</string>
@@ -1523,8 +1542,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Zadajte PIN a vypnite tak zámku SIM karty"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Použiť predvolené nastavenie operátora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Vyberte režim ochrany SIM karty"</string>
-    <string name="sim_pin_protection_mode_manual" msgid="6394394529094030608">"Manuálne"</string>
-    <string name="sim_pin_protection_mode_automatic" msgid="7382457994105124365">"Automatické (spravované Androidom)"</string>
+    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
+    <skip />
+    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
+    <skip />
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Nastavte nový kód PIN SIM karty"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN SIM karty musí mať štyri až osem číslic"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Znova zadajte PIN SIM karty"</string>
@@ -2132,8 +2157,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"Táto kontrola pravopisu môže zhromažďovať zadávaný text vrátane osobných údajov, ako sú napríklad heslá alebo čísla kreditných kariet. Je používaná aplikáciou <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Chcete povoliť túto kontrolu pravopisu?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Nastavenia"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Jazyk"</string>
-    <!-- no translation found for ime_switcher_button_in_navbar_title (7621223403921969001) -->
-    <skip />
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Zobraziť tlačidlo prepínača klávesnice"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Povoliť zobrazovanie tlačidla prepínača klávesnice na navigačnom paneli, keď je vybrané vstupné pole"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Klávesnicové aplikácie"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Nastavenia jazyka a aplikácií pre klávesnicu <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
@@ -3854,6 +3878,8 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Vlastné"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Zapnúť"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Vypnúť"</string>
+    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
+    <skip />
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Režim sa nenašiel"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Obmedzenie vyrušení"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Blokujte vyrušenia a rozptyľovanie"</string>
@@ -3869,7 +3895,8 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Upraviť"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Plány"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Plán"</string>
-    <string name="zen_mode_automatic_trigger_title" msgid="6223547583969661361">"Kedy zapínať automaticky"</string>
+    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
+    <skip />
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Plán udalosti"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Zapnúť počas udalostí pre"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Kde je odpoveď na pozvánku"</string>
@@ -5708,6 +5735,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Vyžadovať odomknutie pre rýchle nastavenia"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Ak chcete zabrániť neautorizovaným zmenám, musíte odomknúť zariadenie, aby ste mohli používať všetky karty rýchlych nastavení okrem baterky"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Komunikujte počas hovoru textovými správami"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5831,13 +5860,13 @@
     <string name="network_protection_2g_off_alert_dialog_title" msgid="7957970817801353563">"Chcete vypnúť ochranu pred rizikami sietí 2G?"</string>
     <string name="network_protection_2g_off_alert_dialog_desc" msgid="7888326960588858860">"Siete 2G sú menej bezpečné a vypnutím tejto funkcie sa vaše hovory, správy a údaje stanú zraniteľnými voči odpočúvaniu alebo krádeži"</string>
     <string name="network_protection_2g_alert_dialog_turn_off_btn" msgid="4730685657471161010">"Vypnúť"</string>
-    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"Ochrana v sieti 2G"</string>
+    <string name="network_protection_2g_notification_channel_title" msgid="8691263963046740086">"Ochrana pre rizikami sietí 2G"</string>
     <string name="network_protection_2g_on_notification_title" msgid="2244012861602551260">"Ochrana pred rizikami sietí 2G je zapnutá"</string>
     <string name="network_protection_2g_on_notification_summary" msgid="2865716658412002901">"Túto funkciu môžete v Nastaveniach vypnúť, siete 2G však budú menej bezpečné a budú môcť ohroziť vaše údaje"</string>
     <string name="network_protection_2g_notification_settings_btn" msgid="2531645174083640421">"Nastavenia"</string>
-    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Ochrana pred sieťami 2G je vypnutá"</string>
+    <string name="network_protection_2g_off_notification_title" msgid="9191292171312239140">"Ochrana pred rizikami sietí 2G je vypnutá"</string>
     <string name="network_protection_2g_off_notification_summary" msgid="2457440311534108647">"Môžete ju znova zapnúť, ale tiesňové volania nemusia byť prepojené. Váš operátor nemusí podporovať tiesňové volanie bez siete 2G."</string>
-    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Chcete zapnúť ochranu pred sieťami 2G?"</string>
+    <string name="network_protection_2g_on_alert_dialog_title" msgid="7154829017396454280">"Chcete zapnúť ochranu pred rizikami sietí 2G?"</string>
     <string name="network_protection_2g_on_alert_dialog_desc" msgid="8771122306454253511">"Môžete ju znova zapnúť, ale tiesňové volania nemusia byť prepojené. Váš operátor nemusí podporovať tiesňové volanie bez siete 2G."</string>
     <string name="network_protection_2g_on_alert_dialog_warning_msg" msgid="7638521371067098433">"Možno nebudete môcť uskutočňovať tiesňové volania"</string>
     <string name="network_protection_2g_alert_dialog_turn_on_btn" msgid="2150286038649337412">"Zapnúť"</string>
@@ -5904,10 +5933,8 @@
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Auto"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Iné"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Hodinky"</string>
-    <!-- no translation found for bluetooth_pairing_device_type_info_title (8338658519440235469) -->
-    <skip />
-    <!-- no translation found for bluetooth_pairing_device_type_info_subtitle (137606276127388721) -->
-    <skip />
+    <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Výber typu zariadenia"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Výber správneho typu zariadenia pomáha tomuto telefónu s logikou automatického pripojenia"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Limit rýchlosti sťahovania v sieti"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Nakonfigurujte limit rýchlosti sťahovania v sieti, ktorý sa bude vzťahovať na všetky siete umožňujúce pripojenie k internetu."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Konfigurácia limitu rýchlosti sťahovania v sieti"</string>
@@ -6189,13 +6216,15 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrujte aplikácie podľa toho, pre akú vekovú skupinu je ich obsah určený"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Každý obchod hodnotí obsah inak. Hodnotenie aplikácie sa môže v rôznych obchodoch líšiť."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrovanie aplikácií podľa hodnotení obsahu"</string>
+    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
+    <skip />
+    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
+    <skip />
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limity aplikácií"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Názov"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedávno nainštalované"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_blocked (306862308135330408) -->
-    <skip />
-    <!-- no translation found for supervision_manage_all_apps_filter_all_apps (1868486498640660711) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokované (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Všetky aplikácie"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Povoliť aplikáciu"</string>
     <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
     <skip />
@@ -6204,6 +6233,8 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ak aplikáciu zablokujete, systém a ďalšie aplikácie už nemusia fungovať podľa očakávaní. Upozorňujeme, že túto aplikáciu nemôžete odstrániť, pretože bola v tomto zariadení predinštalovaná. Blokovaním ju vypnete a skryjete v zariadení."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Zablokovať aplikáciu"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Zrušiť"</string>
+    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre webového obsahu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtre webov, blokovať weby, filtre prehliadača, blokovať explicitné weby, filtrovať weby, blokovať výsledky vyhľadávania, filtrovať explicitné výsledky vyhľadávania, obmedzenia obsahu"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Weby"</string>
@@ -6355,7 +6386,33 @@
     <string name="allow_access_hid_description" msgid="5950783046013896271">"Ak povolíte prístup, škodlivé aplikácie môžu vaše zariadenia s ľudským rozhraním preprogramovať a ohroziť tak váš systém. Aplikácie by napríklad mohli simulovať vstupy klávesnice alebo myši a ovládať tak váš systém, keď nie je otvorený. Pri povoľovaní prístupu sa uistite, že aplikáciám dôverujete."</string>
     <string name="keywords_access_hid" msgid="682455265293135353">"skryté, človek, prístup, zariadenie"</string>
     <string name="peripheral_customization_page_title" msgid="6348450185888583713">"Správa vstupných zariadení"</string>
-    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Povoľte aplikácii prístup k vašim vstupným zariadeniam"</string>
-    <string name="peripheral_customization_description" msgid="4750094560110006252">"Povoľte tejto aplikácii meniť správanie vstupných zariadení. Po udelení tohto povolenia bude môcť upravovať klávesy alebo tlačidlá tak, aby vykonávali nebezpečné akcie bez vášho výslovného vedomia."</string>
+    <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Povoliť aplikácii prístup k vstupným zariadeniam"</string>
+    <string name="peripheral_customization_description" msgid="4750094560110006252">"Môžete tejto aplikácii povoliť meniť správanie vstupných zariadení. Ak povolenie udelíte, bude môcť upravovať klávesy alebo tlačidlá tak, aby vykonávali nebezpečné akcie bez vášho vedomia."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klávesnica, myš, periféria, prispôsobenie"</string>
+    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <skip />
+    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <skip />
 </resources>
