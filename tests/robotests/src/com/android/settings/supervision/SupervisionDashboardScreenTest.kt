@@ -145,18 +145,11 @@ class SupervisionDashboardScreenTest {
 
     /**
      * Advances coroutines and the main looper to ensure all tasks in onResume or messenger service
-     * are completed and the preference summary is updated.
+     * are completed.
      */
-    private fun TestScope.advanceUntilSummaryUpdates(
-        preference: Preference,
-        oldSummary: String? = null,
-    ) {
-        var iterations = 0
-        while (preference.summary == oldSummary && iterations < 5) {
-            advanceUntilIdle()
-            shadowOf(Looper.getMainLooper()).idle()
-            iterations++
-        }
+    private fun TestScope.advanceAsyncTasks() {
+        advanceUntilIdle()
+        shadowOf(Looper.getMainLooper()).idle()
     }
 
     @Test
@@ -213,6 +206,7 @@ class SupervisionDashboardScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onResume_updatesDependentPreferenceSummary() = runTest {
+        var webContentFilterPreference: Preference? = null
         val initialSummary = "Initial Summary"
         fakePreferenceDataApi.preferenceData =
             mapOf(
@@ -220,18 +214,19 @@ class SupervisionDashboardScreenTest {
             )
 
         preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->
-            val webContentFilterPreference =
+            webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
-
-            advanceUntilSummaryUpdates(webContentFilterPreference)
-
-            assertThat(webContentFilterPreference.summary).isEqualTo(initialSummary)
         }
+
+        advanceAsyncTasks()
+
+        assertThat(webContentFilterPreference?.summary).isEqualTo(initialSummary)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onResume_updatesDependentPreferenceSummary_withContentDescription() = runTest {
+        var webContentFilterPreference: Preference? = null
         val initialSummary = "Initial Summary"
         val initialSummaryContentDescription = "Initial Content Description"
         fakePreferenceDataApi.preferenceData =
@@ -244,23 +239,24 @@ class SupervisionDashboardScreenTest {
             )
 
         preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->
-            val webContentFilterPreference =
+            webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
-
-            advanceUntilSummaryUpdates(webContentFilterPreference)
-
-            val summary = webContentFilterPreference.summary as SpannableString
-            assertThat(summary.toString()).isEqualTo(initialSummary)
-            val ttsSpans = summary.getSpans(0, summary.length, TtsSpan::class.java)
-            assertThat(ttsSpans.size).isEqualTo(1)
-            assertThat(ttsSpans[0].args.getString(TtsSpan.ARG_TEXT))
-                .isEqualTo(initialSummaryContentDescription)
         }
+
+        advanceAsyncTasks()
+
+        val summary = webContentFilterPreference?.summary as SpannableString
+        assertThat(summary.toString()).isEqualTo(initialSummary)
+        val ttsSpans = summary.getSpans(0, summary.length, TtsSpan::class.java)
+        assertThat(ttsSpans.size).isEqualTo(1)
+        assertThat(ttsSpans[0].args.getString(TtsSpan.ARG_TEXT))
+            .isEqualTo(initialSummaryContentDescription)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun refreshDashboardTiles_updatesDependentPreferenceSummary() = runTest {
+        var webContentFilterPreference: Preference? = null
         val initialSummary = "Initial Summary"
         fakePreferenceDataApi.preferenceData =
             mapOf(
@@ -268,31 +264,37 @@ class SupervisionDashboardScreenTest {
             )
 
         preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->
-            val dashboardFragment = fragment as SupervisionDashboardFragment
-            val webContentFilterPreference =
+            webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
+        }
 
-            advanceUntilSummaryUpdates(webContentFilterPreference)
+        advanceAsyncTasks()
 
-            assertThat(webContentFilterPreference.summary).isEqualTo(initialSummary)
+        assertThat(webContentFilterPreference?.summary).isEqualTo(initialSummary)
+
+        preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->
+            val dashboardFragment = fragment as SupervisionDashboardFragment
+            webContentFilterPreference =
+                fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
 
             // Update the preference summary.
             val updatedSummary = "Updated summary"
             webContentFilterPreference.summary = updatedSummary
-            assertThat(webContentFilterPreference.summary).isEqualTo(updatedSummary)
+            assertThat(webContentFilterPreference?.summary).isEqualTo(updatedSummary)
 
             // refreshDashboardTiles should restore the value from the data map.
             dashboardFragment.refreshDashboardTiles("test")
-
-            advanceUntilSummaryUpdates(webContentFilterPreference, oldSummary = initialSummary)
-
-            assertThat(webContentFilterPreference.summary).isEqualTo(initialSummary)
         }
+
+        advanceAsyncTasks()
+
+        assertThat(webContentFilterPreference?.summary).isEqualTo(initialSummary)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun refreshDashboardTiles_updatesDependentPreferenceSummary_withContentDescription() = runTest {
+        var webContentFilterPreference: Preference? = null
         val initialSummary = "Initial Summary"
         val initialSummaryContentDescription = "Initial Content Description"
         fakePreferenceDataApi.preferenceData =
@@ -305,36 +307,41 @@ class SupervisionDashboardScreenTest {
             )
 
         preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->
-            val dashboardFragment = fragment as SupervisionDashboardFragment
-            val webContentFilterPreference =
+            webContentFilterPreference =
                 fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
+        }
 
-            advanceUntilSummaryUpdates(webContentFilterPreference)
+        advanceAsyncTasks()
 
-            var summary = webContentFilterPreference.summary as SpannableString
-            assertThat(summary.toString()).isEqualTo(initialSummary)
-            var ttsSpans = summary.getSpans(0, summary.length, TtsSpan::class.java)
-            assertThat(ttsSpans.size).isEqualTo(1)
-            assertThat(ttsSpans[0].args.getString(TtsSpan.ARG_TEXT))
-                .isEqualTo(initialSummaryContentDescription)
+        var summary = webContentFilterPreference?.summary as SpannableString
+        assertThat(summary.toString()).isEqualTo(initialSummary)
+        var ttsSpans = summary.getSpans(0, summary.length, TtsSpan::class.java)
+        assertThat(ttsSpans.size).isEqualTo(1)
+        assertThat(ttsSpans[0].args.getString(TtsSpan.ARG_TEXT))
+            .isEqualTo(initialSummaryContentDescription)
+
+        preferenceScreenCreator.launchFragmentScenario().onFragment { fragment ->
+            val dashboardFragment = fragment as SupervisionDashboardFragment
+            webContentFilterPreference =
+                fragment.findPreference<Preference>(SupervisionWebContentFiltersScreen.KEY)!!
 
             // Update the preference summary.
             val updatedSummary = "Updated summary"
-            webContentFilterPreference.summary = updatedSummary
-            assertThat(webContentFilterPreference.summary).isEqualTo(updatedSummary)
+            webContentFilterPreference?.summary = updatedSummary
+            assertThat(webContentFilterPreference?.summary).isEqualTo(updatedSummary)
 
             // refreshDashboardTiles should restore the value from the data map.
             dashboardFragment.refreshDashboardTiles("test")
-
-            advanceUntilSummaryUpdates(webContentFilterPreference, oldSummary = initialSummary)
-
-            summary = webContentFilterPreference.summary as SpannableString
-            assertThat(summary.toString()).isEqualTo(initialSummary)
-            ttsSpans = summary.getSpans(0, summary.length, TtsSpan::class.java)
-            assertThat(ttsSpans.size).isEqualTo(1)
-            assertThat(ttsSpans[0].args.getString(TtsSpan.ARG_TEXT))
-                .isEqualTo(initialSummaryContentDescription)
         }
+
+        advanceAsyncTasks()
+
+        summary = webContentFilterPreference?.summary as SpannableString
+        assertThat(summary.toString()).isEqualTo(initialSummary)
+        ttsSpans = summary.getSpans(0, summary.length, TtsSpan::class.java)
+        assertThat(ttsSpans.size).isEqualTo(1)
+        assertThat(ttsSpans[0].args.getString(TtsSpan.ARG_TEXT))
+            .isEqualTo(initialSummaryContentDescription)
     }
 
     @Test
