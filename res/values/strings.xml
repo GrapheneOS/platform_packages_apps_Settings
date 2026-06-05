@@ -10689,7 +10689,7 @@
     <!-- Modes: Trigger title for modes of type DRIVING. [CHAR LIMIT=30] -->
     <string name="zen_mode_trigger_title_driving">While driving</string>
     <!-- Modes: Trigger title for modes of type TRANSIT. [CHAR LIMIT=30] -->
-    <string name="zen_mode_trigger_title_transit">While transiting</string>
+    <string name="zen_mode_trigger_title_transit">While in transit</string>
     <!-- Modes: Generic trigger title for modes of other types [CHAR LIMIT=30] -->
     <string name="zen_mode_trigger_title_generic">App settings</string>
     <!-- Modes: Generic trigger summary for modes where the owner app did not provide a triggerDescription but did provide a configurationActivity to call [CHAR LIMIT=60] -->
@@ -10725,7 +10725,7 @@
     <!-- Modes: Blurb for a mode of type MANAGED. [CHAR LIMIT=NONE] -->
     <string name="zen_mode_blurb_managed">Personalize device experiences and settings for different users</string>
     <!-- Modes: Blurb for a mode of type TRANSIT. [CHAR LIMIT=NONE] -->
-    <string name="zen_mode_blurb_transit">Enjoy a better transit ride with automatic settings adjustments</string>
+    <string name="zen_mode_blurb_transit">Enjoy your transit ride with automatic features like volume adjustment, Bluetooth, and more</string>
     <!-- Modes: Blurb for modes that are not of a specific type (OTHER, UNKNOWN). [CHAR LIMIT=NONE] -->
     <string name="zen_mode_blurb_generic">Minimize interruptions by only allowing important people and apps to reach you</string>
 
