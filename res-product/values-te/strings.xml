@@ -728,6 +728,7 @@
     <string name="security_settings_face_footer_learn_more_description" product="desktop" msgid="2747425608262449212"></string>
     <string name="security_settings_fingerprint_description" product="default" msgid="1962781280961450006"></string>
     <string name="security_settings_fingerprint_description" product="desktop" msgid="1962781280961450006"></string>
+    <string name="security_settings_fingerprint_description_no_face" msgid="6547859615994262465"></string>
     <string name="security_settings_face_preference_title" product="default" msgid="1088234386271687481">"ఫేస్ అన్‌లాక్"</string>
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"ఫేస్‌తో అన్‌లాక్ చేయండి"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"ఆఫీస్ ప్రొఫైల్ కోసం ఫేస్ అన్‌లాక్"</string>
