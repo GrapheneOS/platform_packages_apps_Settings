@@ -43,6 +43,9 @@ abstract class SafetyCenterViewModel(protected val app: Application) : AndroidVi
     /** Exposes an [InteractionLogger] to record user interactions for metrics. */
     abstract val interactionLogger: InteractionLogger
 
+    /** Tracks whether the active issues section has been auto-expanded. */
+    abstract var hasExpandedActiveIssues: Boolean
+
     /** Triggers a request to refresh all safety sources. */
     abstract fun rescan()
 

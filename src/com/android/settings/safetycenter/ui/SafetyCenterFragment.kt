@@ -151,11 +151,14 @@ class SafetyCenterFragment : DashboardFragment() {
         Log.d(TAG, "Setting Up the safety issues preference controller")
         focusedIssueKey =
             SafetyCenterIntentParser.getFocusedIssueKeyFromIntent(requireActivity().intent)
+        val shouldExpandActiveIssues =
+            SafetyCenterIntentParser.shouldShowIssues(requireActivity().intent)
         safetyIssuesPreferenceController.apply {
             viewModel = this@SafetyCenterFragment.viewModel
             fragmentManager = childFragmentManager
             activityTaskId = requireActivity().taskId
             focusedIssueKey = this@SafetyCenterFragment.focusedIssueKey
+            this.shouldExpandActiveIssues = shouldExpandActiveIssues
         }
     }
 

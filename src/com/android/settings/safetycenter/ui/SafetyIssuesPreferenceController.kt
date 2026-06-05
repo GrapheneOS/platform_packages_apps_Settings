@@ -52,6 +52,7 @@ class SafetyIssuesPreferenceController(context: Context, preferenceKey: String) 
     var focusedIssueKey: FocusedIssueKey? = null
     var fragmentManager: FragmentManager? = null
     var activityTaskId: Int? = null
+    var shouldExpandActiveIssues = false
 
     // Configuration for subpage behavior
     var isSubpage = false
@@ -180,6 +181,12 @@ class SafetyIssuesPreferenceController(context: Context, preferenceKey: String) 
             issueIdToHeaderResIdMap = issueIdToHeaderResIdMap,
         )
         bannerGroup.isVisible = !activeIssues.isEmpty()
+
+        val hasExpanded = viewModel?.hasExpandedActiveIssues ?: false
+        if (shouldExpandActiveIssues && !hasExpanded && activeIssues.isNotEmpty()) {
+            bannerGroup.isActiveSectionExpanded = true
+            viewModel?.hasExpandedActiveIssues = true
+        }
     }
 
     /**

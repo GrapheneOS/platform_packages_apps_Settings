@@ -18,10 +18,12 @@ package com.android.settings.safetycenter.ui
 
 import android.content.Intent
 import android.os.UserHandle
+import android.permission.flags.Flags as PermissionFlags
 import android.safetycenter.SafetyCenterIssue
 import android.safetycenter.SafetyCenterManager.EXTRA_SAFETY_SOURCE_ID
 import android.safetycenter.SafetyCenterManager.EXTRA_SAFETY_SOURCE_ISSUE_ID
 import android.safetycenter.SafetyCenterManager.EXTRA_SAFETY_SOURCE_USER_HANDLE
+import android.safetycenter.SafetyCenterManager.EXTRA_SHOW_ISSUES
 import android.util.Log
 
 /** Helper object to parse intent extras related to a focused Safety Center issue. */
@@ -58,6 +60,23 @@ object SafetyCenterIntentParser {
             )
             null
         }
+    }
+
+    /**
+     * Parses the intent to extract whether we should show/expand all issues.
+     *
+     * @param intent The intent to parse.
+     * @return `true` if the flag is enabled and the intent requests to show issues, `false`
+     *   otherwise.
+     */
+    fun shouldShowIssues(intent: Intent): Boolean {
+        if (!PermissionFlags.safetyCenterShowIssuesApi()) {
+            return false
+        }
+        if (Intent.ACTION_SAFETY_CENTER != intent.action) {
+            return false
+        }
+        return intent.getBooleanExtra(EXTRA_SHOW_ISSUES, false)
     }
 }
 
