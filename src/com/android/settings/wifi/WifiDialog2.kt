@@ -33,11 +33,11 @@ import com.android.settingslib.RestrictedLockUtils
 import com.android.settingslib.RestrictedLockUtilsInternal
 import com.android.wifitrackerlib.WifiEntry
 
-/**
- * Dialog for users to edit a Wi-Fi network.
- */
+/** Dialog for users to edit a Wi-Fi network. */
 @OpenForTesting
-open class WifiDialog2 @JvmOverloads constructor(
+open class WifiDialog2
+@JvmOverloads
+constructor(
     context: Context,
     private val listener: WifiDialog2Listener,
     val wifiEntry: WifiEntry?,
@@ -47,23 +47,15 @@ open class WifiDialog2 @JvmOverloads constructor(
     private val hideMeteredAndPrivacy: Boolean = false,
     private val isSysUiCaller: Boolean = false,
 ) : AlertDialog(context, style), WifiConfigUiBase2, DialogInterface.OnClickListener {
-    /**
-     * Host UI component of WifiDialog2 can receive callbacks by this interface.
-     */
+    /** Host UI component of WifiDialog2 can receive callbacks by this interface. */
     interface WifiDialog2Listener {
-        /**
-         * To forget the Wi-Fi network.
-         */
+        /** To forget the Wi-Fi network. */
         fun onForget(dialog: WifiDialog2) {}
 
-        /**
-         * To save the Wi-Fi network.
-         */
+        /** To save the Wi-Fi network. */
         fun onSubmit(dialog: WifiDialog2) {}
 
-        /**
-         * To trigger Wi-Fi QR code scanner.
-         */
+        /** To trigger Wi-Fi QR code scanner. */
         fun onScan(dialog: WifiDialog2, ssid: String) {}
     }
 
@@ -80,6 +72,7 @@ open class WifiDialog2 @JvmOverloads constructor(
         view = layoutInflater.inflate(R.layout.wifi_dialog, null)
         setView(view)
         controller = WifiConfigController2(this, view, wifiEntry, mode, hideMeteredAndPrivacy)
+
         super.onCreate(savedInstanceState)
         if (hideSubmitButton) {
             controller.hideSubmitButton()
@@ -133,7 +126,7 @@ open class WifiDialog2 @JvmOverloads constructor(
                 if (WifiUtils.isNetworkLockedDown(context, wifiEntry!!.wifiConfiguration)) {
                     RestrictedLockUtils.sendShowAdminSupportDetailsIntent(
                         context,
-                        RestrictedLockUtilsInternal.getDeviceOwner(context)
+                        RestrictedLockUtilsInternal.getDeviceOwner(context),
                     )
                     return
                 }

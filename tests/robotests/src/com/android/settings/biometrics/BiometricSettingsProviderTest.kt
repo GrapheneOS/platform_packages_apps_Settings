@@ -20,13 +20,8 @@ import android.content.Context
 import android.content.res.Resources
 import android.net.Uri
 import android.os.Bundle
-import android.platform.test.annotations.RequiresFlagsEnabled
-import android.platform.test.flag.junit.CheckFlagsRule
-import android.platform.test.flag.junit.DeviceFlagsValueProvider
-import com.android.settings.flags.Flags
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mockito.spy
@@ -40,8 +35,6 @@ class BiometricSettingsProviderTest {
   @Spy private var context: Context = spy(RuntimeEnvironment.application)
   @Spy private var resources: Resources = spy(context.resources)
   private lateinit var provider: BiometricSettingsProvider
-
-  @get:Rule val checkFlagsRule: CheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
   @Before
   fun setUp() {
@@ -76,7 +69,6 @@ class BiometricSettingsProviderTest {
   }
 
   @Test
-  @RequiresFlagsEnabled(Flags.FLAG_BIOMETRIC_SETTINGS_PROVIDER)
   fun getSuggestionState_shouldQueryFeatureProvider() {
     val expectedValue = false
     setSupportFaceEnroll(expectedValue)

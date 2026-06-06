@@ -1,0 +1,150 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.datausage
+
+import android.Manifest
+import android.annotation.SuppressLint
+import android.provider.Settings
+import android.telephony.SubscriptionManager
+import com.android.settings.R
+import com.android.settings.flags.Flags
+import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settingslib.datastore.Permissions.Companion.allOf
+import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import com.android.settingslib.metadata.preferencesapi.types.AnyString
+import com.android.settingslib.metadata.preferencesapi.types.SubscriptionId
+
+@SuppressLint("MissingPermission")
+@ProvidePreferenceScreen(BillingCycleScreenApi.KEY, parameterized = true)
+class BillingCycleScreenApi :
+    PreferencesApiScreen(
+        key = KEY,
+        topLevelSettingsCategory = Category.NETWORK,
+        fragment = BillingCycleSettings::class,
+        purpose = R.string.billing_cycle_pref_screen_api_purpose,
+        alreadyPartiallyMigrated = BillingCycleScreen::class,
+    ) {
+
+    init {
+        flag { Flags.catalystMigration26q3() }
+
+        val repository = featureFactory.telephonyFeatureProvider.networkPolicyRepository
+
+        parameters {
+            parameter(
+                name = PARAM_KEY,
+                purpose = R.string.mobile_network_pref_screen_parameter_sub_id_purpose,
+                required = true,
+                type = SubscriptionId,
+            )
+
+            // Maps the API parameter to the Intent Extra for the Fragment
+            prepareScreenExtras { extras ->
+                val subIdString = parameters[PARAM_KEY]
+                if (subIdString != null) {
+                    val subId = subIdString.toInt()
+                    extras.putInt(PARAM_KEY, subId)
+                }
+            }
+        }
+
+        preference(DATA_WARNING_SWITCH_KEY, R.string.data_warning_switch_purpose, AnyBoolean) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.isDataWarningEnabled(subId)
+                }
+            }
+            set {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute { value ->
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.setDataWarningEnabled(subId, value)
+                }
+            }
+        }
+
+        preference(DATA_WARNING_LIMIT_KEY, R.string.data_warning_limit_purpose, AnyString) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.getDataWarningLimit(subId)
+                }
+            }
+        }
+
+        preference(DATA_LIMIT_SWITCH_KEY, R.string.data_limit_switch_purpose, AnyBoolean) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.isDataLimitEnabled(subId)
+                }
+            }
+            set {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute { value ->
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.setDataLimitEnabled(subId, value)
+                }
+            }
+        }
+
+        preference(DATA_LIMIT_SUMMARY_KEY, R.string.data_limit_summary_purpose, AnyString) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(SUBSCRIBER_ID_PERMISSIONS)
+                execute {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toIntOrNull()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                    repository.getDataLimitSummary(subId)
+                }
+            }
+        }
+    }
+
+    companion object {
+        private const val TAG = "BillingCycleScreenApi"
+        const val KEY = "api_billing_preference_catalyst"
+        const val PARAM_KEY = Settings.EXTRA_SUB_ID
+        const val DATA_WARNING_SWITCH_KEY = "data_warning_switch"
+        const val DATA_WARNING_LIMIT_KEY = "data_warning_limit"
+        const val DATA_LIMIT_SWITCH_KEY = "data_limit_switch"
+        const val DATA_LIMIT_SUMMARY_KEY = "data_limit_summary"
+        val SUBSCRIBER_ID_PERMISSIONS = allOf(Manifest.permission.READ_PHONE_STATE)
+    }
+}

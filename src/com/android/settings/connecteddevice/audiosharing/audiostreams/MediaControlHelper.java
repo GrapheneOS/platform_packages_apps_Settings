@@ -91,7 +91,6 @@ class MediaControlHelper {
                         }
                     };
             localMediaManager.registerCallback(deviceCallback);
-            localMediaManager.startScan();
             mLocalMediaManagers.add(new Pair<>(localMediaManager, deviceCallback));
         }
     }
@@ -99,7 +98,6 @@ class MediaControlHelper {
     void stop() {
         mLocalMediaManagers.forEach(
                 m -> {
-                    m.first.stopScan();
                     m.first.unregisterCallback(m.second);
                 });
         mLocalMediaManagers.clear();

@@ -57,7 +57,6 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     private PreferenceManager mPreferenceManager;
     private PreferenceCategory mPreferenceCategory;
     private PreferenceScreen mPreferenceScreen;
-    private Preference mSuggestedPreference;
     private SystemLocaleSuggestedListPreferenceController mController;
     private Set<LocaleStore.LocaleInfo> mLocaleList;
 

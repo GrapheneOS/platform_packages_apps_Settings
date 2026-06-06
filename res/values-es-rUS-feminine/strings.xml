@@ -19,12 +19,19 @@
     <string name="show_dev_countdown" msgid="2936506773086395069">"{count,plural, =1{Ahora estás a # paso de convertirte en desarrolladora.}other{Ahora estás a # pasos de convertirte en desarrolladora.}}"</string>
     <string name="show_dev_on" msgid="2840850085134853754">"¡Ya eres desarrolladora!"</string>
     <string name="show_dev_already" msgid="7041756429707644630">"No es necesario. Ya eres desarrolladora."</string>
-    <string name="wifi_conflict_dialog_message" msgid="3192435395074097168">"Actualmente, estás conectada a una red <xliff:g id="SHARED_0">%1$s</xliff:g> con el mismo nombre. Cuando cambies, se desconectará de la red <xliff:g id="SHARED_1">%2$s</xliff:g> y, luego, se volverá a conectar a la red <xliff:g id="PRIVATE">%3$s</xliff:g>. Es posible que no tengas Internet temporalmente."</string>
+    <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Estás conectada a una red WEP. Si dejas de permitir estas redes, te desconectarás."</string>
+    <string name="modifier_keys_reset_message" msgid="5236994817619936058">"¿Estás segura de que quieres restablecer todas las teclas modificadoras a su configuración predeterminada?"</string>
+    <string name="dark_theme_survey_notification_summary" msgid="8706870943336979672">"¿Qué tan satisfecha estás con el tema oscuro?"</string>
+    <string name="magnification_survey_notification_summary" msgid="2238290609820811258">"¿Qué tan satisfecha estás con la ampliación?"</string>
+    <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Ya estás conectada a una VPN siempre activa. Si te conectas a otra, se reemplazará la VPN actual y se desactivará el modo siempre activo."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Ya estás conectada a una VPN. Si te conectas a otra, se reemplazará la VPN actual."</string>
     <string name="vpn_always_on_summary" msgid="2171252372476858166">"Mantente siempre conectada a la VPN"</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Selecciona el perfil de la VPN con la que deseas establecer una conexión ininterrumpida. El tráfico de red solo se permitirá cuando estés conectada a esta VPN."</string>
     <string name="user_owner" msgid="2079206733011361994">"Propietaria"</string>
     <string name="user_admin" msgid="4024553191395768119">"Administradora"</string>
     <string name="guest_category_title" msgid="5562663588315329152">"Invitada (tú)"</string>
+    <string name="user_revoke_admin_for_self_confirm_title" msgid="5661292626700927475">"¿Estás segura de que quieres quitar tus privilegios de administrador?"</string>
+    <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Eres la única administradora de este dispositivo, por lo que no se puede borrar tu perfil de usuario. Si quieres borrar tu perfil de usuario, puedes convertir a otro usuario en administrador o borrar todos los datos del dispositivo. Para hacerlo, ve a Sistema &gt; Opciones de restablecimiento &gt; Borrar todos los datos (restablecimiento de la configuración de fábrica)."</string>
+    <string name="user_revoke_last_admin_message" msgid="8342553797960950789">"Eres la única usuaria administradora de este dispositivo. Si quieres dejar de serlo, primero debes convertir a otro usuario en administrador."</string>
     <string name="zen_mode_inspiration_bedtime" msgid="6294822414181670666">"Despiértate con totalmente descansada"</string>
 </resources>

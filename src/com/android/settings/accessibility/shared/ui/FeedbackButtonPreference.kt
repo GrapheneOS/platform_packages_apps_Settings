@@ -25,11 +25,13 @@ import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.ButtonPreference
 
 /** Represents a preference item for sending feedback within a preference screen. */
-class FeedbackButtonPreference(feedbackManagerProvider: () -> FeedbackManager) :
+open class FeedbackButtonPreference(feedbackManagerProvider: () -> FeedbackManager) :
     PreferenceMetadata,
     PreferenceBinding,
     PreferenceLifecycleProvider,
@@ -38,16 +40,25 @@ class FeedbackButtonPreference(feedbackManagerProvider: () -> FeedbackManager) :
     override val key: String
         get() = KEY
 
+    override val purpose: Int
+        get() = R.string.accessibility_color_and_motion_feedback_purpose
+
     override val title: Int
         get() = R.string.accessibility_send_feedback_title
 
     override val icon: Int
         get() = R.drawable.ic_feedback
 
-    private val feedbackManager: FeedbackManager by lazy { feedbackManagerProvider.invoke() }
+    protected val feedbackManager: FeedbackManager by lazy { feedbackManagerProvider.invoke() }
+
+    override val availabilityDescription = UI_ONLY_PREFERENCE
+
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean =
         !context.isInSetupWizard() && feedbackManager.isAvailable()
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun createWidget(context: Context): Preference =
         ButtonPreference(context).apply {
@@ -57,15 +68,8 @@ class FeedbackButtonPreference(feedbackManagerProvider: () -> FeedbackManager) :
     override fun onCreate(context: PreferenceLifecycleContext) {
         super.onCreate(context)
         context.findPreference<ButtonPreference>(key)?.apply {
-            setOrder(Integer.MAX_VALUE)
-            setOnClickListener { view ->
-                view.context.startActivityForResult(
-                    key,
-                    feedbackManager.getFeedbackIntent(),
-                    /* requestCode= */ 0,
-                    /* options= */ null,
-                )
-            }
+            order = Integer.MAX_VALUE
+            setOnClickListener { view -> feedbackManager.launchFeedbackIntent(view.context, key) }
         }
     }
 

@@ -43,6 +43,7 @@ import com.android.internal.accessibility.util.AccessibilityUtils;
 import com.android.internal.content.PackageMonitor;
 import com.android.settings.R;
 import com.android.settings.accessibility.AccessibilityUtil.AccessibilityServiceFragmentType;
+import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.RestrictedPreference;
@@ -58,7 +59,7 @@ import java.util.Map;
 /** Activity with the accessibility settings. */
 // LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
-public class AccessibilitySettings extends BaseSupportFragment implements
+public class AccessibilitySettings extends DashboardFragment implements
         InputManager.InputDeviceListener {
 
     private static final String TAG = "AccessibilitySettings";
@@ -68,6 +69,8 @@ public class AccessibilitySettings extends BaseSupportFragment implements
     private static final String CATEGORY_CAPTIONS = "captions_category";
     private static final String CATEGORY_AUDIO = "audio_category";
     private static final String CATEGORY_SPEECH = "speech_category";
+    @VisibleForTesting
+    static final String CATEGORY_CAMERA = "camera_category";
     private static final String CATEGORY_DISPLAY = "display_category";
     @VisibleForTesting
     static final String CATEGORY_DOWNLOADED_SERVICES = "user_installed_services_category";
@@ -76,7 +79,8 @@ public class AccessibilitySettings extends BaseSupportFragment implements
 
     private static final String[] CATEGORIES = new String[]{
             CATEGORY_SCREEN_READER, CATEGORY_CAPTIONS, CATEGORY_AUDIO, CATEGORY_DISPLAY,
-            CATEGORY_SPEECH, CATEGORY_INTERACTION_CONTROL, CATEGORY_DOWNLOADED_SERVICES
+            CATEGORY_SPEECH, CATEGORY_CAMERA, CATEGORY_INTERACTION_CONTROL,
+            CATEGORY_DOWNLOADED_SERVICES
     };
 
     // Extras passed to sub-fragments.
@@ -383,6 +387,10 @@ public class AccessibilitySettings extends BaseSupportFragment implements
                 R.array.config_preinstalled_speech_services);
         initializePreBundledServicesMapFromArray(CATEGORY_INTERACTION_CONTROL,
                 R.array.config_preinstalled_interaction_control_services);
+        if (Flags.enableCameraCategory()) {
+            initializePreBundledServicesMapFromArray(CATEGORY_CAMERA,
+                    R.array.config_preinstalled_camera_services);
+        }
 
         // ACCESSIBILITY_MENU_IN_SYSTEM is a default pre-bundled interaction control service.
         // If the device opts out of including this service then this is a no-op.
@@ -430,6 +438,8 @@ public class AccessibilitySettings extends BaseSupportFragment implements
                 R.array.config_order_display_services);
         updateCategoryOrderFromArray(CATEGORY_SPEECH,
                 R.array.config_order_speech_services);
+        updateCategoryOrderFromArray(CATEGORY_CAMERA,
+                R.array.config_order_camera_services);
 
         // Need to check each time when updateServicePreferences() called.
         if (downloadedServicesCategory.getPreferenceCount() == 0) {
@@ -441,6 +451,7 @@ public class AccessibilitySettings extends BaseSupportFragment implements
         // Hide category if it is empty.
         updatePreferenceCategoryVisibility(CATEGORY_SCREEN_READER);
         updatePreferenceCategoryVisibility(CATEGORY_SPEECH);
+        updatePreferenceCategoryVisibility(CATEGORY_CAMERA);
     }
 
     /**

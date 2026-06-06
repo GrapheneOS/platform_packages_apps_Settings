@@ -51,6 +51,7 @@ public class ShadowUtils {
     private static boolean sIsMultipleBiometricsSupported;
     private static boolean sIsPrivateProfile;
     private static boolean sIsProtectedPackage;
+    private static Utils.BiometricStatus sBiometricStatus = Utils.BiometricStatus.NOT_ACTIVE;
 
     @Implementation
     protected static int enforceSameOwner(Context context, int userId) {
@@ -77,6 +78,7 @@ public class ShadowUtils {
 
     public static void reset() {
         sFingerprintManager = null;
+        sFaceManager = null;
         sIsUserAMonkey = false;
         sIsDemoUser = false;
         sResultLinks = new ArraySet<>();
@@ -84,6 +86,7 @@ public class ShadowUtils {
         sIsMultipleBiometricsSupported = false;
         sIsPrivateProfile = false;
         sIsProtectedPackage = false;
+        sBiometricStatus = Utils.BiometricStatus.NOT_ACTIVE;
     }
 
     public static void setIsDemoUser(boolean isDemoUser) {
@@ -198,5 +201,15 @@ public class ShadowUtils {
 
     public static void setIsProtectedPackage(boolean isProtectedPackage) {
         sIsProtectedPackage = isProtectedPackage;
+    }
+
+    @Implementation
+    protected static Utils.BiometricStatus requestBiometricAuthenticationForMandatoryBiometrics(
+            Context context, boolean biometricsAuthenticationRequested, int userId) {
+        return sBiometricStatus;
+    }
+
+    public static void setBiometricStatus(Utils.BiometricStatus status) {
+        sBiometricStatus = status;
     }
 }

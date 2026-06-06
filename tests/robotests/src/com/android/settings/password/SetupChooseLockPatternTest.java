@@ -17,15 +17,19 @@
 package com.android.settings.password;
 
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_USE_EXPRESSIVE_STYLE;
+import static com.android.settings.password.TestUtils.mouseClick;
 
 import static com.google.common.truth.Truth.assertThat;
 import static com.google.common.truth.Truth.assertWithMessage;
+
+import static org.junit.Assert.assertThrows;
 
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.res.Resources;
+import android.os.Looper;
 import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -46,6 +50,10 @@ import com.android.settings.R;
 import com.android.settings.SetupRedactionInterstitial;
 import com.android.settings.password.ChooseLockPattern.ChooseLockPatternFragment;
 import com.android.settings.password.ChooseLockPattern.IntentBuilder;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
+import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
 import com.android.settings.testutils.shadow.ShadowUtils;
@@ -55,11 +63,13 @@ import com.google.android.setupcompat.PartnerCustomizationLayout;
 import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupcompat.template.FooterButton;
 
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Ignore;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.Shadows;
 import org.robolectric.android.controller.ActivityController;
@@ -71,7 +81,13 @@ import org.robolectric.util.ReflectionHelpers.ClassParameter;
 import java.util.Arrays;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = {ShadowUtils.class, ShadowAlertDialogCompat.class, ShadowLockPatternUtils.class})
+@Config(
+        shadows = {
+                SettingsShadowResources.class,
+                ShadowAlertDialogCompat.class,
+                ShadowLockPatternUtils.class,
+                ShadowUtils.class
+        })
 public class SetupChooseLockPatternTest {
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
@@ -88,13 +104,13 @@ public class SetupChooseLockPatternTest {
                 PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
                 PackageManager.DONT_KILL_APP);
 
-        final Intent intent =
-                SetupChooseLockPattern.modifyIntentForSetup(
-                        mContext,
-                        new IntentBuilder(mContext)
-                                .setUserId(UserHandle.myUserId())
-                                .build());
-        mActivity = ActivityController.of(new SetupChooseLockPattern(), intent).setup().get();
+        mActivity = createSetupChooseLockPattern();
+    }
+
+    @After
+    public void tearDown() {
+        SettingsShadowResources.reset();
+        ChooseLockPatternFragment.setPatternInputClickSupportedForTesting(false);
     }
 
     @Test
@@ -196,6 +212,23 @@ public class SetupChooseLockPatternTest {
         skipOrClearButton.performClick();
         AlertDialog chooserDialog = ShadowAlertDialogCompat.getLatestAlertDialog();
         assertThat(chooserDialog).isNotNull();
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_HIDE_LSKF_SKIP_DURING_SUW)
+    public void skipButton_shouldBeGoneFeature() {
+        SettingsShadowResources.overrideResource(R.bool.config_hide_skip_security_options_in_suw,
+                true);
+
+        SetupChooseLockPattern activity = createSetupChooseLockPattern();
+        final PartnerCustomizationLayout layout = activity.findViewById(R.id.setup_wizard_layout);
+        final Button skipOrClearButton =
+                layout.getMixin(FooterBarMixin.class).getSecondaryButtonView();
+
+        assertThat(skipOrClearButton).isNotNull();
+        assertThat(skipOrClearButton.getVisibility()).isEqualTo(View.GONE);
+
+        assertThrows(IllegalStateException.class, () -> skipOrClearButton.performClick());
     }
 
     @Test
@@ -384,6 +417,38 @@ public class SetupChooseLockPatternTest {
         assertThat(nextButton.isEnabled()).isTrue();
     }
 
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_PATTERN_INPUT_CLICK_SUPPORT)
+    public void clickMode_suwFlowTest() {
+        ChooseLockPatternFragment.setPatternInputClickSupportedForTesting(true);
+        SetupChooseLockPattern activity = createSetupChooseLockPattern();
+        final PartnerCustomizationLayout layout = activity.findViewById(R.id.setup_wizard_layout);
+        final FooterBarMixin footerBarMixin = layout.getMixin(FooterBarMixin.class);
+        final Button skipOrClearButton = footerBarMixin.getSecondaryButtonView();
+
+        // Introduction Stage - Verify "Skip" is shown in SUW
+        assertThat(skipOrClearButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.skip_label));
+
+        // Click a cell to start input
+        mouseClick(activity.findViewById(R.id.lockPattern), 0, 0);
+        Shadows.shadowOf(Looper.getMainLooper()).idle();
+
+        // Stage should change to FirstInputInProgress - Verify "Skip" changes to "Retry" in SUW
+        assertThat(skipOrClearButton.getText().toString())
+                .isEqualTo(mContext.getString(R.string.lockpattern_retry_button_text));
+    }
+
+    private SetupChooseLockPattern createSetupChooseLockPattern() {
+        final Intent intent =
+                SetupChooseLockPattern.modifyIntentForSetup(
+                        mContext,
+                        new IntentBuilder(mContext)
+                                .setUserId(UserHandle.myUserId())
+                                .build());
+        return ActivityController.of(new SetupChooseLockPattern(), intent).setup().get();
+    }
+
     private ChooseLockPatternFragment findFragment(FragmentActivity activity) {
         return (ChooseLockPatternFragment)
                 activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
@@ -417,5 +482,32 @@ public class SetupChooseLockPatternTest {
                 Cell.class,
                 ClassParameter.from(int.class, row),
                 ClassParameter.from(int.class, column));
+    }
+
+    @Test
+    public void onSkipButtonClick_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new IntentBuilder(mContext)
+                .setUserId(UserHandle.myUserId())
+                .build();
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        SetupChooseLockPattern activity = Robolectric.buildActivity(
+                SetupChooseLockPattern.class, intent).setup().get();
+        ChooseLockPatternFragment fragment = (ChooseLockPatternFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onSkipOrClearButtonClick(null);
+        fragment.getFragmentManager().executePendingTransactions();
+
+        SetupSkipDialog dialog = (SetupSkipDialog) fragment.getFragmentManager()
+                .findFragmentByTag("skip_dialog");
+        assertThat(dialog).isNotNull();
+
+        dialog.getOnButtonClickListener().onPositiveButtonClicked();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        assertThat(actions).asList().contains(OnboardingAction.ACTION_SKIP_DIALOG_SKIP_VALUE);
     }
 }

@@ -26,15 +26,12 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.os.UserHandle;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
 import androidx.preference.Preference;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.testutils.shadow.ShadowSystemSettings;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -44,7 +41,6 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
-import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
 public class PoliteNotifWorkProfileToggleControllerTest {
@@ -74,8 +70,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
     @Test
     public void isAvailable_flagEnabled_coolDownEnabled_workProfileExists_shouldReturnTrue() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         assertThat(mController.isAvailable()).isTrue();
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
                 BasePreferenceController.AVAILABLE);
@@ -83,8 +77,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
     @Test
     public void isAvailable_flagEnabled_coolDownDisabled_workProfileExists_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         setCoolDownEnabled(false);
         assertThat(isCoolDownEnabled()).isFalse();
         assertThat(mController.isAvailable()).isFalse();
@@ -94,8 +86,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
     @Test
     public void isAvailable_flagEnabled_workProfileMissing_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.enableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
         when(mAudioHelper.getManagedProfileId(any())).thenReturn(UserHandle.USER_NULL);
         mController = new PoliteNotifWorkProfileToggleController(mContext, PREFERENCE_KEY,
                 mAudioHelper);
@@ -105,16 +95,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    public void isAvailable_coolDownEnabled_flagDisabled_shouldReturnFalse() {
-        // TODO: b/291907312 - remove feature flags
-        mSetFlagsRule.disableFlags(Flags.FLAG_POLITE_NOTIFICATIONS);
-        assertThat(mController.isAvailable()).isFalse();
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(
-                BasePreferenceController.CONDITIONALLY_UNAVAILABLE);
-    }
-
-    @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownEnabled_enabledForWorkProfile_shouldReturnTrue() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, ON,
@@ -123,7 +103,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownDisabled_enabledForWorkProfile_shouldReturnFalse() {
         setCoolDownEnabled(false);
         assertThat(isCoolDownEnabled()).isFalse();
@@ -134,7 +113,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void isChecked_coolDownEnabled_disabledForWorkProfile_shouldReturnFalse() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, OFF,
@@ -143,8 +121,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
-    @EnableFlags(Flags.FLAG_POLITE_NOTIFICATIONS)
     public void isChecked_coolDownEnabled_noWorkProfile_shouldReturnFalse() {
         when(mAudioHelper.getManagedProfileId(any())).thenReturn(UserHandle.USER_NULL);
         mController = new PoliteNotifWorkProfileToggleController(mContext, PREFERENCE_KEY,
@@ -154,7 +130,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
 
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void setChecked_coolDownEnabled_setTrue_shouldEnablePoliteNotifForWorkProfile() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, OFF,
@@ -166,7 +141,6 @@ public class PoliteNotifWorkProfileToggleControllerTest {
     }
 
     @Test
-    @Config(shadows = ShadowSystemSettings.class)
     public void setChecked_coolDownEnabled_setFalse_shouldDisablePoliteNotifForWorkProfile() {
         Settings.System.putIntForUser(mContext.getContentResolver(),
                 Settings.System.NOTIFICATION_COOLDOWN_ENABLED, ON,

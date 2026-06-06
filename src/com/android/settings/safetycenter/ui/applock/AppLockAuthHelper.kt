@@ -1,0 +1,50 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.safetycenter.ui.applock
+
+import android.content.Context
+import android.hardware.biometrics.BiometricManager
+import android.hardware.biometrics.BiometricPrompt
+import android.os.CancellationSignal
+import java.util.concurrent.Executor
+
+/** Shared utility helper for App Lock authentication. */
+object AppLockAuthHelper {
+
+    /**
+     * Builds and triggers the [BiometricPrompt] with the system default title and Class 3
+     * Biometrics.
+     */
+    fun showBiometricPrompt(
+        context: Context,
+        cancellationSignal: CancellationSignal,
+        executor: Executor,
+        callback: BiometricPrompt.AuthenticationCallback,
+    ) {
+        val biometricPrompt =
+            BiometricPrompt.Builder(context)
+                .setUseDefaultTitle()
+                .setUseDefaultSubtitle()
+                .setAllowedAuthenticators(
+                    BiometricManager.Authenticators.BIOMETRIC_STRONG or
+                        BiometricManager.Authenticators.DEVICE_CREDENTIAL
+                )
+                .build()
+
+        biometricPrompt.authenticate(cancellationSignal, executor, callback)
+    }
+}

@@ -34,6 +34,7 @@ import com.android.settingslib.widget.SliderPreference;
 import java.text.NumberFormat;
 import java.util.Locale;
 
+// LINT.IfChange
 public class HdrBrightnessLevelPreferenceController extends SliderPreferenceController {
 
     private Locale mLocale;
@@ -63,6 +64,8 @@ public class HdrBrightnessLevelPreferenceController extends SliderPreferenceCont
         mPreference.setMin(getMin());
         mPreference.setHapticFeedbackMode(SliderPreference.HAPTIC_FEEDBACK_MODE_ON_ENDS);
         mPreference.setSliderStateDescription(formatStateDescription(getSliderPosition()));
+        mPreference.setSliderContentDescription(
+                mContext.getString(R.string.hdr_brightness_slider_description));
     }
 
     @Override
@@ -116,3 +119,4 @@ public class HdrBrightnessLevelPreferenceController extends SliderPreferenceCont
         return Math.floor(Math.max(0.0f, Math.min(1.0f, percent)) * 100) / 100;
     }
 }
+// LINT.ThenChange(HdrBrightnessScreenApi.kt)

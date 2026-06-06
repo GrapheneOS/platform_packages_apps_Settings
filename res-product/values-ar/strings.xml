@@ -27,28 +27,32 @@
     <string name="bluetooth_footer_mac_message" product="desktop" msgid="8944917742814573320">"عنوان البلوتوث للجهاز: <xliff:g id="BLUETOOTH_MAC_ADDRESS">%1$s</xliff:g>"</string>
     <string name="bluetooth_ask_discovery" product="tablet" msgid="7430581669309228387">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> أن يكون جهازك اللوحي مرئيًا لأجهزة بلوتوث الأخرى لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> من الثواني."</string>
     <string name="bluetooth_ask_discovery" product="default" msgid="3947027393224406367">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> أن يكون هاتفك مرئيًا لأجهزة بلوتوث الأخرى لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> من الثواني."</string>
-    <string name="bluetooth_ask_discovery" product="desktop" msgid="5960803243956876943">"يريد \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" أن تكون أجهزتك مرئية للأجهزة الأخرى التي تتضمّن بلوتوث لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> من الثواني."</string>
+    <string name="bluetooth_ask_discovery" product="desktop" msgid="3067808499809072108">"يطلب تطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" جعْلَ هذا الجهاز مرئيًا للأجهزة الأخرى التي تتضمّن بلوتوث لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> ثانية."</string>
     <string name="bluetooth_ask_discovery_no_name" product="tablet" msgid="440976482246291783">"يريد أحد التطبيقات أن يكون جهازك اللوحي مرئيًا لأجهزة بلوتوث الأخرى لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> من الثواني."</string>
     <string name="bluetooth_ask_discovery_no_name" product="default" msgid="5164413774312648842">"يريد أحد التطبيقات أن يكون هاتفك مرئيًا لأجهزة بلوتوث الأخرى لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> من الثواني."</string>
-    <string name="bluetooth_ask_discovery_no_name" product="desktop" msgid="3353426051482286017">"هناك تطبيق يريد أن يجعل جهازك مرئيًا للأجهزة الأخرى التي تتضمّن بلوتوث لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> من الثواني."</string>
+    <string name="bluetooth_ask_discovery_no_name" product="desktop" msgid="1777937067593913629">"يطلب أحد التطبيقات جعْلَ هذا الجهاز مرئيًا للأجهزة الأخرى التي تتضمّن بلوتوث لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> ثانية."</string>
     <string name="bluetooth_ask_lasting_discovery" product="tablet" msgid="750347558570909906">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> جعل جهازك اللوحي مرئيًا لأجهزة بلوتوث الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
     <string name="bluetooth_ask_lasting_discovery" product="default" msgid="5844129004156080891">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> جعل هاتفك مرئيًا لأجهزة بلوتوث الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
-    <string name="bluetooth_ask_lasting_discovery" product="desktop" msgid="3887794644497572519">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> جعل جهازك مرئيًا لأجهزة بلوتوث الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
+    <string name="bluetooth_ask_lasting_discovery" product="desktop" msgid="3640979928435371509">"يريد تطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" جعْلَ جهازك مرئيًا للأجهزة الأخرى التي تتضمّن بلوتوث. يمكنك تغيير ذلك لاحقًا في إعدادات البلوتوث."</string>
     <string name="bluetooth_ask_lasting_discovery_no_name" product="tablet" msgid="1062185767225450964">"يريد أحد التطبيقات جعل جهازك اللوحي مرئيًا لأجهزة بلوتوث الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
     <string name="bluetooth_ask_lasting_discovery_no_name" product="default" msgid="7909547303183236140">"يريد أحد التطبيقات جعل هاتفك مرئيًا لأجهزة بلوتوث الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
     <string name="bluetooth_ask_lasting_discovery_no_name" product="desktop" msgid="6517618973665289643">"يريد أحد التطبيقات جعل جهازك مرئيًا لأجهزة بلوتوث الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
     <string name="bluetooth_ask_enablement_and_discovery" product="tablet" msgid="6187874232925632790">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> تفعيل البلوتوث وجعل جهازك اللوحي مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> من الثواني."</string>
     <string name="bluetooth_ask_enablement_and_discovery" product="default" msgid="1018495685727482700">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> تفعيل البلوتوث وجعل هاتفك مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> من الثواني."</string>
-    <string name="bluetooth_ask_enablement_and_discovery" product="desktop" msgid="4841837610815256531">"يريد \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" تفعيل البلوتوث وجعل جهازك مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> من الثواني."</string>
+    <string name="bluetooth_ask_enablement_and_discovery" product="desktop" msgid="3963663600685390857">"يطلب تطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" تفعيل البلوتوث وجعْلَ هذا الجهاز مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%2$d</xliff:g> ثانية."</string>
     <string name="bluetooth_ask_enablement_and_discovery_no_name" product="tablet" msgid="3469927640700478737">"يريد أحد التطبيقات تفعيل البلوتوث وجعل جهازك اللوحي مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> من الثواني."</string>
     <string name="bluetooth_ask_enablement_and_discovery_no_name" product="default" msgid="4847493437698663706">"يريد أحد التطبيقات تفعيل البلوتوث وجعل هاتفك مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> من الثواني."</string>
-    <string name="bluetooth_ask_enablement_and_discovery_no_name" product="desktop" msgid="2660699995682598369">"هناك تطبيق يريد تفعيل البلوتوث وجعل جهازك مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> من الثواني."</string>
+    <string name="bluetooth_ask_enablement_and_discovery_no_name" product="desktop" msgid="4200605722063705557">"يطلب أحد التطبيقات تفعيل البلوتوث وجعْلَ هذا الجهاز مرئيًا للأجهزة الأخرى لمدة <xliff:g id="TIMEOUT">%1$d</xliff:g> ثانية."</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery" product="tablet" msgid="487436507630570730">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> تفعيل البلوتوث وجعل جهازك اللوحي مرئيًا للأجهزة الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery" product="default" msgid="5169934906530139494">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> تفعيل البلوتوث وجعل هاتفك مرئيًا للأجهزة الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
-    <string name="bluetooth_ask_enablement_and_lasting_discovery" product="desktop" msgid="2790161567276762264">"يريد <xliff:g id="APP_NAME">%1$s</xliff:g> تفعيل البلوتوث وجعل جهازك مرئيًا للأجهزة الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
+    <string name="bluetooth_ask_enablement_and_lasting_discovery" product="desktop" msgid="6083859715114907587">"يطلب تطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" تفعيل البلوتوث وجعْلَ هذا الجهاز مرئيًا للأجهزة الأخرى. يمكنك تغيير ذلك لاحقًا في إعدادات البلوتوث."</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="tablet" msgid="505214056751470551">"يريد أحد التطبيقات تفعيل البلوتوث وجعل جهازك اللوحي مرئيًا للأجهزة الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="default" msgid="6187216564831513193">"يريد أحد التطبيقات تفعيل البلوتوث وجعل هاتفك مرئيًا للأجهزة الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
-    <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="desktop" msgid="5587751002247136990">"يريد أحد التطبيقات تفعيل البلوتوث وجعل جهازك مرئيًا للأجهزة الأخرى. يمكنك تغيير هذا لاحقًا في إعدادات بلوتوث."</string>
+    <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="desktop" msgid="1296067140931944135">"يطلب أحد التطبيقات تفعيل البلوتوث وجعْلَ هذا الجهاز مرئيًا للأجهزة الأخرى. يمكنك تغيير ذلك لاحقًا في إعدادات البلوتوث."</string>
+    <string name="bluetooth_hearing_device_input_routing_builtin_option" product="default" msgid="604940407490893699">"ميكروفون هذا الهاتف"</string>
+    <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"ميكروفون هذا الجهاز"</string>
+    <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"يمكنك توجيه الأصوات إلى سماعة الأذن الطبية أو مكبّر صوت الهاتف"</string>
+    <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"يمكنك توجيه الأصوات إلى سماعة الأذن الطبية أو مكبّر صوت الجهاز"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"تم ترميز الهاتف"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"تم ترميز الجهاز"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"تم ترميز الجهاز"</string>
@@ -123,6 +127,26 @@
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet" msgid="6983939010814873996"></string>
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="device" msgid="6983939010814873996"></string>
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="desktop" msgid="6983939010814873996"></string>
+    <string name="security_settings_face_enroll_introduction_message_unlock_disabled" product="default" msgid="8906620058505772369">"يمكنك استخدام وجهك لفتح قفل الهاتف أو الموافقة على عمليات الشراء.\n\nملاحظة: لا يمكنك استخدام وجهك لفتح قفل هذا الجهاز. للحصول على المزيد من المعلومات، يُرجى التواصل مع مشرف المؤسسة."</string>
+    <string name="security_settings_face_enroll_introduction_message_unlock_disabled" product="desktop" msgid="8527453843561896568">"يمكنك استخدام وجهك لفتح قفل الجهاز أو الموافقة على عمليات الشراء.\n\nملاحظة: لا يمكنك استخدام وجهك لفتح قفل هذا الجهاز. للحصول على المزيد من المعلومات، يُرجى التواصل مع مشرف المؤسسة."</string>
+    <string name="security_settings_face_enroll_introduction_message_setup" product="default" msgid="5667326364825190475">"يمكنك استخدام وجهك لفتح قفل هاتفك أو للسماح بعمليات الشراء أو تسجيل الدخول إلى التطبيقات"</string>
+    <string name="security_settings_face_enroll_introduction_message_setup" product="desktop" msgid="8153291564425666563">"يمكنك استخدام وجهك لفتح قفل جهازك أو للسماح بعمليات الشراء أو تسجيل الدخول إلى التطبيقات"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body" product="default" msgid="827881183869443564">"يمكنك حذف نموذج الوجه الحالي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\" مجددًا.\n\nسيتم حذفه نهائيًا وبشكلٍ آمن.\n\nبعد الحذف، سيتطلب الأمر استخدام رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الهاتف أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body" product="desktop" msgid="3033159905539587695">"يمكنك حذف نموذج الوجه الحالي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\" مجددًا.\n\nسيتم حذفه نهائيًا وبشكلٍ آمن.\n\nبعد الحذف، سيتطلب الأمر استخدام رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الجهاز أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body_fingerprint" product="default" msgid="657898108282284896">"يمكنك حذف نموذج الوجه الحالي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\" مجددًا.\n\nسيتم حذفه نهائيًا وبشكلٍ آمن.\n\nبعد الحذف، سيتطلب الأمر استخدام بصمة الإصبع أو رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الهاتف أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body_fingerprint" product="desktop" msgid="4773722047433370821">"يمكنك حذف نموذج الوجه الحالي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\" مجددًا.\n\nسيتم حذفه نهائيًا وبشكلٍ آمن.\n\nبعد الحذف، سيتطلب الأمر استخدام بصمة الإصبع أو رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الجهاز أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_settings_require_attention_details" product="default" msgid="9055569538299306139">"يتطلب فتح قفل الهاتف النظر إليه بعينين مفتوحتين"</string>
+    <string name="security_settings_face_settings_require_attention_details" product="desktop" msgid="6708465338217767003">"يتطلب فتح قفل الجهاز النظر إليه بعينين مفتوحتين"</string>
+    <string name="security_settings_face_settings_remove_dialog_details" product="default" msgid="631912351020557148">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، سيتطلب الأمر استخدام رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الهاتف أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_settings_remove_dialog_details" product="desktop" msgid="6371830907687898599">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، سيتطلب الأمر استخدام رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الجهاز أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_settings_remove_dialog_details_convenience" product="default" msgid="4067458308624865583">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، سيتطلب الأمر استخدام رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الهاتف."</string>
+    <string name="security_settings_face_settings_remove_dialog_details_convenience" product="desktop" msgid="8773532142993444478">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، سيتطلب الأمر استخدام رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الجهاز."</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint" product="default" msgid="3697170798827306695">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، عليك استخدام بصمة الإصبع أو رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الهاتف أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint" product="desktop" msgid="540277269419613514">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، عليك استخدام بصمة الإصبع أو رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الجهاز أو للمصادقة في التطبيقات."</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint_conv" product="default" msgid="7229672458856399521">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، عليك استخدام بصمة الإصبع أو رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الهاتف."</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint_conv" product="desktop" msgid="2106529501669220799">"سيتم حذف نموذج الوجه نهائيًا وبشكلٍ آمن.\n\nبعد حذفه، سيتطلب الأمر استخدام بصمة الإصبع أو رقم التعريف الشخصي أو النقش أو كلمة المرور لفتح قفل الجهاز."</string>
+    <string name="security_settings_face_settings_context_subtitle" product="default" msgid="1322898999413079369">"استخدام ميزة \"فتح الجهاز ببصمة الوجه\" لفتح قفل هاتفك"</string>
+    <string name="security_settings_face_settings_context_subtitle" product="desktop" msgid="2969929877374962497">"فتح قفل جهازك باستخدام وجهك"</string>
     <string name="security_settings_face_settings_footer" product="default" msgid="3036403896485044957">"يمكنك استخدام الوجه لفتح قفل هاتفك أو للمصادقة في التطبيقات، مثلاً عند تسجيل الدخول أو الموافقة على عملية شراء.\n\nملاحظة:\nلا يمكنك إعداد أكثر من وجه واحد في كل مرة. لإضافة وجه آخر، عليك حذف الوجه الحالي.\n\nقد تفتح قفل الهاتف بدون قصد بمجرّد النظر إليه.\n\nويمكن لشخص آخر فتح قفل هاتفك عند تقريبه من وجهك.\n\nوكذلك، يمكن لشخص يشبهك كثيرًا، مثل شقيقك التوأم، فتح قفل هاتفك."</string>
     <string name="security_settings_face_settings_footer" product="tablet" msgid="3467711032275909082">"يمكنك استخدام وجهك لفتح قفل الجهاز اللوحي أو للمصادقة في التطبيقات، مثلاً عند تسجيل الدخول أو الموافقة على عملية شراء.\n\nملاحظة:\nلا يمكنك إعداد أكثر من وجه واحد في كل مرة. لإضافة وجه آخر، عليك حذف الوجه الحالي.\n\nقد تفتح قفل الجهاز اللوحي بدون قصد بمجرّد النظر إليه.\n\nويمكن لشخص آخر فتح قفل الجهاز اللوحي عند تقريبه من وجهك.\n\nوكذلك، يمكن لشخص يشبهك كثيرًا، مثل شقيقك التوأم، فتح قفل الجهاز اللوحي."</string>
     <string name="security_settings_face_settings_footer" product="device" msgid="6237815625247917310">"يمكنك استخدام وجهك لفتح قفل الجهاز أو للمصادقة في التطبيقات، مثلاً عند تسجيل الدخول أو الموافقة على عملية شراء.\n\nملاحظة:\nلا يمكنك إعداد أكثر من وجه واحد في كل مرة. لإضافة وجه آخر، عليك حذف الوجه الحالي.\n\nقد تفتح قفل الجهاز بدون قصد بمجرّد النظر إليه.\n\nويمكن لشخص آخر فتح قفل الجهاز عند تقريبه من وجهك.\n\nوكذلك، يمكن لشخص يشبهك كثيرًا، مثل شقيقك التوأم، فتح قفل الجهاز."</string>
@@ -139,6 +163,7 @@
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="tablet" msgid="6790505667764631343">"يمكنك استخدام وجهك لفتح قفل الجهاز اللوحي أو لإثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات أو الموافقة على عملية شراء.\n\nملاحظة:\nلا يمكنك إعداد أكثر من وجه واحد في كل مرة. لإضافة وجه آخر، عليك حذف الوجه الحالي.\n\nقد تفتح قفل الجهاز اللوحي بدون قصد بمجرّد النظر إليه.\n\nويمكن لشخص آخر فتح قفل الجهاز اللوحي عند تقريبه من وجهك، حتى وأنت مغلق العينين.\n\nوكذلك، يمكن لشخص يشبهك كثيرًا، مثل شقيقك التوأم، فتح قفل الجهاز اللوحي."</string>
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="device" msgid="7858917821957779752">"يمكنك استخدام وجهك لفتح قفل الجهاز أو لإثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات أو الموافقة على عملية شراء.\n\nملاحظة:\nلا يمكنك إعداد أكثر من وجه واحد في كل مرة. لإضافة وجه آخر، عليك حذف الوجه الحالي.\n\nقد تفتح قفل الجهاز بدون قصد بمجرّد النظر إليه.\n\nويمكن لشخص آخر فتح قفل الجهاز عند تقريبه من وجهك، حتى وأنت مغلق العينين.\n\nوكذلك، يمكن لشخص يشبهك كثيرًا، مثل شقيقك التوأم، فتح قفل الجهاز."</string>
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="desktop" msgid="7858917821957779752">"يمكنك استخدام وجهك لفتح قفل الجهاز أو لإثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات أو الموافقة على عملية شراء.\n\nملاحظة:\nلا يمكنك إعداد أكثر من وجه واحد في كل مرة. لإضافة وجه آخر، عليك حذف الوجه الحالي.\n\nقد تفتح قفل الجهاز بدون قصد بمجرّد النظر إليه.\n\nويمكن لشخص آخر فتح قفل الجهاز عند تقريبه من وجهك، حتى وأنت مغلق العينين.\n\nوكذلك، يمكن لشخص يشبهك كثيرًا، مثل شقيقك التوأم، فتح قفل الجهاز."</string>
+    <string name="security_settings_face_footer_description_class3" product="default" msgid="3460502249540215759"></string>
     <string name="security_settings_fingerprint_enroll_introduction_v3_message" msgid="2145273491174234191">"يمكنك استخدام بصمة الإصبع لفتح <xliff:g id="DEVICENAME">%s</xliff:g> أو لتأكيد هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات أو الموافقة على عملية شراء"</string>
     <string name="security_settings_fingerprint_enroll_introduction_consent_message" product="default" msgid="5101253231118659496">"يتم السماح لطفلك باستخدام بصمة إصبعه لفتح قفل هاتفه أو إثبات هويته. يتم استخدام هذه الميزة عند تسجيل الدخول إلى التطبيقات والموافقة على عملية شراء والمزيد."</string>
     <string name="security_settings_fingerprint_enroll_introduction_consent_message" product="tablet" msgid="3063978167545799342">"يتم السماح لطفلك باستخدام بصمة إصبعه لفتح قفل جهازه اللوحي أو إثبات هويته. يتم استخدام هذه الميزة عند تسجيل الدخول إلى التطبيقات والموافقة على عملية شراء والمزيد."</string>
@@ -164,22 +189,108 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet" msgid="8772005555323461143">"يمكنك أنت وطفلك حذف نموذج وصور بصمة إصبعه أو إيقاف ميزة \"فتح الجهاز ببصمة الإصبع\" في أي وقت في \"الإعدادات\". تظل صور بصمة الإصبع ونماذجها مخزّنة على الجهاز اللوحي إلى أن يتم حذفها."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="device" msgid="7254955922685507093">"يمكنك أنت وطفلك حذف نموذج وصور بصمة إصبعه أو إيقاف ميزة \"فتح الجهاز ببصمة الإصبع\" في أي وقت في \"الإعدادات\". تظل صور بصمة الإصبع ونماذجها مخزّنة على الجهاز إلى أن يتم حذفها."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="desktop" msgid="7254955922685507093">"يمكنك أنت وطفلك حذف نموذج وصور بصمة إصبعه أو إيقاف ميزة \"فتح الجهاز ببصمة الإصبع\" في أي وقت في \"الإعدادات\". تظل صور بصمة الإصبع ونماذجها مخزّنة على الجهاز إلى أن يتم حذفها."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="default" msgid="6272159089589340181">"يمكن فتح قفل هاتفك بدون قصدك، مثلاً عندما يضعه شخص على إصبعك."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="tablet" msgid="2420109998272019149">"يمكن فتح قفل جهازك اللوحي بدون أن تتعمد ذلك، مثلاً عندما يضعه شخص على إصبعك."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="device" msgid="5915844445830045866">"يمكن فتح قفل جهازك بدون أن تتعمد ذلك، مثلاً عندما يضعه شخص على إصبعك."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="desktop" msgid="5915844445830045866">"يمكن فتح قفل جهازك بدون أن تتعمد ذلك، مثلاً عندما يضعه شخص على إصبعك."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="default" msgid="6838578698434849838">"يمكن فتح قفل هاتفك بدون قصدك، مثلاً عندما يضعه شخص ما على إصبعك"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="tablet" msgid="7796353046744228477">"يمكن فتح قفل جهازك اللوحي بدون قصدك، مثلاً عندما يضعه شخص ما على إصبعك"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="device" msgid="5075445491909690772">"يمكن فتح قفل جهازك بدون قصدك، مثلاً عندما يضعه شخص ما على إصبعك"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="desktop" msgid="5075445491909690772">"يمكن فتح قفل جهازك بدون قصدك، مثلاً عندما يضعه شخص ما على إصبعك"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"يمكن فتح قفل هاتف طفلك بدون قصده، مثلاً عندما يضعه شخص على إصبعه."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"يمكن فتح قفل جهاز طفلك اللوحي بدون قصده، مثلاً عندما يضعه شخص على إصبع الطفل."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"يمكن فتح قفل جهاز طفلك بدون قصده، مثلاً عندما يضعه شخص على إصبع الطفل."</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="8309101436391515400">"يمكن فتح قفل جهاز طفلك بدون قصده، مثلاً عندما يضعه شخص على إصبع الطفل."</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"يمكن فتح قفل جهاز طفلك بدون قصده، مثلاً عندما يضع شخص إصبعه على أداة الاستشعار.\n\nللحصول على أفضل النتائج، يُرجى التأكّد من أنّ أداة استشعار بصمة الإصبع نظيفة وخالية من الأوساخ."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"يمكنك استخدام بصمة إصبعك لفتح قفل جهازك اللوحي أو إثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"يمكنك استخدام بصمة إصبعك لفتح قفل جهازك أو إثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"يمكنك استخدام بصمة إصبعك لفتح قفل هاتفك أو إثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات."</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="desktop" msgid="7398339851724524558">"يمكنك استخدام بصمة إصبعك لفتح قفل جهازك أو إثبات هويتك، مثلاً عند تسجيل الدخول إلى التطبيقات."</string>
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default" msgid="8536395298073746085">"يمكنك استخدام بصمة الإصبع لفتح قفل هاتفك أو الموافقة على عمليات الشراء.\n\nملاحظة: لا يمكنك استخدام بصمة الإصبع لفتح قفل هذا الجهاز. للحصول على المزيد من المعلومات، يُرجى التواصل مع مشرف المؤسسة."</string>
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="desktop" msgid="1449873608291132102">"يمكنك استخدام بصمة الإصبع لفتح قفل جهازك أو الموافقة على عمليات الشراء.\n\nملاحظة: لا يمكنك استخدام بصمة الإصبع لفتح قفل هذا الجهاز. للحصول على المزيد من المعلومات، يُرجى التواصل مع مشرف المؤسسة."</string>
+    <string name="security_settings_remoteauth_enroll_introduction_message" product="default" msgid="548895260855476885">"لفتح قفل هذا الهاتف بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً عندما لا يتم التعرّف على وجهك أو عندما تكون أصابعك مبتلة.\n\nيمكنك استخدام ساعتك لفتح قفل هذا الهاتف عند:"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_message" product="desktop" msgid="6975912914017982596">"لفتح قفل هذا الجهاز بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً عندما لا يتم التعرّف على وجهك أو عندما تكون أصابعك مبتلة.\n\nيمكنك استخدام ساعتك لفتح قفل هذا الجهاز عند:"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_lock_open" product="default" msgid="5036235531555790028">"يجب أن تكون ساعتك مفتوحة القفل وعلى معصمك وقريبة من هذا الهاتف. ما مِن حاجة إلى فتح قفل ساعتك مرة أخرى عندما تكون على معصمك."</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_lock_open" product="desktop" msgid="4379534816294081846">"يجب أن تكون ساعتك مفتوحة القفل وعلى معصمك وقريبة من هذا الجهاز. ما مِن حاجة إلى فتح قفل ساعتك مرة أخرى عندما تكون على معصمك."</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_notifications" product="default" msgid="8236871030056883849">"عندما يتم فتح قفل هذا الهاتف، سيصلك إشعار بذلك على ساعتك. وفي حال فتح قفله بدون قصد، يمكنك النقر على الإشعار لقفله مرّة أخرى."</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_notifications" product="desktop" msgid="1186235463250896267">"عندما يتم فتح قفل هذا الجهاز، سيصلك إشعار بذلك على ساعتك. وفي حال فتح قفله بدون قصد، يمكنك النقر على الإشعار لقفله مرّة أخرى."</string>
+    <string name="security_settings_remoteauth_enroll_finish_description" product="default" msgid="553477510982159386">"يمكنك الآن استخدام ساعتك لفتح قفل هذا الهاتف عند التمرير سريعًا للأعلى على شاشة القفل أو النقر على أحد الإشعارات"</string>
+    <string name="security_settings_remoteauth_enroll_finish_description" product="desktop" msgid="7745250450395684994">"يمكنك الآن استخدام ساعتك لفتح قفل هذا الجهاز عند التمرير سريعًا للأعلى على شاشة القفل أو النقر على أحد الإشعارات"</string>
+    <string name="security_settings_remoteauth_settings_description" product="default" msgid="507676718189793752">"يمكنك استخدام ساعتك لفتح قفل هذا الهاتف عند التمرير سريعًا للأعلى على شاشة القفل أو النقر على أحد الإشعارات"</string>
+    <string name="security_settings_remoteauth_settings_description" product="desktop" msgid="4266751960630500666">"يمكنك استخدام ساعتك لفتح قفل هذا الجهاز عند التمرير سريعًا للأعلى على شاشة القفل أو النقر على أحد الإشعارات"</string>
+    <string name="security_settings_remoteauth_settings_info_footer" product="default" msgid="7176165099467997157">"لاستخدام ميزة \"فتح الهاتف من الساعة\"، يجب أن تكون ساعتك مفتوحة القفل وعلى معصمك وقريبة من هذا الهاتف ومتصلة به. في حال انقطاع الاتصال بينهما، سيكون عليك فتح قفل الهاتف لاستخدام ميزة \"فتح الهاتف من الساعة\".\n\nملاحظة مهمّة:\nيمكنك إعداد ساعة واحدة فقط في كل مرّة. ولإضافة ساعة أخرى، يجب إزالة الساعة الحالية أولاً."</string>
+    <string name="security_settings_remoteauth_settings_info_footer" product="desktop" msgid="4888346924492807836">"لاستخدام ميزة \"فتح الهاتف من الساعة\"، يجب أن تكون ساعتك مفتوحة القفل وعلى معصمك وقريبة من هذا الجهاز ومتصلة به. في حال انقطاع الاتصال بينهما، سيكون عليك فتح قفل الجهاز قبل استخدام ميزة \"فتح الهاتف من الساعة\".\n\nملاحظة مهمّة:\nيمكنك إعداد ساعة واحدة فقط في كل مرّة. ولإضافة ساعة أخرى، يجب إزالة الساعة الحالية أولاً."</string>
     <string name="biometric_settings_hand_back_to_guardian" product="tablet" msgid="9034560319613439593">"عليك إعادة الجهاز اللوحي إلى أحد الوالدَين."</string>
     <string name="biometric_settings_hand_back_to_guardian" product="device" msgid="2149647165743006307">"عليك إعادة الجهاز إلى أحد الوالدَين."</string>
     <string name="biometric_settings_hand_back_to_guardian" product="default" msgid="2060265104488529949">"عليك إعادة الهاتف إلى أحد الوالدين."</string>
     <string name="biometric_settings_hand_back_to_guardian" product="desktop" msgid="2149647165743006307">"عليك إعادة الجهاز إلى أحد الوالدَين."</string>
+    <string name="biometric_settings_intro_with_activeunlock" product="default" msgid="8858463763101227881">"في حال إعداد ميزتَي فتح الجهاز ببصمة الوجه وببصمة الإصبع، سيُطلب منك إدخال بصمة إصبعك عند ارتدائك لكمامة أو تواجُدك في منطقة مظلمة.\n\nلفتح قفل هاتفك بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً عندما تكون أصابعك مبتلة أو في حال لم يتم التعرّف على وجهك."</string>
+    <string name="biometric_settings_intro_with_activeunlock" product="desktop" msgid="8647938561672414067">"في حال إعداد ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\"، سيُطلب منك إدخال بصمة إصبعك عند ارتدائك لكمامة أو تواجُدك في منطقة مظلمة.\n\nلفتح قفل جهازك بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً عندما تكون أصابعك مبتلة أو في حال لم يتم التعرّف على وجهك."</string>
+    <string name="biometric_settings_intro_with_fingerprint" product="default" msgid="7057949977059277103">"لفتح قفل هاتفك بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً في حال لم يتم التعرّف على بصمة إصبعك."</string>
+    <string name="biometric_settings_intro_with_fingerprint" product="desktop" msgid="3405074735777726953">"لفتح قفل جهازك بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً في حال لم يتم التعرّف على بصمة إصبعك."</string>
+    <string name="biometric_settings_intro_with_face" product="default" msgid="2726655588847229283">"لفتح قفل هاتفك بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً في حال لم يتم التعرّف على وجهك."</string>
+    <string name="biometric_settings_intro_with_face" product="desktop" msgid="1265319569297304712">"لفتح قفل جهازك بطريقة أخرى سهلة، يمكنك استخدام ميزة \"فتح الهاتف من الساعة\"، مثلاً في حال لم يتم التعرّف على وجهك."</string>
+    <string name="biometric_settings_intro" product="default" msgid="1110080686857635531">"في حال إعداد ميزتَي فتح الجهاز ببصمة الوجه وببصمة الإصبع، سيُطلب منك إدخال بصمة إصبعك عند ارتدائك لكمامة أو تواجُدك في منطقة مظلمة"</string>
+    <string name="biometric_settings_intro" product="desktop" msgid="5958563780867026412">"في حال إعداد ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\"، سيُطلب منك إدخال بصمة إصبعك عند ارتدائك لكمامة أو تواجُدك في منطقة مظلمة"</string>
+    <string name="biometric_settings_use_biometric_unlock_phone" product="default" msgid="3409316849691305012">"فتح قفل الهاتف"</string>
+    <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"فتح قفل الجهاز"</string>
+    <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"لقد اخترت استخدام بصمة الإصبع كوسيلة لفتح قفل هاتفك. إذا تخطيت ذلك الآن، فسيكون عليك إعداده لاحقًا. لن يستغرق منك الإعداد سوى دقيقة تقريبًا."</string>
+    <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"لقد اخترت استخدام بصمة الإصبع كوسيلة لفتح قفل جهازك. إذا تخطيت ذلك الآن، فسيكون عليك إعداده لاحقًا. لن يستغرق منك الإعداد سوى دقيقة تقريبًا."</string>
+    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"يحمي النقش هاتفك في حال فقدانه أو سرقته"</string>
+    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"يحمي النقش جهازك في حال فقدانه أو سرقته"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"يحمي النقش جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"يحمي النقش هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"يحمي النقش جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك، وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته"</string>
+    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته"</string>
+    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"يحمي رقم التعريف الشخصي هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك، وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"يحمي رقم التعريف الشخصي جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته"</string>
+    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته"</string>
+    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا أيضًا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. ولن يمكنك استخدام بصمة الإصبع للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"تحمي كلمة المرور هاتفك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك. وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
+    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"تحمي كلمة المرور جهازك في حال فقدانه أو سرقته.<xliff:g id="EMPTY_LINE">
+
+</xliff:g>سيؤدي هذا إلى حذف نموذج بصمة الإصبع المُخزَّن على جهازك، وسيتم أيضًا حذف نموذج وجهك نهائيًا وبشكلٍ آمن. ولن يمكنك استخدام وجهك أو بصمة إصبعك للمصادقة في التطبيقات."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"لن يتم تفعيل ميزات حماية الجهاز. ولن تتمكن من منع الآخرين من استخدام هذا الجهاز اللوحي في حالة فقدانه أو سرقته أو إعادة ضبطه."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"لن يتم تفعيل ميزات حماية الجهاز. ولن تتمكن من منع الآخرين من استخدام هذا الجهاز في حالة فقدانه أو سرقته أو إعادة ضبطه."</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"لن يتم تفعيل ميزات حماية الجهاز. ولن تتمكن من منع الآخرين من استخدام هذا الهاتف في حالة فقدانه أو سرقته أو إعادة ضبطه."</string>
@@ -233,9 +344,9 @@
     <string name="lock_screen_pin_skip_face_message" product="default" msgid="358903382559327157">"يجب ضبط رقم تعريف شخصي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nيحمي رقم التعريف الشخصي الهاتف في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_pattern_skip_face_message" product="default" msgid="6400426500859622964">"يجب ضبط نقش لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nيحمي النقش الهاتف في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_password_skip_face_message" product="default" msgid="1555954661782997039">"يجب ضبط كلمة مرور لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nتحمي كلمة المرور الهاتف في حال فقدانه أو سرقته."</string>
-    <string name="lock_screen_pin_skip_face_message" product="desktop" msgid="1932467886606343431">"يجب ضبط رقم تعريف شخصي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nيحمي رقم التعريف الشخصي الجهاز في حال فقدانه أو سرقته."</string>
-    <string name="lock_screen_pattern_skip_face_message" product="desktop" msgid="3670112640345602511">"يجب ضبط نقش لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nيحمي النقش الجهاز في حال فقدانه أو سرقته."</string>
-    <string name="lock_screen_password_skip_face_message" product="desktop" msgid="256847653854178247">"يجب ضبط كلمة مرور لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nتحمي كلمة المرور الجهاز في حال فقدانه أو سرقته."</string>
+    <string name="lock_screen_pin_skip_face_message" product="desktop" msgid="6077624122176446307">"يجب ضبط رقم تعريف شخصي لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nيحمي رقم التعريف الشخصي الجهاز في حال فقدانه أو سرقته."</string>
+    <string name="lock_screen_pattern_skip_face_message" product="desktop" msgid="7817325312874210218">"يجب ضبط نقش لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nيحمي النقش الجهاز في حال فقدانه أو سرقته."</string>
+    <string name="lock_screen_password_skip_face_message" product="desktop" msgid="865444733831491817">"يجب ضبط كلمة مرور لإعداد ميزة \"فتح الجهاز ببصمة الوجه\".\n\nتحمي كلمة المرور الجهاز في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_pin_skip_biometrics_message" product="tablet" msgid="6016574209955764097">"يجب ضبط رقم تعريف شخصي لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nيحمي رقم التعريف الشخصي الجهاز اللوحي في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_pattern_skip_biometrics_message" product="tablet" msgid="5193008948766756870">"يجب ضبط نقش لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nيحمي النقش الجهاز اللوحي في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_password_skip_biometrics_message" product="tablet" msgid="2157871617774498976">"يجب ضبط كلمة مرور لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nتحمي كلمة المرور الجهاز اللوحي في حال فقدانه أو سرقته."</string>
@@ -245,10 +356,10 @@
     <string name="lock_screen_pin_skip_biometrics_message" product="default" msgid="6614355211073480369">"يجب ضبط رقم تعريف شخصي لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nيحمي رقم التعريف الشخصي الهاتف في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_pattern_skip_biometrics_message" product="default" msgid="969489650005656159">"يجب ضبط نقش لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nيحمي النقش الهاتف في حال فقدانه أو سرقته."</string>
     <string name="lock_screen_password_skip_biometrics_message" product="default" msgid="2934343185175325368">"يجب ضبط كلمة مرور لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nتحمي كلمة المرور الهاتف في حال فقدانه أو سرقته."</string>
-    <string name="lock_screen_pin_skip_biometrics_message" product="desktop" msgid="3023595865822720071">"يجب ضبط رقم تعريف شخصي لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nيحمي رقم التعريف الشخصي الجهاز في حال فقدانه أو سرقته."</string>
-    <string name="lock_screen_pattern_skip_biometrics_message" product="desktop" msgid="3039110875534893916">"يجب ضبط نقش لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nيحمي النقش الجهاز في حال فقدانه أو سرقته."</string>
-    <string name="lock_screen_password_skip_biometrics_message" product="desktop" msgid="6506194961404887073">"يجب ضبط كلمة مرور لإعداد ميزتَي \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".\n\nتحمي كلمة المرور الجهاز في حال فقدانه أو سرقته."</string>
-    <string name="fingerprint_v2_delete_message" product="default" msgid="8723083814238510088">"يؤدي هذا الإجراء إلى حذف النموذج والصور المرتبطة ببصمة الإصبع \"<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>\"، والتي تم تخزينها على هاتفك"</string>
+    <string name="lock_screen_pin_skip_biometrics_message" product="desktop" msgid="589104020540379702">"يجب ضبط رقم تعريف شخصي لإعداد ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\".\n\nيحمي رقم التعريف الشخصي الجهاز في حال فقدانه أو سرقته."</string>
+    <string name="lock_screen_pattern_skip_biometrics_message" product="desktop" msgid="753887465655237435">"يجب ضبط نقش لإعداد ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\".\n\nيحمي النقش الجهاز في حال فقدانه أو سرقته."</string>
+    <string name="lock_screen_password_skip_biometrics_message" product="desktop" msgid="5347114264507215823">"يجب ضبط كلمة مرور لإعداد ميزتَي \"فتح الجهاز ببصمة الوجه\" و\"فتح الجهاز ببصمة الإصبع\".\n\nتحمي كلمة المرور الجهاز في حال فقدانه أو سرقته."</string>
+    <string name="fingerprint_v2_delete_message" product="default" msgid="8723083814238510088">"يؤدي هذا الإجراء إلى حذف النموذج والصور المرتبطة ببصمة الإصبع \"<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>\" والمخزّنة على هاتفك"</string>
     <string name="fingerprint_v2_delete_message" product="tablet" msgid="527375244730792698">"يؤدي هذا الإجراء إلى حذف النموذج والصور المرتبطة ببصمة الإصبع \"<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>\"، والتي تم تخزينها على جهازك اللوحي"</string>
     <string name="fingerprint_v2_delete_message" product="device" msgid="4549780655045100171">"يؤدي هذا الإجراء إلى حذف النموذج والصور المرتبطة ببصمة الإصبع \"<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>\"، والتي تم تخزينها على جهازك"</string>
     <string name="fingerprint_v2_delete_message" product="desktop" msgid="4549780655045100171">"يؤدي هذا الإجراء إلى حذف النموذج والصور المرتبطة ببصمة الإصبع \"<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>\"، والتي تم تخزينها على جهازك"</string>
@@ -271,6 +382,8 @@
     <string name="encrypt_title" product="tablet" msgid="8915795247786124547">"تشفير الجهاز اللوحي"</string>
     <string name="encrypt_title" product="default" msgid="511146128799853404">"تشفير الهاتف"</string>
     <string name="encrypt_title" product="desktop" msgid="7536236095337188236">"تشفير بيانات الجهاز"</string>
+    <string name="suggested_lock_settings_title" product="default" msgid="2717909185701554381">"تأمين هاتفك"</string>
+    <string name="suggested_lock_settings_title" product="desktop" msgid="2170600598362998798">"تأمين جهازك"</string>
     <string name="suggested_lock_settings_summary" product="tablet" msgid="8821254377043173267">"ضبط قفل شاشة لحماية الجهاز اللوحي"</string>
     <string name="suggested_lock_settings_summary" product="device" msgid="4863929838844014122">"ضبط قفل شاشة لحماية الجهاز"</string>
     <string name="suggested_lock_settings_summary" product="default" msgid="8050809409337082738">"ضبط قفل شاشة لحماية الهاتف"</string>
@@ -294,7 +407,7 @@
     <string name="bluetooth_unpair_dialog_with_associations_body" product="default" msgid="5994849277385675452">"لن يتم إقران هاتفك بعد الآن بجهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\". ولن يدير تطبيق \"<xliff:g id="APP_NAME">%2$s</xliff:g>\" الجهاز بعد الآن"</string>
     <string name="bluetooth_unpair_dialog_with_associations_body" product="tablet" msgid="1783141603173138886">"لن يتم إقران جهازك اللوحي بعد الآن بجهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\". ولن يدير تطبيق \"<xliff:g id="APP_NAME">%2$s</xliff:g>\" الجهاز بعد الآن"</string>
     <string name="bluetooth_unpair_dialog_with_associations_body" product="device" msgid="4096203730149218837">"لن يتم إقران جهازك بعد الآن بجهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\". ولن يدير تطبيق \"<xliff:g id="APP_NAME">%2$s</xliff:g>\" الجهاز بعد الآن"</string>
-    <string name="bluetooth_unpair_dialog_with_associations_body" product="desktop" msgid="4096203730149218837">"لن يتم إقران جهازك بعد الآن بجهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\". ولن يدير تطبيق \"<xliff:g id="APP_NAME">%2$s</xliff:g>\" الجهاز بعد الآن"</string>
+    <string name="bluetooth_unpair_dialog_with_associations_body" product="desktop" msgid="6878153881802282771">"لن يتم إقران جهازك بعد الآن بجهاز \"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>\"، ولن يدير \"<xliff:g id="APP_NAME">%2$s</xliff:g>\" جهاز \"<xliff:g id="DEVICE_NAME_1">%1$s</xliff:g>\" بعد الآن"</string>
     <string name="virtual_device_forget_dialog_body" product="default" msgid="2373694955133298944">"لن يكون جهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" متصلاً بهذا الهاتف بعد الآن. وفي حال المتابعة، قد تتوقف بعض التطبيقات وعمليات بثّها عن العمل."</string>
     <string name="virtual_device_forget_dialog_body" product="tablet" msgid="6223163028932322388">"لن يكون جهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" متصلاً بهذا الجهاز اللوحي بعد الآن. وفي حال المتابعة، قد تتوقف بعض التطبيقات وعمليات بثّها عن العمل."</string>
     <string name="virtual_device_forget_dialog_body" product="device" msgid="1888180822338607328">"لن يكون جهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\" متصلاً بهذا الجهاز بعد الآن. وفي حال المتابعة، قد تتوقف بعض التطبيقات وعمليات بثّها عن العمل."</string>
@@ -303,13 +416,15 @@
     <string name="virtual_device_details_footer_title" product="tablet" msgid="1049988675804747535">"في حال حذف جهاز \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"، لن يكون مرتبطًا بهذا الجهاز اللوحي بعد ذلك. وستتم إزالة بعض الأذونات، وقد تتوقف بعض التطبيقات وعمليات بثّها عن العمل."</string>
     <string name="virtual_device_details_footer_title" product="device" msgid="7548402204973923744">"في حال حذف \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"، لن يكون مرتبطًا بهذا الجهاز بعد ذلك. وستتم إزالة بعض الأذونات، وقد تتوقف بعض التطبيقات وعمليات بثّها عن العمل."</string>
     <string name="virtual_device_details_footer_title" product="desktop" msgid="7548402204973923744">"في حال حذف \"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>\"، لن يكون مرتبطًا بهذا الجهاز بعد ذلك. وستتم إزالة بعض الأذونات، وقد تتوقف بعض التطبيقات وعمليات بثّها عن العمل."</string>
-    <string name="nfc_secure_toggle_summary" product="default" msgid="3515508978581011683">"‏السماح باستخدام NFC عندما تكون الشاشة مفتوحة فقط"</string>
+    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"السماح بالدفع بدون تلامس الأجهزة عندما تكون الشاشة مفتوحة فقط"</string>
     <string name="wifi_add_app_single_network_summary" product="default" msgid="7742934005022827107">"يريد التطبيق <xliff:g id="APPNAME">%1$s</xliff:g> حفظ شبكة على هاتفك."</string>
     <string name="wifi_add_app_single_network_summary" product="tablet" msgid="93466057231937113">"يريد تطبيق <xliff:g id="APPNAME">%1$s</xliff:g> حفظ شبكة على جهازك اللوحي."</string>
     <string name="wifi_add_app_single_network_summary" product="desktop" msgid="2116663141004049983">"يريد تطبيق \"<xliff:g id="APPNAME">%1$s</xliff:g>\" حفظ شبكة على جهازك"</string>
     <string name="wifi_add_app_networks_summary" product="default" msgid="7014504084783236696">"يريد التطبيق <xliff:g id="APPNAME">%1$s</xliff:g> حفظ هذه الشبكات على هاتفك."</string>
     <string name="wifi_add_app_networks_summary" product="tablet" msgid="6433255556506891439">"يريد تطبيق <xliff:g id="APPNAME">%1$s</xliff:g> حفظ هذه الشبكات على جهازك اللوحي."</string>
     <string name="wifi_add_app_networks_summary" product="desktop" msgid="4238956725252527159">"يريد تطبيق \"<xliff:g id="APPNAME">%1$s</xliff:g>\" حفظ هذه الشبكات على جهازك"</string>
+    <string name="wifi_hidden_network_warning" product="default" msgid="5069866459200615493">"إذا لم يكن جهاز التوجيه يبث معرّف شبكة وسيتم الاتصال به في المستقبل، يمكنك ضبط الشبكة كشبكة مخفية.\n\nقد يشكّل هذا الإجراء خطرًا أمنيًا لأنّ هاتفك سيبث إشارته بانتظام للعثور على الشبكة.\n\nلن يؤدي ضبط الشبكة كشبكة مخفية إلى تغيير إعدادات جهاز التوجيه."</string>
+    <string name="wifi_hidden_network_warning" product="desktop" msgid="1145969827779463554">"إذا لم يكن جهاز التوجيه يبث معرّف شبكة وسيتم الاتصال به في المستقبل، يمكنك ضبط الشبكة كشبكة مخفية.\n\nقد يشكّل هذا الإجراء خطرًا أمنيًا لأنّ جهازك سيبث إشارته بانتظام للعثور على الشبكة.\n\nلن يؤدي ضبط الشبكة كشبكة مخفية إلى تغيير إعدادات جهاز التوجيه."</string>
     <string name="auto_rotate_screen_summary" product="default" msgid="5562937346878935483">"يمكنك ضبط اتجاه الشاشة تلقائيًا عند تحريك الهاتف عموديًا وأفقيًا"</string>
     <string name="auto_rotate_screen_summary" product="tablet" msgid="3163709742477804994">"يمكنك ضبط اتجاه الشاشة تلقائيًا عند تحريك جهازك اللوحي عموديًا وأفقيًا."</string>
     <string name="auto_rotate_screen_summary" product="desktop" msgid="3805199344834364732">"يمكنك ضبط اتجاه الشاشة تلقائيًا عند تحريك الجهاز عموديًا وأفقيًا"</string>
@@ -319,12 +434,15 @@
     <string name="sim_lock_off" product="tablet" msgid="4619320846576958981">"‏يلزم إدخال رمز PIN لاستخدام الجهاز اللوحي"</string>
     <string name="sim_lock_off" product="default" msgid="2064502270875375541">"يتطلّب إدخال رقم التعريف الشخصي لاستخدام الهاتف"</string>
     <string name="sim_lock_off" product="desktop" msgid="903164661366964150">"‏يلزم إدخال رقم PIN لاستخدام الجهاز"</string>
-    <string name="status_number" product="tablet" msgid="6746773328312218158">"‏MDN (رقم دليل الجوال)"</string>
     <string name="status_number" product="default" msgid="2333455505912871374">"رقم الهاتف"</string>
-    <string name="status_number_sim_slot" product="tablet" msgid="2595836594107617972">"‏معرّف MDN (المنفذ %1$d لشريحة SIM)"</string>
-    <string name="status_number_sim_slot" product="default" msgid="7154930998382872847">"‏رقم الهاتف (المنفذ %1$d لشريحة SIM)"</string>
-    <string name="status_number_sim_status" product="tablet" msgid="9003886361856568694">"‏رقم دليل الجوّال على SIM"</string>
+    <string name="status_number" product="tablet" msgid="2610169120378692971">"‏رقم MSISDN"</string>
+    <string name="status_number" product="desktop" msgid="2610169120378692971">"‏رقم MSISDN"</string>
+    <string name="status_number_sim_slot" product="default" msgid="8033783200178721660">"‏رقم الهاتف ‎%1$d"</string>
+    <string name="status_number_sim_slot" product="tablet" msgid="105938472243665656">"‏رقم MSISDN للجهاز \"%1$d\""</string>
+    <string name="status_number_sim_slot" product="desktop" msgid="105938472243665656">"‏رقم MSISDN للجهاز \"%1$d\""</string>
     <string name="status_number_sim_status" product="default" msgid="7536755538266735352">"‏رقم الهاتف على شريحة SIM"</string>
+    <string name="status_number_sim_status" product="tablet" msgid="3380909445549639752">"‏رقم MSISDN على شريحة SIM"</string>
+    <string name="status_number_sim_status" product="desktop" msgid="3380909445549639752">"‏رقم MSISDN على شريحة SIM"</string>
     <string name="storage_wizard_init_v2_internal_title" product="tablet" msgid="2049551739429034707">"‏تهيئة بطاقة SD كوحدة تخزين داخلية"</string>
     <string name="storage_wizard_init_v2_internal_summary" product="tablet" msgid="6130017080675241337">"‏يمكنك تخزين التطبيقات والوسائط لاستخدامها على هذا الجهاز اللوحي فقط. &lt;a href=https://support.google.com/android/answer/12153449&gt;تعرَّف على مزيد من المعلومات حول ضبط إعدادات بطاقة SD&lt;/a&gt;."</string>
     <string name="storage_wizard_init_v2_internal_action" product="tablet" msgid="560506072518373839">"تهيئة"</string>
@@ -341,9 +459,10 @@
     <string name="storage_wizard_migrate_v2_checklist_battery" product="default" msgid="8041162611685970218">"احرص على شحن هذا الهاتف"</string>
     <string name="storage_wizard_migrate_v2_checklist_battery" product="desktop" msgid="3166603241842968388">"يُرجى إبقاء هذا الجهاز موصولاً بالشاحن"</string>
     <string name="main_clear_desc" product="tablet" msgid="5778614597513856716">"‏سيؤدي هذا إلى محو جميع البيانات من "<b>"وحدة التخزين الداخلية"</b>" لجهازك اللوحي، بما في ذلك:\n\n"<li>"حسابك على Google"</li>\n<li>"بيانات وإعدادات النظام والتطبيقات"</li>\n<li>"التطبيقات التي تم تنزيلها"</li></string>
-    <string name="main_clear_desc" product="default" msgid="1888412491866186706">"‏سيؤدي هذا إلى محو جميع البيانات من "<b>"وحدة التخزين الداخلية"</b>" لهاتفك، بما في ذلك:\n\n"<li>"حسابك على Google"</li>\n<li>"بيانات وإعدادات النظام والتطبيقات"</li>\n<li>"التطبيقات التي تم تنزيلها"</li></string>
+    <string name="main_clear_desc" product="default" msgid="1888412491866186706">"‏سيتم محو جميع البيانات من "<b>"وحدة التخزين الداخلية"</b>" في هاتفك، بما في ذلك:\n\n"<li>"حسابك على Google"</li>\n<li>"بيانات وإعدادات النظام والتطبيقات"</li>\n<li>"التطبيقات التي نزّلتها"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"‏سيؤدي هذا الإجراء إلى محو جميع البيانات من "<b>"وحدة التخزين الداخلية"</b>" لجهازك، بما في ذلك:\n\n"<li>"حسابك على Google"</li>\n<li>"بيانات وإعدادات النظام والتطبيقات"</li>\n<li>"التطبيقات التي تم تنزيلها"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"الحسابات المسجَّل الدخول إليها حاليًا:\n"</string>
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\nالحساب المسجَّل الدخول إليه حاليًا:\n}zero{\n\nالحسابات المسجَّل الدخول إليها حاليًا:\n}two{\n\nالحسابان المسجَّل الدخول إليهما حاليًا:\n}few{\n\nالحسابات المسجَّل الدخول إليها حاليًا:\n}many{\n\nالحسابات المسجَّل الدخول إليها حاليًا:\n}other{\n\nالحسابات المسجَّل الدخول إليها حاليًا:\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"هناك مستخدمون آخرون موجودون على هذا الجهاز.\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">"‏\n\nلمحو الموسيقى والصور وبيانات المستخدم الأخرى أيضًا، يجب محو بيانات "<b>"وحدة تخزين USB"</b>"."</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">"‏\n\nلمحو الموسيقى والصور وبيانات المستخدم الأخرى أيضًا، يجب محو بيانات "<b>"بطاقة SD"</b>"."</string>
@@ -365,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"مشاركة اتصال الإنترنت من الجهاز اللوحي عبر إيثرنت"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"مشاركة اتصال الإنترنت على الجهاز باستخدام إيثرنت"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"مشاركة اتصال الإنترنت على الجهاز باستخدام إيثرنت"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"يمكنك استخدام نقطة الاتصال وميزة التوصيل لتوفير اتصال إنترنت للأجهزة الأخرى من خلال اتصال البيانات، كما يمكن للتطبيقات إنشاء نقطة اتصال لمشاركة المحتوى مع الأجهزة المجاورة."</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"يمكنك استخدام نقطة الاتصال والتوصيل لتوفير اتصال بالإنترنت للأجهزة الأخرى من خلال اتصال الشبكة، كما يمكن للتطبيقات إنشاء نقطة اتصال لمشاركة المحتوى مع الأجهزة المجاورة."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"‏يمكنك استخدام نقطة الاتصال والتوصيل لتزويد الأجهزة الأخرى باتصال الإنترنت إمّا من خلال شبكة Wi‑Fi أو بيانات الجوّال. ويمكن للتطبيقات أيضًا إنشاء نقطة اتصال لمشاركة المحتوى مع الأجهزة المجاورة."</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"يمكنك استخدام نقطة الاتصال والتوصيل لتوفير اتصال بالإنترنت للأجهزة الأخرى من خلال اتصال الشبكة، كما يمكن للتطبيقات إنشاء نقطة اتصال لمشاركة المحتوى مع الأجهزة المجاورة."</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"لمحة عن الجهاز اللوحي"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"لمحة عن الهاتف"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"لمحة عن الجهاز"</string>
@@ -380,12 +503,14 @@
     <string name="testing_phone_info" product="tablet" msgid="8267746802132630741">"معلومات الجهاز اللوحي"</string>
     <string name="testing_phone_info" product="default" msgid="7507506297352160191">"معلومات الهاتف"</string>
     <string name="testing_phone_info" product="desktop" msgid="3607717850300762272">"معلومات الجهاز"</string>
-    <string name="accessibility_text_reading_confirm_dialog_message" product="default" msgid="1773409172676594981">"ستتم إعادة ضبط إعداداتك المفضّلة لحجم الشاشة والنص على الإعدادات الأصلية للهاتف."</string>
+    <string name="accessibility_text_reading_confirm_dialog_message" product="default" msgid="1773409172676594981">"ستتم إعادة ضبط إعداداتك المفضّلة لحجم العرض والنص على الإعدادات الأصلية للهاتف."</string>
     <string name="accessibility_text_reading_confirm_dialog_message" product="tablet" msgid="2547948891207211388">"ستتم إعادة ضبط إعداداتك المفضّلة لحجم الشاشة والنص على الإعدادات الأصلية للجهاز اللوحي"</string>
     <string name="accessibility_text_reading_confirm_dialog_message" product="desktop" msgid="4248088107680338580">"ستتم إعادة ضبط إعداداتك المفضّلة لحجم الشاشة والنص على الإعدادات الأصلية للجهاز"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="default" msgid="5234458848997942613">"يمكنك تحديد كيف تظهر الألوان على هاتفك"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="tablet" msgid="5300401841391736534">"يمكنك تعديل كيفية عرض الألوان على جهازك اللوحي."</string>
     <string name="accessibility_daltonizer_about_intro_text" product="desktop" msgid="8908526728447739478">"تعديل كيفية عرض الألوان على جهازك"</string>
+    <string name="accessibility_hearing_device_ringtone_alarm_routing_title" product="default" msgid="6245455325032243921">"نغمات الرنين والمنبّهات"</string>
+    <string name="accessibility_hearing_device_ringtone_alarm_routing_title" product="desktop" msgid="1096901437012239116">"المنبّهات"</string>
     <string name="reduce_bright_colors_preference_subtitle" product="default" msgid="9162440023310121356">"‏يمكن الاستفادة من ميزة \"زيادة تعتيم الشاشة\" عندما: &lt;ol&gt; &lt;li&gt; تكون أقلّ درجة سطوع تلقائية على هاتفك لا تزال ساطعة للغاية&lt;/li&gt; &lt;li&gt; تستخدم هاتفك في الظلام، مثلاً في الليل أو في غرفة مظلمة قبل النوم&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="reduce_bright_colors_preference_subtitle" product="tablet" msgid="5747242697890472822">"‏يمكن الاستفادة من ميزة \"زيادة تعتيم الشاشة\" عندما: &lt;ol&gt; &lt;li&gt; تكون أقلّ درجة سطوع تلقائية في جهازك اللوحي غير كافية&lt;/li&gt; &lt;li&gt; تستخدم جهازك اللوحي في الظلام، مثلاً عندما تستخدمه ليلاً أو في غرفة مظلمة قبل النوم&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="reduce_bright_colors_preference_subtitle" product="desktop" msgid="3114657547062643684">"‏الحالات التي يمكن فيها الاستفادة من ميزة \"زيادة تعتيم الشاشة\": &lt;ol&gt; &lt;li&gt; إذا كانت أقلّ درجة سطوع تلقائية في جهازك ساطعة للغاية&lt;/li&gt; &lt;li&gt; إذا كان يتم استخدام الجهاز في الظلام، مثلاً في الليل أو في غرفة مظلمة قبل النوم&lt;/li&gt; &lt;/ol&gt;"</string>
@@ -481,9 +606,12 @@
     <string name="lockscreen_trivial_controls_summary" product="default" msgid="42562533085885152">"بدون فتح قفل هاتفك"</string>
     <string name="lockscreen_trivial_controls_summary" product="tablet" msgid="9052068482124729345">"بدون فتح قفل جهازك اللوحي"</string>
     <string name="lockscreen_trivial_controls_summary" product="desktop" msgid="8183513643394359332">"بدون فتح قفل جهازك"</string>
-    <string name="device_supervision_switch_title" product="default" msgid="5711051584668311080">"عناصر التحكّم في هذا الهاتف"</string>
-    <string name="device_supervision_switch_title" product="tablet" msgid="5400384750840247844">"عناصر التحكّم في هذا الجهاز اللوحي"</string>
-    <string name="device_supervision_switch_title" product="desktop" msgid="2140192989162020111">"عناصر التحكّم في هذا الجهاز"</string>
+    <string name="device_supervision_features_title" product="default" msgid="8612616791672564436">"عناصر التحكّم في هذا الهاتف"</string>
+    <string name="device_supervision_features_title" product="tablet" msgid="8301949957844501200">"عناصر التحكّم في هذا الجهاز اللوحي"</string>
+    <string name="device_supervision_features_title" product="desktop" msgid="5041758196166273467">"عناصر التحكّم في هذا الجهاز"</string>
+    <string name="supervision_apps_managing_this_device_title" product="default" msgid="8369485156586947413">"التطبيقات التي تدير هذا الهاتف"</string>
+    <string name="supervision_apps_managing_this_device_title" product="tablet" msgid="1795086998459265754">"التطبيقات التي تدير هذا الجهاز اللوحي"</string>
+    <string name="supervision_apps_managing_this_device_title" product="desktop" msgid="3365839381660880395">"التطبيقات التي تدير هذا الجهاز"</string>
     <string name="supervision_pin_length_message" product="default" msgid="7142997986515800901">"{count,plural, =1{يُرجى إدخال رقم تعريف شخصي يتضمّن رقمًا واحدًا على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الهاتف.}zero{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقم على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الهاتف.}two{يُرجى إدخال رقم تعريف شخصي يتضمّن رقمين على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الهاتف.}few{يُرجى إدخال رقم تعريف شخصي يتضمّن # أرقام على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الهاتف.}many{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقمًا على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الهاتف.}other{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقم على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الهاتف.}}"</string>
     <string name="supervision_pin_length_message" product="tablet" msgid="1772471880165492225">"{count,plural, =1{يُرجى إدخال رقم تعريف شخصي يتضمّن رقمًا واحدًا على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز اللوحي.}zero{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقم على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز اللوحي.}two{يُرجى إدخال رقم تعريف شخصي يتضمّن رقمين على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز اللوحي.}few{يُرجى إدخال رقم تعريف شخصي يتضمّن # أرقام على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز اللوحي.}many{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقمًا على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز اللوحي.}other{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقم على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز اللوحي.}}"</string>
     <string name="supervision_pin_length_message" product="desktop" msgid="7689193597679628648">"{count,plural, =1{يُرجى إدخال رقم تعريف شخصي يتضمّن رقمًا واحدًا على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز.}zero{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقم على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز.}two{يُرجى إدخال رقم تعريف شخصي يتضمّن رقمين على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز.}few{يُرجى إدخال رقم تعريف شخصي يتضمّن # أرقام على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز.}many{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقمًا على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز.}other{يُرجى إدخال رقم تعريف شخصي يتضمّن # رقم على الأقل، مع العِلم بأنّه سيُستخدم لإدارة عناصر التحكّم على هذا الجهاز.}}"</string>
@@ -493,12 +621,18 @@
     <string name="supervision_delete_pin_confirm_message" product="default" msgid="4142432379507014709">"سيتم حذف رقم التعريف الشخصي لأدوات رقابة الأهل نهائيًا. وسيتم إيقاف أي من الأدوات التي أعددتها للمستخدمين على هذا الهاتف باستخدام رقم التعريف الشخصي هذا."</string>
     <string name="supervision_delete_pin_confirm_message" product="tablet" msgid="3676061526109959657">"سيتم حذف رقم التعريف الشخصي لأدوات رقابة الأهل نهائيًا. ولن يتم تطبيق أي من أدوات رقابة الأهل التي تم إعدادها للمستخدمين على الجهاز اللوحي هذا باستخدام رقم التعريف الشخصي هذا."</string>
     <string name="supervision_delete_pin_confirm_message" product="desktop" msgid="9122403113168273844">"سيتم حذف رقم التعريف الشخصي لأدوات رقابة الأهل نهائيًا. ولن يتم تطبيق أي من أدوات رقابة الأهل التي تم إعدادها للمستخدمين على هذا الجهاز باستخدام رقم التعريف الشخصي هذا."</string>
+    <string name="supervision_multiple_providers_delete_pin_confirm_message" product="default" msgid="7121239686502410611">"سيتم حذف رقم التعريف الشخصي لميزة أدوات رقابة الأهل. سيظل بإمكانك إدارة الميزة من التطبيقات والخدمات التي تدير هذا الهاتف."</string>
+    <string name="supervision_multiple_providers_delete_pin_confirm_message" product="tablet" msgid="1918406961760478041">"سيتم حذف رقم التعريف الشخصي لميزة أدوات رقابة الأهل. سيظل بإمكانك إدارة الميزة من التطبيقات والخدمات التي تدير هذا الجهاز اللوحي."</string>
+    <string name="supervision_multiple_providers_delete_pin_confirm_message" product="desktop" msgid="5187413417226276855">"سيتم حذف رقم التعريف الشخصي لميزة أدوات رقابة الأهل. سيظل بإمكانك إدارة الميزة من التطبيقات والخدمات التي تدير هذا الجهاز."</string>
     <string name="device_supervision_pin_management_footer" product="default" msgid="6890338658180593450">"رقم التعريف الشخصي لأدوات رقابة الأهل هو نفسه لجميع المستخدمين على هذا الهاتف"</string>
     <string name="device_supervision_pin_management_footer" product="tablet" msgid="4013172842200145374">"رقم التعريف الشخصي لأدوات رقابة الأهل هو نفسه لجميع المستخدمين على هذا الجهاز اللوحي"</string>
     <string name="device_supervision_pin_management_footer" product="desktop" msgid="6539340160423866980">"رقم التعريف الشخصي لأدوات رقابة الأهل هو نفسه لجميع المستخدمين على هذا الجهاز"</string>
     <string name="supervision_multi_profile_error_message" product="default" msgid="4185376425933293903">"تعذَّر تفعيل أدوات رقابة الأهل بسبب وجود عدة ملفات شخصية على هذا الهاتف."</string>
     <string name="supervision_multi_profile_error_message" product="tablet" msgid="5021937906206996760">"تعذَّر تفعيل أدوات رقابة الأهل بسبب وجود عدة ملفات شخصية على هذا الجهاز اللوحي."</string>
     <string name="supervision_multi_profile_error_message" product="desktop" msgid="7222938263475617299">"تعذَّر تفعيل أدوات رقابة الأهل بسبب وجود عدة ملفات شخصية على هذا الجهاز."</string>
+    <string name="supervision_setup_multi_profile_error_message" product="default" msgid="7949405920898610718">"هناك عدة ملفات شخصية على هذا الهاتف"</string>
+    <string name="supervision_setup_multi_profile_error_message" product="tablet" msgid="6028864049946511965">"هناك عدة ملفات شخصية على هذا الجهاز اللوحي"</string>
+    <string name="supervision_setup_multi_profile_error_message" product="desktop" msgid="3447724427845313093">"هناك عدة ملفات شخصية على هذا الجهاز"</string>
     <string name="auto_rotate_summary_a11y" product="default" msgid="2813368383309985185">"عند تغيير اتّجاه شاشة هاتفك بين الوضع العمودي والوضع الأفقي"</string>
     <string name="auto_rotate_summary_a11y" product="tablet" msgid="4708833814245913981">"عند تغيير اتّجاه شاشة جهازك اللوحي بين الوضع العمودي والوضع الأفقي"</string>
     <string name="auto_rotate_summary_a11y" product="desktop" msgid="1342493478927297535">"عند تغيير اتّجاه شاشة جهازك بين الوضع العمودي والوضع الأفقي"</string>
@@ -513,7 +647,7 @@
     <string name="audio_sharing_dialog_share_content" product="tablet" msgid="3459594795397910145">"سيتم تشغيل الموسيقى والفيديوهات في هذا الجهاز اللوحي على سماعتَي الرأس"</string>
     <string name="audio_sharing_dialog_share_content" product="device" msgid="1297019559878011896">"سيتم تشغيل الموسيقى والفيديوهات في هذا الجهاز على سماعتَي الرأس"</string>
     <string name="audio_sharing_dialog_share_content" product="desktop" msgid="1297019559878011896">"سيتم تشغيل الموسيقى والفيديوهات في هذا الجهاز على سماعتَي الرأس"</string>
-    <string name="audio_sharing_dialog_share_more_content" product="default" msgid="4517503016262565607">"سيتم تشغيل الموسيقى والفيديوهات في هذا الهاتف على سماعات الرأس المرتبطة"</string>
+    <string name="audio_sharing_dialog_share_more_content" product="default" msgid="4517503016262565607">"سيتم تشغيل الموسيقى والفيديوهات في هذا الهاتف على سماعات الرأس المتّصلة"</string>
     <string name="audio_sharing_dialog_share_more_content" product="tablet" msgid="7742344946644657414">"سيتم تشغيل الموسيقى والفيديوهات في هذا الجهاز اللوحي على سماعات الرأس المرتبطة"</string>
     <string name="audio_sharing_dialog_share_more_content" product="device" msgid="3409470560712324580">"سيتم تشغيل الموسيقى والفيديوهات في هذا الجهاز على سماعات الرأس المرتبطة"</string>
     <string name="audio_sharing_dialog_share_more_content" product="desktop" msgid="3409470560712324580">"سيتم تشغيل الموسيقى والفيديوهات في هذا الجهاز على سماعات الرأس المرتبطة"</string>
@@ -535,4 +669,153 @@
     <string name="audio_sharing_confirm_dialog_content_with_link" product="desktop" msgid="668964968208427465">"‏لبدء مشاركة الصوت، يجب التأكّد أولاً من أنّ جهازك متّصل بسماعات رأس متوافقة مع تكنولوجيا LE Audio. "<annotation id="link">"مزيد من المعلومات حول الأجهزة المتوافقة"</annotation></string>
     <string name="network_dashboard_summary_mobile" product="default" msgid="1856501121269595911">"‏الجهاز الجوّال وWi‑Fi ونقطة الاتصال"</string>
     <string name="network_dashboard_summary_mobile" product="desktop" msgid="8770767156162473221">"‏Wi‑Fi، بيانات الجوّال، نقطة الاتصال"</string>
+    <string name="top_intro_region_title" product="default" msgid="915184646302419632">"تؤثر المنطقة المُختارة في الطريقة التي يعرض بها هاتفك الوقت والتاريخ ودرجة الحرارة وغير ذلك"</string>
+    <string name="top_intro_region_title" product="desktop" msgid="4176286015398594299">"تؤثر المنطقة المُختارة في الطريقة التي يعرض بها جهازك الوقت والتاريخ ودرجة الحرارة وغير ذلك"</string>
+    <string name="private_space_fingerprint_enroll_introduction_footer_message" product="default" msgid="5424764618312876122">"يمكن فتح قفل مساحتك الخاصّة بدون قصد، مثلاً إذا وضع شخص الهاتف على إصبعك."</string>
+    <string name="private_space_fingerprint_enroll_introduction_footer_message" product="desktop" msgid="1777628194784795967">"يمكن فتح قفل مساحتك الخاصّة بدون قصد، مثلاً إذا وضع شخص الجهاز على إصبعك."</string>
+    <string name="private_space_face_enroll_introduction_info_looking" product="default" msgid="305936839337361784">"عند النظر إلى الهاتف، يمكن أن يفتح قفل المساحة الخاصة بدون قصد، كما يمكن لمستخدم آخر فتح قفلها إذا كان يشبهك بدرجة كبيرة، كتوأمك المطابق، أو إذا رفع الجهاز أمام وجهك."</string>
+    <string name="private_space_face_enroll_introduction_info_looking" product="desktop" msgid="7384750093083248112">"عند نظرك إلى الجهاز، يمكن أن يُفتَح قفل المساحة الخاصّة بدون قصد، كما يمكن لمستخدم آخر فتح قفل مساحتك الخاصّة إذا كان يشبهك بدرجة كبيرة، كتوأمك المطابق، أو إذا رفع الجهاز أمام وجهك."</string>
+    <string name="private_space_face_settings_footer" product="default" msgid="212607111539219116">"يمكنك استخدام وجهك لفتح قفل مساحتك الخاصة.\n\nملاحظات:\nلا يمكنك إعداد أكثر من وجه واحد لفتح قفل مساحتك الخاصة. لإضافة وجه آخر، يجب حذف الوجه الحالي.\n\nعند النظر إلى الهاتف، يمكن أن يفتح قفل مساحتك الخاصة بدون قصد.\n\nيمكن لمستخدم آخر فتح قفل مساحتك الخاصة إذا رفع الجهاز أمام وجهك.\n\nيمكن لشخص يشبهك كثيرًا، مثل توأمك المطابق، فتح قفل مساحتك الخاصة."</string>
+    <string name="private_space_face_settings_footer" product="desktop" msgid="5379113827824389147">"يمكنك استخدام وجهك لفتح قفل مساحتك الخاصة.\n\nملاحظات:\nلا يمكنك إعداد أكثر من وجه واحد لفتح قفل مساحتك الخاصة. لإضافة وجه آخر، يجب حذف الوجه الحالي.\n\nعند نظرك إلى الجهاز، يمكن أن يُفتَح قفل مساحتك الخاصة بدون قصد.\n\nيمكن لمستخدم آخر فتح قفل مساحتك الخاصة إذا رفع الجهاز أمام وجهك.\n\nيمكن لشخص يشبهك كثيرًا، مثل توأمك المطابق، فتح قفل مساحتك الخاصّة."</string>
+    <string name="private_space_delete_summary" product="default" msgid="6731333342020734606">"سيتم حذف المساحة الخاصّة نهائيًا من جهازك. \n\nوستُحذَف أيضًا بشكل نهائي جميع التطبيقات المتوفّرة في مساحتك وبياناتها من "<b>"وحدة التخزين الداخلية"</b>" في هاتفك."</string>
+    <string name="private_space_delete_summary" product="desktop" msgid="2654261524341800235">"سيتم حذف المساحة الخاصّة نهائيًا من جهازك. \n\nوستُحذَف أيضًا بشكل نهائي جميع التطبيقات المتوفّرة في مساحتك وبياناتها من "<b>"وحدة التخزين الداخلية"</b>" في جهازك."</string>
+    <string name="reset_private_space_delete_dialog" product="default" msgid="8929854517683078216">"‏سيتم حذف مساحتك الخاصة على جهازك نهائيًا، إن وُجدَت، بالإضافة إلى إزالة حساب Google المُضاف إليها. \n\nوستُحذَف أيضًا بشكل نهائي جميع التطبيقات المتوفّرة في مساحتك وبياناتها من "<b>"وحدة التخزين الداخلية"</b>" في هاتفك."</string>
+    <string name="reset_private_space_delete_dialog" product="desktop" msgid="212701183647817405">"‏سيتم حذف مساحتك الخاصة على جهازك نهائيًا، إن وُجدَت، بالإضافة إلى إزالة حساب Google المُضاف إليها. \n\nوستُحذَف أيضًا بشكل نهائي جميع التطبيقات المتوفّرة في مساحتك وبياناتها من "<b>"وحدة التخزين الداخلية"</b>" في جهازك."</string>
+    <string name="style_suggestion_title" product="default" msgid="5542169058581069091">"تخصيص هاتفك"</string>
+    <string name="style_suggestion_title" product="desktop" msgid="6633259602241390541">"تخصيص جهازك"</string>
+    <string name="storage_os_detail_dialog_system" product="default" msgid="900519793933569665">"يتضمّن ذلك نظام التشغيل والملفات اللازمة للحفاظ على تشغيل هاتفك بسلاسة. ولتعزيز حماية هذه الملفات، لا نتيح الوصول إليها."</string>
+    <string name="storage_os_detail_dialog_system" product="desktop" msgid="6775876458851128896">"يتضمّن ذلك نظام التشغيل والملفات اللازمة للحفاظ على تشغيل جهازك بسلاسة. ولا يمكن الوصول إلى هذه الملفات لتعزيز حمايتها."</string>
+    <string name="activity_not_found" product="default" msgid="6925342827420626978">"التطبيق غير مثبّت على هاتفك."</string>
+    <string name="activity_not_found" product="desktop" msgid="2440711947892938614">"التطبيق غير مثبّت على جهازك."</string>
+    <string name="notification_listener_security_warning_summary" product="default" msgid="6430760593378501603">"سيتمكّن تطبيق \"<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g>\" من قراءة جميع الإشعارات، بما في ذلك المعلومات الشخصية، مثل أسماء جهات الاتصال والصور ونصوص الرسائل التي يتم تلقّيها. وسيتمكّن أيضًا من تأجيل الإشعارات أو إغلاقها أو اتخاذ إجراءات من خلال أزرار الإشعارات، بما في ذلك الردّ على المكالمات الهاتفية. \n\nسيتيح هذا أيضًا للتطبيق إمكانية تفعيل ميزة \"عدم الإزعاج\" أو إيقافها وتغيير الإعدادات ذات الصلة."</string>
+    <string name="notification_listener_security_warning_summary" product="desktop" msgid="4220921495800674165">"سيتمكّن تطبيق \"<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g>\" من قراءة جميع الإشعارات، بما في ذلك المعلومات الشخصية، مثل أسماء جهات الاتصال والصور ونصوص الرسائل التي يتم تلقّيها. وسيتمكّن أيضًا من تأجيل الإشعارات أو إغلاقها أو اتخاذ إجراءات من خلال أزرار الإشعارات. \n\nسيتيح هذا أيضًا للتطبيق إمكانية تفعيل ميزة \"عدم الإزعاج\" أو إيقافها وتغيير الإعدادات ذات الصلة."</string>
+    <string name="notif_type_ongoing_summary" product="default" msgid="4609736750050399900">"التحديثات المباشرة من التطبيقات المستخدمة وتطبيقات التنقّل والمكالمات الهاتفية والمزيد"</string>
+    <string name="notif_type_ongoing_summary" product="desktop" msgid="2095885335561216334">"التواصل الجاري من التطبيقات المستخدمة والتنقّل والمزيد"</string>
+    <string name="usb_default_info" product="default" msgid="3102841746337088387">"عند الاتصال بجهاز آخر أثناء فتح قفل هاتفك، سيتم تطبيق هذه الإعدادات. لذلك يجب الاتصال بالأجهزة الموثوق بها فقط."</string>
+    <string name="usb_default_info" product="desktop" msgid="4425262755067415698">"عند الاتصال بجهاز آخر أثناء فتح قفل جهازك، سيتم تطبيق هذه الإعدادات. لذلك يجب الاتصال بالأجهزة الموثوق بها فقط."</string>
+    <string name="disabled_by_policy_content_biometric_parental_consent" product="default" msgid="1632474961586870159">"عليك إعطاء الهاتف إلى أحد الوالدَين لبدء عملية الإعداد هذه"</string>
+    <string name="disabled_by_policy_content_biometric_parental_consent" product="desktop" msgid="7693039404410022862">"عليك إعطاء الجهاز إلى أحد الوالدَين لبدء عملية الإعداد هذه"</string>
+    <string name="disabled_by_policy_parental_consent" product="default" msgid="3228137840263314415">"عليك إعطاء الهاتف إلى أحد الوالدَين للسماح بتغيير هذا الإعداد."</string>
+    <string name="disabled_by_policy_parental_consent" product="desktop" msgid="1779899136601893549">"عليك إعطاء الجهاز إلى أحد الوالدَين للسماح بتغيير هذا الإعداد."</string>
+    <string name="condition_zen_summary_phone_muted" product="default" msgid="1107174080067940534">"صوت الهاتف مكتوم"</string>
+    <string name="condition_zen_summary_phone_muted" product="desktop" msgid="3749597102905584774">"صوت الجهاز مكتوم"</string>
+    <string name="disabled_feature_reason_slow_down_phone" product="default" msgid="8659735491296581891">"تم إيقاف هذه الميزة لأنها تبطئ هاتفك"</string>
+    <string name="disabled_feature_reason_slow_down_phone" product="desktop" msgid="7800573784344580283">"تم إيقاف هذه الميزة لأنها تبطئ جهازك"</string>
+    <string name="mobile_data_settings_summary_auto_switch" product="default" msgid="3598846878817104930">"سيتم تبديل الهاتف تلقائيًا إلى مشغّل شبكة الجوّال هذا عند وجوده داخل النطاق"</string>
+    <string name="mobile_data_settings_summary_auto_switch" product="desktop" msgid="524891657197879512">"سيتم تبديل الجهاز تلقائيًا إلى مشغّل شبكة الجوّال هذا عند وجوده داخل النطاق"</string>
+    <string name="thread_network_settings_footer_title" product="default" msgid="1317201778097436182">"‏تساعد شبكة Thread في ربط الأجهزة المنزلية الذكية بالهاتف، ما يعزِّز كفاءتها وأداءها.\n\nيصبح الجهاز مؤهَّلاً لاستخدام شبكة Thread عند تفعيلها عليه، ما يتيح التحكّم في الأجهزة المتوافقة مع معيار Matter من خلال هذا الهاتف."</string>
+    <string name="thread_network_settings_footer_title" product="desktop" msgid="2799861559795140920">"‏تساعد شبكة Thread في ربط الأجهزة المنزلية الذكية بالجهاز، ما يعزِّز كفاءتها وأداءها.\n\nيصبح هذا الجهاز مؤهَّلاً لاستخدام شبكة Thread عند تفعيلها عليه، ما يتيح التحكّم في الأجهزة المتوافقة مع معيار Matter من خلال هذا الجهاز."</string>
+    <string name="bluetooth_connect_access_dialog_content" product="default" msgid="4057807008863531756">"يريد \"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>\" الاتصال بهذا الهاتف.\n\nلم يتم الاتصال بالجهاز \"<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>\" من قبل."</string>
+    <string name="bluetooth_connect_access_dialog_content" product="desktop" msgid="6980101860822297332">"يريد \"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g>\" الاتصال بهذا الجهاز.\n\nلم يتم الاتصال بالجهاز \"<xliff:g id="DEVICE_NAME_1">%2$s</xliff:g>\" من قبل."</string>
+    <string name="bluetooth_details_permissions_sync_title" product="default" msgid="8409065081160402814">"مزامنة الأذونات من الهاتف"</string>
+    <string name="bluetooth_details_permissions_sync_title" product="desktop" msgid="2734017312695525620">"مزامنة الأذونات من الجهاز"</string>
+    <string name="bluetooth_details_permissions_sync_summary" product="default" msgid="8315177725634711706">"يمكنك منح ساعتك أذونات التطبيقات نفسها التي سبق أن سمحت بها على هذا الهاتف"</string>
+    <string name="bluetooth_details_permissions_sync_summary" product="desktop" msgid="6376301353616747859">"يمكنك منح ساعتك أذونات التطبيقات نفسها التي سبق أن سمحت بها على هذا الجهاز"</string>
+    <string name="audio_sharing_comfirm_dialog_content" product="default" msgid="5014698176442588172">"‏لبدء مشاركة الصوت، يجب أولاً توصيل هاتفك بسماعات رأس تعمل بتكنولوجيا LE Audio"</string>
+    <string name="audio_sharing_comfirm_dialog_content" product="desktop" msgid="162861653770613243">"‏لبدء مشاركة الصوت، يجب أولاً توصيل جهازك بسماعات رأس تعمل بتكنولوجيا LE Audio"</string>
+    <string name="supervision_web_content_filters_top_intro" product="default" msgid="4953123663358923689">"تفلتر المحتوى الفاضح في بعض التطبيقات والمتصفّحات على هذا الهاتف. قد يستمر ظهور المحتوى الفاضح على تطبيقات أو أجهزة أو متصفّحات أخرى."</string>
+    <string name="supervision_web_content_filters_top_intro" product="desktop" msgid="9032662719049305184">"تفلتر المحتوى الفاضح في بعض التطبيقات والمتصفّحات على هذا الجهاز. قد يستمر ظهور المحتوى الفاضح على تطبيقات أو أجهزة أو متصفّحات أخرى."</string>
+    <string name="dream_setup_description" product="default" msgid="8438386366154615008">"يمكنك اختيار ما سيظهر لك على شاشة جهازك اللوحي في وضع الإرساء. وقد يستهلك الجهاز طاقة أكبر عند استخدام ميزة \"شاشة الاستراحة\"."</string>
+    <string name="dream_setup_description" product="desktop" msgid="5397812906934631491">"يمكنك اختيار ما سيظهر لك على شاشة جهازك في وضع الإرساء. وقد يستهلك الجهاز طاقة أكبر عند استخدام ميزة \"شاشة الاستراحة\"."</string>
+    <string name="display_settings" product="default" msgid="3387606354749476666">"الشاشة"</string>
+    <string name="sound_settings" product="default" msgid="1962377912191328861">"الصوت والاهتزاز"</string>
+    <string name="sound_settings" product="desktop" msgid="9077346630096747379">"الصوت"</string>
+    <string name="security_settings_face_enroll_consent_introduction_title" product="default" msgid="4756935885820420260">"السماح بميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_consent_introduction_title" product="desktop" msgid="7194334858085778245">"السماح بميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_introduction_title" product="default" msgid="193847167859538900">"فتح الجهاز ببصمة وجهك"</string>
+    <string name="security_settings_face_enroll_introduction_title" product="desktop" msgid="193847167859538900">"فتح الجهاز ببصمة وجهك"</string>
+    <string name="security_settings_face_footer_learn_more_description" product="default" msgid="2747425608262449212"></string>
+    <string name="security_settings_face_footer_learn_more_description" product="desktop" msgid="2747425608262449212"></string>
+    <string name="security_settings_fingerprint_description" product="default" msgid="1962781280961450006"></string>
+    <string name="security_settings_fingerprint_description" product="desktop" msgid="1962781280961450006"></string>
+    <string name="security_settings_fingerprint_description_no_face" msgid="6547859615994262465"></string>
+    <string name="security_settings_face_preference_title" product="default" msgid="1088234386271687481">"فتح الجهاز ببصمة الوجه"</string>
+    <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"فتح الجهاز ببصمة الوجه"</string>
+    <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"استخدام \"فتح الجهاز ببصمة الوجه\" في ملف العمل"</string>
+    <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"استخدام \"فتح الجهاز ببصمة الوجه\" في ملف العمل"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"كيفية إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"كيفية إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"‏إذا تم إيقاف ميزة تسهيل الاستخدام \"فتح الجهاز ببصمة الوجه\"، قد لا تعمل بعض خطوات الإعداد بشكل سليم باستخدام TalkBack."</string>
+    <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"‏إذا تم إيقاف ميزة تسهيل الاستخدام \"فتح الجهاز ببصمة الوجه\"، قد لا تعمل بعض خطوات الإعداد بشكل سليم باستخدام TalkBack."</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"يتعذَّر إعداد \"فتح الجهاز ببصمة الوجه\" حاليًا"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"يتعذَّر إعداد ميزة \"فتح الجهاز ببصمة الوجه\" حاليًا"</string>
+    <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"تحسين أداء ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"تحسين أداء ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"إعداد \"فتح الجهاز ببصمة الوجه\" مجددًا"</string>
+    <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="desktop" msgid="8465796920263573315">"إعداد \"فتح الجهاز ببصمة الوجه\" مجددًا"</string>
+    <string name="security_settings_face_enroll_must_re_enroll_title" product="default" msgid="6236623084036789183">"إعداد \"فتح الجهاز ببصمة الوجه\" مجددًا"</string>
+    <string name="security_settings_face_enroll_must_re_enroll_title" product="desktop" msgid="698089042328381491">"إعداد \"فتح الجهاز ببصمة الوجه\" مجددًا"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_title" product="default" msgid="7920547352014027595">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_enroll_improve_face_alert_title" product="desktop" msgid="194826533308033819">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_settings_use_face_category" product="default" msgid="6762864609006881666">"استخدام \"فتح الجهاز ببصمة الوجه\" من أجل"</string>
+    <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"استخدام \"فتح الجهاز ببصمة الوجه\" من أجل"</string>
+    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"عند استخدام ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"عند استخدام ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"طلب خطوة تأكيد دائمًا عند استخدام \"فتح الجهاز ببصمة الوجه\" في التطبيقات"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"طلب خطوة تأكيد دائمًا عند استخدام \"فتح الجهاز ببصمة الوجه\" في التطبيقات"</string>
+    <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_activeunlock_require_face_fingerprint_setup_title" product="default" msgid="3091207415358585820">"يجب إعداد فتح الجهاز ببصمة الوجه أو بصمة إصبع أولاً"</string>
+    <string name="security_settings_activeunlock_require_face_fingerprint_setup_title" product="desktop" msgid="3568327776503208253">"يجب إعداد فتح الجهاز ببصمة الوجه أو بصمة إصبع أولاً"</string>
+    <string name="security_settings_activeunlock_require_face_setup_title" product="default" msgid="5451139327828979605">"يجب إعداد ميزة \"فتح الجهاز ببصمة الوجه\" أولاً"</string>
+    <string name="security_settings_activeunlock_require_face_setup_title" product="desktop" msgid="491404270155205470">"يجب إعداد ميزة \"فتح الجهاز ببصمة الوجه\" أولاً"</string>
+    <string name="security_settings_biometric_preference_title" product="default" msgid="301824710578384746">"ميزتا \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="security_settings_biometric_preference_title" product="desktop" msgid="1931938360990718210">"فتح الجهاز ببصمة الإصبع وببصمة الوجه"</string>
+    <string name="security_settings_work_biometric_preference_title" product="default" msgid="5408195383591972572">"\"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\" لملف العمل"</string>
+    <string name="security_settings_work_biometric_preference_title" product="desktop" msgid="3219742888338830428">"\"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\" لملف العمل"</string>
+    <string name="biometric_settings_add_face_in_split_mode_title" product="default" msgid="3738938046173770733">"يتعذَّر إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="biometric_settings_add_face_in_split_mode_title" product="desktop" msgid="4418550129265286960">"يتعذَّر إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="biometric_settings_add_face_in_split_mode_message" product="default" msgid="6022144462744038426">"يجب إغلاق وضع تقسيم الشاشة لإعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="biometric_settings_add_face_in_split_mode_message" product="desktop" msgid="3957054157286969169">"يجب إغلاق وضع تقسيم الشاشة لإعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="private_space_biometric_title" product="default" msgid="6023715691209902125">"ميزتا \"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="private_space_biometric_title" product="desktop" msgid="7653829341622235589">"فتح الجهاز ببصمة الإصبع وببصمة الوجه"</string>
+    <string name="private_space_biometric_unlock_title" product="default" msgid="4621918727209012807">"استخدام الوجه وبصمة الإصبع لفتح قفل المساحة الخاصّة"</string>
+    <string name="private_space_biometric_unlock_title" product="desktop" msgid="8876292883349974060">"استخدام الوجه وبصمة الإصبع لفتح قفل المساحة الخاصّة"</string>
+    <string name="private_space_face_title" product="default" msgid="6298308773515063762">"فتح الجهاز ببصمة الوجه"</string>
+    <string name="private_space_face_title" product="desktop" msgid="5330390437157810466">"فتح الجهاز ببصمة الوجه"</string>
+    <string name="private_space_face_unlock_title" product="default" msgid="6728077494636366004">"فتح المساحة الخاصّة باستخدام ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="private_space_face_unlock_title" product="desktop" msgid="5927793887938524983">"فتح المساحة الخاصّة باستخدام ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="private_space_face_enroll_introduction_title" product="default" msgid="2639038889945177295">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\" للمساحة الخاصّة"</string>
+    <string name="private_space_face_enroll_introduction_title" product="desktop" msgid="2178134262452414008">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\" للمساحة الخاصّة"</string>
+    <string name="private_space_face_settings_require_confirmation_details" product="default" msgid="53946777371581345">"طلب خطوة تأكيد دائمًا عند استخدام \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="private_space_face_settings_require_confirmation_details" product="desktop" msgid="8714390228758015030">"طلب خطوة تأكيد دائمًا عند استخدام \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="face_unlock_skip_face" product="default" msgid="4637244610483409257">"المتابعة بدون إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="face_unlock_skip_face" product="desktop" msgid="7830641351453909812">"المتابعة بدون إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="unlock_disable_frp_warning_content_face_authbound_keys" product="default" msgid="6653509931873771815">"‏ستتم إزالة ميزَتي \"قفل الشاشة\" و\"فتح الجهاز ببصمة الوجه\".<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>لن تكون ميزة \"الدفع بدون تلامس\" متاحة.<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>قد يتأثّر عمل \"محفظة Google\" وتطبيقات الدفع وغيرها من التطبيقات التي تتطلب المصادقة."</string>
+    <string name="unlock_disable_frp_warning_content_face_authbound_keys" product="desktop" msgid="6850817681051261780">"‏ستتم إزالة ميزتَي \"قفل الشاشة\" و\"فتح الجهاز ببصمة الوجه\".<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>لن تكون ميزة \"الدفع بدون تلامس\" متاحة.<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>قد يتأثّر عمل \"محفظة Google\" وتطبيقات الدفع وغيرها من التطبيقات التي تتطلب المصادقة."</string>
+    <string name="unlock_disable_frp_warning_content_face_fingerprint_authbound_keys" product="default" msgid="2154403457672365886">"‏ستتم إزالة ميزات \"قفل الشاشة\" و\"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>لن تكون ميزة \"الدفع بدون تلامس\" متاحة.<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>قد يتأثّر عمل \"محفظة Google\" وتطبيقات الدفع وغيرها من التطبيقات التي تتطلب المصادقة."</string>
+    <string name="unlock_disable_frp_warning_content_face_fingerprint_authbound_keys" product="desktop" msgid="6493782879075394085">"‏ستتم إزالة ميزات \"قفل الشاشة\" و\"فتح الجهاز ببصمة الإصبع\" و\"فتح الجهاز ببصمة الوجه\".<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>لن تكون ميزة \"الدفع بدون تلامس\" متاحة.<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>قد يتأثّر عمل \"محفظة Google\" وتطبيقات الدفع وغيرها من التطبيقات التي تتطلب المصادقة."</string>
+    <string name="lockpassword_choose_your_password_header_for_face" product="default" msgid="6148777249889558666">"يجب ضبط كلمة مرور لفتح جهازك ببصمة وجهك"</string>
+    <string name="lockpassword_choose_your_password_header_for_face" product="desktop" msgid="3207282447348772055">"يجب ضبط كلمة مرور لفتح جهازك ببصمة وجهك"</string>
+    <string name="lockpassword_choose_your_pattern_header_for_face" product="default" msgid="2879540885525976497">"يجب ضبط نقش لفتح جهازك ببصمة الوجه"</string>
+    <string name="lockpassword_choose_your_pattern_header_for_face" product="desktop" msgid="7936694877510431166">"يجب ضبط نقش لفتح جهازك ببصمة الوجه"</string>
+    <string name="lockpassword_choose_your_pin_header_for_face" product="default" msgid="901192866812262140">"يجب ضبط رقم تعريف شخصي لفتح جهازك بوجهك"</string>
+    <string name="lockpassword_choose_your_pin_header_for_face" product="desktop" msgid="2581974088529231135">"يجب ضبط رقم تعريف شخصي لفتح جهازك بوجهك"</string>
+    <string name="identity_check_issue_card_summary" product="default" msgid="4376934098421152876">"تمنع ميزة \"التحقّق من الهوية\" الوصول غير المرغوب فيه إلى تطبيقاتك. وتتوفّر هذه الميزة الآن في أي تطبيق يستخدم ميزتَي \"فتح الجهاز ببصمة الوجه\" أو \"فتح الجهاز ببصمة الإصبع\"."</string>
+    <string name="identity_check_issue_card_summary" product="desktop" msgid="5618480959570778444">"تمنع ميزة \"التحقّق من الهوية\" الوصول غير المرغوب فيه إلى تطبيقاتك. وتتوفّر هذه الميزة الآن في أي تطبيق يستخدم ميزتَي \"فتح الجهاز ببصمة الوجه\" أو \"فتح الجهاز ببصمة الإصبع\"."</string>
+    <string name="identity_check_promo_card_summary" product="default" msgid="7603823818908679600">"التحديثات:\n"<ul><li>"تضيف ميزة \"التحقّق من الهوية\" مستويات من الحماية إلى أي تطبيق يستخدم ميزتَي \"فتح الجهاز ببصمة الإصبع\" أو \"فتح الجهاز ببصمة الوجه\""</li>\n<li>"بمرور الوقت، قد تضيف ميزة \"التحقّق من الهوية\" المزيد من الطرق لإثبات هويتك وتأمين التطبيقات المثبَّتة على جهازك. "<a href="https://support.google.com/android?p=identity_check">"مزيد من المعلومات حول أوقات وأماكن توفير الحماية"</a></li></ul></string>
+    <string name="identity_check_promo_card_summary" product="desktop" msgid="1541590147680628039">"التحديثات:\n"<ul><li>"تضيف ميزة \"التحقّق من الهوية\" مستويات من الحماية إلى أي تطبيق يستخدم ميزتَي \"فتح الجهاز ببصمة الإصبع\" أو \"فتح الجهاز ببصمة الوجه\""</li>\n<li>"بمرور الوقت، قد تضيف ميزة \"التحقّق من الهوية\" المزيد من الطرق لإثبات هويتك وتأمين التطبيقات المثبَّتة على جهازك. "<a href="https://support.google.com/android?p=identity_check">"مزيد من المعلومات حول أوقات وأماكن توفير الحماية"</a></li></ul></string>
+    <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"تمنع ميزة \"التحقّق من الهوية\" الوصول غير المرغوب فيه إلى تطبيقاتك. وتتوفّر هذه الميزة الآن في أي تطبيق يستخدم ميزتَي \"فتح الجهاز ببصمة الوجه\" أو \"فتح الجهاز ببصمة الإصبع\"."</string>
+    <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"تمنع ميزة \"التحقّق من الهوية\" الوصول غير المرغوب فيه إلى تطبيقاتك. وتتوفّر هذه الميزة الآن في أي تطبيق يستخدم ميزتَي \"فتح الجهاز ببصمة الوجه\" أو \"فتح الجهاز ببصمة الإصبع\"."</string>
+    <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"نقل الملفات"</string>
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"استخدام غير محدود لبيانات الجوّال"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"‏استخدام غير محدود لبيانات الجوّال وبيانات Wi-Fi التي تفرض تكلفة استخدام"</string>
 </resources>

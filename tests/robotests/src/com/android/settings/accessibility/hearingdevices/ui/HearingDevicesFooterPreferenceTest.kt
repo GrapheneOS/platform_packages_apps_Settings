@@ -20,15 +20,15 @@ import android.content.Context
 import android.text.Html
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.AccessibilityFooterPreference
 import com.android.settings.accessibility.HearingAidHelper
-import com.android.settingslib.widget.FooterPreference
+import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
-import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
 
 @RunWith(RobolectricTestRunner::class)
@@ -55,6 +55,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun getTitle_ashaHapSupported_titleCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn true
         }
@@ -73,6 +74,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun getTitle_ashaSupported_titleCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn false
         }
@@ -93,6 +95,7 @@ class HearingDevicesFooterPreferenceTest {
     @Test
     fun getTitle_hapSupported_titleCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn false
             on { isHapClientProfileSupported } doReturn true
         }
@@ -111,50 +114,76 @@ class HearingDevicesFooterPreferenceTest {
     }
 
     @Test
+    fun getTitle_noneSupported_titleNull() {
+        helper.stub {
+            on { isHearingAidSupported } doReturn false
+            on { isAshaProfileSupported } doReturn false
+            on { isHapClientProfileSupported } doReturn false
+        }
+
+        assertThat(preference.getTitle(context)).isNull()
+    }
+
+    @Test
     fun bind_ashaHapSupported_contentDescriptionCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn true
         }
 
-        val footerPreference = mock<FooterPreference> { on { context } doReturn context }
-        preference.bind(footerPreference, preference)
-
+        val footerPreference =
+            preference.createAndBindWidget<AccessibilityFooterPreference>(context)
         val aboutTitle = context.getString(R.string.accessibility_hearing_device_about_title)
         val expectedResId = R.string.accessibility_hearing_device_footer_summary_tts
         val expectedString = "$aboutTitle\n${context.getString(expectedResId)}"
-        verify(footerPreference).contentDescription = expectedString
+
+        assertThat(footerPreference.contentDescription).isEqualTo(expectedString)
     }
 
     @Test
     fun bind_ashaSupported_contentDescriptionCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn true
             on { isHapClientProfileSupported } doReturn false
         }
 
-        val footerPreference = mock<FooterPreference> { on { context } doReturn context }
-        preference.bind(footerPreference, preference)
-
+        val footerPreference =
+            preference.createAndBindWidget<AccessibilityFooterPreference>(context)
         val aboutTitle = context.getString(R.string.accessibility_hearing_device_about_title)
         val expectedResId = R.string.accessibility_hearing_device_footer_asha_only_summary_tts
         val expectedString = "$aboutTitle\n${context.getString(expectedResId)}"
-        verify(footerPreference).contentDescription = expectedString
+        assertThat(footerPreference.contentDescription).isEqualTo(expectedString)
     }
 
     @Test
     fun bind_hapSupported_contentDescriptionCorrect() {
         helper.stub {
+            on { isHearingAidSupported } doReturn true
             on { isAshaProfileSupported } doReturn false
             on { isHapClientProfileSupported } doReturn true
         }
 
-        val footerPreference = mock<FooterPreference> { on { context } doReturn context }
-        preference.bind(footerPreference, preference)
-
+        val footerPreference =
+            preference.createAndBindWidget<AccessibilityFooterPreference>(context)
         val aboutTitle = context.getString(R.string.accessibility_hearing_device_about_title)
         val expectedResId = R.string.accessibility_hearing_device_footer_hap_only_summary_tts
         val expectedString = "$aboutTitle\n${context.getString(expectedResId)}"
-        verify(footerPreference).contentDescription = expectedString
+        assertThat(footerPreference.contentDescription).isEqualTo(expectedString)
+    }
+
+    @Test
+    fun bind_noneSupported_contentDescriptionNull() {
+        helper.stub {
+            on { isHearingAidSupported } doReturn false
+            on { isAshaProfileSupported } doReturn false
+            on { isHapClientProfileSupported } doReturn false
+        }
+
+        val footerPreference =
+            preference.createAndBindWidget<AccessibilityFooterPreference>(context)
+
+        assertThat(footerPreference.contentDescription).isNull()
     }
 }

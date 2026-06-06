@@ -16,6 +16,7 @@
 
 package com.android.settings.fuelgauge.batteryusage;
 
+import android.app.settings.SettingsEnums;
 import android.app.usage.UsageEvents;
 import android.content.Context;
 import android.util.ArrayMap;
@@ -28,10 +29,10 @@ import androidx.lifecycle.Lifecycle;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.settings.fuelgauge.PowerUsageFeatureProvider;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 
 import java.util.ArrayList;
 import java.util.Calendar;
-import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -88,6 +89,7 @@ public class DataProcessManager {
     private final List<BatteryUsageSlot> mBatteryUsageSlotList = new ArrayList<>();
     private final List<BatteryLevelData.PeriodBatteryLevelData> mHourlyBatteryLevelsPerDay;
     private final Map<Long, Map<String, BatteryHistEntry>> mBatteryHistoryMap;
+    private final MetricsFeatureProvider mMetricsFeatureProvider;
 
     private boolean mIsCurrentBatteryHistoryLoaded = false;
     private boolean mIsCurrentAppUsageLoaded = false;
@@ -138,6 +140,7 @@ public class DataProcessManager {
         mCallbackFunction = callbackFunction;
         mHourlyBatteryLevelsPerDay = hourlyBatteryLevelsPerDay;
         mBatteryHistoryMap = batteryHistoryMap;
+        mMetricsFeatureProvider = FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
     }
 
     /** Constructor when there is no battery level data. */
@@ -155,6 +158,7 @@ public class DataProcessManager {
         mLastFullChargeTimestamp = 0L;
         mHourlyBatteryLevelsPerDay = null;
         mBatteryHistoryMap = null;
+        mMetricsFeatureProvider = FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
         // When there is no battery level data, don't show screen-on time and battery level chart on
         // the UI.
         mShowScreenOnTime = false;
@@ -174,10 +178,20 @@ public class DataProcessManager {
                 // Loads the latest app usage list from the service.
                 loadCurrentAppUsageList();
                 // Loads existing battery usage slots from database.
-                if (mUserIdsSeries.isMainUserProfileOnly()) {
+                if (mUserIdsSeries.canLoadFromUsageSlotDatabase()) {
                     loadBatteryUsageSlotList();
+                    mMetricsFeatureProvider.action(
+                            mContext,
+                            SettingsEnums.ACTION_BATTERY_USAGE_PERIODIC_JOB_LOAD_SLOTS_DB,
+                            mUserIdsSeries.getUserProfileStatus()
+                    );
                 } else {
                     mIsBatteryUsageSlotLoaded = true;
+                    mMetricsFeatureProvider.action(
+                            mContext,
+                            SettingsEnums.ACTION_BATTERY_USAGE_PERIODIC_JOB_RECALCULATE_SLOTS,
+                            mUserIdsSeries.getUserProfileStatus()
+                    );
                 }
             }
             // Loads app usage list from database.
@@ -267,6 +281,7 @@ public class DataProcessManager {
             protected Void doInBackground(Void... voids) {
                 if (!shouldLoadAppUsageData()) {
                     Log.d(TAG, "not loadCurrentAppUsageList");
+                    mIsCurrentAppUsageLoaded = true;
                     return null;
                 }
                 final long startTime = System.currentTimeMillis();
@@ -280,6 +295,7 @@ public class DataProcessManager {
                         // If fail to load usage events for any user, return null directly and
                         // screen-on time will not be shown in the UI.
                         if (userId == mUserIdsSeries.getCurrentUserId()) {
+                            mIsCurrentAppUsageLoaded = true;
                             return null;
                         }
                     } else {
@@ -313,6 +329,7 @@ public class DataProcessManager {
             protected Void doInBackground(Void... voids) {
                 if (!shouldLoadAppUsageData()) {
                     Log.d(TAG, "not loadDatabaseAppUsageList");
+                    mIsDatabaseAppUsageLoaded = true;
                     return null;
                 }
                 final long startTime = System.currentTimeMillis();
@@ -467,6 +484,7 @@ public class DataProcessManager {
             protected Void doInBackground(Void... voids) {
                 final long startTime = System.currentTimeMillis();
                 final Map<Long, BatteryDiffData> batteryDiffDataMap = new ArrayMap<>();
+                long batteryUsageDiffDataLatestEndTime = -1L;
                 for (BatteryUsageSlot batteryUsageSlot : mBatteryUsageSlotList) {
                     batteryDiffDataMap.put(
                             batteryUsageSlot.getStartTimestamp(),
@@ -475,16 +493,27 @@ public class DataProcessManager {
                                     batteryUsageSlot,
                                     getSystemAppsPackageNames(),
                                     getSystemAppsUids()));
+                    batteryUsageDiffDataLatestEndTime = Math.max(
+                            batteryUsageDiffDataLatestEndTime, batteryUsageSlot.getEndTimestamp());
                 }
-                batteryDiffDataMap.putAll(
+                final Map<Long, BatteryDiffData> generatedBatteryDiffDataMap =
                         DataProcessor.getBatteryDiffDataMap(
-                                mContext,
-                                mUserIdsSeries,
-                                mHourlyBatteryLevelsPerDay,
-                                mBatteryHistoryMap,
-                                mAppUsagePeriodMap,
-                                getSystemAppsPackageNames(),
-                                getSystemAppsUids()));
+                        mContext,
+                        mUserIdsSeries,
+                        mHourlyBatteryLevelsPerDay,
+                        mBatteryHistoryMap,
+                        mAppUsagePeriodMap,
+                        getSystemAppsPackageNames(),
+                        getSystemAppsUids());
+                // For UI requests, only retain data slots with a start time greater than or equal
+                // to the latest end time in database.
+                final long latestEndTime = batteryUsageDiffDataLatestEndTime;
+                generatedBatteryDiffDataMap.forEach(
+                        (key, value) -> {
+                            if (key >= latestEndTime) {
+                                batteryDiffDataMap.put(key, value);
+                            }
+                        });
                 // Process the reattributate data for the following two cases:
                 // 1) the latest slot for the timestamp "until now"
                 // 2) walkthrough all BatteryDiffData again to handle "re-compute" case
@@ -554,9 +583,8 @@ public class DataProcessManager {
                         Calendar.getInstance(),
                         lastFullChargeTime,
                         DatabaseUtils.BATTERY_LEVEL_RECORD_EVENTS);
-        final long startTimestamp =
-                (batteryLevelRecordEvents.isEmpty()
-                                || (!isFromPeriodJob && !userIdsSeries.isMainUserProfileOnly()))
+        final long startTimestampMs = (batteryLevelRecordEvents.isEmpty()
+                || (!isFromPeriodJob && !userIdsSeries.canLoadFromUsageSlotDatabase()))
                         ? lastFullChargeTime
                         : batteryLevelRecordEvents.get(0).getTimestamp();
         final BatteryLevelData batteryLevelData =
@@ -564,7 +592,7 @@ public class DataProcessManager {
                         context,
                         lifecycle,
                         userIdsSeries,
-                        startTimestamp,
+                        startTimestampMs,
                         lastFullChargeTime,
                         isFromPeriodJob,
                         onBatteryUsageMapLoadedListener);
@@ -588,7 +616,7 @@ public class DataProcessManager {
             final long lastFullChargeTime,
             final boolean isFromPeriodJob,
             final OnBatteryDiffDataMapLoadedListener onBatteryDiffDataMapLoadedListener) {
-        final long currentTime = System.currentTimeMillis();
+        final long currentTime = TimestampUtils.getCurrentTimeMillis();
         Log.d(
                 TAG,
                 String.format(
@@ -625,15 +653,8 @@ public class DataProcessManager {
             // 1) earlier than the latest completed period job (startTimestamp)
             // 2) later than current scheduled even-hour job (lastEvenHourTimestamp).
             final long lastEvenHourTimestamp = TimestampUtils.getLastEvenHourTimestamp(currentTime);
-            final Set<Long> batteryHistMapKeySet = processedBatteryHistoryMap.keySet();
-            final long minTimestamp = Collections.min(batteryHistMapKeySet);
-            final long maxTimestamp = Collections.max(batteryHistMapKeySet);
-            if (minTimestamp < startTimestamp) {
-                processedBatteryHistoryMap.remove(minTimestamp);
-            }
-            if (maxTimestamp > lastEvenHourTimestamp) {
-                processedBatteryHistoryMap.remove(maxTimestamp);
-            }
+            processedBatteryHistoryMap.keySet().removeIf(
+                    timestamp -> timestamp < startTimestamp || timestamp > lastEvenHourTimestamp);
         }
         // Wrap and processed history map into easy-to-use format for UI rendering.
         final BatteryLevelData batteryLevelData =

@@ -15,37 +15,90 @@
  */
 package com.android.settings.datausage
 
+import android.content.Context
+import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.os.Bundle
 import androidx.core.net.toUri
-import com.android.settings.flags.Flags
-import com.android.settings.testutils2.SettingsCatalystTestCase
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.datausage.DataUsageAppDetailScreen.Companion.KEY_APP_PACKAGE_NAME
+import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
 
-class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
+@RunWith(AndroidJUnit4::class)
+class DataUsageAppDetailScreenTest {
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
+
     init {
-        shadowOf(appContext.packageManager)
-            .installPackage(PackageInfo().apply { packageName = "com.test.package" })
+        val shadowPackageManager = shadowOf(appContext.packageManager)
+        val packageInfo =
+            PackageInfo().apply {
+                packageName = TEST_PACKAGE_NAME
+                applicationInfo =
+                    ApplicationInfo().apply {
+                        packageName = TEST_PACKAGE_NAME
+                        nonLocalizedLabel = TEST_APP_LABEL
+                    }
+            }
+        shadowPackageManager.installPackage(packageInfo)
     }
 
-    override val preferenceScreenCreator =
-        DataUsageAppDetailScreen(
-            appContext,
-            Bundle().apply { putString("app", "com.test.package") },
-        )
+    private val preferenceScreenCreatorWithInvalidPackage =
+        if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
+            DataUsageAppDetailScreen(
+                appContext,
+                DataUsageAppDetailScreen.parametersSchema.prepare(
+                    KEY_APP_PACKAGE_NAME to INVALID_PACKAGE_NAME
+                ),
+            )
+        } else {
+            DataUsageAppDetailScreen(
+                appContext,
+                Bundle().apply { putString("app", INVALID_PACKAGE_NAME) },
+            )
+        }
 
-    override val flagName: String
-        get() = Flags.FLAG_DEEPLINK_APPS_25Q4
-
-    // TODO(b/427787504): enable when AppDataUsage fragment doesn't crash in a Robolectric test.
-    override fun migration() {}
+    private val preferenceScreenCreator =
+        if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
+            DataUsageAppDetailScreen(
+                appContext,
+                DataUsageAppDetailScreen.parametersSchema.prepare(
+                    KEY_APP_PACKAGE_NAME to TEST_PACKAGE_NAME
+                ),
+            )
+        } else {
+            DataUsageAppDetailScreen(
+                appContext,
+                Bundle().apply { putString("app", TEST_PACKAGE_NAME) },
+            )
+        }
 
     @Test
     fun key() {
         assertThat(preferenceScreenCreator.key).isEqualTo(DataUsageAppDetailScreen.KEY)
+    }
+
+    @Test
+    fun getTitle_whenPackageIsValid_returnsAppLabel() {
+        // Act: Get the title from the screen creator for a valid package.
+        val title = preferenceScreenCreator.getTitle(appContext)
+
+        // Assert: The title should match the label set in the test setup.
+        assertThat(title).isEqualTo(TEST_APP_LABEL)
+    }
+
+    @Test
+    fun getTitle_whenPackageIsInvalid_returnsNull() {
+        // Act: Get the title from the screen creator for an invalid package.
+        val title = preferenceScreenCreatorWithInvalidPackage.getTitle(appContext)
+
+        // Assert: The title should be null as the app info cannot be found.
+        assertThat(title).isNull()
     }
 
     @Test
@@ -54,7 +107,7 @@ class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
 
         assertThat(underTest.getComponent()?.getClassName())
             .isEqualTo(AppDataUsageActivity::class.java.getName())
-        assertThat(underTest.data).isEqualTo("package:com.test.package".toUri())
+        assertThat(underTest.data).isEqualTo("package:$TEST_PACKAGE_NAME".toUri())
     }
 
     @Test
@@ -63,13 +116,41 @@ class DataUsageAppDetailScreenTest : SettingsCatalystTestCase() {
             preferenceScreenCreator.getLaunchIntent(appContext, TestMetadata("testBindingKey"))
 
         assertThat(underTest.getBundleExtra("settingslib:binding_screen_args")?.getString("app"))
-            .isEqualTo("com.test.package")
+            .isEqualTo(TEST_PACKAGE_NAME)
         assertThat(underTest.getStringExtra(":settings:fragment_args_key"))
             .isEqualTo("testBindingKey")
+    }
+
+    @Test
+    fun getLaunchIntent_whenPackageIsInvalid_dataIsCorrect() {
+        // Act: Get the launch intent with an invalid package name.
+        val underTest = preferenceScreenCreatorWithInvalidPackage.getLaunchIntent(appContext, null)
+
+        // Assert: The intent component and data URI should still be correctly formed.
+        assertThat(underTest.getComponent()?.getClassName())
+            .isEqualTo(AppDataUsageActivity::class.java.getName())
+        assertThat(underTest.data).isEqualTo("package:$INVALID_PACKAGE_NAME".toUri())
+    }
+
+    @Test
+    fun isAvailable_whenPackageIsValid_isTrue() {
+        assertThat(preferenceScreenCreator.isAvailable(appContext)).isTrue()
+    }
+
+    @Test
+    fun isAvailable_whenPackageIsInvalid_isFalse() {
+        assertThat(preferenceScreenCreatorWithInvalidPackage.isAvailable(appContext)).isFalse()
+    }
+
+    companion object {
+        private const val TEST_PACKAGE_NAME = "com.test.package"
+        private const val TEST_APP_LABEL = "Test App"
+        private const val INVALID_PACKAGE_NAME = "com.invalid.package"
     }
 }
 
 private data class TestMetadata(
     override val bindingKey: String,
     override val key: String = "testKey",
+    override val purpose: Int = 0,
 ) : PreferenceMetadata

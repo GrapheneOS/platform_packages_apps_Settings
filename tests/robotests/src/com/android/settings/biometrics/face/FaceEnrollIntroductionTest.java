@@ -20,6 +20,7 @@ import static android.app.admin.DevicePolicyManager.PASSWORD_QUALITY_NUMERIC;
 import static android.util.DisplayMetrics.DENSITY_DEFAULT;
 import static android.util.DisplayMetrics.DENSITY_XXXHIGH;
 
+import static com.android.settings.biometrics.BiometricEnrollBase.CONFIRM_REQUEST;
 import static com.android.settings.biometrics.BiometricEnrollBase.EXTRA_KEY_NEXT_LAUNCHED;
 import static com.android.settings.biometrics.BiometricEnrollBase.EXTRA_LAUNCHED_POSTURE_GUIDANCE;
 import static com.android.settings.biometrics.BiometricUtils.DEVICE_POSTURE_CLOSED;
@@ -64,10 +65,12 @@ import androidx.test.core.app.ApplicationProvider;
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.Settings;
+import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
 import com.android.settings.biometrics.MultiBiometricEnrollHelper;
 import com.android.settings.password.ChooseLockSettingsHelper;
+import com.android.settings.password.ConfirmDeviceCredentialActivity;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
@@ -186,12 +189,23 @@ public class FaceEnrollIntroductionTest {
         public boolean isInMultiWindowMode() {
             return mIsMultiWindowMode;
         }
+
+        @Override
+        public String getLaunchedFromPackage() {
+            return getPackageName();
+        }
+
+        @Override
+        public void onActivityResult(int requestCode, int resultCode, Intent data) {
+            super.onActivityResult(requestCode, resultCode, data);
+        }
     }
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         ShadowUtils.setFaceManager(mFaceManager);
+        mContext = spy(ApplicationProvider.getApplicationContext());
         mUserManager = ShadowUserManager.getShadow();
         mFakeFeatureFactory = FakeFeatureFactory.setupForTest();
 
@@ -230,7 +244,6 @@ public class FaceEnrollIntroductionTest {
 
         when(mFakeFeatureFactory.mFaceFeatureProvider.getPostureGuidanceIntent(any())).thenReturn(
                 null /* Simulate no posture intent */);
-        mContext = spy(ApplicationProvider.getApplicationContext());
         mUserManager.addUserProfile(new UserHandle(0));
         mController = Robolectric.buildActivity(
                 TestFaceEnrollIntroduction.class, testIntent);
@@ -258,7 +271,6 @@ public class FaceEnrollIntroductionTest {
         when(mFakeFeatureFactory.mFaceFeatureProvider.getPostureGuidanceIntent(any())).thenReturn(
                 testIntent);
 
-        mContext = spy(ApplicationProvider.getApplicationContext());
         mUserManager.addUserProfile(new UserHandle(0));
         mController = Robolectric.buildActivity(TestFaceEnrollIntroduction.class, testIntent);
         mSpyActivity = (FaceEnrollIntroduction) spy(mController.get());
@@ -280,6 +292,11 @@ public class FaceEnrollIntroductionTest {
         }).when(mFaceManager).generateChallenge(anyInt(), any());
         mController = Robolectric.buildActivity(TestFaceEnrollIntroduction.class, intent);
         mActivity = (TestFaceEnrollIntroduction) mController.get();
+    }
+
+    private void setupActivityForIdentityCheck() {
+        mController = Robolectric.buildActivity(TestFaceEnrollIntroduction.class);
+        mActivity  = (TestFaceEnrollIntroduction) mController.setup().get();
     }
 
     private GlifLayout getGlifLayout(Activity activity) {
@@ -678,7 +695,6 @@ public class FaceEnrollIntroductionTest {
         // Enroll a face for one user
         setFaceManagerToHaveWithUserId(1, 0);
 
-        mContext = spy(ApplicationProvider.getApplicationContext());
         mResources = spy(mContext.getResources());
         when(mResources.getInteger(R.integer.suw_max_faces_enrollable)).thenReturn(1);
 
@@ -763,5 +779,56 @@ public class FaceEnrollIntroductionTest {
         assertThat(intent.hasExtra(MultiBiometricEnrollHelper.EXTRA_SKIP_PENDING_ENROLL)).isFalse();
         assertThat(intent.hasExtra(MultiBiometricEnrollHelper.EXTRA_ENROLL_AFTER_FACE)).isFalse();
         assertThat(intent.hasExtra(MultiBiometricEnrollHelper.EXTRA_ENROLL_AFTER_FINGERPRINT)).isFalse();
+    }
+
+    @Test
+    public void onActivityResult_identityCheckActive_heckConfirmCredentialActivityStarted() {
+        setupActivityForIdentityCheck();
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
+
+        mActivity.onActivityResult(
+                CONFIRM_REQUEST,
+                Activity.RESULT_OK,
+                new Intent().putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, 1L));
+
+        final Intent nextStartedActivity = Shadows.shadowOf(mActivity)
+                .getNextStartedActivity();
+
+        assertThat(nextStartedActivity.getComponent().getClassName())
+                .isEqualTo(ConfirmDeviceCredentialActivity.InternalActivity.class.getName());
+    }
+
+    @Test
+    public void onActivityResult_identityCheckActiveAndHardwareError_checkConfirmCredentialActivityStarted() {
+        setupActivityForIdentityCheck();
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.ERROR);
+
+        mActivity.onActivityResult(
+                CONFIRM_REQUEST,
+                Activity.RESULT_OK,
+                new Intent().putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, 1L));
+
+        final Intent nextStartedActivity = Shadows.shadowOf(mActivity)
+                .getNextStartedActivity();
+
+        assertThat(nextStartedActivity.getComponent().getClassName())
+                .isEqualTo(ConfirmDeviceCredentialActivity.InternalActivity.class.getName());
+    }
+
+    @Test
+    public void onActivityResult_identityCheckActiveNotActive_noConfirmCredentialActivityStarted() {
+        setupActivityForIdentityCheck();
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.NOT_ACTIVE);
+
+        mActivity.onActivityResult(
+                CONFIRM_REQUEST,
+                Activity.RESULT_OK,
+                new Intent().putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, 1L));
+
+        final Intent nextStartedActivity = Shadows.shadowOf(mActivity)
+                .getNextStartedActivity();
+
+        assertThat(nextStartedActivity.getComponent().getClassName())
+                .isNotEqualTo(ConfirmDeviceCredentialActivity.InternalActivity.class.getName());
     }
 }

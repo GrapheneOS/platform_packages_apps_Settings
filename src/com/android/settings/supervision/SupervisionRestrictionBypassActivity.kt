@@ -15,10 +15,16 @@
  */
 package com.android.settings.supervision
 
+import android.app.Activity
 import android.app.admin.DevicePolicyManager
+import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
+import android.app.supervision.flags.Flags
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
+import android.os.ServiceManager
+import android.os.UserManager
 import android.provider.Settings
 import android.util.Log
 import androidx.activity.result.ActivityResultLauncher
@@ -38,19 +44,65 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
     private fun onCredentialConfirmed(resultCode: Int) {
         if (resultCode == RESULT_OK) {
             Log.i(TAG, "Credentials confirmed. Clearing restriction: $restriction")
-            val dpm = getSystemService(DevicePolicyManager::class.java)
-            if (dpm != null) {
-                dpm.clearUserRestriction(
-                    SupervisionManager.SUPERVISION_SYSTEM_ENTITY,
-                    restriction,
-                    applicationContext.userId,
-                )
-                Log.i(
-                    TAG,
-                    "User restriction '$restriction' cleared for user $applicationContext.userId",
-                )
+            if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                val binder = ServiceManager.getService(Context.SUPERVISION_SERVICE)
+                if (binder != null) {
+                    val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
+                    supervisionManager.setUserRestrictionForUser(
+                        applicationContext.userId,
+                        restriction,
+                        /* enabled= */ false,
+                    )
+                    val sessionsRepository =
+                        SupervisionSessionController.getInstance(
+                            this@SupervisionRestrictionBypassActivity
+                        )
+                    sessionsRepository.startSession(taskId, restriction)
+                    // By default, DISALLOW_GRANT_ADMIN prevents supervised users from elevating other
+                    // users to admin status. However, when DISALLOW_ADD_USER is temporarily lifted to
+                    // allow new user creation, both restrictions must be lifted to let the creator
+                    // configure the new user's admin privilege level during the setup flow.
+                    if (restriction == UserManager.DISALLOW_ADD_USER) {
+                        supervisionManager.setUserRestrictionForUser(
+                            applicationContext.userId,
+                            UserManager.DISALLOW_GRANT_ADMIN,
+                            /* enabled= */ false,
+                        )
+                        sessionsRepository.startSession(taskId, UserManager.DISALLOW_GRANT_ADMIN)
+                    }
+                    Log.i(
+                        TAG,
+                        "Restriction '$restriction' updated via SupervisionManager for " +
+                            "user ${applicationContext.userId}",
+                    )
+                } else {
+                    Log.e(TAG, "SupervisionManager binder service not found.")
+                }
+                val returnIntent =
+                    Intent().apply {
+                        putExtra(
+                            Settings.EXTRA_SUPERVISION_PREFERENCE_KEY,
+                            intent.getStringExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY),
+                        )
+                        putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, restriction)
+                    }
+                setResult(Activity.RESULT_OK, returnIntent)
             } else {
-                Log.e(TAG, "DevicePolicyManager not found.")
+                val dpm = getSystemService(DevicePolicyManager::class.java)
+                if (dpm != null) {
+                    dpm.clearUserRestriction(
+                        SupervisionManager.SUPERVISION_SYSTEM_ENTITY,
+                        restriction,
+                        applicationContext.userId,
+                    )
+                    Log.i(
+                        TAG,
+                        "User restriction '$restriction' cleared for " +
+                            "user ${applicationContext.userId}",
+                    )
+                } else {
+                    Log.e(TAG, "DevicePolicyManager not found.")
+                }
             }
         } else {
             Log.w(TAG, "Credential confirmation failed or cancelled.")
@@ -71,6 +123,12 @@ class SupervisionRestrictionBypassActivity : FragmentActivity() {
                     return
                 }
         val confirmIntent = Intent(this, ConfirmSupervisionCredentialsActivity::class.java)
+        if (Flags.enableSupervisionSettingsSessionUpdates()) {
+            confirmIntent.putExtra(
+                ConfirmSupervisionCredentialsActivity.EXTRA_FORCE_CONFIRMATION,
+                true,
+            )
+        }
         confirmCredentialsLauncher.launch(confirmIntent)
     }
 }

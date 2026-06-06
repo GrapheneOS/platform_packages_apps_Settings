@@ -22,10 +22,12 @@ import android.content.ComponentName;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.res.TypedArray;
+import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.os.SystemProperties;
 import android.text.TextUtils;
 import android.util.Log;
+import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -40,7 +42,9 @@ import androidx.fragment.app.FragmentActivity;
 import com.android.settings.R;
 import com.android.settings.SubSettings;
 import com.android.settings.Utils;
+import com.android.settings.activityembedding.ActivityEmbeddingUtils;
 import com.android.settings.core.CategoryMixin.CategoryHandler;
+import com.android.settings.flags.Flags;
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarDelegate;
 import com.android.settingslib.collapsingtoolbar.FloatingToolbarHandler;
 import com.android.settingslib.collapsingtoolbar.widget.ScrollableToolbarItemLayout;
@@ -54,7 +58,6 @@ import com.google.android.material.appbar.CollapsingToolbarLayout;
 import com.google.android.material.floatingtoolbar.FloatingToolbarLayout;
 import com.google.android.material.resources.TextAppearanceConfig;
 import com.google.android.setupcompat.util.WizardManagerHelper;
-import com.google.android.setupdesign.transition.TransitionHelper;
 import com.google.android.setupdesign.util.ThemeHelper;
 
 import java.util.List;
@@ -70,12 +73,13 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
 
     protected static final boolean DEBUG_TIMING = false;
     private static final String TAG = "SettingsBaseActivity";
-    private static final int DEFAULT_REQUEST = -1;
 
     private static final int EXPRESSIVE_LAYOUT_ID =
             com.android.settingslib.collapsingtoolbar.R.layout.settingslib_expressive_collapsing_toolbar_base_layout;
     private static final int COLLAPSING_LAYOUT_ID =
             com.android.settingslib.collapsingtoolbar.R.layout.collapsing_toolbar_base_layout;
+    private static final int NON_COLLAPSING_LAYOUT_ID =
+            com.android.settingslib.collapsingtoolbar.R.layout.non_collapsing_toolbar_base_layout;
 
     private static final String SETUPWIZARD_THEME_PROP = "setupwizard.theme";
     private static final String SETUPWIZARD_THEME_PREFIX = "glif_expressive";
@@ -84,9 +88,8 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
     protected CategoryMixin mCategoryMixin;
     protected CollapsingToolbarLayout mCollapsingToolbarLayout;
     protected AppBarLayout mAppBarLayout;
-    private Toolbar mToolbar;
 
-    private CollapsingToolbarDelegate mToolbardelegate;
+    private CollapsingToolbarDelegate mToolbarDelegate;
 
     @Override
     public CategoryMixin getCategoryMixin() {
@@ -97,9 +100,6 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
     protected void onCreate(@Nullable Bundle savedInstanceState) {
         final boolean isAnySetupWizard = WizardManagerHelper.isAnySetupWizard(getIntent());
         if (isAnySetupWizard) {
-            TransitionHelper.applyForwardTransition(this);
-            TransitionHelper.applyBackwardTransition(this);
-
             // Apply SetupWizard light theme during setup flow. This is for SubSettings pages.
             if (this instanceof SubSettings) {
                 // setTheme needs to be called before inflating any views (e.g. before calling
@@ -137,12 +137,72 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
         }
 
         if (isToolbarEnabled() && !isAnySetupWizard) {
-            int resId = SettingsThemeHelper.isExpressiveTheme(getApplicationContext())
-                    ? EXPRESSIVE_LAYOUT_ID : COLLAPSING_LAYOUT_ID;
+            int resId;
+            boolean isEmbedded = isEmbeddedWithFixedHeaderSize();
+            if (isEmbedded) {
+                resId = NON_COLLAPSING_LAYOUT_ID;
+            } else {
+                resId = SettingsThemeHelper.isExpressiveTheme(getApplicationContext())
+                        ? EXPRESSIVE_LAYOUT_ID : COLLAPSING_LAYOUT_ID;
+            }
             super.setContentView(resId);
             mCollapsingToolbarLayout =
                     findViewById(com.android.settingslib.collapsingtoolbar.R.id.collapsing_toolbar);
             mAppBarLayout = findViewById(R.id.app_bar);
+            if (isEmbedded && mAppBarLayout != null) {
+                // Set the background of the app bar to the window background to avoid the app bar
+                // being transparent.
+                TypedArray ta = getTheme().obtainStyledAttributes(
+                        new int[] {android.R.attr.windowBackground});
+                Drawable background = ta.getDrawable(0);
+                ta.recycle();
+                mAppBarLayout.setBackground(background);
+
+                final Toolbar toolbar = findViewById(R.id.action_bar);
+                if (toolbar != null) {
+                    // Set the left padding of the toolbar to the same as the list item padding to
+                    // align the toolbar with the content.
+                    int padding = getResources().getDimensionPixelSize(
+                            com.android.settingslib.widget.theme.R.dimen
+                                    .settingslib_listPreferredItemPaddingStart);
+                    toolbar.setContentInsetsRelative(padding, toolbar.getContentInsetEnd());
+                }
+
+                // Align header vertically with search bar in left pane using post-attach runnable
+                mAppBarLayout.post(() -> {
+                    TypedValue tv = new TypedValue();
+                    int actionBarHeight = 0;
+                    if (getTheme().resolveAttribute(android.R.attr.actionBarSize, tv, true)) {
+                        actionBarHeight = TypedValue.complexToDimensionPixelSize(
+                                tv.data, getResources().getDisplayMetrics());
+                    } else {
+                        int defaultActionBarHeightResId = getResources().getSystem().getIdentifier(
+                                "action_bar_default_height_material", "dimen", "android");
+                        if (defaultActionBarHeightResId != 0) {
+                            actionBarHeight = getResources().getDimensionPixelSize(
+                                    defaultActionBarHeightResId);
+                        } else {
+                            Log.w(TAG, "Failed to resolve action bar height, skipping alignment.");
+                            return;
+                        }
+                    }
+
+                    int searchBarTopPadding = getResources().getDimensionPixelSize(
+                            R.dimen.search_bar_container_top_padding);
+
+                    int searchBarHeight = getResources().getDimensionPixelSize(
+                            R.dimen.search_bar_min_height);
+                    int searchBarHeightHalf = searchBarHeight / 2;
+
+                    int searchBarCenterY = searchBarTopPadding + searchBarHeightHalf;
+
+                    int paddingTop = searchBarCenterY - actionBarHeight / 2;
+                    paddingTop = Math.max(0, paddingTop);
+
+                    mAppBarLayout.setPadding(mAppBarLayout.getPaddingLeft(), paddingTop,
+                            mAppBarLayout.getPaddingRight(), mAppBarLayout.getPaddingBottom());
+                });
+            }
             getToolbarDelegate().initCollapsingToolbar(mCollapsingToolbarLayout, mAppBarLayout);
         } else {
             super.setContentView(R.layout.settings_base_layout);
@@ -160,12 +220,17 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
         }
         setActionBar(toolbar);
 
+        getToolbarDelegate().initToolbarButtonsContainer(findViewById(
+                com.android.settingslib.collapsingtoolbar.R.id.toolbar_buttons_container));
         getToolbarDelegate().initToolbarPrimaryButton(
                 findViewById(com.android.settingslib.collapsingtoolbar.R.id.primary_button));
         getToolbarDelegate().initToolbarSecondaryButton(
                 findViewById(com.android.settingslib.collapsingtoolbar.R.id.secondary_button));
         getToolbarDelegate().initToolbarActionButton(
                 findViewById(com.android.settingslib.collapsingtoolbar.R.id.action_button));
+        getToolbarDelegate().initToolbarActionIconOnlyButton(
+                findViewById(
+                        com.android.settingslib.collapsingtoolbar.R.id.action_icon_only_button));
 
         FloatingToolbarLayout toolbarLayout = findViewById(
                 com.android.settingslib.collapsingtoolbar.R.id.floating_toolbar);
@@ -174,13 +239,6 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
         if (DEBUG_TIMING) {
             Log.d(TAG, "onCreate took " + (System.currentTimeMillis() - startTime) + " ms");
         }
-    }
-
-    @Override
-    public void setActionBar(@androidx.annotation.Nullable Toolbar toolbar) {
-        super.setActionBar(toolbar);
-
-        mToolbar = toolbar;
     }
 
     @Override
@@ -306,9 +364,9 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
 
     /**
      * This internal ActionBar will be appeared automatically when the
-     * Utils.setupEdgeToEdge is invoked.
+     * {@link Utils#setupEdgeToEdge} is invoked.
      *
-     * @see Utils.setupEdgeToEdge
+     * @see Utils#setupEdgeToEdge
      */
     private void hideInternalActionBar() {
         final View actionBarContainer =
@@ -429,10 +487,18 @@ public class SettingsBaseActivity extends FragmentActivity implements CategoryHa
     }
 
     private CollapsingToolbarDelegate getToolbarDelegate() {
-        if (mToolbardelegate == null) {
-            mToolbardelegate = new CollapsingToolbarDelegate(new EmptyDelegateCallback(), true);
+        if (mToolbarDelegate == null) {
+            boolean useCollapsingToolbar = !isEmbeddedWithFixedHeaderSize();
+            mToolbarDelegate = new CollapsingToolbarDelegate(
+                    new EmptyDelegateCallback(), useCollapsingToolbar);
         }
-        return mToolbardelegate;
+        return mToolbarDelegate;
+    }
+
+    private boolean isEmbeddedWithFixedHeaderSize() {
+        return ActivityEmbeddingUtils.isAlreadyEmbedded(this)
+                && Flags.fixedEmbeddedHeaderSize()
+                        && getResources().getBoolean(R.bool.config_fixed_embedded_header_size);
     }
 
     @Override

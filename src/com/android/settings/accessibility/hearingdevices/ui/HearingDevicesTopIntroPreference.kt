@@ -20,8 +20,10 @@ import android.content.Context
 import com.android.settings.R
 import com.android.settings.accessibility.HearingAidHelper
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.TopIntroPreference
 
@@ -31,6 +33,14 @@ class HearingDevicesTopIntroPreference(
 ) : PreferenceMetadata, PreferenceTitleProvider, PreferenceAvailabilityProvider, PreferenceBinding {
     override val key: String
         get() = KEY
+
+    override val purpose: Int
+        get() = R.string.hearing_device_intro_purpose
+
+    override val indexable
+        get() = false
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun createWidget(context: Context) = TopIntroPreference(context)
 
@@ -50,9 +60,11 @@ class HearingDevicesTopIntroPreference(
         }
     }
 
-    override fun isAvailable(context: Context): Boolean = helper.isHearingAidSupported
+    override val availabilityDescription = UI_ONLY_PREFERENCE
 
-    override fun isIndexable(context: Context): Boolean = false
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+
+    override fun isAvailable(context: Context): Boolean = helper.isHearingAidSupported
 
     companion object {
         const val KEY = "hearing_device_intro"

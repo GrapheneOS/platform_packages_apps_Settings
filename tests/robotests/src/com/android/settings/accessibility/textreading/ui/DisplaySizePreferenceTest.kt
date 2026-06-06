@@ -20,13 +20,16 @@ import android.Manifest
 import android.app.Activity
 import android.content.Context
 import android.content.Intent
+import android.hardware.display.DisplayManagerGlobal
+import android.view.Display
+import android.view.DisplayAdjustments
+import android.view.DisplayInfo
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint
 import com.android.settings.accessibility.TooltipSliderPreference
 import com.android.settings.accessibility.textreading.data.DisplaySizeDataStore
-import com.android.settings.testutils.inflateViewHolder
 import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
@@ -34,21 +37,36 @@ import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.SliderPreference
 import com.google.android.setupcompat.util.WizardManagerHelper
 import com.google.common.truth.Truth.assertThat
-import org.junit.Assume.assumeTrue
+import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.whenever
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 
 /** Test for [DisplaySizePreference]. */
 @RunWith(RobolectricTestRunner::class)
 class DisplaySizePreferenceTest {
-    private val context = ApplicationProvider.getApplicationContext<Context>()
+    private var context = ApplicationProvider.getApplicationContext<Context>()
     @EntryPoint private val entryPoint = EntryPoint.DISPLAY_SETTINGS
-    private val preference = DisplaySizePreference(context, entryPoint)
+    private val preference = DisplaySizePreference(context, entryPoint, false)
     private val dataStore = preference.storage(context) as DisplaySizeDataStore
     private val preferenceManager = PreferenceManager(context)
     private val preferenceScreen = preferenceManager.createPreferenceScreen(context)
+    private val displayInfo = DisplayInfo()
+
+    @Before
+    fun setUp() {
+        val displayManagerGlobal = mock<DisplayManagerGlobal>()
+        val daj: DisplayAdjustments? = null
+        context =
+            context.createDisplayContext(
+                Display(displayManagerGlobal, Display.DEFAULT_DISPLAY, displayInfo, daj)
+            )
+        whenever(displayManagerGlobal.getDisplayInfo(Display.DEFAULT_DISPLAY))
+            .thenReturn(displayInfo)
+    }
 
     @Test
     fun getReadPermission_returnEmptyPermission() {
@@ -131,70 +149,14 @@ class DisplaySizePreferenceTest {
     }
 
     @Test
-    fun verifyDataStoreValueWontChangeWhileSlidingTheSlider() {
-        val valueSize = preference.displaySizePreview.value.values.size
-        assumeTrue(
-            "Skip the test because there is only one value. We can't change the value",
-            valueSize > 1,
-        )
-
-        val dataStoreInitialValue = preference.displaySizePreview.value.currentIndex
-        val sliderPreference =
-            preference.createAndBindWidget<SliderPreference>(context, preferenceScreen)
-        val slider =
-            sliderPreference.run {
-                inflateViewHolder()
-                slider!!
-            }
-
-        preference.onStartTrackingTouch(slider)
-        val newValue = (slider.value + 1) % valueSize
-        preference.onValueChange(slider, newValue, true)
-
-        val storage = preference.storage(context) as DisplaySizeDataStore
-        assertThat(storage.getInt(preference.key)).isEqualTo(dataStoreInitialValue)
+    fun isAvailable_internalDisplay() {
+        displayInfo.type = Display.TYPE_INTERNAL
+        assertThat(preference.isAvailable(context)).isTrue()
     }
 
     @Test
-    fun verifyDatastoreValueIsUpdatedWhenStopSlidingTheSlider() {
-        val valueSize = preference.displaySizePreview.value.values.size
-        assumeTrue(
-            "Skip the test because there is only one value. We can't change the value",
-            valueSize > 1,
-        )
-
-        val sliderPreference =
-            preference.createAndBindWidget<SliderPreference>(context, preferenceScreen)
-        val slider =
-            sliderPreference.run {
-                inflateViewHolder()
-                slider!!
-            }
-
-        preference.onStartTrackingTouch(slider)
-        val newValue = (slider.value + 1) % valueSize
-        slider.value = newValue
-        preference.onStopTrackingTouch(slider)
-
-        val storage = preference.storage(context) as DisplaySizeDataStore
-        assertThat(storage.getInt(preference.key)).isEqualTo(newValue)
-    }
-
-    @Test
-    fun verifyDisplaySizePreviewDataChangesWhenOnValueChangeIsCalled() {
-        val sliderPreference =
-            preference.createAndBindWidget<SliderPreference>(context, preferenceScreen)
-        val slider =
-            sliderPreference.run {
-                inflateViewHolder()
-                slider!!
-            }
-        val sliderIndex = slider.value.toInt()
-        assertThat(sliderIndex).isEqualTo(preference.displaySizePreview.value.currentIndex)
-
-        val newIndex = sliderIndex + 1
-        preference.onValueChange(slider, newIndex.toFloat(), true)
-
-        assertThat(preference.displaySizePreview.value.currentIndex).isEqualTo(newIndex)
+    fun isAvailable_externalDisplay() {
+        displayInfo.type = Display.TYPE_EXTERNAL
+        assertThat(preference.isAvailable(context)).isFalse()
     }
 }

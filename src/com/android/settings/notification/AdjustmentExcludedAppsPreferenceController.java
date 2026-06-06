@@ -16,6 +16,9 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.NotificationRule.RESERVED_ID_IMPORTANT_NOTIFICATIONS;
+import static android.service.notification.Adjustment.KEY_NOTIFICATION_RULES;
 import static android.service.notification.Adjustment.KEY_SUMMARIZATION;
 import static android.service.notification.Adjustment.KEY_TYPE;
 
@@ -98,15 +101,16 @@ public class AdjustmentExcludedAppsPreferenceController extends BasePreferenceCo
 
     @Override
     public int getAvailabilityStatus() {
-        if (!(Flags.nmSummarization() || Flags.nmSummarizationUi()
-                || Flags.notificationClassificationUi())) {
-            return CONDITIONALLY_UNAVAILABLE;
-        }
-        if (KEY_SUMMARIZATION.equals(mAdjustmentKey)
-                && mBackend.isNotificationSummarizationSupported()) {
+        if (KEY_SUMMARIZATION.equals(mAdjustmentKey) && mBackend.showSummarizationSettings()) {
             return AVAILABLE;
         }
         if (KEY_TYPE.equals(mAdjustmentKey) && mBackend.isNotificationBundlingSupported()) {
+            return AVAILABLE;
+        }
+        if (KEY_NOTIFICATION_RULES.equals(mAdjustmentKey)
+                && mBackend.isNotificationRulesKeySupported()
+                && mBackend.isNotificationRuleEnabled(mContext.getUserId(),
+                RESERVED_ID_IMPORTANT_NOTIFICATIONS)) {
             return AVAILABLE;
         }
         return CONDITIONALLY_UNAVAILABLE;
@@ -149,10 +153,16 @@ public class AdjustmentExcludedAppsPreferenceController extends BasePreferenceCo
         }
 
         Map<Integer, List<String>> excludedAppsByUser = new ArrayMap<>();
-        for (UserHandle userHandle : mUserManager.getUserProfiles()) {
-            int userId = userHandle.getIdentifier();
-            excludedAppsByUser.put(userId,
-                    mBackend.getAdjustmentDeniedPackages(userId, mAdjustmentKey));
+        List<Integer> excludedAppUidsByUser = new ArrayList<>();
+        if (nmContextualDisplayLaunch() && KEY_NOTIFICATION_RULES.equals(mAdjustmentKey)) {
+            excludedAppUidsByUser = mBackend.getNotificationRuleExemptPackages(
+                    mContext.getUserId(), RESERVED_ID_IMPORTANT_NOTIFICATIONS);
+        } else {
+            for (UserHandle userHandle : mUserManager.getUserProfiles()) {
+                int userId = userHandle.getIdentifier();
+                excludedAppsByUser.put(userId,
+                        mBackend.getAdjustmentDeniedPackages(userId, mAdjustmentKey));
+            }
         }
 
         for (ApplicationsState.AppEntry app : apps) {
@@ -162,6 +172,9 @@ public class AdjustmentExcludedAppsPreferenceController extends BasePreferenceCo
             boolean doesAppPassCriteria = false;
 
             if (excludedAppsByUser.getOrDefault(userId, Collections.EMPTY_LIST).contains(pkg)) {
+                doesAppPassCriteria = true;
+            }
+            if (excludedAppUidsByUser.contains(app.info.uid)) {
                 doesAppPassCriteria = true;
             }
             Preference pref = mPreferenceCategory.findPreference(key);

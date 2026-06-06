@@ -25,6 +25,7 @@ import static org.mockito.Mockito.when;
 import android.app.Flags;
 import android.app.INotificationManager;
 import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
 import org.junit.Before;
@@ -39,6 +40,7 @@ import org.robolectric.RuntimeEnvironment;
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
+@DisableFlags(Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
 public class BundlePreferenceControllerTest {
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
@@ -54,9 +56,6 @@ public class BundlePreferenceControllerTest {
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = RuntimeEnvironment.application;
-        mSetFlagsRule.enableFlags(
-                android.service.notification.Flags.FLAG_NOTIFICATION_CLASSIFICATION,
-                Flags.FLAG_NOTIFICATION_CLASSIFICATION_UI);
         mController = new BundlePreferenceController(mContext, PREFERENCE_KEY);
         mController.mBackend.setNm(mInm);
     }
@@ -69,12 +68,6 @@ public class BundlePreferenceControllerTest {
     @Test
     public void isAvailable_flagEnabledNasDoesNotSupport_shouldReturnFalse() throws Exception {
         when(mInm.getUnsupportedAdjustmentTypes()).thenReturn(List.of(KEY_TYPE));
-        assertThat(mController.isAvailable()).isFalse();
-    }
-
-    @Test
-    public void isAvailable_flagDisabledNasSupports_shouldReturnFalse() {
-        mSetFlagsRule.disableFlags(Flags.FLAG_NOTIFICATION_CLASSIFICATION_UI);
         assertThat(mController.isAvailable()).isFalse();
     }
 }

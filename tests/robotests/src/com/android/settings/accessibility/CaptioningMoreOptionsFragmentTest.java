@@ -20,21 +20,15 @@ import static com.google.common.truth.Truth.assertThat;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
-import android.provider.Settings;
 
 import androidx.test.core.app.ApplicationProvider;
 
-import com.android.settings.R;
-import com.android.settings.testutils.XmlTestUtils;
+import com.android.settings.accessibility.captionpreferences.ui.CaptioningMoreOptionsScreen;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
-
-import java.util.List;
-import java.util.Objects;
-import java.util.stream.Collectors;
 
 /** Tests for {@link CaptioningMoreOptionsFragment}. */
 @RunWith(RobolectricTestRunner.class)
@@ -57,9 +51,8 @@ public class CaptioningMoreOptionsFragmentTest {
     }
 
     @Test
-    public void getPreferenceScreenResId_returnsCorrectXml() {
-        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(
-                R.xml.captioning_more_options);
+    public void getPreferenceScreenResId_returnsZero() {
+        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(0);
     }
 
     @Test
@@ -68,40 +61,8 @@ public class CaptioningMoreOptionsFragmentTest {
     }
 
     @Test
-    public void getNonIndexableKeys_existInXmlLayout() {
-        final List<String> niks = CaptioningMoreOptionsFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext)
-                .stream().filter(Objects::nonNull).collect(Collectors.toList());
-        final List<String> keys =
-                XmlTestUtils.getKeysFromPreferenceXml(mContext, R.xml.captioning_more_options);
-
-        assertThat(keys).containsAtLeastElementsIn(niks);
-    }
-
-    @Test
-    public void getNonIndexableKeys_captioningEnabled_localeIsSearchable() {
-        setCaptioningEnabled(true);
-
-        final List<String> niks = CaptioningMoreOptionsFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext);
-
-        // Not in NonIndexableKeys == searchable
-        assertThat(niks).doesNotContain(CAPTIONING_LOCALE_KEY);
-    }
-
-    @Test
-    public void getNonIndexableKeys_captioningDisabled_localeIsNotSearchable() {
-        setCaptioningEnabled(false);
-
-        final List<String> niks = CaptioningMoreOptionsFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext);
-
-        // In NonIndexableKeys == not searchable
-        assertThat(niks).contains(CAPTIONING_LOCALE_KEY);
-    }
-
-    private void setCaptioningEnabled(boolean enabled) {
-        Settings.Secure.putInt(mContext.getContentResolver(),
-                Settings.Secure.ACCESSIBILITY_CAPTIONING_ENABLED, enabled ? 1 : 0);
+    public void getPreferenceScreenBindingKey_returnsCaptioningMoreOptionsScreenKey() {
+        assertThat(mFragment.getPreferenceScreenBindingKey(mContext))
+                .isEqualTo(CaptioningMoreOptionsScreen.KEY);
     }
 }

@@ -24,12 +24,9 @@ import android.content.Intent.CATEGORY_BROWSABLE
 import android.content.Intent.CATEGORY_DEFAULT
 import android.content.IntentFilter
 import android.content.pm.PackageInfo
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.view.View
-import android.view.accessibility.Flags
 import android.widget.TextView
 import androidx.core.net.toUri
 import androidx.fragment.app.FragmentActivity
@@ -65,26 +62,13 @@ class DarkModeExpandedFooterPreferenceTest {
     }
 
     @Test
+    fun title() {
+        assertThat(preference.title).isEqualTo(R.string.accessibility_expanded_dark_theme_footer)
+    }
+
+    @Test
     fun isIndexable() {
-        assertThat(preference.isIndexable(context)).isFalse()
-    }
-
-    @Test
-    fun getTitle() {
-        assertThat(preference.title)
-            .isEqualTo(R.string.accessibility_dark_theme_preference_footer_content)
-    }
-
-    @EnableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
-    @Test
-    fun isAvailable_isTrue() {
-        assertThat(preference.isAvailable(context)).isTrue()
-    }
-
-    @DisableFlags(Flags.FLAG_FORCE_INVERT_COLOR)
-    @Test
-    fun isAvailable_isFalse() {
-        assertThat(preference.isAvailable(context)).isFalse()
+        assertThat(preference.indexable).isFalse()
     }
 
     @Test
@@ -97,6 +81,9 @@ class DarkModeExpandedFooterPreferenceTest {
                 object : FooterPreferenceMetadata {
                     override val key: String
                         get() = DarkModeCustomModesFooterPreference.KEY
+
+                    override val purpose: Int
+                        get() = R.string.dark_theme_custom_bedtime_footer_purpose
                 }
             SettingsShadowResources.overrideResource(R.string.help_url_dark_theme_link, helpLink)
 

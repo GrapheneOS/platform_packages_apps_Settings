@@ -16,10 +16,7 @@
 
 package com.android.settings.notification;
 
-import static android.provider.Settings.Secure.NOTIFICATION_BUBBLES;
-
 import android.content.Context;
-import android.provider.Settings;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
@@ -37,7 +34,7 @@ public class BubbleSummaryNotificationPreferenceController extends BasePreferenc
     @Override
     public CharSequence getSummary() {
         return mContext.getString(
-                areBubblesEnabled()
+                BubbleHelper.isEnabledUserWide(mContext)
                         ? R.string.notifications_bubble_setting_on_summary
                         : R.string.switch_off_text);
     }
@@ -47,9 +44,6 @@ public class BubbleSummaryNotificationPreferenceController extends BasePreferenc
         return BubbleHelper.isSupportedByDevice(mContext) ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
     }
 
-    private boolean areBubblesEnabled() {
-        return Settings.Secure.getInt(mContext.getContentResolver(),
-                NOTIFICATION_BUBBLES, BubbleHelper.SYSTEM_WIDE_ON) == BubbleHelper.SYSTEM_WIDE_ON;
-    }
 }
-// LINT.ThenChange(BubbleNotificationScreen.kt)
+// LINT.ThenChange(BubbleNotificationScreen.kt, BubbleNotificationSettingsApiScreen.kt,
+// BubbleNotificationSettings.java)

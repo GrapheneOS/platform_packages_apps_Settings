@@ -85,7 +85,9 @@ public class PreviouslyConnectedDeviceDashboardFragment extends DashboardFragmen
     @Override
     public void onStart() {
         super.onStart();
-        ThreadUtils.postOnBackgroundThread(() -> enableBluetoothIfNecessary());
+        if (!isCatalystEnabled()) {
+            ThreadUtils.postOnBackgroundThread(() -> enableBluetoothIfNecessary());
+        }
     }
 
     @VisibleForTesting

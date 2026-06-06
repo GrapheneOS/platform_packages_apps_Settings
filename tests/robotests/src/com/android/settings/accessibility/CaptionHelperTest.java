@@ -35,7 +35,6 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.widget.SubtitleView;
 import com.android.settings.R;
-import com.android.settings.core.BasePreferenceController;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -136,30 +135,6 @@ public class CaptionHelperTest {
     }
 
     @Test
-    public void setBackgroundColor_shouldReturnSpecificColor() {
-        mCaptionHelper.setBackgroundColor(0xFFFF0000);
-
-        final int backgroundColor = mCaptionHelper.getBackgroundColor();
-        assertThat(backgroundColor).isEqualTo(0xFFFF0000);
-    }
-
-    @Test
-    public void setForegroundColor_shouldReturnSpecificColor() {
-        mCaptionHelper.setForegroundColor(0xFFFF0000);
-
-        final int foregroundColor = mCaptionHelper.getForegroundColor();
-        assertThat(foregroundColor).isEqualTo(0xFFFF0000);
-    }
-
-    @Test
-    public void setWindowColor_shouldReturnSpecificColor() {
-        mCaptionHelper.setWindowColor(0xFFFF0000);
-
-        final int windowColor = mCaptionHelper.getWindowColor();
-        assertThat(windowColor).isEqualTo(0xFFFF0000);
-    }
-
-    @Test
     public void setEdgeColor_shouldReturnSpecificColor() {
         mCaptionHelper.setEdgeColor(0xFFFF0000);
 
@@ -182,21 +157,5 @@ public class CaptionHelperTest {
         final int style = Settings.Secure.getInt(mContentResolver,
                 Settings.Secure.ACCESSIBILITY_CAPTIONING_PRESET, 0);
         assertThat(style).isEqualTo(CaptionStyle.PRESET_CUSTOM);
-    }
-
-    @Test
-    public void getAvailabilityStatus_customCaption_shouldReturnAvailable() {
-        when(mCaptioningManager.getRawUserStyle()).thenReturn(CaptionStyle.PRESET_CUSTOM);
-
-        assertThat(mCaptionHelper.getCustomCaptionAvailability())
-                .isEqualTo(BasePreferenceController.AVAILABLE);
-    }
-
-    @Test
-    public void getAvailabilityStatus_notCustom_shouldReturnUnsearchable() {
-        when(mCaptioningManager.getRawUserStyle()).thenReturn(0);
-
-        assertThat(mCaptionHelper.getCustomCaptionAvailability())
-                .isEqualTo(BasePreferenceController.AVAILABLE_UNSEARCHABLE);
     }
 }

@@ -94,12 +94,19 @@ public class SliceBuilderUtils {
         }
 
         String userRestriction = sliceData.getUserRestriction();
-        if (!TextUtils.isEmpty(userRestriction)) {
-            RestrictedLockUtils.EnforcedAdmin admin =
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            if (controller.isPreferenceEnforcedByAdmin(userRestriction,
+                    UserHandle.myUserId())) {
+                return buildIntentSlice(context, sliceData, controller);
+            }
+        } else {
+            if (!TextUtils.isEmpty(userRestriction)) {
+                RestrictedLockUtils.EnforcedAdmin admin =
                     RestrictedLockUtilsInternal.checkIfRestrictionEnforced(context,
                             userRestriction, UserHandle.myUserId());
-            if (admin != null) {
-                return buildIntentSlice(context, sliceData, controller);
+                if (admin != null) {
+                    return buildIntentSlice(context, sliceData, controller);
+                }
             }
         }
 

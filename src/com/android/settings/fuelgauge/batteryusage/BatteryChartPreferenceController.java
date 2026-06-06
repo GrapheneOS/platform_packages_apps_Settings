@@ -16,6 +16,10 @@
 
 package com.android.settings.fuelgauge.batteryusage;
 
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.CLICK_DAILY_CHART;
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.CLICK_HOURLY_CHART;
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.HIGHLIGHT_SLOT;
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.INITIAL_REFRESH;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartViewModel.SELECTED_INDEX_ALL;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartViewModel.SELECTED_INDEX_INVALID;
 
@@ -26,13 +30,16 @@ import android.content.Context;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.provider.Settings;
 import android.text.format.DateFormat;
 import android.text.format.DateUtils;
 import android.util.Log;
 import android.view.View;
 import android.widget.TextView;
 
+import androidx.annotation.IntDef;
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.PreferenceScreen;
 
@@ -52,6 +59,8 @@ import com.android.settingslib.core.lifecycle.events.OnSaveInstanceState;
 
 import com.google.common.base.Objects;
 
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.List;
@@ -74,11 +83,32 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
     // Keys for bundle instance to restore configurations.
     private static final String KEY_DAILY_CHART_INDEX = "daily_chart_index";
     private static final String KEY_HOURLY_CHART_INDEX = "hourly_chart_index";
+    private static final String KEY_FIRST_LAUNCH_STATE = "first_launch_state";
+
+    public static final String BATTERY_ADVANCE_INFO_SETTINGS = "battery_advance_info_enabled";
+    public static final int ENABLE = 1;
+    public static final int DISABLE = 0;
+
+    @Retention(RetentionPolicy.SOURCE)
+    @IntDef({
+            SlotUpdateSource.INITIAL_REFRESH,
+            SlotUpdateSource.DATA_UPDATE_REFRESH,
+            SlotUpdateSource.CLICK_DAILY_CHART,
+            SlotUpdateSource.CLICK_HOURLY_CHART,
+            SlotUpdateSource.HIGHLIGHT_SLOT
+    })
+    public @interface SlotUpdateSource {
+        int INITIAL_REFRESH = 0;
+        int DATA_UPDATE_REFRESH = 1;
+        int CLICK_DAILY_CHART = 2;
+        int CLICK_HOURLY_CHART = 3;
+        int HIGHLIGHT_SLOT = 4;
+    }
 
     /** A callback listener for the selected index is updated. */
     interface OnSelectedIndexUpdatedListener {
         /** The callback function for the selected index is updated. */
-        void onSelectedIndexUpdated();
+        void onSelectedIndexUpdated(@SlotUpdateSource int source);
     }
 
     @VisibleForTesting Context mPrefContext;
@@ -91,6 +121,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
     @VisibleForTesting int mHourlyHighlightSlotIndex = SELECTED_INDEX_INVALID;
 
     private boolean mIs24HourFormat;
+    private boolean mIsFirstLaunch = true;
     private View mBatteryChartViewGroup;
     private BatteryChartViewModel mDailyViewModel;
     private List<BatteryChartViewModel> mHourlyViewModels;
@@ -130,6 +161,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         }
         mDailyChartIndex = savedInstanceState.getInt(KEY_DAILY_CHART_INDEX, mDailyChartIndex);
         mHourlyChartIndex = savedInstanceState.getInt(KEY_HOURLY_CHART_INDEX, mHourlyChartIndex);
+        mIsFirstLaunch = savedInstanceState.getBoolean(KEY_FIRST_LAUNCH_STATE, mIsFirstLaunch);
         Log.d(
                 TAG,
                 String.format(
@@ -150,6 +182,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         }
         savedInstance.putInt(KEY_DAILY_CHART_INDEX, mDailyChartIndex);
         savedInstance.putInt(KEY_HOURLY_CHART_INDEX, mHourlyChartIndex);
+        savedInstance.putBoolean(KEY_FIRST_LAUNCH_STATE, mIsFirstLaunch);
         Log.d(
                 TAG,
                 String.format(
@@ -193,7 +226,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         mOnSelectedIndexUpdatedListener = listener;
     }
 
-    void onBatteryLevelDataUpdate(final BatteryLevelData batteryLevelData) {
+    void onBatteryLevelDataUpdate(@Nullable final BatteryLevelData batteryLevelData) {
         Log.d(TAG, "onBatteryLevelDataUpdate: " + batteryLevelData);
         mMetricsFeatureProvider.action(
                 mPrefContext,
@@ -225,6 +258,13 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                             mHourlyChartLabelTextGenerator.updateSpecialCaseContext(
                                     batteryLevelData)));
         }
+        if (mIsFirstLaunch && FeatureFactory.getFeatureFactory()
+                .getPowerUsageFeatureProvider().isBatteryAdvanceInfoEnabled() &&
+                getBatteryAdvanceInfoSettings() == ENABLE) {
+            // Select last daily slot instead of all by default once available.
+            mDailyChartIndex = mDailyViewModel.getLastSlotIndex();
+            mIsFirstLaunch = false;
+        }
         refreshUi();
     }
 
@@ -236,11 +276,15 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
     }
 
     void onHighlightSlotIndexUpdate(int dailyHighlightSlotIndex, int hourlyHighlightSlotIndex) {
+        if (dailyHighlightSlotIndex == mDailyHighlightSlotIndex
+                && hourlyHighlightSlotIndex == mHourlyHighlightSlotIndex) {
+            return;
+        }
         mDailyHighlightSlotIndex = dailyHighlightSlotIndex;
         mHourlyHighlightSlotIndex = hourlyHighlightSlotIndex;
         refreshUi();
         if (mOnSelectedIndexUpdatedListener != null) {
-            mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated();
+            mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated(HIGHLIGHT_SLOT);
         }
     }
 
@@ -267,7 +311,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                         mDailyChartView.setAccessibilityPaneTitle(
                                 getAccessibilityAnnounceMessage(/* isSlotSelected= */ true)));
         if (mOnSelectedIndexUpdatedListener != null) {
-            mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated();
+            mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated(HIGHLIGHT_SLOT);
         }
     }
 
@@ -315,7 +359,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                                     : SettingsEnums.ACTION_BATTERY_USAGE_DAILY_TIME_SLOT,
                             mDailyChartIndex);
                     if (mOnSelectedIndexUpdatedListener != null) {
-                        mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated();
+                        mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated(CLICK_DAILY_CHART);
                     }
                 });
         mHourlyChartView = hourlyChartView;
@@ -343,7 +387,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                                     : SettingsEnums.ACTION_BATTERY_USAGE_TIME_SLOT,
                             mHourlyChartIndex);
                     if (mOnSelectedIndexUpdatedListener != null) {
-                        mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated();
+                        mOnSelectedIndexUpdatedListener.onSelectedIndexUpdated(CLICK_HOURLY_CHART);
                     }
                 });
         refreshUi();
@@ -385,7 +429,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
             mDailyChartIndex = 0;
         } else {
             mDailyChartView.setVisibility(View.VISIBLE);
-            if (mDailyChartIndex >= mDailyViewModel.size()) {
+            if (mDailyChartIndex > mDailyViewModel.getLastSlotIndex()) {
                 mDailyChartIndex = SELECTED_INDEX_ALL;
             }
             mDailyViewModel.setSelectedIndex(mDailyChartIndex);
@@ -399,7 +443,7 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         } else {
             animateBatteryHourlyChartView(/* visible= */ true);
             final BatteryChartViewModel hourlyViewModel = mHourlyViewModels.get(mDailyChartIndex);
-            if (mHourlyChartIndex >= hourlyViewModel.size()) {
+            if (mHourlyChartIndex > hourlyViewModel.getLastSlotIndex()) {
                 mHourlyChartIndex = SELECTED_INDEX_ALL;
             }
             hourlyViewModel.setSelectedIndex(mHourlyChartIndex);
@@ -442,6 +486,19 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
                 R.string.battery_usage_day_and_hour, selectedDayText, selectedHourText);
     }
 
+    @Nullable
+    String getDailyInformation() {
+        if (mDailyViewModel == null || mHourlyViewModels == null) {
+            // No data
+            return null;
+        }
+        if (isAllSelected()) {
+            return null;
+        }
+
+        return mDailyViewModel.getFullText(mDailyChartIndex);
+    }
+
     @VisibleForTesting
     String getBatteryLevelPercentageInfo() {
         if (mDailyViewModel == null || mHourlyViewModels == null) {
@@ -454,6 +511,11 @@ public class BatteryChartPreferenceController extends AbstractPreferenceControll
         }
 
         return mHourlyViewModels.get(mDailyChartIndex).getSlotBatteryLevelText(mHourlyChartIndex);
+    }
+
+    private int getBatteryAdvanceInfoSettings() {
+        return Settings.Global.getInt(
+                mContext.getContentResolver(), BATTERY_ADVANCE_INFO_SETTINGS, ENABLE);
     }
 
     private String getAccessibilityAnnounceMessage(final boolean isSlotSelected) {

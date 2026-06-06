@@ -19,12 +19,13 @@ package com.android.settings.accessibility
 import android.app.UiModeManager
 import android.app.UiModeManager.ForceInvertStateChangeListener
 import android.content.Context
-import android.view.accessibility.Flags.forceInvertColor
 import androidx.annotation.VisibleForTesting
 import androidx.core.content.getSystemService
 import com.android.settings.accessibility.shared.ui.BaseSurveyButtonPreference
 import com.android.settingslib.core.instrumentation.Instrumentable.METRICS_CATEGORY_UNKNOWN
 import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.asExecutor
 
@@ -37,23 +38,27 @@ class ForceInvertSurveyButtonPreference(metricsCategory: Int = METRICS_CATEGORY_
     override val surveyKey: String
         get() = SURVEY_KEY
 
+    override val availabilityDescription = UI_ONLY_PREFERENCE
+
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
+
     override fun onCreate(context: PreferenceLifecycleContext) {
         super.onCreate(context)
         uiModeManager = context.getSystemService()
     }
 
     override fun onStart(context: PreferenceLifecycleContext) {
-        if (forceInvertColor()) {
-            forceInvertStateChangeListener = ForceInvertStateChangeListener { newState ->
-                context.notifyPreferenceChange(key)
-                scheduleSurvey(context)
-            }
-            uiModeManager?.let { uiManager ->
-                uiManager.addForceInvertStateChangeListener(
-                    Dispatchers.Default.asExecutor(),
-                    forceInvertStateChangeListener!!,
-                )
-            }
+        forceInvertStateChangeListener = ForceInvertStateChangeListener { newState ->
+            context.notifyPreferenceChange(key)
+            scheduleSurvey(context)
+        }
+        uiModeManager?.let { uiManager ->
+            uiManager.addForceInvertStateChangeListener(
+                Dispatchers.Default.asExecutor(),
+                forceInvertStateChangeListener!!,
+            )
         }
     }
 

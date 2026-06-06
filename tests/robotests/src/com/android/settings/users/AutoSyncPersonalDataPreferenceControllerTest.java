@@ -20,7 +20,9 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Answers.RETURNS_DEEP_STUBS;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.when;
+import static org.robolectric.Shadows.shadowOf;
 
+import android.app.Application;
 import android.content.Context;
 import android.content.pm.UserInfo;
 import android.os.UserManager;
@@ -28,6 +30,7 @@ import android.os.UserManager;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceScreen;
+import androidx.test.core.app.ApplicationProvider;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -59,7 +62,8 @@ public class AutoSyncPersonalDataPreferenceControllerTest {
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = RuntimeEnvironment.application;
-        ShadowApplication shadowContext = ShadowApplication.getInstance();
+        ShadowApplication shadowContext =
+                shadowOf((Application) ApplicationProvider.getApplicationContext());
         shadowContext.setSystemService(Context.USER_SERVICE, mUserManager);
         mController = new AutoSyncPersonalDataPreferenceController(mContext, mFragment);
         mPreference = new Preference(mContext);
@@ -111,5 +115,24 @@ public class AutoSyncPersonalDataPreferenceControllerTest {
         mController.displayPreference(mScreen);
 
         assertThat(mPreference.isVisible()).isTrue();
+    }
+
+    @Test
+    public void displayPreference_forceDisabled_shouldNotDisplay() {
+        // Instantiate controller with forceDisable = true
+        mController = new AutoSyncPersonalDataPreferenceController(mContext, mFragment, true);
+
+        // Setup conditions that would normally make the preference available
+        List<UserInfo> infos = new ArrayList<>();
+        infos.add(new UserInfo(1, "user 1", 0));
+        infos.add(new UserInfo(2, "user 2", 0));
+        when(mUserManager.isManagedProfile()).thenReturn(false);
+        when(mUserManager.isRestrictedProfile()).thenReturn(false);
+        when(mUserManager.getProfiles(anyInt())).thenReturn(infos);
+
+        mController.displayPreference(mScreen);
+
+        // Verify that the preference is not visible because it's force-disabled
+        assertThat(mPreference.isVisible()).isFalse();
     }
 }

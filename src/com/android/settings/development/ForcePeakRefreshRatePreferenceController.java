@@ -18,7 +18,6 @@ package com.android.settings.development;
 
 import static com.android.internal.display.RefreshRateSettingsUtils.DEFAULT_REFRESH_RATE;
 import static com.android.internal.display.RefreshRateSettingsUtils.findHighestRefreshRateAmongAllDisplays;
-import static com.android.internal.display.RefreshRateSettingsUtils.findHighestRefreshRateForDefaultDisplay;
 
 import android.content.Context;
 import android.provider.Settings;
@@ -29,7 +28,6 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 import androidx.preference.TwoStatePreference;
 
-import com.android.server.display.feature.flags.Flags;
 import com.android.settings.R;
 import com.android.settings.core.PreferenceControllerMixin;
 import com.android.settingslib.development.DeveloperOptionsPreferenceController;
@@ -48,9 +46,7 @@ public class ForcePeakRefreshRatePreferenceController extends DeveloperOptionsPr
 
     public ForcePeakRefreshRatePreferenceController(Context context) {
         super(context);
-        mPeakRefreshRate = Flags.backUpSmoothDisplayAndForcePeakRefreshRate()
-                ? findHighestRefreshRateAmongAllDisplays(context)
-                : findHighestRefreshRateForDefaultDisplay(context);
+        mPeakRefreshRate = findHighestRefreshRateAmongAllDisplays(context);
         Log.d(TAG, "DEFAULT_REFRESH_RATE : " + DEFAULT_REFRESH_RATE
             + " mPeakRefreshRate : " + mPeakRefreshRate);
     }
@@ -99,8 +95,7 @@ public class ForcePeakRefreshRatePreferenceController extends DeveloperOptionsPr
 
     @VisibleForTesting
     void forcePeakRefreshRate(boolean enable) {
-        final float valueIfEnabled = Flags.backUpSmoothDisplayAndForcePeakRefreshRate()
-                ? Float.POSITIVE_INFINITY : mPeakRefreshRate;
+        final float valueIfEnabled = Float.POSITIVE_INFINITY;
         final float peakRefreshRate = enable ? valueIfEnabled : NO_CONFIG;
         Settings.System.putFloat(mContext.getContentResolver(),
             Settings.System.MIN_REFRESH_RATE, peakRefreshRate);
@@ -110,7 +105,6 @@ public class ForcePeakRefreshRatePreferenceController extends DeveloperOptionsPr
         final float peakRefreshRate = Settings.System.getFloat(mContext.getContentResolver(),
             Settings.System.MIN_REFRESH_RATE, NO_CONFIG);
 
-        return Math.round(peakRefreshRate) == Math.round(mPeakRefreshRate)
-                || Float.isInfinite(peakRefreshRate);
+        return Math.round(peakRefreshRate) >= Math.round(mPeakRefreshRate);
     }
 }

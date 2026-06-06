@@ -23,17 +23,13 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.hardware.input.InputSettings;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.preference.PreferenceScreen;
 import androidx.preference.SwitchPreferenceCompat;
 
-import com.android.hardware.input.Flags;
 import com.android.settings.testutils.shadow.ShadowSystemSettings;
 
 import org.junit.Before;
-import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -47,10 +43,6 @@ import org.robolectric.annotation.Config;
         ShadowSystemSettings.class,
 })
 public class TouchpadVisualizerPreferenceControllerTest {
-
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
-
     @Mock
     private PreferenceScreen mScreen;
     @Mock
@@ -70,7 +62,6 @@ public class TouchpadVisualizerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_TOUCHPAD_VISUALIZER})
     public void updateState_touchpadVisualizerEnabled_shouldCheckedPreference() {
         InputSettings.setTouchpadVisualizer(mContext, true);
         mController.updateState(mPreference);
@@ -79,7 +70,6 @@ public class TouchpadVisualizerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_TOUCHPAD_VISUALIZER})
     public void updateState_touchpadVisualizerDisabled_shouldUncheckedPreference() {
         InputSettings.setTouchpadVisualizer(mContext, false);
         mController.updateState(mPreference);
@@ -88,7 +78,6 @@ public class TouchpadVisualizerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_TOUCHPAD_VISUALIZER})
     public void onPreferenceChange_preferenceChecked_shouldEnableTouchpadVisualizer() {
         mController.onPreferenceChange(mPreference, true /* new value */);
 
@@ -98,7 +87,6 @@ public class TouchpadVisualizerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_TOUCHPAD_VISUALIZER})
     public void onPreferenceChange_preferenceUnchecked_shouldDisableTouchpadVisualizer() {
         mController.onPreferenceChange(mPreference, false /* new value */);
 
@@ -108,7 +96,6 @@ public class TouchpadVisualizerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags({Flags.FLAG_TOUCHPAD_VISUALIZER})
     public void onDeveloperOptionsSwitchDisabled_preferenceShouldBeEnabled() {
         mController.onDeveloperOptionsSwitchDisabled();
 

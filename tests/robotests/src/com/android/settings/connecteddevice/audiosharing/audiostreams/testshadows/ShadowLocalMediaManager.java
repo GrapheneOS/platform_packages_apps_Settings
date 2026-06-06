@@ -16,6 +16,8 @@
 
 package com.android.settings.connecteddevice.audiosharing.audiostreams.testshadows;
 
+import android.content.Context;
+
 import com.android.settingslib.media.LocalMediaManager;
 import com.android.settingslib.media.MediaDevice;
 
@@ -25,11 +27,14 @@ import org.robolectric.annotation.Resetter;
 
 import java.util.Collections;
 
-@Implements(value = LocalMediaManager.class, callThroughByDefault = false)
+@Implements(value = LocalMediaManager.class)
 public class ShadowLocalMediaManager {
 
     private static LocalMediaManager sMockManager;
     private static LocalMediaManager.DeviceCallback sDeviceCallback;
+
+    @Implementation
+    public void __constructor__(Context context, String packageName) {}
 
     public static void setUseMock(LocalMediaManager mockLocalMediaManager) {
         sMockManager = mockLocalMediaManager;

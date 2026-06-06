@@ -53,6 +53,7 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
 
     private static boolean sIsSupportsMultipleUsers;
     private static boolean sIsMultipleAdminEnabled = false;
+    private static boolean sIsHeadlessSystemUserMode = false;
 
     private static final int PRIMARY_USER_ID = 0;
 
@@ -63,7 +64,7 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
     private final Set<Integer> mManagedProfiles = new HashSet<>();
     private final Map<Integer, Integer> mProfileToParent = new HashMap<>();
     private final Map<Integer, UserInfo> mUserInfoMap = new HashMap<>();
-    private final Set<String> mEnabledTypes = new HashSet<>();
+    private final Set<String> mSupportedTypes = new HashSet<>();
     private BiMap<UserHandle, Long> mUserProfiles = HashBiMap.create();
     private boolean mIsQuietModeEnabled = false;
     private int[] mProfileIdsForUser = new int[0];
@@ -75,6 +76,7 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
     private @UserManager.UserSwitchabilityResult int mSwitchabilityStatus =
             UserManager.SWITCHABILITY_STATUS_OK;
     private final Map<Integer, Integer> mSameProfileGroupIds = Maps.newHashMap();
+    private final Map<Integer, Integer> mUserRemovabilityMap = new HashMap<>();
 
     public void addProfile(UserInfo userInfo) {
         mUserProfileInfos.add(userInfo);
@@ -85,6 +87,9 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
     public static void reset() {
         sIsSupportsMultipleUsers = false;
         sIsMultipleAdminEnabled = false;
+        sIsHeadlessSystemUserMode = false;
+        getShadow().mUserProfileInfos.clear();
+        getShadow().mUserInfoMap.clear();
     }
 
     /**
@@ -277,10 +282,7 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
 
     @Implementation
     protected UserInfo getUserInfo(@UserIdInt int userId) {
-        return mUserProfileInfos.stream()
-                .filter(userInfo -> userInfo.id == userId)
-                .findFirst()
-                .orElse(super.getUserInfo(userId));
+        return mUserInfoMap.getOrDefault(userId, super.getUserInfo(userId));
     }
 
     @Implementation
@@ -293,15 +295,15 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
     }
 
     @Implementation
-    protected boolean isUserTypeEnabled(String userType) {
-        return mEnabledTypes.contains(userType);
+    protected boolean isUserTypeSupported(String userType) {
+        return mSupportedTypes.contains(userType);
     }
 
-    public void setUserTypeEnabled(String type, boolean enabled) {
-        if (enabled) {
-            mEnabledTypes.add(type);
+    public void setUserTypeSupported(String type, boolean supported) {
+        if (supported) {
+            mSupportedTypes.add(type);
         } else {
-            mEnabledTypes.remove(type);
+            mSupportedTypes.remove(type);
         }
     }
 
@@ -374,6 +376,15 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
     }
 
     @Implementation
+    protected static boolean isHeadlessSystemUserMode() {
+        return sIsHeadlessSystemUserMode;
+    }
+
+    public static void setHeadlessSystemUserMode(boolean isHeadlessSystemUserMode) {
+        sIsHeadlessSystemUserMode = isHeadlessSystemUserMode;
+    }
+
+    @Implementation
     protected boolean isAdminUser() {
         return getUserInfo(UserHandle.myUserId()).isAdmin();
     }
@@ -412,5 +423,21 @@ public class ShadowUserManager extends org.robolectric.shadows.ShadowUserManager
 
     protected List<UserHandle> getUserProfiles() {
         return ImmutableList.copyOf(mUserProfiles.keySet());
+    }
+
+    /**
+     * Returns whether the specified user is removable.
+     */
+    @Implementation
+    protected @UserManager.RemoveResult int getUserRemovability(@UserIdInt int userId) {
+        return mUserRemovabilityMap.getOrDefault(userId, UserManager.REMOVE_RESULT_REMOVED);
+    }
+
+    /**
+     * Sets the remove result for the specified user.
+     */
+    public void setUserRemovability(
+            @UserIdInt int userId, @UserManager.RemoveResult int removeResult) {
+        mUserRemovabilityMap.put(userId, removeResult);
     }
 }

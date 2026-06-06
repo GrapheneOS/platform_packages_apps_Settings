@@ -24,6 +24,7 @@ import static android.service.usb.UsbPortStatusProto.POWER_ROLE_SINK;
 
 import android.content.Context;
 import android.content.pm.PackageManager;
+import android.hardware.usb.UsbDevice;
 import android.hardware.usb.UsbManager;
 import android.hardware.usb.UsbPort;
 import android.hardware.usb.UsbPortStatus;
@@ -31,10 +32,14 @@ import android.net.TetheringManager;
 import android.os.UserHandle;
 import android.os.UserManager;
 
+import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
+import com.android.settings.R;
+
 import java.util.List;
+import java.util.Map;
 
 /**
  * Provides access to underlying system USB functionality.
@@ -54,7 +59,8 @@ public class UsbBackend {
     private final boolean mUVCEnabled;
     private final boolean mIsAdminUser;
 
-    private UsbManager mUsbManager;
+    private final Context mContext;
+    private final UsbManager mUsbManager;
 
     @Nullable
     private UsbPort mPort;
@@ -67,15 +73,16 @@ public class UsbBackend {
 
     @VisibleForTesting
     public UsbBackend(Context context, UserManager userManager) {
-        mUsbManager = context.getSystemService(UsbManager.class);
+        mContext = context;
+        mUsbManager = mContext.getSystemService(UsbManager.class);
 
         mFileTransferRestrictedBySystem = isUsbFileTransferRestrictedBySystem(userManager);
         mTetheringRestrictedBySystem = isUsbTetheringRestrictedBySystem(userManager);
         mUVCEnabled = isUvcEnabled();
         mIsAdminUser = userManager.isAdminUser();
 
-        mMidiSupported = context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_MIDI);
-        final TetheringManager tm = context.getSystemService(TetheringManager.class);
+        mMidiSupported = mContext.getPackageManager().hasSystemFeature(PackageManager.FEATURE_MIDI);
+        final TetheringManager tm = mContext.getSystemService(TetheringManager.class);
         mTetheringSupported = tm.isTetheringSupported();
         updatePorts();
     }
@@ -159,6 +166,89 @@ public class UsbBackend {
                 && mPortStatus.isRoleCombinationSupported(POWER_ROLE_SINK, DATA_ROLE_HOST)
                 && mPortStatus.isRoleCombinationSupported(POWER_ROLE_SOURCE, DATA_ROLE_DEVICE)
                 && mPortStatus.isRoleCombinationSupported(POWER_ROLE_SOURCE, DATA_ROLE_HOST);
+    }
+
+    public boolean isPciTunnelingEnabled() {
+        return mUsbManager.isPciTunnelingEnabled();
+    }
+
+    public int getPciTunnelingControlAllowedStatus() {
+        return mUsbManager.getPciTunnelingControlAllowedStatus();
+    }
+
+    /**
+     * Enable PCI tunneling over USB.
+     *
+     * @param enable Allow PCI tunneling.
+     */
+    public void setPciTunnelingEnabled(boolean enable) {
+        mUsbManager.setPciTunnelingEnabled(enable);
+    }
+
+    public Map<String, UsbDevice> getUsbDevices() {
+        return mUsbManager.getDeviceList();
+    }
+
+    /**
+     * Checks if a specific {@link UsbDevice} is currently connected.
+     *
+     * @param usbDevice - {@link UsbDevice} to check for connection status.
+     * @return {@code true} if the device is currently connected and recognized by the system;
+     *     {@code false} otherwise.
+     */
+    public boolean isUsbDeviceConnected(@NonNull UsbDevice usbDevice) {
+        return getUsbDevices().containsKey(usbDevice.getDeviceName());
+    }
+
+    /**
+     * Returns the list of packages that have permission to access the given {@link UsbDevice}.
+     *
+     * @param device - {@link UsbDevice} to check for permissions.
+     * @return List of package names.
+     */
+    public List<String> getPackagesWithPermission(@NonNull UsbDevice device) {
+        return mUsbManager.getPackagesWithPermission(device);
+    }
+
+    /**
+     * Revokes access to the {@link UsbDevice} for the given app.
+     *
+     * @param device - {@link UsbDevice} to remove permissions from.
+     * @param packageName - App that should have access revoked.
+     */
+    public void revokeDevicePermission(@NonNull UsbDevice device, @NonNull String packageName) {
+        mUsbManager.revokePermission(device, packageName);
+    }
+
+    /**
+     * Returns a user-friendly name for the given {@link UsbDevice}.
+     *
+     * <p>The name is determined in the following order of preference:
+     *
+     * <ol>
+     *   <li>The product name of the device, if available.
+     *   <li>A localized string containing the manufacturer name, if available.
+     *   <li>A localized string containing the device's vendor ID and product ID as a fallback.
+     * </ol>
+     *
+     * @param usbDevice the {@link UsbDevice} to get the name for.
+     * @return a localized string representing the name of the USB device.
+     */
+    public String getDeviceName(@NonNull UsbDevice usbDevice) {
+        if (usbDevice.getProductName() != null) {
+            return usbDevice.getProductName();
+        }
+
+        if (usbDevice.getManufacturerName() != null) {
+            return mContext.getString(
+                    R.string.usb_device_name_unknown_with_manufacturer_name,
+                    usbDevice.getManufacturerName());
+        }
+
+        return mContext.getString(
+                R.string.usb_device_name_unknown_with_vendor_id_and_product_id,
+                usbDevice.getVendorId(),
+                usbDevice.getProductId());
     }
 
     public static String usbFunctionsToString(long functions) {

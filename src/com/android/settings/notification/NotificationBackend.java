@@ -21,7 +21,7 @@ import static android.content.pm.LauncherApps.ShortcutQuery.FLAG_MATCH_CACHED;
 import static android.content.pm.LauncherApps.ShortcutQuery.FLAG_MATCH_DYNAMIC;
 import static android.content.pm.LauncherApps.ShortcutQuery.FLAG_MATCH_PINNED_BY_ANY_LAUNCHER;
 
-import android.annotation.FlaggedApi;
+import android.annotation.Nullable;
 import android.annotation.UserIdInt;
 import android.app.Flags;
 import android.app.INotificationManager;
@@ -29,6 +29,7 @@ import android.app.NotificationChannel;
 import android.app.NotificationChannelGroup;
 import android.app.NotificationHistory;
 import android.app.NotificationManager;
+import android.app.NotificationRule;
 import android.app.usage.IUsageStatsManager;
 import android.app.usage.UsageEvents;
 import android.companion.ICompanionDeviceManager;
@@ -103,9 +104,7 @@ public class NotificationBackend {
         row.blockedChannelCount = getBlockedChannelCount(row.pkg, row.uid);
         row.channelCount = getChannelCount(row.pkg, row.uid);
         recordAggregatedUsageEvents(context, row);
-        if (Flags.uiRichOngoing()) {
-            row.canBePromoted = canBePromoted(row.pkg, row.uid);
-        }
+        row.canBePromoted = canBePromoted(row.pkg, row.uid);
         return row;
     }
 
@@ -373,7 +372,6 @@ public class NotificationBackend {
     /**
      * Returns a set of all apps that have any notification channels (not including deleted ones).
      */
-    @FlaggedApi(Flags.FLAG_NM_BINDER_PERF_GET_APPS_WITH_CHANNELS)
     public @NonNull Set<String> getPackagesWithAnyChannels(int userId) {
         try {
             List<String> packages = sINM.getPackagesWithAnyChannels(userId);
@@ -771,6 +769,68 @@ public class NotificationBackend {
         }
     }
 
+    public boolean isNotificationRulesKeySupported() {
+        try {
+            return !sINM.getUnsupportedAdjustmentTypes().contains(
+                    Adjustment.KEY_NOTIFICATION_RULES);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public boolean isNotificationRuleEnabled(int userId, int ruleId) {
+        try {
+            return sINM.getNotificationRule(userId, ruleId).isEnabled();
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public boolean setNotificationRuleEnabledStatus(int userId, int ruleId, boolean enabled) {
+        try {
+            NotificationRule rule = sINM.getNotificationRule(userId, ruleId);
+            rule.setEnabled(enabled);
+            sINM.updateNotificationRule(userId, rule);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public List<Integer> getNotificationRuleExemptPackages(int userId, int ruleId) {
+        try {
+            return sINM.getNotificationRule(userId, ruleId)
+                    .getFilters().getFirst().getExcludedPackageUids();
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return new ArrayList<>();
+    }
+
+    public boolean isNotificationRulesKeyEnabled(@UserIdInt int userId) {
+        try {
+            return sINM.getAllowedAssistantAdjustmentsForUser(userId)
+                    .contains(Adjustment.KEY_NOTIFICATION_RULES);
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+        return false;
+    }
+
+    public void setNotificationRulesKeyEnabled(@UserIdInt int userId, boolean enabled) {
+        try {
+            if (enabled) {
+                sINM.allowAssistantAdjustment(userId, Adjustment.KEY_NOTIFICATION_RULES);
+            } else {
+                sINM.disallowAssistantAdjustment(userId, Adjustment.KEY_NOTIFICATION_RULES);
+            }
+        } catch (Exception e) {
+            Log.w(TAG, "Error calling NoMan", e);
+        }
+    }
+
     /**
      * Retrieves whether the app with given package and uid is permitted to post promoted
      * notifications.
@@ -789,10 +849,6 @@ public class NotificationBackend {
      */
     public void setCanBePromoted(String pkg, int uid, boolean allowed) {
         // We shouldn't get here with the flag off, but just in case, do nothing.
-        if (!Flags.uiRichOngoing()) {
-            Log.wtf(TAG, "tried to setCanBePromoted without flag on");
-            return;
-        }
         try {
             sINM.setCanBePromoted(pkg, uid, allowed, /* fromUser= */ true);
         } catch (Exception e) {
@@ -827,9 +883,55 @@ public class NotificationBackend {
         }
     }
 
+    public boolean showSummarizationSettings() {
+        boolean nasSupported = isNotificationSummarizationSupported();
+        return nasSupported || Flags.nmSummarizationAll();
+    }
+
+    public List<ClassificationType> getClassificationTypes(Context context) {
+        Set<Integer> allowedTypes = getAllowedBundleTypes();
+        List<ClassificationType> types = new ArrayList<>();
+        types.add(new ClassificationType(Adjustment.TYPE_PROMOTION,
+                context.getString(
+                        com.android.internal.R.string.promotional_notification_channel_label),
+                context.getString(R.string.notification_bundle_promotions_summary),
+                allowedTypes.contains(Adjustment.TYPE_PROMOTION)));
+        types.add(new ClassificationType(Adjustment.TYPE_NEWS,
+                context.getString(
+                        com.android.internal.R.string.news_notification_channel_label),
+                context.getString(R.string.notification_bundle_news_summary),
+                allowedTypes.contains(Adjustment.TYPE_NEWS)));
+        types.add(new ClassificationType(Adjustment.TYPE_SOCIAL_MEDIA,
+                context.getString(
+                        com.android.internal.R.string.social_notification_channel_label),
+                context.getString(R.string.notification_bundle_social_summary),
+                allowedTypes.contains(Adjustment.TYPE_SOCIAL_MEDIA)));
+        types.add(new ClassificationType(Adjustment.TYPE_CONTENT_RECOMMENDATION,
+                context.getString(
+                        com.android.internal.R.string.recs_notification_channel_label),
+                context.getString(R.string.notification_bundle_recs_summary),
+                allowedTypes.contains(Adjustment.TYPE_CONTENT_RECOMMENDATION)));
+
+        return types;
+    }
+
     @VisibleForTesting
     void setNm(INotificationManager inm) {
         sINM = inm;
+    }
+
+    public static class ClassificationType {
+        final int typeId;
+        final String typeName;
+        final @Nullable String typeDesc;
+        final boolean enabled;
+        ClassificationType(int typeId, String typeName, @Nullable String typeDesc,
+                boolean enabled) {
+            this.typeId = typeId;
+            this.typeName = typeName;
+            this.typeDesc = typeDesc;
+            this.enabled = enabled;
+        }
     }
 
     /**

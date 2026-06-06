@@ -2,15 +2,23 @@ package: "com.android.settings.flags"
 container: "system_ext"
 
 flag {
-  name: "device_state"
+  name: "catalyst_migration_26q2"
   namespace: "android_settings"
-  description: "Flag for Settings screen of device state"
-  bug: "405344827"
+  description: "Flag for core migrations in 26Q2"
+  bug: "441443762"
 }
 
 flag {
-  name: "deeplink_others_25q4"
+  name: "catalyst_migration_26q3"
   namespace: "android_settings"
-  description: "Flag using for all common deeplink migration in 25Q4"
-  bug: "405344827"
+  description: "Flag for core migrations in 26Q3"
+  bug: "491062278"
+}
+
+
+flag {
+  name: "catalyst_migration_26q4"
+  namespace: "android_settings"
+  description: "Flag for core migrations in 26Q4"
+  bug: "483615178"
 }

@@ -25,7 +25,6 @@ import static com.google.common.truth.Truth.assertThat;
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
-import android.provider.SearchIndexableResource;
 import android.provider.Settings;
 
 import androidx.annotation.NonNull;
@@ -38,22 +37,26 @@ import androidx.preference.TwoStatePreference;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
+import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionScreen;
+import com.android.settings.testutils.SettingsStoreRule;
+import com.android.settingslib.datastore.SettingsSecureStore;
 
 import com.google.testing.junit.testparameterinjector.TestParameters;
 
 import org.junit.After;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestParameterInjector;
 import org.robolectric.shadows.ShadowLooper;
 
-import java.util.List;
-
 /** Tests for {@link ToggleDaltonizerPreferenceFragment} */
 @RunWith(RobolectricTestParameterInjector.class)
 public class ToggleDaltonizerPreferenceFragmentTest extends
         BaseShortcutInteractionsTestCases<ToggleDaltonizerPreferenceFragment> {
-    private static final String MAIN_SWITCH_PREF_KEY = "daltonizer_switch_preference_key";
+    @Rule
+    public final SettingsStoreRule mSettingsStoreRule = new SettingsStoreRule();
+    private static final String MAIN_SWITCH_PREF_KEY = "accessibility_display_daltonizer_enabled";
     private static final String SHORTCUT_PREF_KEY = "daltonizer_shortcut_key";
     private final Context mContext = ApplicationProvider.getApplicationContext();
     private FragmentScenario<ToggleDaltonizerPreferenceFragment> mFragScenario = null;
@@ -132,6 +135,9 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
             customName = "grayscale",
             value = "{modePrefKey: \"daltonizer_mode_grayscale\", expectedValue: 0}")
     public void setDaltonizerMode_updateSettingData(String modePrefKey, int expectedValue) {
+        Settings.Secure.putInt(mContext.getContentResolver(),
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, ON);
+
         launchFragment();
         CheckBoxPreference modePref = mFragment.findPreference(modePrefKey);
         assertThat(modePref).isNotNull();
@@ -140,9 +146,12 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
         ShadowLooper.idleMainLooper();
 
         assertThat(modePref.isChecked()).isTrue();
-        assertThat(Settings.Secure.getString(mContext.getContentResolver(),
-                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER)).isEqualTo(
-                Integer.toString(expectedValue));
+        // Robolectric's ShadowSettings has different implementation detail than
+        // SettingsProvider's Settings.
+        // SettingsProvider always stores everything as String, whereas Robolectric's
+        // ShadowSettings store the data with the same type as when it's stored.
+        assertThat(SettingsSecureStore.get(mContext).getInt(
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER)).isEqualTo(expectedValue);
     }
 
     @Test
@@ -157,8 +166,7 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
     public void getPreferenceScreenResId_returnsCorrectXml() {
         launchFragment();
 
-        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(
-                R.xml.accessibility_daltonizer_settings);
+        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(0);
     }
 
     @Test
@@ -169,30 +177,11 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
     }
 
     @Test
-    public void getNonIndexableKeys_containsNonIndexableItems() {
-        final List<String> niks = ToggleDaltonizerPreferenceFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext);
-        final List<String> keys = List.of(
-                "top_intro",
-                "daltonizer_preview",
-                "general_categories",
-                "html_description",
-                "feedback"
-        );
+    public void getPreferenceScreenBindingKey_returnsColorCorrectionScreenKey() {
+        launchFragment();
 
-        assertThat(niks).containsExactlyElementsIn(keys);
-    }
-
-    @Test
-    public void getXmlResourceToIndex() {
-        final List<SearchIndexableResource> indexableResources =
-                ToggleDaltonizerPreferenceFragment.SEARCH_INDEX_DATA_PROVIDER
-                        .getXmlResourcesToIndex(mContext, true);
-
-        assertThat(indexableResources).isNotNull();
-        assertThat(indexableResources.size()).isEqualTo(1);
-        assertThat(indexableResources.getFirst().xmlResId).isEqualTo(
-                R.xml.accessibility_daltonizer_settings);
+        assertThat(mFragment.getPreferenceScreenBindingKey(mContext))
+                .isEqualTo(ColorCorrectionScreen.KEY);
     }
 
     @NonNull

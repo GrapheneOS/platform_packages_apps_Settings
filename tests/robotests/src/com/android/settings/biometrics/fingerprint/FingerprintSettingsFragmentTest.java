@@ -19,13 +19,16 @@ package com.android.settings.biometrics.fingerprint;
 import static android.hardware.fingerprint.FingerprintSensorProperties.TYPE_POWER_BUTTON;
 import static android.hardware.fingerprint.FingerprintSensorProperties.TYPE_REAR;
 import static android.hardware.fingerprint.FingerprintSensorProperties.TYPE_UDFPS_OPTICAL;
+import static android.hardware.fingerprint.FingerprintSensorProperties.TYPE_UDFPS_ULTRASONIC;
 
 import static com.android.settings.biometrics.BiometricEnrollBase.BIOMETRIC_AUTH_REQUEST;
 import static com.android.settings.biometrics.BiometricEnrollBase.CONFIRM_REQUEST;
 import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_FINISHED;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.CHOOSE_LOCK_GENERIC_REQUEST;
+import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_FINGERPRINT_UNLOCK_CATEGORY;
 import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_REQUIRE_SCREEN_ON_TO_AUTH;
+import static com.android.settings.biometrics.fingerprint.FingerprintSettings.FingerprintSettingsFragment.KEY_SCREEN_OFF_FINGERPRINT_UNLOCK;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -33,6 +36,7 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.clearInvocations;
 import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
@@ -46,6 +50,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.pm.UserInfo;
+import android.content.res.Resources;
 import android.hardware.biometrics.BiometricManager;
 import android.hardware.biometrics.ComponentInfoInternal;
 import android.hardware.biometrics.SensorProperties;
@@ -57,7 +62,7 @@ import android.os.Bundle;
 import android.os.CancellationSignal;
 import android.os.Looper;
 import android.os.UserHandle;
-import android.os.Vibrator;
+import android.os.UserManager;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -74,6 +79,7 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.biometrics.fingerprint.feature.FingerprintExtPreferencesProvider;
 import com.android.settings.biometrics.fingerprint.feature.PrimarySwitchIntentPreference;
+import com.android.settings.msds.MSDLPlayerWrapper;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
 import com.android.settings.search.BaseSearchIndexProvider;
@@ -85,6 +91,9 @@ import com.android.settings.testutils.shadow.ShadowUserManager;
 import com.android.settings.testutils.shadow.ShadowUtils;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.RestrictedSwitchPreference;
+
+import com.google.android.msdl.data.model.MSDLToken;
+import com.google.android.msdl.domain.MSDLPlayer;
 
 import org.junit.After;
 import org.junit.Before;
@@ -129,6 +138,8 @@ public class FingerprintSettingsFragmentTest {
     @Mock
     private BiometricManager mBiometricManager;
     @Mock
+    private UserManager mUserManager;
+    @Mock
     private FingerprintExtPreferencesProvider mExtPreferencesProvider;
     @Mock
     private RestrictedPreference mRestrictedPreference0;
@@ -144,7 +155,7 @@ public class FingerprintSettingsFragmentTest {
             FingerprintManager.AuthenticationCallback.class);
 
     @Mock
-    private Vibrator mVibrator;
+    private MSDLPlayer mMSDLPlayer;
 
     private FingerprintSettingsFeatureProvider mFingerprintSettingsFeatureProvider;
 
@@ -163,7 +174,8 @@ public class FingerprintSettingsFragmentTest {
         doReturn(mContext).when(mFragment).getContext();
         doReturn(mBiometricManager).when(mContext).getSystemService(BiometricManager.class);
         doReturn(true).when(mFingerprintManager).isHardwareDetected();
-        doReturn(mVibrator).when(mContext).getSystemService(Vibrator.class);
+        doReturn(true).when(mUserManager).isProfile(GUEST_USER_ID);
+        doReturn(mUserManager).when(mContext).getSystemService(UserManager.class);
         when(mBiometricManager.canAuthenticate(PRIMARY_USER_ID,
                 BiometricManager.Authenticators.IDENTITY_CHECK))
                 .thenReturn(BiometricManager.BIOMETRIC_ERROR_HW_UNAVAILABLE);
@@ -175,6 +187,7 @@ public class FingerprintSettingsFragmentTest {
                 .getExtPreferenceProvider(mContext))
                 .thenReturn(mExtPreferencesProvider);
         when(mExtPreferencesProvider.getSize()).thenReturn(0);
+        MSDLPlayerWrapper.INSTANCE.setPlayer(mMSDLPlayer);
     }
 
     @After
@@ -285,6 +298,7 @@ public class FingerprintSettingsFragmentTest {
         }
         intent.putExtra(Intent.EXTRA_USER_ID, userId);
         mActivity = spy(Robolectric.buildActivity(FragmentActivity.class, intent).get());
+        doReturn(intent).when(mActivity).getIntent();
         doReturn(mActivity).when(mFragment).getActivity();
 
         FragmentManager fragmentManager = mock(FragmentManager.class);
@@ -339,7 +353,7 @@ public class FingerprintSettingsFragmentTest {
                         new Fingerprint("finger 1", 1, 1), 0 /* userId */, false));
 
         shadowOf(Looper.getMainLooper()).idle();
-        verify(mVibrator).vibrate(FingerprintSettings.SUCCESS_VIBRATION_EFFECT);
+        verify(mMSDLPlayer).playToken(MSDLToken.UNLOCK, null);
     }
 
     @Test
@@ -430,6 +444,99 @@ public class FingerprintSettingsFragmentTest {
         final Preference checkEnrolledPerf =
                 mFragment.findPreference("key_fingerprint_check_enrolled");
         assertThat(checkEnrolledPerf).isNull();
+    }
+
+    @Test
+    public void testScreenOffUnlockHide_nonUdfps() {
+        mFragment.mRequireScreenOnToAuthPreferenceController =
+                mock(FingerprintSettingsRequireScreenOnToAuthPreferenceController.class);
+
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_POWER_BUTTON, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference screenOffUnlockPerf =
+                mFragment.findPreference(KEY_SCREEN_OFF_FINGERPRINT_UNLOCK);
+        assertThat(screenOffUnlockPerf).isNotNull();
+        assertThat(screenOffUnlockPerf.isVisible()).isFalse();
+    }
+
+    @Test
+    public void testScreenOffUnlockHide_managedProfile() {
+        ensureScreenOffUnlockConfigEnabled();
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, GUEST_USER_ID, TYPE_UDFPS_ULTRASONIC, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference screenOffUnlockPerf =
+                mFragment.findPreference(KEY_SCREEN_OFF_FINGERPRINT_UNLOCK);
+        assertThat(screenOffUnlockPerf).isNotNull();
+        assertThat(screenOffUnlockPerf.isVisible()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(android.hardware.biometrics.Flags.FLAG_SCREEN_OFF_UNLOCK_UDFPS)
+    public void testScreenOffUnlockVisible() {
+        ensureScreenOffUnlockConfigEnabled();
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_ULTRASONIC, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference screenOffUnlockPerf =
+                mFragment.findPreference(KEY_SCREEN_OFF_FINGERPRINT_UNLOCK);
+        assertThat(screenOffUnlockPerf).isNotNull();
+        assertThat(screenOffUnlockPerf.isVisible()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(android.hardware.biometrics.Flags.FLAG_SCREEN_OFF_UNLOCK_UDFPS)
+    public void testFingerprintUnlockCategoryVisibility_hasVisibleChild() {
+        ensureScreenOffUnlockConfigEnabled();
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference screenOffUnlockPerf =
+                mFragment.findPreference(KEY_SCREEN_OFF_FINGERPRINT_UNLOCK);
+        assertThat(screenOffUnlockPerf).isNotNull();
+        assertThat(screenOffUnlockPerf.isVisible()).isTrue();
+        final Preference fingerprintUnlockCategoryPerf =
+                mFragment.findPreference(KEY_FINGERPRINT_UNLOCK_CATEGORY);
+        assertThat(fingerprintUnlockCategoryPerf).isNotNull();
+        assertThat(fingerprintUnlockCategoryPerf.isVisible()).isTrue();
+    }
+
+    @Test
+    public void testFingerprintUnlockCategoryVisibility_noVisibleChild() {
+        final Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        final Preference screenOffUnlockPerf =
+                mFragment.findPreference(KEY_SCREEN_OFF_FINGERPRINT_UNLOCK);
+        assertThat(screenOffUnlockPerf).isNotNull();
+        assertThat(screenOffUnlockPerf.isVisible()).isFalse();
+        final Preference fingerprintUnlockCategoryPerf =
+                mFragment.findPreference(KEY_FINGERPRINT_UNLOCK_CATEGORY);
+        assertThat(fingerprintUnlockCategoryPerf).isNotNull();
+        assertThat(fingerprintUnlockCategoryPerf.isVisible()).isFalse();
+    }
+
+    private void ensureScreenOffUnlockConfigEnabled() {
+        Resources res = spy(mContext.getResources());
+        doReturn(true).when(res).getBoolean(
+                eq(com.android.internal.R.bool.config_screen_off_udfps_enabled));
+        doReturn(res).when(mContext).getResources();
     }
 
     @Test
@@ -558,6 +665,81 @@ public class FingerprintSettingsFragmentTest {
         // Verify click, and no changeListener for later switching toggle case
         verify(spiedPrimarySwitchIntentPref).setOnPreferenceClickListener(any());
         verify(spiedPrimarySwitchIntentPref, never()).setOnPreferenceChangeListener(any());
+    }
+
+    @Test
+    public void testPrimarySwitchIntentPreferenceClick_mTokenNotNull() {
+        PrimarySwitchIntentPreference spiedPrimarySwitchIntentPref = spy(
+                new PrimarySwitchIntentPreference(mContext) {
+                    @Override
+                    public String getKey() {
+                        return "TEST_KEY";
+                    }
+
+                    @NonNull
+                    @Override
+                    public Intent getLaunchedIntent(@NonNull byte[] token) {
+                        return new Intent("TEST_ACTION");
+                    }
+                });
+        when(mExtPreferencesProvider.getSize()).thenReturn(1);
+        when(mExtPreferencesProvider.newPreference(eq(0),
+                any(FingerprintExtPreferencesProvider.PreferenceInflater.class)))
+                .thenReturn(spiedPrimarySwitchIntentPref);
+
+        Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(false, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Clear any previous calls to startActivityForResult (like from addFirstFingerprint)
+        clearInvocations(mFragment);
+
+        Preference.OnPreferenceClickListener listener =
+                spiedPrimarySwitchIntentPref.getOnPreferenceClickListener();
+        assertThat(listener).isNotNull();
+        listener.onPreferenceClick(spiedPrimarySwitchIntentPref);
+
+        // LAUNCH_EXT_PREF_REQUEST = 12
+        verify(mFragment).startActivityForResult(any(Intent.class), eq(12));
+    }
+
+    @Test
+    public void testPrimarySwitchIntentPreferenceClick_mTokenNull() {
+        PrimarySwitchIntentPreference spiedPrimarySwitchIntentPref = spy(
+                new PrimarySwitchIntentPreference(mContext) {
+                    @Override
+                    public String getKey() {
+                        return "TEST_KEY";
+                    }
+
+                    @NonNull
+                    @Override
+                    public Intent getLaunchedIntent(@NonNull byte[] token) {
+                        return new Intent("TEST_ACTION");
+                    }
+                });
+        when(mExtPreferencesProvider.getSize()).thenReturn(1);
+        when(mExtPreferencesProvider.newPreference(eq(0),
+                any(FingerprintExtPreferencesProvider.PreferenceInflater.class)))
+                .thenReturn(spiedPrimarySwitchIntentPref);
+
+        Fingerprint fingerprint = new Fingerprint("Test", 0, 0);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
+        doReturn(List.of(fingerprint)).when(mFingerprintManager).getEnrolledFingerprints(anyInt());
+        setUpFragment(true, PRIMARY_USER_ID, TYPE_UDFPS_OPTICAL, 5);
+
+        shadowOf(Looper.getMainLooper()).idle();
+
+        Preference.OnPreferenceClickListener listener =
+                spiedPrimarySwitchIntentPref.getOnPreferenceClickListener();
+        assertThat(listener).isNotNull();
+        listener.onPreferenceClick(spiedPrimarySwitchIntentPref);
+
+        // LAUNCH_EXT_PREF_REQUEST = 12
+        verify(mFragment, never()).startActivityForResult(any(Intent.class), eq(12));
     }
 
     private void setSensor(@FingerprintSensorProperties.SensorType int sensorType,

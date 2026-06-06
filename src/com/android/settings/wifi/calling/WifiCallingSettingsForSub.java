@@ -16,6 +16,8 @@
 
 package com.android.settings.wifi.calling;
 
+import static android.os.Build.VERSION.DEVICE_INITIAL_SDK_INT;
+
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.BroadcastReceiver;
@@ -24,15 +26,16 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.res.Resources;
+import android.os.Build;
 import android.os.Bundle;
 import android.os.PersistableBundle;
 import android.telephony.CarrierConfigManager;
-import android.telephony.ServiceState;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyCallback;
 import android.telephony.TelephonyManager;
 import android.telephony.ims.ImsManager;
 import android.telephony.ims.ImsMmTelManager;
+import android.telephony.satellite.SatelliteManager;
 import android.text.TextUtils;
 import android.util.Log;
 import android.view.LayoutInflater;
@@ -78,11 +81,11 @@ public class WifiCallingSettingsForSub extends DashboardFragment
     private static final String TAG = "WifiCallingForSub";
 
     //String keys for preference lookup
-    private static final String PREFERENCE_WFC_TOP_INTRO = "wfc_top_intro";
     private static final String SWITCH_BAR = "wifi_calling_switch_bar";
     private static final String BUTTON_WFC_MODE = "wifi_calling_mode";
     private static final String BUTTON_WFC_ROAMING_MODE = "wifi_calling_roaming_mode";
     private static final String PREFERENCE_EMERGENCY_ADDRESS = "emergency_address_key";
+    private static final String PREFERENCE_NO_OPTIONS_DESC = "no_options_description";
 
     @VisibleForTesting
     static final int REQUEST_CHECK_WFC_EMERGENCY_ADDRESS = 1;
@@ -116,6 +119,7 @@ public class WifiCallingSettingsForSub extends DashboardFragment
 
     private class PhoneTelephonyCallback extends TelephonyCallback implements
             TelephonyCallback.CallStateListener {
+
         /*
          * Enable/disable controls when in/out of a call and depending on
          * TTY mode and TTY support over VoLTE.
@@ -141,7 +145,7 @@ public class WifiCallingSettingsForSub extends DashboardFragment
                 if (isWfcEnabled || isCallStateIdle) {
                     isNonTtyOrTtyOnVolteEnabled =
                             queryImsState(WifiCallingSettingsForSub.this.mSubId)
-                            .isAllowUserControl();
+                                    .isAllowUserControl();
                 }
 
                 isWfcEnabled = isWfcEnabled && isNonTtyOrTtyOnVolteEnabled;
@@ -252,6 +256,11 @@ public class WifiCallingSettingsForSub extends DashboardFragment
     }
 
     @VisibleForTesting
+    SatelliteManager getSatelliteManager() {
+        return getContext().getSystemService(SatelliteManager.class);
+    }
+
+    @VisibleForTesting
     WifiCallingQueryImsState queryImsState(int subId) {
         return new WifiCallingQueryImsState(getContext(), subId);
     }
@@ -293,7 +302,7 @@ public class WifiCallingSettingsForSub extends DashboardFragment
         mIntentFilter = new IntentFilter();
         mIntentFilter.addAction(ImsManager.ACTION_WFC_IMS_REGISTRATION_ERROR);
 
-        updateTopIntro(List.of(mButtonWfcMode, mButtonWfcRoamingMode, mUpdateAddress));
+        updateDescription(List.of(mButtonWfcMode, mButtonWfcRoamingMode, mUpdateAddress));
 
         List<AbstractPreferenceController> subscriptionPreferenceControllers =
                 useGroup(AbstractSubscriptionPreferenceController.class);
@@ -325,6 +334,11 @@ public class WifiCallingSettingsForSub extends DashboardFragment
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
+        if (!SubscriptionManager.isValidSubscriptionId(mSubId)) {
+            Log.w(TAG, "Invalid subId: " + mSubId);
+            finish();
+            return;
+        }
         getWifiCallingRepository().collectIsWifiCallingReadyFlow(
                 getLifecycleOwner(), (isWifiWifiCallingReadyFlow) -> {
                     if (!isWifiWifiCallingReadyFlow) {
@@ -611,23 +625,36 @@ public class WifiCallingSettingsForSub extends DashboardFragment
             mButtonWfcRoamingMode.setVisible(false);
             mUpdateAddress.setVisible(false);
         }
-        updateTopIntro(List.of(mButtonWfcMode, mButtonWfcRoamingMode, mUpdateAddress));
+        updateDescription(List.of(mButtonWfcMode, mButtonWfcRoamingMode, mUpdateAddress));
     }
 
-    private void updateTopIntro(List<Preference> visibleOptions) {
-        TopIntroPreference pref = findPreference(PREFERENCE_WFC_TOP_INTRO);
+    private void updateDescription(List<Preference> visibleOptions) {
+        TopIntroPreference pref = findPreference(PREFERENCE_NO_OPTIONS_DESC);
         if (pref == null) {
             return;
         }
 
         boolean optionsAvailable = visibleOptions.stream().anyMatch(Preference::isVisible);
         if (!optionsAvailable) {
-            final Resources res = getResourcesForSubId();
-            String titleText = res.getString(R.string.wifi_calling_off_explanation,
-                    res.getString(R.string.wifi_calling_off_explanation_2));
-            pref.setTitle(titleText);
+            pref.setTitle(getDescription(getResourcesForSubId(), DEVICE_INITIAL_SDK_INT));
         }
         pref.setVisible(!optionsAvailable);
+    }
+
+    // TODO(414790758): Remove wifi_calling_off_explanation_2 string.
+    // Since latest Pixel 6 EOL is July 2027, consider removing
+    // wifi_calling_off_explanation_2 entirely after August 2027.
+    @VisibleForTesting
+    String getDescription(Resources res, int deviceInitialSdkInt) {
+        // Pixel 6a (DEVICE_INITIAL_SDK_INT = 32) needs to keep the original design.
+        // Therefore, we only remove the extra explanation starting from API 33 (Tiramisu).
+        if (deviceInitialSdkInt >= Build.VERSION_CODES.TIRAMISU) {
+            return res.getString(R.string.wifi_calling_off_explanation, "");
+        }
+
+        // Original design for Pixel 6a and earlier devices
+        return res.getString(R.string.wifi_calling_off_explanation,
+                res.getString(R.string.wifi_calling_off_explanation_2));
     }
 
     @Override
@@ -717,13 +744,19 @@ public class WifiCallingSettingsForSub extends DashboardFragment
      * {@code false} otherwise.
      */
     private boolean overrideWfcRoamingModeWhileUsingNtn() {
-        TelephonyManager tm = getTelephonyManagerForSub(mSubId);
-        ServiceState serviceState = tm.getServiceState();
-        if (serviceState == null) {
+        SatelliteManager satelliteManager = getSatelliteManager();
+        if (satelliteManager == null) {
             return false;
         }
 
-        if (!serviceState.isUsingNonTerrestrialNetwork()) {
+        boolean isInCarrierRoamingNtnMode = false;
+        try {
+            isInCarrierRoamingNtnMode = satelliteManager.isInCarrierRoamingNtnMode(mSubId);
+        } catch (IllegalStateException ex) {
+            Log.e(TAG, "overrideWfcRoamingModeWhileUsingNtn: ex=" + ex);
+        }
+
+        if (!isInCarrierRoamingNtnMode) {
             return false;
         }
 

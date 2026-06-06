@@ -62,7 +62,8 @@ public class BluetoothDetailsButtonsController extends BluetoothDetailsControlle
 
     @Override
     protected void refresh() {
-        mActionButtons.setButton2Enabled(!mCachedDevice.isBusy());
+        boolean isBusy = mCachedDevice.isBusy();
+        mActionButtons.setButton2Enabled(!isBusy);
 
         boolean previouslyConnected = mIsConnected;
         mIsConnected = mCachedDevice.isConnected();
@@ -94,6 +95,18 @@ public class BluetoothDetailsButtonsController extends BluetoothDetailsControlle
                         });
                 mConnectButtonInitialized = true;
             }
+        }
+
+        // Update state description only when not busy to avoid intermediate/double
+        // announcements. The TextUtils.equals check in ActionButtonsPreference
+        // ensures we only announce on actual changes.
+        if (!isBusy) {
+            String message = mIsConnected
+                    ? mContext.getString(R.string.bluetooth_device_connected_state_description,
+                            mCachedDevice.getName())
+                    : mContext.getString(R.string.bluetooth_device_disconnected_state_description,
+                            mCachedDevice.getName());
+            mActionButtons.setButton2StateDescription(message);
         }
     }
 

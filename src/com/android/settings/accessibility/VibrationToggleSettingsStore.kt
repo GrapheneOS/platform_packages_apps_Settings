@@ -16,6 +16,10 @@
 package com.android.settings.accessibility
 
 import android.content.Context
+import android.os.Vibrator.VIBRATION_INTENSITY_MEDIUM
+import android.os.Vibrator.VIBRATION_INTENSITY_OFF
+import android.provider.Settings.System.KEYBOARD_VIBRATION_ENABLED
+import android.provider.Settings.System.KEYBOARD_VIBRATION_INTENSITY
 import android.provider.Settings.System.VIBRATE_ON
 import com.android.settingslib.datastore.AbstractKeyedDataObservable
 import com.android.settingslib.datastore.HandlerExecutor
@@ -58,8 +62,22 @@ open class VibrationToggleSettingsStore(
         }
             as T?
 
-    override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) =
-        keyValueStoreDelegate.setBoolean(settingsProviderKey, value as Boolean?)
+    override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
+        val boolValue = value as Boolean?
+        keyValueStoreDelegate.setBoolean(settingsProviderKey, boolValue)
+        setDependentValues(boolValue)
+    }
+
+    private fun setDependentValues(value: Boolean?) {
+        when (settingsProviderKey) {
+            KEYBOARD_VIBRATION_ENABLED -> {
+                keyValueStoreDelegate.setInt(
+                    KEYBOARD_VIBRATION_INTENSITY,
+                    value?.let { if (it) VIBRATION_INTENSITY_MEDIUM else VIBRATION_INTENSITY_OFF },
+                )
+            }
+        }
+    }
 
     override fun onFirstObserverAdded() {
         // observe the underlying storage key

@@ -25,6 +25,7 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
@@ -41,8 +42,14 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 
 import com.android.settings.safetycenter.SafetyCenterManagerWrapper;
 
+import android.content.pm.UserInfo;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
@@ -51,6 +58,9 @@ import org.mockito.MockitoAnnotations;
 
 @RunWith(AndroidJUnit4.class)
 public class PrivateSpaceSafetySourceTest {
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     private static final SafetyEvent EVENT_TYPE_DEVICE_REBOOTED =
             new SafetyEvent.Builder(SAFETY_EVENT_TYPE_DEVICE_REBOOTED).build();
     private Context mContext = ApplicationProvider.getApplicationContext();
@@ -126,8 +136,9 @@ public class PrivateSpaceSafetySourceTest {
                 .isEqualTo(SAFETY_SOURCE_ID);
     }
 
-    /** Tests that setSafetySourceData sets the source status enabled. */
+    /** Tests that setSafetySourceData does not send data when user is not the main user. */
     @Test
+    @DisableFlags(android.multiuser.Flags.FLAG_PRIVATE_PROFILES_FOR_ALL)
     public void setSafetySourceData_whenNonMainUser_doesNotSendData() {
         mMockContext = spy(mContext);
         when(mSafetyCenterManagerWrapper.isEnabled(mMockContext)).thenReturn(true);
@@ -138,5 +149,43 @@ public class PrivateSpaceSafetySourceTest {
 
         verify(mSafetyCenterManagerWrapper, never()).setSafetySourceData(
                 any(), any(), any(), any());
+    }
+
+    /** Tests that setSafetySourceData does not send data when user can't have a private profile. */
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_PRIVATE_PROFILES_FOR_ALL)
+    public void setSafetySourceData_whenCannotHavePrivateProfile_doesNotSendData() {
+        mMockContext = spy(mContext);
+        when(mSafetyCenterManagerWrapper.isEnabled(mMockContext)).thenReturn(true);
+        when(mMockContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
+
+        UserInfo userInfo = mock(UserInfo.class);
+        when(mMockContext.getUserId()).thenReturn(10);
+        when(mUserManager.getUserInfo(10)).thenReturn(userInfo);
+        when(userInfo.canHaveProfile(UserManager.USER_TYPE_PROFILE_PRIVATE)).thenReturn(false);
+
+        PrivateSpaceSafetySource.setSafetySourceData(mMockContext, EVENT_TYPE_DEVICE_REBOOTED);
+
+        verify(mSafetyCenterManagerWrapper, never()).setSafetySourceData(
+                any(), any(), any(), any());
+    }
+
+    /** Tests that setSafetySourceData sets data when user can have a private profile. */
+    @Test
+    @EnableFlags(android.multiuser.Flags.FLAG_PRIVATE_PROFILES_FOR_ALL)
+    public void setSafetySourceData_whenCanHavePrivateProfile_sendsData() {
+        mMockContext = spy(mContext);
+        when(mSafetyCenterManagerWrapper.isEnabled(mMockContext)).thenReturn(true);
+        when(mMockContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
+
+        UserInfo userInfo = mock(UserInfo.class);
+        when(mMockContext.getUserId()).thenReturn(10);
+        when(mUserManager.getUserInfo(10)).thenReturn(userInfo);
+        when(userInfo.canHaveProfile(UserManager.USER_TYPE_PROFILE_PRIVATE)).thenReturn(true);
+
+        PrivateSpaceSafetySource.setSafetySourceData(mMockContext, EVENT_TYPE_DEVICE_REBOOTED);
+
+        verify(mSafetyCenterManagerWrapper).setSafetySourceData(
+                any(), eq(SAFETY_SOURCE_ID), any(), eq(EVENT_TYPE_DEVICE_REBOOTED));
     }
 }

@@ -43,6 +43,12 @@
             android:textColor="@android:color/white"
             android:text="@string/fingerprint_check_enroll_touch_sensor"
             android:accessibilityLiveRegion="assertive"/>
+        <TextView
+            android:id="@+id/udfps_check_enrolled_accessibility_announcer"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="visible"
+            android:accessibilityLiveRegion="assertive" />
 
     </com.android.settings.biometrics.fingerprint.UdfpsCheckEnrolledView>
 </RelativeLayout>

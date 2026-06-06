@@ -23,9 +23,11 @@ import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.os.Bundle;
+import android.os.UserManager;
 
 import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.FragmentManager;
@@ -56,6 +58,8 @@ public class SavedAccessPointsWifiSettings2Test {
     private SubscribedAccessPointsPreferenceController2 mSubscribedApController;
     @Mock
     private SavedAccessPointsPreferenceController2 mSavedApController;
+    @Mock
+    private UserManager mUserManager;
 
     private TestFragment mSettings;
     private Context mContext;
@@ -65,6 +69,9 @@ public class SavedAccessPointsWifiSettings2Test {
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = spy(RuntimeEnvironment.application);
+        doReturn(mUserManager).when(mContext).getSystemService(UserManager.class);
+        when(mUserManager.isGuestUser()).thenReturn(false);
+
         mSettings = spy(new TestFragment());
         mActivity = Robolectric.setupActivity(FragmentActivity.class);
 
@@ -72,6 +79,15 @@ public class SavedAccessPointsWifiSettings2Test {
                 .use(SubscribedAccessPointsPreferenceController2.class);
         doReturn(mSavedApController).when(mSettings)
                 .use(SavedAccessPointsPreferenceController2.class);
+    }
+
+    @Test
+    public void onAttach_guestUser_shouldFinish() {
+        when(mUserManager.isGuestUser()).thenReturn(true);
+
+        mSettings.onAttach(mContext);
+
+        verify(mSettings).finish();
     }
 
     @Test

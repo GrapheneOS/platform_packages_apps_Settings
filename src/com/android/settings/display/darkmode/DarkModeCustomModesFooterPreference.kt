@@ -20,7 +20,6 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.icu.text.MessageFormat
 import android.view.View
-import android.view.accessibility.Flags
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.core.SubSettingLauncher
@@ -29,15 +28,20 @@ import com.android.settings.widget.FooterPreferenceBinding
 import com.android.settings.widget.FooterPreferenceMetadata
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.widget.FooterPreference
 import java.util.Locale
 
-// LINT.IfChange
 class DarkModeCustomModesFooterPreference :
     FooterPreferenceMetadata, FooterPreferenceBinding, PreferenceTitleProvider {
 
     override val key: String
         get() = KEY
+
+    override val purpose: Int
+        get() = R.string.dark_theme_custom_bedtime_footer_purpose
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun getTitle(context: Context): CharSequence? {
         val modesUsingDarkTheme = AutoDarkTheme.getModesThatChangeDarkTheme(context)
@@ -65,14 +69,11 @@ class DarkModeCustomModesFooterPreference :
                 .launch()
         }
         footerPreference.setLearnMoreText(context.getString(R.string.dark_ui_modes_footer_action))
-        if (Flags.forceInvertColor()) {
-            footerPreference.setIconVisibility(View.GONE)
-            footerPreference.order = DarkModePreferenceOrderUtil.Order.MODES_FOOTER.value
-        }
+        footerPreference.setIconVisibility(View.GONE)
+        footerPreference.order = DarkModePreferenceOrderUtil.Order.MODES_FOOTER.value
     }
 
     companion object {
         const val KEY = "dark_theme_custom_bedtime_footer"
     }
 }
-// LINT.ThenChange(DarkModeCustomModesPreferenceController.java)

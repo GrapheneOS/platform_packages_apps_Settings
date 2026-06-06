@@ -29,14 +29,20 @@ import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.widget.SettingsThemeHelper.isExpressiveTheme
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(SoundScreen.KEY)
 open class SoundScreen : PreferenceScreenMixin, PreferenceIconProvider {
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_NOTIFICATIONS)
+
     override val key: String
         get() = KEY
+
+    override val purpose: Int
+        get() = R.string.sound_screen_purpose
 
     override val title: Int
         get() = R.string.sound_settings
@@ -64,31 +70,38 @@ open class SoundScreen : PreferenceScreenMixin, PreferenceIconProvider {
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             val audioHelper = AudioHelper(context)
-            +UntitledPreferenceCategoryMetadata(VOLUME_CONTROLS_CATEGORY) order -160 += {
-                +MediaVolumePreference(audioHelper) order -180
-                +CallVolumePreference(audioHelper) order -170
-                +SeparateRingVolumePreference(audioHelper) order -155
-                if (Flags.catalystSoundScreen25q3()) {
+            +UntitledPreferenceCategoryMetadata(
+                key = VOLUME_CONTROLS_CATEGORY,
+                purpose = R.string.volume_controls_category_purpose,
+            ) order -160 +=
+                {
+                    +MediaVolumePreference(audioHelper) order -180
+                    +CallVolumePreference(audioHelper) order -170
+                    +SeparateRingVolumePreference(audioHelper) order -155
                     +NotificationVolumePreference(audioHelper) order -150
                     +AlarmVolumePreference(audioHelper) order -140
+                    +AssistantVolumePreference(audioHelper) order -130
                 }
-            }
-            +PreferenceCategory(AUDIO_CATEGORY, R.string.sound_audio_category_title) order -120 += {
-                if (Flags.catalystMediaControls()) +MediaControlsScreen.KEY order -100
-            }
             +PreferenceCategory(
-                SOUNDS_AND_VIBRATIONS_CATEGORY,
-                R.string.system_sounds_and_vibrations_category_title,
+                key = AUDIO_CATEGORY,
+                purpose = R.string.audio_category_purpose,
+                title = R.string.sound_audio_category_title,
+            ) order -120 +=
+                {
+                    +MediaControlsScreen.KEY order -100
+                }
+            +PreferenceCategory(
+                key = SOUNDS_AND_VIBRATIONS_CATEGORY,
+                purpose = R.string.system_sounds_and_vibrations_category_purpose,
+                title = R.string.system_sounds_and_vibrations_category_title,
             ) order -111 +=
                 {
+                    +NotificationSoundEnabledPreference() order -55
                     +DialPadTonePreference() order -50
-                    // TODO(b/432624175): rollback to Flags.catalystSoundScreen25q4
-                    if (Flags.deeplinkSoundAndVibration25q4()) {
-                        +ScreenLockSoundPreference() order -45
-                        +ChargingSoundPreference() order -40
-                        +DockingSoundPreference() order -35
-                        +TouchSoundPreference(context) order -30
-                    }
+                    +ScreenLockSoundPreference() order -45
+                    +ChargingSoundPreference() order -40
+                    +DockingSoundPreference() order -35
+                    +TouchSoundPreference(context) order -30
                 }
         }
 

@@ -24,10 +24,10 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
 import android.content.Context;
 import android.content.DialogInterface;
-import android.content.pm.ActivityInfo;
-import android.content.pm.PackageInfo;
+import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManager.NameNotFoundException;
+import android.content.pm.ResolveInfo;
 import android.os.SystemProperties;
 import android.os.UserHandle;
 import android.provider.Settings;
@@ -38,6 +38,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
+import androidx.preference.PreferenceGroup;
 
 import com.android.settings.R;
 import com.android.settings.flags.Flags;
@@ -57,7 +58,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.utils.ThreadUtils;
 
 import com.google.common.base.Supplier;
-import com.google.common.collect.ImmutableList;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -66,12 +66,10 @@ import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.FutureTask;
-import java.util.stream.Collectors;
 
 /**
- * Utils is a helper class that contains constants for various
- * Android resource IDs, debug logging flags, and static methods
- * for creating dialogs.
+ * Utils is a helper class that contains constants for various Android resource IDs, debug logging
+ * flags, and static methods for creating dialogs.
  */
 public final class Utils {
 
@@ -79,10 +77,11 @@ public final class Utils {
     private static final String ENABLE_DUAL_MODE_AUDIO = "persist.bluetooth.enable_dual_mode_audio";
 
     static final boolean V = BluetoothUtils.V; // verbose logging
-    static final boolean D = BluetoothUtils.D;  // regular logging
+    static final boolean D = BluetoothUtils.D; // regular logging
 
-    private Utils() {
-    }
+    static final String INVISIBLE_CATEGORY = "invisible_profile_category";
+
+    private Utils() {}
 
     public static int getConnectionStateSummary(int connectionState) {
         switch (connectionState) {
@@ -100,23 +99,25 @@ public final class Utils {
     }
 
     // Create (or recycle existing) and show disconnect dialog.
-    static AlertDialog showDisconnectDialog(Context context,
+    static AlertDialog showDisconnectDialog(
+            Context context,
             AlertDialog dialog,
             DialogInterface.OnClickListener disconnectListener,
-            CharSequence title, CharSequence message) {
+            CharSequence title,
+            CharSequence message) {
         if (dialog == null) {
-            dialog = new AlertDialog.Builder(context)
-                    .setPositiveButton(android.R.string.ok, disconnectListener)
-                    .setNegativeButton(android.R.string.cancel, null)
-                    .create();
+            dialog =
+                    new AlertDialog.Builder(context)
+                            .setPositiveButton(android.R.string.ok, disconnectListener)
+                            .setNegativeButton(android.R.string.cancel, null)
+                            .create();
         } else {
             if (dialog.isShowing()) {
                 dialog.dismiss();
             }
             // use disconnectListener for the correct profile(s)
             CharSequence okText = context.getText(android.R.string.ok);
-            dialog.setButton(DialogInterface.BUTTON_POSITIVE,
-                    okText, disconnectListener);
+            dialog.setButton(DialogInterface.BUTTON_POSITIVE, okText, disconnectListener);
         }
         dialog.setTitle(title);
         dialog.setMessage(message);
@@ -126,9 +127,13 @@ public final class Utils {
 
     @VisibleForTesting
     static void showConnectingError(Context context, String name, LocalBluetoothManager manager) {
-        FeatureFactory.getFeatureFactory().getMetricsFeatureProvider().visible(context,
-                SettingsEnums.PAGE_UNKNOWN, SettingsEnums.ACTION_SETTINGS_BLUETOOTH_CONNECT_ERROR,
-                0);
+        FeatureFactory.getFeatureFactory()
+                .getMetricsFeatureProvider()
+                .visible(
+                        context,
+                        SettingsEnums.PAGE_UNKNOWN,
+                        SettingsEnums.ACTION_SETTINGS_BLUETOOTH_CONNECT_ERROR,
+                        0);
         showError(context, name, R.string.bluetooth_connecting_error_message, manager);
     }
 
@@ -136,8 +141,8 @@ public final class Utils {
         showError(context, name, messageResId, getLocalBtManager(context));
     }
 
-    private static void showError(Context context, String name, int messageResId,
-            LocalBluetoothManager manager) {
+    private static void showError(
+            Context context, String name, int messageResId, LocalBluetoothManager manager) {
         String message = context.getString(messageResId, name);
         Context activity = manager.getForegroundActivity();
         if (manager.isForegroundActivity()) {
@@ -156,18 +161,19 @@ public final class Utils {
     }
 
     public static LocalBluetoothManager getLocalBtManager(Context context) {
-        return LocalBluetoothManager.getInstance(context, mOnInitCallback);
+        return LocalBluetoothManager.getInstance(context, sOnInitCallback);
     }
 
     /**
      * Obtains a {@link LocalBluetoothManager}.
      *
-     * To avoid StrictMode ThreadPolicy violation, will get it in another thread.
+     * <p>To avoid StrictMode ThreadPolicy violation, will get it in another thread.
      */
     public static LocalBluetoothManager getLocalBluetoothManager(Context context) {
-        final FutureTask<LocalBluetoothManager> localBtManagerFutureTask = new FutureTask<>(
-                // Avoid StrictMode ThreadPolicy violation
-                () -> getLocalBtManager(context));
+        final FutureTask<LocalBluetoothManager> localBtManagerFutureTask =
+                new FutureTask<>(
+                        // Avoid StrictMode ThreadPolicy violation
+                        () -> getLocalBtManager(context));
         try {
             localBtManagerFutureTask.run();
             return localBtManagerFutureTask.get();
@@ -186,78 +192,79 @@ public final class Utils {
         return mRemoteName;
     }
 
-    private static final ErrorListener mErrorListener = new ErrorListener() {
-        @Override
-        public void onShowError(Context context, String name, int messageResId) {
-            showError(context, name, messageResId);
-        }
-    };
+    private static final ErrorListener sErrorListener =
+            new ErrorListener() {
+                @Override
+                public void onShowError(Context context, String name, int messageResId) {
+                    showError(context, name, messageResId);
+                }
+            };
 
-    private static final BluetoothManagerCallback mOnInitCallback = new BluetoothManagerCallback() {
-        @Override
-        public void onBluetoothManagerInitialized(Context appContext,
-                LocalBluetoothManager bluetoothManager) {
-            BluetoothUtils.setErrorListener(mErrorListener);
-        }
-    };
+    private static final BluetoothManagerCallback sOnInitCallback =
+            new BluetoothManagerCallback() {
+                @Override
+                public void onBluetoothManagerInitialized(
+                        Context appContext, LocalBluetoothManager bluetoothManager) {
+                    BluetoothUtils.setErrorListener(sErrorListener);
+                }
+            };
 
     public static boolean isBluetoothScanningEnabled(Context context) {
-        return Settings.Global.getInt(context.getContentResolver(),
-                Settings.Global.BLE_SCAN_ALWAYS_AVAILABLE, 0) == 1;
+        return Settings.Global.getInt(
+                        context.getContentResolver(), Settings.Global.BLE_SCAN_ALWAYS_AVAILABLE, 0)
+                == 1;
     }
 
     /**
-     * Returns the Bluetooth Package name
+     * Returns the Bluetooth Package name.
+     *
+     * <p>This method queries the system user (User 0) to ensure it finds the Bluetooth package,
+     * which is guaranteed to be installed there, even on devices with Headless System User Mode. To
+     * avoid crashes where the calling package (e.g., Settings) might not be available for the
+     * system user, it creates a context for the "android" package instead.
+     *
+     * <p>It uses intent resolution for {@code android.bluetooth.IAdapter} to find the package,
+     * which is more efficient and robust than iterating over activities.
+     *
+     * @param context The context of the calling application.
+     * @return The package name of the Bluetooth application.
+     * @throws NameNotFoundException If the Bluetooth package cannot be found.
      */
-    public static String findBluetoothPackageName(Context context)
-            throws NameNotFoundException {
-        // this activity will always be in the package where the rest of Bluetooth lives
-        final String sentinelActivity = "com.android.bluetooth.opp.BluetoothOppLauncherActivity";
-        PackageManager packageManager = context.createContextAsUser(UserHandle.SYSTEM, 0)
-                .getPackageManager();
+    public static String findBluetoothPackageName(Context context) throws NameNotFoundException {
+        // Create a context for the "android" package on User 0.
+        // This avoids looking for com.android.settings on User 0, preventing the crash,
+        // while still allowing us to query User 0 where Bluetooth is guaranteed to be.
+        Context systemUserContext =
+                context.createPackageContextAsUser("android", 0, UserHandle.SYSTEM);
+        PackageManager packageManager = systemUserContext.getPackageManager();
+
+        Intent intent = new Intent("android.bluetooth.IAdapter");
+
+        // The Bluetooth UID is shared by a very limited number of packages.
+        // We can optimize the resolveService lookup by only considering those packages.
         String[] allPackages = packageManager.getPackagesForUid(BLUETOOTH_UID);
-        String matchedPackage = null;
-        for (String candidatePackage : allPackages) {
-            PackageInfo packageInfo;
-            try {
-                packageInfo =
-                        packageManager.getPackageInfo(
-                                candidatePackage,
-                                PackageManager.GET_ACTIVITIES
-                                        | PackageManager.MATCH_ANY_USER
-                                        | PackageManager.MATCH_UNINSTALLED_PACKAGES
-                                        | PackageManager.MATCH_DISABLED_COMPONENTS);
-            } catch (NameNotFoundException e) {
-                // rethrow
-                throw e;
-            }
-            if (packageInfo.activities == null) {
-                continue;
-            }
-            for (ActivityInfo activity : packageInfo.activities) {
-                if (sentinelActivity.equals(activity.name)) {
-                    if (matchedPackage == null) {
-                        matchedPackage = candidatePackage;
-                    } else {
-                        throw new NameNotFoundException("multiple main bluetooth packages found");
-                    }
-                }
-            }
+        if (allPackages != null && allPackages.length == 1) {
+            intent.setPackage(allPackages[0]);
         }
-        if (matchedPackage != null) {
-            return matchedPackage;
+
+        ResolveInfo resolveInfo =
+                packageManager.resolveService(intent, PackageManager.MATCH_SYSTEM_ONLY);
+
+        if (resolveInfo != null && resolveInfo.serviceInfo != null) {
+            return resolveInfo.serviceInfo.packageName;
         }
+
         throw new NameNotFoundException("Could not find main bluetooth package");
     }
 
     /**
      * Returns all cachedBluetoothDevices with the same groupId.
+     *
      * @param cachedBluetoothDevice The main cachedBluetoothDevice.
      * @return all cachedBluetoothDevices with the same groupId.
      */
     public static Set<CachedBluetoothDevice> findAllCachedBluetoothDevicesByGroupId(
-            LocalBluetoothManager localBtMgr,
-            CachedBluetoothDevice cachedBluetoothDevice) {
+            LocalBluetoothManager localBtMgr, CachedBluetoothDevice cachedBluetoothDevice) {
         Set<CachedBluetoothDevice> cachedBluetoothDevices = new HashSet<>();
         if (cachedBluetoothDevice == null) {
             Log.e(TAG, "findAllCachedBluetoothDevicesByGroupId: no cachedBluetoothDevice");
@@ -276,23 +283,33 @@ public final class Utils {
         CachedBluetoothDevice mainDevice =
                 localBtMgr.getCachedDeviceManager().getCachedDevicesCopy().stream()
                         .filter(cachedDevice -> cachedDevice.getGroupId() == deviceGroupId)
-                        .findFirst().orElse(null);
+                        .findFirst()
+                        .orElse(null);
         if (mainDevice == null) {
-            Log.e(TAG, "findAllCachedBluetoothDevicesByGroupId: groupId = " + deviceGroupId
-                    + ", no main device.");
+            Log.e(
+                    TAG,
+                    "findAllCachedBluetoothDevicesByGroupId: groupId = "
+                            + deviceGroupId
+                            + ", no main device.");
             return cachedBluetoothDevices;
         }
         cachedBluetoothDevice = mainDevice;
         cachedBluetoothDevices.add(cachedBluetoothDevice);
         cachedBluetoothDevices.addAll(cachedBluetoothDevice.getMemberDevice());
-        Log.d(TAG, "findAllCachedBluetoothDevicesByGroupId: groupId = " + deviceGroupId
-                + " , cachedBluetoothDevice = " + cachedBluetoothDevice
-                + " , deviceList = " + cachedBluetoothDevices);
+        Log.d(
+                TAG,
+                "findAllCachedBluetoothDevicesByGroupId: groupId = "
+                        + deviceGroupId
+                        + " , cachedBluetoothDevice = "
+                        + cachedBluetoothDevice
+                        + " , deviceList = "
+                        + cachedBluetoothDevices);
         return cachedBluetoothDevices;
     }
 
     /**
      * Preloads the values and run the Runnable afterwards.
+     *
      * @param suppliers the value supplier, should be a memoized supplier
      * @param runnable the runnable to be run after value is preloaded
      */
@@ -301,12 +318,13 @@ public final class Utils {
             runnable.run();
             return;
         }
-        ThreadUtils.postOnBackgroundThread(() -> {
-            for (Supplier<?> supplier : suppliers) {
-                Object unused = supplier.get();
-            }
-            ThreadUtils.postOnMainThread(runnable);
-        });
+        ThreadUtils.postOnBackgroundThread(
+                () -> {
+                    for (Supplier<?> supplier : suppliers) {
+                        Object unused = supplier.get();
+                    }
+                    ThreadUtils.postOnMainThread(runnable);
+                });
     }
 
     /**
@@ -317,48 +335,83 @@ public final class Utils {
      */
     public static boolean shouldBlockPairingInAudioSharing(
             @NonNull LocalBluetoothManager localBtManager) {
-        if (!BluetoothUtils.isBroadcasting(localBtManager)) return false;
+        if (!BluetoothUtils.isBroadcasting(localBtManager)) {
+            return false;
+        }
+
         LocalBluetoothLeBroadcastAssistant assistant =
                 localBtManager.getProfileManager().getLeAudioBroadcastAssistantProfile();
         CachedBluetoothDeviceManager deviceManager = localBtManager.getCachedDeviceManager();
-        List<BluetoothDevice> connectedDevices =
-                assistant == null ? ImmutableList.of() : assistant.getAllConnectedDevices();
-        Collection<CachedBluetoothDevice> bondedDevices =
-                deviceManager == null ? ImmutableList.of() : deviceManager.getCachedDevicesCopy();
-        // Block the pairing if there is ongoing audio sharing session and
+
+        // If we don't have the assistant or device manager, we can't perform the checks.
+        if (assistant == null || deviceManager == null) {
+            return false;
+        }
+
+        List<BluetoothDevice> connectedDevices = assistant.getAllConnectedDevices();
+        Collection<CachedBluetoothDevice> bondedDevices = deviceManager.getCachedDevicesCopy();
+
+        // Block the pairing if there is ongoing audio sharing session and:
         // a) there is already one temp bond sink bonded
+        boolean hasTempBondDevice = bondedDevices.stream().anyMatch(Utils::isTemporaryBonded);
+
+        if (hasTempBondDevice) {
+            return true;
+        }
+
         // or b) there are already two sinks joining the audio sharing
-        return assistant != null && deviceManager != null
-                && (bondedDevices.stream().anyMatch(
-                        d -> BluetoothUtils.isTemporaryBondDevice(d.getDevice())
-                                && d.getBondState() == BluetoothDevice.BOND_BONDED)
-                || connectedDevices.stream().filter(
-                        d -> BluetoothUtils.hasActiveLocalBroadcastSourceForBtDevice(d,
-                                localBtManager))
-                .map(d -> BluetoothUtils.getGroupId(deviceManager.findDevice(d))).collect(
-                        Collectors.toSet()).size() >= 2);
+        long activeSinksCount =
+                connectedDevices.stream()
+                        .filter(d -> hasActiveBroadcast(d, localBtManager))
+                        .map(d -> getGroupId(d, deviceManager))
+                        .distinct()
+                        .count();
+
+        return activeSinksCount >= 2;
+    }
+
+    private static boolean isTemporaryBonded(CachedBluetoothDevice device) {
+        return BluetoothUtils.isTemporaryBondDevice(device.getDevice())
+                && device.getBondState() == BluetoothDevice.BOND_BONDED;
+    }
+
+    private static boolean hasActiveBroadcast(
+            BluetoothDevice device, LocalBluetoothManager localBtManager) {
+        return BluetoothUtils.hasActiveLocalBroadcastSourceForBtDevice(device, localBtManager);
+    }
+
+    private static int getGroupId(
+            BluetoothDevice device, CachedBluetoothDeviceManager deviceManager) {
+        return BluetoothUtils.getGroupId(deviceManager.findDevice(device));
     }
 
     /**
      * Show block pairing dialog during audio sharing
+     *
      * @param context The dialog context
      * @param dialog The dialog if already exists
      * @param localBtManager {@link LocalBluetoothManager}
      * @return The block pairing dialog
      */
     @Nullable
-    static AlertDialog showBlockPairingDialog(@NonNull Context context,
-            @Nullable AlertDialog dialog, @Nullable LocalBluetoothManager localBtManager) {
+    static AlertDialog showBlockPairingDialog(
+            @NonNull Context context,
+            @Nullable AlertDialog dialog,
+            @Nullable LocalBluetoothManager localBtManager) {
         if (dialog != null && dialog.isShowing()) return dialog;
         if (dialog == null) {
-            AlertDialog.Builder builder = new AlertDialog.Builder(context)
-                    .setNegativeButton(android.R.string.cancel, null)
-                    .setTitle(R.string.audio_sharing_block_pairing_dialog_title)
-                    .setMessage(R.string.audio_sharing_block_pairing_dialog_content);
-            LocalBluetoothLeBroadcast broadcast = localBtManager == null ? null :
-                    localBtManager.getProfileManager().getLeAudioBroadcastProfile();
+            AlertDialog.Builder builder =
+                    new AlertDialog.Builder(context)
+                            .setNegativeButton(android.R.string.cancel, null)
+                            .setTitle(R.string.audio_sharing_block_pairing_dialog_title)
+                            .setMessage(R.string.audio_sharing_block_pairing_dialog_content);
+            LocalBluetoothLeBroadcast broadcast =
+                    localBtManager == null
+                            ? null
+                            : localBtManager.getProfileManager().getLeAudioBroadcastProfile();
             if (broadcast != null) {
-                builder.setPositiveButton(R.string.audio_sharing_turn_off_button_label,
+                builder.setPositiveButton(
+                        R.string.audio_sharing_turn_off_button_label,
                         (dlg, which) -> broadcast.stopLatestBroadcast());
             }
             dialog = builder.create();
@@ -411,7 +464,7 @@ public final class Utils {
                             + " set LE profile enabled: "
                             + enable);
             leAudioProfile.setEnabled(leAudioDevice.getDevice(), enable);
-            if (asha != null) {
+            if (asha != null && leAudioDevice.getProfiles().contains(asha)) {
                 asha.setEnabled(leAudioDevice.getDevice(), !enable);
             }
             if (broadcastAssistant != null) {
@@ -480,5 +533,25 @@ public final class Utils {
                                 + ". Do nothing.");
             }
         }
+    }
+
+    /**
+     * Updates parent preference group visibility according to its children.
+     *
+     * @param group The parent preference group
+     */
+    public static void updateVisibilityAccordingToChildren(PreferenceGroup group) {
+        if (group.getKey() == INVISIBLE_CATEGORY) {
+            return;
+        }
+        int childrenSize = group.getPreferenceCount();
+        boolean visible = false;
+        for (int i = 0; i < childrenSize; ++i) {
+            if (group.getPreference(i).isVisible()) {
+                visible = true;
+                break;
+            }
+        }
+        group.setVisible(visible);
     }
 }

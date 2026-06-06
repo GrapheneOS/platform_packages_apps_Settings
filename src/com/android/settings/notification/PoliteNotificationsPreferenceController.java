@@ -16,17 +16,19 @@
 
 package com.android.settings.notification;
 
+import static android.app.Flags.nmContextualDisplayLaunch;
+
 import android.content.Context;
 
 import androidx.annotation.NonNull;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 // TODO(b/330606963): remove controller when the feature flag is removed!
 /**
  * Controller for polite notifications settings page.
  */
+// LINT.IfChange
 public class PoliteNotificationsPreferenceController extends BasePreferenceController {
 
     public PoliteNotificationsPreferenceController(@NonNull Context context,
@@ -36,7 +38,10 @@ public class PoliteNotificationsPreferenceController extends BasePreferenceContr
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.politeNotifications() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return !nmContextualDisplayLaunch()
+                ? AVAILABLE
+                : CONDITIONALLY_UNAVAILABLE;
     }
 
 }
+// LINT.ThenChange(PoliteNotificationsApiScreen.kt)

@@ -66,29 +66,36 @@
         <enabled_by_default>true</enabled_by_default>
     </appfunction>
     <appfunction>
-        <function_id>setDeviceState</function_id>
-        <schema_name>setDeviceState</schema_name>
+        <function_id>getDeviceStateItem</function_id>
+        <schema_name>getDeviceStateItem</schema_name>
         <schema_category>device_state</schema_category>
         <schema_version>1</schema_version>
         <enabled_by_default>true</enabled_by_default>
     </appfunction>
     <appfunction>
-        <function_id>adjustNumericDeviceStateByPercentage</function_id>
-        <schema_name>adjustNumericDeviceStateByPercentage</schema_name>
+        <function_id>setDeviceStateItem</function_id>
+        <schema_name>setDeviceStateItem</schema_name>
         <schema_category>device_state</schema_category>
         <schema_version>1</schema_version>
         <enabled_by_default>true</enabled_by_default>
     </appfunction>
     <appfunction>
-        <function_id>offsetNumericDeviceStateByValue</function_id>
-        <schema_name>offsetNumericDeviceStateByValue</schema_name>
+        <function_id>adjustNumericDeviceStateItemByPercentage</function_id>
+        <schema_name>adjustNumericDeviceStateItemByPercentage</schema_name>
         <schema_category>device_state</schema_category>
         <schema_version>1</schema_version>
         <enabled_by_default>true</enabled_by_default>
     </appfunction>
     <appfunction>
-        <function_id>toggleDeviceState</function_id>
-        <schema_name>toggleDeviceState</schema_name>
+        <function_id>offsetNumericDeviceStateItemByValue</function_id>
+        <schema_name>offsetNumericDeviceStateItemByValue</schema_name>
+        <schema_category>device_state</schema_category>
+        <schema_version>1</schema_version>
+        <enabled_by_default>true</enabled_by_default>
+    </appfunction>
+    <appfunction>
+        <function_id>getDeviceStateItems</function_id>
+        <schema_name>getDeviceStateItems</schema_name>
         <schema_category>device_state</schema_category>
         <schema_version>1</schema_version>
         <enabled_by_default>true</enabled_by_default>

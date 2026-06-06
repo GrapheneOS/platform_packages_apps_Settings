@@ -1,17 +1,18 @@
 # The Android Biometric team should approve all changes to biometrics subdirectories.
 set noparent
 
+# Android Biometrics, Bug component: 879035
 graciecheng@google.com
-ilyamaty@google.com
 jbolinger@google.com
-joshmccloskey@google.com
 diyab@google.com
 austindelgado@google.com
-spdonghao@google.com
-wenhuiy@google.com
 
+# Biometrics integration, Bug component: 1935671
+ahanwu@google.com
 firewall@google.com
-jasonsfchang@google.com
 lbill@google.com
 mingjuwu@google.com
+shawnlin@google.com
 
+# Face integration
+ilyamaty@google.com

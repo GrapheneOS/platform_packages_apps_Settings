@@ -21,12 +21,14 @@ import android.content.Context
 import android.media.AudioManager
 import android.media.Spatializer
 import android.net.Uri
+import androidx.appcompat.app.AlertDialog
 import androidx.preference.Preference
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.devicesettings.data.repository.DeviceSettingRepository
 import com.android.settingslib.bluetooth.devicesettings.data.repository.DeviceSettingRepositoryImpl
 import com.google.common.collect.ImmutableList
 import com.google.common.collect.ImmutableSet
+import java.util.function.Consumer
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 
@@ -64,4 +66,19 @@ open class BluetoothFeatureProviderImpl : BluetoothFeatureProvider {
         context: Context,
         scope: CoroutineScope,
     ): DeviceSettingRepository = DeviceSettingRepositoryImpl(context, scope, Dispatchers.IO)
+
+    override fun buildBluetoothDiagnosisAlertDialog(
+        context: Context,
+        entryPoint: Int,
+        device: CachedBluetoothDevice?,
+        onDialogBuilt: Consumer<AlertDialog>,
+    ) {}
+
+    override fun notifyConnectionFailureTimeChange(
+        context: Context,
+        device: CachedBluetoothDevice,
+        timestamp: Long,
+    ) {
+        return
+    }
 }

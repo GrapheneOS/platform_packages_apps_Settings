@@ -19,14 +19,22 @@ package com.android.settings.spa.app
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
+import android.content.pm.UserInfo
+import android.content.pm.UserProperties
 import android.graphics.drawable.Drawable
+import android.os.UserHandle
+import android.os.UserManager
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.dx.mockito.inline.extended.ExtendedMockito
+import com.android.modules.utils.testing.ExtendedMockitoRule
 import com.android.settings.R
 import com.android.settingslib.spa.framework.compose.stateOf
 import com.android.settingslib.spa.testutils.FakeNavControllerWrapper
@@ -46,21 +54,32 @@ import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
 
-
 @RunWith(AndroidJUnit4::class)
 class AllAppListTest {
-    @get:Rule
-    val composeTestRule = createComposeRule()
+    @get:Rule val composeTestRule = createComposeRule()
+
+    @Rule
+    @JvmField
+    val extendedMockitoRule: ExtendedMockitoRule =
+        ExtendedMockitoRule.Builder(this).mockStatic(UserManager::class.java).build()
 
     private val fakeNavControllerWrapper = FakeNavControllerWrapper()
 
-    private val packageManager = mock<PackageManager> {
-        on { getPackagesForUid(USER_ID) } doReturn arrayOf(PACKAGE_NAME)
+    private val packageManager =
+        mock<PackageManager> { on { getPackagesForUid(USER_ID) } doReturn arrayOf(PACKAGE_NAME) }
+
+    private val userManager = mock<UserManager> {
+        on { getUserProfiles() } doReturn listOf(UserHandle.of(UserHandle.myUserId()))
+        on { userProfiles } doReturn listOf(UserHandle.of(UserHandle.myUserId()))
+        on { getProfiles(any()) } doReturn listOf(android.content.pm.UserInfo(UserHandle.myUserId(), "Owner", 0))
+        on { getUserProperties(any()) } doReturn UserProperties.Builder().build()
     }
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { packageManager } doReturn packageManager
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { packageManager } doReturn packageManager
+            on { getSystemService(UserManager::class.java) } doReturn userManager
+        }
 
     @Test
     fun allAppListPageProvider_name() {
@@ -85,8 +104,10 @@ class AllAppListTest {
 
     private fun setInjectEntry() {
         composeTestRule.setContent {
-            fakeNavControllerWrapper.Wrapper {
-                AllAppListPageProvider.buildInjectEntry().build().UiLayout()
+            CompositionLocalProvider(LocalContext provides context) {
+                fakeNavControllerWrapper.Wrapper {
+                    AllAppListPageProvider.buildInjectEntry().build().UiLayout()
+                }
             }
         }
     }
@@ -94,7 +115,9 @@ class AllAppListTest {
     @Test
     fun title_displayed() {
         composeTestRule.setContent {
-            AllAppListPage {}
+            CompositionLocalProvider(LocalContext provides context) {
+                AllAppListPage {}
+            }
         }
 
         composeTestRule.onNodeWithText(context.getString(R.string.all_apps)).assertIsDisplayed()
@@ -148,7 +171,9 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            }
         }
 
         assertThat(summary()).isEqualTo(SUMMARY)
@@ -160,7 +185,9 @@ class AllAppListTest {
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary = listModel.getSummary(option = 0, record = AppRecordWithSize(app = APP))
+            }
         }
 
         assertThat(summary()).isEqualTo(context.getPlaceholder())
@@ -169,16 +196,19 @@ class AllAppListTest {
     @Test
     fun listModelGetSummary_disabled() {
         val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
-        val disabledApp = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-            flags = ApplicationInfo.FLAG_INSTALLED
-            enabled = false
-        }
+        val disabledApp =
+            ApplicationInfo().apply {
+                packageName = PACKAGE_NAME
+                flags = ApplicationInfo.FLAG_INSTALLED
+                enabled = false
+            }
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            }
         }
 
         assertThat(summary()).isEqualTo("$SUMMARY${System.lineSeparator()}Disabled")
@@ -187,16 +217,19 @@ class AllAppListTest {
     @Test
     fun listModelGetSummary_emptyStorageAndDisabled() {
         val listModel = AllAppListModel(context) { stateOf("") }
-        val disabledApp = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-            flags = ApplicationInfo.FLAG_INSTALLED
-            enabled = false
-        }
+        val disabledApp =
+            ApplicationInfo().apply {
+                packageName = PACKAGE_NAME
+                flags = ApplicationInfo.FLAG_INSTALLED
+                enabled = false
+            }
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = disabledApp))
+            }
         }
 
         assertThat(summary())
@@ -205,15 +238,16 @@ class AllAppListTest {
 
     @Test
     fun listModelGetSummary_notInstalled() {
+        if (android.multiuser.Flags.dontShowOtherUsersAppsToAdmin()) return
         val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
-        val notInstalledApp = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-        }
+        val notInstalledApp = ApplicationInfo().apply { packageName = PACKAGE_NAME }
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            }
         }
 
         assertThat(summary())
@@ -222,24 +256,26 @@ class AllAppListTest {
 
     @Test
     fun allAppListModel_archivedApp() {
-        val app = mock<ApplicationInfo> {
-            on { loadUnbadgedIcon(any()) } doReturn UNBADGED_ICON
-            on { loadLabel(any()) } doReturn LABEL
-        }
+        val app =
+            mock<ApplicationInfo> {
+                on { loadUnbadgedIcon(any()) } doReturn UNBADGED_ICON
+                on { loadLabel(any()) } doReturn LABEL
+            }
         app.isArchived = true
         packageManager.stub {
-            on {
-                getApplicationInfoAsUser(PACKAGE_NAME, 0, USER_ID)
-            } doReturn app
+            on { getApplicationInfoAsUser(PACKAGE_NAME, 0, USER_ID) } doReturn app
         }
         composeTestRule.setContent {
-            fakeNavControllerWrapper.Wrapper {
-                with(AllAppListModel(context)) {
-                    AppListItemModel(
-                        record = AppRecordWithSize(app = app),
-                        label = LABEL,
-                        summary = { SUMMARY },
-                    ).AppItem()
+            CompositionLocalProvider(LocalContext provides context) {
+                fakeNavControllerWrapper.Wrapper {
+                    with(AllAppListModel(context)) {
+                        AppListItemModel(
+                                record = AppRecordWithSize(app = app),
+                                label = LABEL,
+                                summary = { SUMMARY },
+                            )
+                            .AppItem()
+                    }
                 }
             }
         }
@@ -250,27 +286,32 @@ class AllAppListTest {
     @Test
     fun allAppListModel_getSummaryWhenArchived() {
         val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
-        val archivedApp = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-            isArchived = true
-        }
+        val archivedApp =
+            ApplicationInfo().apply {
+                packageName = PACKAGE_NAME
+                isArchived = true
+            }
 
         lateinit var summary: () -> String
         composeTestRule.setContent {
-            summary =
-                listModel.getSummary(option = 0, record = AppRecordWithSize(app = archivedApp))
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = archivedApp))
+            }
         }
 
         assertThat(summary()).isEqualTo(SUMMARY)
     }
 
+    private fun mockIsMultipleAdminEnabled(value: Boolean) {
+        ExtendedMockito.doReturn(value).`when`(UserManager::isMultipleAdminEnabled)
+    }
+
     private fun getAppListInput(): AppListInput<AppRecordWithSize> {
         lateinit var input: AppListInput<AppRecordWithSize>
         composeTestRule.setContent {
-            AllAppListPage {
-                SideEffect {
-                    input = this
-                }
+            CompositionLocalProvider(LocalContext provides context) {
+                AllAppListPage { SideEffect { input = this } }
             }
         }
         return input
@@ -278,13 +319,16 @@ class AllAppListTest {
 
     private fun setItemContent() {
         composeTestRule.setContent {
-            fakeNavControllerWrapper.Wrapper {
-                with(AllAppListModel(context)) {
-                    AppListItemModel(
-                        record = AppRecordWithSize(app = APP),
-                        label = LABEL,
-                        summary = { SUMMARY },
-                    ).AppItem()
+            CompositionLocalProvider(LocalContext provides context) {
+                fakeNavControllerWrapper.Wrapper {
+                    with(AllAppListModel(context)) {
+                        AppListItemModel(
+                                record = AppRecordWithSize(app = APP),
+                                label = LABEL,
+                                summary = { SUMMARY },
+                            )
+                            .AppItem()
+                    }
                 }
             }
         }
@@ -296,9 +340,10 @@ class AllAppListTest {
         const val LABEL = "Label"
         const val SUMMARY = "Summary"
         val UNBADGED_ICON = mock<Drawable>()
-        val APP = ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-            flags = ApplicationInfo.FLAG_INSTALLED
-        }
+        val APP =
+            ApplicationInfo().apply {
+                packageName = PACKAGE_NAME
+                flags = ApplicationInfo.FLAG_INSTALLED
+            }
     }
 }

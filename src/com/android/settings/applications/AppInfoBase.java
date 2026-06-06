@@ -22,7 +22,11 @@ import android.Manifest;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.Dialog;
+import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.flags.Flags;
 import android.app.settings.SettingsEnums;
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -49,15 +53,19 @@ import androidx.fragment.app.Fragment;
 
 import com.android.settings.SettingsActivity;
 import com.android.settings.SettingsPreferenceFragment;
+import com.android.settings.activityembedding.ActivityEmbeddingUtils;
 import com.android.settings.applications.manageapplications.ManageApplications;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settings.utils.HsuUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.applications.ApplicationsState;
 import com.android.settingslib.applications.ApplicationsState.AppEntry;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 public abstract class AppInfoBase extends SettingsPreferenceFragment
         implements ApplicationsState.Callbacks {
@@ -67,6 +75,7 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
 
     private static final String TAG = "AppInfoBase";
 
+    protected EnforcingAdmin mAppsControlEnforcingAdmin;
     protected EnforcedAdmin mAppsControlDisallowedAdmin;
     protected boolean mAppsControlDisallowedBySystem;
 
@@ -111,14 +120,49 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
     @Override
     public void onResume() {
         super.onResume();
-        mAppsControlDisallowedAdmin = RestrictedLockUtilsInternal.checkIfRestrictionEnforced(
-                getActivity(), UserManager.DISALLOW_APPS_CONTROL, mUserId);
-        mAppsControlDisallowedBySystem = RestrictedLockUtilsInternal.hasBaseUserRestriction(
-                getActivity(), UserManager.DISALLOW_APPS_CONTROL, mUserId);
-
+        if (Flags.policyTransparencyRefactorEnabled()) {
+            DevicePolicyManager dpm = getActivity().getSystemService(DevicePolicyManager.class);
+            PolicyEnforcementInfo userRestrictionEnforcement = dpm.getEnforcingAdminsForPolicy(
+                    DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_APPS_CONTROL), mUserId);
+            PolicyEnforcementInfo policyEnforcement = getUserControlDisabledPolicyForPackage();
+            List<EnforcingAdmin> combinedAdmins = new ArrayList<>(
+                    userRestrictionEnforcement.getAllAdmins());
+            combinedAdmins.addAll(policyEnforcement.getAllAdmins());
+            PolicyEnforcementInfo appsControlEnforcementInfo = new PolicyEnforcementInfo(
+                    combinedAdmins);
+            mAppsControlEnforcingAdmin =
+                    appsControlEnforcementInfo.getMostImportantEnforcingAdmin();
+            mAppsControlDisallowedBySystem = appsControlEnforcementInfo.isEnforcedBySystem();
+        } else {
+            mAppsControlDisallowedBySystem = RestrictedLockUtilsInternal.hasBaseUserRestriction(
+                    getActivity(), UserManager.DISALLOW_APPS_CONTROL, mUserId);
+            mAppsControlDisallowedAdmin = RestrictedLockUtilsInternal.checkIfRestrictionEnforced(
+                    getActivity(), UserManager.DISALLOW_APPS_CONTROL, mUserId);
+            // If the admin is not null, it means the user restriction
+            // DISALLOW_APPS_CONTROL is already enforced by an admin. This will show up
+            // in as restricted by admin already so we don't need to do check for user
+            // control disabled packages policy.
+            if (mAppsControlDisallowedAdmin == null) {
+                if (getUserControlDisabledPolicyForPackage().isEnforced()) {
+                    mAppsControlDisallowedAdmin = new EnforcedAdmin();
+                }
+            }
+        }
         if (!refreshUi()) {
             setIntentAndFinish(true /* appChanged */);
         }
+    }
+
+    private PolicyEnforcementInfo getUserControlDisabledPolicyForPackage() {
+        DevicePolicyManager dpm = getActivity().getSystemService(DevicePolicyManager.class);
+        List<String> userControlDisabledPackages = dpm.getUserControlDisabledPackages(null);
+        if (userControlDisabledPackages.isEmpty()
+                || !userControlDisabledPackages.contains(mPackageName)) {
+            return new PolicyEnforcementInfo(Collections.emptyList());
+        }
+        return dpm.getEnforcingAdminsForPolicy(
+                DevicePolicyIdentifiers.USER_CONTROL_DISABLED_PACKAGES_POLICY, mUserId);
     }
 
 
@@ -140,18 +184,31 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
                 mPackageName = intent.getData().getSchemeSpecificPart();
             }
         }
-        if (intent != null && intent.hasExtra(Intent.EXTRA_USER_HANDLE)) {
+        if (android.multiuser.Flags.hsuAppManagement()
+                && args != null && args.containsKey(ARG_PACKAGE_UID)) {
+            // For HSU (Headless System User) apps, we intentionally avoid setting EXTRA_USER_HANDLE
+            // when launching sub-settings to prevent framework attempts to launch activities
+            // directly on the headless user. Instead, we explicitly pass the UID as an argument.
+            mUserId = UserHandle.getUserId(args.getInt(ARG_PACKAGE_UID));
+        } else if (intent != null && intent.hasExtra(Intent.EXTRA_USER_HANDLE)) {
             mUserId = ((UserHandle) intent.getParcelableExtra(Intent.EXTRA_USER_HANDLE))
                     .getIdentifier();
-            if (mUserId != UserHandle.myUserId() && !hasInteractAcrossUsersFullPermission()) {
-                Log.w(TAG, "Intent not valid.");
-                finish();
-                return "";
-            }
         } else {
             mUserId = UserHandle.myUserId();
         }
+
+        if (mUserId != UserHandle.myUserId() && !hasInteractAcrossUsersFullPermission()) {
+            Log.w(TAG, "Intent not valid.");
+            finish();
+            return "";
+        }
         mAppEntry = mState.getEntry(mPackageName, mUserId);
+        if (mAppEntry != null && android.multiuser.Flags.hsuAppManagement()
+                && !HsuUtils.canControlHsuApp(getContext(), mAppEntry.info)) {
+            Log.w(TAG, "Non-admin user cannot open App info page for HSU app.");
+            finish();
+            return "";
+        }
         if (mAppEntry != null) {
             // Get application info again to refresh changed properties of application
             try {
@@ -180,6 +237,25 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
         if (!(activity instanceof SettingsActivity)) {
             return false;
         }
+        // Check the permission of the calling package if the device supports multi-pane.
+        if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(activity)) {
+            final String callingPackageName =
+                    ((SettingsActivity) activity).getInitialCallingPackage();
+
+            if (TextUtils.isEmpty(callingPackageName)) {
+                Log.w(TAG, "Not able to get calling package name for permission check");
+                return false;
+            }
+            if (mPm.checkPermission(Manifest.permission.INTERACT_ACROSS_USERS_FULL,
+                    callingPackageName)
+                    != PackageManager.PERMISSION_GRANTED) {
+                Log.w(TAG, "Package " + callingPackageName + " does not have required permission "
+                        + Manifest.permission.INTERACT_ACROSS_USERS_FULL);
+                return false;
+            }
+            return true;
+        }
+
         try {
             int callerUid = ActivityManager.getService().getLaunchedFromUid(
                     activity.getActivityToken());

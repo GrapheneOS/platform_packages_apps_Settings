@@ -77,7 +77,8 @@ class AppNotificationsListModel(
         userIdFlow: Flow<Int>, option: Int, recordListFlow: Flow<List<AppNotificationsRecord>>,
     ) = recordListFlow.map { recordList ->
         recordList.asyncFilter { record ->
-            if (listType == ListType.ExcludeSummarization && !record.hasSentMsgNotification) {
+            if (listType == ListType.ExcludeSummarization && !record.hasSentMsgNotification
+                && !android.app.Flags.nmSummarizationAll()) {
                 false
             } else {
                 when (option.toSpinnerItem()) {
@@ -118,7 +119,8 @@ class AppNotificationsListModel(
             options.add(1, SpinnerItem.MostFrequent)
         }
         if (!listType.equals(ListType.ExcludeSummarization)
-            && !listType.equals(ListType.ExcludeClassification)) {
+            && !listType.equals(ListType.ExcludeClassification)
+            && !listType.equals(ListType.ExcludeSystemHighlight)) {
             options.add(SpinnerItem.TurnedOff)
         }
 
@@ -150,6 +152,13 @@ class AppNotificationsListModel(
                 )
             }
             ListType.ExcludeClassification -> {
+                AppListSwitchItem(
+                    checked = record.controller.isAllowed.observeAsCallback(),
+                    changeable = { true },
+                    onCheckedChange = record.controller::setAllowed,
+                )
+            }
+            ListType.ExcludeSystemHighlight -> {
                 AppListSwitchItem(
                     checked = record.controller.isAllowed.observeAsCallback(),
                     changeable = { true },

@@ -16,8 +16,10 @@
 
 package com.android.settings.users;
 
-import static com.android.settings.flags.Flags.hideUserListForNonAdmins;
+import static com.android.settings.flags.Flags.showAddUsersFromSigninToggle;
+import static com.android.settings.flags.Flags.showAddUsersFromSigninToggle2;
 import static com.android.settings.flags.Flags.showUserDetailsSettingsForSelf;
+import static com.android.settings.flags.Flags.showUserDetailsSettingsForSelf2;
 import static com.android.settingslib.Utils.getColorAttrDefaultColor;
 
 import android.Manifest;
@@ -26,8 +28,13 @@ import android.annotation.RequiresPermission;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.Dialog;
+import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.SystemAuthority;
 import android.app.settings.SettingsEnums;
+import android.app.supervision.flags.Flags;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -40,7 +47,6 @@ import android.graphics.BitmapFactory;
 import android.graphics.BlendMode;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.LayerDrawable;
-import android.multiuser.Flags;
 import android.net.Uri;
 import android.os.AsyncTask;
 import android.os.Bundle;
@@ -115,6 +121,7 @@ import java.util.stream.Collectors;
  * The first user in the list is always the current user.
  * Owner is the primary user.
  */
+// LINT.IfChange
 @SearchIndexable
 public class UserSettings extends SettingsPreferenceFragment
         implements Preference.OnPreferenceClickListener,
@@ -134,6 +141,9 @@ public class UserSettings extends SettingsPreferenceFragment
     private static final String KEY_ADD_USER = "user_add";
     private static final String KEY_ADD_SUPERVISED_USER = "supervised_user_add";
     private static final String KEY_ADD_USER_WHEN_LOCKED = "user_settings_add_users_when_locked";
+    private static final String KEY_ADD_USER_FROM_SIGNIN = "add_users_from_signin";
+    private static final String KEY_ADD_GUEST_FROM_SIGNIN = "add_guests_from_signin";
+    private static final String KEY_ADD_USER_SETTINGS_CATEGORY = "add_user_settings_category";
     private static final String KEY_ENABLE_GUEST_TELEPHONY = "enable_guest_calling";
     private static final String KEY_MULTIUSER_TOP_INTRO = "multiuser_top_intro";
     private static final String KEY_TIMEOUT_TO_DOCK_USER = "timeout_to_dock_user_preference";
@@ -142,7 +152,6 @@ public class UserSettings extends SettingsPreferenceFragment
     private static final String KEY_GUEST_EXIT = "guest_exit";
     private static final String KEY_REMOVE_GUEST_ON_EXIT = "remove_guest_on_exit";
     private static final String KEY_GUEST_USER_CATEGORY = "guest_user_category";
-    private static final String KEY_ALLOW_MULTIPLE_USERS = "allow_multiple_users";
     private static final String KEY_USER_SETTINGS_SCREEN = "user_settings_screen";
     private static final String KEY_USER_SWITCH_TOGGLE = "multiple_users_main_switch";
 
@@ -201,6 +210,9 @@ public class UserSettings extends SettingsPreferenceFragment
     PreferenceGroup mGuestUserCategory;
     @VisibleForTesting
     PreferenceGroup mGuestCategory;
+    @SuppressWarnings("NullAway")
+    @VisibleForTesting
+    PreferenceGroup mAddUserSettingsCategory;
     @VisibleForTesting
     Preference mGuestResetPreference;
     @VisibleForTesting
@@ -225,8 +237,6 @@ public class UserSettings extends SettingsPreferenceFragment
     private boolean mShouldUpdateUserList = true;
     private final Object mUserLock = new Object();
     private UserManager mUserManager;
-    private static SparseArray<Bitmap> sDarkDefaultUserBitmapCache = new SparseArray<>();
-
     private MultiUserSwitchBarController mSwitchBarController;
 
     @NonNull
@@ -237,6 +247,10 @@ public class UserSettings extends SettingsPreferenceFragment
     private CreateUserDialogController mCreateUserDialogController =
             new CreateUserDialogController(Utils.FILE_PROVIDER_AUTHORITY);
     private AddUserWhenLockedPreferenceController mAddUserWhenLockedPreferenceController;
+    @SuppressWarnings("NullAway")
+    private AddUserFromSignInPreferenceController mAddUserFromSignInPreferenceController;
+    @SuppressWarnings("NullAway")
+    private AddGuestFromSignInPreferenceController mAddGuestFromSignInPreferenceController;
     private GuestTelephonyPreferenceController mGuestTelephonyPreferenceController;
     private RemoveGuestOnExitPreferenceController mRemoveGuestOnExitPreferenceController;
     private MultiUserTopIntroPreferenceController mMultiUserTopIntroPreferenceController;
@@ -322,6 +336,12 @@ public class UserSettings extends SettingsPreferenceFragment
         mAddUserWhenLockedPreferenceController = new AddUserWhenLockedPreferenceController(
                 activity, KEY_ADD_USER_WHEN_LOCKED);
 
+        mAddUserFromSignInPreferenceController = new AddUserFromSignInPreferenceController(
+                activity, KEY_ADD_USER_FROM_SIGNIN);
+
+        mAddGuestFromSignInPreferenceController = new AddGuestFromSignInPreferenceController(
+                activity, KEY_ADD_GUEST_FROM_SIGNIN);
+
         mGuestTelephonyPreferenceController = new GuestTelephonyPreferenceController(
                 activity, KEY_ENABLE_GUEST_TELEPHONY);
 
@@ -339,6 +359,8 @@ public class UserSettings extends SettingsPreferenceFragment
 
         final PreferenceScreen screen = getPreferenceScreen();
         mAddUserWhenLockedPreferenceController.displayPreference(screen);
+        mAddUserFromSignInPreferenceController.displayPreference(screen);
+        mAddGuestFromSignInPreferenceController.displayPreference(screen);
         mGuestTelephonyPreferenceController.displayPreference(screen);
         mRemoveGuestOnExitPreferenceController.displayPreference(screen);
         mMultiUserTopIntroPreferenceController.displayPreference(screen);
@@ -348,6 +370,12 @@ public class UserSettings extends SettingsPreferenceFragment
 
         screen.findPreference(mAddUserWhenLockedPreferenceController.getPreferenceKey())
                 .setOnPreferenceChangeListener(mAddUserWhenLockedPreferenceController);
+
+        screen.findPreference(mAddUserFromSignInPreferenceController.getPreferenceKey())
+                .setOnPreferenceChangeListener(this::onAddUserFromSignInPreferenceChange);
+
+        screen.findPreference(mAddGuestFromSignInPreferenceController.getPreferenceKey())
+                .setOnPreferenceChangeListener(mAddGuestFromSignInPreferenceController);
 
         screen.findPreference(mGuestTelephonyPreferenceController.getPreferenceKey())
                 .setOnPreferenceChangeListener(mGuestTelephonyPreferenceController);
@@ -378,7 +406,7 @@ public class UserSettings extends SettingsPreferenceFragment
         mMePreference = new UserPreference(getPrefContext(), null /* attrs */, myUserId);
         mMePreference.setKey(KEY_USER_ME);
         mMePreference.setOnPreferenceClickListener(this);
-        if (showUserDetailsSettingsForSelf()) {
+        if (flagShowUserDetailsSettingsForSelf()) {
             mMePreference.setOnEditClickListener((view) -> showDialog(DIALOG_USER_PROFILE_EDITOR));
         }
 
@@ -406,12 +434,26 @@ public class UserSettings extends SettingsPreferenceFragment
         mAddSupervisedUser = findPreference(KEY_ADD_SUPERVISED_USER);
         mAddSupervisedUser.setOnPreferenceClickListener(this);
 
+        mAddUserSettingsCategory = findPreference(KEY_ADD_USER_SETTINGS_CATEGORY);
+
         activity.registerReceiverAsUser(
                 mUserChangeReceiver, UserHandle.ALL, USER_REMOVED_INTENT_FILTER, null, mHandler,
                 Context.RECEIVER_EXPORTED_UNAUDITED);
 
         updateUI();
         mShouldUpdateUserList = false;
+    }
+
+    private boolean onAddUserFromSignInPreferenceChange(Preference preference, Object newValue) {
+        boolean result =
+                mAddUserFromSignInPreferenceController.onPreferenceChange(preference, newValue);
+        if (result) {
+            mAddGuestFromSignInPreferenceController.updateState(
+                    getPreferenceScreen()
+                            .findPreference(
+                                    mAddGuestFromSignInPreferenceController.getPreferenceKey()));
+        }
+        return result;
     }
 
     @Override
@@ -425,6 +467,10 @@ public class UserSettings extends SettingsPreferenceFragment
 
         mAddUserWhenLockedPreferenceController.updateState(screen.findPreference(
                 mAddUserWhenLockedPreferenceController.getPreferenceKey()));
+        mAddUserFromSignInPreferenceController.updateState(screen.findPreference(
+                mAddUserFromSignInPreferenceController.getPreferenceKey()));
+        mAddGuestFromSignInPreferenceController.updateState(screen.findPreference(
+                mAddGuestFromSignInPreferenceController.getPreferenceKey()));
         mGuestTelephonyPreferenceController.updateState(screen.findPreference(
                 mGuestTelephonyPreferenceController.getPreferenceKey()));
         mTimeoutToDockUserPreferenceController.updateState(screen.findPreference(
@@ -479,19 +525,34 @@ public class UserSettings extends SettingsPreferenceFragment
         if (!mUserCaps.mIsMain
                 && !isCurrentUserGuest()
                 && !mUserManager.isProfile()
-                && !showUserDetailsSettingsForSelf()) {
+                && !flagShowUserDetailsSettingsForSelf()) {
             String nickname = mUserManager.getUserName();
             MenuItem removeThisUser = menu.add(0, MENU_REMOVE_USER, pos++,
                     getResources().getString(R.string.user_remove_user_menu, nickname));
             removeThisUser.setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER);
+            applyRemoveUserAdminRestriction(removeThisUser);
+        }
+        super.onCreateOptionsMenu(menu, inflater);
+    }
 
+    private void applyRemoveUserAdminRestriction(MenuItem removeThisUser) {
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            DevicePolicyManager dpm = getContext().getSystemService(DevicePolicyManager.class);
+            PolicyEnforcementInfo info = dpm.getEnforcingAdminsForPolicy(
+                    DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_REMOVE_USER), UserHandle.myUserId());
+            EnforcingAdmin enforcingAdmin =
+                    info.isOnlyEnforcedBySystem() ? null : info.getMostImportantEnforcingAdmin();
+            RestrictedLockUtilsInternal.setMenuItemAsDisabledByAdmin(
+                    getContext(), removeThisUser,
+                    enforcingAdmin, UserManager.DISALLOW_REMOVE_USER);
+        } else {
             final EnforcedAdmin disallowRemoveUserAdmin =
                     RestrictedLockUtilsInternal.checkIfRestrictionEnforced(getContext(),
                             UserManager.DISALLOW_REMOVE_USER, UserHandle.myUserId());
             RestrictedLockUtilsInternal.setMenuItemAsDisabledByAdmin(getContext(), removeThisUser,
                     disallowRemoveUserAdmin);
         }
-        super.onCreateOptionsMenu(menu, inflater);
     }
 
     @Override
@@ -543,7 +604,7 @@ public class UserSettings extends SettingsPreferenceFragment
                 UserInfo user = mUserManager.getUserInfo(UserHandle.myUserId());
                 if (user.iconPath == null || user.iconPath.equals("")) {
                     // Assign profile photo.
-                    copyMeProfilePhoto(getActivity(), user);
+                    UserIconUtils.copyMeProfilePhoto(getActivity(), user);
                 }
                 return user.name;
             }
@@ -558,7 +619,7 @@ public class UserSettings extends SettingsPreferenceFragment
         int myUserId = UserHandle.myUserId();
         Bitmap b = mUserManager.getUserIcon(myUserId);
         if (b != null) {
-            mMePreference.setIcon(encircleUserIcon(b));
+            mMePreference.setIcon(UserIconUtils.encircleUserIcon(getActivity(), b));
             mUserIcons.put(myUserId, b);
         }
     }
@@ -673,7 +734,16 @@ public class UserSettings extends SettingsPreferenceFragment
     private void onUserCreated(UserInfo userInfo, Context context) {
         hideUserCreatingDialog();
         mAddingUser = false;
-        openUserDetails(userInfo, true, context);
+        if (flagShowAddUsersFromSigninToggle()
+                && getPrefContext()
+                        .getResources()
+                        .getBoolean(
+                                com.android.internal.R.bool
+                                        .config_userSwitchingMustGoThroughLoginScreen)) {
+            switchToUserId(userInfo.id);
+        } else {
+            openUserDetails(userInfo, true, context);
+        }
     }
 
     private void hideUserCreatingDialog() {
@@ -836,12 +906,12 @@ public class UserSettings extends SettingsPreferenceFragment
             case DIALOG_CONFIRM_EXIT_GUEST_NON_EPHEMERAL: {
                 Dialog dlg = new AlertDialog.Builder(context)
                         .setTitle(
-                            com.android.settingslib.R.string.guest_exit_dialog_title_non_ephemeral)
+                                com.android.settingslib.R.string.guest_exit_dialog_title_non_ephemeral)
                         .setMessage(
-                            com.android.settingslib
-                                .R.string.guest_exit_dialog_message_non_ephemeral)
+                                com.android.settingslib
+                                        .R.string.guest_exit_dialog_message_non_ephemeral)
                         .setPositiveButton(
-                            com.android.settingslib.R.string.guest_exit_save_data_button,
+                                com.android.settingslib.R.string.guest_exit_save_data_button,
                                 new DialogInterface.OnClickListener() {
                                     @Override
                                     public void onClick(DialogInterface dialog, int which) {
@@ -849,7 +919,7 @@ public class UserSettings extends SettingsPreferenceFragment
                                     }
                                 })
                         .setNegativeButton(
-                            com.android.settingslib.R.string.guest_exit_clear_data_button,
+                                com.android.settingslib.R.string.guest_exit_clear_data_button,
                                 new DialogInterface.OnClickListener() {
                                     @Override
                                     public void onClick(DialogInterface dialog, int which) {
@@ -886,11 +956,11 @@ public class UserSettings extends SettingsPreferenceFragment
             case DIALOG_CONFIRM_RESET_AND_RESTART_GUEST: {
                 Dialog dlg = new AlertDialog.Builder(context)
                         .setTitle(
-                            com.android.settingslib.R.string.guest_reset_and_restart_dialog_title)
+                                com.android.settingslib.R.string.guest_reset_and_restart_dialog_title)
                         .setMessage(
-                            com.android.settingslib.R.string.guest_reset_and_restart_dialog_message)
+                                com.android.settingslib.R.string.guest_reset_and_restart_dialog_message)
                         .setPositiveButton(
-                            com.android.settingslib.R.string.guest_reset_guest_confirm_button,
+                                com.android.settingslib.R.string.guest_reset_guest_confirm_button,
                                 new DialogInterface.OnClickListener() {
                                     @Override
                                     public void onClick(DialogInterface dialog, int which) {
@@ -965,6 +1035,7 @@ public class UserSettings extends SettingsPreferenceFragment
                     getActivity(),
                     this::startActivityForResult,
                     canCreateAdminUser(),
+                    canEditUserInfo(),
                     (userName, userIcon, iconPath, isAdmin) -> {
                         mPendingUserIcon = userIcon;
                         mPendingUserName = userName;
@@ -984,15 +1055,19 @@ public class UserSettings extends SettingsPreferenceFragment
 
     /**
      * Checks if the creation of a new admin user is allowed.
+     *
      * @return {@code true} if creating a new admin is allowed, {@code false} otherwise.
      */
     private boolean canCreateAdminUser() {
-        if (Flags.unicornModeRefactoringForHsumReadOnly()) {
-            return UserManager.isMultipleAdminEnabled()
-                    && !mUserManager.hasUserRestriction(UserManager.DISALLOW_GRANT_ADMIN);
-        } else {
-            return UserManager.isMultipleAdminEnabled();
-        }
+        return UserManager.isMultipleAdminEnabled()
+                && !mUserManager.hasUserRestriction(UserManager.DISALLOW_GRANT_ADMIN);
+    }
+
+    private boolean canEditUserInfo() {
+        return !flagShowAddUsersFromSigninToggle()
+                || !getPrefContext()
+                        .getResources()
+                        .getBoolean(com.android.internal.R.bool.config_enableUserInfoSetupInSuw);
     }
 
     @Override
@@ -1032,6 +1107,8 @@ public class UserSettings extends SettingsPreferenceFragment
                 mRemovingUserId = -1;
                 mUserRemovalCredentialConfirmationPending = false;
             }
+            Toast.makeText(getPrefContext(), R.string.user_deleted_confirmation_toast,
+                    Toast.LENGTH_LONG).show();
         }
     }
 
@@ -1260,10 +1337,10 @@ public class UserSettings extends SettingsPreferenceFragment
         }
 
         List<UserInfo> users;
-        // Only users that can be switched to should show up here.
+        // Only human users that can be UI-switched to should show up here.
         // e.g. Managed profiles appear under Accounts Settings instead
         users = mUserManager.getAliveUsers().stream()
-                .filter(UserInfo::supportsSwitchToByUser)
+                .filter(UserInfo::isUiSwitchableHumanUser)
                 .collect(Collectors.toList());
 
         final ArrayList<Integer> missingIcons = new ArrayList<>();
@@ -1278,22 +1355,15 @@ public class UserSettings extends SettingsPreferenceFragment
         }
 
         boolean canOpenUserDetails =
-                isCurrentUserAdmin() || (canSwitchUserNow() && !mUserCaps.mDisallowSwitchUser);
-        boolean shouldShowOnlySelf =
-                hideUserListForNonAdmins()
-                        && !isCurrentUserAdmin()
-                        && getPrefContext()
-                                .getResources()
-                                .getBoolean(
-                                        com.android.internal.R.bool
-                                                .config_userSwitchingMustGoThroughLoginScreen);
+                isCurrentUserAdmin()
+                        || (canSwitchUserNow()
+                                && !mUserCaps.mDisallowSwitchUser
+                                && mUserCaps.mUserSwitchingUiEnabled);
+
         for (UserInfo user : users) {
             if (user.isGuest()) {
                 // Guest user is added to guest category via updateGuestCategory
                 // and not to user list so skip guest here
-                continue;
-            }
-            if (shouldShowOnlySelf && user.id != UserHandle.myUserId()) {
                 continue;
             }
             UserPreference pref;
@@ -1318,14 +1388,15 @@ public class UserSettings extends SettingsPreferenceFragment
             } else {
                 pref.setSummary(null);
             }
-            if (user.id != UserHandle.myUserId() && !user.isGuest() && !user.isInitialized()) {
+            boolean isUserSetupComplete = Settings.Secure.getIntForUser(getContentResolver(),
+                            Settings.Secure.USER_SETUP_COMPLETE, 0, user.id) == 1;
+            if (user.id != UserHandle.myUserId() && !user.isGuest() && !isUserSetupComplete) {
                 // sometimes after creating a guest the initialized flag isn't immediately set
                 // and we don't want to show "Not set up" summary for them
                 if (user.isRestricted()) {
                     pref.setSummary(R.string.user_summary_restricted_not_set_up);
                 } else {
                     pref.setSummary(R.string.user_summary_not_set_up);
-                    pref.setEnabled(true);
                 }
             } else if (user.isRestricted()) {
                 pref.setSummary(R.string.user_summary_restricted_profile);
@@ -1380,6 +1451,10 @@ public class UserSettings extends SettingsPreferenceFragment
                 mAddUserWhenLockedPreferenceController.getPreferenceKey());
         mAddUserWhenLockedPreferenceController.updateState(addUserOnLockScreen);
 
+        final Preference addUserFromSignInScreen = getPreferenceScreen().findPreference(
+                mAddUserFromSignInPreferenceController.getPreferenceKey());
+        mAddUserFromSignInPreferenceController.updateState(addUserFromSignInScreen);
+
         final Preference guestCallPreference = getPreferenceScreen().findPreference(
                 mGuestTelephonyPreferenceController.getPreferenceKey());
         mGuestTelephonyPreferenceController.updateState(guestCallPreference);
@@ -1391,6 +1466,7 @@ public class UserSettings extends SettingsPreferenceFragment
         updateGuestCategory(context, users);
         updateAddUser(context);
         updateAddSupervisedUser(context);
+        updateAddUserSettingsCategory();
 
         for (UserPreference userPreference : userPreferences) {
             userPreference.setOrder(Preference.DEFAULT_ORDER);
@@ -1461,7 +1537,10 @@ public class UserSettings extends SettingsPreferenceFragment
         UserPreference pref = null;
         boolean isGuestAlreadyCreated = false;
         boolean canOpenUserDetails =
-                isCurrentUserAdmin() || (canSwitchUserNow() && !mUserCaps.mDisallowSwitchUser);
+                isCurrentUserAdmin()
+                        || (canSwitchUserNow()
+                                && !mUserCaps.mDisallowSwitchUser
+                                && mUserCaps.mUserSwitchingUiEnabled);
 
         mGuestUserCategory.removeAll();
         mGuestUserCategory.setVisible(false);
@@ -1480,13 +1559,13 @@ public class UserSettings extends SettingsPreferenceFragment
                     com.android.settingslib.R.drawable.ic_account_circle_outline);
             icon.setTint(
                     getColorAttrDefaultColor(getContext(), android.R.attr.colorControlNormal));
-            pref.setIcon(encircleUserIcon(
+            pref.setIcon(UserIconUtils.encircleUserIcon(getActivity(),
                     UserIcons.convertToBitmapAtUserIconSize(
                             getContext().getResources(), icon)));
             pref.setKey(KEY_USER_GUEST);
             pref.setOrder(Preference.DEFAULT_ORDER);
 
-            pref.setDisabledByAdmin(null);
+            pref.setDisabledByAdmin((EnforcingAdmin) null);
             mGuestUserCategory.addPreference(pref);
             // guest user preference is shown hence also make guest category visible
             mGuestUserCategory.setVisible(true);
@@ -1502,6 +1581,12 @@ public class UserSettings extends SettingsPreferenceFragment
         mRemoveGuestOnExitPreferenceController.updateState(removeGuestOnExit);
         if (mRemoveGuestOnExitPreferenceController.isAvailable()) {
             // "reset guest on exit" preference is shown hence also make guest category visible
+            mGuestUserCategory.setVisible(true);
+        }
+        final Preference allowAddGuests = getPreferenceScreen().findPreference(
+                mAddGuestFromSignInPreferenceController.getPreferenceKey());
+        mAddGuestFromSignInPreferenceController.updateState(allowAddGuests);
+        if (mAddGuestFromSignInPreferenceController.isAvailable()) {
             mGuestUserCategory.setVisible(true);
         }
         if (isCurrentUserGuest()) {
@@ -1527,29 +1612,95 @@ public class UserSettings extends SettingsPreferenceFragment
                 mAddGuest.setEnabled(false);
             } else {
                 mAddGuest.setTitle(com.android.settingslib.R.string.guest_new_guest);
-                if (mUserCaps.mDisallowAddUserSetByAdmin) {
-                    mAddGuest.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
-                } else if (mUserCaps.mDisallowAddUser) {
-                    final List<UserManager.EnforcingUser> enforcingUsers =
-                            mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
-                                    UserHandle.of(UserHandle.myUserId()));
-                    if (!enforcingUsers.isEmpty()) {
-                        final UserManager.EnforcingUser enforcingUser = enforcingUsers.get(0);
-                        final int restrictionSource = enforcingUser.getUserRestrictionSource();
-                        if (restrictionSource == UserManager.RESTRICTION_SOURCE_SYSTEM) {
-                            mAddGuest.setEnabled(false);
-                        } else {
-                            mAddGuest.setVisible(false);
-                        }
-                    }
-                } else {
-                    mAddGuest.setEnabled(true);
-                }
+                applyAddGuestUserRestrictions();
             }
         } else {
             mAddGuest.setVisible(false);
         }
         return isVisible;
+    }
+
+    /**
+     * Helper to configure restriction or disabled state on a restricted preference based on the
+     * session updates flag.
+     */
+    private void configureRestrictedPreference(
+            RestrictedPreference preference,
+            String restriction,
+            EnforcingAdmin legacyAdmin) {
+        if (Flags.enableSupervisionSettingsSessionUpdates()) {
+            // It's necessary for a restricted preference's associated restriction to be
+            // made available to RestrictedPreferenceHelper in order to apply the correct
+            // Preference behavior when there is more than one reason the restriction is
+            // enforced.
+            preference.setUserRestriction(restriction);
+        } else {
+            preference.setDisabledByAdmin(legacyAdmin);
+        }
+    }
+
+    /**
+     * Helper to configure restriction or disabled state on a restricted preference based on the
+     * session updates flag.
+     */
+    private void configureRestrictedPreference(
+            RestrictedPreference preference,
+            String restriction,
+            EnforcedAdmin legacyAdmin) {
+        if (Flags.enableSupervisionSettingsSessionUpdates()) {
+            // It's necessary for a restricted preference's associated restriction to be
+            // made available to RestrictedPreferenceHelper in order to apply the correct
+            // Preference behavior when there is more than one reason the restriction is
+            // enforced.
+            preference.setUserRestriction(restriction);
+        } else {
+            preference.setDisabledByAdmin(legacyAdmin);
+        }
+    }
+
+    private void applyAddGuestUserRestrictions() {
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            if (!mUserCaps.mDisallowAddUser) {
+                mAddGuest.setEnabled(true);
+                return;
+            }
+            // A restriction can be enforced by the system or an admin.
+            if (mUserCaps.mDisallowAddUserRestrictionEnforcementInfo.isOnlyEnforcedBySystem()) {
+                configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
+                        mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
+                                .getMostImportantEnforcingAdmin());
+                mAddGuest.setSummary(getPrefContext().getString(
+                        R.string.add_user_summary_action_restricted));
+            } else {
+                configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
+                        mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
+                                .getMostImportantEnforcingAdmin());
+            }
+        } else {
+            if (mUserCaps.mDisallowAddUserSetByAdmin) {
+                configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
+                        mUserCaps.mEnforcedAdmin);
+            } else if (mUserCaps.mDisallowAddUser) {
+                final List<UserManager.EnforcingUser> enforcingUsers =
+                        mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
+                                UserHandle.of(UserHandle.myUserId()));
+                if (!enforcingUsers.isEmpty()) {
+                    final UserManager.EnforcingUser enforcingUser = enforcingUsers.get(0);
+                    final int restrictionSource = enforcingUser.getUserRestrictionSource();
+                    if (restrictionSource == UserManager.RESTRICTION_SOURCE_SYSTEM) {
+                        configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
+                                new EnforcingAdmin("android", new SystemAuthority("system"),
+                                        UserHandle.CURRENT));
+                        mAddGuest.setSummary(getPrefContext().getString(
+                                R.string.add_user_summary_action_restricted));
+                    } else {
+                        mAddGuest.setVisible(false);
+                    }
+                }
+            } else {
+                mAddGuest.setEnabled(true);
+            }
+        }
     }
 
     private void updateAddUser(Context context) {
@@ -1572,45 +1723,87 @@ public class UserSettings extends SettingsPreferenceFragment
 
     private void updateAddUserCommon(Context context, RestrictedPreference addUser,
             boolean canAddRestrictedProfile) {
-        if (mUserCaps.mCanAddUser && !mUserCaps.mDisallowAddUserSetByAdmin
-                && WizardManagerHelper.isDeviceProvisioned(context)) {
-            addUser.setVisible(true);
-            addUser.setSelectable(true);
-            final boolean canAddMoreUsers =
-                    mUserManager.canAddMoreUsers(UserManager.USER_TYPE_FULL_SECONDARY)
-                            || (canAddRestrictedProfile
-                            && mUserManager.canAddMoreUsers(UserManager.USER_TYPE_FULL_RESTRICTED));
-            addUser.setEnabled(canAddMoreUsers && !mAddingUser);
-
-            if (!canAddMoreUsers) {
-                addUser.setSummary(getString(R.string.user_add_max_count));
-            } else {
-                addUser.setSummary(null);
-            }
-            if (addUser.isEnabled()) {
-                addUser.setDisabledByAdmin(
-                        mUserCaps.mDisallowAddUser ? mUserCaps.mEnforcedAdmin : null);
-            }
-        } else if (mUserCaps.mDisallowAddUserSetByAdmin) {
-            addUser.setVisible(true);
-            addUser.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
-        } else if (mUserCaps.mDisallowAddUser) {
-            final List<UserManager.EnforcingUser> enforcingUsers =
-                    mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
-                            UserHandle.of(UserHandle.myUserId()));
-            if (!enforcingUsers.isEmpty()) {
-                final UserManager.EnforcingUser enforcingUser = enforcingUsers.get(0);
-                final int restrictionSource = enforcingUser.getUserRestrictionSource();
-                if (restrictionSource == UserManager.RESTRICTION_SOURCE_SYSTEM) {
-                    addUser.setVisible(true);
-                    addUser.setEnabled(false);
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            // If mUserCaps.mCanAddUser is true, it means that adding user is not restricted by
+            // any admin nor system. mUserCaps.mDisallowAddUser will be false in this case.
+            if (mUserCaps.mCanAddUser && WizardManagerHelper.isDeviceProvisioned(context)) {
+                addUser.setVisible(true);
+                addUser.setSelectable(true);
+                final boolean canAddMoreUsers =
+                        mUserManager.canAddMoreUsers(UserManager.USER_TYPE_FULL_SECONDARY)
+                                || (canAddRestrictedProfile
+                                && mUserManager.canAddMoreUsers(
+                                UserManager.USER_TYPE_FULL_RESTRICTED));
+                addUser.setEnabled(canAddMoreUsers && !mAddingUser);
+                addUser.setSummary(canAddMoreUsers ? null : getString(R.string.user_add_max_count));
+            } else if (mUserCaps.mDisallowAddUser) {
+                addUser.setVisible(true);
+                // If disallow add user restriction is set, it can either be enforced by an admin
+                // or the system. If it's enforced by an admin, show the admin disabled UI.
+                if (mUserCaps.mDisallowAddUserSetByAdmin) {
+                    configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
+                            mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
+                                    .getMostImportantEnforcingAdmin());
                 } else {
-                    addUser.setVisible(false);
+                    configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
+                            mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
+                                    .getMostImportantEnforcingAdmin());
+                    addUser.setSummary(context.getString(
+                            R.string.add_user_summary_action_restricted));
                 }
+            } else {
+                addUser.setVisible(false);
             }
         } else {
-            addUser.setVisible(false);
+            if (mUserCaps.mCanAddUser && !mUserCaps.mDisallowAddUserSetByAdmin
+                    && WizardManagerHelper.isDeviceProvisioned(context)) {
+                addUser.setVisible(true);
+                addUser.setSelectable(true);
+                final boolean canAddMoreUsers =
+                        mUserManager.canAddMoreUsers(UserManager.USER_TYPE_FULL_SECONDARY)
+                                || (canAddRestrictedProfile
+                                && mUserManager.canAddMoreUsers(UserManager.USER_TYPE_FULL_RESTRICTED));
+                addUser.setEnabled(canAddMoreUsers && !mAddingUser);
+
+                if (!canAddMoreUsers) {
+                    addUser.setSummary(getString(R.string.user_add_max_count));
+                } else {
+                    addUser.setSummary(null);
+                }
+                if (addUser.isEnabled()) {
+                    configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
+                            mUserCaps.mDisallowAddUser ? mUserCaps.mEnforcedAdmin : null);
+                }
+            } else if (mUserCaps.mDisallowAddUserSetByAdmin) {
+                addUser.setVisible(true);
+                configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
+                        mUserCaps.mEnforcedAdmin);
+            } else if (mUserCaps.mDisallowAddUser) {
+                final List<UserManager.EnforcingUser> enforcingUsers =
+                        mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
+                                UserHandle.of(UserHandle.myUserId()));
+                if (!enforcingUsers.isEmpty()) {
+                    final UserManager.EnforcingUser enforcingUser = enforcingUsers.get(0);
+                    final int restrictionSource = enforcingUser.getUserRestrictionSource();
+                    if (restrictionSource == UserManager.RESTRICTION_SOURCE_SYSTEM) {
+                        addUser.setVisible(true);
+                        configureRestrictedPreference(addUser, UserManager.DISALLOW_ADD_USER,
+                                new EnforcingAdmin("android", new SystemAuthority("system"),
+                                        UserHandle.CURRENT));
+                        addUser.setSummary(context.getString(
+                                R.string.add_user_summary_action_restricted));
+                    } else {
+                        addUser.setVisible(false);
+                    }
+                }
+            } else {
+                addUser.setVisible(false);
+            }
         }
+    }
+
+    private void updateAddUserSettingsCategory() {
+        mAddUserSettingsCategory.setVisible(mAddUserFromSignInPreferenceController.isAvailable());
     }
 
     private Drawable centerAndTint(Drawable icon) {
@@ -1619,7 +1812,7 @@ public class UserSettings extends SettingsPreferenceFragment
 
         Drawable bg = getContext().getDrawable(com.android.settingslib.R.drawable.user_avatar_bg)
                 .mutate();
-        LayerDrawable ld = new LayerDrawable(new Drawable[] {bg, icon});
+        LayerDrawable ld = new LayerDrawable(new Drawable[]{bg, icon});
         int size = getContext().getResources().getDimensionPixelSize(
                 R.dimen.multiple_users_avatar_size);
         int bgSize = getContext().getResources().getDimensionPixelSize(
@@ -1654,7 +1847,8 @@ public class UserSettings extends SettingsPreferenceFragment
                 for (int userId : values[0]) {
                     Bitmap bitmap = mUserManager.getUserIcon(userId);
                     if (bitmap == null) {
-                        bitmap = getDefaultUserIconAsBitmap(getContext().getResources(), userId);
+                        bitmap = UserIconUtils.getDefaultUserIconAsBitmap(
+                                getContext().getResources(), userId);
                     }
                     mUserIcons.append(userId, bitmap);
                 }
@@ -1665,8 +1859,9 @@ public class UserSettings extends SettingsPreferenceFragment
 
     private Drawable getEncircledDefaultIcon() {
         if (mDefaultIconDrawable == null) {
-            mDefaultIconDrawable = encircleUserIcon(
-                    getDefaultUserIconAsBitmap(getContext().getResources(), UserHandle.USER_NULL));
+            mDefaultIconDrawable = UserIconUtils.encircleUserIcon(getActivity(),
+                    UserIconUtils.getDefaultUserIconAsBitmap(
+                            getContext().getResources(), UserHandle.USER_NULL));
         }
         return mDefaultIconDrawable;
     }
@@ -1674,7 +1869,7 @@ public class UserSettings extends SettingsPreferenceFragment
     private void setPhotoId(Preference pref, UserInfo user) {
         Bitmap bitmap = mUserIcons.get(user.id);
         if (bitmap != null) {
-            pref.setIcon(encircleUserIcon(bitmap));
+            pref.setIcon(UserIconUtils.encircleUserIcon(getActivity(), bitmap));
         }
     }
 
@@ -1697,7 +1892,7 @@ public class UserSettings extends SettingsPreferenceFragment
         }
         if (pref == mMePreference) {
             if (!isCurrentUserGuest()) {
-                if (showUserDetailsSettingsForSelf()) {
+                if (flagShowUserDetailsSettingsForSelf()) {
                     UserInfo userInfo = mUserManager.getUserInfo(UserHandle.myUserId());
                     openUserDetails(userInfo, false);
                 } else {
@@ -1716,8 +1911,12 @@ public class UserSettings extends SettingsPreferenceFragment
             if (mUserCaps.mCanAddRestrictedProfile) {
                 showDialog(DIALOG_CHOOSE_USER_TYPE);
             } else {
-                startActivityForResult(CreateUserActivity.createIntentForStart(getActivity(),
-                                canCreateAdminUser(), Utils.FILE_PROVIDER_AUTHORITY),
+                startActivityForResult(
+                        CreateUserActivity.createIntentForStart(
+                                getActivity(),
+                                canCreateAdminUser(),
+                                canEditUserInfo(),
+                                Utils.FILE_PROVIDER_AUTHORITY),
                         REQUEST_ADD_USER);
             }
             return true;
@@ -1735,12 +1934,7 @@ public class UserSettings extends SettingsPreferenceFragment
         return false;
     }
 
-    private Drawable encircleUserIcon(Bitmap icon) {
-        return new CircleFramedDrawable(
-                icon,
-                getActivity().getResources().getDimensionPixelSize(
-                        R.dimen.multiple_users_user_icon_size));
-    }
+
 
     @Override
     public void onDismiss(DialogInterface dialog) {
@@ -1749,7 +1943,7 @@ public class UserSettings extends SettingsPreferenceFragment
                 mRemovingUserId = -1;
             }
             updateUserList();
-            if (mCreateUserDialogController.isActive()) {
+            if (mCreateUserDialogController.isThisDialog(dialog)) {
                 mCreateUserDialogController.finish();
             }
         }
@@ -1760,72 +1954,7 @@ public class UserSettings extends SettingsPreferenceFragment
         return R.string.help_url_users;
     }
 
-    /**
-     * Returns a default user icon (as a {@link Bitmap}) for the given user.
-     *
-     * Note that for guest users, you should pass in {@code UserHandle.USER_NULL}.
-     *
-     * @param resources resources object to fetch the user icon.
-     * @param userId    the user id or {@code UserHandle.USER_NULL} for a non-user specific icon
-     */
-    private static Bitmap getDefaultUserIconAsBitmap(Resources resources, int userId) {
-        Bitmap bitmap = null;
-        // Try finding the corresponding bitmap in the dark bitmap cache
-        bitmap = sDarkDefaultUserBitmapCache.get(userId);
-        if (bitmap == null) {
-            bitmap = UserIcons.convertToBitmapAtUserIconSize(resources,
-                    UserIcons.getDefaultUserIcon(resources, userId, false));
-            // Save it to cache
-            sDarkDefaultUserBitmapCache.put(userId, bitmap);
-        }
-        return bitmap;
-    }
 
-    /**
-     * Assign the default photo to user with {@paramref userId}
-     *
-     * @param context used to get the {@link UserManager}
-     * @param userId  used to get the icon bitmap
-     * @return true if assign photo successfully, false if failed
-     */
-    @VisibleForTesting
-    static boolean assignDefaultPhoto(Context context, int userId) {
-        if (context == null) {
-            return false;
-        }
-        UserManager um = (UserManager) context.getSystemService(Context.USER_SERVICE);
-        Bitmap bitmap = getDefaultUserIconAsBitmap(context.getResources(), userId);
-        um.setUserIcon(userId, bitmap);
-
-        return true;
-    }
-
-    @WorkerThread
-    static void copyMeProfilePhoto(Context context, UserInfo user) {
-        Uri contactUri = ContactsContract.Profile.CONTENT_URI;
-
-        int userId = user != null ? user.id : UserHandle.myUserId();
-
-        InputStream avatarDataStream = ContactsContract.Contacts.openContactPhotoInputStream(
-                context.getContentResolver(),
-                contactUri, true);
-        // If there's no profile photo, assign a default avatar
-        if (avatarDataStream == null) {
-            assignDefaultPhoto(context, userId);
-            return;
-        }
-
-        UserManager um = (UserManager) context.getSystemService(Context.USER_SERVICE);
-        Bitmap decodedIcon = BitmapFactory.decodeStream(avatarDataStream);
-        CircleFramedDrawable drawable = CircleFramedDrawable.getInstance(context, decodedIcon);
-        Bitmap icon = UserIcons.convertToBitmapAtUserIconSize(context.getResources(), drawable);
-
-        um.setUserIcon(userId, icon);
-        try {
-            avatarDataStream.close();
-        } catch (IOException ioe) {
-        }
-    }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
             new BaseSearchIndexProvider(R.xml.user_settings) {
@@ -1854,20 +1983,6 @@ public class UserSettings extends SettingsPreferenceFragment
                             context.getString(R.string.user_settings_title);
                     rawData.add(multipleUsersData);
 
-                    SearchIndexableRaw allowMultipleUsersResult = new SearchIndexableRaw(context);
-
-                    allowMultipleUsersResult.key = KEY_ALLOW_MULTIPLE_USERS;
-                    allowMultipleUsersResult.title =
-                            context.getString(R.string.multiple_users_main_switch_title);
-                    allowMultipleUsersResult.keywords =
-                            context.getString(R.string.multiple_users_main_switch_keywords);
-                    allowMultipleUsersResult.screenTitle =
-                            context.getString(R.string.user_settings_title);
-                    allowMultipleUsersResult.className =
-                            MultiUserSwitchBarController.class.getName();
-
-                    rawData.add(allowMultipleUsersResult);
-
                     SearchIndexableRaw addUserData = new SearchIndexableRaw(context);
                     addUserData.key = KEY_ADD_USER;
 
@@ -1893,24 +2008,59 @@ public class UserSettings extends SettingsPreferenceFragment
                         boolean suppressAllPage) {
                     final List<String> niks = super.getNonIndexableKeysFromXml(context, xmlResId,
                             suppressAllPage);
-                    if (TextUtils.isEmpty(context.getString(
-                            com.android.internal.R.string.config_supervisedUserCreationPackage))) {
+                    final UserCapabilities userCaps = UserCapabilities.create(context);
+
+                    // Suppress 'Add' preferences if device is not provisioned
+                    if (!WizardManagerHelper.isDeviceProvisioned(context)) {
+                        niks.add(KEY_ADD_USER);
+                        niks.add(KEY_ADD_GUEST);
                         niks.add(KEY_ADD_SUPERVISED_USER);
+                    } else {
+                        // Suppress actions that are restricted by user capabilities
+                        if (!userCaps.mCanAddUser) {
+                            niks.add(KEY_ADD_USER);
+                        }
+                        if (!userCaps.mCanAddGuest) {
+                            niks.add(KEY_ADD_GUEST);
+                        }
+                        if (!userCaps.mCanAddUser || TextUtils.isEmpty(
+                                context.getString(com.android.internal.R.string
+                                        .config_supervisedUserCreationPackage))) {
+                            niks.add(KEY_ADD_SUPERVISED_USER);
+                        }
                     }
-                    AddUserWhenLockedPreferenceController controller =
-                            new AddUserWhenLockedPreferenceController(
-                                    context, KEY_ADD_USER_WHEN_LOCKED);
-                    controller.updateNonIndexableKeys(niks);
+                    // Suppress guest-only actions if we are NOT running under a Guest profile
+                    if (!userCaps.mIsGuest) {
+                        niks.add(KEY_GUEST_EXIT);
+                        niks.add(KEY_GUEST_RESET);
+                        niks.add(KEY_REMOVE_GUEST_ON_EXIT);
+                    }
+                    // Update controller search index suppression logic
+                    new AddUserWhenLockedPreferenceController(context, KEY_ADD_USER_WHEN_LOCKED)
+                            .updateNonIndexableKeys(niks);
+                    new AddUserFromSignInPreferenceController(context, KEY_ADD_USER_FROM_SIGNIN)
+                            .updateNonIndexableKeys(niks);
+                    new AddGuestFromSignInPreferenceController(context, KEY_ADD_GUEST_FROM_SIGNIN)
+                            .updateNonIndexableKeys(niks);
+                    new GuestTelephonyPreferenceController(context, KEY_ENABLE_GUEST_TELEPHONY)
+                            .updateNonIndexableKeys(niks);
+
                     new AutoSyncDataPreferenceController(context, null /* parent */)
                             .updateNonIndexableKeys(niks);
                     new AutoSyncPersonalDataPreferenceController(context, null /* parent */)
                             .updateNonIndexableKeys(niks);
                     new AutoSyncWorkDataPreferenceController(context, null /* parent */)
                             .updateNonIndexableKeys(niks);
-                    if (suppressAllPage) {
-                        niks.add(KEY_ALLOW_MULTIPLE_USERS);
-                    }
                     return niks;
                 }
             };
+
+    private boolean flagShowAddUsersFromSigninToggle() {
+        return showAddUsersFromSigninToggle() || showAddUsersFromSigninToggle2();
+    }
+
+    private boolean flagShowUserDetailsSettingsForSelf() {
+        return showUserDetailsSettingsForSelf() || showUserDetailsSettingsForSelf2();
+    }
 }
+// LINT.ThenChange(UserSettingsScreenApi.kt)

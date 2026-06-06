@@ -20,7 +20,6 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.IntentFilter
 import android.os.Bundle
-import android.provider.Settings
 import android.telephony.SubscriptionInfo
 import android.telephony.SubscriptionManager
 import android.telephony.TelephonyManager
@@ -46,6 +45,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.flags.Flags
 import com.android.settings.network.SubscriptionInfoListViewModel
 import com.android.settings.network.telephony.DataSubscriptionRepository
@@ -65,7 +65,6 @@ import com.android.settingslib.spa.widget.preference.PreferenceModel
 import com.android.settingslib.spa.widget.scaffold.RegularScaffold
 import com.android.settingslib.spa.widget.ui.Category
 import com.android.settingslib.spaprivileged.framework.common.broadcastReceiverFlow
-import com.android.settingslib.spaprivileged.settingsprovider.settingsGlobalBooleanFlow
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -78,9 +77,7 @@ import kotlinx.coroutines.flow.merge
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/**
- * Showing the sim onboarding which is the process flow of sim switching on.
- */
+/** Showing the sim onboarding which is the process flow of sim switching on. */
 open class NetworkCellularGroupProvider : SettingsPageProvider, SearchablePage {
     override val name = fileName
     override val metricsCategory = SettingsEnums.MOBILE_NETWORK_LIST
@@ -91,14 +88,16 @@ open class NetworkCellularGroupProvider : SettingsPageProvider, SearchablePage {
     var defaultDataSubId: Int = SubscriptionManager.INVALID_SUBSCRIPTION_ID
     var nonDds: Int = SubscriptionManager.INVALID_SUBSCRIPTION_ID
 
-    open fun buildInjectEntry() = SettingsEntryBuilder.createInject(owner = owner)
-            .setUiLayoutFn {
-                // never using
-                Preference(object : PreferenceModel {
+    open fun buildInjectEntry() =
+        SettingsEntryBuilder.createInject(owner = owner).setUiLayoutFn {
+            // never using
+            Preference(
+                object : PreferenceModel {
                     override val title = name
                     override val onClick = navigator(name)
-                })
-            }
+                }
+            )
+        }
 
     @Composable
     override fun Page(arguments: Bundle?) {
@@ -115,8 +114,6 @@ open class NetworkCellularGroupProvider : SettingsPageProvider, SearchablePage {
         }
         val subscriptionViewModel = viewModel<SubscriptionInfoListViewModel>()
 
-        CollectAirplaneModeAndFinishIfOn()
-
         LaunchedEffect(Unit) {
             allOfFlows(context, subscriptionViewModel.selectableSubscriptionInfoListFlow).collect {
                 callsSelectedId.intValue = defaultVoiceSubId
@@ -126,9 +123,10 @@ open class NetworkCellularGroupProvider : SettingsPageProvider, SearchablePage {
             }
         }
 
-        val selectableSubscriptionInfoList by subscriptionViewModel
-                .selectableSubscriptionInfoListFlow
-                .collectAsStateWithLifecycle(initialValue = emptyList())
+        val selectableSubscriptionInfoList by
+            subscriptionViewModel.selectableSubscriptionInfoListFlow.collectAsStateWithLifecycle(
+                initialValue = emptyList()
+            )
 
         RegularScaffold(title = stringResource(R.string.provider_network_settings_title)) {
             SimsSection(selectableSubscriptionInfoList)
@@ -155,40 +153,45 @@ open class NetworkCellularGroupProvider : SettingsPageProvider, SearchablePage {
         }
     }
 
-    private fun allOfFlows(context: Context,
-                           selectableSubscriptionInfoListFlow: Flow<List<SubscriptionInfo>>) =
-            combine(
-                    selectableSubscriptionInfoListFlow,
-                    context.defaultVoiceSubscriptionFlow(),
-                    context.defaultSmsSubscriptionFlow(),
-                    DataSubscriptionRepository(context).defaultDataSubscriptionIdFlow(),
-                    this::refreshUiStates,
-            ).flowOn(Dispatchers.Default)
+    private fun allOfFlows(
+        context: Context,
+        selectableSubscriptionInfoListFlow: Flow<List<SubscriptionInfo>>,
+    ) =
+        combine(
+                selectableSubscriptionInfoListFlow,
+                context.defaultVoiceSubscriptionFlow(),
+                context.defaultSmsSubscriptionFlow(),
+                DataSubscriptionRepository(context).defaultDataSubscriptionIdFlow(),
+                this::refreshUiStates,
+            )
+            .flowOn(Dispatchers.Default)
 
     private fun refreshUiStates(
         selectableSubscriptionInfoList: List<SubscriptionInfo>,
         inputDefaultVoiceSubId: Int,
         inputDefaultSmsSubId: Int,
-        inputDefaultDateSubId: Int
+        inputDefaultDateSubId: Int,
     ) {
         defaultVoiceSubId = inputDefaultVoiceSubId
         defaultSmsSubId = inputDefaultSmsSubId
         defaultDataSubId = inputDefaultDateSubId
-        nonDds = if (defaultDataSubId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
-            SubscriptionManager.INVALID_SUBSCRIPTION_ID
-        } else {
-            selectableSubscriptionInfoList
+        nonDds =
+            if (defaultDataSubId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID
+            } else {
+                selectableSubscriptionInfoList
                     .filter { info ->
                         (info.simSlotIndex != -1) && (info.subscriptionId != defaultDataSubId)
                     }
                     .map { it.subscriptionId }
                     .firstOrNull() ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
-        }
+            }
 
         Log.d(name, "defaultDataSubId: $defaultDataSubId, nonDds: $nonDds")
     }
+
     @Composable
-    open fun OtherSection(){
+    open fun OtherSection() {
         // Do nothing
     }
 
@@ -235,47 +238,40 @@ fun PrimarySimImpl(
     context: Context = LocalContext.current,
     actionSetCalls: (Int) -> Unit = {
         callsSelectedId.intValue = it
-        coroutineScope.launch {
-            setDefaultVoice(subscriptionManager, it)
-        }
+        coroutineScope.launch { setDefaultVoice(subscriptionManager, it) }
     },
     actionSetTexts: (Int) -> Unit = {
         textsSelectedId.intValue = it
-        coroutineScope.launch {
-            setDefaultSms(subscriptionManager, it)
-        }
+        coroutineScope.launch { setDefaultSms(subscriptionManager, it) }
     },
     actionSetMobileData: (Int) -> Unit = {
         coroutineScope.launch {
-            setDefaultData(
-                context,
-                subscriptionManager,
-                wifiPickerTrackerHelper,
-                it
-            )
+            setDefaultData(context, subscriptionManager, wifiPickerTrackerHelper, it)
         }
     },
 ) {
-    CreatePrimarySimListPreference(
-        stringResource(id = R.string.primary_sim_calls_title),
-        primarySimInfo.callsList,
-        callsSelectedId,
-        ImageVector.vectorResource(R.drawable.ic_phone),
-        actionSetCalls
-    )
+    if (Utils.isVoiceCapable(context)) {
+        CreatePrimarySimListPreference(
+            stringResource(id = R.string.primary_sim_calls_title),
+            primarySimInfo.callsList,
+            callsSelectedId,
+            ImageVector.vectorResource(R.drawable.ic_phone),
+            actionSetCalls,
+        )
+    }
     CreatePrimarySimListPreference(
         stringResource(id = R.string.primary_sim_texts_title),
         primarySimInfo.smsList,
         textsSelectedId,
         Icons.AutoMirrored.Outlined.Message,
-        actionSetTexts
+        actionSetTexts,
     )
     CreatePrimarySimListPreference(
         stringResource(id = R.string.mobile_data_settings_title),
         primarySimInfo.dataList,
         mobileDataSelectedId,
         Icons.Outlined.DataUsage,
-        actionSetMobileData
+        actionSetMobileData,
     )
 }
 
@@ -287,14 +283,17 @@ fun PrimarySimSectionImpl(
     mobileDataSelectedId: MutableIntState,
 ) {
     val context = LocalContext.current
-    val primarySimInfo = remember(subscriptionInfoListFlow) {
-        subscriptionInfoListFlow
-            .map { subscriptionInfoList ->
-                subscriptionInfoList.filter { subInfo -> subInfo.simSlotIndex != -1 }
+    val primarySimInfo =
+        remember(subscriptionInfoListFlow) {
+                subscriptionInfoListFlow
+                    .map { subscriptionInfoList ->
+                        subscriptionInfoList.filter { subInfo -> subInfo.simSlotIndex != -1 }
+                    }
+                    .map(PrimarySimRepository(context)::getPrimarySimInfo)
+                    .flowOn(Dispatchers.Default)
             }
-            .map(PrimarySimRepository(context)::getPrimarySimInfo)
-            .flowOn(Dispatchers.Default)
-    }.collectAsStateWithLifecycle(initialValue = null).value ?: return
+            .collectAsStateWithLifecycle(initialValue = null)
+            .value ?: return
 
     Category(title = stringResource(id = R.string.primary_sim_title)) {
         PrimarySimImpl(
@@ -302,21 +301,8 @@ fun PrimarySimSectionImpl(
             callsSelectedId,
             textsSelectedId,
             mobileDataSelectedId,
-            rememberWifiPickerTrackerHelper()
+            rememberWifiPickerTrackerHelper(),
         )
-    }
-}
-
-@Composable
-fun CollectAirplaneModeAndFinishIfOn() {
-    val context = LocalContext.current
-    LaunchedEffect(Unit) {
-        context.settingsGlobalBooleanFlow(Settings.Global.AIRPLANE_MODE_ON).collect {
-            isAirplaneModeOn ->
-            if (isAirplaneModeOn) {
-                context.getActivity()?.finish()
-            }
-        }
     }
 }
 
@@ -328,52 +314,39 @@ fun rememberWifiPickerTrackerHelper(): WifiPickerTrackerHelper {
 }
 
 private fun Context.defaultVoiceSubscriptionFlow(): Flow<Int> =
-        merge(
-                flowOf(null), // kick an initial value
-                broadcastReceiverFlow(
-                        IntentFilter(TelephonyManager.ACTION_DEFAULT_VOICE_SUBSCRIPTION_CHANGED)
-                ),
-        ).map { SubscriptionManager.getDefaultVoiceSubscriptionId() }
-                .conflate().flowOn(Dispatchers.Default)
+    merge(
+            flowOf(null), // kick an initial value
+            broadcastReceiverFlow(
+                IntentFilter(TelephonyManager.ACTION_DEFAULT_VOICE_SUBSCRIPTION_CHANGED)
+            ),
+        )
+        .map { SubscriptionManager.getDefaultVoiceSubscriptionId() }
+        .conflate()
+        .flowOn(Dispatchers.Default)
 
 private fun Context.defaultSmsSubscriptionFlow(): Flow<Int> =
-        merge(
-                flowOf(null), // kick an initial value
-                broadcastReceiverFlow(
-                        IntentFilter(SubscriptionManager.ACTION_DEFAULT_SMS_SUBSCRIPTION_CHANGED)
-                ),
-        ).map { SubscriptionManager.getDefaultSmsSubscriptionId() }
-                .conflate().flowOn(Dispatchers.Default)
+    merge(
+            flowOf(null), // kick an initial value
+            broadcastReceiverFlow(
+                IntentFilter(SubscriptionManager.ACTION_DEFAULT_SMS_SUBSCRIPTION_CHANGED)
+            ),
+        )
+        .map { SubscriptionManager.getDefaultSmsSubscriptionId() }
+        .conflate()
+        .flowOn(Dispatchers.Default)
 
-suspend fun setDefaultVoice(
-    subscriptionManager: SubscriptionManager?,
-    subId: Int
-): Unit =
-    withContext(Dispatchers.Default) {
-        subscriptionManager?.setDefaultVoiceSubscriptionId(subId)
-    }
+suspend fun setDefaultVoice(subscriptionManager: SubscriptionManager?, subId: Int): Unit =
+    withContext(Dispatchers.Default) { subscriptionManager?.setDefaultVoiceSubscriptionId(subId) }
 
-suspend fun setDefaultSms(
-    subscriptionManager: SubscriptionManager?,
-    subId: Int
-): Unit =
-    withContext(Dispatchers.Default) {
-        subscriptionManager?.setDefaultSmsSubId(subId)
-    }
+suspend fun setDefaultSms(subscriptionManager: SubscriptionManager?, subId: Int): Unit =
+    withContext(Dispatchers.Default) { subscriptionManager?.setDefaultSmsSubId(subId) }
 
 suspend fun setDefaultData(
     context: Context,
     subscriptionManager: SubscriptionManager?,
     wifiPickerTrackerHelper: WifiPickerTrackerHelper?,
-    subId: Int
-): Unit =
-    setMobileData(
-        context,
-        subscriptionManager,
-        wifiPickerTrackerHelper,
-        subId,
-        true
-    )
+    subId: Int,
+): Unit = setMobileData(context, subscriptionManager, wifiPickerTrackerHelper, subId, true)
 
 suspend fun setMobileData(
     context: Context,
@@ -391,7 +364,7 @@ suspend fun setMobileData(
             targetSubId = activeSubIdList[0]
             Log.d(
                 NetworkCellularGroupProvider.fileName,
-                "There is only one sim in the device, correct dds as $targetSubId"
+                "There is only one sim in the device, correct dds as $targetSubId",
             )
         }
 

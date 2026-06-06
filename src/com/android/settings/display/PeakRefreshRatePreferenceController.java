@@ -18,7 +18,6 @@ package com.android.settings.display;
 
 import static com.android.internal.display.RefreshRateSettingsUtils.DEFAULT_REFRESH_RATE;
 import static com.android.internal.display.RefreshRateSettingsUtils.findHighestRefreshRateAmongAllDisplays;
-import static com.android.internal.display.RefreshRateSettingsUtils.findHighestRefreshRateForDefaultDisplay;
 
 import android.content.Context;
 import android.hardware.display.DisplayManager;
@@ -31,7 +30,6 @@ import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
-import com.android.server.display.feature.flags.Flags;
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
 import com.android.settingslib.core.lifecycle.LifecycleObserver;
@@ -68,9 +66,7 @@ public class PeakRefreshRatePreferenceController extends TogglePreferenceControl
                         updateState(mPreference);
                     }
                 };
-        mPeakRefreshRate = Math.round(Flags.backUpSmoothDisplayAndForcePeakRefreshRate()
-                ? findHighestRefreshRateAmongAllDisplays(context)
-                : findHighestRefreshRateForDefaultDisplay(context));
+        mPeakRefreshRate = Math.round(findHighestRefreshRateAmongAllDisplays(context));
         Log.d(
                 TAG,
                 "DEFAULT_REFRESH_RATE : "
@@ -106,14 +102,12 @@ public class PeakRefreshRatePreferenceController extends TogglePreferenceControl
                         mContext.getContentResolver(),
                         Settings.System.PEAK_REFRESH_RATE,
                         getDefaultPeakRefreshRate());
-        return Math.round(peakRefreshRate) == Math.round(mPeakRefreshRate)
-                || Float.isInfinite(peakRefreshRate);
+        return Math.round(peakRefreshRate) >= Math.round(mPeakRefreshRate);
     }
 
     @Override
     public boolean setChecked(boolean isChecked) {
-        final float valueIfChecked = Flags.backUpSmoothDisplayAndForcePeakRefreshRate()
-                ? Float.POSITIVE_INFINITY : mPeakRefreshRate;
+        final float valueIfChecked = Float.POSITIVE_INFINITY;
         final float peakRefreshRate = isChecked ? valueIfChecked : DEFAULT_REFRESH_RATE;
         Log.d(TAG, "setChecked to : " + peakRefreshRate);
 

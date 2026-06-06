@@ -23,6 +23,8 @@ import android.media.Spatializer;
 import android.net.Uri;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AlertDialog;
 import androidx.preference.Preference;
 
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
@@ -32,6 +34,7 @@ import kotlinx.coroutines.CoroutineScope;
 
 import java.util.List;
 import java.util.Set;
+import java.util.function.Consumer;
 
 /** Provider for bluetooth related features. */
 public interface BluetoothFeatureProvider {
@@ -83,4 +86,15 @@ public interface BluetoothFeatureProvider {
     DeviceSettingRepository getDeviceSettingRepository(
             @NonNull Context context,
             @NonNull CoroutineScope scope);
+
+    /** Builds the alert dialogs for Bluetooth Diagnosis. */
+    void buildBluetoothDiagnosisAlertDialog(
+            @NonNull Context context,
+            @BluetoothDiagnosisEntryPoint int entryPoint,
+            @Nullable CachedBluetoothDevice device,
+            @NonNull Consumer<AlertDialog> onDialogBuilt);
+
+    /** Send broadcast when connection failure happens. */
+    void notifyConnectionFailureTimeChange(
+            @NonNull Context context, @NonNull CachedBluetoothDevice device, long timestamp);
 }

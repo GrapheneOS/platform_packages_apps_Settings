@@ -16,17 +16,19 @@
 
 package com.android.settings.datetime;
 
+import static android.os.UserManager.DISALLOW_CONFIG_DATE_TIME;
 import static com.google.common.truth.Truth.assertThat;
-
 import static org.junit.Assert.assertEquals;
+
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.never;
 
 import android.app.DatePickerDialog;
-import android.app.time.Capabilities;
-import android.app.time.TimeCapabilities;
+import android.app.admin.flags.Flags;
+import android.app.admin.policy.DateTime;
 import android.app.time.TimeCapabilitiesAndConfig;
 import android.app.time.TimeConfiguration;
 import android.app.time.TimeManager;
@@ -34,29 +36,31 @@ import android.app.timedetector.TimeDetector;
 import android.app.timedetector.TimeDetectorHelper;
 import android.content.Context;
 import android.os.UserHandle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+import com.google.testing.junit.testparameterinjector.TestParameters;
 
+import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedPreference;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
-import org.mockito.MockitoAnnotations;
-import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RobolectricTestParameterInjector;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 
 import java.util.Calendar;
 import java.util.GregorianCalendar;
 
-@RunWith(RobolectricTestRunner.class)
+@RunWith(RobolectricTestParameterInjector.class)
 @Config(shadows = {
         com.android.settings.testutils.shadow.ShadowFragment.class,
 })
-public class DatePreferenceControllerTest {
+public class DatePreferenceControllerTest extends PreferenceControllerTest {
 
-    @Mock
-    private Context mContext;
     @Mock
     private DatePreferenceController.DatePreferenceHost mHost;
     @Mock
@@ -69,11 +73,9 @@ public class DatePreferenceControllerTest {
 
     @Before
     public void setUp() {
-        MockitoAnnotations.initMocks(this);
-        mContext = spy(RuntimeEnvironment.application);
         when(mContext.getSystemService(TimeDetector.class)).thenReturn(mTimeDetector);
         when(mContext.getSystemService(TimeManager.class)).thenReturn(mTimeManager);
-        mPreference = new RestrictedPreference(RuntimeEnvironment.application);
+        mPreference = spy(new RestrictedPreference(mContext));
         mController = new DatePreferenceController(mContext, "test_key");
         mController.setHost(mHost);
     }
@@ -87,9 +89,9 @@ public class DatePreferenceControllerTest {
     @Test
     public void updateState_autoTimeEnabled_shouldDisablePref() {
         // Make sure not disabled by admin.
-        mPreference.setDisabledByAdmin(null);
+        mPreference.setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
 
-        TimeCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
                 /* suggestManualAllowed= */false);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         mController.updateState(mPreference);
@@ -100,9 +102,9 @@ public class DatePreferenceControllerTest {
     @Test
     public void updateState_autoTimeDisabled_shouldEnablePref() {
         // Make sure not disabled by admin.
-        mPreference.setDisabledByAdmin(null);
+        mPreference.setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
 
-        TimeCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
                 /* suggestManualAllowed= */true);
         when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         mController.updateState(mPreference);
@@ -143,17 +145,91 @@ public class DatePreferenceControllerTest {
         assertEquals(2020, calendar.get(Calendar.YEAR));
     }
 
-    static TimeCapabilitiesAndConfig createCapabilitiesAndConfig(
-            boolean suggestManualAllowed) {
-        int suggestManualCapability = suggestManualAllowed ? Capabilities.CAPABILITY_POSSESSED
-                : Capabilities.CAPABILITY_NOT_SUPPORTED;
-        TimeCapabilities capabilities = new TimeCapabilities.Builder(UserHandle.SYSTEM)
-                .setConfigureAutoDetectionEnabledCapability(Capabilities.CAPABILITY_POSSESSED)
-                .setSetManualTimeCapability(suggestManualCapability)
-                .build();
-        TimeConfiguration config = new TimeConfiguration.Builder()
-                .setAutoDetectionEnabled(!suggestManualAllowed)
-                .build();
-        return new TimeCapabilitiesAndConfig(capabilities, config);
+    @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void updateState_autoTimePolicyForcedValues_shouldDisableSetting(
+            int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* suggestManualAllowed= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isDisabledByAdmin()).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED +"}"
+    })
+    @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void updateState_autoTimePolicyForcedValues_shouldNotDisableSetting_flagDisabled(
+            int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* suggestManualAllowed= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isDisabledByAdmin()).isFalse();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void updateState_autoTimeUnenforced_settingDisabled_userRestrictionChecked(
+            int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* suggestManualAllowed= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        mController.updateState(mPreference);
+
+        verify(mPreferenceHelper).setDisabledByEnforcingAdmin(null);
+        verify(mPreferenceHelper).checkRestrictionAndSetDisabled(
+                DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
+    }
+
+   @Test
+    @TestParameters({
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_USER_CHOICE +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_DISABLED_UNENFORCED +"}",
+        "{autoTimePolicyValue: " + DateTime.AUTO_TIME_ENABLED_UNENFORCED +"}"
+    })
+    @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME)
+    public void updateState_autoTimeUnenforced_settingDisabled_userRestrictionSkipped_flagDisabled(
+            int autoTimePolicyValue) {
+        TimeCapabilitiesAndConfig capabilitiesAndConfig = createTimeCapabilitiesAndConfig(
+                /* suggestManualAllowed= */true);
+        when(mTimeManager.getTimeCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME)).thenReturn(autoTimePolicyValue);
+        setupEnforcingAdminForAutoTimePolicy();
+
+        mController.updateState(mPreference);
+
+        verify(mPreferenceHelper, never()).setDisabledByEnforcingAdmin(null);
+        verify(mPreferenceHelper, never()).checkRestrictionAndSetDisabled(
+                DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
     }
 }

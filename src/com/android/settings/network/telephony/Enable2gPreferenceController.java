@@ -15,11 +15,20 @@
  */
 package com.android.settings.network.telephony;
 
+import static com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchItem;
+import static com.android.settings.network.telephony.MobileNetworkSettingsSearchIndex.MobileNetworkSettingsSearchResult;
+import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.BUTTON_ACTION_KEY;
+import static com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment.REQUEST_KEY;
+
+import android.app.NotificationManager;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.content.DialogInterface;
+import android.os.Bundle;
 import android.os.PersistableBundle;
 import android.os.UserManager;
 import android.telephony.CarrierConfigManager;
+import android.telephony.RadioAccessFamily;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
@@ -27,13 +36,20 @@ import android.text.TextUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.lifecycle.DefaultLifecycleObserver;
+import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
+import com.android.internal.annotations.VisibleForTesting;
+import com.android.internal.telephony.RILConstants;
+import com.android.internal.telephony.flags.Flags;
 import com.android.settings.R;
-import com.android.settings.flags.Flags;
-import com.android.settings.network.CarrierConfigCache;
+import com.android.settings.network.AllowedNetworkTypesListener;
 import com.android.settings.network.SubscriptionUtil;
+import com.android.settings.network.telephony.networkchange.NetworkProtectionDialogFragment;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.RestrictedSwitchPreference;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
@@ -54,9 +70,13 @@ import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
  *     requested preference state. </li>
  * </ul>
  */
-public class Enable2gPreferenceController extends TelephonyTogglePreferenceController {
+public class Enable2gPreferenceController extends TelephonyTogglePreferenceController
+        implements DefaultLifecycleObserver {
 
     private static final String LOG_TAG = "Enable2gPreferenceController";
+    public static final String REQUEST_CARRIER_DISABLE_2G_KEY = "request_carrier_disable_2g_key";
+    public static final String REQUEST_CARRIER_ENABLE_2G_KEY = "request_carrier_enable_2g_key";
+    private static final String KEY_ENABLE_2G = "enable_2g";
     private static final long BITMASK_2G = TelephonyManager.NETWORK_TYPE_BITMASK_GSM
             | TelephonyManager.NETWORK_TYPE_BITMASK_GPRS
             | TelephonyManager.NETWORK_TYPE_BITMASK_EDGE
@@ -65,12 +85,13 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
 
     private final MetricsFeatureProvider mMetricsFeatureProvider;
 
-    private CarrierConfigCache mCarrierConfigCache;
     private SubscriptionManager mSubscriptionManager;
     private TelephonyManager mTelephonyManager;
     private RestrictedSwitchPreference mRestrictedPreference;
     // This value will be set to true when used with the new Mobile Network Security page
     private boolean mShowSummaryAsSimName;
+    private AllowedNetworkTypesListener mAllowedNetworkTypesListener;
+    private Fragment mFragment;
 
     /**
      * Class constructor of "Enable 2G" toggle.
@@ -80,7 +101,6 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
      */
     public Enable2gPreferenceController(Context context, String key) {
         super(context, key);
-        mCarrierConfigCache = CarrierConfigCache.getInstance(context);
         mMetricsFeatureProvider = FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
         mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
         mRestrictedPreference = null;
@@ -92,23 +112,49 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
      * @param subId is the subscription id
      * @return this instance after initialization
      */
-    public @NonNull Enable2gPreferenceController init(int subId) {
+    public @NonNull Enable2gPreferenceController init(@NonNull Fragment host, int subId) {
         mSubId = subId;
+        mFragment = host;
         mTelephonyManager = mContext.getSystemService(TelephonyManager.class)
                 .createForSubscriptionId(mSubId);
+        if (mAllowedNetworkTypesListener == null) {
+            mAllowedNetworkTypesListener =
+                    new AllowedNetworkTypesListener(mContext.getMainExecutor());
+            mAllowedNetworkTypesListener.setAllowedNetworkTypesListener(() -> {
+                if (mRestrictedPreference != null) {
+                    updateState(mRestrictedPreference);
+                }
+            });
+        }
         return this;
     }
 
     /**
      * Initialization based on a given subscription id and preference summary.
      *
+     * @param host is the current Fragment object
      * @param subId is the subscription id
      * @param showSummaryAsSimName to show summary as a sim name
      * @return this instance after initialization
      */
-    public @NonNull Enable2gPreferenceController init(int subId, boolean showSummaryAsSimName) {
+    public @NonNull Enable2gPreferenceController init(@NonNull Fragment host, int subId,
+            boolean showSummaryAsSimName) {
         mShowSummaryAsSimName = showSummaryAsSimName;
-        return init(subId);
+        return init(host, subId);
+    }
+
+    @Override
+    public void onStart(@NonNull LifecycleOwner owner) {
+        if (mAllowedNetworkTypesListener != null) {
+            mAllowedNetworkTypesListener.register(mContext, mSubId);
+        }
+    }
+
+    @Override
+    public void onStop(@NonNull LifecycleOwner owner) {
+        if (mAllowedNetworkTypesListener != null) {
+            mAllowedNetworkTypesListener.unregister(mContext, mSubId);
+        }
     }
 
     @Override
@@ -118,15 +164,27 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
         mRestrictedPreference.useAdminDisabledSummary(true);
         mRestrictedPreference.getRestrictedPreferenceHelper()
                 .setUserRestriction(UserManager.DISALLOW_CELLULAR_2G);
+        if (isCarrierDisabled2gNetwork() || isCarrierEnabled2gNetwork()) {
+            mRestrictedPreference.setOnPreferenceClickListener(
+                    new Preference.OnPreferenceClickListener() {
+                        @Override
+                        public boolean onPreferenceClick(Preference preference) {
+                            showNetworkProtectionDialog();
+                            return false;
+                        }
+                    });
+        }
     }
 
     @Override
     public void updateState(Preference preference) {
         super.updateState(preference);
+        if (preference == null) {
+            return;
+        }
 
         if (mShowSummaryAsSimName) {
             preference.setSummary(getSimCardName());
-            return;
         }
 
         // The device admin decision overrides any carrier preferences
@@ -134,30 +192,17 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
             return;
         }
 
-        if (preference == null || !SubscriptionManager.isUsableSubscriptionId(mSubId)) {
+        preference.setEnabled(!is2gPreferredNetworkMode() && !mIsAirplaneModeOn);
+        if (!SubscriptionManager.isUsableSubscriptionId(mSubId)) {
             return;
         }
-
-        // TODO: b/303411083 remove all dynamic logic and rely on summary in resource file once flag
-        //  is no longer needed
-        String summary;
-        if (Flags.removeKeyHideEnable2g()) {
-            summary = mContext.getString(R.string.enable_2g_summary);
-        } else {
-            final PersistableBundle carrierConfig = mCarrierConfigCache.getConfigForSubId(mSubId);
-            boolean isDisabledByCarrier =
-                    carrierConfig != null
-                            && carrierConfig.getBoolean(CarrierConfigManager.KEY_HIDE_ENABLE_2G);
-            preference.setEnabled(!isDisabledByCarrier);
-            if (isDisabledByCarrier) {
-                summary = mContext.getString(R.string.enable_2g_summary_disabled_carrier,
-                        getSimCardName());
-            } else {
-                summary = mContext.getString(R.string.enable_2g_summary);
-            }
-        }
         if (!mShowSummaryAsSimName) {
-            preference.setSummary(summary);
+            preference.setSummary(mContext.getString(R.string.enable_2g_summary));
+        }
+
+        if (isCarrierDisabled2gNetwork() || isCarrierEnabled2gNetwork()) {
+            mFragment.getParentFragmentManager().setFragmentResultListener(REQUEST_KEY, mFragment,
+                    (requestKey, result) -> onDialogResult(result));
         }
     }
 
@@ -175,29 +220,46 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
      * Get the {@link com.android.settings.core.BasePreferenceController.AvailabilityStatus} for
      * this preference given a {@code subId}.
      * <p>
-     * A return value of {@link #AVAILABLE} denotes that the 2g status can be updated for this
+     * A return value of {@link #AVAILABLE} denotes that the 2G status can be updated for this
      * particular subscription.
-     * We return {@link #AVAILABLE} if the following conditions are met and {@link
-     * #CONDITIONALLY_UNAVAILABLE} otherwise.
+     *
+     * Otherwise,
      * <ul>
-     *     <li>The subscription is usable {@link SubscriptionManager#isUsableSubscriptionId}</li>
-     *     <li>The carrier has not opted to disable this preference
-     *     {@link CarrierConfigManager#KEY_HIDE_ENABLE_2G}</li>
-     *     <li>The device supports
-     *     <a href="https://cs.android.com/android/platform/superproject/+/master:hardware/interfaces/radio/1.6/IRadio.hal">Radio HAL version 1.6 or greater</a> </li>
+     *     <li>{@link CONDITIONALLY_UNAVAILABLE} is returned if the subscription is invalid
+     *     ({@link SubscriptionManager#isUsableSubscriptionId}).</li>
+     *     <li>{@link UNSUPPORTED_ON_DEVICE} is returned if the modem doesn't support 2G network
+     *     mode or the HAL doesn't support
+     *     <a href="https://cs.android.com/android/platform/superproject/+/master:hardware/interfaces/radio/1.6/IRadio.hal">Radio HAL version 1.6</a>
+     *      or greater.</li>
      * </ul>
      */
     @Override
     public int getAvailabilityStatus(int subId) {
-        if (mTelephonyManager == null) {
+        return getAvailabilityStatus(mTelephonyManager, subId);
+    }
+    /**
+     * Static method to standardize availability status checks across both
+     * the preference controller UI and the search indexer.
+     */
+
+    public static int getAvailabilityStatus(TelephonyManager telephonyManager, int subId) {
+        if (telephonyManager == null) {
             Log.w(LOG_TAG, "getAvailabilityStatus: Telephony manager not yet initialized");
             return CONDITIONALLY_UNAVAILABLE;
         }
-        boolean visible =
-                SubscriptionManager.isUsableSubscriptionId(subId)
-                        && mTelephonyManager.isRadioInterfaceCapabilitySupported(
-                        mTelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK);
-        return visible ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        if ((telephonyManager.getSupportedRadioAccessFamily() & BITMASK_2G) == 0) {
+            Log.w(LOG_TAG, "getAvailabilityStatus: 2G unsupported");
+            return UNSUPPORTED_ON_DEVICE;
+        }
+        if (!telephonyManager.isRadioInterfaceCapabilitySupported(
+                TelephonyManager.CAPABILITY_USES_ALLOWED_NETWORK_TYPES_BITMASK)) {
+            Log.w(LOG_TAG, "getAvailabilityStatus: allowed network types bitmask unsupported");
+            return UNSUPPORTED_ON_DEVICE;
+        }
+        if (!SubscriptionManager.isUsableSubscriptionId(subId)) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+        return AVAILABLE;
     }
 
     /**
@@ -217,12 +279,25 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
             return true;
         }
 
+        if (!SubscriptionManager.isUsableSubscriptionId(mSubId)) {
+            return false;
+        }
+
         if (mTelephonyManager == null) {
             Log.w(LOG_TAG, "isChecked: Telephony manager not yet initialized");
             return false;
         }
         long currentlyAllowedNetworkTypes = mTelephonyManager.getAllowedNetworkTypesForReason(
                 mTelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G);
+
+        // Check for corrupted network types and fix if necessary
+        if (currentlyAllowedNetworkTypes == 0) {
+            long defaultNetworkTypes = RadioAccessFamily.getRafFromNetworkType(
+                    RILConstants.PREFERRED_NETWORK_MODE);
+            mTelephonyManager.setAllowedNetworkTypesForReason(
+                    mTelephonyManager.ALLOWED_NETWORK_TYPES_REASON_ENABLE_2G, defaultNetworkTypes);
+            currentlyAllowedNetworkTypes = defaultNetworkTypes;
+        }
         return (currentlyAllowedNetworkTypes & BITMASK_2G) == 0;
     }
 
@@ -239,6 +314,16 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
      */
     @Override
     public boolean setChecked(boolean isChecked) {
+        if (!isChecked && isCarrierDisabled2gNetwork()) {
+            return true;
+        }
+        if (isChecked && isCarrierEnabled2gNetwork()) {
+            return true;
+        }
+        return setAllowedNetworkTypes(isChecked);
+    }
+
+    private boolean setAllowedNetworkTypes(boolean isChecked) {
         if (isDisabledByAdmin()) {
             return false;
         }
@@ -275,5 +360,104 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
 
     private boolean isDisabledByAdmin() {
         return (mRestrictedPreference != null && mRestrictedPreference.isDisabledByAdmin());
+    }
+
+    private boolean is2gPreferredNetworkMode() {
+        int networkMode = RadioAccessFamily.getNetworkTypeFromRaf(
+                (int) mTelephonyManager.getAllowedNetworkTypesForReason(
+                        TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER));
+        Log.i(LOG_TAG, "PreferredNetworkMode: " + networkMode);
+        return TelephonyManager.NETWORK_MODE_GSM_ONLY == networkMode;
+    }
+
+    private boolean isCarrierDisabled2gNetwork() {
+        if (!Flags.keyCarrier2gToggle()) {
+            return false;
+        }
+        return getCarrierConfig2gToggle(
+                CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL);
+    }
+
+    private boolean isCarrierEnabled2gNetwork() {
+        if (!Flags.key2gToggleEmergency()) {
+            return false;
+        }
+        return getCarrierConfig2gToggle(CarrierConfigManager.KEY_ENABLE_2G_FOR_EMERGENCY_CALL);
+    }
+
+    private boolean getCarrierConfig2gToggle(String key) {
+        final CarrierConfigManager carrierConfigManager = mContext.getSystemService(
+                CarrierConfigManager.class);
+        final PersistableBundle bundle = carrierConfigManager.getConfigForSubId(mSubId);
+        if (bundle == null) {
+            return false;
+        }
+        return bundle.getBoolean(key);
+    }
+
+    private void showNetworkProtectionDialog() {
+        if (!mRestrictedPreference.isChecked() && isCarrierDisabled2gNetwork()) {
+            NetworkProtectionDialogFragment.show(mFragment, REQUEST_CARRIER_DISABLE_2G_KEY,
+                    mContext.getString(R.string.network_protection_2g_off_alert_dialog_title),
+                    mContext.getString(R.string.network_protection_2g_off_alert_dialog_desc),
+                    mContext.getString(R.string.network_protection_2g_alert_dialog_turn_off_btn));
+        } else if (mRestrictedPreference.isChecked() && isCarrierEnabled2gNetwork()) {
+            NetworkProtectionDialogFragment.show(mFragment, REQUEST_CARRIER_ENABLE_2G_KEY,
+                    mContext.getString(R.string.network_protection_2g_on_alert_dialog_title),
+                    mContext.getString(R.string.network_protection_2g_on_alert_dialog_desc),
+                    mContext.getString(R.string.network_protection_2g_alert_dialog_turn_on_btn));
+        }
+    }
+
+    @VisibleForTesting
+    protected void onDialogResult(@NonNull Bundle result) {
+        if (result.getString(REQUEST_KEY).equals(REQUEST_CARRIER_DISABLE_2G_KEY)) {
+            if (result.getInt(BUTTON_ACTION_KEY) == DialogInterface.BUTTON_POSITIVE) {
+                mRestrictedPreference.setChecked(false);
+                setAllowedNetworkTypes(false);
+            } else {
+                mRestrictedPreference.setChecked(true);
+            }
+        } else {
+            if (result.getInt(BUTTON_ACTION_KEY) == DialogInterface.BUTTON_POSITIVE) {
+                mRestrictedPreference.setChecked(true);
+                setAllowedNetworkTypes(true);
+            } else {
+                mRestrictedPreference.setChecked(false);
+            }
+        }
+        if (result.getInt(BUTTON_ACTION_KEY) == DialogInterface.BUTTON_POSITIVE) {
+            NotificationManager notificationManager = mContext.getSystemService(
+                    NotificationManager.class);
+            notificationManager.cancel(
+                    NetworkChangeNotification.NETWORK_PROTECTION_2G_NOTIFICATION_ID + mSubId);
+        }
+    }
+
+
+    public static class Enable2gSearchItem implements MobileNetworkSettingsSearchItem {
+        private final Context mContext;
+
+        public Enable2gSearchItem(Context context) {
+            mContext = context;
+        }
+
+        @Override
+        @Nullable
+        public MobileNetworkSettingsSearchResult getSearchResult(int subId) {
+            TelephonyManager telephonyManager = mContext.getSystemService(TelephonyManager.class)
+                    .createForSubscriptionId(subId);
+
+            if (Enable2gPreferenceController.getAvailabilityStatus(telephonyManager, subId)
+                    != AVAILABLE) {
+                return null;
+            }
+
+            return new MobileNetworkSettingsSearchResult(
+                    KEY_ENABLE_2G,
+                    mContext.getString(R.string.enable_2g_title),
+                    mContext.getString(R.string.enable_2g_summary)
+            );
+        }
     }
 }

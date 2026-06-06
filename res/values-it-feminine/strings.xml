@@ -19,8 +19,12 @@
     <string name="show_dev_countdown" msgid="2936506773086395069">"{count,plural, =1{Ti manca # passaggio per diventare sviluppatrice.}other{Ti mancano # passaggi per diventare sviluppatrice.}}"</string>
     <string name="show_dev_on" msgid="2840850085134853754">"Ora sei una sviluppatrice."</string>
     <string name="show_dev_already" msgid="7041756429707644630">"Non è necessario, sei già una sviluppatrice."</string>
-    <string name="wifi_conflict_dialog_message" msgid="3192435395074097168">"Al momento sei connessa a una rete <xliff:g id="SHARED_0">%1$s</xliff:g> con lo stesso nome. Quando fai il cambio, ti disconnetterai da <xliff:g id="SHARED_1">%2$s</xliff:g> per poi riconnetterti alla rete <xliff:g id="PRIVATE">%3$s</xliff:g>. Potresti rimanere temporaneamente senza connessione a internet."</string>
+    <string name="wifi_settings_wep_networks_disconnect_summary" msgid="6894496037087903635">"Hai eseguito la connessione a una rete WEP. Se rimuovi le autorizzazioni per queste reti, verrai disconnessa."</string>
+    <string name="no_internet_access_text" msgid="3611993143350310936">"Questa rete non ha accesso a internet. Vuoi restare connessa?"</string>
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Non sei autorizzata a modificare la lingua del dispositivo."</string>
+    <string name="modifier_keys_reset_message" msgid="5236994817619936058">"Sei sicura di voler reimpostare il comportamento predefinito di tutti i tasti di modifica?"</string>
+    <string name="dark_theme_survey_notification_summary" msgid="8706870943336979672">"Quanto sei soddisfatta del tema scuro?"</string>
+    <string name="disabled_by_admin_summary_text" msgid="2772254665073241833">"Gestita dall\'amministratrice"</string>
     <string name="credentials_settings_not_available" msgid="7433088409177429600">"Le credenziali non sono disponibili per questa utente"</string>
     <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Sei già connessa a una rete VPN sempre attiva. Se ti connetti a un\'altra rete, la rete VPN attuale verrà sostituita e la modalità sempre attiva verrà disattivata."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Sei già connessa a una rete VPN. Se ti connetti a un\'altra rete, la VPN attuale verrà sostituita."</string>
@@ -30,4 +34,9 @@
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Eliminare te stessa?"</string>
     <string name="user_adding_new_user" msgid="7439602720177181412">"Aggiunta nuova utente…"</string>
     <string name="user_revoke_admin_confirm_message" msgid="9207187319308572958">"Se rimuovi i privilegi amministrativi per questa utente, tu o un altro amministratore potrete concederglieli di nuovo in un secondo momento."</string>
+    <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Sei l\'unica amministratrice su questo dispositivo, pertanto il tuo profilo utente non può essere eliminato. Se vuoi eliminare il tuo profilo utente, puoi rendere un altro utente amministratore o cancellare tutti i dati dal dispositivo andando a Sistema &gt; Opzioni di ripristino &gt; Cancella tutti i dati (ripristino dei dati di fabbrica)."</string>
+    <string name="user_revoke_last_admin_message" msgid="8342553797960950789">"Sei l\'unica utente amministratrice su questo dispositivo. Se non vuoi più essere un\'amministratrice, devi prima impostare un altro utente come amministratore."</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verificata"</string>
+    <string name="identity_check_promo_card_watch_summary" msgid="830666785343476988">"Aggiornamenti:\n"<ul><li>"Se connetti uno smartwatch, puoi usare i dati biometrici o il PIN per accedere alle app quando non ti trovi in un posto attendibile"</li>\n<li>"Nel tempo, la Verifica dell\'identità potrebbe aggiungere altri modi per verificare la tua identità e proteggere le app sul tuo dispositivo. "<a href="https://support.google.com/android?p=identity_check">"Scopri di più su quando e dove sei protetta"</a></li></ul></string>
+    <string name="satellite_connectivity_topintro" msgid="8310270194233472980">"Resta connessa quando non disponi di una rete mobile o Wi-Fi"</string>
 </resources>

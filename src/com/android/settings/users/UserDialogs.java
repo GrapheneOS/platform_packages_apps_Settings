@@ -92,8 +92,12 @@ public final class UserDialogs {
 
     /**
      * Creates a view to be used in the confirmation dialog for removing work profile.
+     *
+     * @param context a Context object
+     * @param userId The userId of the user to remove
+     * @return the created view, or null if the admin application info could not be found
      */
-    private static View createRemoveManagedUserDialogView(Context context, int userId) {
+    public static View createRemoveManagedUserDialogView(Context context, int userId) {
         PackageManager packageManager = context.getPackageManager();
         DevicePolicyManager devicePolicyManager =
                 context.getSystemService(DevicePolicyManager.class);

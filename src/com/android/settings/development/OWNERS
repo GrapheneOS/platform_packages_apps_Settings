@@ -16,9 +16,11 @@ per-file DesktopModePreferenceController.java=file:platform/frameworks/base:/lib
 # ADB
 per-file Adb*=set noparent
 per-file Adb*=file:platform/packages/modules/adb:/OWNERS
+per-file qstile/Adb*=set noparent
+per-file qstile/Adb*=file:platform/packages/modules/adb:/OWNERS
 
 #TouchpadVisualizerPreferenceController
 per-file TouchpadVisualizerPreferenceController.java=file:platform/frameworks/base:/INPUT_OWNERS
 
-# TextCursorBlinkRatePreferenceController
-per-file TextCursorBlinkRatePreferenceController.kt=file:platform/packages/apps/Settings:/src/com/android/settings/accessibility/OWNERS
+# DisableUserspaceAoaPreferenceController
+per-file DisableUserspaceAoaPreferenceController.java=file:platform/system/usb:/OWNERS

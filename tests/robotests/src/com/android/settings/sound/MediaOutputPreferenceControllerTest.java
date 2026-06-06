@@ -23,7 +23,6 @@ import static android.media.AudioSystem.DEVICE_OUT_EARPIECE;
 import static android.media.AudioSystem.DEVICE_OUT_HEARING_AID;
 
 import static com.android.settingslib.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING;
-import static com.android.settingslib.media.flags.Flags.FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -49,8 +48,10 @@ import android.media.AudioAttributes;
 import android.media.AudioManager;
 import android.media.VolumeProvider;
 import android.media.session.MediaController;
+import android.media.session.MediaSession;
 import android.media.session.MediaSessionManager;
 import android.media.session.PlaybackState;
+import android.os.UserHandle;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -120,7 +121,6 @@ public class MediaOutputPreferenceControllerTest {
 
     @Rule
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
-
     @Mock
     private PackageManager mPackageManager;
     @Mock
@@ -264,31 +264,9 @@ public class MediaOutputPreferenceControllerTest {
         ShadowLocalMediaManager.reset();
     }
 
-    /** Start broadcasting so Preference summary should become "Audio Sharing" and disabled */
-    @Test
-    @EnableFlags(FLAG_ENABLE_LE_AUDIO_SHARING)
-    @DisableFlags(Flags.FLAG_ENABLE_OUTPUT_SWITCHER_PERSONAL_AUDIO_SHARING)
-    public void audioSharingStart_changeSummaryAndDisabled() {
-        mController.onStart();
-        ArgumentCaptor<BluetoothLeBroadcast.Callback> broadcastCallbackCaptor =
-                ArgumentCaptor.forClass(BluetoothLeBroadcast.Callback.class);
-        mShadowAudioManager.setOutputDevice(DEVICE_OUT_BLUETOOTH_A2DP);
-        mAudioManager.setMode(AudioManager.MODE_NORMAL);
-        when(mLocalBluetoothLeBroadcast.isEnabled(null)).thenReturn(true);
-        verify(mLocalBluetoothLeBroadcast)
-                .registerServiceCallBack(any(), broadcastCallbackCaptor.capture());
-        BluetoothLeBroadcast.Callback callback = broadcastCallbackCaptor.getValue();
-
-        callback.onBroadcastStarted(0, 0);
-        assertThat(mPreference.getSummary().toString())
-                .isEqualTo(mContext.getText(R.string.media_output_audio_sharing).toString());
-        assertThat(mPreference.isEnabled()).isFalse();
-    }
-
     /** Start broadcasting so Preference summary should become "Audio Sharing" and enabled */
     @Test
-    @EnableFlags({FLAG_ENABLE_LE_AUDIO_SHARING,
-            Flags.FLAG_ENABLE_OUTPUT_SWITCHER_PERSONAL_AUDIO_SHARING})
+    @EnableFlags(FLAG_ENABLE_LE_AUDIO_SHARING)
     public void audioSharingStart_outputSwitcherIntegrated_changeSummaryAndEnabled() {
         mController.onStart();
         ArgumentCaptor<BluetoothLeBroadcast.Callback> broadcastCallbackCaptor =
@@ -385,22 +363,7 @@ public class MediaOutputPreferenceControllerTest {
     }
 
     @Test
-    public void updateState_noActiveLocalPlayback_noTitle() {
-        mSetFlagsRule.disableFlags(FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING);
-        mPlaybackState = new PlaybackState.Builder()
-                .setState(PlaybackState.STATE_NONE, 0, 1)
-                .build();
-        when(mMediaController.getPlaybackState()).thenReturn(mPlaybackState);
-        mController = new MediaOutputPreferenceController(mContext, TEST_KEY);
-
-        mController.updateState(mPreference);
-
-        assertThat(mPreference.getTitle()).isNull();
-    }
-
-    @Test
     public void updateState_noActiveLocalPlayback_checkTitle() {
-        mSetFlagsRule.enableFlags(FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING);
         mPlaybackState = new PlaybackState.Builder()
                 .setState(PlaybackState.STATE_NONE, 0, 1)
                 .build();
@@ -416,19 +379,7 @@ public class MediaOutputPreferenceControllerTest {
     }
 
     @Test
-    public void updateState_withNullMediaController_noTitle() {
-        mSetFlagsRule.disableFlags(FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING);
-        mMediaControllers.clear();
-        mController = new MediaOutputPreferenceController(mContext, TEST_KEY);
-
-        mController.updateState(mPreference);
-
-        assertThat(mPreference.getTitle()).isNull();
-    }
-
-    @Test
     public void updateState_withNullMediaController_checkTitle() {
-        mSetFlagsRule.enableFlags(FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING);
         mMediaControllers.clear();
         mController = new MediaOutputPreferenceController(mContext, TEST_KEY);
         mController.displayPreference(mScreen);
@@ -452,22 +403,35 @@ public class MediaOutputPreferenceControllerTest {
     }
 
     @Test
-    public void click_launch_outputSwitcherSlice() {
+    public void handlePreferenceTreeClick_activeLocalMediaSession_launchesOutputSwitcher() {
+        var mediaSessionUid = 15;
+        var mediaSessionToken = new MediaSession.Token(mediaSessionUid, null);
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
+                UserHandle.class);
         mController.handlePreferenceTreeClick(mPreference);
         verify(mContext, never()).startActivity(intentCaptor.capture());
-
+        when(mMediaController.getSessionToken()).thenReturn(mediaSessionToken);
         mPreference.setKey(TEST_KEY);
+
         mController.handlePreferenceTreeClick(mPreference);
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        assertThat(intentCaptor.getValue().getAction())
-                .isEqualTo(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG);
+
+        verify(mContext).sendBroadcastAsUser(intentCaptor.capture(), targetUserCaptor.capture());
+        var intent = intentCaptor.getValue();
+        assertThat(intent.getAction()).isEqualTo(
+                MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG);
+        assertThat(intent.getParcelableExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
+                UserHandle.class)).isEqualTo(UserHandle.getUserHandleForUid(mediaSessionUid));
+        assertThat(intent.getParcelableExtra(MediaOutputConstants.KEY_MEDIA_SESSION_TOKEN,
+                MediaSession.Token.class)).isEqualTo(mediaSessionToken);
+        assertThat(targetUserCaptor.getValue()).isEqualTo(UserHandle.SYSTEM);
     }
 
     @Test
-    public void handlePreferenceTreeClick_WithNoLocalPlaybackFlagEnabled_verifyIntentExtra() {
-        mSetFlagsRule.enableFlags(FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING);
+    public void handlePreferenceTreeClick_noLocalPlayback_launchesSystemOutputSwitcher() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
+                UserHandle.class);
         mPlaybackState = new PlaybackState.Builder()
                 .setState(PlaybackState.STATE_NONE, 0, 1)
                 .build();
@@ -477,24 +441,33 @@ public class MediaOutputPreferenceControllerTest {
 
         mController.handlePreferenceTreeClick(mPreference);
 
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        assertThat(intentCaptor.getValue().getAction())
-                .isEqualTo(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
+        verify(mContext).sendBroadcastAsUser(intentCaptor.capture(), targetUserCaptor.capture());
+        var intent = intentCaptor.getValue();
+        assertThat(intent.getAction()).isEqualTo(
+                MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
+        assertThat(intent.getParcelableExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
+                UserHandle.class)).isEqualTo(mContext.getUser());
+        assertThat(targetUserCaptor.getValue()).isEqualTo(UserHandle.SYSTEM);
     }
 
     @Test
-    public void handlePreferenceTreeClick_WithNullControllerFlagEnabled_verifyIntentExtra() {
-        mSetFlagsRule.enableFlags(FLAG_ENABLE_OUTPUT_SWITCHER_FOR_SYSTEM_ROUTING);
+    public void handlePreferenceTreeClick_nullController_launchesSystemOutputSwitcher() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        final ArgumentCaptor<UserHandle> targetUserCaptor = ArgumentCaptor.forClass(
+                UserHandle.class);
         mMediaControllers.clear();
         mController = new MediaOutputPreferenceController(mContext, TEST_KEY);
         mPreference.setKey(TEST_KEY);
 
         mController.handlePreferenceTreeClick(mPreference);
 
-        verify(mContext).sendBroadcast(intentCaptor.capture());
-        assertThat(intentCaptor.getValue().getAction())
-                .isEqualTo(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
+        verify(mContext).sendBroadcastAsUser(intentCaptor.capture(), targetUserCaptor.capture());
+        var intent = intentCaptor.getValue();
+        assertThat(intent.getAction()).isEqualTo(
+                MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG);
+        assertThat(intent.getParcelableExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
+                UserHandle.class)).isEqualTo(mContext.getUser());
+        assertThat(targetUserCaptor.getValue()).isEqualTo(UserHandle.SYSTEM);
     }
 
     /**

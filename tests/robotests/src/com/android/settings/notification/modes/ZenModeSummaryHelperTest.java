@@ -38,6 +38,8 @@ import android.platform.test.flag.junit.SetFlagsRule;
 import android.service.notification.ZenDeviceEffects;
 import android.service.notification.ZenPolicy;
 
+import com.android.settings.testutils.shadow.SettingsShadowResources;
+
 import com.android.settingslib.applications.ApplicationsState.AppEntry;
 import com.android.settingslib.notification.modes.TestModeBuilder;
 import com.android.settingslib.notification.modes.ZenMode;
@@ -51,10 +53,12 @@ import org.junit.runner.RunWith;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.annotation.Config;
 
 import java.util.Random;
 
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = SettingsShadowResources.class)
 public class ZenModeSummaryHelperTest {
     private static final int WORK_PROFILE_ID = 3;
 
@@ -78,6 +82,10 @@ public class ZenModeSummaryHelperTest {
         workProfile.userType = UserManager.USER_TYPE_PROFILE_MANAGED;
         UserManager userManager = mContext.getSystemService(UserManager.class);
         shadowOf(userManager).addProfile(mContext.getUserId(), WORK_PROFILE_ID, workProfile);
+
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.bool.config_supportsExtendedModesBehaviors,
+                true);
     }
 
     @Test
@@ -368,6 +376,31 @@ public class ZenModeSummaryHelperTest {
     }
 
     @Test
+    public void getDisplayEffectsSummary_deviceEffectsUnsupported() {
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.bool.config_supportsExtendedModesBehaviors,
+                false);
+        mSummaryHelper = new ZenModeSummaryHelper(mContext, mBackend);
+        ZenMode zenMode = new TestModeBuilder()
+                .setZenPolicy(new ZenPolicy.Builder()
+                        .showAllVisualEffects()
+                        .showVisualEffect(VISUAL_EFFECT_AMBIENT, false)
+                        .allowAlarms(true)
+                        .allowMedia(true)
+                        .allowSystem(true)
+                        .build())
+                .setDeviceEffects(new ZenDeviceEffects.Builder()
+                        .setShouldDimWallpaper(true)
+                        .setShouldDisplayGrayscale(true)
+                        .setShouldUseNightMode(true)
+                        .build())
+                .build();
+
+        assertThat(mSummaryHelper.getDisplayEffectsSummary(zenMode)).isEqualTo(
+                "Notifications partially hidden");
+    }
+
+    @Test
     public void getAppsSummary_none() {
         ZenMode zenMode = new TestModeBuilder()
                 .setZenPolicy(new ZenPolicy.Builder()
@@ -386,7 +419,7 @@ public class ZenModeSummaryHelperTest {
                         .build())
                 .build();
 
-        assertThat(mSummaryHelper.getAppsSummary(zenMode, null)).isEqualTo("Selected apps");
+        assertThat(mSummaryHelper.getAppsSummary(zenMode, null)).isEqualTo("Priority apps");
     }
 
     @Test

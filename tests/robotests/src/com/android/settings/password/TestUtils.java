@@ -25,6 +25,9 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.ServiceInfo;
 import android.os.Bundle;
+import android.view.InputDevice;
+import android.view.MotionEvent;
+import android.view.View;
 
 import com.android.security.SecureBox;
 import com.android.settings.R;
@@ -35,6 +38,7 @@ import com.google.android.setupcompat.util.WizardManagerHelper;
 import org.robolectric.Robolectric;
 
 import java.security.NoSuchAlgorithmException;
+import java.time.Duration;
 
 public final class TestUtils {
 
@@ -44,7 +48,7 @@ public final class TestUtils {
             new ComponentName(PACKAGE_NAME, SERVICE_NAME);
     public static final int VALID_REMAINING_ATTEMPTS = 5;
     public static final int NO_MORE_REMAINING_ATTEMPTS = 0;
-    public static final int TIMEOUT_MS = 10000;
+    public static final Duration TIMEOUT = Duration.ofSeconds(10);
     public static final RemoteLockscreenValidationResult GUESS_VALID_RESULT =
             new RemoteLockscreenValidationResult.Builder()
                     .setResultCode(RemoteLockscreenValidationResult.RESULT_GUESS_VALID)
@@ -56,7 +60,7 @@ public final class TestUtils {
     public static final RemoteLockscreenValidationResult LOCKOUT_RESULT =
             new RemoteLockscreenValidationResult.Builder()
                     .setResultCode(RemoteLockscreenValidationResult.RESULT_LOCKOUT)
-                    .setTimeoutMillis(TIMEOUT_MS)
+                    .setTimeoutMillis(TIMEOUT.toMillis())
                     .build();
     public static final RemoteLockscreenValidationResult NO_REMAINING_ATTEMPTS_RESULT =
             new RemoteLockscreenValidationResult.Builder()
@@ -119,6 +123,32 @@ public final class TestUtils {
             ConfirmDeviceCredentialBaseActivity activity) {
         return (ConfirmDeviceCredentialBaseFragment)
                 activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+    }
+
+    /**
+     * Simulates a mouse click on a view at the specified row and column.
+     */
+    public static void mouseClick(View view, int row, int col) {
+        if (view.getWidth() == 0 && view.getHeight() == 0) {
+            view.layout(0, 0, 400, 400);
+        }
+        float width = view.getWidth();
+        float height = view.getHeight();
+        float x = (col + 0.5f) * (width / 3.0f);
+        float y = (row + 0.5f) * (height / 3.0f);
+        mouseClick(view, x, y);
+    }
+
+    /**
+     * Simulates a mouse click on a view at the specified coordinates.
+     */
+    public static void mouseClick(View view, float x, float y) {
+        MotionEvent event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_DOWN, x, y, 1);
+        event.setSource(InputDevice.SOURCE_MOUSE);
+        view.onTouchEvent(event);
+        event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_UP, x, y, 1);
+        event.setSource(InputDevice.SOURCE_MOUSE);
+        view.onTouchEvent(event);
     }
 
 }

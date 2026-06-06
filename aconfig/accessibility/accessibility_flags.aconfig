@@ -4,65 +4,6 @@ container: "system_ext"
 # NOTE: Keep alphabetized to help limit merge conflicts from multiple simultaneous editors.
 
 flag {
-  name: "add_brightness_settings_in_suw"
-  namespace: "accessibility"
-  description: "Whether to add brightness preference in SUW Vision Settings"
-  bug: "332974327"
-}
-
-flag {
-  name: "audio_balance_state_description"
-  namespace: "accessibility"
-  description: "Provides a more valuable state description to the audio balance slider."
-  bug: "319575109"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}
-
-flag {
-  name: "catalyst_a11y_activity_detail"
-  namespace: "accessibility"
-  description: "Migrate accessibility activity screen to the Catalyst infrastructure"
-  bug: "337243383"
-}
-
-flag {
-  name: "catalyst_a11y_service_detail"
-  namespace: "accessibility"
-  description: "Migrate accessibility service screen to the Catalyst infrastructure"
-  bug: "337243808"
-}
-
-flag {
-  name: "catalyst_color_inversion"
-  namespace: "accessibility"
-  description: "Migrate color inversion screen to the Catalyst infrastructure"
-  bug: "413452734"
-}
-
-flag {
-  name: "catalyst_dark_ui_mode"
-  namespace: "accessibility"
-  description: "Migrate dark mode screen to the Catalyst infrastructure"
-  bug: "337243099"
-}
-
-flag {
-  name: "catalyst_daltonizer"
-  namespace: "accessibility"
-  description: "Migrate daltonizer screen to the Catalyst infrastructure"
-  bug: "413453264"
-}
-
-flag {
-  name: "catalyst_extra_dim"
-  namespace: "accessibility"
-  description: "Migrate extra dim screen to the Catalyst infrastructure"
-  bug: "413454003"
-}
-
-flag {
   name: "catalyst_flash_notifications"
   namespace: "accessibility"
   description: "Migrate flash notification screen to the Catalyst infrastructure"
@@ -77,41 +18,45 @@ flag {
 }
 
 flag {
-  name: "catalyst_magnification"
+  name: "catalyst_timing_controls_screen"
   namespace: "accessibility"
-  description: "Migrate magnification screen to the Catalyst infrastructure"
-  bug: "413453974"
+  description: "Migrate timing controls screen to Catalyst infrastructure"
+  bug: "440381971"
 }
 
 flag {
-  name: "check_prebundled_is_preinstalled"
+  name: "enable_a11y_menu_survey"
   namespace: "accessibility"
-  description: "Checks that all 'prebundled' components, used for grouping, are also preinstalled"
-  bug: "353888087"
+  description: "Allows a11y menu users to take survey."
+  bug: "487717690"
   metadata {
-    purpose: PURPOSE_BUGFIX
-  }
+      purpose: PURPOSE_BUGFIX
+    }
 }
 
 flag {
-  name: "enable_color_contrast_control"
+  name: "enable_camera_category"
   namespace: "accessibility"
-  description: "Allows users to control color contrast in the Accessibility settings page."
-  bug: "246577325"
+  description: "Display in the camera_category. If that category is unavailable, the allowlist app should appear in the default downloads category"
+  bug: "500056538"
 }
 
 flag {
-    name: "enable_disability_support"
+    name: "enable_edt_app_exceptions"
     namespace: "accessibility"
-    description: "Use disability support for accessibility"
-    bug: "419387108"
+    description: "Allow users to opt-out selected apps from Expanded Dark Theme."
+    bug: "448469020"
 }
 
 flag {
-  name: "enable_magnification_cursor_following_dialog"
-  namespace: "accessibility"
-  description: "Decides whether to show the magnification cursor following dialog in Settings app."
-  bug: "388335935"
+    name: "enable_inset_focus_rings_in_suw_read_only"
+    namespace: "accessibility"
+    description: "Decides whether to enable inset focus rings in Accessibility surfaces during the SuW."
+    bug: "484084632"
+    is_fixed_read_only: true
+    metadata {
+      purpose: PURPOSE_BUGFIX
+    }
 }
 
 flag {
@@ -122,18 +67,62 @@ flag {
 }
 
 flag {
-  name: "never_restrict_accessibility_activity"
+  name: "enable_magnification_mode_chooser_fragment"
   namespace: "accessibility"
-  description: "Stops possibly restricting AccessibilityActivityPreferences"
-  bug: "331990900"
+  description: "Enables the magnification mode chooser fragment instead of the legacy dialog UI."
+  bug: "456047460"
   metadata {
     purpose: PURPOSE_BUGFIX
   }
 }
 
 flag {
-  name: "remove_qs_tooltip_in_suw"
+  name: "enable_magnification_preference_dynamic_update_via_input_listener"
   namespace: "accessibility"
-  description: "Don't show quick settings tooltip in SUW, since the user can't use quick settings there."
-  bug: "294560581"
+  description: "Dynamically updates the preference state by registering an InputDeviceListener to monitor input device changes."
+  bug: "514207517"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}
+
+flag {
+    name: "enable_setuplib_in_a11y_setup_page"
+    namespace: "accessibility"
+    description: "Decides whether to use new accessibility setup page uses the SetupLib implementation."
+    bug: "407080818"
+}
+
+flag {
+    name: "exclude_unsupported_shortcuts_from_tutorial"
+    namespace: "accessibility"
+    description: "Excludes unsupported shortcut types. If all types are unsupported, tutorial is not shown."
+    bug: "505830577"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
+
+flag {
+    name: "hearing_device_control_api_screen"
+    namespace: "accessibility"
+    description: "Expose get/set apis to control remote hearing device"
+    bug: "493467446"
+}
+
+flag {
+    name: "hearing_devices_granular_output_routing_media"
+    namespace: "accessibility"
+    description: "Enables separate routing controls for Media"
+    bug: "500955433"
+}
+
+flag {
+    name: "redundant_font_size_tooltip_fix"
+    namespace: "accessibility"
+    description: "Decides whether to suppress the font size tooltip if the QS tile is already added."
+    bug: "279957753"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
 }

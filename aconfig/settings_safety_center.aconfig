@@ -7,3 +7,27 @@ flag {
   description: "Enables the new Safety Center UI in Settings"
   bug: "425902698"
 }
+
+flag {
+  name: "enable_safety_center_quick_settings"
+  namespace: "safety_center"
+  description: "Enables the Settings version of SafetyCenter quick settings"
+  bug: "449933150"
+}
+
+flag {
+  name: "enable_binary_transparency_in_safety_center"
+  namespace: "hardware_backed_security"
+  description: "Enables the binary transparency option in Safety Center"
+  bug: "458810078"
+}
+
+flag {
+  name: "background_refresh_without_pending_result"
+  namespace: "safety_center"
+  description: "Schedules background intent processing without awaiting a result"
+  bug: "465324884"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}

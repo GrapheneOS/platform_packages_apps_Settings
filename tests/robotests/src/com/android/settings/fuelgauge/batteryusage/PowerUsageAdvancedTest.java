@@ -17,28 +17,38 @@ package com.android.settings.fuelgauge.batteryusage;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.ArgumentMatchers.isNull;
 import static org.mockito.ArgumentMatchers.notNull;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.inOrder;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.util.Pair;
 
+import com.android.settings.SettingsActivity;
 import com.android.settings.testutils.BatteryTestUtils;
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowDashboardFragment;
+import com.android.settingslib.core.AbstractPreferenceController;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.InOrder;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowLooper;
 
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
@@ -50,27 +60,38 @@ import java.util.function.Predicate;
 public final class PowerUsageAdvancedTest {
 
     private Context mContext;
+    private FakeFeatureFactory mFeatureFactory;
     private PowerUsageAdvanced mPowerUsageAdvanced;
 
     private Predicate<PowerAnomalyEvent> mCardFilterPredicate;
     private Predicate<PowerAnomalyEvent> mSlotFilterPredicate;
+    private BatteryChartPreferenceController mBatteryChartPreferenceController;
 
     @Mock private BatteryTipsController mBatteryTipsController;
-    @Mock private BatteryChartPreferenceController mBatteryChartPreferenceController;
     @Mock private ScreenOnTimeController mScreenOnTimeController;
+    @Mock private BatteryAdvanceInfoController mBatteryAdvanceInfoController;
     @Mock private BatteryUsageBreakdownController mBatteryUsageBreakdownController;
+    @Mock private SettingsActivity mSettingsActivity;
+    @Mock private BatteryDiffData mBatteryDiffData;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         TimeZone.setDefault(TimeZone.getTimeZone("GMT+8"));
+        mFeatureFactory = FakeFeatureFactory.setupForTest();
         mContext = spy(RuntimeEnvironment.application);
 
         mPowerUsageAdvanced = spy(new PowerUsageAdvanced());
+        mPowerUsageAdvanced.onAttach(mContext);
         mPowerUsageAdvanced.mBatteryTipsController = mBatteryTipsController;
+        mBatteryChartPreferenceController =
+                spy(new BatteryChartPreferenceController(
+                        mContext, /* lifecycle= */ null, mSettingsActivity));
+        mBatteryChartPreferenceController.mPrefContext = mContext;
         mPowerUsageAdvanced.mBatteryChartPreferenceController = mBatteryChartPreferenceController;
         mPowerUsageAdvanced.mScreenOnTimeController = mScreenOnTimeController;
         mPowerUsageAdvanced.mBatteryUsageBreakdownController = mBatteryUsageBreakdownController;
+        mPowerUsageAdvanced.mBatteryAdvanceInfoController = mBatteryAdvanceInfoController;
         mPowerUsageAdvanced.mBatteryLevelData =
                 Optional.of(
                         new BatteryLevelData(
@@ -83,20 +104,82 @@ public final class PowerUsageAdvancedTest {
     }
 
     @Test
+    public void createPreferenceControllers_containsBatteryAdvanceInfoController() {
+        when(mFeatureFactory.powerUsageFeatureProvider
+                .getBatteryAdvanceInfoController(any(), any(), any(), any()))
+                .thenReturn(mBatteryAdvanceInfoController);
+        List<AbstractPreferenceController> controllers =
+                mPowerUsageAdvanced.createPreferenceControllers(mContext);
+
+        assertThat(controllers).contains(mBatteryAdvanceInfoController);
+    }
+
+    @Test
+    public void onBatteryDiffDataMapUpdate_callBackInOrder_executeWithExpectedOrder() {
+        BatteryLevelData levelCache = mPowerUsageAdvanced.mBatteryLevelData.get();
+        Map<Long, BatteryDiffData> mapCache = Map.of(1694354400000L, mBatteryDiffData);
+        mPowerUsageAdvanced.mBatteryLevelData = null;
+        mPowerUsageAdvanced.mBatteryDiffDataMapCache = null;
+        mPowerUsageAdvanced.mBatteryUsageMap = null;
+        doReturn(true).when(mPowerUsageAdvanced).isFragmentReady();
+
+        InOrder order = inOrder(mPowerUsageAdvanced);
+
+        mPowerUsageAdvanced.onBatteryLevelDataUpdate(levelCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryLevelData.get()).isEqualTo(levelCache);
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache).isNull();
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNull();
+        verify(mPowerUsageAdvanced, never()).onBatteryDiffDataMapUpdate(any());
+
+        mPowerUsageAdvanced.onBatteryDiffDataMapUpdate(mapCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache).isNull();
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNotNull();
+
+        order.verify(mPowerUsageAdvanced).onBatteryLevelDataUpdate(any());
+        order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
+    }
+
+    @Test
+    public void onBatteryDiffDataMapUpdate_callBackInReverseOrder_executeWithExpectedOrder() {
+        BatteryLevelData levelCache = mPowerUsageAdvanced.mBatteryLevelData.get();
+        Map<Long, BatteryDiffData> mapCache = Map.of(1694354400000L, mBatteryDiffData);
+        mPowerUsageAdvanced.mBatteryLevelData = null;
+        mPowerUsageAdvanced.mBatteryDiffDataMapCache = null;
+        mPowerUsageAdvanced.mBatteryUsageMap = null;
+        doReturn(true).when(mPowerUsageAdvanced).isFragmentReady();
+
+        InOrder order = inOrder(mPowerUsageAdvanced);
+
+        // If onBatteryDiffDataMapUpdate without levelData, cache and skip
+        mPowerUsageAdvanced.onBatteryDiffDataMapUpdate(mapCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache.get()).isEqualTo(mapCache);
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNull();
+
+        // Restart onBatteryDiffDataMapUpdate while onBatteryLevelDataUpdate triggered
+        mPowerUsageAdvanced.onBatteryLevelDataUpdate(levelCache);
+        ShadowLooper.idleMainLooper();
+        assertThat(mPowerUsageAdvanced.mBatteryLevelData.get()).isEqualTo(levelCache);
+        assertThat(mPowerUsageAdvanced.mBatteryDiffDataMapCache.get()).isEqualTo(mapCache);
+        assertThat(mPowerUsageAdvanced.mBatteryUsageMap).isNull();
+
+        order.verify(mPowerUsageAdvanced).onBatteryDiffDataMapUpdate(any());
+        order.verify(mPowerUsageAdvanced).onBatteryLevelDataUpdate(any());
+    }
+
+    @Test
     public void getFilterAnomalyEvent_withEmptyOrNullList_getNull() {
         prepareCardFilterPredicate(null);
         assertThat(PowerUsageAdvanced.getAnomalyEvent(null, mCardFilterPredicate)).isNull();
         assertThat(PowerUsageAdvanced.getAnomalyEvent(null, mSlotFilterPredicate)).isNull();
-        assertThat(
-                        PowerUsageAdvanced.getAnomalyEvent(
-                                BatteryTestUtils.createEmptyPowerAnomalyEventList(),
-                                mCardFilterPredicate))
-                .isNull();
-        assertThat(
-                        PowerUsageAdvanced.getAnomalyEvent(
-                                BatteryTestUtils.createEmptyPowerAnomalyEventList(),
-                                mSlotFilterPredicate))
-                .isNull();
+        assertThat(PowerUsageAdvanced.getAnomalyEvent(
+                BatteryTestUtils.createEmptyPowerAnomalyEventList(),
+                mCardFilterPredicate)).isNull();
+        assertThat(PowerUsageAdvanced.getAnomalyEvent(
+                BatteryTestUtils.createEmptyPowerAnomalyEventList(),
+                mSlotFilterPredicate)).isNull();
     }
 
     @Test
@@ -160,10 +243,12 @@ public final class PowerUsageAdvancedTest {
                 .isEqualTo(event.getEventId());
         verify(mPowerUsageAdvanced.mBatteryTipsController).setOnAnomalyConfirmListener(isNull());
         verify(mPowerUsageAdvanced.mBatteryTipsController).setOnAnomalyRejectListener(isNull());
-        verify(mPowerUsageAdvanced.mBatteryChartPreferenceController)
+        verify(mBatteryChartPreferenceController)
                 .onHighlightSlotIndexUpdate(
                         eq(BatteryChartViewModel.SELECTED_INDEX_INVALID),
                         eq(BatteryChartViewModel.SELECTED_INDEX_INVALID));
+        // Skip refreshUI because highlightSlot has not changed.
+        verify(mBatteryChartPreferenceController, never()).refreshUi();
     }
 
     @Test
@@ -176,15 +261,13 @@ public final class PowerUsageAdvancedTest {
                 .isEqualTo(event.getEventId());
         verify(mBatteryTipsController).setOnAnomalyConfirmListener(isNull());
         verify(mBatteryTipsController).setOnAnomalyRejectListener(isNull());
-        assertThat(
-                        mPowerUsageAdvanced
-                                .mBatteryLevelData
-                                .get()
-                                .getIndexByTimestamps(
-                                        event.getWarningItemInfo().getStartTimestamp(),
-                                        event.getWarningItemInfo().getEndTimestamp()))
+        assertThat(mPowerUsageAdvanced.mBatteryLevelData.get()
+                .getIndexByTimestamps(
+                        event.getWarningItemInfo().getStartTimestamp(),
+                        event.getWarningItemInfo().getEndTimestamp()))
                 .isEqualTo(Pair.create(1, 0));
         verify(mBatteryChartPreferenceController).onHighlightSlotIndexUpdate(eq(1), eq(0));
+        verify(mBatteryChartPreferenceController).refreshUi();
         verify(mBatteryTipsController).setOnAnomalyConfirmListener(notNull());
     }
 
@@ -199,6 +282,7 @@ public final class PowerUsageAdvancedTest {
         assertThat(mPowerUsageAdvanced.mHighlightEventWrapper.get().getEventId())
                 .isEqualTo(appsEvent.getEventId());
         verify(mBatteryChartPreferenceController).onHighlightSlotIndexUpdate(eq(1), eq(0));
+        verify(mBatteryChartPreferenceController).refreshUi();
         verify(mBatteryTipsController).setOnAnomalyConfirmListener(isNull());
         verify(mBatteryTipsController).setOnAnomalyRejectListener(isNull());
     }

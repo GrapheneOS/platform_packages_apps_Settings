@@ -16,12 +16,8 @@
 
 package com.android.settings.notification;
 
-import static android.provider.Settings.Secure.NOTIFICATION_BUBBLES;
-
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
-import static com.android.settings.notification.BadgingNotificationPreferenceController.OFF;
-import static com.android.settings.notification.BadgingNotificationPreferenceController.ON;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -30,7 +26,6 @@ import static org.mockito.Mockito.when;
 
 import android.app.ActivityManager;
 import android.content.Context;
-import android.provider.Settings;
 
 import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
@@ -96,9 +91,8 @@ public class BubbleNotificationPreferenceControllerTest {
 
     @Test
     public void updateState_settingIsOff_preferenceSetUnchecked() {
-        Settings.Global.putInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES, OFF);
-        assertThat(Settings.Global.getInt(mContext.getContentResolver(),
-                NOTIFICATION_BUBBLES, ON)).isEqualTo(OFF);
+        BubbleHelper.setEnabledUserWide(mContext, false);
+        assertThat(BubbleHelper.isEnabledUserWide(mContext)).isFalse();
 
         mPreference.setChecked(false);
 
@@ -107,44 +101,38 @@ public class BubbleNotificationPreferenceControllerTest {
 
     @Test
     public void onSwitchChanged_true_settingIsOff_flagShouldOn() {
-        Settings.Global.putInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES, OFF);
+        BubbleHelper.setEnabledUserWide(mContext, false);
 
         mController.setChecked(true);
 
-        assertThat(Settings.Global.getInt(mContext.getContentResolver(),
-                NOTIFICATION_BUBBLES, OFF)).isEqualTo(ON);
+        assertThat(BubbleHelper.isEnabledUserWide(mContext)).isTrue();
     }
 
     @Test
     public void onSwitchChanged_false_settingIsOn_flagShouldOff() {
-        Settings.Global.putInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES, ON);
+        BubbleHelper.setEnabledUserWide(mContext, true);
 
         mController.setChecked(false);
 
-        assertThat(Settings.Global.getInt(mContext.getContentResolver(),
-                NOTIFICATION_BUBBLES, ON)).isEqualTo(OFF);
+        assertThat(BubbleHelper.isEnabledUserWide(mContext)).isFalse();
     }
 
     @Test
     public void setChecked_setFalse_disablesSetting() {
-        Settings.Secure.putInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES, ON);
+        BubbleHelper.setEnabledUserWide(mContext, true);
 
         mController.setChecked(false);
-        int updatedValue = Settings.Global.getInt(mContext.getContentResolver(),
-                NOTIFICATION_BUBBLES, ON);
 
-        assertThat(updatedValue).isEqualTo(OFF);
+        assertThat(BubbleHelper.isEnabledUserWide(mContext)).isFalse();
     }
 
     @Test
     public void setChecked_setTrue_enablesSetting() {
-        Settings.Secure.putInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES, OFF);
+        BubbleHelper.setEnabledUserWide(mContext, false);
 
         mController.setChecked(true);
-        int updatedValue = Settings.Global.getInt(mContext.getContentResolver(),
-                NOTIFICATION_BUBBLES, OFF);
 
-        assertThat(updatedValue).isEqualTo(ON);
+        assertThat(BubbleHelper.isEnabledUserWide(mContext)).isTrue();
     }
 
     @Test

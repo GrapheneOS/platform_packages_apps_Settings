@@ -29,7 +29,6 @@ import android.text.TextUtils;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
-import com.android.server.display.feature.flags.Flags;
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
 import com.android.settingslib.PrimarySwitchPreference;
@@ -38,6 +37,7 @@ import com.android.settingslib.core.lifecycle.events.OnStart;
 import com.android.settingslib.core.lifecycle.events.OnStop;
 
 /** PreferenceController that shows the Reduce Bright Colors summary */
+// LINT.IfChange
 public class ReduceBrightColorsPreferenceController
         extends TogglePreferenceController
         implements LifecycleObserver, OnStart, OnStop {
@@ -86,17 +86,7 @@ public class ReduceBrightColorsPreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        // Successor to this feature is Even Dimmer
-        // found in display/EvenDimmerPreferenceController
-        // Only allow RBC if even dimmer is not possible on this device
-        if (Flags.evenDimmer() && mContext.getResources().getBoolean(
-                com.android.internal.R.bool.config_evenDimmerEnabled)) {
-            return UNSUPPORTED_ON_DEVICE;
-        }
-
-
-        return ColorDisplayManager.isReduceBrightColorsAvailable(mContext) ? AVAILABLE
-                : UNSUPPORTED_ON_DEVICE;
+        return ReduceBrightColorsExtensionsKt.getReduceBrightColorsAvailabilityStatus(mContext);
     }
 
     @Override
@@ -122,3 +112,4 @@ public class ReduceBrightColorsPreferenceController
         mContext.getContentResolver().unregisterContentObserver(mSettingsContentObserver);
     }
 }
+// LINT.ThenChange(extradim/ui/ExtraDimScreen.kt)

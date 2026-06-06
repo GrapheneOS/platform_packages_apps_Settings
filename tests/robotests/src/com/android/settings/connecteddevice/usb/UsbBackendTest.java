@@ -23,14 +23,19 @@ import static android.hardware.usb.UsbPortStatus.POWER_ROLE_SOURCE;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.Answers.RETURNS_DEEP_STUBS;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.annotation.Nullable;
 import android.content.Context;
 import android.content.pm.PackageManager;
+import android.hardware.usb.IUsbSerialReader;
+import android.hardware.usb.UsbConfiguration;
+import android.hardware.usb.UsbDevice;
 import android.hardware.usb.UsbManager;
 import android.hardware.usb.UsbPort;
 import android.hardware.usb.UsbPortStatus;
@@ -38,20 +43,23 @@ import android.net.TetheringManager;
 import android.os.UserHandle;
 import android.os.UserManager;
 
+import com.android.settings.R;
+
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
 
 import java.util.Collections;
+import java.util.HashMap;
+import java.util.Map;
 
 @RunWith(RobolectricTestRunner.class)
 public class UsbBackendTest {
-
-    @Mock(answer = RETURNS_DEEP_STUBS)
-    private Context mContext;
     @Mock
     private UsbManager mUsbManager;
     @Mock
@@ -63,17 +71,29 @@ public class UsbBackendTest {
     @Mock
     private UsbPortStatus mUsbPortStatus;
 
+    private AutoCloseable mOpenMocks;
+    private Context mContext;
+
     @Before
     public void setUp() {
-        MockitoAnnotations.initMocks(this);
-        when(mContext.getPackageManager().hasSystemFeature(PackageManager.FEATURE_MIDI))
-                .thenReturn(true);
+        mOpenMocks = MockitoAnnotations.openMocks(this);
+
+        mContext = spy(RuntimeEnvironment.getApplication());
+
+        final PackageManager packageManager = spy(mContext.getPackageManager());
+        when(packageManager.hasSystemFeature(PackageManager.FEATURE_MIDI)).thenReturn(true);
+
         when((Object) mContext.getSystemService(UsbManager.class)).thenReturn(mUsbManager);
         when((Object) mContext.getSystemService(
                 TetheringManager.class)).thenReturn(mTetheringManager);
         when(mUsbManager.getPorts()).thenReturn(Collections.singletonList(mUsbPort));
         when(mUsbPortStatus.isConnected()).thenReturn(true);
         when(mUsbPort.getStatus()).thenReturn(mUsbPortStatus);
+    }
+
+    @After
+    public void tearDown() throws Exception {
+        mOpenMocks.close();
     }
 
     @Test
@@ -244,5 +264,130 @@ public class UsbBackendTest {
         final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
 
         assertThat(usbBackend.maybeGetUserRestriction(UsbManager.FUNCTION_UVC)).isNull();
+    }
+
+    private UsbDevice createUsbDevice(
+            int vendorId,
+            int productId,
+            @Nullable String manufactureName,
+            @Nullable String productName) {
+        return new UsbDevice.Builder(
+                        /* name= */ "name",
+                        vendorId,
+                        productId,
+                        /* Class= */ 0,
+                        /* subClass= */ 1,
+                        /* protocol= */ 2,
+                        manufactureName,
+                        productName,
+                        /* version= */ "version",
+                        /* configurations= */ new UsbConfiguration[] {},
+                        /* serialNumber= */ "serialNumber",
+                        /* hasAudioPlayback= */ false,
+                        /* hasAudioCapture= */ false,
+                        /* hasMidi= */ false,
+                        /* hasVideoPlayback= */ false,
+                        /* hasVideoCapture= */ false)
+                .build(new IUsbSerialReader.Default());
+    }
+
+    @Test
+    public void getDeviceName_productNameAvailable_returnsProductName() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+        final UsbDevice usbDevice =
+                createUsbDevice(
+                        /* vendorId= */ 10,
+                        /* productId= */ 11,
+                        /* manufactureName= */ null,
+                        /* productName= */ "Product Name");
+
+        assertThat(usbBackend.getDeviceName(usbDevice)).isEqualTo(usbDevice.getProductName());
+    }
+
+    @Test
+    public void getDeviceName_onlyManufacturerAvailable_returnsManufacturerString() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+        final UsbDevice usbDevice =
+                createUsbDevice(
+                        /* vendorId= */ 10,
+                        /* productId= */ 11,
+                        /* manufactureName= */ "Manufacture Name",
+                        /* productName= */ null);
+
+        final String expected =
+                mContext.getString(
+                        R.string.usb_device_name_unknown_with_manufacturer_name,
+                        usbDevice.getManufacturerName());
+
+        assertThat(usbBackend.getDeviceName(usbDevice)).isEqualTo(expected);
+    }
+
+    @Test
+    public void getDeviceName_noNamesAvailable_returnsVendorProductIds() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+        final UsbDevice usbDevice =
+                createUsbDevice(
+                        /* vendorId= */ 30, // 001E
+                        /* productId= */ 31, // 001F
+                        /* manufactureName= */ null,
+                        /* productName= */ null);
+
+        final String expected =
+                mContext.getString(
+                        R.string.usb_device_name_unknown_with_vendor_id_and_product_id,
+                        usbDevice.getVendorId(),
+                        usbDevice.getProductId());
+
+        assertThat(usbBackend.getDeviceName(usbDevice)).isEqualTo(expected);
+        assertThat(usbBackend.getDeviceName(usbDevice)).contains("[001E:001F]");
+    }
+
+    @Test
+    public void isUsbDeviceConnected_deviceInList_returnsTrue() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+
+        final UsbDevice usbDevice = mock(UsbDevice.class);
+        final String usbDeviceName = "usbDeviceName";
+        when(usbDevice.getDeviceName()).thenReturn(usbDeviceName);
+
+        final UsbDevice anotherUsbDevice = mock(UsbDevice.class);
+        final String anotherUsbDeviceName = "anotherUsbDeviceName";
+
+        when(mUsbManager.getDeviceList())
+                .thenReturn(
+                        new HashMap<>(
+                                Map.of(
+                                        anotherUsbDeviceName,
+                                        anotherUsbDevice,
+                                        usbDeviceName,
+                                        usbDevice)));
+
+        assertThat(usbBackend.isUsbDeviceConnected(usbDevice)).isTrue();
+    }
+
+    @Test
+    public void isUsbDeviceConnected_deviceNotInList_returnsFalse() {
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+
+        final UsbDevice firstUsbDevice = mock(UsbDevice.class);
+        final String firstUsbDeviceName = "firstUsbDeviceName";
+
+        final UsbDevice secondUsbDevice = mock(UsbDevice.class);
+        final String secondUsbDeviceName = "secondUsbDeviceName";
+
+        final UsbDevice usbDevice = mock(UsbDevice.class);
+        final String usbDeviceName = "usbDeviceName";
+        when(usbDevice.getDeviceName()).thenReturn(usbDeviceName);
+
+        when(mUsbManager.getDeviceList())
+                .thenReturn(
+                        new HashMap<>(
+                                Map.of(
+                                        firstUsbDeviceName,
+                                        firstUsbDevice,
+                                        secondUsbDeviceName,
+                                        secondUsbDevice)));
+
+        assertThat(usbBackend.isUsbDeviceConnected(usbDevice)).isFalse();
     }
 }

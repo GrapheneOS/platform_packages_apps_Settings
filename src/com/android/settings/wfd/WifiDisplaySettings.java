@@ -51,6 +51,9 @@ import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.TextView;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
@@ -68,7 +71,10 @@ import com.android.settings.SettingsPreferenceFragment;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.search.Indexable;
 import com.android.settingslib.search.SearchIndexable;
+import com.android.settingslib.widget.SettingsThemeHelper;
 import com.android.settingslib.widget.TwoTargetPreference;
+import com.android.settingslib.widget.ZeroStatePreference;
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability;
 
 /**
  * The Settings screen for WifiDisplay configuration and connection management.
@@ -78,6 +84,7 @@ import com.android.settingslib.widget.TwoTargetPreference;
  * on the system.  In that case, the enable option will not be shown but other
  * remote display routes will continue to be made available.
  */
+// LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public final class WifiDisplaySettings extends SettingsPreferenceFragment implements Indexable {
     private static final String TAG = "WifiDisplaySettings";
@@ -148,12 +155,19 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
     }
 
     @Override
+    public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
+        return WifiDisplayScreen.KEY;
+    }
+
+    @Override
     public void onActivityCreated(Bundle savedInstanceState) {
         super.onActivityCreated(savedInstanceState);
 
-        mEmptyView = (TextView) getView().findViewById(android.R.id.empty);
-        mEmptyView.setText(R.string.wifi_display_no_devices_found);
-        setEmptyView(mEmptyView);
+        if (!SettingsThemeHelper.isExpressiveTheme(requireContext())) {
+            mEmptyView = (TextView) getView().findViewById(android.R.id.empty);
+            mEmptyView.setText(R.string.wifi_display_no_devices_found);
+            setEmptyView(mEmptyView);
+        }
     }
 
     @Override
@@ -220,10 +234,16 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
         return super.onOptionsItemSelected(item);
     }
 
+    public static final String AVAILABILITY_DESCRIPTION = "The device must have a display, a wifi P2P service, and must support the wifi direct feature.";
+
     public static boolean isAvailable(Context context) {
         return context.getSystemService(Context.DISPLAY_SERVICE) != null
                 && context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_WIFI_DIRECT)
                 && context.getSystemService(Context.WIFI_P2P_SERVICE) != null;
+    }
+
+    public static PreconditionStability getAvailabilityStability() {
+        return PreconditionStability.STABLE_UNTIL_APK_UPDATE;
     }
 
     private void scheduleUpdate(int changes) {
@@ -266,18 +286,20 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
             invalidateOptions = true;
         }
 
+        // Invalidate menu options if needed.
+        if (invalidateOptions) {
+            getActivity().invalidateOptionsMenu();
+        }
+
         // Rebuild the routes.
         final PreferenceScreen preferenceScreen = getPreferenceScreen();
+        if (preferenceScreen == null) {
+            return;
+        }
         preferenceScreen.removeAll();
 
         // Add all known remote display routes.
-        final int routeCount = mRouter.getRouteCount();
-        for (int i = 0; i < routeCount; i++) {
-            MediaRouter.RouteInfo route = mRouter.getRouteAt(i);
-            if (route.matchesTypes(MediaRouter.ROUTE_TYPE_REMOTE_DISPLAY)) {
-                preferenceScreen.addPreference(createRoutePreference(route));
-            }
-        }
+        addMediaRoutePreferences(getPrefContext(), mRouter, preferenceScreen);
 
         // Additional features for wifi display routes.
         if (mWifiDisplayStatus != null
@@ -297,10 +319,38 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
             }
         }
 
-        // Invalidate menu options if needed.
-        if (invalidateOptions) {
-            getActivity().invalidateOptionsMenu();
+        if (SettingsThemeHelper.isExpressiveTheme(requireContext())) {
+            updateZeroState(requireContext(), preferenceScreen);
         }
+    }
+
+    @VisibleForTesting
+    void addMediaRoutePreferences(Context context, MediaRouter router,
+            PreferenceScreen preferenceScreen) {
+        String shareCastPackage = context.getResources().getString(
+                com.android.internal.R.string.config_shareCastPackage);
+        String shareCastRouteId = context.getResources().getString(
+                com.android.internal.R.string.config_shareCastRouteId);
+
+        final int routeCount = router.getRouteCount();
+        for (int i = 0; i < routeCount; i++) {
+            MediaRouter.RouteInfo route = router.getRouteAt(i);
+            if (route.matchesTypes(MediaRouter.ROUTE_TYPE_REMOTE_DISPLAY)
+                    && !isShareCastRoute(route, shareCastPackage, shareCastRouteId)) {
+                preferenceScreen.addPreference(createRoutePreference(route));
+            }
+        }
+    }
+
+    private boolean isShareCastRoute(MediaRouter.RouteInfo route, String shareCastPackage,
+            String shareCastRouteId) {
+        String routeInfoId = route.getRouteId();
+        if (TextUtils.isEmpty(routeInfoId) || TextUtils.isEmpty(shareCastPackage)
+                || TextUtils.isEmpty(shareCastRouteId)) {
+            return false;
+        }
+        return routeInfoId.startsWith(shareCastPackage)
+                && routeInfoId.indexOf(shareCastRouteId, shareCastPackage.length()) >= 0;
     }
 
     private RoutePreference createRoutePreference(MediaRouter.RouteInfo route) {
@@ -774,6 +824,18 @@ public final class WifiDisplaySettings extends SettingsPreferenceFragment implem
         }
     }
 
+    @VisibleForTesting
+    static void updateZeroState(@NonNull Context context, @NonNull PreferenceScreen screen) {
+        if (screen.getPreferenceCount() > 0) {
+            return;
+        }
+        ZeroStatePreference preference = new ZeroStatePreference(context);
+        preference.setTitle(R.string.wifi_display_no_devices_found);
+        preference.setIcon(R.drawable.ic_cast_24dp);
+        screen.addPreference(preference);
+    }
+
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
             new BaseSearchIndexProvider(R.xml.wifi_display_settings);
 }
+// LINT.ThenChange(WifiDisplayScreen.kt)

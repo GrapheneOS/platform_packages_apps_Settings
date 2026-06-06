@@ -28,6 +28,8 @@ import android.os.Vibrator.VIBRATION_INTENSITY_OFF
 import android.provider.Settings.System.HAPTIC_FEEDBACK_ENABLED
 import android.provider.Settings.System.HAPTIC_FEEDBACK_INTENSITY
 import android.provider.Settings.System.HARDWARE_HAPTIC_FEEDBACK_INTENSITY
+import android.provider.Settings.System.KEYBOARD_VIBRATION_ENABLED
+import android.provider.Settings.System.KEYBOARD_VIBRATION_INTENSITY
 import android.provider.Settings.System.RING_VIBRATION_INTENSITY
 import android.provider.Settings.System.VIBRATE_ON
 import android.provider.Settings.System.VIBRATE_WHEN_RINGING
@@ -218,6 +220,12 @@ class VibrationIntensitySettingsStore(
                 // This is deprecated but should still reflect the intensity setting.
                 keyValueStoreDelegate.setInt(
                     HAPTIC_FEEDBACK_ENABLED,
+                    intensity?.let { if (it == VIBRATION_INTENSITY_OFF) State.OFF else State.ON },
+                )
+            }
+            KEYBOARD_VIBRATION_INTENSITY -> {
+                keyValueStoreDelegate.setInt(
+                    KEYBOARD_VIBRATION_ENABLED,
                     intensity?.let { if (it == VIBRATION_INTENSITY_OFF) State.OFF else State.ON },
                 )
             }

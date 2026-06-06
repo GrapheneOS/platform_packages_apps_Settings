@@ -17,39 +17,42 @@
 package com.android.settings.display.darkmode
 
 import android.app.settings.SettingsEnums
-import android.content.ContextWrapper
+import android.content.Context
+import android.content.Intent
 import android.os.PowerManager
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.Settings
 import com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY
-import com.android.settings.accessibility.Flags
-import com.android.settings.testutils2.SettingsCatalystTestCase
+import com.android.settingslib.PrimarySwitchPreference
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
+import org.junit.After
+import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
-import org.mockito.kotlin.stub
+import org.mockito.kotlin.never
+import org.mockito.kotlin.verify
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.shadows.ShadowLooper
 
-class DarkModeScreenTest : SettingsCatalystTestCase() {
-    private val mockPowerManager = mock<PowerManager>()
-    private val context =
-        object : ContextWrapper(ApplicationProvider.getApplicationContext()) {
-            override fun getSystemService(name: String): Any? =
-                when (name) {
-                    getSystemServiceName(PowerManager::class.java) -> mockPowerManager
-                    else -> super.getSystemService(name)
-                }
-        }
+@RunWith(AndroidJUnit4::class)
+class DarkModeScreenTest() {
+    @get:Rule val setFlagsRule = SetFlagsRule()
+    private val context = ApplicationProvider.getApplicationContext<Context>()
+    private val shadowPowerManager = shadowOf(context.getSystemService(PowerManager::class.java))!!
+    private val preferenceScreenCreator = DarkModeScreen(context)
 
-    override val preferenceScreenCreator = DarkModeScreen(context)
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_DARK_UI_MODE
-
-    override fun migration() {}
+    @After
+    fun cleanup() {
+        PowerSaveModeObservable.resetInstance()
+    }
 
     @Test
     fun key() {
@@ -79,57 +82,79 @@ class DarkModeScreenTest : SettingsCatalystTestCase() {
 
     @Test
     fun isEnabled_isTrue() {
-        mockPowerManager.stub { on { isPowerSaveMode } doReturn false }
+        shadowPowerManager.setIsPowerSaveMode(false)
 
         assertThat(preferenceScreenCreator.isEnabled(context)).isTrue()
     }
 
     @Test
-    fun isEnabled_isFalse() {
-        mockPowerManager.stub { on { isPowerSaveMode } doReturn true }
+    fun isEnabled_PowerSaveTrue_isTrue() {
+        shadowPowerManager.setIsPowerSaveMode(true)
 
-        assertThat(preferenceScreenCreator.isEnabled(context)).isFalse()
+        assertThat(preferenceScreenCreator.isEnabled(context)).isTrue()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_DARK_UI_MODE)
-    fun isIndexable_flagOn_isTrue() {
-        mockPowerManager.stub { on { isPowerSaveMode } doReturn false }
+    fun setSwitchEnabled_PowerSaveTrue_isFalse() {
+        shadowPowerManager.setIsPowerSaveMode(true)
+
+        val widget = preferenceScreenCreator.createAndBindWidget<PrimarySwitchPreference>(context)
+        val metadata =
+            object : PreferenceMetadata {
+                override val key: String
+                    get() = DarkModeScreen.KEY
+
+                override val purpose: Int
+                    get() = R.string.dark_ui_mode_purpose
+            }
+        preferenceScreenCreator.bind(widget, metadata)
+
+        assertThat(widget.isSwitchEnabled()).isFalse()
+    }
+
+    @Test
+    fun isIndexable_powerSaveModeOff_isTrue() {
+        shadowPowerManager.setIsPowerSaveMode(false)
 
         assertThat(preferenceScreenCreator.isIndexable(context)).isTrue()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_DARK_UI_MODE)
-    fun isIndexable_flagOn_isFalse() {
-        mockPowerManager.stub { on { isPowerSaveMode } doReturn true }
+    fun isIndexable_powerSaveModeOn_isTrue() {
+        shadowPowerManager.setIsPowerSaveMode(true)
 
-        assertThat(preferenceScreenCreator.isIndexable(context)).isFalse()
+        assertThat(preferenceScreenCreator.isIndexable(context)).isTrue()
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_CATALYST_DARK_UI_MODE)
-    fun isIndexable_flagOFF_isFalse() {
-        mockPowerManager.stub { on { isPowerSaveMode } doReturn false }
+    fun onStart_settingChanges_notifyPrefChange() {
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { preferenceScreenKey } doReturn preferenceScreenCreator.key
+                on { applicationContext } doReturn context
+            }
+        preferenceScreenCreator.onStart(mockLifecycleContext)
 
-        assertThat(preferenceScreenCreator.isIndexable(context)).isFalse()
+        context.sendBroadcast(Intent(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED))
+        ShadowLooper.idleMainLooper()
+
+        verify(mockLifecycleContext).notifyPreferenceChange(DarkModeScreen.KEY)
     }
 
     @Test
-    fun hasCompleteHierarchy_isFalse() {
-        assertThat(preferenceScreenCreator.hasCompleteHierarchy()).isFalse()
-    }
+    fun onStop_settingChanges_doNotNotifyPrefChange() {
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { preferenceScreenKey } doReturn preferenceScreenCreator.key
+                on { applicationContext } doReturn context
+            }
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+        preferenceScreenCreator.onStop(mockLifecycleContext)
 
-    @Test
-    @EnableFlags(Flags.FLAG_CATALYST_DARK_UI_MODE)
-    fun isFlagEnabled_isTrue() {
-        assertThat(preferenceScreenCreator.isFlagEnabled(context)).isTrue()
-    }
+        context.sendBroadcast(Intent(PowerManager.ACTION_POWER_SAVE_MODE_CHANGED))
+        ShadowLooper.idleMainLooper()
 
-    @Test
-    @DisableFlags(Flags.FLAG_CATALYST_DARK_UI_MODE)
-    fun isFlagEnabled_isFalse() {
-        assertThat(preferenceScreenCreator.isFlagEnabled(context)).isFalse()
+        verify(mockLifecycleContext, never()).notifyPreferenceChange(DarkModeScreen.KEY)
     }
 
     @Test
@@ -144,11 +169,12 @@ class DarkModeScreenTest : SettingsCatalystTestCase() {
     @Test
     fun getLaunchIntent_metadata_correctActivityWithExtraKey() {
         val underTest =
-            preferenceScreenCreator.getLaunchIntent(context, TestMetadata("preference_key"))!!
+            preferenceScreenCreator.getLaunchIntent(context, TestMetadata("preference_key", 0))!!
 
         assertThat(underTest.hasExtra(EXTRA_FRAGMENT_ARG_KEY)).isTrue()
         assertThat(underTest.getStringExtra(EXTRA_FRAGMENT_ARG_KEY)).isEqualTo("preference_key")
     }
 }
 
-private data class TestMetadata(override val key: String) : PreferenceMetadata
+private data class TestMetadata(override val key: String, override val purpose: Int) :
+    PreferenceMetadata

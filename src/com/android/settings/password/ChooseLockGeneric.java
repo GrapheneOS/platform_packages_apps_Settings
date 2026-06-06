@@ -27,8 +27,9 @@ import static android.app.admin.DevicePolicyResources.Strings.Settings.LOCK_SETT
 import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_IT_ADMIN_CANT_RESET_SCREEN_LOCK;
 import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_IT_ADMIN_CANT_RESET_SCREEN_LOCK_ACTION;
 import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_SCREEN_LOCK_SETUP_MESSAGE;
+import static android.app.admin.flags.Flags.useHardenedFrpActiveCheck;
 
-import static com.android.settings.biometrics.BiometricEnrollBase.BIOMETRIC_AUTH_REQUEST;
+import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_TIMEOUT;
 import static com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment.RESULT_FINISHED;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_CALLER_APP_NAME;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_CHOOSE_LOCK_SCREEN_DESCRIPTION;
@@ -38,6 +39,7 @@ import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_F
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_IS_CALLING_APP_ADMIN;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_REQUESTED_MIN_COMPLEXITY;
 import static com.android.settings.password.ChooseLockSettingsHelper.EXTRA_KEY_REQUEST_WRITE_REPAIR_MODE_PW;
+import static com.android.settings.password.metrics.LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT;
 
 import android.app.Activity;
 import android.app.Dialog;
@@ -45,10 +47,12 @@ import android.app.admin.DevicePolicyManager;
 import android.app.admin.DevicePolicyManager.PasswordComplexity;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.hardware.face.FaceManager;
 import android.hardware.fingerprint.FingerprintManager;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.storage.StorageManager;
@@ -63,7 +67,9 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
+import android.widget.Toolbar;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.StringRes;
@@ -74,6 +80,7 @@ import androidx.fragment.app.FragmentManager;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.TwoStatePreference;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.internal.widget.LockscreenCredential;
@@ -90,6 +97,11 @@ import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.flags.Flags;
+import com.android.settings.password.LockSettingsOnboardingProto.CredentialType;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingScreen;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.safetycenter.LockScreenSafetySource;
 import com.android.settings.search.SearchFeatureProvider;
 import com.android.settings.security.screenlock.AutoPinConfirmPreferenceController;
@@ -203,6 +215,15 @@ public class ChooseLockGeneric extends SettingsActivity {
         private LockscreenCredential mUnificationProfileCredential;
 
         @Nullable
+        private PatternVisiblePreferenceController mPatternVisiblePreferenceController;
+        @Nullable
+        private PinPrivacyPreferenceController mPinPrivacyPreferenceController;
+        @Nullable
+        private PowerButtonInstantLockPreferenceController
+                mPowerButtonInstantLockPreferenceController;
+        @Nullable
+        private LockAfterTimeoutPreferenceController mLockAfterTimeoutPreferenceController;
+        @Nullable
         private AutoPinConfirmPreferenceController mAutoPinConfirmPreferenceController;
 
         /**
@@ -230,6 +251,9 @@ public class ChooseLockGeneric extends SettingsActivity {
         private int mExtraLockScreenDescriptionResId;
         private boolean mWaitingForBiometricEnrollment = false;
         private boolean mEnrollFingerPrintOnly = false;
+
+        @Nullable
+        protected LockSettingsOnboardingHelper mOnboardingHelper;
 
         private final ArrayList<AbstractPreferenceController> mUnlockSettingsControllers =
                 new ArrayList<>();
@@ -310,6 +334,28 @@ public class ChooseLockGeneric extends SettingsActivity {
                 mWaitingForConfirmation = savedInstanceState.getBoolean(WAITING_FOR_CONFIRMATION);
                 mUserPassword = savedInstanceState.getParcelable(
                         ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD);
+                mOnboardingHelper = LockSettingsOnboardingHelper.fromBundle(savedInstanceState);
+            }
+
+            if (mOnboardingHelper == null) {
+                mOnboardingHelper = LockSettingsOnboardingHelper.fromIntent(intent);
+            }
+
+            if (mOnboardingHelper == null) {
+                // A null mOnboardingHelper implies this is the entry point of the onboarding flow,
+                // making this activity responsible for the metrics upload.
+                mOnboardingHelper = LockSettingsOnboardingHelper.create(intent, mUserId,
+                        getCredentialTypeByScreenLockType(getCurrentScreenLockType()));
+            }
+
+            if (mOnboardingHelper != null) {
+                if (mOnboardingHelper.getFlowStartTime() <= 0) {
+                    mOnboardingHelper.setFlowStartTime(SystemClock.elapsedRealtime());
+                }
+                mOnboardingHelper.setScreenStartTime(SystemClock.elapsedRealtime());
+                mOnboardingHelper.setScreenId(OnboardingScreen.SCREEN_CHOOSE_LOCK_GENERIC_VALUE);
+                mOnboardingHelper.setTrampolineScreen(
+                        intent.getIntExtra(LockPatternUtils.PASSWORD_TYPE_KEY, -1) != -1);
             }
 
             // a) If this is started from other user, use that user id.
@@ -361,6 +407,16 @@ public class ChooseLockGeneric extends SettingsActivity {
                 }
             }
             addHeaderView();
+
+            requireActivity().getOnBackPressedDispatcher().addCallback(this,
+                    new OnBackPressedCallback(true) {
+                        @Override
+                        public void handleOnBackPressed() {
+                            addOnboardingAction(OnboardingAction.ACTION_CANCEL_VALUE);
+                            uploadMetrics(RESULT_CANCELED, true /* addScreenInfo */);
+                            requireActivity().finish();
+                        }
+                    });
         }
 
         @Override
@@ -418,7 +474,11 @@ public class ChooseLockGeneric extends SettingsActivity {
 
             // Can only run during setup if factory reset protection has already been cleared
             // or if the device does not support FRP.
-            return (pdbm == null || pdbm.getDataBlockSize() == 0);
+            if (useHardenedFrpActiveCheck()) {
+                return (pdbm == null || !pdbm.isFactoryResetProtectionActive());
+            } else {
+                return (pdbm == null || pdbm.getDataBlockSize() == 0);
+            }
         }
 
         protected Class<? extends ChooseLockGeneric.InternalActivity> getInternalActivityClass() {
@@ -467,6 +527,7 @@ public class ChooseLockGeneric extends SettingsActivity {
         @Override
         public boolean onPreferenceTreeClick(Preference preference) {
             writePreferenceClickMetric(preference);
+            addOnboardingActionByPreference(preference);
 
             final String key = preference.getKey();
             if (!isUnlockMethodSecure(key) && mLockPatternUtils.isSecure(mUserId)) {
@@ -514,9 +575,51 @@ public class ChooseLockGeneric extends SettingsActivity {
             }
         }
 
+        protected int getCredentialTypeByScreenLockType(ScreenLockType lock) {
+            if (lock == null) {
+                return CredentialType.UNKNOWN_TYPE_VALUE;
+            }
+            return switch (lock) {
+                case NONE -> CredentialType.NONE_VALUE;
+                case SWIPE -> CredentialType.SWIPE_VALUE;
+                case PATTERN -> CredentialType.PATTERN_VALUE;
+                case PIN -> CredentialType.PIN_VALUE;
+                case PASSWORD -> CredentialType.PASSWORD_VALUE;
+                case MANAGED -> CredentialType.MANAGED_VALUE;
+                default -> CredentialType.UNKNOWN_TYPE_VALUE;
+            };
+        }
+
+        protected void uploadMetrics(int resultCode, boolean addScreenInfo) {
+            if (mOnboardingHelper != null) {
+                mOnboardingHelper.uploadMetrics(
+                        resultCode,
+                        getCredentialTypeByScreenLockType(getCurrentScreenLockType()),
+                        addScreenInfo);
+            }
+        }
+
+        protected void addOnboardingAction(int action) {
+            if (mOnboardingHelper != null) {
+                mOnboardingHelper.addAction(action);
+            }
+        }
+
         @Override
         public void onActivityResult(int requestCode, int resultCode, Intent data) {
             super.onActivityResult(requestCode, resultCode, data);
+            if (mOnboardingHelper != null && data != null
+                    && data.hasExtra(EXTRA_KEY_ONBOARDING_EVENT)) {
+                byte[] eventBytes = data.getByteArrayExtra(EXTRA_KEY_ONBOARDING_EVENT);
+                final LockSettingsOnboardingEvent eventFromData = eventBytes != null
+                        ? LockSettingsOnboardingEvent.fromByteArray(eventBytes)
+                        : data.getParcelableExtra(EXTRA_KEY_ONBOARDING_EVENT,
+                                LockSettingsOnboardingEvent.class);
+                if (eventFromData != null) {
+                    mOnboardingHelper.setOnboardingEvent(eventFromData);
+                }
+            }
+
             mWaitingForConfirmation = false;
             mWaitingForActivityResult = false;
             if (requestCode == CONFIRM_EXISTING_REQUEST && resultCode == Activity.RESULT_OK) {
@@ -529,20 +632,10 @@ public class ChooseLockGeneric extends SettingsActivity {
                         Utils.requestBiometricAuthenticationForMandatoryBiometrics(getActivity(),
                                 false /* biometricsAuthenticationRequested */,
                                 mUserId);
-                if (android.hardware.biometrics.Flags.bpFallbackOptions()) {
-                    if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
-                        Utils.launchBiometricPromptForMandatoryBiometrics(this,
-                                BIOMETRIC_AUTH_REQUEST,
-                                mUserId, true /* hideBackground */);
-                    }
-                } else if (biometricAuthStatus == Utils.BiometricStatus.OK) {
+                if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
                     Utils.launchBiometricPromptForMandatoryBiometrics(this,
                             BIOMETRIC_AUTH_REQUEST,
                             mUserId, true /* hideBackground */);
-                } else if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
-                    IdentityCheckBiometricErrorDialog
-                            .showBiometricErrorDialogAndFinishActivityOnDismiss(getActivity(),
-                                    biometricAuthStatus);
                 }
             } else if (requestCode == BIOMETRIC_AUTH_REQUEST) {
                 if (resultCode == Activity.RESULT_OK) {
@@ -553,6 +646,7 @@ public class ChooseLockGeneric extends SettingsActivity {
                             .showBiometricErrorDialogAndFinishActivityOnDismiss(getActivity(),
                                     Utils.BiometricStatus.LOCKOUT);
                 } else {
+                    uploadMetrics(resultCode, false /* addScreenInfo */);
                     finish();
                 }
             } else if (requestCode == CHOOSE_LOCK_REQUEST) {
@@ -567,6 +661,7 @@ public class ChooseLockGeneric extends SettingsActivity {
                         getActivity().setResult(RESULT_CANCELED, data);
                     }
                 }
+                uploadMetrics(resultCode, false /* addScreenInfo */);
                 finish();
             } else if (requestCode == CHOOSE_LOCK_BEFORE_BIOMETRIC_REQUEST
                     && resultCode == BiometricEnrollBase.RESULT_FINISHED) {
@@ -583,17 +678,20 @@ public class ChooseLockGeneric extends SettingsActivity {
                 // Forward the target user id to fingerprint setup page.
                 intent.putExtra(Intent.EXTRA_USER_ID, mUserId);
                 startActivity(intent);
+                uploadMetrics(resultCode, false /* addScreenInfo */);
                 finish();
             } else if (requestCode == SKIP_FINGERPRINT_REQUEST) {
                 if (resultCode != RESULT_CANCELED) {
                     getActivity().setResult(
                             resultCode == RESULT_FINISHED ? RESULT_OK : resultCode, data);
+                    uploadMetrics(resultCode, false /* addScreenInfo */);
                     finish();
                 }
             } else if (requestCode == SearchFeatureProvider.REQUEST_CODE) {
                 return;
             } else {
                 getActivity().setResult(Activity.RESULT_CANCELED);
+                uploadMetrics(Activity.RESULT_CANCELED, false /* addScreenInfo */);
                 finish();
             }
         }
@@ -617,6 +715,9 @@ public class ChooseLockGeneric extends SettingsActivity {
             if (mUserPassword != null) {
                 outState.putParcelable(ChooseLockSettingsHelper.EXTRA_KEY_PASSWORD,
                         mUserPassword.duplicate());
+            }
+            if (mOnboardingHelper != null) {
+                mOnboardingHelper.saveInstanceState(outState);
             }
         }
 
@@ -707,16 +808,22 @@ public class ChooseLockGeneric extends SettingsActivity {
         }
 
         private void buildUnlockSettingsPreferenceControllers() {
-            mUnlockSettingsControllers.add(new PatternVisiblePreferenceController(
-                    getContext(), mUserId, mLockPatternUtils));
-            mUnlockSettingsControllers.add(new PinPrivacyPreferenceController(
-                    getContext(), mUserId, mLockPatternUtils));
-            mUnlockSettingsControllers.add(new PowerButtonInstantLockPreferenceController(
-                    getContext(), mUserId, mLockPatternUtils));
-            mUnlockSettingsControllers.add(new LockAfterTimeoutPreferenceController(
-                    getContext(), mUserId, mLockPatternUtils));
+            mPatternVisiblePreferenceController = new PatternVisiblePreferenceController(
+                    getContext(), mUserId, mLockPatternUtils);
+            mPinPrivacyPreferenceController = new PinPrivacyPreferenceController(
+                    getContext(), mUserId, mLockPatternUtils);
+            mPowerButtonInstantLockPreferenceController =
+                    new PowerButtonInstantLockPreferenceController(
+                            getContext(), mUserId, mLockPatternUtils);
+            mLockAfterTimeoutPreferenceController = new LockAfterTimeoutPreferenceController(
+                    getContext(), mUserId, mLockPatternUtils);
             mAutoPinConfirmPreferenceController = new AutoPinConfirmPreferenceController(
                     getContext(), mUserId, mLockPatternUtils, this);
+
+            mUnlockSettingsControllers.add(mPatternVisiblePreferenceController);
+            mUnlockSettingsControllers.add(mPinPrivacyPreferenceController);
+            mUnlockSettingsControllers.add(mPowerButtonInstantLockPreferenceController);
+            mUnlockSettingsControllers.add(mLockAfterTimeoutPreferenceController);
             mUnlockSettingsControllers.add(mAutoPinConfirmPreferenceController);
         }
 
@@ -841,16 +948,20 @@ public class ChooseLockGeneric extends SettingsActivity {
             }
         }
 
+        @Nullable
         private String getKeyForCurrent() {
+            ScreenLockType lock = getCurrentScreenLockType();
+            return lock != null ? lock.preferenceKey : null;
+        }
+
+        protected ScreenLockType getCurrentScreenLockType() {
             final int credentialOwner = UserManager.get(getContext())
                     .getCredentialOwnerProfile(mUserId);
             if (mLockPatternUtils.isLockScreenDisabled(credentialOwner)) {
-                return ScreenLockType.NONE.preferenceKey;
+                return ScreenLockType.NONE;
             }
-            ScreenLockType lock =
-                    ScreenLockType.fromQuality(
-                            mLockPatternUtils.getKeyguardStoredPasswordQuality(credentialOwner));
-            return lock != null ? lock.preferenceKey : null;
+            return ScreenLockType.fromQuality(
+                    mLockPatternUtils.getKeyguardStoredPasswordQuality(credentialOwner));
         }
 
         /***
@@ -894,6 +1005,12 @@ public class ChooseLockGeneric extends SettingsActivity {
                             .setForBiometrics(mForBiometrics)
                             .setUserId(mUserId)
                             .setRequestGatekeeperPasswordHandle(mRequestGatekeeperPasswordHandle);
+            if (android.app.supervision.flags.Flags.enableSupervisionSettingsUiUpdates()) {
+                builder.setForSupervisionReset(
+                        getIntent().getBooleanExtra(
+                                ChooseLockPassword.EXTRA_KEY_FOR_SUPERVISION_RESET,
+                                false));
+            }
             if (mUserPassword != null) {
                 builder.setPassword(mUserPassword);
             }
@@ -949,6 +1066,12 @@ public class ChooseLockGeneric extends SettingsActivity {
                     mWaitingForActivityResult = true;
                 }
                 intent.putExtra(EXTRA_CHOOSE_LOCK_GENERIC_EXTRAS, getIntent().getExtras());
+
+                if (mOnboardingHelper != null) {
+                    intent = mOnboardingHelper.intentWithOnBoardingEvent(intent);
+                    mWaitingForActivityResult = true;
+                }
+
                 // If the caller requested Gatekeeper Password Handle to be returned, we assume it
                 // came from biometric enrollment. onActivityResult will put the LockSettingsService
                 // into the extras and launch biometric enrollment. This should be cleaned up,
@@ -973,6 +1096,8 @@ public class ChooseLockGeneric extends SettingsActivity {
                 mLockPatternUtils.setLockScreenDisabled(disabled, mUserId);
                 getActivity().setResult(Activity.RESULT_OK);
                 LockScreenSafetySource.onLockScreenChange(getContext());
+
+                uploadMetrics(RESULT_FINISHED, true /* addScreenInfo */);
                 finish();
             }
         }
@@ -999,6 +1124,12 @@ public class ChooseLockGeneric extends SettingsActivity {
             if (!getActivity().isChangingConfigurations()
                     && !mWaitingForConfirmation && !mWaitingForActivityResult && hasCredential
                     && !mWaitingForBiometricEnrollment) {
+                // Check if the flow is being interrupted (e.g., screen off) rather than finished
+                // normally.
+                if (!requireActivity().isFinishing()) {
+                    // Upload metrics with a timeout result to track abandoned flows.
+                    uploadMetrics(RESULT_TIMEOUT, true /* addScreenInfo */);
+                }
                 getActivity().finish();
             }
         }
@@ -1014,6 +1145,18 @@ public class ChooseLockGeneric extends SettingsActivity {
             System.gc();
             System.runFinalization();
             System.gc();
+        }
+
+        @Override
+        public void onViewCreated(@NonNull View view,
+                @Nullable Bundle savedInstanceState) {
+            super.onViewCreated(view, savedInstanceState);
+            Toolbar toolbar = requireActivity().findViewById(com.android.settings.R.id.action_bar);
+            if (toolbar != null) {
+                toolbar.setNavigationOnClickListener(v -> {
+                    requireActivity().onBackPressed();
+                });
+            }
         }
 
         @Override
@@ -1186,6 +1329,77 @@ public class ChooseLockGeneric extends SettingsActivity {
                     FactoryResetProtectionWarningDialog.newInstance(
                             title, message, unlockMethodToSet);
             dialog.show(getChildFragmentManager(), TAG_FRP_WARNING_DIALOG);
+            addOnboardingAction(
+                    OnboardingAction.ACTION_REMOVE_LOCK_DIALOG_SHOWN_VALUE);
+        }
+
+        private void addOnboardingActionByPreference(Preference preference) {
+            if (mOnboardingHelper == null || mOnboardingHelper.isTrampolineScreen()) {
+                return;
+            }
+            final String key = preference.getKey();
+            if (key == null) {
+                return;
+            }
+
+            // Check lock setting options actions
+            if (preference instanceof TwoStatePreference) {
+                if (mPatternVisiblePreferenceController != null
+                        && key.equals(mPatternVisiblePreferenceController.getPreferenceKey())) {
+                    addOnboardingAction(((TwoStatePreference) preference).isChecked()
+                            ? OnboardingAction.ACTION_MAKE_PATTERN_VISIBLE_ON_VALUE
+                            : OnboardingAction.ACTION_MAKE_PATTERN_VISIBLE_OFF_VALUE);
+                    return;
+                } else if (mAutoPinConfirmPreferenceController != null
+                        && key.equals(mAutoPinConfirmPreferenceController.getPreferenceKey())) {
+                    addOnboardingAction(((TwoStatePreference) preference).isChecked()
+                            ? OnboardingAction.ACTION_AUTO_CONFIRM_UNLOCK_ON_VALUE
+                            : OnboardingAction.ACTION_AUTO_CONFIRM_UNLOCK_OFF_VALUE);
+                    return;
+                } else if (mPinPrivacyPreferenceController != null
+                        && key.equals(mPinPrivacyPreferenceController.getPreferenceKey())) {
+                    addOnboardingAction(((TwoStatePreference) preference).isChecked()
+                            ? OnboardingAction.ACTION_ENHANCED_PIN_PRIVACY_ON_VALUE
+                            : OnboardingAction.ACTION_ENHANCED_PIN_PRIVACY_OFF_VALUE);
+                    return;
+                } else if (mPowerButtonInstantLockPreferenceController != null
+                        && key.equals(
+                        mPowerButtonInstantLockPreferenceController.getPreferenceKey())) {
+                    addOnboardingAction(((TwoStatePreference) preference).isChecked()
+                            ? OnboardingAction.ACTION_POWER_BTN_INSTANT_LOCKS_ON_VALUE
+                            : OnboardingAction.ACTION_POWER_BTN_INSTANT_LOCKS_OFF_VALUE);
+                    return;
+                }
+            }
+            if (mLockAfterTimeoutPreferenceController != null
+                    && key.equals(mLockAfterTimeoutPreferenceController.getPreferenceKey())) {
+                addOnboardingAction(
+                        OnboardingAction.ACTION_LOCK_AFTER_SCREEN_TIMEOUT_VALUE);
+                return;
+            }
+
+            // Check "choose lock" actions.
+            ScreenLockType lock = ScreenLockType.fromKey(key);
+            if (lock != null) {
+                switch (lock) {
+                    case NONE ->
+                        addOnboardingAction(
+                                OnboardingAction.ACTION_CHOOSE_LOCK_NONE_VALUE);
+                    case SWIPE ->
+                        addOnboardingAction(
+                                OnboardingAction.ACTION_CHOOSE_LOCK_SWIPE_VALUE);
+                    case PATTERN ->
+                        addOnboardingAction(
+                                OnboardingAction.ACTION_CHOOSE_LOCK_PATTERN_VALUE);
+                    case PIN ->
+                        addOnboardingAction(
+                                OnboardingAction.ACTION_CHOOSE_LOCK_PIN_VALUE);
+                    case PASSWORD ->
+                        addOnboardingAction(
+                                OnboardingAction.ACTION_CHOOSE_LOCK_PASSWORD_VALUE);
+                    default -> { }
+                }
+            }
         }
 
         public static class FactoryResetProtectionWarningDialog extends InstrumentedDialogFragment {
@@ -1223,12 +1437,30 @@ public class ChooseLockGeneric extends SettingsActivity {
                         .setMessage(args.getInt(ARG_MESSAGE_RES))
                         .setPositiveButton(R.string.unlock_disable_frp_warning_ok,
                                 (dialog, whichButton) -> {
+                                    ((ChooseLockGenericFragment) getParentFragment())
+                                            .addOnboardingAction(
+                                                    OnboardingAction
+                                                            .ACTION_REMOVE_LOCK_DIALOG_OK_VALUE);
                                     String unlockMethod = args.getString(ARG_UNLOCK_METHOD_TO_SET);
                                     ((ChooseLockGenericFragment) getParentFragment())
                                             .setUnlockMethod(unlockMethod);
                                 })
-                        .setNegativeButton(R.string.cancel, (dialog, whichButton) -> dismiss())
+                        .setNegativeButton(R.string.cancel, (dialog, whichButton) -> {
+                            ((ChooseLockGenericFragment) getParentFragment())
+                                    .addOnboardingAction(
+                                            OnboardingAction
+                                                    .ACTION_REMOVE_LOCK_DIALOG_CANCEL_VALUE);
+                            dismiss();
+                        })
                         .create();
+            }
+
+            @Override
+            public void onCancel(@NonNull DialogInterface dialog) {
+                super.onCancel(dialog);
+                ((ChooseLockGenericFragment) getParentFragment())
+                        .addOnboardingAction(
+                                OnboardingAction.ACTION_REMOVE_LOCK_DIALOG_CANCEL_VALUE);
             }
 
             @Override

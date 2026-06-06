@@ -141,7 +141,7 @@ public class BubblePreferenceController extends NotificationPreferenceController
     }
 
     private boolean isEnabled() {
-        return BubbleHelper.isEnabledSystemWide(mContext);
+        return BubbleHelper.isEnabledUserWide(mContext);
     }
 
     /**

@@ -30,14 +30,19 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceSummaryProvider
+import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SwitchPreference
 
-// LINT.IfChange
 class OneFingerPanningSwitchPreference :
-    SwitchPreference(KEY, R.string.accessibility_magnification_one_finger_panning_title),
+    SwitchPreference(
+        KEY,
+        R.string.accessibility_single_finger_panning_enabled_purpose,
+        R.string.accessibility_magnification_one_finger_panning_title,
+    ),
     PreferenceSummaryProvider,
     PreferenceAvailabilityProvider,
     PreferenceLifecycleProvider,
@@ -67,11 +72,32 @@ class OneFingerPanningSwitchPreference :
 
     override fun getWritePermissions(context: Context) = SettingsSecureStore.getWritePermissions()
 
+    override fun getReadPermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int = ReadWritePermit.ALLOW
+
+    override fun getWritePermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int? = ReadWritePermit.ALLOW
+
+    override val availabilityDescription =
+        "The device must not be during setup, must support the one finger panning gesture, and must support window magnification."
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
     override fun isAvailable(context: Context): Boolean {
         return Flags.enableMagnificationOneFingerPanningGesture() &&
-                !context.isInSetupWizard() &&
-                context.isWindowMagnificationSupported()
+            !context.isInSetupWizard() &&
+            context.isWindowMagnificationSupported()
     }
+
+    override fun getEnabledDescription(): String = "Screen magnification must be set to full screen or both."
+
+    override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
     override fun isEnabled(context: Context): Boolean {
         @MagnificationCapabilities.MagnificationMode
@@ -95,15 +121,22 @@ class OneFingerPanningSwitchPreference :
 
     companion object {
         const val KEY = Settings.Secure.ACCESSIBILITY_SINGLE_FINGER_PANNING_ENABLED
+
+        fun isOneFingerPanningEnabled(context: Context): Boolean {
+            return context.dataStore.getBoolean(KEY) == true
+        }
+
         private val Context.dataStore: KeyValueStore
-            get() = SettingsSecureStore.get(this).apply {
-                setDefaultValue(
-                    KEY,
-                    this@dataStore.getResources().getBoolean(
-                        com.android.internal.R.bool.config_enable_a11y_magnification_single_panning
+            get() =
+                SettingsSecureStore.get(this).apply {
+                    setDefaultValue(
+                        KEY,
+                        this@dataStore.getResources()
+                            .getBoolean(
+                                com.android.internal.R.bool
+                                    .config_enable_a11y_magnification_single_panning
+                            ),
                     )
-                )
-            }
+                }
     }
 }
-// LINT.ThenChange(/src/com/android/settings/accessibility/screenmagnification/OneFingerPanningPreferenceController.java)

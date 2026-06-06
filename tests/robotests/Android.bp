@@ -51,7 +51,7 @@ android_robolectric_test {
         "src/**/*.kt",
     ],
 
-    // test_suites attribute is not needed. This module will be configured in ATP GCL file.
+    test_suites: ["general-tests"],
 
     static_libs: [
         "Robolectric_shadows_androidx_fragment_upstream",
@@ -62,17 +62,22 @@ android_robolectric_test {
         "SettingsLibPreference-testutils",
         "Settings_robolectric_meta_service_file",
         "aconfig_settings_flags_lib",
+        "aconfig_settingslib_flags_java_lib",
         "android.webkit.flags-aconfig-java",
         "androidx.lifecycle_lifecycle-runtime-testing",
         "androidx.test.core",
         "androidx.test.espresso.core",
         "androidx.test.ext.junit",
+        "androidx.test.ext.truth",
         "androidx.test.rules",
         "androidx.test.runner",
         "com_android_server_accessibility_flags_lib",
         "flag-junit",
         "flag-junit-base",
         "kotlin-test",
+        "kotlin-reflect",
+        "kotlinx_serialization_core",
+        "kotlinx_serialization_json",
         "mockito-robolectric-prebuilt", // mockito deps order matters!
         "mockito-kotlin2",
         "notification_flags_lib",
@@ -80,12 +85,18 @@ android_robolectric_test {
         "testables",
         "android.app.flags-aconfig-java",
         "com_android_systemui_flags_lib",
+        "device_policy_aconfig_flags_lib",
+        "androidx.test.espresso.intents",
+        "androidx.compose.ui_ui-test-junit4",
+        "androidx.compose.ui_ui-test-manifest",
+        "androidx.compose.runtime_runtime",
     ],
 
     libs: [
         "android.test.mock.impl",
         "framework-virtualization.stubs.system",
         "ims-common",
+        "telephony-common",
     ],
 
     associates: [
@@ -114,7 +125,22 @@ android_robolectric_test {
         "SettingsLib-search",
     ],
 
+    data: [
+        ":SettingsApiContractFile",
+    ],
+
     strict_mode: false,
+}
+
+java_library {
+    name: "DSAutoRotateSetting-testutils",
+    srcs: [
+        "src/com/android/settings/testutils/DeviceStateAutoRotateSettingTestUtils.java",
+    ],
+    libs: [
+        "mockito-target-extended",
+    ],
+    test_only: true,
 }
 
 java_library {

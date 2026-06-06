@@ -97,14 +97,6 @@ public class SetupFingerprintEnrollFindSensorTest {
         assertThat(appliedThemes.contains("SetupWizardPartnerResource")).isTrue();
     }
 
-    @Test
-    public void fingerprintEnroll_showsAlert_setAlertDialogTheme() {
-        final AlertDialog alertDialog = setupAlertDialog();
-
-        assertThat(alertDialog.getContext().getThemeResId()).isEqualTo(
-                R.style.Theme_AlertDialog);
-    }
-
     private AlertDialog setupAlertDialog() {
         PartnerCustomizationLayout layout = mActivity.findViewById(R.id.setup_wizard_layout);
         layout.getMixin(FooterBarMixin.class).getSecondaryButtonView().performClick();

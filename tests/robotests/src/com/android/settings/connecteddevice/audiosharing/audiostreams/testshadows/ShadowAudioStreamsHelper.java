@@ -41,7 +41,7 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
 
-@Implements(value = AudioStreamsHelper.class, callThroughByDefault = true)
+@Implements(value = AudioStreamsHelper.class)
 public class ShadowAudioStreamsHelper {
     private static AudioStreamsHelper sMockHelper;
     @Nullable private static CachedBluetoothDevice sCachedBluetoothDevice;
@@ -78,6 +78,11 @@ public class ShadowAudioStreamsHelper {
     public Map<Integer, LocalBluetoothLeBroadcastSourceState> getConnectedBroadcastIdAndState(
             boolean hysteresisModeFixAvailable) {
         return sMockHelper.getConnectedBroadcastIdAndState(hysteresisModeFixAvailable);
+    }
+
+    @Implementation
+    public String getProgramInfo(int broadcastId) {
+        return sMockHelper.getProgramInfo(broadcastId);
     }
 
     @Implementation

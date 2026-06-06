@@ -319,12 +319,14 @@
 
     <!-- Phase 2 options for PEAP -->
     <string-array name="wifi_peap_phase2_entries">
+        <item>@string/wifi_eap_phase2_automatic</item>
         <item>MSCHAPV2</item>
         <item>GTC</item>
     </string-array>
 
     <!-- Type of EAP method when EAP SIM, AKA, AKA' are supported -->
     <string-array name="wifi_peap_phase2_entries_with_sim_auth">
+        <item>@string/wifi_eap_phase2_automatic</item>
         <item translatable="false">MSCHAPV2</item>
         <item translatable="false">GTC</item>
         <item translatable="false">SIM</item>
@@ -334,6 +336,7 @@
 
     <!-- Phase 2 options for TTLS -->
     <string-array name="wifi_ttls_phase2_entries">
+        <item>@string/wifi_eap_phase2_automatic</item>
         <item>PAP</item>
         <item>MSCHAP</item>
         <item>MSCHAPV2</item>
@@ -610,24 +613,6 @@
         <item>Accessibility volume</item>
     </string-array>
 
-    <!-- Keys for the list of accessibility auto click xml. -->
-    <string-array name="accessibility_autoclick_control_selector_keys" translatable="false">
-        <item>accessibility_control_autoclick_default</item>
-        <item>accessibility_control_autoclick_200ms</item>
-        <item>accessibility_control_autoclick_600ms</item>
-        <item>accessibility_control_autoclick_1sec</item>
-        <item>accessibility_control_autoclick_custom</item>
-    </string-array>
-
-    <!-- Values for the list of accessibility auto click, pairs to Keys . -->
-    <integer-array name="accessibility_autoclick_selector_values" translatable="false">
-        <item>0</item>
-        <item>200</item>
-        <item>600</item>
-        <item>1000</item>
-        <item>2000</item>
-    </integer-array>
-
     <!-- Keys for the list of accessibility timeouts xml. -->
     <string-array name="accessibility_timeout_control_selector_keys" translatable="false">
         <item>accessibility_control_timeout_default</item>
@@ -655,27 +640,6 @@
         <item>@string/accessibility_timeout_2mins</item>
     </string-array>
 
-    <!-- Titles for the list of long press timeout options. -->
-    <string-array name="long_press_timeout_selector_titles">
-        <!-- A title for the option for short long-press timeout [CHAR LIMIT=25] -->
-        <item>Short</item>
-        <!-- A title for the option for medium long-press timeout [CHAR LIMIT=25] -->
-        <item>Medium</item>
-        <!-- A title for the option for long long-press timeout [CHAR LIMIT=25] -->
-        <item>Long</item>
-    </string-array>
-
-    <!-- Avoid the gender issue, create the new fork of the string long_press_timeout_selector_titles -->
-    <!-- Titles for the list of long press timeout options in preference. -->
-    <string-array name="long_press_timeout_selector_list_titles">
-        <!-- A title for the option for short long-press timeout [CHAR LIMIT=25] -->
-        <item>Short</item>
-        <!-- A title for the option for medium long-press timeout [CHAR LIMIT=25] -->
-        <item>Medium</item>
-        <!-- A title for the option for long long-press timeout [CHAR LIMIT=25] -->
-        <item>Long</item>
-    </string-array>
-
     <!-- Ethernet IP settings. -->
     <!-- Note that adding/removing/moving the items will need ethernet settings code change. -->
     <string-array name="ethernet_ip_settings">
@@ -685,12 +649,32 @@
         <item>Static</item>
     </string-array>
 
+    <!--
+     Titles for the list of long press timeout options in preference.
+     The option's title should match the order defined in long_press_timeout_selector_int_values array
+    -->
+    <string-array name="long_press_timeout_selector_list_titles" translatable="false">
+        <item>@string/accessibility_long_press_timeout_option_short</item>
+        <item>@string/accessibility_long_press_timeout_option_medium</item>
+        <item>@string/accessibility_long_press_timeout_option_long</item>
+    </string-array>
+
     <!-- Values for the list of long press timeout options. -->
     <string-array name="long_press_timeout_selector_values" translatable="false">
         <item>400</item>
         <item>1000</item>
         <item>1500</item>
     </string-array>
+
+    <!-- Values for the list of long press timeout options. -->
+    <integer-array name="long_press_timeout_selector_int_values" translatable="false">
+        <item>@integer/long_press_timeout_short</item>
+        <item>@integer/long_press_timeout_medium</item>
+        <item>@integer/long_press_timeout_long</item>
+    </integer-array>
+    <integer name="long_press_timeout_short">400</integer>
+    <integer name="long_press_timeout_medium">1000</integer>
+    <integer name="long_press_timeout_long">1500</integer>
 
     <!-- Titles for captioning typeface preference. [CHAR LIMIT=35] -->
     <string-array name="captioning_typeface_selector_titles">
@@ -838,6 +822,90 @@
         <item>0xFFFFFFAA</item>
     </integer-array>
 
+    <!-- Titles for captioning color preference including none. The content is the same as captioning_color_selector_title with an addition of color none. -->
+    <string-array name="captioning_color_selector_including_transparent_titles" translatable="false" >
+        <item>@string/color_none</item>
+        <item>@string/color_unspecified</item>
+        <item>@string/color_white</item>
+        <item>@string/color_black</item>
+        <item>@string/color_red</item>
+        <item>@string/color_yellow</item>
+        <item>@string/color_green</item>
+        <item>@string/color_cyan</item>
+        <item>@string/color_blue</item>
+        <item>@string/color_magenta</item>
+    </string-array>
+
+    <!-- Values for captioning color preference including none. The content is the same as captioning_color_selector_values with an addition of color none. -->
+    <integer-array name="captioning_color_selector_including_transparent_values" translatable="false" >
+        <item>0x00000000</item>
+        <item>0x00FFFFFF</item>
+        <item>0xFFFFFFFF</item>
+        <item>0xFF000000</item>
+        <item>0xFFFF0000</item>
+        <item>0xFFFFFF00</item>
+        <item>0xFF00FF00</item>
+        <item>0xFF00FFFF</item>
+        <item>0xFF0000FF</item>
+        <item>0xFFFF00FF</item>
+        <item>0xFF000055</item>
+        <item>0xFF0000AA</item>
+        <item>0xFF005500</item>
+        <item>0xFF005555</item>
+        <item>0xFF0055AA</item>
+        <item>0xFF0055FF</item>
+        <item>0xFF00AA00</item>
+        <item>0xFF00AA55</item>
+        <item>0xFF00AAAA</item>
+        <item>0xFF00AAFF</item>
+        <item>0xFF00FF55</item>
+        <item>0xFF00FFAA</item>
+        <item>0xFF550000</item>
+        <item>0xFF550055</item>
+        <item>0xFF5500AA</item>
+        <item>0xFF5500FF</item>
+        <item>0xFF555500</item>
+        <item>0xFF555555</item>
+        <item>0xFF5555AA</item>
+        <item>0xFF5555FF</item>
+        <item>0xFF55AA00</item>
+        <item>0xFF55AA55</item>
+        <item>0xFF55AAAA</item>
+        <item>0xFF55AAFF</item>
+        <item>0xFF55FF00</item>
+        <item>0xFF55FF55</item>
+        <item>0xFF55FFAA</item>
+        <item>0xFF55FFFF</item>
+        <item>0xFFAA0000</item>
+        <item>0xFFAA0055</item>
+        <item>0xFFAA00AA</item>
+        <item>0xFFAA00FF</item>
+        <item>0xFFAA5500</item>
+        <item>0xFFAA5555</item>
+        <item>0xFFAA55AA</item>
+        <item>0xFFAA55FF</item>
+        <item>0xFFAAAA00</item>
+        <item>0xFFAAAA55</item>
+        <item>0xFFAAAAAA</item>
+        <item>0xFFAAAAFF</item>
+        <item>0xFFAAFF00</item>
+        <item>0xFFAAFF55</item>
+        <item>0xFFAAFFAA</item>
+        <item>0xFFAAFFFF</item>
+        <item>0xFFFF0055</item>
+        <item>0xFFFF00AA</item>
+        <item>0xFFFF5500</item>
+        <item>0xFFFF5555</item>
+        <item>0xFFFF55AA</item>
+        <item>0xFFFF55FF</item>
+        <item>0xFFFFAA00</item>
+        <item>0xFFFFAA55</item>
+        <item>0xFFFFAAAA</item>
+        <item>0xFFFFAAFF</item>
+        <item>0xFFFFFF55</item>
+        <item>0xFFFFFFAA</item>
+    </integer-array>
+
     <!-- Titles for captioning opacity preference. [CHAR LIMIT=35] -->
     <string-array name="captioning_opacity_selector_titles" >
         <item>25%</item>
@@ -875,9 +943,9 @@
     </integer-array>
 
     <!-- Titles for the accessibility button location. [CHAR LIMIT=35] -->
-    <string-array name="accessibility_button_location_selector_titles">
-        <item>Floating over other apps</item>
-        <item>Navigation bar</item>
+    <string-array name="accessibility_button_location_selector_titles" translatable="false">
+        <item>@string/accessibility_button_location_selector_floating</item>
+        <item>@string/accessibility_button_location_selector_navigation_bar</item>
     </string-array>
 
     <!-- Values for the accessibility button location. -->
@@ -889,10 +957,19 @@
         <item>0</item>
     </string-array>
 
+    <!-- Values for the accessibility button location. -->
+    <!-- Should Keep in sync with Settings.Secure.ACCESSIBILITY_BUTTON_MODE_* -->
+    <integer-array name="accessibility_button_location_selector_int_values" translatable="false">
+        <!-- Floating over other apps -->
+        <item>1</item>
+        <!-- Navigation bar -->
+        <item>0</item>
+    </integer-array>
+
     <!-- Titles for the accessibility button size. [CHAR LIMIT=35] -->
-    <string-array name="accessibility_button_size_selector_titles">
-        <item>Small</item>
-        <item>Large</item>
+    <string-array name="accessibility_button_size_selector_titles" translatable="false">
+        <item>@string/accessibility_button_size_selector_small</item>
+        <item>@string/accessibility_button_size_selector_large</item>
     </string-array>
 
     <!-- Values for the accessibility button size. -->
@@ -902,6 +979,38 @@
         <!-- Large -->
         <item>1</item>
     </string-array>
+
+    <!-- Values for the accessibility button size. -->
+    <integer-array name="accessibility_button_size_selector_int_values" translatable="false" >
+        <!-- Small -->
+        <item>0</item>
+        <!-- Large -->
+        <item>1</item>
+    </integer-array>
+
+
+    <!-- Titles for the autoclick cursor area size options. -->
+    <string-array name="autoclick_cursor_area_size_selector_titles" translatable="false">
+        <item>@string/autoclick_cursor_area_size_dialog_option_extra_small</item>
+        <item>@string/autoclick_cursor_area_size_dialog_option_small</item>
+        <item>@string/autoclick_cursor_area_size_dialog_option_default</item>
+        <item>@string/autoclick_cursor_area_size_dialog_option_large</item>
+        <item>@string/autoclick_cursor_area_size_dialog_option_extra_large</item>
+    </string-array>
+
+    <!-- Values for the autoclick cursor area size options. -->
+    <integer-array name="autoclick_cursor_area_size_selector_values" translatable="false" >
+        <!-- Extra small -->
+        <item>20</item>
+        <!-- Small -->
+        <item>40</item>
+        <!-- Default -->
+        <item>60</item>
+        <!-- Large -->
+        <item>80</item>
+        <!-- Extra large -->
+        <item>100</item>
+    </integer-array>
 
     <!-- Match this with the array VPN_TYPES in ConfigDialog. --> <skip />
     <!-- Short names for each VPN type, not really translatable. [CHAR LIMIT=20] -->
@@ -976,6 +1085,25 @@
         <!-- Full screen and window screen. -->
         <item>3</item>
     </integer-array>
+
+    <!-- LINT.IfChange -->
+    <!-- Summary for magnification cursor following modes for accessibility -->
+    <string-array name="magnification_cursor_following_mode_summaries" translatable="false">
+        <item>@string/accessibility_magnification_cursor_following_continuous_full_screen</item>
+        <item>@string/accessibility_magnification_cursor_following_center_full_screen</item>
+        <item>@string/accessibility_magnification_cursor_following_edge_full_screen</item>
+    </string-array>
+
+    <!-- Values for magnification cursor following modes for accessibility -->
+    <integer-array name="magnification_cursor_following_mode_values" translatable="false">
+        <!-- Continuous -->
+        <item>0</item>
+        <!-- Center -->
+        <item>1</item>
+        <!-- Edge -->
+        <item>2</item>
+    </integer-array>
+    <!-- LINT.ThenChange(//src/com/android/settings/accessibility/screenmagnification/dialogs/CursorFollowingModeChooser.kt) -->
 
     <!-- Keys for color space adjustment modes for accessibility -->
     <string-array name="daltonizer_mode_keys" translatable="false">
@@ -1053,27 +1181,11 @@
         <item>either_charging_or_docked</item>
     </string-array>
 
-    <string-array name="when_to_start_hubmode_entries" translatable="false">
-        <item>@string/when_to_show_hubmode_never</item>
-        <item>@string/when_to_show_hubmode_charging</item>
-        <item>@string/when_to_show_hubmode_charging_and_upright</item>
-        <item>@string/when_to_show_hubmode_docked</item>
-    </string-array>
-
-    <string-array name="when_to_start_hubmode_values" translatable="false">
-        <item>never</item>
-        <item>while_charging</item>
-        <item>while_charging_and_upright</item>
-        <item>while_docked</item>
-    </string-array>
-
     <string-array name="low_light_display_behavior_entries" translatable="false">
-        <item>@string/low_light_display_behavior_screen_off</item>
         <item>@string/low_light_display_behavior_low_light_clock_dream</item>
     </string-array>
 
     <string-array name="low_light_display_behavior_values" translatable="false">
-        <item>low_light_display_behavior_screen_off</item>
         <item>low_light_display_behavior_low_light_clock_dream</item>
     </string-array>
 
@@ -1453,6 +1565,14 @@
         <item>metric</item>
         <item>ussystem</item>
         <item>uksystem</item>
+    </string-array>
+
+    <!-- A list for terms of address. [DO NOT TRANSLATE] -->
+    <string-array name="terms_of_address">
+        <item>Not specified</item>
+        <item>Neutral</item>
+        <item>Feminine</item>
+        <item>Masculine</item>
     </string-array>
 
     <!-- Screen flash notification color when activating -->

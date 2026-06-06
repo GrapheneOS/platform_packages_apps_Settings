@@ -26,15 +26,8 @@ import android.os.Bundle
 import android.os.UserManager
 import android.util.Log
 import android.view.View
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.remember
 import androidx.core.graphics.drawable.toDrawable
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
@@ -43,7 +36,7 @@ import androidx.preference.PreferenceViewHolder
 import androidx.preference.SwitchPreferenceCompat
 import androidx.preference.TwoStatePreference
 import com.android.settings.R
-import com.android.settings.bluetooth.ui.composable.MultiTogglePreference
+import com.android.settings.bluetooth.Utils.INVISIBLE_CATEGORY
 import com.android.settings.bluetooth.ui.model.DeviceSettingPreferenceModel
 import com.android.settings.bluetooth.ui.model.FragmentTypeModel
 import com.android.settings.bluetooth.ui.view.DeviceDetailsMoreSettingsFragment
@@ -57,12 +50,14 @@ import com.android.settings.spa.preference.ComposePreference
 import com.android.settingslib.PrimarySwitchPreference
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.LocalBluetoothManager
-import com.android.settingslib.bluetooth.devicesettings.DeviceSettingId
 import com.android.settingslib.bluetooth.devicesettings.shared.model.DeviceSettingActionModel
-import com.android.settingslib.bluetooth.devicesettings.shared.model.DeviceSettingConfigItemModel
+import com.android.settingslib.bluetooth.devicesettings.shared.model.DeviceSettingConfigNodeModel
 import com.android.settingslib.bluetooth.devicesettings.shared.model.DeviceSettingIcon
+import com.android.settingslib.bluetooth.devicesettings.shared.model.DeviceSettingLayout
 import com.android.settingslib.spa.widget.ui.LinearLoadingBar
+import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.CardPreference
+import com.android.settingslib.widget.ChainedPreferenceGroup
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.SegmentedButtonPreference
 import com.android.settingslib.widget.UntitledPreferenceCategory
@@ -83,8 +78,8 @@ abstract class BluetoothDetailsConfigurableFragment :
     protected lateinit var localBluetoothManager: LocalBluetoothManager
     protected lateinit var deviceAddress: String
     protected lateinit var cachedDevice: CachedBluetoothDevice
-    private var displayOrder: List<String>? = null
-    private lateinit var originalDisplayOrder: List<String>
+    private lateinit var displayOrder: DeviceSettingLayout
+    private lateinit var originalDisplayOrder: DeviceSettingLayout
     private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
     private val prefVisibility = mutableMapOf<String, MutableStateFlow<Boolean>>()
     private val uiJobs = mutableListOf<Job>()
@@ -100,15 +95,7 @@ abstract class BluetoothDetailsConfigurableFragment :
                         isVisible = false
                         isOrderingAsAdded = true
                     }
-                    .also {
-                        preferenceScreen.addPreference(it)
-                        it.addPreference(
-                            ComposePreference(requireContext()).apply {
-                                key = LOADING_PREF
-                                setContent { LinearLoadingBar(isLoading = true) }
-                            }
-                        )
-                    }
+                    .also { preferenceScreen.addPreference(it) }
             }
     }
 
@@ -149,382 +136,380 @@ abstract class BluetoothDetailsConfigurableFragment :
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
-        originalDisplayOrder = preferenceScreen.getAllChildren().map { it.key }
-        updatePreferenceOrder()
+        var fakeId = 0
+        originalDisplayOrder =
+            DeviceSettingLayout(
+                preferenceScreen.getAllPreferences().map {
+                    DeviceSettingConfigNodeModel.Item.BuiltinItem.CommonBuiltinItem(
+                        fakeId++,
+                        false,
+                        it.key,
+                    )
+                }
+            )
+        displayOrder = originalDisplayOrder
     }
 
     fun requestUpdateLayout(prefKeyOrder: List<String>?) {
-        if (displayOrder == prefKeyOrder) {
+        if (prefKeyOrder == null) {
             return
         }
-        displayOrder = prefKeyOrder
-        updatePreferenceOrder()
+        val order =
+            DeviceSettingLayout(
+                prefKeyOrder.mapIndexed { idx, prefKey ->
+                    DeviceSettingConfigNodeModel.Item.BuiltinItem.CommonBuiltinItem(
+                        idx,
+                        false,
+                        prefKey,
+                    )
+                }
+            )
+        constructLayout(order)
     }
 
     fun requestUpdateLayout(fragmentType: FragmentTypeModel) {
         lifecycleScope.launch { updateLayoutInternal(fragmentType) }
     }
 
-    private suspend fun updateLayoutInternal(fragmentType: FragmentTypeModel) {
-        val items =
-            viewModel.getItems(fragmentType)
-                ?: run {
-                    displayOrder = originalDisplayOrder
-                    updatePreferenceOrder()
-                    return
+    private fun DeviceSettingLayout.traverse(
+        runnable: (DeviceSettingConfigNodeModel.Group?, DeviceSettingConfigNodeModel.Item) -> Unit
+    ) {
+        for (node in nodes) {
+            when (node) {
+                is DeviceSettingConfigNodeModel.Group -> {
+                    for (item in node.children) {
+                        runnable(node, item)
+                    }
                 }
 
-        val prefKeyToSettingId =
-            items
-                .filterIsInstance<DeviceSettingConfigItemModel.BuiltinItem>()
-                .associateBy({ it.preferenceKey }, { it.settingId })
-
-        val settingIdToPreferences: MutableMap<Int, Preference> = HashMap()
-        for (pref in getAllPreferences()) {
-            prefKeyToSettingId[pref.key]?.let { id -> settingIdToPreferences[id] = pref }
-        }
-        for (job in uiJobs) {
-            job.cancel()
-        }
-        uiJobs.clear()
-        val configDisplayOrder = mutableListOf<String>()
-        var currentContainer: PreferenceGroup = preferenceScreen
-        for (row in items.indices) {
-            val settingItem = items[row]
-            val settingId = settingItem.settingId
-
-            val existingPrefKey = settingIdToPreferences[settingId]?.key
-            if (settingId == DeviceSettingId.DEVICE_SETTING_ID_ANC) {
-                configDisplayOrder.add(getPreferenceCategoryKey(settingId))
-                currentContainer = preferenceScreen
-            } else if (existingPrefKey != null) {
-                configDisplayOrder.add(existingPrefKey)
-                currentContainer = preferenceScreen
-            } else if (currentContainer === preferenceScreen) {
-                // The padding is problematic when we mix standalone preference and preference
-                // category in preference screen, so we wrap the preferences with a
-                // UntitledPreferenceCategory here.
-                val categoryKey = getPreferenceCategoryKey(settingId)
-                configDisplayOrder.add(categoryKey)
-                currentContainer =
-                    UntitledPreferenceCategory(requireContext()).apply { key = categoryKey }
-                preferenceScreen.addPreference(currentContainer)
-            }
-            if (existingPrefKey != null) {
-                continue
-            }
-
-            val container = currentContainer
-            val prefKey = getPreferenceKey(settingId)
-            val deviceSetting =
-                viewModel.getDeviceSetting(cachedDevice, settingId).dropWhile { it == null }
-            deviceSetting
-                .onEach { logItemShown(prefKey, it != null) }
-                .launchIn(lifecycleScope)
-                .also { uiJobs.add(it) }
-            if (
-                settingId == DeviceSettingId.DEVICE_SETTING_ID_ANC &&
-                    !Flags.enableBluetoothSettingsExpressiveDesign()
-            ) {
-                val pref =
-                    ComposePreference(requireContext())
-                        .apply {
-                            key = prefKey
-                            order = row
-                        }
-                        .also { pref ->
-                            pref.setContent {
-                                buildComposePreference(cachedDevice, settingId, prefKey)
-                            }
-                        }
-                container.addPreference(pref)
-            } else {
-                deviceSetting
-                    .withIndex()
-                    .debounce {
-                        // Debounce here otherwise ANC toggle may flicker after user clicks.
-                        if (
-                            it.index > 0 &&
-                                it.value is DeviceSettingPreferenceModel.MultiTogglePreference
-                        ) {
-                            200
-                        } else {
-                            0
-                        }
-                    }
-                    .map { it.value }
-                    .onEach {
-                        val existedPref = container.findPreference<Preference>(prefKey)
-                        val item =
-                            it
-                                ?: run {
-                                    existedPref?.let { container.removePreference(existedPref) }
-                                    return@onEach
-                                }
-                        addPreference(
-                            container,
-                            existedPref,
-                            row,
-                            item,
-                            prefKey,
-                            settingItem.highlighted,
-                        )
-                    }
-                    .launchIn(lifecycleScope)
-                    .also { uiJobs.add(it) }
+                is DeviceSettingConfigNodeModel.Item -> {
+                    runnable(null, node)
+                }
             }
         }
+    }
 
-        for (row in items.indices) {
-            val settingItem = items[row]
-            val settingId = settingItem.settingId
-            settingIdToPreferences[settingId]?.let { pref ->
-                if (settingId == DeviceSettingId.DEVICE_SETTING_ID_BLUETOOTH_PROFILES) {
-                    use(BluetoothDetailsProfilesController::class.java)?.run {
-                        if (
-                            settingItem
-                                is DeviceSettingConfigItemModel.BuiltinItem.BluetoothProfilesItem
-                        ) {
+    private suspend fun updateLayoutInternal(fragmentType: FragmentTypeModel) {
+        val pageLayout =
+            viewModel.getNodes(fragmentType)
+                ?: run {
+                    constructLayout(originalDisplayOrder)
+                    return
+                }
+        pageLayout.traverse { parent, settingItem ->
+            if (settingItem is DeviceSettingConfigNodeModel.Item.BuiltinItem) {
+                findPreference<Preference>(settingItem.preferenceKey)?.let { pref ->
+                    if (
+                        settingItem
+                            is DeviceSettingConfigNodeModel.Item.BuiltinItem.BluetoothProfilesItem
+                    ) {
+                        use(BluetoothDetailsProfilesController::class.java)?.run {
                             setInvisibleProfiles(settingItem.invisibleProfiles)
                         }
                     }
+                    logItemShown(pref.key, pref.isVisible)
                 }
-                logItemShown(pref.key, pref.isVisible)
             }
         }
-        displayOrder = configDisplayOrder
-        updatePreferenceOrder()
+        constructLayout(pageLayout)
     }
 
-    private fun addPreference(
+    private fun listenToAppProvidedSettingChanges(
         container: PreferenceGroup,
-        existedPref: Preference?,
+        settingId: Int,
         prefOrder: Int,
-        model: DeviceSettingPreferenceModel,
-        prefKey: String,
-        highlighted: Boolean,
-    ) =
-        when (model) {
-            is DeviceSettingPreferenceModel.PlainPreference -> {
-                val pref =
-                    existedPref
-                        ?: run {
-                            if (highlighted) {
-                                if (Flags.enableBluetoothSettingsExpressiveDesign()) {
-                                    CardPreference(requireContext())
-                                } else {
-                                    SpotlightPreference(requireContext())
-                                }
-                            } else {
-                                Preference(requireContext())
-                            }
-                        }
-                pref.apply {
-                    key = prefKey
-                    order = prefOrder
-                    title = model.title
-                    summary = model.summary
-                    icon = getDrawable(model.icon)
-                    onPreferenceClickListener =
-                        Preference.OnPreferenceClickListener {
-                            logItemClick(prefKey, EVENT_CLICK_PRIMARY)
-                            model.action?.let { triggerAction(it) }
-                            true
-                        }
-                }
-                container.addPreference(pref)
-            }
+        highlight: Boolean,
+    ) {
+        val prefKey = getPreferenceKey(settingId)
+        val deviceSetting =
+            viewModel.getDeviceSetting(cachedDevice, settingId).dropWhile { it == null }
 
-            is DeviceSettingPreferenceModel.SwitchPreference ->
-                if (model.action == null) {
+        deviceSetting
+            .onEach { logItemShown(prefKey, it != null) }
+            .launchIn(lifecycleScope)
+            .also { uiJobs.add(it) }
+        deviceSetting
+            .withIndex()
+            .debounce {
+                // Debounce here otherwise ANC toggle may flicker after user clicks.
+                if (
+                    it.index > 0 && it.value is DeviceSettingPreferenceModel.MultiTogglePreference
+                ) {
+                    200
+                } else {
+                    0
+                }
+            }
+            .map { it.value }
+            .onEach { refreshAppProvidedPreference(container, prefOrder, it, settingId, highlight) }
+            .launchIn(lifecycleScope)
+            .also { uiJobs.add(it) }
+    }
+
+    private fun refreshAppProvidedPreference(
+        container: PreferenceGroup,
+        prefOrder: Int,
+        model: DeviceSettingPreferenceModel?,
+        settingId: Int,
+        highlighted: Boolean,
+    ) {
+        // Each app-provided preference is wrapped by a ChainedPreferenceGroup so the preference
+        // corner style will be shown correctly.
+        val prefWrapperKey = getPreferenceChainedWrapperKey(settingId)
+        val existedPrefWrapper = container.findPreference<ChainedPreferenceGroup>(prefWrapperKey)
+        if (model == null) {
+            existedPrefWrapper?.let { container.removePreference(it) }
+            Utils.updateVisibilityAccordingToChildren(container)
+            return
+        }
+        val prefKey = getPreferenceKey(settingId)
+        val existedPref = existedPrefWrapper?.getPreference(0)
+        val generatedPref =
+            when (model) {
+                is DeviceSettingPreferenceModel.PlainPreference -> {
                     val pref =
-                        existedPref as? SwitchPreferenceCompat
-                            ?: SwitchPreferenceCompat(requireContext())
+                        existedPref
+                            ?: run {
+                                if (highlighted) {
+                                    if (Flags.enableBluetoothSettingsExpressiveDesign()) {
+                                        CardPreference(requireContext())
+                                    } else {
+                                        SpotlightPreference(requireContext())
+                                    }
+                                } else {
+                                    Preference(requireContext())
+                                }
+                            }
                     pref.apply {
-                        key = prefKey
-                        order = prefOrder
                         title = model.title
                         summary = model.summary
                         icon = getDrawable(model.icon)
-                        isChecked = model.checked
-                        isEnabled = !model.disabled
-                        onPreferenceChangeListener =
-                            object : Preference.OnPreferenceChangeListener {
-                                override fun onPreferenceChange(
-                                    p: Preference,
-                                    value: Any?,
-                                ): Boolean {
-                                    (p as? TwoStatePreference)?.let { newState ->
+                        onPreferenceClickListener =
+                            Preference.OnPreferenceClickListener {
+                                logItemClick(prefKey, EVENT_CLICK_PRIMARY)
+                                model.action?.let { triggerAction(it) }
+                                true
+                            }
+                    }
+                }
+
+                is DeviceSettingPreferenceModel.SwitchPreference ->
+                    if (model.action == null) {
+                        val pref =
+                            existedPref as? SwitchPreferenceCompat
+                                ?: SwitchPreferenceCompat(requireContext())
+                        pref.apply {
+                            title = model.title
+                            summary = model.summary
+                            icon = getDrawable(model.icon)
+                            isChecked = model.checked
+                            isEnabled = !model.disabled
+                            onPreferenceChangeListener =
+                                object : Preference.OnPreferenceChangeListener {
+                                    override fun onPreferenceChange(
+                                        p: Preference,
+                                        value: Any?,
+                                    ): Boolean {
+                                        (p as? TwoStatePreference)?.let { newState ->
+                                            val newState = value as? Boolean ?: return false
+                                            logItemClick(
+                                                prefKey,
+                                                if (newState) EVENT_SWITCH_ON else EVENT_SWITCH_OFF,
+                                            )
+                                            model.onCheckedChange.invoke(newState)
+                                        }
+                                        return false
+                                    }
+                                }
+                        }
+                    } else {
+                        val pref =
+                            existedPref as? PrimarySwitchPreference
+                                ?: PrimarySwitchPreference(requireContext())
+                        pref.apply {
+                            title = model.title
+                            summary = model.summary
+                            icon = getDrawable(model.icon)
+                            isChecked = model.checked
+                            isEnabled = !model.disabled
+                            isSwitchEnabled = !model.disabled
+                            onPreferenceClickListener =
+                                Preference.OnPreferenceClickListener {
+                                    logItemClick(prefKey, EVENT_CLICK_PRIMARY)
+                                    triggerAction(model.action)
+                                    true
+                                }
+                            onPreferenceChangeListener =
+                                object : Preference.OnPreferenceChangeListener {
+                                    override fun onPreferenceChange(
+                                        p: Preference,
+                                        value: Any?,
+                                    ): Boolean {
                                         val newState = value as? Boolean ?: return false
                                         logItemClick(
                                             prefKey,
                                             if (newState) EVENT_SWITCH_ON else EVENT_SWITCH_OFF,
                                         )
                                         model.onCheckedChange.invoke(newState)
+                                        return false
                                     }
-                                    return false
+                                }
+                        }
+                    }
+
+                is DeviceSettingPreferenceModel.MultiTogglePreference -> {
+                    val pref =
+                        existedPref as? SegmentedButtonPreference
+                            ?: SegmentedButtonPreference(requireContext())
+                    pref.apply {
+                        for (idx in 0..3) {
+                            if (idx >= model.toggles.size) {
+                                pref.setButtonVisibility(idx, false)
+                                continue
+                            }
+                            pref.setButtonVisibility(idx, true)
+                            pref.setButtonEnabled(idx, model.isAllowedChangingState)
+                            getDrawable(model.toggles[idx].icon)?.let {
+                                pref.setUpButton(idx, model.toggles[idx].label, it)
+                            }
+                            pref.setCheckedIndex(
+                                if (model.isAllowedChangingState) model.selectedIndex else -1
+                            )
+                            pref.setOnButtonClickListener { _, checkedId, isChecked ->
+                                val checkedIndex =
+                                    when (checkedId) {
+                                        com.android.settingslib.widget.preference.segmentedbutton.R
+                                            .id
+                                            .button_1 -> {
+                                            0
+                                        }
+
+                                        com.android.settingslib.widget.preference.segmentedbutton.R
+                                            .id
+                                            .button_2 -> {
+                                            1
+                                        }
+
+                                        com.android.settingslib.widget.preference.segmentedbutton.R
+                                            .id
+                                            .button_3 -> {
+                                            2
+                                        }
+
+                                        com.android.settingslib.widget.preference.segmentedbutton.R
+                                            .id
+                                            .button_4 -> {
+                                            3
+                                        }
+
+                                        else -> {
+                                            return@setOnButtonClickListener
+                                        }
+                                    }
+                                if (isChecked) {
+                                    for (idx in 0..3) {
+                                        pref.setButtonEnabled(idx, false)
+                                    }
+                                    model.onSelectedChange(checkedIndex)
                                 }
                             }
+                        }
                     }
-                    container.addPreference(pref)
-                } else {
+                }
+
+                is DeviceSettingPreferenceModel.FooterPreference -> {
                     val pref =
-                        existedPref as? PrimarySwitchPreference
-                            ?: PrimarySwitchPreference(requireContext())
+                        existedPref as? FooterPreference ?: FooterPreference(requireContext())
+                    pref.apply { title = model.footerText }
+                }
+
+                is DeviceSettingPreferenceModel.MoreSettingsPreference -> {
+                    val pref = existedPref ?: Preference(requireContext())
                     pref.apply {
-                        key = prefKey
-                        order = prefOrder
-                        title = model.title
-                        summary = model.summary
-                        icon = getDrawable(model.icon)
-                        isChecked = model.checked
-                        isEnabled = !model.disabled
-                        isSwitchEnabled = !model.disabled
+                        title =
+                            context.getString(
+                                R.string.bluetooth_device_more_settings_preference_title
+                            )
+                        summary =
+                            context.getString(
+                                R.string.bluetooth_device_more_settings_preference_summary
+                            )
+                        icon =
+                            context.getDrawable(
+                                if (Flags.enableBluetoothSettingsExpressiveDesign()) {
+                                    R.drawable.ic_bluetooth_more_vert
+                                } else {
+                                    R.drawable.ic_chevron_right_24dp
+                                }
+                            )
                         onPreferenceClickListener =
                             Preference.OnPreferenceClickListener {
                                 logItemClick(prefKey, EVENT_CLICK_PRIMARY)
-                                triggerAction(model.action)
+                                SubSettingLauncher(context)
+                                    .setDestination(
+                                        DeviceDetailsMoreSettingsFragment::class.java.name
+                                    )
+                                    .setSourceMetricsCategory(getMetricsCategory())
+                                    .setArguments(
+                                        Bundle().apply {
+                                            putString(KEY_DEVICE_ADDRESS, cachedDevice.address)
+                                        }
+                                    )
+                                    .launch()
                                 true
                             }
-                        onPreferenceChangeListener =
-                            object : Preference.OnPreferenceChangeListener {
-                                override fun onPreferenceChange(
-                                    p: Preference,
-                                    value: Any?,
-                                ): Boolean {
-                                    val newState = value as? Boolean ?: return false
-                                    logItemClick(
-                                        prefKey,
-                                        if (newState) EVENT_SWITCH_ON else EVENT_SWITCH_OFF,
-                                    )
-                                    model.onCheckedChange.invoke(newState)
-                                    return false
-                                }
-                            }
                     }
-                    container.addPreference(pref)
                 }
 
-            is DeviceSettingPreferenceModel.MultiTogglePreference -> {
-                val prefCategory =
-                    existedPref as? PreferenceCategory ?: PreferenceCategory(requireContext())
-                prefCategory.apply {
-                    title = model.title
-                    key = prefKey
-                    order = prefOrder
-                }
-                container.addPreference(prefCategory)
-                val pref =
-                    if (prefCategory.preferenceCount == 0) {
-                        SegmentedButtonPreference(requireContext()).also {
-                            prefCategory.addPreference(it)
-                        }
-                    } else {
-                        prefCategory.getPreference(0) as SegmentedButtonPreference
-                    }
-                pref.apply {
-                    for (idx in 0..3) {
-                        if (idx >= model.toggles.size) {
-                            pref.setButtonVisibility(idx, false)
-                            continue
-                        }
-                        pref.setButtonVisibility(idx, true)
-                        pref.setButtonEnabled(idx, model.isAllowedChangingState)
-                        getDrawable(model.toggles[idx].icon)?.let {
-                            pref.setUpButton(idx, model.toggles[idx].label, it)
-                        }
-                        pref.setCheckedIndex(
-                            if (model.isAllowedChangingState) model.selectedIndex else -1
-                        )
-                        pref.setOnButtonClickListener { _, checkedId, isChecked ->
-                            val checkedIndex =
-                                when (checkedId) {
-                                    com.android.settingslib.widget.preference.segmentedbutton.R.id
-                                        .button_1 -> {
-                                        0
-                                    }
-
-                                    com.android.settingslib.widget.preference.segmentedbutton.R.id
-                                        .button_2 -> {
-                                        1
-                                    }
-
-                                    com.android.settingslib.widget.preference.segmentedbutton.R.id
-                                        .button_3 -> {
-                                        2
-                                    }
-
-                                    com.android.settingslib.widget.preference.segmentedbutton.R.id
-                                        .button_4 -> {
-                                        3
-                                    }
-
-                                    else -> {
-                                        return@setOnButtonClickListener
-                                    }
-                                }
-                            if (isChecked) {
-                                for (idx in 0..3) {
-                                    pref.setButtonEnabled(idx, false)
-                                }
-                                model.onSelectedChange(checkedIndex)
+                is DeviceSettingPreferenceModel.BannerPreference -> {
+                    val pref =
+                        existedPref as? BannerMessagePreference
+                            ?: BannerMessagePreference(requireContext())
+                    pref.apply {
+                        setAttentionLevel(BannerMessagePreference.AttentionLevel.NORMAL)
+                        key = prefKey
+                        order = prefOrder
+                        title = model.title
+                        summary = model.message
+                        icon = getDrawable(model.icon, false)
+                        if (model.positiveButton != null && model.positiveButton.action != null) {
+                            setPositiveButtonText(model.positiveButton.label)
+                            setPositiveButtonOnClickListener {
+                                model.positiveButton.action?.let { triggerAction(it) }
                             }
+                            setPositiveButtonEnabled(true)
+                            setPositiveButtonVisible(true)
+                        }
+                        if (model.negativeButton != null && model.negativeButton.action != null) {
+                            setNegativeButtonText(model.negativeButton.label)
+                            setNegativeButtonOnClickListener {
+                                model.negativeButton.action?.let { triggerAction(it) }
+                            }
+                            setNegativeButtonEnabled(true)
+                            setNegativeButtonVisible(true)
                         }
                     }
                 }
-            }
 
-            is DeviceSettingPreferenceModel.FooterPreference -> {
-                val pref = existedPref as? FooterPreference ?: FooterPreference(requireContext())
-                pref.apply {
-                    key = prefKey
+                else -> null
+            }
+        if (existedPref == null && generatedPref != null) {
+            val generatedPrefWrapper =
+                ChainedPreferenceGroup(requireContext()).apply {
+                    key = prefWrapperKey
                     order = prefOrder
-                    title = model.footerText
                 }
-                container.addPreference(pref)
-            }
-
-            is DeviceSettingPreferenceModel.MoreSettingsPreference -> {
-                val pref = existedPref ?: Preference(requireContext())
-                pref.apply {
-                    key = prefKey
-                    order = prefOrder
-                    title =
-                        context.getString(R.string.bluetooth_device_more_settings_preference_title)
-                    summary =
-                        context.getString(
-                            R.string.bluetooth_device_more_settings_preference_summary
-                        )
-                    icon =
-                        context.getDrawable(
-                            if (Flags.enableBluetoothSettingsExpressiveDesign()) {
-                                R.drawable.ic_bluetooth_more_vert
-                            } else {
-                                R.drawable.ic_chevron_right_24dp
-                            }
-                        )
-                    onPreferenceClickListener =
-                        Preference.OnPreferenceClickListener {
-                            logItemClick(prefKey, EVENT_CLICK_PRIMARY)
-                            SubSettingLauncher(context)
-                                .setDestination(DeviceDetailsMoreSettingsFragment::class.java.name)
-                                .setSourceMetricsCategory(getMetricsCategory())
-                                .setArguments(
-                                    Bundle().apply {
-                                        putString(KEY_DEVICE_ADDRESS, cachedDevice.address)
-                                    }
-                                )
-                                .launch()
-                            true
-                        }
-                }
-                container.addPreference(pref)
-            }
-
-            is DeviceSettingPreferenceModel.HelpPreference -> {}
+            container.addPreference(generatedPrefWrapper)
+            generatedPref.key = prefKey
+            generatedPrefWrapper.addPreference(generatedPref)
+            Utils.updateVisibilityAccordingToChildren(container)
         }
+    }
 
-    private fun getDrawable(deviceSettingIcon: DeviceSettingIcon?): Drawable? =
+    private fun getDrawable(
+        deviceSettingIcon: DeviceSettingIcon?,
+        applyTint: Boolean = true,
+    ): Drawable? =
         when (deviceSettingIcon) {
             is DeviceSettingIcon.BitmapIcon ->
                 deviceSettingIcon.bitmap.toDrawable(requireContext().resources)
@@ -532,47 +517,16 @@ abstract class BluetoothDetailsConfigurableFragment :
             is DeviceSettingIcon.ResourceIcon -> context?.getDrawable(deviceSettingIcon.resId)
             null -> null
         }?.apply {
-            setTint(
-                requireContext()
-                    .getColor(
-                        com.android.settingslib.widget.theme.R.color
-                            .settingslib_materialColorOnSurfaceVariant
-                    )
-            )
-        }
-
-    @Composable
-    private fun buildComposePreference(
-        cachedDevice: CachedBluetoothDevice,
-        settingId: Int,
-        prefKey: String,
-    ) {
-        val contents by
-            remember(settingId) { viewModel.getDeviceSetting(cachedDevice, settingId) }
-                .collectAsStateWithLifecycle(initialValue = null)
-
-        val settings = contents
-        AnimatedVisibility(visible = settings != null, enter = fadeIn(), exit = fadeOut()) {
-            (settings as? DeviceSettingPreferenceModel.MultiTogglePreference)?.let {
-                buildMultiTogglePreference(it, prefKey)
+            if (applyTint) {
+                setTint(
+                    requireContext()
+                        .getColor(
+                            com.android.settingslib.widget.theme.R.color
+                                .settingslib_materialColorOnSurfaceVariant
+                        )
+                )
             }
         }
-    }
-
-    @Composable
-    private fun buildMultiTogglePreference(
-        pref: DeviceSettingPreferenceModel.MultiTogglePreference,
-        prefKey: String,
-    ) {
-        MultiTogglePreference(
-            pref.copy(
-                onSelectedChange = { newState ->
-                    logItemClick(prefKey, newState)
-                    pref.onSelectedChange(newState)
-                }
-            )
-        )
-    }
 
     private fun logItemClick(preferenceKey: String, value: Int = 0) {
         logAction(preferenceKey, SettingsEnums.ACTION_BLUETOOTH_DEVICE_DETAILS_ITEM_CLICKED, value)
@@ -621,52 +575,96 @@ abstract class BluetoothDetailsConfigurableFragment :
         }
     }
 
-    private fun updatePreferenceOrder() {
-        val order = displayOrder ?: return
-        if (preferenceScreen == null) {
+    private fun constructLayout(layout: DeviceSettingLayout) {
+        if (layout == displayOrder) {
             return
         }
-        val allPrefs =
-            (invisiblePrefCategory.getAndRemoveAllChildren() +
-                    preferenceScreen.getAndRemoveAllChildren())
-                .filter { it != invisiblePrefCategory }
-        val visiblePrefs = allPrefs.filter { order.contains(it.key) }
-        visiblePrefs.forEach { it.order = order.indexOf(it.key) }
-        val invisiblePrefs = allPrefs.filter { !order.contains(it.key) }
-        preferenceScreen.addPreferences(visiblePrefs)
+        displayOrder = layout
+        for (job in uiJobs) {
+            job.cancel()
+        }
+        uiJobs.clear()
+        val existedBuiltinPrefs =
+            preferenceScreen
+                .getAllPreferences(remove = true)
+                .filter { !isGeneratedPreference(it.key) }
+                .associateBy { it.key }
+                .toMutableMap()
+        existedBuiltinPrefs.put(
+            LOADING_PREF,
+            ComposePreference(requireContext()).apply {
+                key = LOADING_PREF
+                setContent { LinearLoadingBar(isLoading = true) }
+            },
+        )
+
+        var orderCount = 0
+        var previousContainer: PreferenceCategory? = null
+        layout.traverse { parent, nodeItem ->
+            orderCount += 1
+            val prefOrder = orderCount
+            var parentContainer =
+                if (parent == null) {
+                    preferenceScreen
+                } else {
+                    val parentKey = getPreferenceCategoryKey(parent)
+                    findPreference(parentKey)
+                        ?: if (parent.preferenceCategoryTitle.isNullOrEmpty()) {
+                            UntitledPreferenceCategory(requireContext())
+                                .apply {
+                                    key = parentKey
+                                    order = prefOrder
+                                    isVisible = false
+                                }
+                                .also { preferenceScreen.addPreference(it) }
+                        } else {
+                            PreferenceCategory(requireContext())
+                                .apply {
+                                    key = parentKey
+                                    title = parent.preferenceCategoryTitle
+                                    order = prefOrder
+                                    isVisible = false
+                                }
+                                .also { preferenceScreen.addPreference(it) }
+                        }
+                }
+            when (nodeItem) {
+                is DeviceSettingConfigNodeModel.Item.BuiltinItem -> {
+                    existedBuiltinPrefs.remove(nodeItem.preferenceKey)?.let {
+                        it.order = prefOrder
+                        parentContainer.isVisible = true
+                        parentContainer.addPreference(it)
+                    }
+                }
+
+                is DeviceSettingConfigNodeModel.Item.AppProvidedItem -> {
+                    listenToAppProvidedSettingChanges(
+                        parentContainer,
+                        nodeItem.settingId,
+                        prefOrder,
+                        nodeItem.highlighted,
+                    )
+                }
+            }
+        }
         preferenceScreen.addPreference(invisiblePrefCategory)
-        invisiblePrefCategory.addPreferences(invisiblePrefs)
-    }
-
-    private fun PreferenceGroup.getAllChildren(): List<Preference> {
-        val prefs = mutableListOf<Preference>()
-        for (i in 0..<preferenceCount) {
-            prefs.add(getPreference(i))
-        }
-        return prefs
-    }
-
-    private fun PreferenceGroup.getAndRemoveAllChildren(): List<Preference> {
-        val prefs = getAllChildren()
-        removeAll()
-        return prefs
-    }
-
-    private fun PreferenceGroup.addPreferences(prefs: List<Preference>) {
-        for (pref in prefs) {
-            addPreference(pref)
+        for (invisiblePref in existedBuiltinPrefs.values) {
+            invisiblePrefCategory.addPreference(invisiblePref)
         }
     }
 
-    private fun getAllPreferences(): List<Preference> {
+    private fun PreferenceGroup.getAllPreferences(remove: Boolean = false): List<Preference> {
         val prefs = mutableListOf<Preference>()
-        for (i in 0 until preferenceScreen.preferenceCount) {
-            val pref = preferenceScreen.getPreference(i)
-            if (pref.key == INVISIBLE_CATEGORY && pref is PreferenceCategory) {
-                prefs.addAll(pref.getAllChildren())
+        for (i in 0 until preferenceCount) {
+            val pref = getPreference(i)
+            if (pref is PreferenceCategory && isGeneratedPreference(pref.key)) {
+                prefs.addAll(pref.getAllPreferences(remove))
             } else {
                 prefs.add(pref)
             }
+        }
+        if (remove) {
+            removeAll()
         }
         return prefs
     }
@@ -714,7 +712,6 @@ abstract class BluetoothDetailsConfigurableFragment :
         const val LOADING_PREF = "loading_pref"
 
         private const val TAG = "BtDetailsConfigFrg"
-        private const val INVISIBLE_CATEGORY = "invisible_profile_category"
         private const val EVENT_SWITCH_OFF = 0
         private const val EVENT_SWITCH_ON = 1
         private const val EVENT_CLICK_PRIMARY = 2
@@ -723,6 +720,16 @@ abstract class BluetoothDetailsConfigurableFragment :
 
         private fun getPreferenceKey(settingId: Int) = "DEVICE_SETTING_$settingId"
 
-        private fun getPreferenceCategoryKey(settingId: Int) = "CATEGORY_STARTS_WITH_$settingId"
+        private fun getPreferenceChainedWrapperKey(settingId: Int) =
+            "DEVICE_SETTING_CHAINED_WRAPPER_$settingId"
+
+        private fun getPreferenceCategoryKey(group: DeviceSettingConfigNodeModel.Group) =
+            "GENERATED_CATEGORY_${group.children.firstOrNull()?.settingId}"
+
+        private fun isGeneratedPreference(key: String) =
+            key.startsWith("DEVICE_SETTING_") ||
+                key.startsWith("DEVICE_SETTING_CHAINED_WRAPPER_") ||
+                key.startsWith("GENERATED_CATEGORY_") ||
+                key == INVISIBLE_CATEGORY
     }
 }

@@ -25,17 +25,26 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.robolectric.Shadows.shadowOf;
 
+import android.app.Application;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.hardware.face.FaceManager;
 import android.hardware.fingerprint.FingerprintManager;
 import android.os.UserManager;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+
+import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.testutils.ActiveUnlockTestUtils;
 import com.android.settings.testutils.shadow.ShadowDeviceConfig;
 import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal;
+import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedPreference;
 
 import org.junit.After;
@@ -49,13 +58,14 @@ import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
-import org.robolectric.shadows.ShadowApplication;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowDeviceConfig.class, ShadowRestrictedLockUtilsInternal.class})
 public class BiometricFingerprintStatusPreferenceControllerTest {
 
     @Rule public final MockitoRule mMocks = MockitoJUnit.rule();
+
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock private UserManager mUserManager;
     @Mock private PackageManager mPackageManager;
@@ -72,10 +82,12 @@ public class BiometricFingerprintStatusPreferenceControllerTest {
         when(mContext.getPackageManager()).thenReturn(mPackageManager);
         when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_FINGERPRINT)).thenReturn(true);
         when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_FACE)).thenReturn(true);
-        ShadowApplication.getInstance()
+        shadowOf((Application) ApplicationProvider.getApplicationContext())
                 .setSystemService(Context.FINGERPRINT_SERVICE, mFingerprintManager);
-        ShadowApplication.getInstance().setSystemService(Context.FACE_SERVICE, mFaceManager);
-        ShadowApplication.getInstance().setSystemService(Context.USER_SERVICE, mUserManager);
+        shadowOf((Application) ApplicationProvider.getApplicationContext())
+                .setSystemService(Context.FACE_SERVICE, mFaceManager);
+        shadowOf((Application) ApplicationProvider.getApplicationContext())
+                .setSystemService(Context.USER_SERVICE, mUserManager);
         when(mUserManager.getProfileIdsWithDisabled(anyInt())).thenReturn(new int[] {1234});
         mPreference = new RestrictedPreference(mContext);
         mController = new BiometricFingerprintStatusPreferenceController(mContext, "preferenceKey");
@@ -120,6 +132,7 @@ public class BiometricFingerprintStatusPreferenceControllerTest {
 
 
     @Test
+    @DisableFlags({android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED})
     public void fingerprintDisabled_whenAdminAndNoFingerprintsEnrolled() {
         when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
         when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(false);
@@ -130,7 +143,24 @@ public class BiometricFingerprintStatusPreferenceControllerTest {
         final RestrictedPreference restrictedPreference = mock(RestrictedPreference.class);
         mController.updateState(restrictedPreference);
 
-        verify(restrictedPreference).setDisabledByAdmin(any());
+        verify(restrictedPreference).setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) any());
+    }
+
+
+    @Test
+    @EnableFlags({android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED,
+            android.app.admin.flags.Flags.FLAG_SET_KEYGUARD_DISABLED_FEATURES_COEXISTENCE})
+    public void fingerprintDisabled_whenDpmRefactorEnabled_whenAdminAndNoFingerprintsEnrolled() {
+        when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(false);
+
+        ShadowRestrictedLockUtilsInternal
+                .setKeyguardDisabledFeatures(DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT);
+
+        final RestrictedPreference restrictedPreference = mock(RestrictedPreference.class);
+        mController.updateState(restrictedPreference);
+
+        verify(restrictedPreference).setDisabledByAdmin((EnforcingAdmin) any());
     }
 
     @Test
@@ -144,7 +174,25 @@ public class BiometricFingerprintStatusPreferenceControllerTest {
         final RestrictedPreference restrictedPreference = mock(RestrictedPreference.class);
         mController.updateState(restrictedPreference);
 
-        verify(restrictedPreference, never()).setDisabledByAdmin(any());
+        verify(restrictedPreference, never()).setDisabledByAdmin(
+                (RestrictedLockUtils.EnforcedAdmin) any());
+        verify(restrictedPreference).setEnabled(true);
+    }
+
+    @Test
+    @EnableFlags({android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED,
+            android.app.admin.flags.Flags.FLAG_SET_KEYGUARD_DISABLED_FEATURES_COEXISTENCE})
+    public void fingerprintNotDisabled_whenDpmRefactorEnabled_whenAdminAndFingerprintsEnrolled() {
+        when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
+
+        ShadowRestrictedLockUtilsInternal
+                .setKeyguardDisabledFeatures(DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT);
+
+        final RestrictedPreference restrictedPreference = mock(RestrictedPreference.class);
+        mController.updateState(restrictedPreference);
+
+        verify(restrictedPreference, never()).setDisabledByAdmin((EnforcingAdmin) any());
         verify(restrictedPreference).setEnabled(true);
     }
 
@@ -155,7 +203,8 @@ public class BiometricFingerprintStatusPreferenceControllerTest {
         final RestrictedPreference restrictedPreference = mock(RestrictedPreference.class);
         mController.updateState(restrictedPreference);
 
-        verify(restrictedPreference, never()).setDisabledByAdmin(any());
+        verify(restrictedPreference, never()).setDisabledByAdmin(
+                (RestrictedLockUtils.EnforcedAdmin) any());
         verify(restrictedPreference).setEnabled(true);
     }
 }

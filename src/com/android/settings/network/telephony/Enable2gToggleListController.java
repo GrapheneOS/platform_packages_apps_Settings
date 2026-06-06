@@ -22,6 +22,8 @@ import android.telephony.SubscriptionManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.fragment.app.Fragment;
+import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
@@ -29,18 +31,33 @@ import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settingslib.RestrictedSwitchPreference;
 
-import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.Map.Entry;
 
-public class Enable2gToggleListController extends BasePreferenceController {
+public class Enable2gToggleListController extends BasePreferenceController
+        implements AirplaneModeChangedCallback {
 
     private static final String LOG_TAG = "Enable2gToggleListController";
     private final SubscriptionManager mSubscriptionManager;
-    private final List<Enable2gPreferenceController> mControllers = new ArrayList<>();
+    private final Map<Preference, Enable2gPreferenceController> mPreferencesMap = new HashMap<>();
+    private Fragment mFragment;
 
     public Enable2gToggleListController(@NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
         mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
+    }
+
+    /**
+     * Initialization based on a given subscription id and preference summary.
+     *
+     * @param host is the current Fragment object
+     * @return this instance after initialization
+     */
+    public @NonNull Enable2gToggleListController init(@NonNull Fragment host) {
+        mFragment = host;
+        return this;
     }
 
     @Override
@@ -51,12 +68,20 @@ public class Enable2gToggleListController extends BasePreferenceController {
 
     @Override
     public int getAvailabilityStatus() {
-        for (Enable2gPreferenceController controller : mControllers) {
+        for (Enable2gPreferenceController controller : mPreferencesMap.values()) {
             if (controller.getAvailabilityStatus() == AVAILABLE) {
                 return AVAILABLE;
             }
         }
         return CONDITIONALLY_UNAVAILABLE;
+    }
+
+    @Override
+    public void notifyAirplaneModeChanged(boolean isAirplaneModeOn) {
+        for (Entry<Preference, Enable2gPreferenceController> entry : mPreferencesMap.entrySet()) {
+            entry.getValue().notifyAirplaneModeChanged(isAirplaneModeOn);
+            entry.getValue().updateState(entry.getKey());
+        }
     }
 
     private void update(PreferenceScreen screen) {
@@ -85,9 +110,9 @@ public class Enable2gToggleListController extends BasePreferenceController {
         preferenceCategory.addPreference(pref);
         Enable2gPreferenceController enable2gPreferenceController =
                 new Enable2gPreferenceController(mContext, key);
-        enable2gPreferenceController.init(subId, true);
+        enable2gPreferenceController.init(mFragment, subId, true);
         enable2gPreferenceController.displayPreference(screen);
         enable2gPreferenceController.updateState(pref);
-        mControllers.add(enable2gPreferenceController);
+        mPreferencesMap.put(pref, enable2gPreferenceController);
     }
 }

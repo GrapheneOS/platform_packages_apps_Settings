@@ -80,6 +80,11 @@ public class UnrestrictedDataAccessPreferenceController extends BasePreferenceCo
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
         mScreen = screen;
+        if (DataUsageUtils.hasMobileData(mContext)) {
+            screen.setTitle(R.string.unrestricted_data_saver);
+        } else {
+            screen.setTitle(R.string.unrestricted_data_saver_wifi_only);
+        }
     }
 
     @Override

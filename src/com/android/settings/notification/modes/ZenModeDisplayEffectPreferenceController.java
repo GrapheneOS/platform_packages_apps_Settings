@@ -17,6 +17,7 @@
 package com.android.settings.notification.modes;
 
 import android.content.Context;
+import android.content.res.Resources;
 import android.service.notification.ZenDeviceEffects;
 
 import androidx.annotation.NonNull;
@@ -52,6 +53,12 @@ class ZenModeDisplayEffectPreferenceController extends AbstractZenModePreference
                 pref.setChecked(effects.shouldUseNightMode());
                 break;
         }
+    }
+
+    @Override
+    public boolean isAvailable() {
+        return mContext.getResources().getBoolean(
+                com.android.internal.R.bool.config_supportsExtendedModesBehaviors);
     }
 
     @Override

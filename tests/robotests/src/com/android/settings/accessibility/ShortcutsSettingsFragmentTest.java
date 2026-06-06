@@ -19,25 +19,15 @@ package com.android.settings.accessibility;
 import static com.google.common.truth.Truth.assertThat;
 
 import android.app.settings.SettingsEnums;
-import android.content.Context;
-
-import androidx.test.core.app.ApplicationProvider;
-
-import com.android.settings.R;
-import com.android.settings.testutils.XmlTestUtils;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 
-import java.util.List;
-
 /** Tests for {@link ShortcutsSettingsFragment}. */
 @RunWith(RobolectricTestRunner.class)
 public class ShortcutsSettingsFragmentTest {
-
-    private final Context mContext = ApplicationProvider.getApplicationContext();
     private ShortcutsSettingsFragment mFragment;
 
     @Before
@@ -52,24 +42,12 @@ public class ShortcutsSettingsFragmentTest {
     }
 
     @Test
-    public void getPreferenceScreenResId_returnsCorrectXml() {
-        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(
-                R.xml.accessibility_shortcuts_settings);
+    public void getPreferenceScreenResId_returnsZero() {
+        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(0);
     }
 
     @Test
     public void getLogTag_returnsCorrectTag() {
         assertThat(mFragment.getLogTag()).isEqualTo("ShortcutsSettingsFragment");
-    }
-
-    @Test
-    public void getNonIndexableKeys_existInXmlLayout() {
-        final List<String> niks = ShortcutsSettingsFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext);
-        final List<String> keys =
-                XmlTestUtils.getKeysFromPreferenceXml(mContext,
-                        R.xml.accessibility_shortcuts_settings);
-
-        assertThat(keys).containsAtLeastElementsIn(niks);
     }
 }

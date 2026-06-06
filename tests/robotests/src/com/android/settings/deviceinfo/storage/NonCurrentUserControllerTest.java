@@ -29,18 +29,22 @@ import android.content.Context;
 import android.content.pm.UserInfo;
 import android.graphics.drawable.Drawable;
 import android.os.UserManager;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.util.SparseArray;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowActivityManager;
 import com.android.settingslib.applications.StorageStatsSource;
 import com.android.settingslib.drawable.UserIconDrawable;
 
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
@@ -49,6 +53,7 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
+import org.robolectric.shadows.ShadowLooper;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -60,6 +65,9 @@ public class NonCurrentUserControllerTest {
     private static final String TEST_NAME = "Fred";
     private static final String TARGET_PREFERENCE_GROUP_KEY = "pref_secondary_users";
     private static final long MEGABYTE_IN_BYTES = 1000_000;
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Mock
     private UserManager mUserManager;
     @Mock
@@ -79,9 +87,11 @@ public class NonCurrentUserControllerTest {
         MockitoAnnotations.initMocks(this);
         mContext = RuntimeEnvironment.application;
         mPrimaryUser = new UserInfo();
+        mPrimaryUser.id = 0;
         mPrimaryUser.flags = UserInfo.FLAG_PRIMARY | UserInfo.FLAG_FULL;
         mController = new NonCurrentUserController(mContext, mPrimaryUser);
         ShadowActivityManager.setService(mActivityService);
+        ShadowActivityManager.setCurrentUser(mPrimaryUser.id);
 
         when(mScreen.getContext()).thenReturn(mContext);
         when(mScreen.findPreference(anyString())).thenReturn(mGroup);
@@ -201,6 +211,7 @@ public class NonCurrentUserControllerTest {
         result.put(10, userResult);
         // Cache size info at first time
         mController.handleResult(result);
+        ShadowLooper.idleMainLooper();
 
         // Retrieve cache size info if stats result is null
         mController.handleResult(null);
@@ -257,6 +268,40 @@ public class NonCurrentUserControllerTest {
         mController.handleUserIcons(icons);
 
         // Doesn't crash
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_OTHER_USERS_STORAGE_BUGFIX)
+    public void handleResult_sumsInternalAndExternalStorage() {
+        mPrimaryUser.name = TEST_NAME;
+        mPrimaryUser.id = 10;
+        int[] profiles = {mPrimaryUser.id};
+        mController = new NonCurrentUserController(mContext, mPrimaryUser, profiles);
+        mController.displayPreference(mScreen);
+        final StorageAsyncLoader.StorageResult userResult =
+                new StorageAsyncLoader.StorageResult();
+        final SparseArray<StorageAsyncLoader.StorageResult> result = new SparseArray<>();
+        userResult.allAppsExceptGamesSize = MEGABYTE_IN_BYTES * 20;
+        userResult.gamesSize = MEGABYTE_IN_BYTES * 15;
+        userResult.duplicateCodeSize = MEGABYTE_IN_BYTES * 5;
+        userResult.externalStats =
+                new StorageStatsSource.ExternalStorageStats(
+                        MEGABYTE_IN_BYTES * 30,
+                        MEGABYTE_IN_BYTES * 10,
+                        MEGABYTE_IN_BYTES * 10,
+                        MEGABYTE_IN_BYTES * 10,
+                        MEGABYTE_IN_BYTES * 10); // appBytes
+        result.put(10, userResult);
+
+        mController.handleResult(result);
+        ShadowLooper.idleMainLooper();
+
+        final ArgumentCaptor<Preference> argumentCaptor = ArgumentCaptor.forClass(Preference.class);
+        verify(mGroup).addPreference(argumentCaptor.capture());
+        final Preference preference = argumentCaptor.getValue();
+
+        // (20 + 15 - 5) + (30 - 10) = 30 + 20 = 50 MB
+        assertThat(preference.getSummary()).isEqualTo("50 MB");
     }
 
     @Test

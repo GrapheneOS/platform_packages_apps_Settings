@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+  ~ Copyright (C) 2025 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+    <string name="spatial_audio_screen_preconditions" translatable="false">The device must have a spatializer.</string>
+    <string name="spatial_audio_phone_speaker_preconditions" translatable="false">The device must have a speaker which supports spacial audio.</string>
+    <string name="spatial_audio_wired_headphones_preconditions" translatable="false">The device must support wired headphones.</string>
+    <string name="spatial_audio_screen_hardware_unsupported" translatable="false">Spatialization is not enabled.</string>
+    <string name="spatial_audio_phone_speaker_hardware_unsupported" translatable="false">Spatialization is not available for the device speaker.</string>
+    <string name="api_dark_theme_screen_invalid_preference" translatable="false">Battery Saver is turned on.</string>
+    <string name="dark_theme_custom_time_precondition" translatable="false">The device must be configured to use a custom dark theme schedule.</string>
+    <string name="dark_theme_custom_time_invalid_preference" translatable="false">Dark theme schedule is not set to custom time.</string>
+    <string name="dark_theme_power_saver_precondition" translatable="false">Battery Saver must be off. </string>
+    <string name="managed_profile_settings_screen_preconditions" translatable="false">The device must have a work profile.</string>
+    <string name="managed_profile_settings_screen_not_supported" translatable="false">The work profile is not set up on this device.</string>
+    <string name="app_launch_settings_screen_preconditions" translatable="false">The app must be installed and enabled, and must not be an instant app or a browser app.</string>
+    <string name="app_launch_screen_app_unavailable" translatable="false">The app is unavailable due to an internal error.</string>
+    <string name="app_launch_screen_app_not_installed" translatable="false">The app is not installed.</string>
+    <string name="app_launch_screen_app_disabled" translatable="false">The app is disabled.</string>
+    <string name="app_launch_screen_app_instant" translatable="false">The app is an instant app.</string>
+    <string name="app_launch_screen_app_browser" translatable="false">The app is a browser app.</string>
+    <string name="app_launch_preference_preconditions" translatable="false">The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user\'s preference for those links.</string>
+    <string name="app_launch_preference_disabled" translatable="false">The app domain verification state is not available.</string>
+    <string name="double_press_power_gesture_precondition" translatable="false">The device must support the double-press power button gesture.</string>
+    <string name="wallet_feature_precondition" translatable="false">The device must support the wallet feature.</string>
+    <string name="api_double_tap_power_screen_gesture_unsupported" translatable="false">This device does not support the double-press power button gesture.</string>
+    <string name="api_double_tap_power_screen_wallet_feature_unsupported" translatable="false">This device does not support the wallet feature.</string>
+    <string name="double_press_power_action_enabled_precondition" translatable="false">The double press power action must be enabled.</string>
+    <string name="wallet_service_available_precondition" translatable="false">The wallet service must be available.</string>
+    <string name="gesture_double_power_tap_app_set_gesture_disabled" translatable="false">The double press power action is disabled.</string>
+    <string name="gesture_double_power_tap_app_set_wallet_service_not_available" translatable="false">The wallet service is not available.</string>
+    <string name="gesture_settings_screen_preconditions" translatable="false">The device must have an available gesture controller.</string>
+    <string name="gesture_settings_screen_all_controllers_not_available" translatable="false">The device has no available gesture controllers.</string>
+    <string name="double_twist_gesture_screen_preconditions" translatable="false">The device must have a Double Twist sensor.</string>
+    <string name="double_twist_gesture_screen_hardware_unsupported" translatable="false">This device does not support the Double Twist sensor.</string>
+    <string name="double_twist_gesture_screen_set_preconditions" translatable="false">UserManager must be available. This is the case for most devices in most circumstances.</string>
+    <string name="double_twist_gesture_screen_usermanager_not_available" translatable="false">UserManager is not available.</string>
+    <string name="gesture_swipe_down_fingerprint_screen_preconditions" translatable="false">The device must have the fingerprint hardware.</string>
+    <string name="gesture_swipe_down_fingerprint_screen_hardware_unsupported" translatable="false">This device does not support the fingerprint hardware.</string>
+    <string name="double_tap_screen_preconditions" translatable="false">The device must have a double-tap sensor.</string>
+    <string name="double_tap_screen_hardware_unsupported" translatable="false">This device does not support the double-tap sensor.</string>
+    <string name="pickup_gesture_screen_preconditions" translatable="false">The device must have a pickup gesture sensor that is recognized by the system\'s Ambient Display configuration.</string>
+    <string name="pickup_gesture_screen_hardware_unsupported" translatable="false">This device does not support the pickup gesture sensor.</string>
+    <string name="tap_screen_gesture_preconditions" translatable="false">The device must support a tap sensor for Ambient Display configuration.</string>
+    <string name="tap_screen_gesture_hardware_unsupported" translatable="false">This device does not support the tap sensor.</string>
+    <string name="device_admin_settings_screen_preconditions" translatable="false">The device must support the device admin settings screen.</string>
+    <string name="device_admin_settings_screen_not_available" translatable="false">The config of the device admin settings is not available.</string>
+    <string name="device_name_config_precondition" translatable="false">The device must support showing and editing the device name.</string>
+    <string name="user_not_guest_precondition" translatable="false">The current user must not be a guest user.</string>
+    <string name="device_name_not_available" translatable="false">The device does not support showing and editing the device name.</string>
+    <string name="trust_agents_preconditions" translatable="false">Allow to show the Trust agents screen.</string>
+    <string name="trust_agents_not_available" translatable="false">The config of the device admin settings is not available.</string>
+    <string name="trust_agents_unset_lock_screen" translatable="false">The secure screen lock is not set up.</string>
+    <string name="content_protection_preconditions" translatable="false">The device must support changing Content Protection settings.</string>
+    <string name="content_protection_unsupported" translatable="false">The device does not support changing Content Protection settings.</string>
+    <string name="content_protection_switch_preconditions" translatable="false">User needs to be an admin user.</string>
+    <string name="content_protection_switch_unsupported" translatable="false">Content Protection settings are only available to admin users.</string>
+    <string name="content_protection_switch_set_preconditions" translatable="false">Only admin users can modify Content Protection settings, and only if no work policy restricts it.</string>
+    <string name="content_protection_switch_set_controlled_by_device_admin" translatable="false">This setting is controlled by a device admin.</string>
+    <string name="user_dict_list_preconditions" translatable="false">Personal dictionaries for more than one language must exist.</string>
+    <string name="user_dict_list_not_supported" translatable="false">There is only one language with a personal dictionary.</string>
+    <string name="user_aspect_ratio_screen_unavailable" translatable="false">The aspect ratio feature is not available on your device.</string>
+    <string name="user_aspect_ratio_apps_screen_preconditions" translatable="false">The device must support users changing aspect ratio of apps.</string>
+    <string name="user_aspect_ratio_feature_precondition" translatable="false">The device must support changing the aspect ratio of apps.</string>
+    <string name="app_aspect_ratio_ui_supported_precondition" translatable="false">The app must support changing its aspect ratio and must be launchable.</string>
+    <string name="user_aspect_ratio_app_not_launchable" translatable="false">This app is not launchable.</string>
+    <string name="safety_center_screen_preconditions" translatable="false">The device must support the Safety Center feature.</string>
+    <string name="safety_center_screen_disabled" translatable="false">The device does not support the Safety Center feature.</string>
+    <string name="mode_manual_duration_precondition" translatable="false">This setting is specific to the Do Not Disturb mode and cannot be configured for any other modes.</string>
+    <string name="mode_manual_duration_not_dnd_mode" translatable="false">Must be in do not disturb mode.</string>
+    <string name="battery_info_screen_preconditions" translatable="false">The battery settings provider must provide the battery information feature.</string>
+    <string name="battery_info_screen_battery_information_feature_disabled" translatable="false">The battery information feature is not enabled.</string>
+    <string name="battery_usage_screen_preconditions" translatable="false">The device must support showing battery usage in settings.</string>
+    <string name="battery_usage_screen_feature_disabled" translatable="false">Battery usage is not supported on this device.</string>
+    <string name="battery_settings_screen_preconditions" translatable="false">The device must support showing the top level battery category in settings.</string>
+    <string name="battery_settings_screen_feature_disabled" translatable="false">The top level battery category in settings is not supported on this device.</string>
+    <string name="plugged_status_preconditions" translatable="false">The device must be connected to a power source.</string>
+    <string name="plugged_status_unsupported_value" translatable="false">The device is not connected to a power source.</string>
+    <string name="charging_status_preconditions" translatable="false">The device should be charging and the charger and charging strategy are able to estimate the remaining time.</string>
+    <string name="charging_related_value_unsupported" translatable="false">The device must be charging using a compatible charger, and the charging must not be complete.</string>
+    <string name="remaining_time_estimate_value_unsupported" translatable="false">Unable to estimate the remaining time due to an internal error.</string>
+    <string name="power_charge_limited_reason" translatable="false">Battery Defender is enabled and is protecting your battery by pausing charging.</string>
+    <string name="discharging_status_preconditions" translatable="false">The device must be discharging.</string>
+    <string name="discharging_related_value_unsupported" translatable="false">The device is not discharging.</string>
+    <string name="sound_vibration_precondition" translatable="false">This device must have a vibration motor.</string>
+    <string name="sound_vibration_hardware_unsupported" translatable="false">This device does not have a vibration motor.</string>
+    <string name="notification_badging_precondition" translatable="false">This device must support notification badging.</string>
+    <string name="notification_badging_unsupported" translatable="false">Notification badging is not supported on this device.</string>
+    <string name="notification_assistant_precondition" translatable="false">A default notification assistant must be configured.</string>
+    <string name="notification_assistant_unsupported" translatable="false">Notification assistant is not supported on this device.</string>
+    <string name="silent_icons_toggle_precondition" translatable="false">The user must support toggling the hiding of silent notifications in the status bar.</string>
+    <string name="silent_icons_toggle_unsupported_guest_user" translatable="false">Toggling the hiding of silent notifications in the status bar is not supported for guest users.</string>
+    <string name="contacts_storage_screen_preconditions" translatable="false">The device must have a valid default account.</string>
+    <string name="account_detail_screen_preconditions" translatable="false">The specific account name must exist for the user.</string>
+    <string name="account_security_subpage_screen_preconditions" translatable="false">Account security data must be available in Safety Center.</string>
+    <string name="device_unlock_subpage_screen_preconditions" translatable="false">Device unlock data must be available in Safety Center.</string>
+    <string name="device_unlock_subpage_screen_unavailable" translatable="false">No device unlock data has been reported to Safety Center.</string>
+    <string name="terms_of_address_screen_preconditions" translatable="false">The default system language should be either any French locale (except for fr-CA) or one of the pseudo-locales (en-XA or ar-XB).</string>
+    <string name="terms_of_address_screen_unavailable" translatable="false">The default system language does not support the terms of address</string>
+    <string name="numbering_system_screen_preconditions" translatable="false">At least one language in the user\'s language list must have a numbering system, such as Arabic.</string>
+    <string name="numbering_system_screen_unavailable" translatable="false">No language in the user\'s language list has a numbering system.</string>
+    <string name="app_locale_picker_screen_preconditions" translatable="false">Allow to show the screen to setup the app\'s language.</string>
+    <string name="app_locale_picker_screen_unavailable" translatable="false">Not allow to display Locale Settings UI.</string>
+    <string name="usb_transcode_files_preconditions" translatable="false">The USB must be connected and set to File Transfer (MTP) or PTP mode.</string>
+    <string name="usb_transcode_files_unavailable" translatable="false">This option is only available when USB file transfer or PTP is active.</string>
+    <string name="usb_connected_precondition" translatable="false">The USB must be connected.</string>
+    <string name="usb_power_role_switching_precondition" translatable="false">The hardware must support power role switching.</string>
+    <string name="usb_charge_connected_device_unavailable" translatable="false">This option is only available when the connected device and cable support being charged via USB.</string>
+    <string name="wifi_data_usage_screen_preconditions" translatable="false">The device must have a Wi-Fi radio and must have some data usage.</string>
+    <string name="wifi_data_usage_screen_unavailable" translatable="false">Wi-Fi data usage is not available on this device.</string>
+    <string name="auto_data_switching_preconditions" translatable="false">A secondary SIM must be inserted and the device must have mobile data capability.</string>
+    <string name="data_roaming_switch_preconditions" translatable="false">Available when the mobile network is active and a SIM is present.</string>
+    <string name="data_roaming_work_policy_precondition" translatable="false">Data roaming must not be restricted by work policy.</string>
+    <string name="data_roaming_carrier_config_precondition" translatable="false">The carrier must allow manual roaming configuration.</string>
+    <string name="sensor_toggle_unsupported" translatable="false">This device does not support hardware toggles for this sensor.</string>
+    <string name="safety_source_unavailable" translatable="false">These settings are not supported.</string>
+    <string name="content_capture_unavailable" translatable="false">This feature is not available on your device or has been disabled by your administrator.</string>
+    <string name="brightness_level_preconditions" translatable="false">The current default screen must be a built-in display to support brightness level control.</string>
+    <string name="brightness_level_disabled" translatable="false">The brightness level control is only supported on built-in displays.</string>
+    <string name="hdr_brightness_screen_preconditions" translatable="false">The device must have a display that supports High Dynamic Range (HDR).</string>
+    <string name="hdr_brightness_screen_unsupported" translatable="false">High Dynamic Range (HDR) is not supported on this device.</string>
+    <string name="hdr_brightness_boost_level_preconditions" translatable="false">High Dynamic Range (HDR) brightness must be enabled.</string>
+    <string name="hdr_brightness_disabled" translatable="false">High Dynamic Range (HDR) brightness is disabled.</string>
+    <string name="adaptive_connectivity_mobile_network_preconditions" translatable="false">The mobile subscription must allow the adaptive connectivity toggle to be configured.</string>
+    <string name="color_mode_preconditions" translatable="false">The device must support color mode configuration</string>
+    <string name="color_mode_unsupported" translatable="false">Accessibility transforms are disabled for this user.</string>
+    <string name="display_settings_screen_preconditions" translatable="false">The device must support top-level display settings.</string>
+    <string name="display_settings_screen_unsupported" translatable="false">The device does not support top-level display settings.</string>
+    <string name="external_display_connected_unavailable" translatable="false">There is no external display connected to the device.</string>
+    <string name="external_display_invalid_id" translatable="false">Required parameter display_id is missing or not a valid integer string.</string>
+    <string name="external_display_connected_preconditions" translatable="false">The device must have at least one external display connected.</string>
+    <string name="night_display_preconditions" translatable="false">The device must support the Night Light feature.</string>
+    <string name="night_display_unsupported" translatable="false">Night Light is not supported on this device.</string>
+    <string name="night_display_temperature_preconditions" translatable="false">Night Light must be enabled.</string>
+    <string name="night_display_disabled" translatable="false">Night Light is disabled.</string>
+    <string name="night_display_auto_mode_preconditions" translatable="false">Device location must be enabled for automatic activation based on sunset and sunrise times.</string>
+    <string name="night_display_auto_mode_twilight_location_disabled" translatable="false">Device location is not enabled.</string>
+    <string name="night_display_auto_mode_custom_time_disabled" translatable="false">Night Light is not set to activate automatically at custom times.</string>
+    <string name="night_display_custom_start_end_times_preconditions" translatable="false">Night Light must be set to activate automatically at custom times.</string>
+    <string name="auto_brightness_preconditions" translatable="false">This device must support auto-brightness and must not be disallowed by a device administrator.</string>
+    <string name="auto_brightness_unavailable" translatable="false">Auto-brightness is not supported on this device.</string>
+    <string name="screen_resolution_preconditions" translatable="false">The device must support screen resolution configuration.</string>
+    <string name="screen_resolution_unsupported" translatable="false">Screen resolution configuration is not supported on this device.</string>
+    <string name="one_handed_mode_preconditions" translatable="false">This device must support One-handed mode.</string>
+    <string name="one_handed_mode_unsupported" translatable="false">This device does not support One-handed mode.</string>
+    <string name="one_handed_mode_shortcut_switch_disabled" translatable="false">One-handed mode is not enabled.</string>
+    <string name="one_handed_mode_swipe_down_disabled_3_button" translatable="false">One-handed mode swipe behavior not available in 3-button navigation mode.</string>
+    <string name="daltonizer_mode_selector_preconditions" translatable="false">Color correction must be on.</string>
+    <string name="daltonizer_mode_selector_invalid_preference" translatable="false">Color correction is turned off.</string>
+    <string name="auto_brightness_disallowed" translatable="false">Auto-brightness has disabled by device administrator.</string>
+    <string name="when_to_dream_preconditions" translatable="false">The device must support configuring when to start screensaver.</string>
+    <string name="when_to_dream_unavailable" translatable="false">The device does not support configuring when to start screensaver.</string>
+    <string name="low_light_mode_preconditions" translatable="false">The device must support low light mode for screensaver.</string>
+    <string name="use_nfc_preconditions" translatable="false">The device must have near field communication(NFC) capability.</string>
+    <string name="use_nfc_unavailable" translatable="false">NFC is not available on this device.</string>
+    <string name="require_device_unlock_for_nfc_preconditions" translatable="false">The device must support the require device unlock for NFC payments feature.</string>
+    <string name="nfc_adapter_secure_precondition" translatable="false">The device must have an NFC adapter that supports Secure NFC.</string>
+    <string name="require_device_unlock_for_nfc_unavailable" translatable="false">Require device unlock for NFC payments is not supported on this device.</string>
+    <string name="uwb_settings_general_precondition" translatable="false">The use of ultra-wideband must be supported by the hardware and must not be restricted by device policy</string>
+    <string name="uwb_policy_precondition" translatable="false">Ultra-wideband must not be restricted for the current user.</string>
+    <string name="uwb_settings_set_precondition" translatable="false">Ultra-wideband settings cannot be changed during airplane mode.</string>
+    <string name="uwb_settings_unavailable_user_restriction" translatable="false">Ultra-wideband is disabled based on your current settings.</string>
+    <string name="uwb_settings_unavailable_hardware" translatable="false">Ultra-wideband is not supported on this device.</string>
+    <string name="uwb_settings_unavailable_regulation" translatable="false">Ultra-wideband is unavailable due to local regulatory restrictions in your current region.</string>
+    <string name="uwb_settings_unavailable_airplane_mode" translatable="false">Ultra-wideband is disabled while Airplane Mode is active.</string>
+    <string name="power_background_usage_detail_screen_preconditions" translatable="false">The device must be configured to allow the specific app to change background power consumption mode.</string>
+    <string name="mouse_keys_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="mouse_keys_unsupported" translatable="false">Mouse keys are not supported without a physical keyboard.</string>
+    <string name="hearing_device_preset_control_preconditions" translatable="false">The hearing device must be connected and support preset control.</string>
+    <string name="hearing_device_preset_control_value_preconditions" translatable="false">The selected preset must be one of the available programs supported by the hearing device.</string>
+    <string name="hearing_device_ambient_volume_control_preconditions" translatable="false">The hearing device must be connected and support ambient volume control.</string>
+    <string name="hearing_device_control_unsupported" translatable="false">The requested control is not supported for this hearing device.</string>
+    <string name="hearing_device_control_bt_address_missing" translatable="false">Bluetooth address parameter is missing.</string>
+    <string name="hearing_device_control_device_not_found" translatable="false">The hearing device with the specified address was not found.</string>
+    <string name="hearing_device_control_preset_not_found" translatable="false">The preset is not found on the hearing device.</string>
+    <string name="hearing_device_control_invalid_volume_range" translatable="false">The hearing device returned an invalid ambient volume range.</string>
+    <string name="hearing_device_control_invalid_volume" translatable="false">The hearing device returned an invalid ambient volume.</string>
+    <string name="user_profile_enabled_precondition" translatable="false">The user profile must be enabled.</string>
+    <string name="app_hibernation_available_precondition" translatable="false">App hibernation must be available on the device.</string>
+    <string name="app_hibernation_available_hardware_unsupported" translatable="false">App hibernation is not available on this device.</string>
+    <string name="app_installed_and_not_archived_precondition" translatable="false">The app must be installed and must not be archived.</string>
+    <string name="app_unavailable" translatable="false">The specified application could not be found on the device.</string>
+    <string name="app_archived_invalid_state" translatable="false">The app is archived.</string>
+    <string name="has_account_precondition" translatable="false">The device must have a valid account.</string>
+    <string name="keyboard_repeat_keys_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
+    <string name="android_os_verification_precondition" translatable="false">Requires OEM support for Android OS verification.</string>
+    <string name="android_os_verification_unsupported" translatable="false">This device does not support Android OS verification.</string>
+</resources>

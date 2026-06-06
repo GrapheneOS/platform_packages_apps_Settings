@@ -16,7 +16,6 @@
 
 package com.android.settings.connecteddevice.display;
 
-import static android.view.View.IMPORTANT_FOR_ACCESSIBILITY_NO;
 
 import android.content.Context;
 import android.os.SystemClock;
@@ -25,12 +24,13 @@ import android.view.Choreographer;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.preference.PreferenceViewHolder;
 
 import com.android.settings.R;
 import com.android.settings.accessibility.DisplaySizeData;
+import com.android.settings.core.instrumentation.SettingsStatsLog;
 import com.android.settingslib.display.DisplayDensityUtils;
 import com.android.settingslib.widget.SliderPreference;
+import com.android.wm.shell.shared.desktopmode.DesktopState;
 
 import com.google.android.material.slider.Slider;
 
@@ -67,15 +67,13 @@ public class ExternalDisplaySizePreference extends SliderPreference {
         setStateForPreferenceInternal();
     }
 
-    @Override
-    public void onBindViewHolder(@NonNull PreferenceViewHolder holder) {
-        super.onBindViewHolder(holder);
-        holder.itemView.setImportantForAccessibility(IMPORTANT_FOR_ACCESSIBILITY_NO);
-    }
-
     private void setStateForPreferenceInternal() {
+        DesktopState desktopState = DesktopState.getInstance(mContext);
         var displaySizeData = new DisplaySizeData(mContext,
-                new DisplayDensityUtils(mContext, (info) -> info.displayId == mDisplayId));
+                new DisplayDensityUtils(mContext,
+                        /* targetDisplayPredicate= */ (info) -> info.displayId == mDisplayId,
+                        /* isLargeScreenPredicate= */ (info) ->
+                        desktopState.isDesktopModeSupportedOnDisplay(info.displayId)));
         setMax(displaySizeData.getValues().size() - 1);
         setSliderIncrement(1);
         setMin(0);
@@ -101,9 +99,13 @@ public class ExternalDisplaySizePreference extends SliderPreference {
         private int mLastDisplayProgress = getValue();
         private long mLastCommitTime;
         private boolean mSeekByTouch;
+        private final ExternalDisplaySettingsLoggerStore.ExternalDisplayMetricsLogger mLogger =
+                ExternalDisplaySettingsLoggerStore.getLogger(mDisplayId);
+
 
         ExternalDisplaySizePreferenceStateHandler(DisplaySizeData displaySizeData) {
             mDisplaySizeData = displaySizeData;
+            mLogger.updateDisplaySize(displaySizeData.getDensityPercentage(mLastDisplayProgress));
         }
 
         final Choreographer.FrameCallback mCommit = this::tryCommitDisplaySizeConfig;
@@ -113,7 +115,13 @@ public class ExternalDisplaySizePreference extends SliderPreference {
             if (displayProgress != mLastDisplayProgress) {
                 mDisplaySizeData.commit(displayProgress);
                 mLastDisplayProgress = displayProgress;
+
+                mLogger.updateDisplaySize(
+                        mDisplaySizeData.getDensityPercentage(mLastDisplayProgress));
+                mLogger.log(
+                        SettingsStatsLog.EXTERNAL_DISPLAY_SETTINGS_CHANGED__SETTING__DISPLAY_SIZE);
             }
+
             mLastCommitTime = SystemClock.elapsedRealtime();
         }
 

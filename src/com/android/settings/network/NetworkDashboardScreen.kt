@@ -18,6 +18,7 @@ package com.android.settings.network
 import android.app.settings.SettingsEnums.SETTINGS_NETWORK_CATEGORY
 import android.content.Context
 import androidx.fragment.app.Fragment
+import com.android.server.connectivity.Flags as ConnectivityFlags
 import com.android.settings.R
 import com.android.settings.Settings.NetworkDashboardActivity
 import com.android.settings.core.PreferenceScreenMixin
@@ -28,13 +29,20 @@ import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
 import com.android.settingslib.widget.SettingsThemeHelper.isExpressiveTheme
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(NetworkDashboardScreen.KEY)
 open class NetworkDashboardScreen : PreferenceScreenMixin, PreferenceIconProvider {
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_MOBILE_DATA)
+
     override val key: String
         get() = KEY
+
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    override val purpose: Int
+        get() = R.string.network_provider_and_internet_screen_purpose
 
     override val title: Int
         get() = R.string.network_dashboard_title
@@ -61,8 +69,16 @@ open class NetworkDashboardScreen : PreferenceScreenMixin, PreferenceIconProvide
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
-            if (Flags.catalystMobileNetworkList()) +MobileNetworkListScreen.KEY order -15
-            +AirplaneModePreference() order -5
+            +MobileNetworkListScreen.KEY order -15
+            if (ConnectivityFlags.syncAirplaneModeWithWatches()) {
+                // Note : The following 2 preferences are mutually exclusive and only at most one of
+                // them can be shown at a time. This is because they use different Preferences under
+                // the hood and are shown based on whether or not a watch is connected to the phone.
+                +AirplaneModeTogglePreference() order -5
+                +AirplaneModeSettingsScreen.KEY order 0
+            } else {
+                +AirplaneModePreference() order -5
+            }
             if (Flags.catalystRestrictBackgroundParentEntry()) +DataSaverScreen.KEY order 10
         }
 

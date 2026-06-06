@@ -147,49 +147,48 @@
         settings:keywords="@string/content_protection_preference_title"
         settings:controller="com.android.settings.security.ContentProtectionPreferenceController" />
 
-    <com.android.settingslib.widget.UntitledPreferenceCategory
-        android:order="240"
-        android:key="security_settings_device_admin_category">
+    <Preference
+        android:order="241"
+        android:key="manage_device_admin"
+        android:title="@string/manage_device_admin"
+        android:summary="@string/summary_placeholder"
+        android:fragment=
+            "com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings"
+        settings:controller=
+            "com.android.settings.enterprise.ManageDeviceAdminPreferenceController" />
 
-        <Preference
-            android:key="manage_device_admin"
-            android:title="@string/manage_device_admin"
-            android:summary="@string/summary_placeholder"
-            android:fragment=
-                "com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminSettings"
-            settings:controller=
-                "com.android.settings.enterprise.ManageDeviceAdminPreferenceController" />
+    <Preference
+        android:order="242"
+        android:key="enterprise_privacy"
+        android:title="@string/enterprise_privacy_settings"
+        android:summary="@string/summary_placeholder"
+        android:fragment="com.android.settings.enterprise.EnterprisePrivacySettings"
+        settings:controller="com.android.settings.enterprise.EnterprisePrivacyPreferenceController"/>
 
-        <Preference
-            android:key="enterprise_privacy"
-            android:title="@string/enterprise_privacy_settings"
-            android:summary="@string/summary_placeholder"
-            android:fragment="com.android.settings.enterprise.EnterprisePrivacySettings"
-            settings:controller="com.android.settings.enterprise.EnterprisePrivacyPreferenceController"/>
+    <Preference
+        android:order="243"
+        android:key="financed_privacy"
+        android:title="@string/financed_privacy_settings"
+        android:summary="@string/summary_placeholder"
+        android:fragment="com.android.settings.enterprise.EnterprisePrivacySettings"
+        settings:controller="com.android.settings.enterprise.FinancedPrivacyPreferenceController"/>
 
-        <Preference
-            android:key="financed_privacy"
-            android:title="@string/financed_privacy_settings"
-            android:summary="@string/summary_placeholder"
-            android:fragment="com.android.settings.enterprise.EnterprisePrivacySettings"
-            settings:controller="com.android.settings.enterprise.FinancedPrivacyPreferenceController"/>
-
-        <Preference
-            android:key="financed_device_info"
-            android:title="@string/financed_device_info"
-            android:summary="@string/summary_placeholder"
-            settings:controller="com.android.settings.devicelock.DeviceLockPreferenceController">
-            <intent android:action="com.android.devicelockcontroller.action.DEVICE_INFO_SETTINGS"
-                    android:targetPackage="@string/config_device_lock_controller_package_name"/>
-        </Preference>
-    </com.android.settingslib.widget.UntitledPreferenceCategory>
+    <Preference
+        android:order="244"
+        android:key="financed_device_info"
+        android:title="@string/financed_device_info"
+        android:summary="@string/summary_placeholder"
+        settings:controller="com.android.settings.devicelock.DeviceLockPreferenceController">
+        <intent android:action="com.android.devicelockcontroller.action.DEVICE_INFO_SETTINGS"
+                android:targetPackage="@string/config_device_lock_controller_package_name"/>
+    </Preference>
 
     <Preference
         android:order="250"
         android:key="sim_lock_settings"
         android:title="@string/sim_lock_settings_category"
         settings:isPreferenceVisible="@bool/config_show_sim_info"
-        settings:controller="com.android.settings.security.SimLockPreferenceController">
+        settings:controller="com.android.settings.security.simprotection.SimLockPreferenceController">
 
         <intent
             android:action="android.intent.action.MAIN"
@@ -197,6 +196,13 @@
             android:targetClass="com.android.settings.Settings$IccLockSettingsActivity" />
 
     </Preference>
+
+    <Preference
+        android:order="255"
+        android:key="automatic_sim_lock_protection"
+        android:title="@string/sim_protection_title"
+        settings:controller="com.android.settings.security.simprotection.ProtectSimPreferenceController"
+        android:fragment="com.android.settings.security.simprotection.ProtectSimPrimaryScreenFragment"/>
 
     <Preference
         android:order="260"
@@ -231,6 +237,13 @@
         android:fragment="com.android.settings.security.MemtagPage"
         settings:controller="com.android.settings.security.MemtagPagePreferenceController" />
 
-
+    <Preference
+        android:order="310"
+        android:key="binary_transparency_settings"
+        android:title="@string/binary_transparency_title"
+        android:summary="@string/binary_transparency_summary"
+        settings:keywords="@string/keywords_binary_transparency"
+        android:fragment="com.android.settings.binarytransparency.BinaryTransparencyFragment"
+        settings:controller="com.android.settings.binarytransparency.BinaryTransparencyPreferenceController" />
 
 </PreferenceScreen>

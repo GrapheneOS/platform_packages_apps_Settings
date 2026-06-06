@@ -18,9 +18,11 @@ package com.android.settings.connecteddevice.audiosharing.audiostreams;
 
 import android.app.settings.SettingsEnums;
 import android.os.Bundle;
+import android.text.TextUtils;
 
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+
 import androidx.preference.Preference;
 
 import com.android.settings.R;
@@ -57,12 +59,6 @@ class SourceAddedState extends AudioStreamStateHandler {
         if (cached != null) {
             mAudioStreamsRepository.saveMetadata(context, cached);
         }
-        if (!Flags.audioStreamMediaServiceByReceiveState()) {
-            helper.startMediaService(
-                    context,
-                    preference.getAudioStreamBroadcastId(),
-                    String.valueOf(preference.getTitle()));
-        }
         mMetricsFeatureProvider.action(
                 preference.getContext(),
                 SettingsEnums.ACTION_AUDIO_STREAM_JOIN_SUCCEED,
@@ -72,6 +68,16 @@ class SourceAddedState extends AudioStreamStateHandler {
     @Override
     int getSummary() {
         return AUDIO_STREAM_SOURCE_ADDED_STATE_SUMMARY;
+    }
+
+    @Override
+    @Nullable
+    CharSequence getDynamicSummary(AudioStreamPreference preference, AudioStreamsHelper helper) {
+        String programInfo = helper.getProgramInfo(preference.getAudioStreamBroadcastId());
+        if (TextUtils.equals(programInfo, preference.getTitle())) {
+            return null;
+        }
+        return programInfo;
     }
 
     @Override

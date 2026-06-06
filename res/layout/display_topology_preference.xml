@@ -21,23 +21,19 @@
      switch to the correct final color. -->
 <FrameLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android"
     android:id="@+id/display_topology_pane_holder"
     android:importantForAccessibility="no"
     android:layout_height="wrap_content"
     android:layout_width="match_parent"
     android:layout_marginVertical="@dimen/display_topology_pane_vertical_margin"
-    android:layout_marginHorizontal="@dimen/display_topology_pane_margin"
     android:orientation="horizontal">
-    <ImageView
-        android:importantForAccessibility="no"
-        android:layout_height="match_parent"
-        android:layout_width="match_parent"
-        android:src="@drawable/display_topology_background"/>
     <FrameLayout
         android:id="@+id/display_topology_pane_content"
         android:clipToOutline="true"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"/>
+        android:layout_height="match_parent"
+        android:background="@drawable/display_topology_background"/>
 
     <!-- Give the textview a solid-color background (the same as the pane) in
          order to make the text clear when a DisplayBlock is drawn under it as
@@ -52,12 +48,19 @@
         android:layout_height="wrap_content"
         android:layout_width="wrap_content"
         android:layout_gravity="top|center_horizontal"
-        android:paddingVertical="10dp">
-        <TextView
+        android:paddingTop="16dp">
+        <com.android.settings.connecteddevice.display.TopologyHintTextView
             android:id="@+id/topology_hint"
             android:background="@drawable/display_topology_background"
-            android:paddingHorizontal="5dp"
-            android:textColor="@color/display_topology_hint"
+            android:paddingHorizontal="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:minHeight="@dimen/topology_hint_text_view_height"
+            android:textColor="@color/materialColorOnPrimaryContainer"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:lineSpacingExtra="1sp"
+            android:visibility="gone"
             android:layout_height="wrap_content"
             android:layout_width="wrap_content" />
     </FrameLayout>

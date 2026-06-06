@@ -36,12 +36,15 @@
         settings:buttonPreferenceType="filled"
         settings:allowDividerAbove="false" />
 
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="mode_switch" />
+
     <!-- automatic trigger section; preference changes programmatically depending on type -->
     <PreferenceCategory
         android:key="zen_automatic_trigger_category"
         android:title="@string/zen_mode_automatic_trigger_title">
-        <!-- For configuring the trigger on tap  and enabling/disabling the mode with the switch. -->
-        <com.android.settingslib.PrimarySwitchPreference
+        <!-- For configuring the trigger on tap -->
+        <Preference
             android:key="zen_automatic_trigger_settings" />
         <!-- For adding a trigger for custom manual modes (no switch). -->
         <Preference

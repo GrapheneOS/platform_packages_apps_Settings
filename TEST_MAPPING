@@ -4,6 +4,14 @@
       "name": "SettingsSpaUnitTests"
     },
     {
+      "name": "SettingsRoboTests",
+      "options": [
+        {
+          "include-filter": "com.android.settings.validation.SettingsApiGeneratorTest"
+        }
+      ]
+    },
+    {
       "name": "SettingsUnitTests",
       "options": [
               {

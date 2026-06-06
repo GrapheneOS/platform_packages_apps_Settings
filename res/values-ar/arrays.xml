@@ -109,23 +109,9 @@
     <item msgid="7468449584777730187">"جيدة"</item>
     <item msgid="202124107702016530">"ممتازة"</item>
   </string-array>
-  <string-array name="wifi_peap_phase2_entries">
-    <item msgid="8082624033981656770">"MSCHAPV2"</item>
-    <item msgid="4182817453412578800">"GTC"</item>
-  </string-array>
-  <string-array name="wifi_peap_phase2_entries_with_sim_auth">
-    <item msgid="5943169794516984261">"MSCHAPV2"</item>
-    <item msgid="2379904471264702148">"GTC"</item>
-    <item msgid="5248162884898921025">"SIM"</item>
-    <item msgid="3148964951886919224">"AKA"</item>
-    <item msgid="8987072060394684912">"AKA\'‎"</item>
-  </string-array>
-  <string-array name="wifi_ttls_phase2_entries">
-    <item msgid="7970149422845752634">"PAP"</item>
-    <item msgid="5204890303748068014">"MSCHAP"</item>
-    <item msgid="2210309879499032393">"MSCHAPV2"</item>
-    <item msgid="6686694694122598353">"GTC"</item>
-  </string-array>
+    <!-- no translation found for wifi_peap_phase2_entries:0 (216057524135120526) -->
+    <!-- no translation found for wifi_peap_phase2_entries_with_sim_auth:0 (7299975321525223825) -->
+    <!-- no translation found for wifi_ttls_phase2_entries:0 (155063150538826206) -->
   <string-array name="wifi_ip_settings">
     <item msgid="6665889765350160154">"DHCP"</item>
     <item msgid="6215795691318745695">"ثابت"</item>
@@ -305,16 +291,6 @@
     <item msgid="3756073389408535680">"التشغيل في الخلفية"</item>
     <item msgid="2114661179947426734">"مستوى صوت \"سهولة الاستخدام\""</item>
   </string-array>
-  <string-array name="long_press_timeout_selector_titles">
-    <item msgid="6926391290986427331">"قصيرة"</item>
-    <item msgid="5118829513010894576">"متوسطة"</item>
-    <item msgid="6740026006576843477">"طويلة"</item>
-  </string-array>
-  <string-array name="long_press_timeout_selector_list_titles">
-    <item msgid="8908021508913038488">"قصيرة"</item>
-    <item msgid="7397961711906421599">"متوسطة"</item>
-    <item msgid="4079132024502041928">"طويلة"</item>
-  </string-array>
   <string-array name="ethernet_ip_settings">
     <item msgid="7618681915649929019">"‏بروتوكول الإعداد الديناميكي للمضيف (DHCP)"</item>
     <item msgid="4425163520864432692">"ثابت"</item>
@@ -352,20 +328,12 @@
     <item msgid="3237802033158517495">"٪۱۰۰"</item>
   </string-array>
   <string-array name="captioning_preset_selector_titles">
-    <item msgid="3880932435325583041">"تم ضبط الإعداد من جانب التطبيق"</item>
+    <item msgid="3880932435325583041">"الضبط حسب التطبيق"</item>
     <item msgid="8719204526359229387">"أبيض في أسود"</item>
     <item msgid="5410164687403735103">"أسود في أبيض"</item>
     <item msgid="1119043472912497241">"أصفر في أسود"</item>
     <item msgid="2836895041823327816">"أصفر في أزرق"</item>
     <item msgid="747238414788976867">"مخصص"</item>
-  </string-array>
-  <string-array name="accessibility_button_location_selector_titles">
-    <item msgid="6485511780196327736">"عائم فوق التطبيقات الأخرى"</item>
-    <item msgid="3605616699204153590">"شريط التنقل"</item>
-  </string-array>
-  <string-array name="accessibility_button_size_selector_titles">
-    <item msgid="7482952318152486459">"صغير"</item>
-    <item msgid="1666628329913333563">"كبير"</item>
   </string-array>
   <string-array name="vpn_proxy_settings">
     <item msgid="7165538292837266997">"بدون خادم وكيل"</item>
@@ -411,7 +379,7 @@
     <item msgid="9080166583718385565">"0"</item>
   </string-array>
   <string-array name="wifi_metered_entries">
-    <item msgid="3237321077949659241">"الاكتشاف التلقائي"</item>
+    <item msgid="3237321077949659241">"رصد الشبكة تلقائيًا"</item>
     <item msgid="3779092145391320375">"معاملة الشبكة باعتبارها تفرض تكلفة استخدام"</item>
     <item msgid="2047166446768045816">"معاملة الشبكة باعتبارها لا تفرض تكلفة استخدام"</item>
   </string-array>
@@ -493,7 +461,7 @@
   <string-array name="switch_to_dock_user_when_docked_timeout_entries">
     <item msgid="3211660022507486536">"أبدًا"</item>
     <item msgid="7025253383416830453">"بعد دقيقة واحدة"</item>
-    <item msgid="1574040255478150028">"بعد 5 دقائق"</item>
+    <item msgid="1574040255478150028">"بعد ٥ دقائق"</item>
   </string-array>
     <!-- no translation found for private_space_auto_lock_options:0 (551584871228110817) -->
     <!-- no translation found for private_space_auto_lock_options:1 (3263162333754809690) -->
@@ -542,5 +510,12 @@
   </string-array>
   <string-array name="display_over_apps_permission_change_exempt">
   </string-array>
-    <!-- no translation found for action_corner_action_titles:5 (5454862951059393431) -->
+  <string-array name="action_corner_action_titles">
+    <item msgid="8199124402836468201">"بدون"</item>
+    <item msgid="321837941231023175">"الصفحة الرئيسية"</item>
+    <item msgid="953234843613969792">"التطبيقات المستخدَمة مؤخرًا"</item>
+    <item msgid="1713942773283586136">"الإشعارات"</item>
+    <item msgid="5687603742365489342">"الإعدادات السريعة"</item>
+    <item msgid="5454862951059393431">"شاشة القفل"</item>
+  </string-array>
 </resources>

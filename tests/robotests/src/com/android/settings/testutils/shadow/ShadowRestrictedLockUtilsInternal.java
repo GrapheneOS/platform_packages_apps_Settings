@@ -15,11 +15,17 @@
  */
 package com.android.settings.testutils.shadow;
 
+import static android.app.admin.DpcAuthority.DPC_AUTHORITY;
+
 import android.annotation.NonNull;
 import android.annotation.UserIdInt;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
+import android.os.UserHandle;
 
 import com.android.internal.util.ArrayUtils;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
@@ -29,10 +35,16 @@ import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 import org.robolectric.annotation.Resetter;
 
+import java.util.List;
+
+/**
+ * Shadow of {@link RestrictedLockUtilsInternal} to allow testing restricted states.
+ */
 @Implements(RestrictedLockUtilsInternal.class)
 public class ShadowRestrictedLockUtilsInternal {
 
-    private static boolean sIsRestricted;
+    private static boolean sHasBaseRestriction;
+    private static boolean sIsRestrictedByAdmin;
     private static boolean sHasSystemFeature;
     private static boolean sMaximumTimeToLockIsSet;
     private static boolean sMteOverridden;
@@ -42,10 +54,16 @@ public class ShadowRestrictedLockUtilsInternal {
     private static int sKeyguardDisabledFeatures;
     private static String[] sEcmRestrictedPkgs;
     private static boolean sAccessibilityServiceRestricted;
+    private static EnforcedAdmin sUninstallBlockedAdmin;
+    private static PolicyEnforcementInfo sUninstallBlockedPolicy;
 
+    /**
+     * Resets the shadow state.
+     */
     @Resetter
     public static void reset() {
-        sIsRestricted = false;
+        sHasBaseRestriction = false;
+        sIsRestrictedByAdmin = false;
         sRestrictedPkgs = null;
         sKeyguardDisabledFeatures = 0;
         sDisabledTypes = new String[0];
@@ -53,12 +71,14 @@ public class ShadowRestrictedLockUtilsInternal {
         sMteOverridden = false;
         sEcmRestrictedPkgs = new String[0];
         sAccessibilityServiceRestricted = false;
+        sUninstallBlockedAdmin = null;
+        sUninstallBlockedPolicy = null;
     }
 
     @Implementation
     protected static EnforcedAdmin checkIfMeteredDataUsageUserControlDisabled(Context context,
             String packageName, int userId) {
-        if (sIsRestricted) {
+        if (sIsRestrictedByAdmin) {
             return new EnforcedAdmin();
         }
         if (ArrayUtils.contains(sRestrictedPkgs, packageName)) {
@@ -93,15 +113,23 @@ public class ShadowRestrictedLockUtilsInternal {
     }
 
     @Implementation
+    protected static PolicyEnforcementInfo getEnforcingAdminsForKeyguardFeatures(Context context,
+            int features, final @UserIdInt int userId) {
+        return (sKeyguardDisabledFeatures & features) == 0 ? null : new PolicyEnforcementInfo(
+                List.of(new EnforcingAdmin("test", DPC_AUTHORITY, UserHandle.of(userId),
+                        new ComponentName("test", "test.class"))));
+    }
+
+    @Implementation
     protected static boolean hasBaseUserRestriction(Context context,
             String userRestriction, int userId) {
-        return sIsRestricted;
+        return sHasBaseRestriction;
     }
 
     @Implementation
     protected static EnforcedAdmin checkIfRestrictionEnforced(Context context,
             String userRestriction, int userId) {
-        return sIsRestricted ? new EnforcedAdmin() : null;
+        return sIsRestrictedByAdmin ? new EnforcedAdmin() : null;
     }
 
     @Implementation
@@ -114,11 +142,18 @@ public class ShadowRestrictedLockUtilsInternal {
         return sMteOverridden ? new EnforcedAdmin() : null;
     }
 
+    /**
+     * Shadow of {@link RestrictedLockUtilsInternal#checkIfAccessibilityServiceDisallowed}.
+     */
+    @Implementation
     public static EnforcedAdmin checkIfAccessibilityServiceDisallowed(Context context,
             String packageName, int userId) {
         return sAccessibilityServiceRestricted ? new EnforcedAdmin() : null;
     }
 
+    /**
+     * Shadow of {@link RestrictedLockUtilsInternal#checkIfRequiresEnhancedConfirmation}.
+     */
     @Implementation
     public static Intent checkIfRequiresEnhancedConfirmation(@NonNull Context context,
             @NonNull String settingIdentifier, @NonNull String packageName) {
@@ -129,49 +164,119 @@ public class ShadowRestrictedLockUtilsInternal {
         return null;
     }
 
+    /**
+     * Shadow of {@link RestrictedLockUtilsInternal#isEnhancedConfirmationRestricted}.
+     */
     @Implementation
     public static boolean isEnhancedConfirmationRestricted(@NonNull Context context,
             @NonNull String settingIdentifier, @NonNull String packageName) {
+        if (ArrayUtils.contains(sEcmRestrictedPkgs, packageName)) {
+            return true;
+        }
         return false;
     }
 
-    public static void setRestricted(boolean restricted) {
-        sIsRestricted = restricted;
+    /**
+     * Sets whether accessibility services are restricted.
+     */
+    public static void setAccessibilityServiceRestricted(boolean restricted) {
+        sAccessibilityServiceRestricted = restricted;
     }
 
+    /**
+     * Sets whether the device is restricted by an admin.
+     */
+    public static void setRestrictedByAdmin(boolean restricted) {
+        sIsRestrictedByAdmin = restricted;
+    }
+
+    /**
+     * Sets whether the user has a base restriction.
+     */
+    public static void setHasBaseRestriction(boolean hasBaseRestriction) {
+        sHasBaseRestriction = hasBaseRestriction;
+    }
+
+    /**
+     * Sets the list of packages restricted by ECM.
+     */
     public static void setEcmRestrictedPkgs(String... pkgs) {
         sEcmRestrictedPkgs = pkgs;
     }
 
+    /**
+     * Sets the list of restricted packages.
+     */
     public static void setRestrictedPkgs(String... pkgs) {
         sRestrictedPkgs = pkgs;
     }
 
+    /**
+     * Sets whether the device has a specific system feature.
+     */
     public static void setHasSystemFeature(boolean hasSystemFeature) {
         sHasSystemFeature = hasSystemFeature;
     }
 
+    /**
+     * Sets the DevicePolicyManager instance.
+     */
     public static void setDevicePolicyManager(DevicePolicyManager dpm) {
         sDevicePolicyManager = dpm;
     }
 
+    /**
+     * Sets the list of disabled account types.
+     */
     public static void setDisabledTypes(String[] disabledTypes) {
         sDisabledTypes = disabledTypes;
     }
 
+    /**
+     * Clears the list of disabled account types.
+     */
     public static void clearDisabledTypes() {
         sDisabledTypes = new String[0];
     }
 
+    /**
+     * Sets the keyguard disabled features.
+     */
     public static void setKeyguardDisabledFeatures(int features) {
         sKeyguardDisabledFeatures = features;
     }
 
+    /**
+     * Sets whether the maximum time to lock is set.
+     */
     public static void setMaximumTimeToLockIsSet(boolean isSet) {
         sMaximumTimeToLockIsSet = isSet;
     }
 
+    /**
+     * Sets whether MTE is disabled.
+     */
     public static void setMteIsDisabled(boolean isSet) {
         sMteOverridden = isSet;
+    }
+
+    @Implementation
+    protected static EnforcedAdmin checkIfUninstallBlocked(Context context,
+            String packageName, int userId) {
+        return sUninstallBlockedAdmin;
+    }
+
+    @Implementation
+    protected static PolicyEnforcementInfo checkIfUninstallBlockedByAdminOrSystem(Context context,
+            String packageName, int userId) {
+        return sUninstallBlockedPolicy;
+    }
+
+    public static void setUninstallBlockedAdmin(EnforcedAdmin admin) {
+        sUninstallBlockedAdmin = admin;
+    }
+
+    public static void setUninstallBlockedPolicy(PolicyEnforcementInfo policy) {
+        sUninstallBlockedPolicy = policy;
     }
 }

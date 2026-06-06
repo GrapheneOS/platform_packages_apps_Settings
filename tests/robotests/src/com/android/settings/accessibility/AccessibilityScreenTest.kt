@@ -16,10 +16,8 @@
 package com.android.settings.accessibility
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -27,11 +25,8 @@ import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
 @Config(shadows = [ShadowBluetoothAdapter::class, ShadowApplicationPackageManager::class])
-class AccessibilityScreenTest : SettingsCatalystTestCase() {
-    override val preferenceScreenCreator = AccessibilityScreen()
-
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_ACCESSIBILITY_SCREEN
+class AccessibilityScreenTest {
+    private val preferenceScreenCreator = AccessibilityScreen()
 
     @Test
     fun key() {

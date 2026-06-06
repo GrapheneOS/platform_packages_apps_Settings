@@ -24,6 +24,10 @@
         <item name="android:windowIsFloating">true</item>
     </style>
 
+    <style name="Transparent.NoAnimation" parent="Transparent">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
     <style name="Theme.Settings" parent="Theme.SettingsBase">
         <item name="android:clipToPadding">false</item>
         <item name="android:clipChildren">false</item>
@@ -68,15 +72,23 @@
         <item name="sliceViewStyle">@style/Widget.SliceView.Settings</item>
 
         <item name="notification_importance_button_background_color_unselected">@android:color/transparent</item>
-        <item name="notification_importance_button_border_color_unselected">@androidprv:color/materialColorOutlineVariant</item>
-        <item name="notification_importance_button_foreground_color_unselected">@androidprv:color/materialColorOnSurfaceVariant</item>
+        <item name="notification_importance_button_border_color_unselected">@color/materialColorOutlineVariant</item>
+        <item name="notification_importance_button_foreground_color_unselected">@color/materialColorOnSurfaceVariant</item>
 
-        <item name="notification_importance_button_background_color_selected">@androidprv:color/materialColorSecondaryContainer</item>
-        <item name="notification_importance_button_border_color_selected">@androidprv:color/materialColorOnSecondaryContainer</item>
-        <item name="notification_importance_button_foreground_color_selected">@androidprv:color/materialColorOnSecondaryContainer</item>
+        <item name="notification_importance_button_background_color_selected">@color/materialColorSecondaryContainer</item>
+        <item name="notification_importance_button_border_color_selected">@color/materialColorOnSecondaryContainer</item>
+        <item name="notification_importance_button_foreground_color_selected">@color/materialColorOnSecondaryContainer</item>
 
         <!-- For AppCompat widgets, e.g. TextInputLayout -->
         <item name="colorAccent">?android:attr/colorAccent</item>
+    </style>
+
+    <!-- Settings theme with transparent background -->
+    <style name="Theme.Settings.Transparent" parent="Theme.Settings">
+        <item name="alertDialogTheme">@style/Theme.AlertDialog</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
     </style>
 
     <!-- Variant of the settings theme with no action bar. -->
@@ -107,7 +119,7 @@
     </style>
 
     <style name="Theme.LocalePickerWithRegionActivity" parent="Theme.Settings">
-        <item name="android:textColorHint">?android:attr/textColorSecondary</item>
+        <item name="android:textColorHint">@color/materialColorOnSurfaceVariant</item>
     </style>
 
     <!-- TODO: Clean up this -->
@@ -247,7 +259,6 @@
     </style>
 
     <style name="SettingsSudThemeGlif.Light" parent="@style/SudThemeGlif.Light">
-        <item name="android:background">@color/settingslib_materialColorSurfaceContainerLowest</item>
     </style>
 
     <style name="IdentityCheckPromoCardActivityTheme" parent="@style/Theme.MaterialComponents.DayNight">
@@ -255,4 +266,18 @@
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowIsFloating">true</item>
     </style>
+
+    <style name="ThemeOverlay.SafetyCenterColors.Light" parent="">
+        <item name="colorScIconInfo">@color/sc_icon_info_light</item>
+        <item name="colorScIconRecommend">@color/sc_icon_recommend_light</item>
+        <item name="colorScIconWarn">@color/sc_icon_warn_light</item>
+        <item name="colorScIconNull">@color/sc_icon_null_light</item>
+        <item name="colorScShieldAccent">@color/sc_shield_accent_light</item>
+        <item name="colorScStatusIconBackgroundInfo">@color/sc_status_icon_background_info_light</item>
+        <item name="colorScStatusIconBackgroundRecommend">@color/sc_status_icon_background_recommend_light</item>
+        <item name="colorScStatusIconBackgroundWarn">@color/sc_status_icon_background_warn_light</item>
+    </style>
+
+    <style name="ThemeOverlay.SafetyCenterColors"
+        parent="ThemeOverlay.SafetyCenterColors.Light" />
 </resources>

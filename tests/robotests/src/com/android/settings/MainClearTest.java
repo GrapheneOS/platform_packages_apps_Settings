@@ -40,12 +40,10 @@ import android.content.Intent;
 import android.content.pm.ActivityInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.content.pm.UserInfo;
 import android.content.res.Resources;
 import android.hardware.biometrics.BiometricManager;
-import android.hardware.biometrics.Flags;
 import android.os.UserManager;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 import android.view.LayoutInflater;
@@ -79,6 +77,7 @@ import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowActivity;
+import org.robolectric.util.ReflectionHelpers;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {
@@ -142,20 +141,57 @@ public class MainClearTest {
         mShadowUserManager = Shadow.extract(userManager);
         mShadowUserManager.setIsAdminUser(true);
         mContentView = LayoutInflater.from(mActivity).inflate(R.layout.main_clear, null);
+        mActivity.setContentView(mContentView);
+        mMainClear.mContentView = mContentView;
+        doReturn(mActivity).when(mMainClear).getContext();
 
         // Make scrollView only have one child
         when(mScrollView.getChildAt(0)).thenReturn(mLinearLayout);
         when(mScrollView.getChildCount()).thenReturn(1);
         doReturn(mMockActivity).when(mMainClear).getActivity();
+        when(mMockActivity.getResources()).thenReturn(mActivity.getResources());
+        when(mMockActivity.getPackageName()).thenReturn(mActivity.getPackageName());
+        when(mMockActivity.getContentResolver()).thenReturn(mActivity.getContentResolver());
         when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
         when(mBiometricManager.canAuthenticate(anyInt(),
                 eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
                 .thenReturn(BiometricManager.BIOMETRIC_ERROR_IDENTITY_CHECK_NOT_ACTIVE);
+
+        mMainClear.setUpInitiateButton();
+    }
+
+    @Test
+    public void testOrientationChange_resetsButtonState() {
+        mMainClear.mScrollView = mScrollView;
+        initScrollView(500, 500, 1000); // At bottom
+
+        // 1. Initial layout at bottom enables button
+        mMainClear.onGlobalLayout();
+        assertThat(mMainClear.mInitiateButton.isEnabled()).isTrue();
+
+        // 2. Simulate rotation by resetting internal state
+        ReflectionHelpers.setField(mMainClear, "mHasReachedBottom", false);
+        initScrollView(500, 0, 1000); // Not at bottom anymore
+
+        // 3. Global layout in new orientation (at top) should NOT re-enable if not at bottom
+        mMainClear.onGlobalLayout();
+        assertThat(mMainClear.mInitiateButton.isEnabled()).isFalse();
+
+        // 4. Scroll to bottom
+        initScrollView(500, 500, 1000);
+        mMainClear.onGlobalLayout();
+        assertThat(mMainClear.mInitiateButton.isEnabled()).isTrue();
+
+        // 5. Scroll back up should keep it enabled (sticky)
+        initScrollView(500, 0, 1000);
+        mMainClear.onGlobalLayout();
+        assertThat(mMainClear.mInitiateButton.isEnabled()).isTrue();
     }
 
     @After
     public void tearDown() {
         mShadowUserManager.setIsAdminUser(false);
+        ShadowUtils.reset();
     }
 
     @Test
@@ -373,12 +409,10 @@ public class MainClearTest {
 
     @Test
     public void testOnActivityResultInternal_keyguardRequestTriggeringBiometricPrompt() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.OK);
+
         when(mContext.getResources()).thenReturn(mResources);
-        when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
         when(mResources.getString(anyInt())).thenReturn(TEST_ACCOUNT_NAME);
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_SUCCESS);
         doReturn(true).when(mMainClear).isValidRequestCode(eq(MainClear.KEYGUARD_REQUEST));
         doNothing().when(mMainClear).startActivityForResult(any(), anyInt());
         doReturn(mMockActivity).when(mMainClear).getActivity();
@@ -395,46 +429,11 @@ public class MainClearTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_BP_FALLBACK_OPTIONS)
-    public void testOnActivityResultInternal_keyguardRequestNotTriggeringBiometricPrompt_lockoutError_legacy() {
-        final ArgumentCaptor<IdentityCheckBiometricErrorDialog> argumentCaptor =
-                ArgumentCaptor.forClass(IdentityCheckBiometricErrorDialog.class);
-
-        when(mContext.getResources()).thenReturn(mResources);
-        when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
-        when(mResources.getString(anyInt())).thenReturn(TEST_ACCOUNT_NAME);
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_ERROR_LOCKOUT);
-        doReturn(true).when(mMainClear).isValidRequestCode(eq(MainClear.KEYGUARD_REQUEST));
-        doNothing().when(mMainClear).startActivityForResult(any(), anyInt());
-        doReturn(mMockActivity).when(mMainClear).getActivity();
-        doReturn(mMockFragmentManager).when(mMockActivity).getSupportFragmentManager();
-        doReturn(mMockFragmentTransaction).when(mMockFragmentManager).beginTransaction();
-        doReturn(mContext).when(mMainClear).getContext();
-
-        mMainClear
-                .onActivityResultInternal(MainClear.KEYGUARD_REQUEST, Activity.RESULT_OK, null);
-
-        verify(mMainClear).isValidRequestCode(eq(MainClear.KEYGUARD_REQUEST));
-        verify(mMainClear.getActivity().getSupportFragmentManager().beginTransaction()).add(
-                argumentCaptor.capture(), any());
-        assertThat(argumentCaptor.getValue()).isInstanceOf(IdentityCheckBiometricErrorDialog.class);
-        verify(mMainClear, never()).startActivityForResult(any(), eq(MainClear.BIOMETRICS_REQUEST));
-        verify(mMainClear, never()).establishInitialState();
-        verify(mMainClear, never()).getAccountConfirmationIntent();
-        verify(mMainClear, never()).showFinalConfirmation();
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_BP_FALLBACK_OPTIONS)
     public void testOnActivityResultInternal_keyguardRequestNotTriggeringBiometricPrompt_lockoutError() {
+        ShadowUtils.setBiometricStatus(Utils.BiometricStatus.LOCKOUT);
+
         when(mContext.getResources()).thenReturn(mResources);
-        when(mMockActivity.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
         when(mResources.getString(anyInt())).thenReturn(TEST_ACCOUNT_NAME);
-        when(mBiometricManager.canAuthenticate(anyInt(),
-                eq(BiometricManager.Authenticators.IDENTITY_CHECK)))
-                .thenReturn(BiometricManager.BIOMETRIC_ERROR_LOCKOUT);
         doReturn(true).when(mMainClear).isValidRequestCode(eq(MainClear.KEYGUARD_REQUEST));
         doNothing().when(mMainClear).startActivityForResult(any(), anyInt());
         doReturn(mMockActivity).when(mMainClear).getActivity();
@@ -621,6 +620,33 @@ public class MainClearTest {
         mMainClear.onGlobalLayout();
 
         verify(viewTreeObserver, never()).removeOnGlobalLayoutListener(mMainClear);
+    }
+
+    @Test
+    public void testLoadAccountList_notHeadlessMode_oneUser_otherUsersGone() {
+        ShadowUserManager.setHeadlessSystemUserMode(false);
+        mShadowUserManager.addUser(0, "Owner", 0);
+        UserInfo userInfo = new UserInfo(0, "Owner", 0);
+        mShadowUserManager.addProfile(userInfo);
+
+        mMainClear.establishInitialState();
+
+        View otherUsers = mContentView.findViewById(R.id.other_users_present);
+        assertThat(otherUsers.getVisibility()).isEqualTo(View.GONE);
+    }
+
+    @Test
+    public void testLoadAccountList_headlessMode_oneUser_otherUsersGone() {
+        ShadowUserManager.setHeadlessSystemUserMode(true);
+        mShadowUserManager.addUser(0, "System", 0);
+        mShadowUserManager.addUser(10, "Secondary", 0);
+        UserInfo userInfo = new UserInfo(10, "Secondary", 0);
+        mShadowUserManager.addProfile(userInfo);
+
+        mMainClear.establishInitialState();
+
+        View otherUsers = mContentView.findViewById(R.id.other_users_present);
+        assertThat(otherUsers.getVisibility()).isEqualTo(View.GONE);
     }
 
     private void prepareEuiccState(

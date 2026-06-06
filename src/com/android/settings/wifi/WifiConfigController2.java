@@ -33,7 +33,6 @@ import android.net.wifi.WifiEnterpriseConfig;
 import android.net.wifi.WifiEnterpriseConfig.Eap;
 import android.net.wifi.WifiEnterpriseConfig.Phase2;
 import android.net.wifi.WifiManager;
-import android.os.UserManager;
 import android.security.keystore.KeyProperties;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -49,9 +48,11 @@ import android.view.View;
 import android.view.View.AccessibilityDelegate;
 import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
 import android.widget.AdapterView;
 import android.widget.Button;
+import android.widget.Checkable;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
 import android.widget.CompoundButton.OnCheckedChangeListener;
@@ -59,11 +60,10 @@ import android.widget.EditText;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.Spinner;
-import android.widget.Switch;
 import android.widget.TextView;
-
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 
 import com.android.net.module.util.NetUtils;
 import com.android.net.module.util.ProxyUtils;
@@ -73,6 +73,7 @@ import com.android.settings.Utils;
 import com.android.settings.network.SubscriptionUtil;
 import com.android.settings.utils.AndroidKeystoreAliasLoader;
 import com.android.settings.widget.EnhancedSettingsSpinnerAdapter;
+import com.android.settings.wifi.WifiUtils;
 import com.android.settings.wifi.details2.WifiPrivacyPreferenceController;
 import com.android.settings.wifi.details2.WifiPrivacyPreferenceController2;
 import com.android.settings.wifi.dpp.WifiDppUtils;
@@ -84,6 +85,9 @@ import com.android.wifi.flags.Flags;
 import com.android.wifitrackerlib.WifiEntry;
 import com.android.wifitrackerlib.WifiEntry.ConnectedInfo;
 
+import com.google.android.material.materialswitch.MaterialSwitch;
+import com.google.android.material.textfield.TextInputLayout;
+
 import java.net.Inet4Address;
 import java.net.InetAddress;
 import java.util.ArrayList;
@@ -92,6 +96,7 @@ import java.util.Collection;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
+import java.util.Locale;
 import java.util.stream.Collectors;
 
 /**
@@ -133,18 +138,21 @@ public class WifiConfigController2 implements TextWatcher,
     public static final int WIFI_EAP_METHOD_AKA  = 5;
     public static final int WIFI_EAP_METHOD_AKA_PRIME  = 6;
 
+    /* The position of "wifi_eap_phase2_automatic" in PEAP/TTLS resource arrays */
+    public static final int WIFI_EAP_PHASE2_AUTOMATIC = 0;
+
     /* These values come from "wifi_peap_phase2_entries" resource array */
-    public static final int WIFI_PEAP_PHASE2_MSCHAPV2   = 0;
-    public static final int WIFI_PEAP_PHASE2_GTC        = 1;
-    public static final int WIFI_PEAP_PHASE2_SIM        = 2;
-    public static final int WIFI_PEAP_PHASE2_AKA        = 3;
-    public static final int WIFI_PEAP_PHASE2_AKA_PRIME  = 4;
+    public static final int WIFI_PEAP_PHASE2_MSCHAPV2   = 1;
+    public static final int WIFI_PEAP_PHASE2_GTC        = 2;
+    public static final int WIFI_PEAP_PHASE2_SIM        = 3;
+    public static final int WIFI_PEAP_PHASE2_AKA        = 4;
+    public static final int WIFI_PEAP_PHASE2_AKA_PRIME  = 5;
 
     /* These values come from "wifi_ttls_phase2_entries" resource array */
-    public static final int WIFI_TTLS_PHASE2_PAP       = 0;
-    public static final int WIFI_TTLS_PHASE2_MSCHAP    = 1;
-    public static final int WIFI_TTLS_PHASE2_MSCHAPV2  = 2;
-    public static final int WIFI_TTLS_PHASE2_GTC       = 3;
+    public static final int WIFI_TTLS_PHASE2_PAP       = 1;
+    public static final int WIFI_TTLS_PHASE2_MSCHAP    = 2;
+    public static final int WIFI_TTLS_PHASE2_MSCHAPV2  = 3;
+    public static final int WIFI_TTLS_PHASE2_GTC       = 4;
 
     private static final String UNDESIRED_CERTIFICATE_MACRANDSECRET = "MacRandSecret";
     private static final String UNDESIRED_CERTIFICATE_MACRANDSAPSECRET = "MacRandSapSecret";
@@ -204,9 +212,10 @@ public class WifiConfigController2 implements TextWatcher,
     private TextView mDns1View;
     private TextView mDns2View;
 
-    private LinearLayout mSharedNetworkLoginScreenWarning;
-    private Switch mSharedSwitch;
-    private Switch mEditConfigurationSwitch;
+    private LinearLayout mSharedToggleField;
+    private MaterialSwitch mSharedSwitch;
+    private LinearLayout mEditConfigurationField;
+    private MaterialSwitch mEditConfigurationSwitch;
     private Spinner mProxySettingsSpinner;
     @Nullable
     private Spinner mMeteredSettingsSpinner;
@@ -220,7 +229,7 @@ public class WifiConfigController2 implements TextWatcher,
     private TextView mProxyPortView;
     private TextView mProxyExclusionListView;
     private TextView mProxyPacView;
-    private CheckBox mSharedCheckBox;
+    private TextInputLayout mPasswordInputLayout;
 
     private IpAssignment mIpAssignment = IpAssignment.UNASSIGNED;
     private ProxySettings mProxySettings = ProxySettings.UNASSIGNED;
@@ -233,6 +242,7 @@ public class WifiConfigController2 implements TextWatcher,
     private final WifiManager mWifiManager;
     private final AndroidKeystoreAliasLoader mAndroidKeystoreAliasLoader;
     private final boolean mIsMultiUser;
+
     private boolean mIsNetworkEditable = true;
 
     private TextInputValidator mValidator = new TextInputValidator();
@@ -250,6 +260,7 @@ public class WifiConfigController2 implements TextWatcher,
 
     private WifiConfigAdvancedLayout mWifiConfigAdvancedLayout;
 
+
     public WifiConfigController2(WifiConfigUiBase2 parent, View view, WifiEntry wifiEntry,
             int mode) {
         this(parent, view, wifiEntry, mode, false);
@@ -264,8 +275,8 @@ public class WifiConfigController2 implements TextWatcher,
 
     @VisibleForTesting
     public WifiConfigController2(WifiConfigUiBase2 parent, View view, WifiEntry wifiEntry,
-            int mode, boolean hideMeteredAndPrivacy, WifiManager wifiManager,
-            AndroidKeystoreAliasLoader androidKeystoreAliasLoader) {
+            int mode, boolean hideMeteredAndPrivacy,
+            WifiManager wifiManager, AndroidKeystoreAliasLoader androidKeystoreAliasLoader) {
         mConfigUi = parent;
         mView = view;
         mWifiEntry = wifiEntry;
@@ -274,7 +285,7 @@ public class WifiConfigController2 implements TextWatcher,
         mContext = mConfigUi.getContext();
         mWifiManager = wifiManager;
         mAndroidKeystoreAliasLoader = androidKeystoreAliasLoader;
-        mIsMultiUser = mContext.getSystemService(UserManager.class).getUserCount() > 1;
+        mIsMultiUser = WifiUtils.hasMultipleNonProfileUsers(mContext);
         if (mWifiEntry != null) {
             mIsNetworkEditable = WifiUtils.isNetworkEditable(mWifiEntry, mContext);
         }
@@ -288,6 +299,7 @@ public class WifiConfigController2 implements TextWatcher,
         mIsTrustOnFirstUseSupported = mWifiManager.isTrustOnFirstUseSupported();
 
         final Resources res = mContext.getResources();
+
 
         mLevels = res.getStringArray(R.array.wifi_signal);
         if (!Utils.isMobileDataCapable(mContext) || !mContext.getResources().getBoolean(
@@ -317,6 +329,8 @@ public class WifiConfigController2 implements TextWatcher,
         mSsidInputGroup = new TextInputGroup(mView, R.id.ssid_layout, R.id.ssid,
                 R.string.wifi_ssid_hint);
         mPasswordInput = new WifiPasswordInput(mView, mWifiEntrySecurity);
+        mPasswordInput.getLayout().setTextInputAccessibilityDelegate(
+                new PasswordTextInputLayoutAccessibilityDelegate(mPasswordInput.getLayout()));
         mValidator.addTextInput(mSsidInputGroup);
         mValidator.addTextInput(mPasswordInput);
 
@@ -327,7 +341,6 @@ public class WifiConfigController2 implements TextWatcher,
         mProxySettingsSpinner = (Spinner) mView.findViewById(R.id.proxy_settings);
         mProxySettingsSpinner.setAdapter(getSpinnerAdapter(R.array.wifi_proxy_settings));
         mProxySettingsSpinner.setOnItemSelectedListener(this);
-        mSharedCheckBox = (CheckBox) mView.findViewById(R.id.shared);
         if (!mHideMeteredAndPrivacy) {
             mMeteredSettingsSpinner = mView.findViewById(R.id.metered_settings);
             mMeteredSettingsSpinner.setAdapter(getSpinnerAdapter(R.array.wifi_metered_entries));
@@ -351,30 +364,43 @@ public class WifiConfigController2 implements TextWatcher,
                         ? View.GONE
                         : View.VISIBLE);
         mSecurityInPosition = new Integer[WifiEntry.NUM_SECURITY_TYPES];
-        mSharedSwitch = (Switch) mView.findViewById(R.id.share_wifi_network);
+
+        mSharedToggleField = (LinearLayout) mView.findViewById(R.id.sharing_toggle_fields);
+        mSharedSwitch = (MaterialSwitch) mView.findViewById(R.id.share_wifi_network);
+        mEditConfigurationField = (LinearLayout) mView.findViewById(
+                R.id.edit_wifi_network_configuration_fields);
         mEditConfigurationSwitch =
-            (Switch) mView.findViewById(R.id.edit_wifi_network_configuration);
-        mSharedNetworkLoginScreenWarning =
-            (LinearLayout) mView.findViewById(R.id.shared_network_login_screen_warning);
+            (MaterialSwitch) mView.findViewById(R.id.edit_wifi_network_configuration);
 
-        if (com.android.settings.connectivity.Flags.wifiMultiuser()) {
-            mView.findViewById(R.id.sharing_toggle_fields)
-                    .setVisibility(mIsMultiUser ? View.VISIBLE : View.GONE);
-            mView.findViewById(R.id.edit_wifi_network_configuration_fields)
-                    .setVisibility(mIsMultiUser ? View.VISIBLE : View.GONE);
+        if (WifiUtils.isWifiMultiuserEnabled()) {
+            mSharedToggleField.setVisibility(mIsMultiUser ? View.VISIBLE : View.GONE);
+            mEditConfigurationField.setVisibility(mIsMultiUser ? View.VISIBLE : View.GONE);
 
-            boolean sharedDefault =
+
+            boolean sharedDefault = WifiUtils.isGuestUser(mContext)
+                    ? false :
                     mContext.getResources().getBoolean(R.bool.config_share_network_by_default);
-            boolean editConfigDefault =
+            boolean editConfigDefault = WifiUtils.isGuestUser(mContext)
+                    ? false :
                     mContext.getResources()
                         .getBoolean(R.bool.config_allow_edit_network_configuration_by_default);
 
             mSharedSwitch.setChecked(sharedDefault);
-            mSharedSwitch.setEnabled(mIsNetworkEditable);
-            mEditConfigurationSwitch.setEnabled(sharedDefault && mIsNetworkEditable);
+            boolean canModifyShareSettings =
+                    WifiUtils.isSharedFieldEditable(mWifiEntry, mContext);
+            updateNetworkFieldState(R.id.sharing_toggle_fields, mSharedSwitch,
+                    canModifyShareSettings);
             mEditConfigurationSwitch.setChecked(editConfigDefault);
+            updateNetworkFieldState(R.id.edit_wifi_network_configuration_fields,
+                    mEditConfigurationSwitch, sharedDefault && canModifyShareSettings);
 
             mSharedSwitch.setOnCheckedChangeListener(this);
+
+            setAccessibilityDelegateForNetworkFields();
+
+            if (mMode == WifiConfigUiBase2.MODE_MODIFY) {
+                setSharedNetworkFieldsInvisible();
+            }
         }
 
         if (mWifiEntry == null) { // new network
@@ -395,6 +421,12 @@ public class WifiConfigController2 implements TextWatcher,
                         ? HIDDEN_NETWORK
                         : NOT_HIDDEN_NETWORK);
 
+                if (mSharedSwitch != null) {
+                    mSharedSwitch.setChecked(config.shared);
+                }
+                if (mEditConfigurationSwitch != null) {
+                    mEditConfigurationSwitch.setChecked(config.isAllowedToUpdateByOtherUsers());
+                }
                 if (mPrivacySettingsSpinner != null) {
                     final int prefMacValue = WifiPrivacyPreferenceController2
                             .translateWifiEntryPrivacyToPrefValue(mWifiEntry.getPrivacy());
@@ -422,8 +454,6 @@ public class WifiConfigController2 implements TextWatcher,
                     mIpSettingsSpinner.setSelection(DHCP);
                 }
                 mIpSettingsSpinner.setEnabled(mIsNetworkEditable);
-
-                mSharedCheckBox.setEnabled(config.shared);
 
                 ProxySettings proxySettings = config.getIpConfiguration().getProxySettings();
                 if (proxySettings == ProxySettings.STATIC) {
@@ -457,12 +487,6 @@ public class WifiConfigController2 implements TextWatcher,
                 mConfigUi.setSubmitButton(res.getString(R.string.wifi_save));
             } else if (mMode == WifiConfigUiBase2.MODE_CONNECT) {
                 mConfigUi.setSubmitButton(res.getString(R.string.wifi_connect));
-            } else if (mMode == WifiConfigUiBase2.MODE_LOGIN_SCREEN) {
-                mConfigUi.setSubmitButton(res.getString(R.string.wifi_connect));
-                mSharedNetworkLoginScreenWarning.setVisibility(View.VISIBLE);
-                mView.findViewById(R.id.sharing_toggle_fields).setVisibility(View.GONE);
-                mView.findViewById(R.id.edit_wifi_network_configuration_fields)
-                        .setVisibility(View.GONE);
             } else {
                 final String signalLevel = getSignalString();
 
@@ -514,7 +538,6 @@ public class WifiConfigController2 implements TextWatcher,
 
             mSsidScanButton.setVisibility(View.GONE);
         }
-        mSharedCheckBox.setVisibility(View.GONE);
 
         mConfigUi.setCancelButton(res.getString(R.string.wifi_cancel));
         if (mConfigUi.getSubmitButton() != null) {
@@ -625,6 +648,28 @@ public class WifiConfigController2 implements TextWatcher,
         }
     }
 
+    /** Converts current Spinner selection to a logical Constant ID. */
+    @VisibleForTesting
+    int getShiftedPhase2Method() {
+        int position = mPhase2Spinner.getSelectedItemPosition();
+        if (position == AdapterView.INVALID_POSITION) {
+            return position;
+        }
+        // If flag is off, Spinner index 0 actually represents Constant 1
+        return com.android.settings.flags.Flags.enableWifiCommercialNetworking()
+                ? position : position + 1;
+    }
+
+    /** Converts a logical Constant ID to the correct Spinner position. */
+    @VisibleForTesting
+    void setShiftedPhase2SpinnerSelection(int logicalId) {
+        int position = com.android.settings.flags.Flags.enableWifiCommercialNetworking()
+                ? logicalId : logicalId - 1;
+        if (position >= 0) {
+            mPhase2Spinner.setSelection(position);
+        }
+    }
+
     /**
      * @return {@link WifiConfiguration} from mWifiEntry and UI edit result.
      */
@@ -639,9 +684,6 @@ public class WifiConfigController2 implements TextWatcher,
             config.SSID = "\"" + mSsidInputGroup.getText() + "\"";
             // If the user adds a network manually, assume that it is hidden.
             config.hiddenSSID = mHiddenSettingsSpinner.getSelectedItemPosition() == HIDDEN_NETWORK;
-            if (com.android.settings.connectivity.Flags.wifiMultiuser()) {
-                config.shared = mSharedSwitch.isChecked();
-            }
         } else if (mWifiEntry.isSaved()) {
             config = new WifiConfiguration(mWifiEntry.getWifiConfiguration());
         } else {
@@ -649,13 +691,13 @@ public class WifiConfigController2 implements TextWatcher,
             config.SSID = "\"" + mWifiEntry.getTitle() + "\"";
         }
 
-        if (mMode == WifiConfigUiBase2.MODE_LOGIN_SCREEN) {
-            config.shared = true;
-            // TODO: set allowEditConfig once the API is ready.
-        }
-
-        if (!com.android.settings.connectivity.Flags.wifiMultiuser()) {
-            config.shared = mSharedCheckBox.isChecked();
+        if (WifiUtils.isWifiMultiuserEnabled()) {
+            config.shared = mSharedSwitch.isChecked();
+            if (!config.shared) {
+                config.setAllowedToUpdateByOtherUsers(false);
+            } else {
+                config.setAllowedToUpdateByOtherUsers(mEditConfigurationSwitch.isChecked());
+            }
         }
 
         switch (mWifiEntrySecurity) {
@@ -712,7 +754,7 @@ public class WifiConfigController2 implements TextWatcher,
                 }
                 config.enterpriseConfig = new WifiEnterpriseConfig();
                 int eapMethod = mEapMethodSpinner.getSelectedItemPosition();
-                int phase2Method = mPhase2Spinner.getSelectedItemPosition();
+                int phase2Method = getShiftedPhase2Method();
                 config.enterpriseConfig.setEapMethod(eapMethod);
                 switch (eapMethod) {
                     case Eap.PEAP:
@@ -735,6 +777,9 @@ public class WifiConfigController2 implements TextWatcher,
                             case WIFI_PEAP_PHASE2_AKA_PRIME:
                                 config.enterpriseConfig.setPhase2Method(Phase2.AKA_PRIME);
                                 break;
+                            case WIFI_EAP_PHASE2_AUTOMATIC:
+                                config.enterpriseConfig.setPhase2Method(Phase2.NONE);
+                                break;
                             default:
                                 Log.e(TAG, "Unknown phase2 method" + phase2Method);
                                 break;
@@ -754,6 +799,9 @@ public class WifiConfigController2 implements TextWatcher,
                                 break;
                             case WIFI_TTLS_PHASE2_GTC:
                                 config.enterpriseConfig.setPhase2Method(Phase2.GTC);
+                                break;
+                            case WIFI_EAP_PHASE2_AUTOMATIC:
+                                config.enterpriseConfig.setPhase2Method(Phase2.NONE);
                                 break;
                             default:
                                 Log.e(TAG, "Unknown phase2 method" + phase2Method);
@@ -1064,6 +1112,14 @@ public class WifiConfigController2 implements TextWatcher,
                 mPasswordInput.getLayout().setHint(R.string.wifi_password_optional);
                 mPasswordInput.setHelperText(mContext.getString(R.string.wifi_unchanged));
             }
+            mPasswordInputLayout = (TextInputLayout) mView.findViewById(R.id.password_input_layout);
+            View endIconView = mPasswordInputLayout.findViewById(
+                    com.google.android.material.R.id.text_input_end_icon);
+            if (endIconView != null) {
+                endIconView.setAccessibilityDelegate(
+                        new PasswordToggleIconAccessibilityDelegate(mContext));
+            }
+            mPasswordInputLayout.setEndIconContentDescription(null);
         }
 
         if (mWifiEntrySecurity != WifiEntry.SECURITY_EAP
@@ -1152,19 +1208,22 @@ public class WifiConfigController2 implements TextWatcher,
                 case Eap.PEAP:
                     switch (phase2Method) {
                         case Phase2.MSCHAPV2:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_MSCHAPV2);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_MSCHAPV2);
                             break;
                         case Phase2.GTC:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_GTC);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_GTC);
                             break;
                         case Phase2.SIM:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_SIM);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_SIM);
                             break;
                         case Phase2.AKA:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_AKA);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_AKA);
                             break;
                         case Phase2.AKA_PRIME:
-                            mPhase2Spinner.setSelection(WIFI_PEAP_PHASE2_AKA_PRIME);
+                            setShiftedPhase2SpinnerSelection(WIFI_PEAP_PHASE2_AKA_PRIME);
+                            break;
+                        case Phase2.NONE:
+                            setShiftedPhase2SpinnerSelection(WIFI_EAP_PHASE2_AUTOMATIC);
                             break;
                         default:
                             Log.e(TAG, "Invalid phase 2 method " + phase2Method);
@@ -1174,16 +1233,19 @@ public class WifiConfigController2 implements TextWatcher,
                 case Eap.TTLS:
                     switch (phase2Method) {
                         case Phase2.PAP:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_PAP);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_PAP);
                             break;
                         case Phase2.MSCHAP:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_MSCHAP);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_MSCHAP);
                             break;
                         case Phase2.MSCHAPV2:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_MSCHAPV2);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_MSCHAPV2);
                             break;
                         case Phase2.GTC:
-                            mPhase2Spinner.setSelection(WIFI_TTLS_PHASE2_GTC);
+                            setShiftedPhase2SpinnerSelection(WIFI_TTLS_PHASE2_GTC);
+                            break;
+                        case Phase2.NONE:
+                            setShiftedPhase2SpinnerSelection(WIFI_EAP_PHASE2_AUTOMATIC);
                             break;
                         default:
                             Log.e(TAG, "Invalid phase 2 method " + phase2Method);
@@ -1260,6 +1322,131 @@ public class WifiConfigController2 implements TextWatcher,
         mEapMinTlsVerSpinner.setAccessibilityDelegate(selectedEventBlocker);
         mEapOcspSpinner.setAccessibilityDelegate(selectedEventBlocker);
         mEapUserCertSpinner.setAccessibilityDelegate(selectedEventBlocker);
+    }
+
+    @VisibleForTesting
+    static class PasswordToggleIconAccessibilityDelegate extends View.AccessibilityDelegate {
+        private final Context mContext;
+
+        PasswordToggleIconAccessibilityDelegate(Context context) {
+            mContext = context;
+        }
+
+        @Override
+        public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+            super.onInitializeAccessibilityNodeInfo(host, info);
+
+            boolean isChecked = host instanceof Checkable && ((Checkable) host).isChecked();
+            String desc = mContext.getString(isChecked ?
+                    R.string.wifi_hide_password : R.string.wifi_show_password);
+
+            info.setContentDescription(desc);
+            info.setStateDescription("");
+            info.setText(null);
+        }
+    }
+
+    @VisibleForTesting
+    static class PasswordTextInputLayoutAccessibilityDelegate
+            extends TextInputLayout.AccessibilityDelegate {
+        PasswordTextInputLayoutAccessibilityDelegate(TextInputLayout layout) {
+            super(layout);
+        }
+
+        @Override
+        public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfoCompat info) {
+            super.onInitializeAccessibilityNodeInfo(host, info);
+
+            final String passwordText = host.getContext().getString(R.string.wifi_password);
+            final CharSequence currentText = info.getText();
+
+            if (currentText != null && currentText.toString().toLowerCase(Locale.getDefault())
+                    .startsWith(passwordText.toLowerCase(Locale.getDefault()))) {
+                // If the text starts with "password", remove it.
+                // This prevents TalkBack from saying "Password [Role] Password [Hint]".
+                String newText = currentText.toString().substring(passwordText.length()).trim();
+                info.setText(TextUtils.isEmpty(newText) ? null : newText);
+            }
+        }
+    }
+
+    @VisibleForTesting
+    class SwitchRowAccessibilityDelegate extends View.AccessibilityDelegate {
+        private final MaterialSwitch mSwitch;
+        private final String mTitle;
+        private final String mSummary;
+
+        SwitchRowAccessibilityDelegate(MaterialSwitch switchView, String title, String summary) {
+            mSwitch = switchView;
+            mTitle = title;
+            mSummary = summary;
+        }
+
+        @Override
+        public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+            super.onInitializeAccessibilityNodeInfo(host, info);
+            // Force the "Switch" role.
+            info.setClassName(android.widget.Switch.class.getName());
+
+            if (mSwitch != null) {
+                info.setContentDescription(TextUtils.concat(mTitle, ". ", mSummary));
+                String stateText = mSwitch.isChecked()
+                        ? mContext.getString(R.string.switch_on_text)
+                        : mContext.getString(R.string.switch_off_text);
+                info.setStateDescription(stateText);
+            }
+        }
+    }
+
+    @VisibleForTesting
+    void updateNetworkFieldState(int containerId, MaterialSwitch switchView, boolean enabled) {
+        // Handle the actual switch widget.
+        if (switchView != null) {
+            switchView.setEnabled(enabled);
+        }
+
+        // Handle the container view and hide it from TalkBack if disabled.
+        View container = mView.findViewById(containerId);
+        if (container != null) {
+            container.setEnabled(enabled);
+        }
+    }
+
+    @VisibleForTesting
+    void setupNetworkField(int viewId, MaterialSwitch switchView, String title, String summary) {
+        View view = mView.findViewById(viewId);
+
+        if (view != null && switchView != null) {
+            view.setAccessibilityDelegate(
+                    new SwitchRowAccessibilityDelegate(switchView, title, summary));
+
+            view.setOnClickListener(v -> {
+                switchView.toggle();
+                boolean newState = switchView.isChecked();
+
+                String stateText = newState
+                        ? mContext.getString(R.string.switch_on_text)
+                        : mContext.getString(R.string.switch_off_text);
+                v.setStateDescription(stateText);
+            });
+        }
+    }
+
+    @VisibleForTesting
+    void setAccessibilityDelegateForNetworkFields() {
+        setupNetworkField(
+                R.id.sharing_toggle_fields,
+                mSharedSwitch,
+                mContext.getString(R.string.wifi_share_preference_title),
+                mContext.getString(R.string.wifi_share_preference_summary)
+        );
+
+        setupNetworkField(
+                R.id.edit_wifi_network_configuration_fields,
+                mEditConfigurationSwitch,
+                mContext.getString(R.string.wifi_allow_edit_configuration_title),
+                mContext.getString(R.string.wifi_allow_edit_configuration_summary)
+        );
     }
 
     /**
@@ -1448,6 +1635,11 @@ public class WifiConfigController2 implements TextWatcher,
         mView.findViewById(R.id.eap).setVisibility(View.GONE);
     }
 
+    private void setSharedNetworkFieldsInvisible() {
+        mSharedToggleField.setVisibility(View.GONE);
+        mEditConfigurationField.setVisibility(View.GONE);
+    }
+
     private void showIpConfigFields() {
         WifiConfiguration config = null;
 
@@ -1513,6 +1705,7 @@ public class WifiConfigController2 implements TextWatcher,
         if (mWifiEntry != null && mWifiEntry.isSaved()) {
             config = mWifiEntry.getWifiConfiguration();
         }
+
 
         if (mProxySettingsSpinner.getSelectedItemPosition() == PROXY_STATIC) {
             setVisibility(R.id.proxy_warning_limited_support, View.VISIBLE);
@@ -1764,7 +1957,8 @@ public class WifiConfigController2 implements TextWatcher,
                 ((EditText) mPasswordView).setSelection(pos);
             }
         } else if (view.getId() == R.id.share_wifi_network) {
-            mEditConfigurationSwitch.setEnabled(isChecked);
+            updateNetworkFieldState(R.id.edit_wifi_network_configuration_fields,
+                    mEditConfigurationSwitch, isChecked);
             if (!isChecked) {
                 mEditConfigurationSwitch.setChecked(false);
             }
@@ -1851,7 +2045,8 @@ public class WifiConfigController2 implements TextWatcher,
         mSecuritySpinner.setOnItemSelectedListener(this);
 
         EnhancedSettingsSpinnerAdapter<String> spinnerAdapter =
-                new EnhancedSettingsSpinnerAdapter<>(mContext, new String[0]);
+                new EnhancedSettingsSpinnerAdapter<>(
+                        mContext, new String[0]);
         mSecuritySpinner.setAdapter(spinnerAdapter);
         int idx = 0;
 
@@ -1928,8 +2123,23 @@ public class WifiConfigController2 implements TextWatcher,
         return returnEntries;
     }
 
+    /** Helper to filter "Automatic" from a resource array if the commercial
+     * networking flag is disabled. */
+    private String[] getFilteredPhase2Entries(int resId) {
+        String[] entries = mContext.getResources().getStringArray(resId);
+        if (!com.android.settings.flags.Flags.enableWifiCommercialNetworking()) {
+            // Remove index 0 (Automatic)
+            return Arrays.copyOfRange(entries, 1, entries.length);
+        }
+        return entries;
+    }
+
     private EnhancedSettingsSpinnerAdapter<CharSequence> getSpinnerAdapter(
             int contentStringArrayResId) {
+        if (contentStringArrayResId == R.array.wifi_peap_phase2_entries
+                || contentStringArrayResId == R.array.wifi_ttls_phase2_entries) {
+            return getSpinnerAdapter(getFilteredPhase2Entries(contentStringArrayResId));
+        }
         return getSpinnerAdapter(
                 mContext.getResources().getStringArray(contentStringArrayResId));
     }
@@ -1938,7 +2148,8 @@ public class WifiConfigController2 implements TextWatcher,
     EnhancedSettingsSpinnerAdapter<CharSequence> getSpinnerAdapter(
             String[] contentStringArray) {
         EnhancedSettingsSpinnerAdapter<CharSequence> spinnerAdapter =
-                new EnhancedSettingsSpinnerAdapter<>(mContext, contentStringArray);
+                new EnhancedSettingsSpinnerAdapter<>(
+                        mContext, contentStringArray);
         return spinnerAdapter;
     }
 
@@ -1949,8 +2160,10 @@ public class WifiConfigController2 implements TextWatcher,
     private EnhancedSettingsSpinnerAdapter<CharSequence> getSpinnerAdapterWithEapMethodsTts(
                 int contentStringArrayResId) {
         final Resources res = mContext.getResources();
-        CharSequence[] sourceStrings = res.getStringArray(
-                contentStringArrayResId);
+        CharSequence[] sourceStrings = (
+                contentStringArrayResId == R.array.wifi_peap_phase2_entries_with_sim_auth)
+            ? getFilteredPhase2Entries(contentStringArrayResId)
+            : res.getStringArray(contentStringArrayResId);
         CharSequence[] targetStrings = res.getStringArray(
                 R.array.wifi_eap_method_target_strings);
         CharSequence[] ttsStrings = res.getStringArray(
@@ -1966,7 +2179,8 @@ public class WifiConfigController2 implements TextWatcher,
 
         // Return a new EnhancedSettingsSpinnerAdapter with the new TalkBack array.
         EnhancedSettingsSpinnerAdapter<CharSequence> spinnerAdapter =
-                new EnhancedSettingsSpinnerAdapter<>(mContext, accessibilityArray);
+                new EnhancedSettingsSpinnerAdapter<>(
+                        mContext, accessibilityArray);
         return spinnerAdapter;
     }
 

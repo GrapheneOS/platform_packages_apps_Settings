@@ -65,7 +65,7 @@ import java.util.stream.Collectors;
  */
 public final class BluetoothDevicePreference extends GearPreference {
     private static final String TAG = "BluetoothDevicePref";
-
+    private static final long ALERT_DIALOG_BLOCKING_TIME_MILLS = 5000L;
     private static int sDimAlpha = Integer.MIN_VALUE;
 
     @Retention(RetentionPolicy.SOURCE)
@@ -95,6 +95,7 @@ public final class BluetoothDevicePreference extends GearPreference {
 
     private AlertDialog mDisconnectDialog;
     @Nullable private AlertDialog mBlockPairingDialog;
+    @Nullable private AlertDialog mPairingFailureDialog;
     private String contentDescription = null;
     private boolean mHideSecondTarget = false;
     private boolean mIsCallbackRemoved = true;
@@ -103,6 +104,10 @@ public final class BluetoothDevicePreference extends GearPreference {
     /* Talk-back descriptions for various BT icons */
     Resources mResources;
     final BluetoothDevicePreferenceCallback mCallback;
+
+    private long mLastBondingFailureTimeMillis = -1;
+    private View mItemView;
+
     @VisibleForTesting
     final BluetoothAdapter.OnMetadataChangedListener mMetadataListener =
             new BluetoothAdapter.OnMetadataChangedListener() {
@@ -114,6 +119,10 @@ public final class BluetoothDevicePreference extends GearPreference {
                     onPreferenceAttributesChanged();
                 }
             };
+
+    @NonNull
+    private final BluetoothFeatureProvider mBluetoothFeatureProvider =
+            FeatureFactory.getFeatureFactory().getBluetoothFeatureProvider();
 
     private class BluetoothDevicePreferenceCallback implements CachedBluetoothDevice.Callback {
 
@@ -154,6 +163,7 @@ public final class BluetoothDevicePreference extends GearPreference {
         }
 
         mCachedDevice = cachedDevice;
+        mLastBondingFailureTimeMillis = mCachedDevice.getBondFailureTimeMillis();
         mCachedDeviceGroup = new HashSet<>(
                 Utils.findAllCachedBluetoothDevicesByGroupId(mLocalBtManager, mCachedDevice));
         mCallback = new BluetoothDevicePreferenceCallback();
@@ -198,6 +208,10 @@ public final class BluetoothDevicePreference extends GearPreference {
         if (mDisconnectDialog != null) {
             mDisconnectDialog.dismiss();
             mDisconnectDialog = null;
+        }
+        if (mPairingFailureDialog != null) {
+            mPairingFailureDialog.dismiss();
+            mPairingFailureDialog = null;
         }
     }
 
@@ -309,6 +323,10 @@ public final class BluetoothDevicePreference extends GearPreference {
                 // when user allows showing devices without user-friendly name in developer settings
                 boolean isVisible =
                         mShowDevicesWithoutNames || mCachedDevice.hasHumanReadableName();
+                boolean showFailureIcon =
+                        BluetoothUtils.isBluetoothDiagnosisAvailable(getContext())
+                                && (BluetoothUtils.showPairingFailure(mCachedDevice)
+                                    || BluetoothUtils.showConnectionFailure(mCachedDevice));
 
                 ThreadUtils.postOnMainThread(() -> {
                     /*
@@ -318,7 +336,11 @@ public final class BluetoothDevicePreference extends GearPreference {
                      */
                     setTitle(name);
                     setSummary(connectionSummary);
-                    setIcon(pair.first);
+                    // TODO: Move the logic into CachedBluetoothDevice when SystemUI is supported.
+                    setIcon(showFailureIcon
+                            ? getContext().getDrawable(
+                                    com.android.settingslib.R.drawable.bluetooth_warning_icon)
+                            : pair.first);
                     contentDescription = pair.second;
                     // Used to gray out the item
                     setEnabled(!isBusy);
@@ -334,6 +356,48 @@ public final class BluetoothDevicePreference extends GearPreference {
         } catch (RejectedExecutionException e) {
             Log.w(TAG, "Handler thread unavailable, skipping getConnectionSummary!");
         }
+
+        getContext().getMainExecutor().execute(() -> {
+            // Show the alert dialog if pairing or connection fails.
+            // Run this on main thread in order to make sure the dialog only appear once
+            if (BluetoothUtils.isBluetoothDiagnosisAvailable(getContext())) {
+                if (mPairingFailureDialog != null
+                        && mPairingFailureDialog.isShowing()
+                        && !BluetoothUtils.showPairingFailure(mCachedDevice)) {
+                    mPairingFailureDialog.dismiss();
+                    mPairingFailureDialog = null;
+                }
+
+                if (mCachedDevice.getBondFailureTimeMillis() != mLastBondingFailureTimeMillis
+                        && BluetoothUtils.showPairingFailure(mCachedDevice)
+                        && mItemView != null
+                        && mItemView.isShown()) {
+                    ThreadUtils.postOnBackgroundThread(
+                            () -> mBluetoothFeatureProvider.buildBluetoothDiagnosisAlertDialog(
+                                getContext(),
+                                BluetoothDiagnosisEntryPoint.ENTRY_POINT_CAN_NOT_PAIR,
+                                mCachedDevice,
+                                result -> {
+                                    if (result != null) {
+                                        Log.d(
+                                                TAG,
+                                                "Showing bonding failure alert dialog for "
+                                                        + mCachedDevice.getAddress()
+                                                        + " at "
+                                                        + mCachedDevice.getBondFailureTimeMillis());
+                                        getContext().getMainExecutor().execute(() -> {
+                                            if (mPairingFailureDialog != null) {
+                                                mPairingFailureDialog.dismiss();
+                                            }
+                                            mPairingFailureDialog = result;
+                                            mPairingFailureDialog.show();
+                                        });
+                                    }
+                                }));
+                }
+                mLastBondingFailureTimeMillis = mCachedDevice.getBondFailureTimeMillis();
+            }
+        });
     }
 
     @Override
@@ -362,6 +426,7 @@ public final class BluetoothDevicePreference extends GearPreference {
                     getContext().getResources().getDimension(R.dimen.bt_icon_elevation));
         }
         super.onBindViewHolder(view);
+        mItemView = view.itemView;
     }
 
     @Override
@@ -471,6 +536,17 @@ public final class BluetoothDevicePreference extends GearPreference {
 
     private String getConnectionSummary() {
         String summary = null;
+        // TODO: Move the logic into CachedBluetoothDevice when SystemUI is supported.
+        if (BluetoothUtils.isBluetoothDiagnosisAvailable(getContext()) && !mCachedDevice.isBusy()) {
+            if (BluetoothUtils.showPairingFailure(mCachedDevice)) {
+                return getContext()
+                        .getString(com.android.settingslib.R.string.bluetooth_pairing_failure);
+            } else if (BluetoothUtils.showConnectionFailure(mCachedDevice)) {
+                return getContext()
+                        .getString(com.android.settingslib.R.string.bluetooth_connection_failure);
+            }
+        }
+
         if (mCachedDevice.getBondState() != BluetoothDevice.BOND_NONE) {
             summary = mCachedDevice.getConnectionSummary();
         }

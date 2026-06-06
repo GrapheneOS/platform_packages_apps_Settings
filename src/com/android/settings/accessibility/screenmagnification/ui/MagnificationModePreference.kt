@@ -26,17 +26,21 @@ import com.android.settings.accessibility.extensions.isWindowMagnificationSuppor
 import com.android.settings.accessibility.screenmagnification.dialogs.MagnificationModeChooser
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.DiscreteIntValue
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
+import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.preference.PreferenceBinding
 
-// LINT.IfChange
 class MagnificationModePreference :
     PreferenceBinding,
+    DiscreteIntValue,
     PersistentPreference<Int>,
     PreferenceSummaryProvider,
     PreferenceLifecycleProvider,
@@ -50,6 +54,9 @@ class MagnificationModePreference :
     override val key: String
         get() = KEY
 
+    override val purpose: Int
+        get() = R.string.accessibility_magnification_capability_purpose
+
     override val title: Int
         get() = R.string.accessibility_magnification_mode_title
 
@@ -60,11 +67,31 @@ class MagnificationModePreference :
         )
     }
 
+    override val values: Int
+        get() = R.array.magnification_mode_values
+
+    override val valuesDescription: Int
+        get() = R.array.magnification_mode_summaries
+
     override fun storage(context: Context): KeyValueStore = SettingsSecureStore.get(context)
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
     override fun getWritePermissions(context: Context) = SettingsSecureStore.getWritePermissions()
+
+    override fun getReadPermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int = ReadWritePermit.ALLOW
+
+    override fun getWritePermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int? = ReadWritePermit.ALLOW
+
+    override val supportsWrite = true
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
@@ -75,6 +102,11 @@ class MagnificationModePreference :
         super.onCreate(context)
         lifecycleContext = context
     }
+
+    override val availabilityDescription =
+        "The device must not be during setup and must support window magnification."
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
     override fun isAvailable(context: Context): Boolean {
         return !context.isInSetupWizard() && context.isWindowMagnificationSupported()
@@ -88,9 +120,11 @@ class MagnificationModePreference :
         return true
     }
 
+    override val sensitivityLevel: Int
+        get() = SensitivityLevel.NO_SENSITIVITY
+
     companion object {
         const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_CAPABILITY
         private const val MODE_CHOOSER_REQUEST_KEY = "magnificationModeChooser"
     }
 }
-// LINT.ThenChange(/src/com/android/settings/accessibility/screenmagnification/ModePreferenceController.java)

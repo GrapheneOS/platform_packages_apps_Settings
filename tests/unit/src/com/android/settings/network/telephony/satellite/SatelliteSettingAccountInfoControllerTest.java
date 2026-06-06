@@ -17,29 +17,37 @@
 package com.android.settings.network.telephony.satellite;
 
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC;
+import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL;
-import static android.telephony.CarrierConfigManager.KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT;
-import static android.telephony.CarrierConfigManager.KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL;
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING;
 import static android.telephony.CarrierConfigManager.SATELLITE_DATA_SUPPORT_ALL;
 import static android.telephony.CarrierConfigManager.SATELLITE_DATA_SUPPORT_BANDWIDTH_CONSTRAINED;
 
+import static com.android.internal.telephony.flags.Flags.FLAG_VZW_AST_SKYLO_FALLBACK;
 import static com.android.settings.core.BasePreferenceController.AVAILABLE_UNSEARCHABLE;
-import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
-import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController.PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN;
-import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController.PREF_KEY_YOUR_SATELLITE_DATA_PLAN;
-import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController.PREF_KEY_YOUR_SATELLITE_PLAN;
+import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
+import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController
+        .PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN;
+import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController
+        .PREF_KEY_YOUR_SATELLITE_DATA_PLAN;
+import static com.android.settings.network.telephony.satellite.SatelliteSettingAccountInfoController
+        .PREF_KEY_YOUR_SATELLITE_PLAN;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.junit.Assert.assertTrue;
+import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.os.Looper;
-import android.os.PersistableBundle;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.TelephonyManager;
-import android.telephony.satellite.SatelliteManager;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
@@ -48,6 +56,8 @@ import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
+import com.android.settings.network.telephony.CarrierConfigRepository;
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.ResourcesUtils;
 
 import org.junit.Before;
@@ -58,6 +68,8 @@ import org.mockito.Mock;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 
+import java.util.Collections;
+
 @RunWith(AndroidJUnit4.class)
 public class SatelliteSettingAccountInfoControllerTest {
     private static final int TEST_SUB_ID = 5;
@@ -65,13 +77,22 @@ public class SatelliteSettingAccountInfoControllerTest {
 
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock
     private TelephonyManager mTelephonyManager;
+    @Mock
+    private PackageManager mPackageManager;
+    @Mock
+    private SatelliteSettingsRepository mSatelliteSettingsRepository;
+    @Mock
+    private SatelliteCarrierSettingUtils.SatelliteManagerWrapper mMockSatelliteManagerWrapper;
 
     private Context mContext;
     private SatelliteSettingAccountInfoController mController;
-    private final PersistableBundle mPersistableBundle = new PersistableBundle();
+    private FakeFeatureFactory mFakeFeatureFactory;
+    private CarrierConfigRepository mCarrierConfigRepository;
 
     @Before
     public void setUp() {
@@ -79,6 +100,20 @@ public class SatelliteSettingAccountInfoControllerTest {
             Looper.prepare();
         }
         mContext = spy(ApplicationProvider.getApplicationContext());
+        doReturn(mPackageManager).when(mContext).getPackageManager();
+        when(mSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true);
+
+        mFakeFeatureFactory = FakeFeatureFactory.setupForTest();
+        when(mFakeFeatureFactory.mTelephonyFeatureProvider.getSatelliteSettingsRepository())
+                .thenReturn(mSatelliteSettingsRepository);
+        mCarrierConfigRepository = new CarrierConfigRepository(mContext);
+        when(mFakeFeatureFactory.mTelephonyFeatureProvider.getCarrierConfigRepository())
+                .thenReturn(mCarrierConfigRepository);
+
+        SatelliteCarrierSettingUtils.sSatelliteManagerWrapper = mMockSatelliteManagerWrapper;
+        when(mMockSatelliteManagerWrapper.getAttachRestrictionReasonsForCarrier(anyInt()))
+                .thenReturn(Collections.emptySet());
+
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN);
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
@@ -86,24 +121,33 @@ public class SatelliteSettingAccountInfoControllerTest {
     }
 
     @Test
-    public void getAvailabilityStatus_entitlementNotSupport_returnConditionalUnavailable() {
-        mPersistableBundle.putInt(KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT,
+    public void getAvailabilityStatus_hardwareFeatureMissing_returnsUnsupported() {
+        when(mSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false);
+
+        assertThat(mController.getAvailabilityStatus(TEST_SUB_ID)).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_entitlementNotSupport_returnAvailableUnsearchable() {
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC);
-        when(mContext.getSystemService(SatelliteManager.class)).thenReturn(null);
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                false);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(false, false, -1);
 
         int result = mController.getAvailabilityStatus(TEST_SUB_ID);
 
-        assertThat(result).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+        assertThat(result).isEqualTo(AVAILABLE_UNSEARCHABLE);
     }
 
     @Test
-    public void getAvailabilityStatus_entitlementIsSupported_returnConditionalUnavailable() {
-        mPersistableBundle.putInt(KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT,
+    public void getAvailabilityStatus_entitlementIsSupported_returnAvailableUnsearchable() {
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC);
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(false, false, -1);
 
         int result = mController.getAvailabilityStatus(TEST_SUB_ID);
@@ -113,9 +157,9 @@ public class SatelliteSettingAccountInfoControllerTest {
 
     @Test
     public void getAvailabilityStatus_connectionTypeISManual_returnAvailable() {
-        mPersistableBundle.putInt(KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT,
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
                 CARRIER_ROAMING_NTN_CONNECT_MANUAL);
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(false, false, -1);
 
         int result = mController.getAvailabilityStatus(TEST_SUB_ID);
@@ -124,10 +168,65 @@ public class SatelliteSettingAccountInfoControllerTest {
     }
 
     @Test
+    @EnableFlags(FLAG_VZW_AST_SKYLO_FALLBACK)
+    public void getAvailabilityStatus_connectionTypeISHybrid_returnAvailable() {
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
+                CARRIER_ROAMING_NTN_CONNECT_HYBRID);
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(false, false, -1);
+
+        int result = mController.getAvailabilityStatus(TEST_SUB_ID);
+
+        assertThat(result).isEqualTo(AVAILABLE_UNSEARCHABLE);
+    }
+
+    @Test
+    public void testSatelliteEligibility_ManualConnect_withSmsAvailable() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true);
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
+                CARRIER_ROAMING_NTN_CONNECT_MANUAL);
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(true, false, -1);
+
+        assertTrue(mController.isSatelliteEligible());
+    }
+
+    @Test
+    @EnableFlags(FLAG_VZW_AST_SKYLO_FALLBACK)
+    public void testSatelliteEligibility_HybridConnect_withSmsAvailable() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true);
+        boolean isSmsAvailable = true;
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
+                CARRIER_ROAMING_NTN_CONNECT_HYBRID);
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(isSmsAvailable, false, -1);
+
+        assertThat(mController.isSatelliteEligible()).isEqualTo(isSmsAvailable);
+    }
+
+    @Test
+    @EnableFlags(FLAG_VZW_AST_SKYLO_FALLBACK)
+    public void testSatelliteEligibility_HybridConnect_withSmsUnavailable() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(true);
+        boolean isSmsAvailable = false;
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
+                CARRIER_ROAMING_NTN_CONNECT_HYBRID);
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(isSmsAvailable, false, -1);
+
+        // When SatelliteManager is null (default in tests), isSatelliteAccountEligible
+        // returns true.
+        assertThat(mController.isSatelliteEligible()).isTrue();
+    }
+
+    @Test
     public void displayPreference_showCategoryTitle_correctOperatorName() {
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
-        when(mContext.getSystemService(SatelliteManager.class)).thenReturn(null);
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(false, false, -1);
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
@@ -146,8 +245,8 @@ public class SatelliteSettingAccountInfoControllerTest {
 
     @Test
     public void displayPreference_showEligibleUiButDataUnavailable_showSmsEligibleAccountState() {
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
-        when(mContext.getSystemService(SatelliteManager.class)).thenReturn(null);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
             @Override
@@ -155,7 +254,7 @@ public class SatelliteSettingAccountInfoControllerTest {
                 return true;
             }
         };
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(true, false, -1);
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
@@ -178,8 +277,8 @@ public class SatelliteSettingAccountInfoControllerTest {
     @Test
     public void
             displayPreference_eligibleUiAndDataConstrained_showSmsAndDataEligibleAccountState() {
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
-        when(mContext.getSystemService(SatelliteManager.class)).thenReturn(null);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
             @Override
@@ -187,7 +286,7 @@ public class SatelliteSettingAccountInfoControllerTest {
                 return true;
             }
         };
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(true, true,
                 SATELLITE_DATA_SUPPORT_BANDWIDTH_CONSTRAINED);
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
@@ -213,8 +312,8 @@ public class SatelliteSettingAccountInfoControllerTest {
     @Test
     public void
             displayPreference_eligibleUiAndDataUnconstrained_showSmsAndDataEligibleAccountState() {
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
-        when(mContext.getSystemService(SatelliteManager.class)).thenReturn(null);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
             @Override
@@ -222,7 +321,7 @@ public class SatelliteSettingAccountInfoControllerTest {
                 return true;
             }
         };
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(true, true, SATELLITE_DATA_SUPPORT_ALL);
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
@@ -246,8 +345,8 @@ public class SatelliteSettingAccountInfoControllerTest {
 
     @Test
     public void displayPreference_showIneligibleUi_showSmsAccountState() {
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
-        when(mContext.getSystemService(SatelliteManager.class)).thenReturn(null);
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
             @Override
@@ -255,7 +354,7 @@ public class SatelliteSettingAccountInfoControllerTest {
                 return false;
             }
         };
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(false, false, -1);
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
@@ -273,8 +372,11 @@ public class SatelliteSettingAccountInfoControllerTest {
 
     @Test
     public void displayPreference_showEligibleUiAndNoSummary_showSmsAccountStateOnly() {
-        mPersistableBundle.putString(KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING, "A link");
-        mPersistableBundle.putBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL, true);
+        CarrierConfigRepository.Companion.resetForTest();
+        CarrierConfigRepository.Companion.setStringForTest(TEST_SUB_ID,
+                KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING, "A link");
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
+                true);
         mController = new SatelliteSettingAccountInfoController(mContext,
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
             @Override
@@ -282,7 +384,7 @@ public class SatelliteSettingAccountInfoControllerTest {
                 return false;
             }
         };
-        mController.init(TEST_SUB_ID, mPersistableBundle);
+        mController.init(TEST_SUB_ID);
         mController.setCarrierRoamingNtnAvailability(true, false, -1);
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
@@ -313,5 +415,43 @@ public class SatelliteSettingAccountInfoControllerTest {
         assertThat(preference.getTitle().toString()).isEqualTo(
                 ResourcesUtils.getResourcesString(mContext, "title_have_satellite_plan"));
         assertThat(preference.getSummary()).isEqualTo(null);
+    }
+
+    @Test
+    public void isSatelliteEligible_notEntitled_returnsFalse() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(false);
+        mController.init(TEST_SUB_ID);
+
+        assertThat(mController.isSatelliteEligible()).isFalse();
+    }
+
+    @Test
+    public void displayPreference_notEntitled_showNotEntitledState() {
+        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+            .thenReturn(false);
+        mController = new SatelliteSettingAccountInfoController(mContext,
+                PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN) {
+            @Override
+            protected boolean isSatelliteEligible() {
+                return false;
+            }
+        };
+        mController.init(TEST_SUB_ID);
+        mController.setCarrierRoamingNtnAvailability(false, false, -1);
+        PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
+        PreferenceCategory preferenceCategory = new PreferenceCategory(mContext);
+        preferenceCategory.setKey(PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN);
+        Preference preference = new Preference(mContext);
+        preference.setKey(PREF_KEY_YOUR_SATELLITE_PLAN);
+        screen.addPreference(preferenceCategory);
+        screen.addPreference(preference);
+
+        mController.displayPreference(screen);
+
+        assertThat(preference.getTitle().toString()).isEqualTo(
+        ResourcesUtils.getResourcesString(mContext,
+            "satellite_setting_summary_without_entitlement"));
+        assertThat(preference.getSummary()).isNull();
     }
 }

@@ -29,7 +29,6 @@ import static android.text.format.DateUtils.FORMAT_SHOW_DATE;
 import static com.android.settings.password.ConfirmDeviceCredentialActivity.BIOMETRIC_PROMPT_AUTHENTICATORS;
 import static com.android.settings.password.ConfirmDeviceCredentialActivity.BIOMETRIC_PROMPT_HIDE_BACKGROUND;
 import static com.android.settings.password.ConfirmDeviceCredentialActivity.BIOMETRIC_PROMPT_NEGATIVE_BUTTON_TEXT;
-import static com.android.settings.password.ConfirmDeviceCredentialActivity.EXTRA_DATA;
 
 import android.app.ActionBar;
 import android.app.Activity;
@@ -70,6 +69,7 @@ import android.hardware.face.FaceManager;
 import android.hardware.face.FaceSensorPropertiesInternal;
 import android.hardware.fingerprint.Fingerprint;
 import android.hardware.fingerprint.FingerprintManager;
+import android.icu.util.ULocale;
 import android.net.ConnectivityManager;
 import android.net.LinkAddress;
 import android.net.LinkProperties;
@@ -130,6 +130,7 @@ import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.dashboard.profileselector.ProfileFragmentBridge;
 import com.android.settings.dashboard.profileselector.ProfileSelectFragment;
 import com.android.settings.dashboard.profileselector.ProfileSelectFragment.ProfileType;
+import com.android.settings.flags.Flags;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
 import com.android.settingslib.widget.ActionBarShadowController;
@@ -145,6 +146,8 @@ import java.util.Set;
 public final class Utils extends com.android.settingslib.Utils {
 
     private static final String TAG = "Settings";
+
+    private static final char ARABIC_LETTER_MARK = '\u061C';
 
     public static final String FILE_PROVIDER_AUTHORITY = "com.android.settings.files";
 
@@ -197,6 +200,14 @@ public final class Utils extends com.android.settingslib.Utils {
      */
     public static boolean isMonkeyRunning() {
         return ActivityManager.isUserAMonkey();
+    }
+
+    /**
+     * Returns true if the current user is a guest user.
+     */
+    public static boolean isGuestUser(Context context) {
+        UserManager userManager = context.getSystemService(UserManager.class);
+        return userManager != null && userManager.isGuestUser();
     }
 
     /**
@@ -620,10 +631,8 @@ public final class Utils extends com.android.settingslib.Utils {
         // The supervising profile is a parentless profile which is considered a valid profile
         // for all full users.
         final boolean isSupervisingProfile =
-                android.multiuser.Flags.allowSupervisingProfile()
-                        && um.getUserInfo(otherUser.getIdentifier())
-                                .userType
-                                .equals(UserManager.USER_TYPE_PROFILE_SUPERVISING);
+                um.getUserInfo(otherUser.getIdentifier())
+                        .userType.equals(UserManager.USER_TYPE_PROFILE_SUPERVISING);
         return (UserHandle.myUserId() == otherUser.getIdentifier())
                 || um.getUserProfiles().contains(otherUser)
                 || isSupervisingProfile;
@@ -804,14 +813,12 @@ public final class Utils extends com.android.settingslib.Utils {
         if (ArrayUtils.contains(profileIds, userId)) {
             return userId;
         }
-        if (android.multiuser.Flags.allowSupervisingProfile()) {
-            for (UserInfo info : um.getUsers()) {
-                // The supervising profile is a parentless profile, and is therefore considered a
-                // valid profile for any full user.
-                if (info.id == userId
-                        && info.userType.equals(UserManager.USER_TYPE_PROFILE_SUPERVISING)) {
-                    return userId;
-                }
+        for (UserInfo info : um.getUsers()) {
+            // The supervising profile is a parentless profile, and is therefore considered a
+            // valid profile for any full user.
+            if (info.id == userId
+                    && info.userType.equals(UserManager.USER_TYPE_PROFILE_SUPERVISING)) {
+                return userId;
             }
         }
         throw new SecurityException("Given user id " + userId + " does not belong to user "
@@ -1357,8 +1364,8 @@ public final class Utils extends com.android.settingslib.Utils {
      *
      * <p> Checks if any user has the property {@link UserProperties#SHOW_IN_SETTINGS_SEPARATE} set.
      */
-    public static boolean isNewTabNeeded(Activity activity) {
-        UserManager userManager = activity.getSystemService(UserManager.class);
+    public static boolean isNewTabNeeded(Context context) {
+        UserManager userManager = context.getSystemService(UserManager.class);
         List<UserHandle> profiles = userManager.getUserProfiles();
         for (UserHandle userHandle : profiles) {
             UserProperties userProperties = userManager.getUserProperties(userHandle);
@@ -1463,6 +1470,9 @@ public final class Utils extends com.android.settingslib.Utils {
      * Returns if dreams are available to the current user.
      */
     public static boolean areDreamsAvailableToCurrentUser(Context context) {
+        if (shouldHideDreamsInDemoMode(context)) {
+            return false;
+        }
         final boolean dreamsSupported = context.getResources().getBoolean(
                 com.android.internal.R.bool.config_dreamsSupported);
         final boolean dreamsOnlyEnabledForDockUser = context.getResources().getBoolean(
@@ -1521,9 +1531,6 @@ public final class Utils extends com.android.settingslib.Utils {
      * Returns true if the userId is the supervising profile, false otherwise.
      */
     public static boolean isSupervisingProfile(int userId, @NonNull Context context) {
-        if (!android.multiuser.Flags.allowSupervisingProfile()) {
-            return false;
-        }
         final UserManager userManager = context.getSystemService(UserManager.class);
         UserInfo userInfo = userManager.getUserInfo(userId);
         return !Objects.isNull(userInfo)
@@ -1541,8 +1548,7 @@ public final class Utils extends com.android.settingslib.Utils {
                     final Insets insets = windowInsets.getInsets(
                             WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.ime()
                                     | WindowInsetsCompat.Type.displayCutout());
-                    int newInsetsTop = activity.getWindow().getDecorView().getRootWindowInsets()
-                            .getInsets(WindowInsetsCompat.Type.statusBars()
+                    int newInsetsTop = windowInsets.getInsets(WindowInsetsCompat.Type.statusBars()
                                     | WindowInsetsCompat.Type.captionBar()).top;
 
                     // Apply the insets paddings to the view.
@@ -1652,30 +1658,10 @@ public final class Utils extends com.android.settingslib.Utils {
         final UserManager userManager = (UserManager) fragment.getContext().getSystemService(
                 UserManager.class);
         fragment.startActivityForResult(getIntentForBiometricAuthentication(fragment.getResources(),
-                getEffectiveUserId(userManager, userId), hideBackground, null /* data */),
+                getEffectiveUserId(userManager, userId), hideBackground),
                 requestCode);
     }
 
-    /**
-     * Launch biometric prompt for mandatory biometrics. Call
-     * {@link #requestBiometricAuthenticationForMandatoryBiometrics(Context, boolean, int)}
-     * to check if all requirements for mandatory biometrics is satisfied
-     * before launching biometric prompt.
-     *
-     * @param fragment       corresponding fragment of the surface
-     * @param requestCode    for starting the new activity
-     * @param userId         user id for the authentication request
-     * @param hideBackground if the background activity screen needs to be hidden
-     * @param data           additional info to returned to the activity after authentication
-     *                       has ended
-     */
-    public static void launchBiometricPromptForMandatoryBiometrics(@NonNull Fragment fragment,
-            int requestCode, int userId, boolean hideBackground, @Nullable Intent data) {
-        final UserManager userManager = (UserManager) fragment.getContext().getSystemService(
-                UserManager.class);
-        fragment.startActivityForResult(getIntentForBiometricAuthentication(fragment.getResources(),
-                getEffectiveUserId(userManager, userId), hideBackground, data), requestCode);
-    }
 
     /**
      * Launch biometric prompt for mandatory biometrics. Call
@@ -1693,8 +1679,79 @@ public final class Utils extends com.android.settingslib.Utils {
         final UserManager userManager = activity.getSystemService(UserManager.class);
         activity.startActivityForResult(getIntentForBiometricAuthentication(
                 activity.getResources(), getEffectiveUserId(userManager, userId),
-                hideBackground, null /* data */), requestCode);
+                hideBackground), requestCode);
     }
+
+    /**
+     * Returns true if the device is in demo mode and should disable keyboard settings.
+     */
+    public static boolean shouldDisableKeyboardSettingsInDemoMode(Context context) {
+        if (context == null) {
+            Log.e(TAG, "Context is null.");
+            return false;
+        }
+        try {
+            return Flags.disableKeyboardSettingsInDemoMode()
+                && UserManager.isDeviceInDemoMode(context)
+                && context.getResources().getBoolean(
+                    R.bool.config_disable_keyboard_settings_in_demo_mode);
+        } catch (Exception e) {
+            // Some tests may not setup context content resolver. Should not happen on real device.
+            Log.e(TAG, "Error getting demo mode status.");
+            return false;
+        }
+    }
+
+    /**
+     * Returns true if the device is in demo mode and should hide Modes settings.
+     */
+    public static boolean shouldHideModesInDemoMode(Context context) {
+        if (context == null) {
+            Log.e(TAG, "Context is null.");
+            return false;
+        }
+        try {
+            return Flags.hideModesSettingInDemoMode() && UserManager.isDeviceInDemoMode(context)
+                && context.getResources().getBoolean(
+                    R.bool.config_hide_modes_setting_in_demo_mode);
+        } catch (Exception e) {
+            // Some tests may not setup context content resolver. Should not happen on real device.
+            Log.w(TAG, "Error getting demo mode status.");
+            return false;
+        }
+    }
+
+    /**
+     * Returns true if the device is in demo mode and should hide dream settings.
+     */
+    public static boolean shouldHideDreamsInDemoMode(Context context) {
+        try {
+            return Flags.hideDreamSettingInDemoMode() && UserManager.isDeviceInDemoMode(context)
+                && context.getResources().getBoolean(
+                    R.bool.config_hide_dream_setting_in_demo_mode);
+        } catch (Exception e) {
+            // Some tests may not setup context content resolver. Should not happen on real device.
+            Log.e(TAG, "Error getting demo mode status.", e);
+            return false;
+        }
+    }
+
+    /**
+     * Returns true if the device is in demo mode and should hide supervision settings.
+     */
+    public static boolean shouldHideSupervisionInDemoMode(Context context) {
+        try {
+            return  Flags.hideSupervisionSettingInDemoMode()
+                && UserManager.isDeviceInDemoMode(context)
+                && context.getResources().getBoolean(
+                    R.bool.config_hide_supervision_setting_in_demo_mode);
+        } catch (Exception e) {
+            // Some tests may not setup context content resolver. Should not happen on real device.
+            Log.e(TAG, "Error getting demo mode status.", e);
+            return false;
+        }
+    }
+
 
     private static int getEffectiveUserId(UserManager userManager, int userId) {
         if (userManager != null) {
@@ -1704,7 +1761,7 @@ public final class Utils extends com.android.settingslib.Utils {
     }
 
     private static Intent getIntentForBiometricAuthentication(Resources resources,
-            int effectiveUserId, boolean hideBackground, @Nullable Intent data) {
+            int effectiveUserId, boolean hideBackground) {
         final Intent intent = new Intent();
         intent.putExtra(BIOMETRIC_PROMPT_AUTHENTICATORS,
                 BiometricManager.Authenticators.IDENTITY_CHECK);
@@ -1715,7 +1772,6 @@ public final class Utils extends com.android.settingslib.Utils {
         intent.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_ALLOW_ANY_USER, true);
         intent.putExtra(EXTRA_USER_ID, effectiveUserId);
         intent.putExtra(BIOMETRIC_PROMPT_HIDE_BACKGROUND, hideBackground);
-        intent.putExtra(EXTRA_DATA, data);
         intent.setClassName(SETTINGS_PACKAGE_NAME,
                 ConfirmDeviceCredentialActivity.InternalActivity.class.getName());
         return intent;
@@ -1740,4 +1796,21 @@ public final class Utils extends com.android.settingslib.Utils {
                         .config_biometric_protected_package_names));
         return protectedPackageNames != null && protectedPackageNames.contains(packageName);
     }
+
+    /**
+     * Fixes the rendering of percentage values for locales using the Arabic script.
+     * Prepend the Arabic Letter Mark character to ensure the percentage sign
+     * is correctly placed on the visual left in RTL contexts.
+     */
+    public static String fixArabicPercentage(String str) {
+        if (str != null && !str.isEmpty()) {
+            ULocale ulocale = ULocale.forLocale(Locale.getDefault(Locale.Category.FORMAT));
+            String script = ULocale.addLikelySubtags(ulocale).getScript();
+            if ("Arab".equals(script)) {
+                return ARABIC_LETTER_MARK + str;
+            }
+        }
+        return str;
+    }
+
 }

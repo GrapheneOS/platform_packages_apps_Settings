@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2025 The Android Open Source Project
+ * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -19,11 +19,13 @@ import android.content.Context
 import android.content.Intent
 import android.util.Log
 import androidx.core.content.edit
+import com.android.settings.supervision.IsSupervisorAccountProvider
 import com.android.settings.supervision.PreferenceDataProvider
 import com.android.settings.supervision.SupportedAppsProvider
-import com.android.settings.supervision.systemSupervisionPackageName
+import com.android.settings.supervision.shared.systemSupervisionPackageName
 import com.android.settingslib.ipc.MessengerServiceClient
 import com.android.settingslib.supervision.SupervisionLog
+import kotlin.Unit
 import org.json.JSONException
 import org.json.JSONObject
 
@@ -37,7 +39,10 @@ import org.json.JSONObject
  * @param context The Android Context used for binding to the service.
  */
 class SupervisionMessengerClient(context: Context) :
-    MessengerServiceClient(context), PreferenceDataProvider, SupportedAppsProvider {
+    MessengerServiceClient(context),
+    PreferenceDataProvider,
+    SupportedAppsProvider,
+    IsSupervisorAccountProvider {
 
     override val serviceIntentFactory = { Intent(SUPERVISION_MESSENGER_SERVICE_BIND_ACTION) }
 
@@ -121,6 +126,49 @@ class SupervisionMessengerClient(context: Context) :
         }
 
     /**
+     * Retrieves whether the current user is a supervisor account.
+     *
+     * This suspend function sends a request to the supervision app for the current user's
+     * supervision account status and returns the result. The result is cached locally. If an error
+     * occurs during the communication, false is returned and the error is logged.
+     *
+     * @return True if the current user is a supervisor account, false otherwise.
+     */
+    override suspend fun getIsSupervisorAccount(): Boolean =
+        try {
+            val targetPackageName = packageName ?: return false
+            val freshIsSupervisorAccount =
+                invoke(targetPackageName, IsSupervisorAccountApi(), Unit).await()
+            val cachedIsSupervisorAccount = getCachedIsSupervisorAccount()
+
+            if (cachedIsSupervisorAccount != freshIsSupervisorAccount) {
+                prefs.edit { putBoolean(IS_SUPERVISOR_ACCOUNT_CACHE_KEY, freshIsSupervisorAccount) }
+            }
+            freshIsSupervisorAccount
+        } catch (e: Exception) {
+            Log.e(
+                SupervisionLog.TAG,
+                "Error fetching account's supervision status from supervision app",
+                e,
+            )
+            false
+        }
+
+    /**
+     * Retrieves the cached supervisor account status.
+     *
+     * @return True if the current user is a supervisor account, false otherwise, or null if no
+     *   cached status is found.
+     */
+    override fun getCachedIsSupervisorAccount(): Boolean? {
+        return if (prefs.contains(IS_SUPERVISOR_ACCOUNT_CACHE_KEY)) {
+            prefs.getBoolean(IS_SUPERVISOR_ACCOUNT_CACHE_KEY, false)
+        } else {
+            null
+        }
+    }
+
+    /**
      * Generates a deterministic cache key from a list of preference keys. The keys are sorted to
      * ensure that the order of keys in the input list does not affect the resulting cache key.
      */
@@ -165,5 +213,6 @@ class SupervisionMessengerClient(context: Context) :
             "android.app.supervision.action.SUPERVISION_MESSENGER_SERVICE"
         const val PREFERENCE_FILE_NAME = "supervision_messenger_cache"
         const val PREFERENCE_DATA_CACHE_KEY_PREFIX = "supervision_pref_data"
+        const val IS_SUPERVISOR_ACCOUNT_CACHE_KEY = "is_supervisor_account"
     }
 }

@@ -98,6 +98,12 @@ public class SearchResultTrampoline extends Activity {
             try {
                 intent = Intent.parseUri(intentUriString, Intent.URI_INTENT_SCHEME);
                 intent.setData(data);
+
+                // Pass the highlight menu key to sync the highlight key in the homepage activity.
+                if (highlightMenuKey != null) {
+                    intent.putExtra(Settings.EXTRA_SETTINGS_EMBEDDED_DEEP_LINK_HIGHLIGHT_MENU_KEY,
+                            highlightMenuKey);
+                }
             } catch (URISyntaxException e) {
                 Log.e(TAG, "Failed to parse deep link intent: " + e);
                 finish();
@@ -107,7 +113,14 @@ public class SearchResultTrampoline extends Activity {
 
         intent.addFlags(Intent.FLAG_ACTIVITY_FORWARD_RESULT);
 
-        if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
+        if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
+                && ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(this)
+                && isSettingsIntelligence(callerPackage)) {
+            // Add the signal to hide the back button in the secondary pane
+            intent.putExtra(SettingsActivity.EXTRA_IS_SECOND_LAYER_PAGE, true);
+            intent.setFlags(intent.getFlags() & ~Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(intent);
+        } else if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
                 || ActivityEmbeddingUtils.isAlreadyEmbedded(this)) {
             startActivity(intent);
         } else if (isSettingsIntelligence(callerPackage)) {

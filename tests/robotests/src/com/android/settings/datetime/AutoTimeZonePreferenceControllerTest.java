@@ -16,72 +16,59 @@
 
 package com.android.settings.datetime;
 
-import static android.app.time.DetectorStatusTypes.DETECTION_ALGORITHM_STATUS_NOT_SUPPORTED;
-import static android.app.time.DetectorStatusTypes.DETECTION_ALGORITHM_STATUS_RUNNING;
-import static android.app.time.DetectorStatusTypes.DETECTOR_STATUS_RUNNING;
-import static android.app.time.LocationTimeZoneAlgorithmStatus.PROVIDER_STATUS_NOT_PRESENT;
-import static android.app.time.LocationTimeZoneAlgorithmStatus.PROVIDER_STATUS_NOT_READY;
-
 import static com.android.settings.core.BasePreferenceController.DISABLED_DEPENDENT_SETTING;
 
+import static android.os.UserManager.DISALLOW_CONFIG_DATE_TIME;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.never;
 
+import android.app.admin.flags.Flags;
+import android.app.admin.policy.DateTime;
 import android.app.time.Capabilities;
-import android.app.time.LocationTimeZoneAlgorithmStatus;
-import android.app.time.TelephonyTimeZoneAlgorithmStatus;
 import android.app.time.TimeManager;
-import android.app.time.TimeZoneCapabilities;
 import android.app.time.TimeZoneCapabilitiesAndConfig;
 import android.app.time.TimeZoneConfiguration;
-import android.app.time.TimeZoneDetectorStatus;
-import android.content.Context;
 import android.os.UserHandle;
-
-import androidx.preference.Preference;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import com.google.testing.junit.testparameterinjector.TestParameters;
 
 import com.android.settings.R;
+import com.android.settingslib.RestrictedSwitchPreference;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.Mockito;
-import org.mockito.MockitoAnnotations;
-import org.robolectric.RobolectricTestRunner;
-import org.robolectric.RuntimeEnvironment;
+import org.robolectric.RobolectricTestParameterInjector;
 
-@RunWith(RobolectricTestRunner.class)
-public class AutoTimeZonePreferenceControllerTest {
+@RunWith(RobolectricTestParameterInjector.class)
+public class AutoTimeZonePreferenceControllerTest extends PreferenceControllerTest {
 
     @Mock
     private UpdateTimeAndDateCallback mCallback;
-    private Context mContext;
-    private Preference mPreference;
     @Mock
     private TimeManager mTimeManager;
 
     private AutoTimeZonePreferenceController mController;
+    private RestrictedSwitchPreference mPreference;
 
     @Before
     public void setUp() {
-        MockitoAnnotations.initMocks(this);
-        mContext = spy(RuntimeEnvironment.application);
-
-        mPreference = new Preference(mContext);
-
+        mPreference = spy(new RestrictedSwitchPreference(mContext));
         when(mContext.getSystemService(TimeManager.class)).thenReturn(mTimeManager);
-
         mController = new AutoTimeZonePreferenceController(mContext, "test_key");
         mController.setFromSUW(false);
     }
 
     @Test
     public void isFromSUW_notAvailable() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -92,7 +79,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void notFromSUW_isAvailable() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -103,7 +90,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void autoTimeZoneNotSupported_notAvailable() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */false, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -112,7 +99,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void isFromSUW_notEnable() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */false, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -123,7 +110,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void isFromSUW_isEnable() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */false, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -134,7 +121,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void autoTimeZoneNotSupported_notEnable() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */false, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -144,7 +131,7 @@ public class AutoTimeZonePreferenceControllerTest {
     @Test
     public void isEnabled_autoEnabledIsFalse_shouldReadFromTimeManagerConfig() {
         // Disabled
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -154,7 +141,7 @@ public class AutoTimeZonePreferenceControllerTest {
     @Test
     public void isEnabled_autoEnabledIsTrue_shouldReadFromTimeManagerConfig() {
         // Enabled
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
@@ -163,7 +150,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void updatePreferenceChange_prefIsChecked_shouldUpdatePreferenceAndNotifyCallback() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mTimeManager.updateTimeZoneConfiguration(Mockito.any())).thenReturn(true);
@@ -181,7 +168,8 @@ public class AutoTimeZonePreferenceControllerTest {
 
         // Update the mTimeManager mock so that it now returns the expected updated config.
         TimeZoneCapabilitiesAndConfig capabilitiesAndConfigAfterUpdate =
-                createCapabilitiesAndConfig(/* autoSupported= */true, /* autoEnabled= */true);
+                createTimeZoneCapabilitiesAndConfig(
+                    /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig())
                 .thenReturn(capabilitiesAndConfigAfterUpdate);
 
@@ -190,7 +178,7 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void updatePreferenceChange_prefIsUnchecked_shouldUpdatePreferenceAndNotifyCallback() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
         when(mTimeManager.updateTimeZoneConfiguration(Mockito.any())).thenReturn(true);
@@ -208,7 +196,8 @@ public class AutoTimeZonePreferenceControllerTest {
 
         // Update the mTimeManager mock so that it now returns the expected updated config.
         TimeZoneCapabilitiesAndConfig capabilitiesAndConfigAfterUpdate =
-                createCapabilitiesAndConfig(/* autoSupported= */true, /* autoEnabled= */false);
+                createTimeZoneCapabilitiesAndConfig(
+                    /* autoSupported= */true, /* autoEnabled= */false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig())
                 .thenReturn(capabilitiesAndConfigAfterUpdate);
 
@@ -219,7 +208,7 @@ public class AutoTimeZonePreferenceControllerTest {
     public void getSummary() {
         mController.setTimeAndDateCallback(mCallback);
 
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */true, /* telephonySupported= */
                 true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
@@ -228,7 +217,7 @@ public class AutoTimeZonePreferenceControllerTest {
         assertThat(mController.getSummary().toString()).isEqualTo(
                 mContext.getString(R.string.zone_auto_title_summary));
 
-        capabilitiesAndConfig = createCapabilitiesAndConfig(
+        capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */true, /* autoEnabled= */true, /* telephonySupported= */
                 false);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
@@ -240,11 +229,12 @@ public class AutoTimeZonePreferenceControllerTest {
 
     @Test
     public void toggleOff_revampFlagOn_shouldToggleOffUseLocation() {
-        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createCapabilitiesAndConfig(
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
                 /* autoSupported= */ true,
                 /* autoEnabled= */ true,
                 /* telephonySupported= */ true,
-                /* locationSupported= */ true);
+                /* locationSupported= */ true,
+                /* manualSupported= */ true);
         when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
 
         mController.setChecked(false);
@@ -257,43 +247,181 @@ public class AutoTimeZonePreferenceControllerTest {
         verify(mTimeManager).updateTimeZoneConfiguration(configuration);
     }
 
-    private static TimeZoneCapabilitiesAndConfig createCapabilitiesAndConfig(
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void updateState_autoTimeZonePolicyForcedValues_shouldDisableSetting(
+            int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isDisabledByAdmin()).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED +"}"
+    })
+    @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void updateState_autoTimeZonePolicyForcedValues_shouldNotDisableSetting_flagDisabled(
+            int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isDisabledByAdmin()).isFalse();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void updateState_autoTimeZoneUnenforced_settingDisabled_userRestrictionChecked(
+            int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        mController.updateState(mPreference);
+
+        verify(mPreferenceHelper).setDisabledByEnforcingAdmin(null);
+        verify(mPreferenceHelper).checkRestrictionAndSetDisabled(
+                DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+    })
+    @DisableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void
+        updateState_autoTimeZoneUnenforced_settingDisabled_userRestrictionSkipped_flagDisabled(
+            int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mPreference.getRestrictedPreferenceHelper()).thenReturn(mPreferenceHelper);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        mController.updateState(mPreference);
+
+        verify(mPreferenceHelper, never()).setDisabledByEnforcingAdmin(null);
+        verify(mPreferenceHelper, never()).checkRestrictionAndSetDisabled(
+                DISALLOW_CONFIG_DATE_TIME, UserHandle.myUserId());
+    }
+
+    @Test
+    public void isPolicyEnforcedByAdmin_returnTrue_ifUserRestrictionSet() {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void isPolicyEnforcedByAdmin_returnTrue_ifEnforcedByPolicyValues(
+        int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void isPolicyEnforcedByAdmin_returnFalse_ifUnEnforcedByPolicyValues(
+        int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/false);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isFalse();
+    }
+
+    @Test
+    @TestParameters({
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_USER_CHOICE +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_DISABLED_UNENFORCED +"}",
+        "{autoTimeZonePolicyValue: " + DateTime.AUTO_TIME_ZONE_ENABLED_UNENFORCED +"}"
+    })
+    @EnableFlags(Flags.FLAG_POLICY_STREAMLINING_AUTO_TIME_ZONE)
+    public void isPolicyEnforcedByAdmin_returnTrue_ifUnEnforcedByPolicyValues_userRestrictionSet(
+        int autoTimeZonePolicyValue) {
+        TimeZoneCapabilitiesAndConfig capabilitiesAndConfig = createTimeZoneCapabilitiesAndConfig(
+                /* autoSupported= */true, /* autoEnabled= */true);
+        when(mTimeManager.getTimeZoneCapabilitiesAndConfig()).thenReturn(capabilitiesAndConfig);
+        when(mDpm.getResolvedDeviceWidePolicy(
+                DateTime.AUTO_TIME_ZONE)).thenReturn(autoTimeZonePolicyValue);
+
+        setupEnforcingAdminForUserRestriction(DISALLOW_CONFIG_DATE_TIME, /*enforcedByAdmin=*/true);
+        setupEnforcingAdminForAutoTimeZonePolicy();
+
+        assertThat(mController.isPreferenceEnforcedByAdmin(DISALLOW_CONFIG_DATE_TIME,
+                UserHandle.myUserId())).isTrue();
+    }
+
+    private static TimeZoneCapabilitiesAndConfig createTimeZoneCapabilitiesAndConfig(
             boolean autoSupported, boolean autoEnabled, boolean telephonySupported) {
-        return createCapabilitiesAndConfig(autoSupported, autoEnabled, telephonySupported, false);
+        return createTimeZoneCapabilitiesAndConfig(
+                autoSupported, autoEnabled, telephonySupported,
+                /*locationSupported*/false, /*manualSupported=*/true);
     }
 
-    private static TimeZoneCapabilitiesAndConfig createCapabilitiesAndConfig(
-            boolean autoSupported, boolean autoEnabled, boolean telephonySupported,
-            boolean locationSupported) {
-        TimeZoneDetectorStatus status = new TimeZoneDetectorStatus(DETECTOR_STATUS_RUNNING,
-                new TelephonyTimeZoneAlgorithmStatus(
-                        telephonySupported ? DETECTION_ALGORITHM_STATUS_RUNNING
-                                : DETECTION_ALGORITHM_STATUS_NOT_SUPPORTED),
-                new LocationTimeZoneAlgorithmStatus(DETECTION_ALGORITHM_STATUS_RUNNING,
-                        PROVIDER_STATUS_NOT_READY, null,
-                        PROVIDER_STATUS_NOT_PRESENT, null));
-        int configureAutoDetectionEnabledCapability =
-                autoSupported ? Capabilities.CAPABILITY_POSSESSED
-                        : Capabilities.CAPABILITY_NOT_SUPPORTED;
-        TimeZoneCapabilities capabilities = new TimeZoneCapabilities.Builder(UserHandle.SYSTEM)
-                .setConfigureAutoDetectionEnabledCapability(configureAutoDetectionEnabledCapability)
-                .setUseLocationEnabled(true)
-                .setConfigureGeoDetectionEnabledCapability(
-                        locationSupported ? Capabilities.CAPABILITY_POSSESSED
-                                : Capabilities.CAPABILITY_NOT_SUPPORTED)
-                .setSetManualTimeZoneCapability(Capabilities.CAPABILITY_POSSESSED)
-                .setConfigureNotificationsEnabledCapability(Capabilities.CAPABILITY_POSSESSED)
-                .build();
-        TimeZoneConfiguration config = new TimeZoneConfiguration.Builder()
-                .setAutoDetectionEnabled(autoEnabled)
-                .setGeoDetectionEnabled(locationSupported)
-                .setNotificationsEnabled(true)
-                .build();
-        return new TimeZoneCapabilitiesAndConfig(status, capabilities, config);
-    }
-
-    private static TimeZoneCapabilitiesAndConfig createCapabilitiesAndConfig(
+    private static TimeZoneCapabilitiesAndConfig createTimeZoneCapabilitiesAndConfig(
             boolean autoSupported, boolean autoEnabled) {
-        return createCapabilitiesAndConfig(autoSupported, autoEnabled, false);
+        return createTimeZoneCapabilitiesAndConfig(autoSupported, autoEnabled, false);
     }
 }

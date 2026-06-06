@@ -22,16 +22,21 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.supervision.flags.Flags;
 import android.content.Context;
+import android.os.UserManager;
 import android.provider.Settings.Global;
 
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowUserManager;
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -39,16 +44,24 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
+import org.robolectric.util.ReflectionHelpers;
+import android.platform.test.flag.junit.SetFlagsRule;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = {ShadowUserManager.class})
+@Config(shadows = {ShadowUserManager.class, SettingsShadowResources.class})
 public class AddUserWhenLockedPreferenceControllerTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock(answer = RETURNS_DEEP_STUBS)
     private PreferenceScreen mScreen;
-    @Mock(answer = RETURNS_DEEP_STUBS)
 
+    @Mock(answer = RETURNS_DEEP_STUBS)
     private Context mContext;
+
     private ShadowUserManager mUserManager;
     private AddUserWhenLockedPreferenceController mController;
 
@@ -64,6 +77,7 @@ public class AddUserWhenLockedPreferenceControllerTest {
     @After
     public void tearDown() {
         ShadowUserManager.reset();
+        SettingsShadowResources.reset();
     }
 
     @Test
@@ -100,6 +114,22 @@ public class AddUserWhenLockedPreferenceControllerTest {
         controller.updateState(preference);
 
         verify(preference).setVisible(true);
+    }
+
+    @Test
+    public void updateState_userSwitchingMustGoThroughLoginScreen_shouldNotDisplayPreference() {
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen, true);
+        mUserManager.setIsAdminUser(true);
+        mUserManager.setUserSwitcherEnabled(true);
+        mUserManager.setSupportsMultipleUsers(true);
+        final AddUserWhenLockedPreferenceController controller =
+                new AddUserWhenLockedPreferenceController(mContext, "fake_key");
+        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
+
+        controller.updateState(preference);
+
+        verify(preference).setVisible(false);
     }
 
     @Test
@@ -142,5 +172,47 @@ public class AddUserWhenLockedPreferenceControllerTest {
 
         assertThat(Global.getInt(mContext.getContentResolver(), Global.ADD_USERS_WHEN_LOCKED, 0))
                 .isEqualTo(0);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void updateState_disallowAddUserSetByAdmin_flagDisabled_shouldSetDisabledByAdmin() {
+        mUserManager.setIsAdminUser(true);
+        mUserManager.setUserSwitcherEnabled(true);
+        mUserManager.setSupportsMultipleUsers(true);
+        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
+
+        UserCapabilities mockUserCaps = mock(UserCapabilities.class);
+        mockUserCaps.mDisallowAddUserSetByAdmin = true;
+        mockUserCaps.mEnforcedAdmin = mock(EnforcedAdmin.class);
+        when(mockUserCaps.isAdmin()).thenReturn(true);
+        ReflectionHelpers.setField(mController, "mUserCaps", mockUserCaps);
+        when(preference.getKey()).thenReturn(mController.getPreferenceKey());
+        when(mScreen.findPreference(preference.getKey())).thenReturn(preference);
+
+        mController.updateState(preference);
+
+        verify(preference).setDisabledByAdmin(mockUserCaps.mEnforcedAdmin);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void updateState_disallowAddUserSetByAdmin_flagEnabled_shouldSetUserRestriction() {
+        mUserManager.setIsAdminUser(true);
+        mUserManager.setUserSwitcherEnabled(true);
+        mUserManager.setSupportsMultipleUsers(true);
+        final RestrictedSwitchPreference preference = mock(RestrictedSwitchPreference.class);
+
+        UserCapabilities mockUserCaps = mock(UserCapabilities.class);
+        mockUserCaps.mDisallowAddUserSetByAdmin = true;
+        mockUserCaps.mEnforcedAdmin = mock(EnforcedAdmin.class);
+        when(mockUserCaps.isAdmin()).thenReturn(true);
+        ReflectionHelpers.setField(mController, "mUserCaps", mockUserCaps);
+        when(preference.getKey()).thenReturn(mController.getPreferenceKey());
+        when(mScreen.findPreference(preference.getKey())).thenReturn(preference);
+
+        mController.updateState(preference);
+
+        verify(preference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
     }
 }

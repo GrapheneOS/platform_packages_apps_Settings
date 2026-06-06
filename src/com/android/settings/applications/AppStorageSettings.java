@@ -16,8 +16,11 @@
 
 package com.android.settings.applications;
 
+import static android.app.Activity.RESULT_OK;
 import static android.content.pm.ApplicationInfo.FLAG_ALLOW_CLEAR_USER_DATA;
 import static android.content.pm.ApplicationInfo.FLAG_SYSTEM;
+
+import static com.android.internal.app.LockedAppActivity.createClearStorageAuthIntent;
 
 import android.app.ActivityManager;
 import android.app.AppGlobals;
@@ -69,6 +72,7 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.TreeMap;
 
+// LINT.IfChange
 public class AppStorageSettings extends AppInfoWithHeader
         implements OnClickListener, Callbacks, DialogInterface.OnClickListener,
         LoaderManager.LoaderCallbacks<AppStorageStats> {
@@ -89,6 +93,9 @@ public class AppStorageSettings extends AppInfoWithHeader
 
     private static final int DLG_CLEAR_DATA = DLG_BASE + 1;
     private static final int DLG_CANNOT_CLEAR_DATA = DLG_BASE + 2;
+
+    // App Lock clear storage auth request code.
+    private static final int REQUEST_CODE_CLEAR_STORAGE_AUTH = 101;
 
     private static final String KEY_STORAGE_USED = "storage_used";
     private static final String KEY_CHANGE_STORAGE = "change_storage_button";
@@ -193,9 +200,20 @@ public class AppStorageSettings extends AppInfoWithHeader
 
     @VisibleForTesting
     void handleClearCacheClick() {
-        if (mAppsControlDisallowedAdmin != null && !mAppsControlDisallowedBySystem) {
-            RestrictedLockUtils.sendShowAdminSupportDetailsIntent(
-                    getActivity(), mAppsControlDisallowedAdmin);
+        boolean isDisallowedByAdmin;
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            isDisallowedByAdmin = mAppsControlEnforcingAdmin != null;
+        } else {
+            isDisallowedByAdmin = mAppsControlDisallowedAdmin != null;
+        }
+        if (isDisallowedByAdmin && !mAppsControlDisallowedBySystem) {
+            if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(getActivity(),
+                        mAppsControlEnforcingAdmin, /* restriction = */ null);
+            } else {
+                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(getActivity(),
+                        mAppsControlDisallowedAdmin);
+            }
             return;
         } else if (mClearCacheObserver == null) { // Lazy initialization of observer
             mClearCacheObserver = new ClearCacheObserver();
@@ -207,9 +225,20 @@ public class AppStorageSettings extends AppInfoWithHeader
 
     @VisibleForTesting
     void handleClearDataClick() {
-        if (mAppsControlDisallowedAdmin != null && !mAppsControlDisallowedBySystem) {
-            RestrictedLockUtils.sendShowAdminSupportDetailsIntent(
-                    getActivity(), mAppsControlDisallowedAdmin);
+        boolean isDisallowedByAdmin;
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            isDisallowedByAdmin = mAppsControlEnforcingAdmin != null;
+        } else {
+            isDisallowedByAdmin = mAppsControlDisallowedAdmin != null;
+        }
+        if (isDisallowedByAdmin && !mAppsControlDisallowedBySystem) {
+            if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(getActivity(),
+                        mAppsControlEnforcingAdmin, /* restriction = */ null);
+            } else {
+                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(getActivity(),
+                        mAppsControlDisallowedAdmin);
+            }
         } else if (mAppEntry.info.manageSpaceActivityName != null) {
             if (!Utils.isMonkeyRunning()) {
                 Intent intent = new Intent(Intent.ACTION_DEFAULT);
@@ -227,9 +256,20 @@ public class AppStorageSettings extends AppInfoWithHeader
         if (v == mChangeStorageButton && mDialogBuilder != null && !isMoveInProgress()) {
             mDialogBuilder.show();
         } else if (v == mClearUriButton) {
-            if (mAppsControlDisallowedAdmin != null && !mAppsControlDisallowedBySystem) {
-                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(
-                        getActivity(), mAppsControlDisallowedAdmin);
+            boolean isDisallowedByAdmin;
+            if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+                isDisallowedByAdmin = mAppsControlEnforcingAdmin != null;
+            } else {
+                isDisallowedByAdmin = mAppsControlDisallowedAdmin != null;
+            }
+            if (isDisallowedByAdmin && !mAppsControlDisallowedBySystem) {
+                if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+                    RestrictedLockUtils.sendShowAdminSupportDetailsIntent(getActivity(),
+                            mAppsControlEnforcingAdmin, /* restriction = */ null);
+                } else {
+                    RestrictedLockUtils.sendShowAdminSupportDetailsIntent(getActivity(),
+                            mAppsControlDisallowedAdmin);
+                }
             } else {
                 clearUriPermissions();
             }
@@ -316,7 +356,7 @@ public class AppStorageSettings extends AppInfoWithHeader
                     .setButton1OnClickListener(v -> handleClearDataClick());
         }
 
-        if (mAppsControlDisallowedBySystem || AppUtils.isMainlineModule(mPm, mPackageName)) {
+        if (mAppsControlDisallowedBySystem || AppUtils.isLimitedAppInfoPackage(mPm, mPackageName)) {
             mButtonsPref.setButton1Enabled(false);
         }
     }
@@ -494,11 +534,21 @@ public class AppStorageSettings extends AppInfoWithHeader
                         .setMessage(getActivity().getText(R.string.clear_data_dlg_text))
                         .setPositiveButton(R.string.dlg_delete,
                                 new DialogInterface.OnClickListener() {
-                            public void onClick(DialogInterface dialog, int which) {
-                                // Clear user data here
-                                initiateClearUserData();
-                            }
-                        })
+                                    public void onClick(DialogInterface dialog, int which) {
+                                        if (android.security.Flags.appLockApis()
+                                                && android.security.Flags.appLockCore()
+                                                && mPm.isPackageAppLockEnabled(mPackageName)) {
+                                            // Launch App Lock auth.
+                                            Intent authIntent = createClearStorageAuthIntent(
+                                                    mPackageName, mUserId);
+                                            startActivityForResult(authIntent,
+                                                    REQUEST_CODE_CLEAR_STORAGE_AUTH);
+                                        } else {
+                                            // Clear user data here
+                                            initiateClearUserData();
+                                        }
+                                    }
+                                })
                         .setNegativeButton(R.string.dlg_cancel, null)
                         .create();
             case DLG_CANNOT_CLEAR_DATA:
@@ -553,6 +603,18 @@ public class AppStorageSettings extends AppInfoWithHeader
         getLoaderManager().restartLoader(1, Bundle.EMPTY, this);
     }
 
+    @Override
+    public void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+
+        // Handle App Lock Auth Success.
+        if (android.security.Flags.appLockApis() && android.security.Flags.appLockCore()) {
+            if (requestCode == REQUEST_CODE_CLEAR_STORAGE_AUTH && resultCode == RESULT_OK) {
+                initiateClearUserData();
+            }
+        }
+    }
+
     @VisibleForTesting
     void updateUiWithSize(AppStorageStats result) {
         if (mCacheCleared) {
@@ -583,7 +645,7 @@ public class AppStorageSettings extends AppInfoWithHeader
                         .setButton2OnClickListener(v -> handleClearCacheClick());
             }
         }
-        if (mAppsControlDisallowedBySystem || AppUtils.isMainlineModule(mPm, mPackageName)) {
+        if (mAppsControlDisallowedBySystem || AppUtils.isLimitedAppInfoPackage(mPm, mPackageName)) {
             mButtonsPref.setButton1Enabled(false).setButton2Enabled(false);
         }
     }
@@ -629,3 +691,4 @@ public class AppStorageSettings extends AppInfoWithHeader
         }
     }
 }
+// LINT.ThenChange(AppStorageSettingsScreenApi.kt, AppInfoStorageScreen.kt)

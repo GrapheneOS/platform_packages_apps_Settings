@@ -31,17 +31,27 @@ import android.app.usage.NetworkStatsManager;
 import android.content.Context;
 import android.net.NetworkPolicyManager;
 import android.os.Bundle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
+import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
 import androidx.fragment.app.FragmentActivity;
 
 import com.android.settings.datausage.DataUsageSummaryPreferenceController;
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowEntityHeaderController;
 import com.android.settings.widget.EntityHeaderController;
 import com.android.settingslib.core.AbstractPreferenceController;
+import com.android.settingslib.metadata.CatalystFlagProvider;
+import com.android.settingslib.metadata.CatalystFlagProviderFactory;
+import com.android.settingslib.metadata.ValidatedKeyParameters;
 
+import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -58,6 +68,10 @@ import java.util.List;
         com.android.settings.testutils.shadow.ShadowFragment.class,
 })
 public class MobileNetworkSettingsTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Mock
     private TelephonyManager mTelephonyManager;
     @Mock
@@ -66,29 +80,47 @@ public class MobileNetworkSettingsTest {
     private NetworkPolicyManager mNetworkPolicyManager;
     @Mock
     private FragmentActivity mActivity;
+    @Mock
+    private SubscriptionManager mSubscriptionManager;
 
     private Context mContext;
     private MobileNetworkSettings mFragment;
+    private CatalystFlagProvider mOriginalProvider;
+
+    private static final int SUBSCRIPTION_ID = 1234;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = spy(RuntimeEnvironment.application);
+        mOriginalProvider = CatalystFlagProviderFactory.INSTANCE.getInstance();
 
         when(mActivity.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
         when(mContext.getSystemService(NetworkStatsManager.class)).thenReturn(mNetworkStatsManager);
         ShadowEntityHeaderController.setUseMock(mock(EntityHeaderController.class));
 
+        when(mContext.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE)).thenReturn(
+                mSubscriptionManager);
+        when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(
+                mSubscriptionManager);
+        when(mSubscriptionManager.getActiveSubscriptionIdList()).thenReturn(new int[]{
+                SUBSCRIPTION_ID});
+
         mFragment = spy(new MobileNetworkSettings());
         final Bundle args = new Bundle();
-        final int subscriptionId = 1234;
-        args.putInt(Settings.EXTRA_SUB_ID, subscriptionId);
+        args.putInt(Settings.EXTRA_SUB_ID, SUBSCRIPTION_ID);
         mFragment.setArguments(args);
         when(mFragment.getActivity()).thenReturn(mActivity);
+        when(mFragment.getContext()).thenReturn(mContext);
         when(mActivity.isFinishing()).thenReturn(false);
         when(mActivity.getSystemService(NetworkPolicyManager.class)).thenReturn(
                 mNetworkPolicyManager);
+    }
+
+    @After
+    public void tearDown() {
+        CatalystFlagProviderFactory.INSTANCE.setProvider(mOriginalProvider);
     }
 
     @Test
@@ -112,5 +144,97 @@ public class MobileNetworkSettingsTest {
     public void onActivityResult_deleteSubscription_activityFinishes() {
         mFragment.onActivityResult(REQUEST_CODE_DELETE_SUBSCRIPTION, Activity.RESULT_OK, null);
         verify(mActivity).finish();
+    }
+
+    @Test
+    public void airplaneModeChanged_notifiesPreference() {
+        TestPreferenceController testPreferenceController = mock(TestPreferenceController.class);
+        when(mFragment.getPreferenceControllersAsList())
+                .thenReturn(List.of(testPreferenceController));
+
+        mFragment.notifyAirplaneModeForPreferences(true);
+
+        verify(testPreferenceController).notifyAirplaneModeChanged(true);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
+    public void getPreferenceScreenBindingArgs_flagIsTrue_putsString() {
+        setCatalystUseKeyParameters(false);
+        Bundle args = mFragment.getPreferenceScreenBindingArgs(mContext);
+
+        assertThat(args).isNotNull();
+        assertThat(args.getString(Settings.EXTRA_SUB_ID)).isEqualTo(
+                String.valueOf(SUBSCRIPTION_ID)
+        );
+        assertThat(args.containsKey(Settings.EXTRA_SUB_ID)).isTrue();
+        // Verify it's not stored as an Int
+        assertThat(args.getInt(Settings.EXTRA_SUB_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+                .isEqualTo(SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
+    public void getPreferenceScreenBindingArgs_flagIsFalse_putsInt() {
+        setCatalystUseKeyParameters(false);
+        Bundle args = mFragment.getPreferenceScreenBindingArgs(mContext);
+
+        assertThat(args).isNotNull();
+        assertThat(args.getInt(Settings.EXTRA_SUB_ID)).isEqualTo(SUBSCRIPTION_ID);
+        assertThat(args.containsKey(Settings.EXTRA_SUB_ID)).isTrue();
+        // Verify it's not stored as a String
+        assertThat(args.getString(Settings.EXTRA_SUB_ID)).isNull();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_CATALYST_USE_STRING_BUNDLE)
+    public void getPreferenceScreenBindingArgs_flagIsFalse_butKeyParametersFlagIsTrue_putsString() {
+        setCatalystUseKeyParameters(true);
+        Bundle args = mFragment.getPreferenceScreenBindingArgs(mContext);
+
+        assertThat(args).isNotNull();
+        assertThat(args.getString(Settings.EXTRA_SUB_ID)).isEqualTo(
+                String.valueOf(SUBSCRIPTION_ID)
+        );
+        assertThat(args.containsKey(Settings.EXTRA_SUB_ID)).isTrue();
+        // Verify it's not stored as an Int
+        assertThat(args.getInt(Settings.EXTRA_SUB_ID, SubscriptionManager.INVALID_SUBSCRIPTION_ID))
+                .isEqualTo(SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+    }
+
+    @Test
+    public void getPreferenceScreenBindingKeyParameters_returnsCorrectKeyParameters() {
+        ValidatedKeyParameters keyParameters =
+                mFragment.getPreferenceScreenBindingKeyParameters(mContext);
+
+        assertThat(keyParameters).isNotNull();
+        assertThat(keyParameters.get(Settings.EXTRA_SUB_ID)).isEqualTo(
+                String.valueOf(SUBSCRIPTION_ID)
+        );
+    }
+
+    private void setCatalystUseKeyParameters(boolean value) {
+        CatalystFlagProviderFactory.INSTANCE.setProvider(new CatalystFlagProvider() {
+            @Override
+            public boolean catalystUseKeyParameters() {
+                return value;
+            }
+        });
+    }
+
+    public static class TestPreferenceController extends TelephonyBasePreferenceController {
+        public TestPreferenceController(Context context, String prefKey) {
+            super(context, prefKey);
+        }
+
+        /** do init */
+        public void init(int subId) {
+            mSubId = subId;
+        }
+
+        @Override
+        public int getAvailabilityStatus(int subId) {
+            return AVAILABLE;
+        }
     }
 }

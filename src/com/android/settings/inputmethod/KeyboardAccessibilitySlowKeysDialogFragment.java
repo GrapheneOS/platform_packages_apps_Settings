@@ -40,17 +40,17 @@ public class KeyboardAccessibilitySlowKeysDialogFragment extends
 
     @Override
     protected void updateInputSettingKeysValue(int thresholdTimeMillis) {
-        InputSettings.setAccessibilitySlowKeysThreshold(getContext(), thresholdTimeMillis);
+        InputSettings.setAccessibilitySlowKeysThreshold(requireContext(), thresholdTimeMillis);
     }
 
     @Override
     protected void onCustomValueUpdated(int thresholdTimeMillis) {
-        mMetricsFeatureProvider.action(getContext(),
+        mMetricsFeatureProvider.action(requireContext(),
                 ACTION_SLOW_KEYS_CUSTOM_VALUE_CHANGE, thresholdTimeMillis);
     }
 
     @Override
     protected int getInputSettingKeysValue() {
-        return InputSettings.getAccessibilitySlowKeysThreshold(getContext());
+        return InputSettings.getAccessibilitySlowKeysThreshold(requireContext());
     }
 }

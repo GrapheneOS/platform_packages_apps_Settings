@@ -18,15 +18,26 @@ package com.android.settings.network.telephony;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
+import android.view.View;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
+import androidx.lifecycle.LifecycleOwner;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settingslib.core.AbstractPreferenceController;
+
+import kotlin.Unit;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * Cellular Security features (insecure network notifications, network security controls, etc)
  */
+// LINT.IfChange
 public class CellularSecuritySettingsFragment extends DashboardFragment {
 
     private static final String TAG = "CellularSecuritySettingsFragment";
@@ -35,9 +46,21 @@ public class CellularSecuritySettingsFragment extends DashboardFragment {
     private AdaptiveNetworkPreferenceController mAdaptiveNetworkPreferenceController;
 
     @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        LifecycleOwner viewLifecycleOwner = getViewLifecycleOwner();
+        new AirplaneModeRepository(requireContext()).collectAirplaneModeChanged(viewLifecycleOwner,
+                (isAirplaneModeOn) -> {
+                    notifyAirplaneModeForPreferences(isAirplaneModeOn);
+                    return Unit.INSTANCE;
+                });
+    }
+
+    @Override
     public void onAttach(@NonNull Context context) {
         super.onAttach(context);
         mAdaptiveNetworkPreferenceController = new AdaptiveNetworkPreferenceController(context);
+        use(Enable2gToggleListController.class).init(this);
     }
 
     @Override
@@ -60,4 +83,25 @@ public class CellularSecuritySettingsFragment extends DashboardFragment {
     protected int getPreferenceScreenResId() {
         return R.xml.cellular_security;
     }
+
+    @VisibleForTesting
+    void notifyAirplaneModeForPreferences(boolean isAirplaneModeOn) {
+        // notify preferences' airplaneModeCallback
+        List<AbstractPreferenceController> allPreferencesList = getPreferenceControllersAsList();
+        for (AbstractPreferenceController subPreference : allPreferencesList) {
+            if (subPreference instanceof AirplaneModeChangedCallback) {
+                ((AirplaneModeChangedCallback) subPreference).notifyAirplaneModeChanged(
+                        isAirplaneModeOn);
+
+            }
+        }
+    }
+
+    List<AbstractPreferenceController> getPreferenceControllersAsList() {
+        final List<AbstractPreferenceController> result =
+                new ArrayList<AbstractPreferenceController>();
+        getPreferenceControllers().forEach(controllers -> result.addAll(controllers));
+        return result;
+    }
 }
+// LINT.ThenChange(CellularSecurityScreenApi.kt)

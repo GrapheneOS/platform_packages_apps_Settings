@@ -24,7 +24,7 @@ android_test {
     certificate: "platform",
     platform_apis: true,
     test_suites: ["device-tests"],
-
+    defaults: ["modules-utils-extended-mockito-rule-defaults"],
     srcs: [
         "src/**/*.kt",
     ],
@@ -32,16 +32,15 @@ android_test {
     static_libs: [
         "Settings-core",
         "SpaLibTestUtils",
+        "aconfig_settingslib_flags_java_lib",
         "androidx.compose.runtime_runtime",
         "androidx.test.ext.junit",
         "androidx.test.runner",
         "androidx.fragment_fragment-testing",
         "flag-junit",
         "mockito-target-extended-minus-junit4",
-    ],
-    jni_libs: [
-        "libdexmakerjvmtiagent",
-        "libstaticjvmtiagent",
+        "truth",
+        "androidx.test.espresso.intents",
     ],
     kotlincflags: [
         "-Xjvm-default=all",

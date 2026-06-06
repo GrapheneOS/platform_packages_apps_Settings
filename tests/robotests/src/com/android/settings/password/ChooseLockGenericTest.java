@@ -45,23 +45,24 @@ import static org.robolectric.RuntimeEnvironment.application;
 import static org.robolectric.Shadows.shadowOf;
 
 import android.app.Activity;
+import android.app.Application;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.PasswordMetrics;
 import android.app.admin.PasswordPolicy;
+import android.app.admin.flags.Flags;
 import android.content.Context;
 import android.content.Intent;
 import android.hardware.biometrics.BiometricManager;
-import android.hardware.biometrics.Flags;
 import android.hardware.face.FaceManager;
 import android.hardware.fingerprint.FingerprintManager;
 import android.os.Bundle;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings.Global;
 import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 import androidx.preference.Preference;
+import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.widget.LockPatternUtils;
 import com.android.internal.widget.LockscreenCredential;
@@ -95,7 +96,6 @@ import org.robolectric.android.controller.ActivityController;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowActivity;
-import org.robolectric.shadows.ShadowApplication;
 import org.robolectric.shadows.ShadowBiometricManager;
 
 @RunWith(RobolectricTestRunner.class)
@@ -172,11 +172,26 @@ public class ChooseLockGenericTest {
     public void onCreate_deviceNotProvisioned_persistentDataServiceNotAvailable_shouldNotFinish() {
         Global.putInt(application.getContentResolver(), Global.DEVICE_PROVISIONED, 0);
         ShadowPersistentDataBlockManager.setDataBlockSize(1000);
-        ShadowApplication.getInstance().setSystemService(Context.PERSISTENT_DATA_BLOCK_SERVICE,
-                null);
+        shadowOf((Application) ApplicationProvider.getApplicationContext())
+                .setSystemService(Context.PERSISTENT_DATA_BLOCK_SERVICE, null);
 
         initActivity(null);
         assertThat(mActivity.isFinishing()).isFalse();
+    }
+
+    @Test
+    public void onCreate_isFactoryResetProtectionActive_shouldNotFinish() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_USE_HARDENED_FRP_ACTIVE_CHECK);
+        Global.putInt(application.getContentResolver(), Global.DEVICE_PROVISIONED, 0);
+        // Set data block size to 0 to ensure that if the old logic was used, it would allow
+        // the activity to run (return true). Since we want to test the new logic which checks
+        // isFactoryResetProtectionActive(), we expect it to return false (finish activity) even
+        // if size is 0.
+        ShadowPersistentDataBlockManager.setDataBlockSize(0);
+        ShadowPersistentDataBlockManager.setIsFactoryResetProtectionActive(true);
+
+        initActivity(null);
+        assertThat(mActivity.isFinishing()).isTrue();
     }
 
     @Test
@@ -323,7 +338,6 @@ public class ChooseLockGenericTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_BP_FALLBACK_OPTIONS)
     public void onActivityResult_requestcode100_biometricError_shouldLaunchBiometricPrompt() {
         initActivity(null);
         mShadowBiometricManager.setCanAuthenticate(false);

@@ -18,10 +18,11 @@ package com.android.settings.accessibility;
 
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.GESTURE;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.HARDWARE;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.KEY_GESTURE;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.QUICK_SETTINGS;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.TOP_ROW_KEY;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.TRIPLETAP;
-import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.TWOFINGER_DOUBLETAP;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -51,8 +52,6 @@ import androidx.fragment.app.testing.FragmentScenario;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.viewpager.widget.ViewPager;
 
-import com.android.internal.accessibility.common.ShortcutConstants;
-import com.android.server.accessibility.Flags;
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.SubSettings;
@@ -110,15 +109,6 @@ public final class AccessibilityShortcutsTutorialTest {
     @Test
     public void createTutorialPages_turnOnTripleTapShortcut_hasOnePage() {
         showShortcutsTutorialDialog(TRIPLETAP, FAKE_FEATURE_NAME, /* isInSetupWizard= */ false);
-
-        assertTutorialPageSize(1);
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_MULTIPLE_FINGER_MULTIPLE_TAP_GESTURE)
-    public void createTutorialPages_turnOnTwoFingerTripleTapShortcut_hasOnePage() {
-        showShortcutsTutorialDialog(TWOFINGER_DOUBLETAP, FAKE_FEATURE_NAME, /* isInSetupWizard= */
-                false);
 
         assertTutorialPageSize(1);
     }
@@ -325,25 +315,6 @@ public final class AccessibilityShortcutsTutorialTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_MULTIPLE_FINGER_MULTIPLE_TAP_GESTURE)
-    public void createAccessibilityTutorialDialog_twoFingerDoubleTapShortcut_verifyText() {
-        final int numFingers = 2;
-        final String expectedTitle = mContext.getString(
-                R.string.accessibility_tutorial_dialog_title_two_finger_double, numFingers);
-        final String expectedInstruction = mContext.getString(
-                R.string.accessibility_tutorial_dialog_twofinger_doubletap_instruction, numFingers);
-
-        showShortcutsTutorialDialog(TWOFINGER_DOUBLETAP, FAKE_FEATURE_NAME, /* isInSetupWizard= */
-                false);
-
-        AlertDialog alertDialog = assertDialogShown();
-        verifyTutorialTitleAndInstruction(
-                alertDialog,
-                expectedTitle,
-                expectedInstruction);
-    }
-
-    @Test
     public void createAccessibilityTutorialDialog_floatingButtonShortcut_verifyText() {
         AccessibilityTestUtils.setSoftwareShortcutMode(
                 mContext, /* gestureNavEnabled= */ false, /* floatingButtonEnabled= */ true);
@@ -449,6 +420,29 @@ public final class AccessibilityShortcutsTutorialTest {
                 .isEqualTo(SettingsEnums.SWITCH_SHORTCUT_DIALOG_ACCESSIBILITY_BUTTON_SETTINGS);
     }
 
+    @Test
+    @EnableFlags(com.android.settings.accessibility.Flags
+            .FLAG_EXCLUDE_UNSUPPORTED_SHORTCUTS_FROM_TUTORIAL)
+    public void showTutorial_filtersUnsupportedTypes() {
+        showShortcutsTutorialDialog(
+                SOFTWARE | TOP_ROW_KEY | KEY_GESTURE, FAKE_FEATURE_NAME,
+                /* isInSetupWizard= */ false);
+
+        // top row key and key gesture are unsupported. There should only be one page.
+        assertTutorialPageSize(1);
+    }
+
+
+    @Test
+    @EnableFlags(com.android.settings.accessibility.Flags
+            .FLAG_EXCLUDE_UNSUPPORTED_SHORTCUTS_FROM_TUTORIAL)
+    public void showTutorial_onlyUnsupportedShortcutTypes_doesNotShow() {
+        showShortcutsTutorialDialog(
+                TOP_ROW_KEY | KEY_GESTURE, FAKE_FEATURE_NAME,
+                /* isInSetupWizard= */ false,
+                /* expectToBeShown= */ false);
+    }
+
     private void setTouchExplorationEnabled(boolean enable) {
         ShadowAccessibilityManager am = shadowOf(
                 mContext.getSystemService(AccessibilityManager.class));
@@ -467,15 +461,24 @@ public final class AccessibilityShortcutsTutorialTest {
                 expectedInstruction);
     }
 
-    private void showShortcutsTutorialDialog(@ShortcutConstants.UserShortcutType int shortcutTypes,
-            CharSequence featureName, boolean isInSetupWizard) {
+    private void showShortcutsTutorialDialog(int shortcutTypes, CharSequence featureName,
+            boolean isInSetupWizard) {
+        showShortcutsTutorialDialog(shortcutTypes, featureName, isInSetupWizard, true);
+    }
+
+    private void showShortcutsTutorialDialog(int shortcutTypes, CharSequence featureName,
+            boolean isInSetupWizard, boolean expectToBeShown) {
         FragmentManager fragmentManager = getFragmentManager();
         AccessibilityShortcutsTutorial.DialogFragment.showDialog(
                 fragmentManager, shortcutTypes, featureName, isInSetupWizard);
         ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
         Fragment frag = fragmentManager.findFragmentByTag(
                 AccessibilityShortcutsTutorial.DialogFragment.class.getSimpleName());
-        assertThat(frag).isNotNull();
+        if (expectToBeShown) {
+            assertThat(frag).isNotNull();
+        } else {
+            assertThat(frag).isNull();
+        }
     }
 
     private FragmentManager getFragmentManager() {

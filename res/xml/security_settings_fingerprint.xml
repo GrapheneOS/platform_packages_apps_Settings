@@ -54,7 +54,7 @@
 
     <com.android.settingslib.widget.ButtonPreference
         android:key="key_fingerprint_add_expressive"
-        android:title="@string/add"
+        android:title="@string/fingerprint_add_title"
         settings:buttonPreferenceSize="large"
         settings:buttonPreferenceType="tonal"
         android:visibility="gone"

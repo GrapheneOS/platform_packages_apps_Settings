@@ -3,24 +3,32 @@
 android-settings-core-eng+gerrit@google.com
 
 # Android Settings Core
-cechkahn@google.com
-chiujason@google.com
-dswliu@google.com
+abiii@google.com
+alexandrumadar@google.com
+dragosioand@google.com
 edgarwang@google.com
+chiujason@google.com
+neagum@google.com
+mihaistancu@google.com
 millchen@google.com
 smaftei@google.com
 sunnyshao@google.com
+tchirila@google.com
+vladsandu@google.com
 
-# Android Settings extended
-jiannan@google.com #{LAST_RESORT_SUGGESTION}
-zhibinliu@google.com
-
-# Catalyst & app functions
-kholoudm@google.com
-scottjonathan@google.com
-
-# Emergency only
-cipson@google.com
+#Android Settings last resort
+cipson@google.com #{LAST_RESORT_SUGGESTION}
+scottjonathan@google.com #{LAST_RESORT_SUGGESTION}
+lbill@google.com #{LAST_RESORT_SUGGESTION}
+liulinn@google.com #{LAST_RESORT_SUGGESTION}
+wengsu@google.com #{LAST_RESORT_SUGGESTION}
+tomhsu@google.com #{LAST_RESORT_SUGGESTION}
+zhibinliu@google.com #{LAST_RESORT_SUGGESTION}
 
 # Exempt resource files (because they are in a flat directory and too hard to manage via OWNERS)
 per-file res*/**=*
+
+# Settings Platform API definitions (Validation Gating)
+per-file src/com/android/settings/validation/* = neagum@google.com, smaftei@google.com, scottjonathan@google.com, cipson@google.com
+
+

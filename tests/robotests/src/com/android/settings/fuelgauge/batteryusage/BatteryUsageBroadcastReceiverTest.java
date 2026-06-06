@@ -33,6 +33,8 @@ import android.text.format.DateUtils;
 
 import com.android.settings.testutils.FakeFeatureFactory;
 
+import com.google.common.util.concurrent.MoreExecutors;
+
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -57,6 +59,7 @@ public final class BatteryUsageBroadcastReceiverTest {
         mContext = spy(RuntimeEnvironment.application);
         mFakeFeatureFactory = FakeFeatureFactory.setupForTest();
         mBatteryUsageBroadcastReceiver = new BatteryUsageBroadcastReceiver();
+        mBatteryUsageBroadcastReceiver.mExecutor = MoreExecutors.newDirectExecutorService();
         doReturn(mPackageManager).when(mContext).getPackageManager();
         doReturn(mUserManager).when(mContext).getSystemService(UserManager.class);
         DatabaseUtils.getSharedPreferences(mContext).edit().clear().apply();

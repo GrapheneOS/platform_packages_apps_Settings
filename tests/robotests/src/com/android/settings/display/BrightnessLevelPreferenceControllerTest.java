@@ -18,63 +18,87 @@ package com.android.settings.display;
 
 import static android.content.Context.POWER_SERVICE;
 
+import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
+
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyString;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.robolectric.Shadows.shadowOf;
 
 import android.app.Activity;
+import android.app.Application;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
-import android.hardware.display.BrightnessInfo;
+import android.hardware.display.DisplayManager;
+import android.hardware.display.DisplayManagerGlobal;
 import android.os.PowerManager;
+import android.os.UserHandle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings.System;
 import android.view.Display;
+import android.view.DisplayInfo;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
+import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.core.SettingsBaseActivity;
+import com.android.settings.testutils.shadow.ShadowDisplayManager;
 import com.android.settingslib.transition.SettingsTransitionHelper;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
-import org.robolectric.shadows.ShadowActivity;
-import org.robolectric.shadows.ShadowApplication;
 import org.robolectric.shadows.ShadowContentResolver;
 
 /**
  * Tests for {@link BrightnessLevelPreferenceController}.
  */
+// LINT.IfChange
 @RunWith(RobolectricTestRunner.class)
+@Config(shadows = {ShadowDisplayManager.class})
 public class BrightnessLevelPreferenceControllerTest {
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Mock
     private PowerManager mPowerManager;
-    @Mock
-    private Display mDisplay;
     @Mock
     private PreferenceScreen mScreen;
     @Mock
     private Preference mPreference;
+
+    private DisplayManager mDisplayManager;
 
     private Context mContext;
 
     private ContentResolver mContentResolver;
 
     private BrightnessLevelPreferenceController mController;
+
+    private Display mDisplay;
+    private final DisplayInfo mDisplayInfo = new DisplayInfo();
 
     @Before
     public void setUp() {
@@ -85,16 +109,30 @@ public class BrightnessLevelPreferenceControllerTest {
                 PowerManager.BRIGHTNESS_CONSTRAINT_TYPE_MINIMUM)).thenReturn(0.0f);
         when(mPowerManager.getBrightnessConstraint(
                 PowerManager.BRIGHTNESS_CONSTRAINT_TYPE_MAXIMUM)).thenReturn(1.0f);
-        ShadowApplication.getInstance().setSystemService(POWER_SERVICE,
-                mPowerManager);
+        shadowOf((Application) ApplicationProvider.getApplicationContext())
+                .setSystemService(POWER_SERVICE, mPowerManager);
         when(mScreen.findPreference(anyString())).thenReturn(mPreference);
+        mDisplay = spy(
+                new Display(mock(DisplayManagerGlobal.class), Display.DEFAULT_DISPLAY, mDisplayInfo,
+                        mContext.getResources()));
         doReturn(mDisplay).when(mContext).getDisplay();
+        mDisplayInfo.type = Display.TYPE_INTERNAL;
+        mDisplayManager = mContext.getSystemService(DisplayManager.class);
         mController = spy(new BrightnessLevelPreferenceController(mContext, /* lifecycle= */ null));
     }
 
     @Test
-    public void isAvailable_shouldAlwaysReturnTrue() {
+    public void isAvailable_internalDisplay() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
         assertThat(mController.isAvailable()).isTrue();
+    }
+
+    @Test
+    public void isAvailable_externalDisplay() {
+        mDisplayInfo.type = Display.TYPE_EXTERNAL;
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+        assertThat(mController.isAvailable()).isFalse();
     }
 
     @Test
@@ -130,9 +168,11 @@ public class BrightnessLevelPreferenceControllerTest {
         controller.displayPreference(mScreen);
 
         controller.onStop();
-        when(mDisplay.getBrightnessInfo()).thenReturn(
-                new BrightnessInfo(0.5f, 0.0f, 1.0f, BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                        0.5f, BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE));
+        mDisplayManager.setBrightness(
+                Display.DEFAULT_DISPLAY,
+                87.0f,
+                DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE
+        );
         controller.onStart();
 
         verify(mPreference).setSummary("87%");
@@ -143,9 +183,11 @@ public class BrightnessLevelPreferenceControllerTest {
         System.putInt(mContentResolver, System.SCREEN_BRIGHTNESS_MODE,
                 System.SCREEN_BRIGHTNESS_MODE_AUTOMATIC);
 
-        when(mDisplay.getBrightnessInfo()).thenReturn(
-                new BrightnessInfo(0.1f, 0.0f, 1.0f, BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                    0.5f, BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE));
+        mDisplayManager.setBrightness(
+                Display.DEFAULT_DISPLAY,
+                54.0f,
+                DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE
+        );
 
         mController.updateState(mPreference);
 
@@ -157,9 +199,11 @@ public class BrightnessLevelPreferenceControllerTest {
         System.putInt(mContentResolver, System.SCREEN_BRIGHTNESS_MODE,
                 System.SCREEN_BRIGHTNESS_MODE_MANUAL);
 
-        when(mDisplay.getBrightnessInfo()).thenReturn(
-                new BrightnessInfo(0.5f, 0.0f, 1.0f, BrightnessInfo.HIGH_BRIGHTNESS_MODE_OFF,
-                    0.5f, BrightnessInfo.BRIGHTNESS_MAX_REASON_NONE));
+        mDisplayManager.setBrightness(
+                Display.DEFAULT_DISPLAY,
+                87.0f,
+                DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE
+        );
 
         mController.updateState(mPreference);
 
@@ -167,19 +211,43 @@ public class BrightnessLevelPreferenceControllerTest {
     }
 
     @Test
-    public void handlePreferenceTreeClick_transitionTypeNone_shouldPassToNextActivity() {
-        final Activity activity = Robolectric.setupActivity(Activity.class);
+    @DisableFlags(com.android.systemui.shared.Flags.FLAG_BRIGHTNESS_SYSTEM_UI_DIALOG)
+    public void handlePreferenceTreeClick_flagDisabled_shouldStartActivityAsUser() {
+        final Activity activity = spy(Robolectric.setupActivity(Activity.class));
         final BrightnessLevelPreferenceController controller =
                 new BrightnessLevelPreferenceController(activity, null);
-        final ShadowActivity shadowActivity = shadowOf(activity);
 
         String preferenceKey = mContext.getString(R.string.preference_key_brightness_level);
         when(mPreference.getKey()).thenReturn(preferenceKey);
 
         controller.handlePreferenceTreeClick(mPreference);
 
-        final Intent intent = shadowActivity.getNextStartedActivity();
-        assertThat(intent.getIntExtra(SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE, 0))
+        ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(activity).startActivityAsUser(intentCaptor.capture(), any(), eq(UserHandle.SYSTEM));
+        assertThat(intentCaptor.getValue().getIntExtra(
+                SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE, 0))
+                .isEqualTo(SettingsTransitionHelper.TransitionType.TRANSITION_NONE);
+    }
+
+    @Test
+    @EnableFlags(com.android.systemui.shared.Flags.FLAG_BRIGHTNESS_SYSTEM_UI_DIALOG)
+    public void handlePreferenceTreeClick_flagEnabled_shouldSendBroadcast() {
+        final Activity activity = spy(Robolectric.setupActivity(Activity.class));
+        final BrightnessLevelPreferenceController controller =
+                new BrightnessLevelPreferenceController(activity, null);
+
+        String preferenceKey = mContext.getString(R.string.preference_key_brightness_level);
+        when(mPreference.getKey()).thenReturn(preferenceKey);
+
+        controller.handlePreferenceTreeClick(mPreference);
+
+        ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(activity).sendBroadcastAsUser(intentCaptor.capture(), eq(UserHandle.SYSTEM));
+        assertThat(intentCaptor.getValue().getAction())
+                .isEqualTo(Intent.ACTION_SHOW_BRIGHTNESS_DIALOG);
+        assertThat(intentCaptor.getValue().getIntExtra(
+                SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE, 0))
                 .isEqualTo(SettingsTransitionHelper.TransitionType.TRANSITION_NONE);
     }
 }
+// LINT.ThenChange(BrightnessLevelPreferenceTest.kt, DisplayApiScreenTest.kt)

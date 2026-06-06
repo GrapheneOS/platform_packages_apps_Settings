@@ -33,6 +33,11 @@ class ZenModePreferenceCategoryController extends AbstractZenModePreferenceContr
     }
 
     @Override
+    public boolean isAvailable(ZenMode zenMode) {
+        return zenMode.isEnabled();
+    }
+
+    @Override
     void updateState(Preference preference, @NonNull ZenMode zenMode) {
         preference.setEnabled(zenMode.isEnabled());
     }

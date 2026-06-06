@@ -23,14 +23,16 @@ import android.content.Context
 import android.os.UserHandle
 import android.view.accessibility.AccessibilityManager
 import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyedObservable
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.utils.applications.PackageObservable
 import com.android.systemui.utils.coroutines.flow.mapLatestConflated
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.cancel
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
@@ -90,17 +92,17 @@ interface AccessibilityRepository {
 }
 
 internal class AccessibilityRepositoryImpl(
-    context: Context,
+    private val appContext: Context,
     internal val scope: CoroutineScope = CoroutineScope(Dispatchers.Default + SupervisorJob()),
+    private val packageObservable: KeyedObservable<String> = PackageObservable.get(appContext),
 ) : AccessibilityRepository {
-    private val applicationContext: Context = context.applicationContext
     private val a11yManager: AccessibilityManager =
-        applicationContext.getSystemService(AccessibilityManager::class.java)!!
+        appContext.getSystemService(AccessibilityManager::class.java)!!
 
     private val packageChangeFlow: Flow<Unit> = callbackFlow {
         val observer: KeyedObserver<String?> = KeyedObserver { _, _ -> trySend(Unit) }
-        PackageObservable.get(context).addObserver(observer, HandlerExecutor.main)
-        awaitClose { PackageObservable.get(context).removeObserver(observer) }
+        packageObservable.addObserver(observer, HandlerExecutor.main)
+        awaitClose { packageObservable.removeObserver(observer) }
     }
 
     private val accessibilityShortcutInfosInternal: Flow<List<AccessibilityShortcutInfo>> =
@@ -110,7 +112,7 @@ internal class AccessibilityRepositoryImpl(
 
     private fun getInstalledAccessibilityShortcutList(): List<AccessibilityShortcutInfo> {
         return a11yManager.getInstalledAccessibilityShortcutListAsUser(
-            applicationContext,
+            appContext,
             UserHandle.myUserId(),
         )
     }
@@ -206,13 +208,21 @@ class AccessibilityRepositoryProvider {
         fun get(context: Context): AccessibilityRepository =
             instance
                 ?: synchronized(this) {
-                    instance ?: AccessibilityRepositoryImpl(context).also { instance = it }
+                    instance
+                        ?: AccessibilityRepositoryImpl(context.applicationContext).also {
+                            instance = it
+                        }
                 }
 
         @JvmStatic
         fun resetInstanceForTesting() {
-            (instance as? AccessibilityRepositoryImpl)?.scope?.cancel()
+            val impl = instance as? AccessibilityRepositoryImpl
             instance = null
+            if (impl != null) {
+                runBlocking {
+                    impl.scope.coroutineContext[Job]?.cancelAndJoin()
+                }
+            }
         }
     }
 }

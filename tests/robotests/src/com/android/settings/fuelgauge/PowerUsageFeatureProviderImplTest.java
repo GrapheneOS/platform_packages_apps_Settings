@@ -26,6 +26,9 @@ import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Process;
 
+import com.android.settings.fuelgauge.batteryusage.BatteryAdvanceInfoController;
+import com.android.settings.fuelgauge.batteryusage.DataProcessor;
+
 import org.junit.Before;
 import org.junit.Ignore;
 import org.junit.Test;
@@ -97,6 +100,33 @@ public class PowerUsageFeatureProviderImplTest {
         assertThat(mPowerFeatureProvider.getBatteryUsageListConsumePowerThreshold()).isEqualTo(0.0);
     }
 
+
+    @Test
+    public void getBatteryUsageResetErrorTimeThresholdMs_returnExpectedResult() {
+        assertThat(mPowerFeatureProvider.getBatteryUsageResetErrorTimeThresholdMs())
+                .isEqualTo(Long.MAX_VALUE);
+    }
+
+    @Test
+    public void getBatteryUsageResetErrorPowerThreshold_returnExpectedResult() {
+        assertThat(mPowerFeatureProvider.getBatteryUsageResetErrorPowerThreshold())
+                .isEqualTo(Double.MAX_VALUE);
+    }
+
+    @Test
+    public void getBatteryUsageOverCalcPowerDrainThreshold_returnExpectedResult() {
+        assertThat(mPowerFeatureProvider.getBatteryUsageOverCalcPowerDrainThreshold())
+                .isEqualTo(Double.MAX_VALUE);
+    }
+
+    @Test
+    public void getBatteryUsageStatsMaxAgeMs_returnUnsetValue() {
+        assertThat(mPowerFeatureProvider.getBatteryUsageStatsMaxAgeMs(/* isFromPeriodJob= */true))
+                .isEqualTo(DataProcessor.BATTERY_STATS_MAX_AGE_UNSET);
+        assertThat(mPowerFeatureProvider.getBatteryUsageStatsMaxAgeMs(/* isFromPeriodJob= */false))
+                .isEqualTo(DataProcessor.BATTERY_STATS_MAX_AGE_UNSET);
+    }
+
     @Test
     public void isTypeSystem_uidRoot_returnTrue() {
         assertThat(mPowerFeatureProvider.isTypeSystem(Process.ROOT_UID, null)).isTrue();
@@ -133,6 +163,23 @@ public class PowerUsageFeatureProviderImplTest {
     @Test
     public void isTypeSystem_uidOther_returnFalse() {
         assertThat(mPowerFeatureProvider.isTypeSystem(UID_OTHER, null)).isFalse();
+    }
+
+    @Test
+    public void getBatteryAdvanceInfoController_returnNull() {
+        BatteryAdvanceInfoController controller =
+                mPowerFeatureProvider.getBatteryAdvanceInfoController(
+                        mContext,
+                        /* lifecycle= */ null,
+                        /* fragment= */ null,
+                        /* callback= */ null);
+
+        assertThat(controller).isNull();
+    }
+
+    @Test
+    public void isBatteryAdvanceInfoVersionEligible_returnFalse() {
+        assertThat(mPowerFeatureProvider.isBatteryAdvanceInfoVersionEligible(mContext)).isFalse();
     }
 
     @Test
@@ -198,5 +245,10 @@ public class PowerUsageFeatureProviderImplTest {
         doReturn(false).when(mPowerFeatureProvider).isExtraDefend();
 
         assertThat(mPowerFeatureProvider.isBatteryDefend(mBatteryInfo)).isTrue();
+    }
+
+    @Test
+    public void isBatteryAdvanceInfoEnabled_returnFalse() {
+        assertThat(mPowerFeatureProvider.isBatteryAdvanceInfoEnabled()).isFalse();
     }
 }

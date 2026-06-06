@@ -20,6 +20,7 @@ android_test {
 
     static_libs: [
         "aconfig_settings_flags_lib",
+        "accessibility_settings_flags_lib",
         "androidx.arch.core_core-testing",
         "androidx.lifecycle_lifecycle-runtime-testing",
         "androidx.test.espresso.core",
@@ -31,6 +32,8 @@ android_test {
         "mockito-target-minus-junit4",
         "platform-test-annotations",
         "platform-test-rules",
+        "platform-parametric-runner-lib-no-robo",
+        "device_policy_aconfig_flags_lib",
         "testables",
         "truth",
         "kotlinx_coroutines_test",

@@ -17,19 +17,20 @@
 package com.android.settings.datetime.timezone;
 
 import android.content.Context;
+import android.text.TextUtils;
 
+import androidx.annotation.Nullable;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
 
 public class RegionZonePreferenceController extends BaseTimeZonePreferenceController {
-    private static final String PREFERENCE_KEY = "region_zone";
 
-    private TimeZoneInfo mTimeZoneInfo;
+    private @Nullable TimeZoneInfo mTimeZoneInfo;
     private boolean mIsClickable;
 
-    public RegionZonePreferenceController(Context context) {
-        super(context, PREFERENCE_KEY);
+    public RegionZonePreferenceController(Context context, String preferenceKey) {
+        super(context, preferenceKey);
     }
 
     @Override
@@ -45,17 +46,25 @@ public class RegionZonePreferenceController extends BaseTimeZonePreferenceContro
 
     @Override
     public CharSequence getSummary() {
-        return mTimeZoneInfo == null ? ""
-                : SpannableUtil.getResourcesText(mContext.getResources(),
-                        R.string.zone_info_exemplar_location_and_offset,
-                mTimeZoneInfo.getExemplarLocation(), mTimeZoneInfo.getGmtOffset());
+        if (mTimeZoneInfo == null) {
+            return "";
+        }
+        String name = mTimeZoneInfo.getName();
+
+        if (TextUtils.isEmpty(name)) {
+            return mTimeZoneInfo.getGmtOffset();
+        }
+
+        return SpannableUtil.getResourcesText(mContext.getResources(),
+                R.string.zone_info_exemplar_location_and_offset,
+                name, mTimeZoneInfo.getGmtOffset());
     }
 
-    public void setTimeZoneInfo(TimeZoneInfo timeZoneInfo) {
+    public void setTimeZoneInfo(@Nullable TimeZoneInfo timeZoneInfo) {
         mTimeZoneInfo = timeZoneInfo;
     }
 
-    public TimeZoneInfo getTimeZoneInfo() {
+    public @Nullable TimeZoneInfo getTimeZoneInfo() {
         return mTimeZoneInfo;
     }
 

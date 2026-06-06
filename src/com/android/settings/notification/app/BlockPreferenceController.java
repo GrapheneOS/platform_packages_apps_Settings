@@ -22,16 +22,18 @@ import static android.app.NotificationManager.IMPORTANCE_UNSPECIFIED;
 
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
+import android.app.admin.DevicePolicyManager;
 import android.content.Context;
 import android.widget.CompoundButton;
 import android.widget.CompoundButton.OnCheckedChangeListener;
 
 import androidx.preference.Preference;
-
 import com.android.settings.R;
 import com.android.settings.core.PreferenceControllerMixin;
 import com.android.settings.notification.NotificationBackend;
 import com.android.settings.widget.SettingsMainSwitchPreference;
+import com.android.settingslib.RestrictedLockUtils;
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 
 public class BlockPreferenceController extends NotificationPreferenceController
         implements PreferenceControllerMixin, OnCheckedChangeListener {
@@ -79,6 +81,15 @@ public class BlockPreferenceController extends NotificationPreferenceController
                 // an exception is thrown if you try to add the listener twice
             }
             bar.setDisabledByAdmin(mAdmin);
+            EnforcedAdmin admin = RestrictedLockUtils.getProfileOrDeviceOwner(
+                    mContext, mContext.getUser());
+            DevicePolicyManager devicePolicyManager = mContext.getSystemService(
+                    DevicePolicyManager.class);
+            if (admin != null
+                    && devicePolicyManager.getPermissionPolicy(admin.component)
+                            != DevicePolicyManager.PERMISSION_POLICY_PROMPT) {
+                bar.setDisabledByAdmin(admin);
+            }
 
             if (mChannel != null && (!isChannelBlockable() || !isChannelConfigurable(mChannel))) {
                 bar.setSwitchBarEnabled(false);

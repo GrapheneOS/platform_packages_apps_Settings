@@ -17,17 +17,23 @@
 package com.android.settings.display.darkmode
 
 import android.content.Context
+import android.os.PowerManager
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.google.common.truth.Truth.assertThat
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 
 @RunWith(RobolectricTestRunner::class)
 class DarkModeMainSwitchPreferenceTest {
+    @get:Rule val mSetFlagsRule = SetFlagsRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
-    private val mainSwitchPreference = DarkModeMainSwitchPreference(DarkModeStorage(context))
+    private val shadowPowerManager = shadowOf(context.getSystemService(PowerManager::class.java))!!
+    private val mainSwitchPreference = DarkModeMainSwitchPreference(DarkModeStorage(context), false)
 
     @Test
     fun key() {
@@ -36,11 +42,18 @@ class DarkModeMainSwitchPreferenceTest {
 
     @Test
     fun isIndexable() {
-        assertThat(mainSwitchPreference.isIndexable(context)).isFalse()
+        assertThat(mainSwitchPreference.indexable).isFalse()
     }
 
     @Test
     fun getTitle() {
         assertThat(mainSwitchPreference.title).isEqualTo(R.string.dark_theme_main_switch_title)
+    }
+
+    @Test
+    fun isEnabled_powerSaveModeOn_isTrue() {
+        shadowPowerManager.setIsPowerSaveMode(true)
+
+        assertThat(mainSwitchPreference.isEnabled(context)).isTrue()
     }
 }

@@ -29,6 +29,7 @@ import static java.util.stream.Collectors.toMap;
 import android.app.settings.SettingsEnums;
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothDevice;
+import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.bluetooth.BluetoothProfile;
@@ -456,6 +457,23 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                             && mSourceFromQrCode != null) {
                         existingPreference.setAudioStreamMetadata(mSourceFromQrCode);
                     }
+
+                    // If already in SOURCE_ADDED, update summary if programInfo changed
+                    if (existingPreference.getAudioStreamState() == AudioStreamState.SOURCE_ADDED) {
+                        String newProgramInfo = receiveState.getSubgroupMetadata().stream()
+                                .map(BluetoothLeAudioContentMetadata::getProgramInfo)
+                                .filter(i -> i != null && !i.isEmpty())
+                                .findFirst()
+                                .orElse(null);
+
+                        if (newProgramInfo != null
+                                && !newProgramInfo.equals(
+                                        String.valueOf(existingPreference.getSummary()))) {
+                            ThreadUtils.postOnMainThread(
+                                    () -> existingPreference.setSummary(newProgramInfo));
+                        }
+                    }
+
                     moveToState(existingPreference, AudioStreamState.SOURCE_ADDED);
                     return existingPreference;
                 });

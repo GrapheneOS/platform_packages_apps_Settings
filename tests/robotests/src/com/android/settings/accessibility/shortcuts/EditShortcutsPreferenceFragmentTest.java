@@ -21,8 +21,10 @@ import static android.provider.Settings.ACTION_ACCESSIBILITY_SHORTCUT_SETTINGS;
 import static com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME;
 import static com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME;
 import static com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.HARDWARE;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.QUICK_SETTINGS;
 import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.SOFTWARE;
-import static com.android.settings.accessibility.shortcuts.EditShortcutsPreferenceFragment.SHORTCUT_SETTINGS;
+import static com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType.TRIPLETAP;
 
 import static com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_DEFERRED_SETUP;
 import static com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_FIRST_RUN;
@@ -30,18 +32,14 @@ import static com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_P
 import static com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_SETUP_FLOW;
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.junit.Assert.assertThrows;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
 import static org.robolectric.Shadows.shadowOf;
 
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import android.net.Uri;
 import android.os.Bundle;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
-import android.util.Pair;
 import android.view.accessibility.AccessibilityManager;
 
 import androidx.annotation.Nullable;
@@ -53,16 +51,17 @@ import androidx.preference.TwoStatePreference;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.accessibility.common.ShortcutConstants;
-import com.android.internal.accessibility.dialog.AccessibilityTarget;
 import com.android.internal.accessibility.util.ShortcutUtils;
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.SubSettings;
 import com.android.settings.accessibility.AccessibilityUtil;
 import com.android.settings.accessibility.PreferredShortcuts;
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider;
 import com.android.settings.testutils.AccessibilityTestUtils;
+import com.android.settings.testutils.SettingsStoreRule;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
-import com.android.settingslib.core.AbstractPreferenceController;
+import com.android.settings.testutils.shadow.ShadowAccessibilityManager;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.utils.StringUtil;
 
@@ -70,20 +69,16 @@ import com.google.android.setupcompat.util.WizardManagerHelper;
 
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
-import org.robolectric.shadows.ShadowAccessibilityManager;
-import org.robolectric.shadows.ShadowContentResolver;
 import org.robolectric.shadows.ShadowLooper;
-import org.robolectric.util.ReflectionHelpers;
 
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collection;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -93,10 +88,15 @@ import java.util.Set;
  */
 @Config(shadows = {
         SettingsShadowResources.class,
-        com.android.settings.testutils.shadow.ShadowAccessibilityManager.class
+        ShadowAccessibilityManager.class
 })
 @RunWith(RobolectricTestRunner.class)
 public class EditShortcutsPreferenceFragmentTest {
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+    @Rule
+    public final SettingsStoreRule mSettingsStoreRule = new SettingsStoreRule();
+
     private static final int METRICS_CATEGORY = 123;
     private static final CharSequence SCREEN_TITLE = "Fake shortcut title";
     private static final ComponentName TARGET_FAKE_COMPONENT =
@@ -106,7 +106,9 @@ public class EditShortcutsPreferenceFragmentTest {
     private static final String TARGET = MAGNIFICATION_CONTROLLER_NAME;
     private static final Set<String> TARGETS = Set.of(TARGET);
 
-    private Context mContext = ApplicationProvider.getApplicationContext();
+    private final Context mContext = ApplicationProvider.getApplicationContext();
+    private final ShadowAccessibilityManager mShadowA11yManager =
+            Shadow.extract(mContext.getSystemService(AccessibilityManager.class));
 
     private FragmentActivity mActivity;
     private FragmentScenario<EditShortcutsPreferenceFragment> mFragmentScenario;
@@ -117,9 +119,7 @@ public class EditShortcutsPreferenceFragmentTest {
                 true, /* floatingButtonEnabled= */ false);
         SettingsShadowResources.overrideResource(
                 com.android.internal.R.bool.config_quickSettingsSupported, true);
-        com.android.settings.testutils.shadow.ShadowAccessibilityManager a11yManager =
-                Shadow.extract(mContext.getSystemService(AccessibilityManager.class));
-        a11yManager.setA11yFeatureToTileMap(
+        mShadowA11yManager.setA11yFeatureToTileMap(
                 Map.of(TARGET_FAKE_COMPONENT, TARGET_FAKE_COMPONENT_TILE));
 
         mActivity = Robolectric.buildActivity(FragmentActivity.class).get();
@@ -130,6 +130,7 @@ public class EditShortcutsPreferenceFragmentTest {
         if (mFragmentScenario != null) {
             mFragmentScenario.close();
         }
+        AccessibilityRepositoryProvider.resetInstanceForTesting();
     }
 
     @Test
@@ -160,38 +161,6 @@ public class EditShortcutsPreferenceFragmentTest {
 
         assertLaunchSubSettingWithCurrentTargetComponents(
                 TARGET_FAKE_COMPONENT.flattenToString(), /* isInSuw= */ true);
-    }
-
-    @Test
-    public void fragmentCreated_inSuw_controllersTargetsSet() {
-        mFragmentScenario = createFragScenario(/* isInSuw= */ true, TARGET);
-        mFragmentScenario.moveToState(Lifecycle.State.CREATED);
-
-        mFragmentScenario.onFragment(fragment -> {
-            List<ShortcutOptionPreferenceController> controllers =
-                    getShortcutOptionPreferenceControllers(fragment);
-
-            for (ShortcutOptionPreferenceController controller : controllers) {
-                assertThat(controller.getShortcutTargets()).containsExactlyElementsIn(TARGETS);
-                assertThat(controller.isInSetupWizard()).isTrue();
-            }
-        });
-    }
-
-    @Test
-    public void fragmentCreated_notInSuw_controllersTargetsSet() {
-        mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
-        mFragmentScenario.moveToState(Lifecycle.State.CREATED);
-
-        mFragmentScenario.onFragment(fragment -> {
-            List<ShortcutOptionPreferenceController> controllers =
-                    getShortcutOptionPreferenceControllers(fragment);
-
-            for (ShortcutOptionPreferenceController controller : controllers) {
-                assertThat(controller.getShortcutTargets()).containsExactlyElementsIn(TARGETS);
-                assertThat(controller.isInSetupWizard()).isFalse();
-            }
-        });
     }
 
     @Test
@@ -236,40 +205,12 @@ public class EditShortcutsPreferenceFragmentTest {
     }
 
     @Test
-    public void fragmentCreated_settingsObserversAreRegistered() {
-        ShadowContentResolver contentResolver = shadowOf(mContext.getContentResolver());
-        for (Uri uri : SHORTCUT_SETTINGS) {
-            assertThat(contentResolver.getContentObservers(uri)).isEmpty();
-        }
-
+    public void onVolumeKeysShortcutSettingChanged_volumeKeyShortcutCheckboxUpdated() {
         mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
         mFragmentScenario.moveToState(Lifecycle.State.CREATED);
 
-        for (Uri uri : SHORTCUT_SETTINGS) {
-            assertThat(contentResolver.getContentObservers(uri)).isNotEmpty();
-        }
-    }
-
-    @Test
-    public void fragmentDestroyed_unregisterSettingsObserver() {
-        ShadowContentResolver contentResolver = shadowOf(mContext.getContentResolver());
-
-        mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET)
-                .moveToState(Lifecycle.State.CREATED);
-        mFragmentScenario.onFragment(EditShortcutsPreferenceFragment::onDestroy);
-
-        for (Uri uri : SHORTCUT_SETTINGS) {
-            assertThat(contentResolver.getContentObservers(uri)).isEmpty();
-        }
-    }
-
-    @Test
-    public void onVolumeKeysShortcutSettingChanged_volumeKeyControllerUpdated() {
-        mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
-        mFragmentScenario.moveToState(Lifecycle.State.CREATED);
-
-        ShortcutUtils.optInValueToSettings(
-                mContext, ShortcutConstants.UserShortcutType.HARDWARE, TARGET);
+        mShadowA11yManager.setAccessibilityShortcutTargets(HARDWARE, List.of(TARGET));
+        ShortcutUtils.optInValueToSettings(mContext, HARDWARE, TARGET);
 
         mFragmentScenario.onFragment(fragment -> {
             TwoStatePreference preference = fragment.findPreference(
@@ -279,10 +220,11 @@ public class EditShortcutsPreferenceFragmentTest {
     }
 
     @Test
-    public void onSoftwareShortcutSettingsChanged_softwareControllersUpdated() {
+    public void onSoftwareShortcutSettingsChanged_softwareShortcutsCheckboxUpdated() {
         mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
         mFragmentScenario.moveToState(Lifecycle.State.CREATED);
 
+        mShadowA11yManager.setAccessibilityShortcutTargets(SOFTWARE, List.of(TARGET));
         ShortcutUtils.optInValueToSettings(
                 mContext, ShortcutConstants.UserShortcutType.SOFTWARE, TARGET);
         ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
@@ -298,10 +240,11 @@ public class EditShortcutsPreferenceFragmentTest {
     }
 
     @Test
-    public void onTripleTapShortcutSettingChanged_tripleTapShortcutControllerUpdated() {
+    public void onTripleTapShortcutSettingChanged_tripleTapShortcutCheckboxUpdated() {
         mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
         mFragmentScenario.moveToState(Lifecycle.State.CREATED);
 
+        mShadowA11yManager.setAccessibilityShortcutTargets(TRIPLETAP, List.of(TARGET));
         Settings.Secure.putInt(
                 mContext.getContentResolver(),
                 Settings.Secure.ACCESSIBILITY_DISPLAY_MAGNIFICATION_ENABLED,
@@ -316,52 +259,13 @@ public class EditShortcutsPreferenceFragmentTest {
     }
 
     @Test
-    public void onTwoFingersShortcutSettingChanged_twoFingersDoubleTapShortcutControllerUpdated() {
-        mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
-        mFragmentScenario.moveToState(Lifecycle.State.CREATED);
-
-        Settings.Secure.putInt(
-                mContext.getContentResolver(),
-                Settings.Secure.ACCESSIBILITY_MAGNIFICATION_TWO_FINGER_TRIPLE_TAP_ENABLED,
-                AccessibilityUtil.State.ON);
-        ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
-
-        mFragmentScenario.onFragment(fragment -> {
-            TwoStatePreference preference = fragment.findPreference(
-                    mContext.getString(
-                            R.string.accessibility_shortcut_two_finger_double_tap_pref));
-            assertThat(preference.isChecked()).isTrue();
-        });
-    }
-
-    @Test
     public void fragmentResumed_enableTouchExploration_gestureSummaryUpdated() {
         String expectedSummary = StringUtil.getIcuPluralsString(mContext, 3,
                 R.string.accessibility_shortcut_edit_dialog_summary_gesture);
         mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
         mFragmentScenario.moveToState(Lifecycle.State.RESUMED);
 
-        ShadowAccessibilityManager am = shadowOf(
-                mContext.getSystemService(AccessibilityManager.class));
-        am.setTouchExplorationEnabled(true);
-
-        mFragmentScenario.onFragment(fragment -> {
-            Preference preference = fragment.findPreference(
-                    mContext.getString(R.string.accessibility_shortcut_gesture_pref));
-            assertThat(preference.getSummary().toString()).isEqualTo(expectedSummary);
-        });
-    }
-
-    @Test
-    public void fragmentPaused_enableTouchExploration_gestureSummaryNotUpdated() {
-        String expectedSummary = StringUtil.getIcuPluralsString(mContext, 2,
-                R.string.accessibility_shortcut_edit_dialog_summary_gesture);
-        mFragmentScenario = createFragScenario(/* isInSuw= */ false, TARGET);
-        mFragmentScenario.moveToState(Lifecycle.State.RESUMED).moveToState(Lifecycle.State.STARTED);
-
-        ShadowAccessibilityManager am = shadowOf(
-                mContext.getSystemService(AccessibilityManager.class));
-        am.setTouchExplorationEnabled(true);
+        mShadowA11yManager.setTouchExplorationEnabled(true);
 
         mFragmentScenario.onFragment(fragment -> {
             Preference preference = fragment.findPreference(
@@ -378,28 +282,7 @@ public class EditShortcutsPreferenceFragmentTest {
                 /* isInSuw= */ false, TARGET_FAKE_COMPONENT.flattenToString());
         mFragmentScenario.moveToState(Lifecycle.State.RESUMED);
 
-        ShadowAccessibilityManager am = shadowOf(
-                mContext.getSystemService(AccessibilityManager.class));
-        am.setTouchExplorationEnabled(true);
-
-        mFragmentScenario.onFragment(fragment -> {
-            Preference preference = fragment.findPreference(
-                    mContext.getString(R.string.accessibility_shortcut_quick_settings_pref));
-            assertThat(preference.getSummary().toString()).isEqualTo(expectedSummary);
-        });
-    }
-
-    @Test
-    public void fragmentPaused_enableTouchExploration_qsShortcutOptionSummaryNotUpdated() {
-        String expectedSummary = StringUtil.getIcuPluralsString(mContext, 1,
-                R.string.accessibility_shortcut_edit_dialog_summary_quick_settings);
-        mFragmentScenario = createFragScenario(
-                /* isInSuw= */ false, TARGET_FAKE_COMPONENT.flattenToString());
-        mFragmentScenario.moveToState(Lifecycle.State.RESUMED).moveToState(Lifecycle.State.STARTED);
-
-        ShadowAccessibilityManager am = shadowOf(
-                mContext.getSystemService(AccessibilityManager.class));
-        am.setTouchExplorationEnabled(true);
+        mShadowA11yManager.setTouchExplorationEnabled(true);
 
         mFragmentScenario.onFragment(fragment -> {
             Preference preference = fragment.findPreference(
@@ -417,7 +300,8 @@ public class EditShortcutsPreferenceFragmentTest {
                     mContext.getString(R.string.accessibility_shortcuts_advanced_collapsed));
             assertThat(advanced.isVisible()).isTrue();
 
-            fragment.onPreferenceTreeClick(advanced);
+            advanced.performClick();
+            ShadowLooper.idleMainLooper();
 
             assertThat(advanced.isVisible()).isFalse();
         });
@@ -425,6 +309,7 @@ public class EditShortcutsPreferenceFragmentTest {
 
     @Test
     public void fragmentCreated_tripleTapEnabled_automaticallyExpanded() {
+        mShadowA11yManager.setAccessibilityShortcutTargets(TRIPLETAP, List.of(TARGET));
         Settings.Secure.putInt(
                 mContext.getContentResolver(),
                 Settings.Secure.ACCESSIBILITY_DISPLAY_MAGNIFICATION_ENABLED,
@@ -483,14 +368,14 @@ public class EditShortcutsPreferenceFragmentTest {
         ).isEqualTo(SOFTWARE);
         // Update the chosen shortcut type to Volume keys while the fragment is in the background
         ShortcutUtils.optInValueToSettings(
-                mContext, ShortcutConstants.UserShortcutType.HARDWARE, TARGET);
+                mContext, HARDWARE, TARGET);
 
         mFragmentScenario.moveToState(Lifecycle.State.RESUMED);
 
         assertThat(
                 PreferredShortcuts.retrieveUserShortcutType(
                         mContext, TARGET, SOFTWARE)
-        ).isEqualTo(ShortcutConstants.UserShortcutType.HARDWARE);
+        ).isEqualTo(HARDWARE);
     }
 
     @Test
@@ -502,69 +387,17 @@ public class EditShortcutsPreferenceFragmentTest {
                         mContext, TARGET, SOFTWARE)
         ).isEqualTo(SOFTWARE);
 
-        ShortcutUtils.optInValueToSettings(
-                mContext, ShortcutConstants.UserShortcutType.HARDWARE, TARGET);
+        mShadowA11yManager.setAccessibilityShortcutTargets(HARDWARE, List.of(TARGET));
+        ShortcutUtils.optInValueToSettings(mContext, HARDWARE, TARGET);
 
         // Calls onFragment so that the change to Setting is notified to its observer
         mFragmentScenario.onFragment(fragment ->
                 assertThat(
                         PreferredShortcuts.retrieveUserShortcutType(
                                 mContext, TARGET, SOFTWARE)
-                ).isEqualTo(ShortcutConstants.UserShortcutType.HARDWARE)
+                ).isEqualTo(HARDWARE)
         );
 
-    }
-
-    @Test
-    public void findTitles_withSingleTarget_hasNullSubtitle() {
-        final String fake_label = "FAKE";
-        List<AccessibilityTarget> accessibilityTargets = List.of(
-                generateAccessibilityTargetMock(TARGET_FAKE_COMPONENT, fake_label));
-
-        Pair<String, String> titles = EditShortcutsPreferenceFragment
-                .getTitlesFromAccessibilityTargetList(
-                        Set.of(TARGET_FAKE_COMPONENT.flattenToString()),
-                        accessibilityTargets, mActivity.getResources()
-                );
-
-        assertThat(titles.first).isNotNull();
-        assertThat(titles.first).contains(fake_label);
-        assertThat(titles.second).isNull();
-    }
-
-    @Test
-    public void findTitles_withMoreTargets_hasSubtitle() {
-        final String fake_label = "FAKE";
-        final String magnification_label = "MAGNIFICATION";
-        List<AccessibilityTarget> accessibilityTargets = List.of(
-                generateAccessibilityTargetMock(TARGET_FAKE_COMPONENT, fake_label),
-                generateAccessibilityTargetMock(MAGNIFICATION_COMPONENT_NAME, magnification_label));
-
-        Pair<String, String> titles = EditShortcutsPreferenceFragment
-                .getTitlesFromAccessibilityTargetList(
-                        Set.of(TARGET_FAKE_COMPONENT.flattenToString(),
-                                MAGNIFICATION_COMPONENT_NAME.flattenToString()),
-                        accessibilityTargets, mActivity.getResources()
-                );
-
-        assertThat(titles.first).isNotNull();
-        assertThat(titles.second).isNotNull();
-        assertThat(titles.second).contains(fake_label);
-        assertThat(titles.second).contains(magnification_label);
-    }
-
-    @Test
-    public void findTitles_targetMissing_labelNotInTitles() {
-        final String fake_label = "FAKE";
-        List<AccessibilityTarget> accessibilityTargets = List.of(
-                generateAccessibilityTargetMock(TARGET_FAKE_COMPONENT, fake_label));
-
-        assertThrows(IllegalStateException.class,
-                () -> EditShortcutsPreferenceFragment
-                        .getTitlesFromAccessibilityTargetList(
-                                Set.of(MAGNIFICATION_COMPONENT_NAME.flattenToString()),
-                                accessibilityTargets, mActivity.getResources()
-                        ));
     }
 
     @Test
@@ -576,17 +409,19 @@ public class EditShortcutsPreferenceFragmentTest {
         int currentPreferredShortcut =
                 PreferredShortcuts.retrieveUserShortcutType(mContext, target, SOFTWARE);
         assertThat(currentPreferredShortcut
-                & ShortcutConstants.UserShortcutType.QUICK_SETTINGS).isEqualTo(0);
+                & QUICK_SETTINGS).isEqualTo(0);
 
+        mShadowA11yManager.setAccessibilityShortcutTargets(QUICK_SETTINGS, List.of(target));
         ShortcutUtils.optInValueToSettings(
-                mContext, ShortcutConstants.UserShortcutType.QUICK_SETTINGS, target);
+                mContext, QUICK_SETTINGS, target);
+        ShadowLooper.idleMainLooper();
 
         // Calls onFragment so that the change to Setting is notified to its observer
         mFragmentScenario.onFragment(fragment ->
                 assertThat(
                         PreferredShortcuts.retrieveUserShortcutType(
                                 mContext, target, SOFTWARE)
-                ).isEqualTo(ShortcutConstants.UserShortcutType.QUICK_SETTINGS)
+                ).isEqualTo(QUICK_SETTINGS)
         );
     }
 
@@ -612,20 +447,6 @@ public class EditShortcutsPreferenceFragmentTest {
         assertThat(WizardManagerHelper.isAnySetupWizard(intent)).isEqualTo(isInSuw);
     }
 
-    private List<ShortcutOptionPreferenceController> getShortcutOptionPreferenceControllers(
-            EditShortcutsPreferenceFragment fragment) {
-
-        Collection<List<AbstractPreferenceController>> controllers =
-                ReflectionHelpers.callInstanceMethod(fragment, "getPreferenceControllers");
-        List<ShortcutOptionPreferenceController> retControllers = new ArrayList<>();
-        controllers.stream().flatMap(Collection::stream)
-                .filter(controller -> controller instanceof ShortcutOptionPreferenceController)
-                .forEach(controller ->
-                        retControllers.add((ShortcutOptionPreferenceController) controller));
-
-        return retControllers;
-    }
-
     private FragmentScenario<EditShortcutsPreferenceFragment> createFragScenario(
             boolean isInSuw, String target) {
         return createFragScenario(isInSuw, List.of(target), null);
@@ -648,9 +469,6 @@ public class EditShortcutsPreferenceFragmentTest {
                 intent.setAction(intentAction);
             }
             fragment.requireActivity().setIntent(intent);
-            // Since the fragment is attached before we have a chance
-            // to modify the activity's intent; initialize controllers again
-            fragment.initializePreferenceControllerArguments();
         });
         return scenario;
     }
@@ -661,14 +479,5 @@ public class EditShortcutsPreferenceFragmentTest {
         intent.putExtra(EXTRA_IS_PRE_DEFERRED_SETUP, isInSuw);
         intent.putExtra(EXTRA_IS_DEFERRED_SETUP, isInSuw);
         return intent;
-    }
-
-    private AccessibilityTarget generateAccessibilityTargetMock(
-            ComponentName componentName, String label) {
-        AccessibilityTarget target = mock(AccessibilityTarget.class);
-        when(target.getComponentName()).thenReturn(componentName);
-        when(target.getId()).thenReturn(componentName.flattenToString());
-        when(target.getLabel()).thenReturn(label);
-        return target;
     }
 }

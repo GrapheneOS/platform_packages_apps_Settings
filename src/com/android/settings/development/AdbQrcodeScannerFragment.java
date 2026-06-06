@@ -17,6 +17,7 @@
 package com.android.settings.development;
 
 import android.app.Activity;
+import android.app.settings.SettingsEnums;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -44,14 +45,10 @@ import android.widget.TextView;
 import androidx.annotation.StringRes;
 
 import com.android.settings.R;
-import com.android.settings.SetupWizardUtils;
 import com.android.settings.wifi.dpp.AdbQrCode;
 import com.android.settings.wifi.dpp.WifiDppQrCodeBaseFragment;
 import com.android.settings.wifi.dpp.WifiNetworkConfig;
 import com.android.settingslib.qrcode.QrCamera;
-import com.android.settingslib.qrcode.QrDecorateView;
-
-import com.google.android.setupdesign.util.ThemeHelper;
 
 /**
  * Fragment shown when clicking on the "Pair by QR code" preference in
@@ -73,7 +70,6 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
 
     private QrCamera mCamera;
     private TextureView mTextureView;
-    private QrDecorateView mDecorateView;
     private View mQrCameraView;
     private View mVerifyingView;
     private TextView mVerifyingTextView;
@@ -97,15 +93,15 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
                 if (res.equals(AdbManager.WIRELESS_STATUS_SUCCESS)) {
                     Intent i = new Intent();
                     i.putExtra(
-                            WirelessDebuggingFragment.PAIRING_DEVICE_REQUEST_TYPE,
-                            WirelessDebuggingFragment.SUCCESS_ACTION);
+                            AdbWirelessDebuggingFragment.PAIRING_DEVICE_REQUEST_TYPE,
+                            AdbWirelessDebuggingFragment.SUCCESS_ACTION);
                     getActivity().setResult(Activity.RESULT_OK, i);
                     getActivity().finish();
                 } else if (res.equals(AdbManager.WIRELESS_STATUS_FAIL)) {
                     Intent i = new Intent();
                     i.putExtra(
-                            WirelessDebuggingFragment.PAIRING_DEVICE_REQUEST_TYPE,
-                            WirelessDebuggingFragment.FAIL_ACTION);
+                            AdbWirelessDebuggingFragment.PAIRING_DEVICE_REQUEST_TYPE,
+                            AdbWirelessDebuggingFragment.FAIL_ACTION);
                     getActivity().setResult(Activity.RESULT_OK, i);
                     getActivity().finish();
                 } else if (res.equals(AdbManager.WIRELESS_STATUS_CONNECTED)) {
@@ -147,9 +143,6 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
-        Context context = getContext();
-        context.setTheme(SetupWizardUtils.getTheme(context, getActivity().getIntent()));
-        ThemeHelper.trySetDynamicColor(getContext());
         super.onCreate(savedInstanceState);
 
         mIntentFilter = new IntentFilter(AdbManager.WIRELESS_DEBUG_PAIRING_RESULT_ACTION);
@@ -169,10 +162,9 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
         mTextureView = (TextureView) view.findViewById(R.id.preview_view);
         mTextureView.setSurfaceTextureListener(this);
 
-        mDecorateView = view.findViewById(R.id.decorate_view);
         setProgressBarShown(false);
 
-        mQrCameraView = view.findViewById(R.id.camera_layout);
+        mQrCameraView = view.findViewById(R.id.camera_container);
         mVerifyingView = view.findViewById(R.id.verifying_layout);
         mVerifyingTextView = view.findViewById(R.id.verifying_textview);
 
@@ -229,7 +221,7 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
 
     @Override
     public int getMetricsCategory() {
-        return 0;
+        return SettingsEnums.ADB_WIRELESS_DEVICE_QR_PAIRING_DIALOG;
     }
 
     @Override
@@ -255,7 +247,7 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
 
     @Override
     public void setTransform(Matrix transform) {
-        mTextureView.setTransform(transform);
+        getActivity().runOnUiThread(() -> mTextureView.setTransform(transform));
     }
 
     @Override
@@ -281,7 +273,6 @@ public class AdbQrcodeScannerFragment extends WifiDppQrCodeBaseFragment implemen
     @Override
     public void handleSuccessfulResult(String qrCode) {
         destroyCamera();
-        mDecorateView.setFocused(true);
         mQrCameraView.setVisibility(View.GONE);
         mVerifyingView.setVisibility(View.VISIBLE);
         AdbQrCode.triggerVibrationForQrCodeRecognition(getContext());

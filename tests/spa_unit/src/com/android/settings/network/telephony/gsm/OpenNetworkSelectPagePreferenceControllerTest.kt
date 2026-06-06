@@ -21,21 +21,20 @@ import android.telephony.ServiceState
 import android.telephony.SubscriptionInfo
 import android.telephony.SubscriptionManager
 import android.telephony.TelephonyManager
-import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.preference.Preference
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.testutils.TestEnvironment
+import com.android.settings.testutils.runTestWithDispatcher
 import com.google.common.truth.Truth.assertThat
-import kotlinx.coroutines.delay
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.emptyFlow
-import kotlinx.coroutines.flow.flowOf
-import kotlinx.coroutines.runBlocking
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
@@ -43,71 +42,109 @@ import org.mockito.kotlin.spy
 @RunWith(AndroidJUnit4::class)
 class OpenNetworkSelectPagePreferenceControllerTest {
 
-    private val subscriptionInfo = mock<SubscriptionInfo> {
-        on { subscriptionId } doReturn SUB_ID
-        on { carrierName } doReturn OPERATOR_NAME
-    }
+    private val subscriptionInfo =
+        mock<SubscriptionInfo> {
+            on { subscriptionId } doReturn SUB_ID
+            on { carrierName } doReturn OPERATOR_NAME
+        }
 
-    private val mockSubscriptionManager = mock<SubscriptionManager> {
-        on { createForAllUserProfiles() } doReturn mock
-        on { getActiveSubscriptionInfo(SUB_ID) } doReturn subscriptionInfo
-    }
+    private val mockSubscriptionManager =
+        mock<SubscriptionManager> {
+            on { createForAllUserProfiles() } doReturn mock
+            on { getActiveSubscriptionInfo(SUB_ID) } doReturn subscriptionInfo
+        }
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { getSystemService(SubscriptionManager::class.java) } doReturn mockSubscriptionManager
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { getSystemService(SubscriptionManager::class.java) } doReturn
+                mockSubscriptionManager
+        }
 
     private val preference = Preference(context).apply { key = TEST_KEY }
     private val preferenceScreen = PreferenceManager(context).createPreferenceScreen(context)
 
-    private val serviceState = ServiceState()
-
-    private val controller = OpenNetworkSelectPagePreferenceController(
-        context = context,
-        key = TEST_KEY,
-        allowedNetworkTypesFlowFactory = { emptyFlow() },
-        serviceStateFlowFactory = { flowOf(serviceState) },
-    ).init(subId = SUB_ID)
+    private val serviceStateFlow = MutableStateFlow(ServiceState())
 
     @Before
     fun setUp() {
         preferenceScreen.addPreference(preference)
+    }
+
+    private fun createController(
+        testDispatcher: CoroutineDispatcher
+    ): OpenNetworkSelectPagePreferenceController {
+        val controller =
+            OpenNetworkSelectPagePreferenceController(
+                context = context,
+                key = TEST_KEY,
+                allowedNetworkTypesFlowFactory = { emptyFlow() },
+                serviceStateFlowFactory = { serviceStateFlow },
+                defaultDispatcher = testDispatcher,
+            )
+        controller.init(subId = SUB_ID)
         controller.displayPreference(preferenceScreen)
+        return controller
     }
 
     @Test
-    fun isEnabled_modeManual_enabled() {
+    fun isEnabled_modeManual_enabled() = runTestWithController {
         controller.onNetworkSelectModeUpdated(TelephonyManager.NETWORK_SELECTION_MODE_MANUAL)
 
         assertThat(preference.isEnabled).isTrue()
     }
 
     @Test
-    fun isEnabled_modeAuto_disabled() {
+    fun isEnabled_modeAuto_disabled() = runTestWithController {
         controller.onNetworkSelectModeUpdated(TelephonyManager.NETWORK_SELECTION_MODE_AUTO)
 
         assertThat(preference.isEnabled).isFalse()
     }
 
     @Test
-    fun summary_inService_isOperatorName() = runBlocking {
-        serviceState.state = ServiceState.STATE_IN_SERVICE
+    fun isEnabled_modeManualAndIsAirplaneModeOff_enabled() = runTestWithController {
+        controller.notifyAirplaneModeChanged(false)
+        controller.onNetworkSelectModeUpdated(TelephonyManager.NETWORK_SELECTION_MODE_MANUAL)
 
-        controller.onViewCreated(TestLifecycleOwner())
-        delay(100)
+        assertThat(preference.isEnabled).isTrue()
+    }
+
+    @Test
+    fun isEnabled_modeManualAndIsAirplaneModeOn_disable() = runTestWithController {
+        controller.notifyAirplaneModeChanged(true)
+        controller.onNetworkSelectModeUpdated(TelephonyManager.NETWORK_SELECTION_MODE_MANUAL)
+
+        assertThat(preference.isEnabled).isFalse()
+    }
+
+    @Test
+    fun summary_inService_isOperatorName() = runTestWithController {
+        serviceStateFlow.value = ServiceState().apply { state = ServiceState.STATE_IN_SERVICE }
+
+        controller.onViewCreated(testLifecycleOwner)
+        advanceUntilIdle()
 
         assertThat(preference.summary).isEqualTo(OPERATOR_NAME)
     }
 
     @Test
-    fun summary_notInService_isDisconnect() = runBlocking {
-        serviceState.state = ServiceState.STATE_OUT_OF_SERVICE
+    fun summary_notInService_isDisconnect() = runTestWithController {
+        serviceStateFlow.value = ServiceState().apply { state = ServiceState.STATE_OUT_OF_SERVICE }
 
-        controller.onViewCreated(TestLifecycleOwner())
-        delay(100)
+        controller.onViewCreated(testLifecycleOwner)
+        advanceUntilIdle()
 
         assertThat(preference.summary).isEqualTo(context.getString(R.string.network_disconnected))
     }
+
+    private class ControllerTestScope(
+        base: TestEnvironment,
+        val controller: OpenNetworkSelectPagePreferenceController,
+    ) : TestEnvironment by base
+
+    private fun runTestWithController(testBody: suspend ControllerTestScope.() -> Unit) =
+        runTestWithDispatcher {
+            ControllerTestScope(this, createController(testDispatcher)).testBody()
+        }
 
     private companion object {
         const val TEST_KEY = "test_key"

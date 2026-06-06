@@ -46,6 +46,7 @@ import androidx.annotation.Nullable;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
+import com.android.settings.accessibility.hearingdevices.ui.PairHearingDeviceScreen;
 import com.android.settings.bluetooth.BluetoothDevicePreference;
 import com.android.settings.bluetooth.BluetoothProgressCategory;
 import com.android.settings.bluetooth.Utils;
@@ -55,8 +56,8 @@ import com.android.settingslib.bluetooth.BluetoothCallback;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
 import com.android.settingslib.bluetooth.HearingAidInfo;
-import com.android.settingslib.bluetooth.HearingAidStatsLogUtils;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
+import com.android.settingslib.bluetooth.hearingdevices.metrics.HearingDeviceStatsLogUtils;
 
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -67,6 +68,7 @@ import java.util.Map;
  * This fragment shows all scanned hearing devices through BLE scanning. Users can
  * pair them in this page.
  */
+// LINT.IfChange
 public class HearingDevicePairingFragment extends RestrictedDashboardFragment implements
         BluetoothCallback {
 
@@ -208,7 +210,7 @@ public class HearingDevicePairingFragment extends RestrictedDashboardFragment im
                     .getAttribution(getActivity());
             final int bondEntry = AccessibilityStatsLogUtils.convertToHearingAidInfoBondEntry(
                     pageId);
-            HearingAidStatsLogUtils.setBondEntryForDevice(bondEntry, cachedDevice);
+            HearingDeviceStatsLogUtils.setBondEntryForDevice(bondEntry, cachedDevice);
         }
         if (mSelectedDevice != null) {
             BluetoothDevice device = cachedDevice.getDevice();
@@ -248,6 +250,10 @@ public class HearingDevicePairingFragment extends RestrictedDashboardFragment im
         return R.xml.hearing_device_pairing_fragment;
     }
 
+    @Override
+    public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
+        return PairHearingDeviceScreen.KEY;
+    }
 
     @Override
     protected String getLogTag() {
@@ -517,3 +523,4 @@ public class HearingDevicePairingFragment extends RestrictedDashboardFragment im
         return (flags & BT_DISCOVERABLE_MASK) != 0;
     }
 }
+// LINT.ThenChange(hearingdevices/ui/PairHearingDeviceScreen.kt)

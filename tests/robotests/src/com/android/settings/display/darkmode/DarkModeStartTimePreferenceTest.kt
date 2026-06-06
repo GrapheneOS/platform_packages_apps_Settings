@@ -19,6 +19,8 @@ package com.android.settings.display.darkmode
 import android.app.TimePickerDialog
 import android.app.UiModeManager
 import android.content.Context
+import android.os.PowerManager
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.testing.launchFragment
 import androidx.lifecycle.Lifecycle
@@ -26,32 +28,45 @@ import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.testutils.AccessibilityTestUtils.assertDialogShown
+import com.android.settings.testutils.SettingsStoreRule
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
 import java.time.LocalTime
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.reset
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.shadows.ShadowDialog
 import org.robolectric.shadows.ShadowLooper
 
 @RunWith(RobolectricTestRunner::class)
 class DarkModeStartTimePreferenceTest {
+    @get:Rule val settingsStoreRule = SettingsStoreRule()
+    @get:Rule val mSetFlagsRule = SetFlagsRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val mockUiModeManager = mock<UiModeManager>()
-    private val preference = StartTimePreference(mockUiModeManager)
+    private val preference = StartTimePreference(mockUiModeManager, false)
+    private val shadowPowerManager = shadowOf(context.getSystemService(PowerManager::class.java))!!
 
     @Before
     fun setUp() {
         mockUiModeManager.stub { on { customNightModeStart } doReturn LocalTime.of(7, 20) }
+        SettingsSecureStore.get(context)
+            .setInt(
+                DarkModeCustomTimePreference.NIGHT_MODE_CUSTOM_TYPE_SETTING_KEY,
+                UiModeManager.MODE_NIGHT_CUSTOM_TYPE_SCHEDULE,
+            )
     }
 
     @Test
@@ -124,5 +139,50 @@ class DarkModeStartTimePreferenceTest {
         }
 
         assertThat(preference.isAvailable(context)).isFalse()
+    }
+
+    @Test
+    fun onStart_settingChanges_notifyPrefChange() {
+        val mockLifecycleContext = mock<PreferenceLifecycleContext>()
+
+        preference.onStart(mockLifecycleContext)
+        SettingsSecureStore.get(context)
+            .setInt(
+                DarkModeCustomTimePreference.NIGHT_MODE_CUSTOM_TYPE_SETTING_KEY,
+                UiModeManager.MODE_NIGHT_CUSTOM_TYPE_BEDTIME,
+            )
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    fun onStop_settingChanges_doNotNotifyPrefChange() {
+        val mockLifecycleContext = mock<PreferenceLifecycleContext>()
+
+        preference.onStart(mockLifecycleContext)
+        preference.onStop(mockLifecycleContext)
+        SettingsSecureStore.get(context)
+            .setInt(
+                DarkModeCustomTimePreference.NIGHT_MODE_CUSTOM_TYPE_SETTING_KEY,
+                UiModeManager.MODE_NIGHT_CUSTOM_TYPE_BEDTIME,
+            )
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        verify(mockLifecycleContext, never()).notifyPreferenceChange(StartTimePreference.KEY)
+    }
+
+    @Test
+    fun isEnabled_PowerSaveFalse_isTrue() {
+        shadowPowerManager.setIsPowerSaveMode(false)
+
+        assertThat(preference.isEnabled(context)).isTrue()
+    }
+
+    @Test
+    fun isEnabled_PowerSaveTrue_isFalse() {
+        shadowPowerManager.setIsPowerSaveMode(true)
+
+        assertThat(preference.isEnabled(context)).isFalse()
     }
 }

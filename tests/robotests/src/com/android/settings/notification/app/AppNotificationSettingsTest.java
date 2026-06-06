@@ -19,11 +19,16 @@ package com.android.settings.notification.app;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.when;
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.verify;
 
-import android.app.Flags;
 import android.content.Context;
 import android.content.Intent;
-import android.platform.test.annotations.DisableFlags;
+import android.content.pm.PackageManager;
+import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
@@ -32,6 +37,7 @@ import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.SettingsActivity;
+import com.android.settings.notification.NotificationBackend;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -40,6 +46,8 @@ import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
+
+import java.util.ArrayList;
 
 @RunWith(RobolectricTestRunner.class)
 public class AppNotificationSettingsTest {
@@ -67,7 +75,6 @@ public class AppNotificationSettingsTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_UI_RICH_ONGOING)
     public void testOnCreateAdapter_flagOn_wrongIntent() {
         mSettings.mIntent = sAppNotifSettingsIntent;
 
@@ -79,7 +86,6 @@ public class AppNotificationSettingsTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_UI_RICH_ONGOING)
     public void testOnCreateAdapter_flagOn_correctIntent() {
         mSettings.mIntent = sAppNotifPromotionSettingsIntent;
 
@@ -91,12 +97,24 @@ public class AppNotificationSettingsTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_UI_RICH_ONGOING)
-    public void testOnCreateAdapter_flagOff() {
-        mSettings.mIntent = sAppNotifPromotionSettingsIntent;
+    @EnableFlags(android.multiuser.Flags.FLAG_HSU_APP_MANAGEMENT)
+    public void testCollectConfigActivities_hsuAppManagement_usesCorrectUserId() {
+        // Setup for a headless system user app test
+        mSettings.mUserId = UserHandle.USER_SYSTEM;
+        mSettings.mAppRow = new NotificationBackend.AppRow();
+        mSettings.mAppRow.pkg = "com.android.test";
+        mSettings.mPm = mock(PackageManager.class);
+        when(mSettings.mPm.queryIntentActivitiesAsUser(any(), anyInt(), anyInt()))
+                .thenReturn(new ArrayList<>());
 
-        // regardless of intent, if the flag is off we should not have a highlight
-        mSettings.onCreateAdapter(mPreferenceScreen);
-        assertThat(mSettings.getArguments()).isNull();
+        // This validates that the NotificationSettings base class will use the correct user id
+        // when querying intent activities for HSU apps. Since NotificationSettings is abstract,
+        // we test it through its concrete implementation AppNotificationSettings.
+        mSettings.collectConfigActivities();
+
+        verify(mSettings.mPm).queryIntentActivitiesAsUser(
+                any(Intent.class),
+                anyInt(),
+                eq(UserHandle.USER_SYSTEM));
     }
 }

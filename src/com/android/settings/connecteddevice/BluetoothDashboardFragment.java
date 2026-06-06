@@ -37,7 +37,6 @@ import com.android.settings.bluetooth.AlwaysDiscoverable;
 import com.android.settings.bluetooth.BluetoothDeviceRenamePreferenceController;
 import com.android.settings.bluetooth.BluetoothSwitchPreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.flags.Flags;
 import com.android.settings.password.PasswordUtils;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.widget.MainSwitchBarController;
@@ -50,6 +49,7 @@ import com.android.settingslib.widget.FooterPreference;
  * Dedicated screen for allowing the user to toggle bluetooth which displays relevant information to
  * the user based on related settings such as bluetooth scanning.
  */
+// LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class BluetoothDashboardFragment extends DashboardFragment {
 
@@ -94,7 +94,7 @@ public class BluetoothDashboardFragment extends DashboardFragment {
     @Override
     public void onAttach(Context context) {
         super.onAttach(context);
-        if (isCatalystEnabled() && Flags.catalystBluetoothDashboardScreen25q4()) {
+        if (isCatalystEnabled()) {
             return;
         }
         use(BluetoothDeviceRenamePreferenceController.class).setFragment(this);
@@ -106,8 +106,7 @@ public class BluetoothDashboardFragment extends DashboardFragment {
         if (isCatalystEnabled()) {
             return;
         }
-        String callingAppPackageName = PasswordUtils.getCallingAppPackageName(
-                getActivity().getActivityToken());
+        String callingAppPackageName = resolveInitialCallingPackage();
         String action = getIntent() != null ? getIntent().getAction() : "";
         if (DEBUG) {
             Log.d(TAG, "onActivityCreated() calling package name is : " + callingAppPackageName
@@ -132,8 +131,7 @@ public class BluetoothDashboardFragment extends DashboardFragment {
         super.onStart();
         if (isCatalystEnabled()) {
             Activity activity = requireActivity();
-            String callingAppPackageName = PasswordUtils.getCallingAppPackageName(
-                    activity.getActivityToken());
+            String callingAppPackageName = resolveInitialCallingPackage();
             Intent intent = activity.getIntent();
             String action = intent != null ? intent.getAction() : "";
             if (DEBUG) {
@@ -154,6 +152,19 @@ public class BluetoothDashboardFragment extends DashboardFragment {
             mAlwaysDiscoverable.stop();
             mAlwaysDiscoverable = null;
         }
+    }
+
+    @Nullable
+    private String resolveInitialCallingPackage() {
+        Activity activity = getActivity();
+        if (activity instanceof SettingsActivity) {
+            return ((SettingsActivity) activity).getInitialCallingPackage();
+        }
+
+        if (activity != null) {
+            return PasswordUtils.getCallingAppPackageName(activity.getActivityToken());
+        }
+        return null;
     }
 
     @VisibleForTesting
@@ -189,3 +200,4 @@ public class BluetoothDashboardFragment extends DashboardFragment {
         }
     }
 }
+// LINT.ThenChange(BluetoothDashboardScreen.kt, BluetoothDashboardScreenApi.kt)

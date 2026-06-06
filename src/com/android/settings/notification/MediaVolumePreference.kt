@@ -35,6 +35,7 @@ import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.datastore.and
 import com.android.settingslib.metadata.IntRangeValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceIconProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
@@ -55,6 +56,9 @@ class MediaVolumePreference(private val audioHelper: AudioHelper) :
     override val key: String
         get() = KEY
 
+    override val purpose: Int
+        get() = R.string.media_volume_purpose
+
     override val title: Int
         get() = R.string.media_volume_option_title
 
@@ -63,14 +67,18 @@ class MediaVolumePreference(private val audioHelper: AudioHelper) :
 
     override fun tags(context: Context) = arrayOf(KEY_MEDIA_VOLUME)
 
-    override fun getIcon(context: Context) =
-        when {
-            VolumeHelper.isMuted(context, STREAM_MUSIC) -> R.drawable.ic_media_stream_off
-            else -> R.drawable.ic_media_stream
-        }
+    override fun getIcon(context: Context) = R.drawable.ic_media_stream
+
+    override val availabilityDescription = "The device must support configuring media volume in Settings."
+
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context) =
         context.resources.getBoolean(R.bool.config_show_media_volume)
+
+    override fun getEnabledDescription(): String = "This setting must not be restricted by a device administrator."
+
+    override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
     override fun isEnabled(context: Context) = super<PreferenceRestrictionMixin>.isEnabled(context)
 
@@ -105,6 +113,8 @@ class MediaVolumePreference(private val audioHelper: AudioHelper) :
 
     override fun getWritePermit(context: Context, value: Int?, callingPid: Int, callingUid: Int) =
         ReadWritePermit.ALLOW
+
+    override val supportsWrite = true
 
     override val sensitivityLevel
         get() = SensitivityLevel.NO_SENSITIVITY

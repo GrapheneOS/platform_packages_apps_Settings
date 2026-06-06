@@ -83,7 +83,7 @@ public class ZenModeTriggerAddPreferenceControllerTest {
 
         PreferenceManager preferenceManager = new PreferenceManager(mContext);
         PreferenceScreen preferenceScreen = preferenceManager.inflateFromResource(mContext,
-                R.xml.modes_rule_settings, null);
+                R.xml.modes_rule_settings_expressive, null);
 
         mController = new ZenModeTriggerAddPreferenceController(mContext,
                 "zen_add_automatic_trigger", mFragment, mBackend);
@@ -123,6 +123,14 @@ public class ZenModeTriggerAddPreferenceControllerTest {
     public void isAvailable_manualDND_false() {
         mController.setZenMode(TestModeBuilder.MANUAL_DND);
         assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
+    public void testIsAvailable_notIfDisabled() {
+        assertThat(mController.isAvailable(new TestModeBuilder()
+                .setEnabled(false)
+                .build()))
+                .isFalse();
     }
 
     @Test

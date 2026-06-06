@@ -16,10 +16,9 @@
 
 package com.android.settings.applications.credentials;
 
-import static androidx.lifecycle.Lifecycle.Event.ON_CREATE;
-
 import android.app.Activity;
 import android.app.Dialog;
+import android.app.admin.EnforcingAdmin;
 import android.content.ComponentName;
 import android.content.ContentResolver;
 import android.content.Context;
@@ -54,9 +53,8 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.FragmentManager;
-import androidx.lifecycle.LifecycleObserver;
+import androidx.lifecycle.DefaultLifecycleObserver;
 import androidx.lifecycle.LifecycleOwner;
-import androidx.lifecycle.OnLifecycleEvent;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
@@ -68,6 +66,7 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.metrics.CredmanMetricsLogger;
 import com.android.settingslib.PrimarySwitchPreference;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.utils.ThreadUtils;
@@ -83,8 +82,8 @@ import java.util.Set;
 import java.util.concurrent.Executor;
 
 /** Queries available credential manager providers and adds preferences for them. */
-public class CredentialManagerPreferenceController extends BasePreferenceController
-        implements LifecycleObserver {
+public class CredentialManagerPreferenceController extends BasePreferenceController implements
+        DefaultLifecycleObserver {
     public static final String ADD_SERVICE_DEVICE_CONFIG = "credential_manager_service_search_uri";
 
     private static final String TAG = "CredentialManagerPreferenceController";
@@ -121,6 +120,7 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
     private boolean mIsWorkProfile = false;
     private boolean mIsPrivateSpace = false;
     private boolean mSimulateConnectedForTests = false;
+    private CredmanMetricsLogger mCredmanMetricsLogger;
 
     public CredentialManagerPreferenceController(Context context, String preferenceKey) {
         super(context, preferenceKey);
@@ -210,6 +210,7 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
         mFragmentManager = fragmentManager;
         mIsWorkProfile = isWorkProfile;
         mIsPrivateSpace = isPrivateSpace;
+        mCredmanMetricsLogger = new CredmanMetricsLogger(mContext, fragment.getSettingsLifecycle());
 
         setDelegate(delegate);
         verifyReceivedIntent(launchIntent);
@@ -315,8 +316,8 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
         fragment.show(mFragmentManager, NewProviderConfirmationDialogFragment.TAG);
     }
 
-    @OnLifecycleEvent(ON_CREATE)
-    void onCreate(LifecycleOwner lifecycleOwner) {
+    @Override
+    public void onCreate(@NonNull LifecycleOwner owner) {
         update();
     }
 
@@ -571,6 +572,16 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
             Drawable icon = combinedInfo.getAppIcon(context, getUser());
             CharSequence title = combinedInfo.getAppName(context);
 
+            RestrictedLockUtils.EnforcedAdmin enforcedAdmin = null;
+            EnforcingAdmin enforcingAdmin = null;
+
+            if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+                enforcingAdmin = combinedInfo.getAdminRestrictionsOnCredentialManager(context,
+                        getUser());
+            } else {
+                enforcedAdmin = combinedInfo.getDeviceAdminRestrictions(context, getUser());
+            }
+
             // Build the pref and add it to the output & group.
             CombiPreference pref =
                     addProviderPreference(
@@ -580,7 +591,9 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                             packageName,
                             combinedInfo.getSettingsSubtitle(),
                             combinedInfo.getSettingsActivity(),
-                            combinedInfo.getDeviceAdminRestrictions(context, getUser()));
+                            enforcedAdmin,
+                            enforcingAdmin);
+
             output.put(packageName, pref);
         }
 
@@ -601,7 +614,8 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                 service.getServiceInfo().packageName,
                 service.getSettingsSubtitle(),
                 service.getSettingsActivity(),
-                /* enforcedCredManAdmin= */ null);
+                /* enforcedAdmin= */ null,
+                /* enforcingAdmin= */ null);
     }
 
     /**
@@ -722,7 +736,8 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
             @NonNull String packageName,
             @Nullable CharSequence subtitle,
             @Nullable CharSequence settingsActivity,
-            @Nullable RestrictedLockUtils.EnforcedAdmin enforcedCredManAdmin) {
+            @Nullable RestrictedLockUtils.EnforcedAdmin enforcedAdmin,
+            @Nullable EnforcingAdmin enforcingAdmin) {
         final CombiPreference pref =
                 new CombiPreference(prefContext, mEnabledPackageNames.contains(packageName));
         pref.setTitle(title);
@@ -735,7 +750,12 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
             pref.setSummary(subtitle);
         }
 
-        pref.setDisabledByAdmin(enforcedCredManAdmin);
+        // TODO(414733570): Remove enforcedAdmin parameter during flag cleanup.
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            pref.setDisabledByAdmin(enforcingAdmin);
+        } else {
+            pref.setDisabledByAdmin(enforcedAdmin);
+        }
 
         pref.setPreferenceListener(
                 new CombiPreference.OnCombiPreferenceClickListener() {
@@ -744,13 +764,15 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                         if (isChecked) {
                             if (hasProviderLimitBeenReached()) {
                                 // Show the error if too many enabled.
-                                final DialogFragment fragment = newErrorDialogFragment();
+                                final DialogFragment fragment = new ErrorDialogFragment();
 
-                                if (fragment == null || mFragmentManager == null) {
+                                if (mFragmentManager == null) {
                                     return false;
                                 }
 
                                 fragment.show(mFragmentManager, ErrorDialogFragment.TAG);
+                                mCredmanMetricsLogger.logHitAdditionalServiceLimitEvent(
+                                        packageName);
                                 return false;
                             }
 
@@ -760,8 +782,11 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                             if (mPrefs.containsKey(packageName)) {
                                 mPrefs.get(packageName).setChecked(true);
                             }
+
+                            mCredmanMetricsLogger.logEnableAdditionalServiceEvent(packageName);
                         } else {
                             togglePackageNameDisabled(packageName);
+                            mCredmanMetricsLogger.logDisableAdditionalServiceEvent(packageName);
                         }
 
                         return true;
@@ -769,8 +794,11 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
 
                     @Override
                     public void onLeftSideClicked() {
-                        CombinedProviderInfo.launchSettingsActivityIntent(
-                                mContext, packageName, settingsActivity, getUser());
+                        if (CombinedProviderInfo.launchSettingsActivityIntent(mContext, packageName,
+                                settingsActivity, getUser())) {
+                            mCredmanMetricsLogger.recordAdditionalServiceOutboundLaunch(
+                                    packageName);
+                        }
                     }
                 });
 
@@ -817,9 +845,9 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
     /** Create the new provider confirmation dialog. */
     private @Nullable NewProviderConfirmationDialogFragment
             newNewProviderConfirmationDialogFragment(
-                    @NonNull String packageName,
-                    @NonNull CharSequence appName,
-                    boolean shouldSetActivityResult) {
+            @NonNull String packageName,
+            @NonNull CharSequence appName,
+            boolean shouldSetActivityResult) {
         DialogHost host =
                 new DialogHost() {
                     @Override
@@ -851,9 +879,9 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
                 activityResult = Activity.RESULT_CANCELED;
 
                 // Show the error if too many enabled.
-                final DialogFragment fragment = newErrorDialogFragment();
+                final DialogFragment fragment = new ErrorDialogFragment();
 
-                if (fragment == null || mFragmentManager == null) {
+                if (mFragmentManager == null) {
                     return activityResult;
                 }
 
@@ -871,19 +899,6 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
         }
 
         return activityResult;
-    }
-
-    private @Nullable ErrorDialogFragment newErrorDialogFragment() {
-        DialogHost host =
-                new DialogHost() {
-                    @Override
-                    public void onDialogClick(int whichButton) {}
-
-                    @Override
-                    public void onCancel() {}
-                };
-
-        return new ErrorDialogFragment(host);
     }
 
     protected int getUser() {
@@ -962,8 +977,20 @@ public class CredentialManagerPreferenceController extends BasePreferenceControl
     /** Dialog showing error when too many providers are selected. */
     public static class ErrorDialogFragment extends CredentialManagerDialogFragment {
 
-        ErrorDialogFragment(DialogHost dialogHost) {
-            super(dialogHost);
+        public ErrorDialogFragment() {
+            super(createDummyDialogHost());
+        }
+
+        private static DialogHost createDummyDialogHost() {
+            return new DialogHost() {
+                @Override
+                public void onDialogClick(int whichButton) {
+                }
+
+                @Override
+                public void onCancel() {
+                }
+            };
         }
 
         @Override

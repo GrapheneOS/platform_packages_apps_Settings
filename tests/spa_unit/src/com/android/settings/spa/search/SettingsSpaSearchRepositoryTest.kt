@@ -18,6 +18,7 @@ package com.android.settings.spa.search
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.network.telephony.MobileNetworkSettings
+import com.android.settings.spa.accessibility.ForceDarkAppExceptionsPageProvider
 import com.android.settings.spa.network.NetworkCellularGroupProvider
 import com.android.settingslib.search.SearchIndexableData
 import com.google.common.truth.Truth.assertThat
@@ -36,6 +37,7 @@ class SettingsSpaSearchRepositoryTest {
         assertThat(searchIndexableDataList.map(SearchIndexableData::getTargetClass))
             .containsExactly(
                 NetworkCellularGroupProvider::class.java,
+                ForceDarkAppExceptionsPageProvider::class.java,
                 MobileNetworkSettings::class.java,
             )
     }

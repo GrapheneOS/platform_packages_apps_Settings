@@ -16,11 +16,14 @@
 
 package com.android.settings.fuelgauge.batteryusage;
 
+import static android.app.ActivityManager.PROCESS_STATE_TOP;
+
 import static com.android.settings.fuelgauge.batteryusage.ConvertUtils.getEffectivePackageName;
 import static com.android.settings.fuelgauge.batteryusage.ConvertUtils.isSystemConsumer;
 import static com.android.settings.fuelgauge.batteryusage.ConvertUtils.isUidConsumer;
 import static com.android.settingslib.fuelgauge.BatteryStatus.BATTERY_LEVEL_UNKNOWN;
 
+import android.app.ActivityManager;
 import android.app.usage.IUsageStatsManager;
 import android.app.usage.UsageEvents;
 import android.app.usage.UsageEvents.Event;
@@ -77,6 +80,9 @@ import java.util.stream.Stream;
  */
 public final class DataProcessor {
     private static final String TAG = "DataProcessor";
+
+    public static final long BATTERY_STATS_MAX_AGE_UNSET = -1L;
+
     private static final int POWER_COMPONENT_SYSTEM_SERVICES = 7;
     private static final int POWER_COMPONENT_WAKELOCK = 12;
     private static final int MIN_AVERAGE_POWER_THRESHOLD_MILLI_AMP = 10;
@@ -93,6 +99,9 @@ public final class DataProcessor {
             DateUtils.SECOND_IN_MILLIS * 30;
 
     @VisibleForTesting
+    static final long MAX_REVERSE_ORDER_DURATION = DEFAULT_USAGE_DURATION_FOR_INCOMPLETE_INTERVAL;
+
+    @VisibleForTesting
     static final int SELECTED_INDEX_ALL = BatteryChartViewModel.SELECTED_INDEX_ALL;
 
     @VisibleForTesting
@@ -104,8 +113,6 @@ public final class DataProcessor {
             Comparator.comparing(BatteryEvent::getTimestamp);
 
     @VisibleForTesting static boolean sDebug = false;
-
-    @VisibleForTesting static long sTestCurrentTimeMillis = 0;
 
     @VisibleForTesting static Set<String> sTestSystemAppsPackageNames;
 
@@ -173,22 +180,15 @@ public final class DataProcessor {
     /** Gets the {@link BatteryUsageStats} from system service. */
     @NonNull
     public static BatteryUsageStats getBatteryUsageStats(final Context context) {
-        final long startTime = System.currentTimeMillis();
-        final BatteryUsageStatsQuery batteryUsageStatsQuery =
-                new BatteryUsageStatsQuery.Builder()
-                        .includeBatteryHistory()
-                        .includeProcessStateData()
-                        .accumulated()
-                        .build();
-        final BatteryUsageStats batteryUsageStats =
-                context.getSystemService(BatteryStatsManager.class)
-                        .getBatteryUsageStats(batteryUsageStatsQuery);
-        Log.d(
-                TAG,
-                String.format(
-                        "getBatteryUsageStats() from BatteryStatsManager in %d/ms",
-                        System.currentTimeMillis() - startTime));
-        return batteryUsageStats;
+        return getBatteryUsageStats(context, BATTERY_STATS_MAX_AGE_UNSET);
+    }
+
+    /** Gets the {@link BatteryUsageStats} from system service. */
+    @NonNull
+    public static BatteryUsageStats getBatteryUsageStats(final Context context,
+            final boolean isFromPeriodJob) {
+        return getBatteryUsageStats(context, FeatureFactory.getFeatureFactory()
+                .getPowerUsageFeatureProvider().getBatteryUsageStatsMaxAgeMs(isFromPeriodJob));
     }
 
     /** Gets the {@link UsageEvents} from system service for all unlocked users. */
@@ -332,6 +332,7 @@ public final class DataProcessor {
                     case Event.ACTIVITY_RESUMED:
                     case Event.ACTIVITY_STOPPED:
                     case Event.DEVICE_SHUTDOWN:
+                    case Event.SCREEN_NON_INTERACTIVE:
                         final String taskRootClassName = event.getTaskRootClassName();
                         if (!TextUtils.isEmpty(taskRootClassName)
                                 && ignoreScreenOnTimeTaskRootSet.contains(taskRootClassName)) {
@@ -370,6 +371,15 @@ public final class DataProcessor {
                 String.format(
                         "Read %d relevant events (%d total) from UsageStatsManager for all users",
                         numEventsFetched, numAllEventsFetched));
+
+        final List<AppUsageEvent> appOnScreenEvents = getCurrentAppOnTopEvents(context);
+        Log.d(
+                TAG,
+                String.format(
+                        "Read %d current on top events from ActivityManager running app processes",
+                        appOnScreenEvents.size()));
+
+        appUsageEventList.addAll(appOnScreenEvents);
         return appUsageEventList;
     }
 
@@ -431,7 +441,7 @@ public final class DataProcessor {
             return resultMap;
         }
         Collections.sort(rawTimestampList);
-        final long currentTime = getCurrentTimeMillis();
+        final long currentTime = TimestampUtils.getCurrentTimeMillis();
         final List<Long> expectedTimestampList = getTimestampSlots(rawTimestampList, currentTime);
         interpolateHistory(
                 context, rawTimestampList, expectedTimestampList, batteryHistoryMap, resultMap);
@@ -640,7 +650,7 @@ public final class DataProcessor {
             return new BatteryDiffData(
                     context,
                     startTimestamp,
-                    getCurrentTimeMillis(),
+                    TimestampUtils.getCurrentTimeMillis(),
                     /* startBatteryLevel= */ 100,
                     getCurrentLevel(context),
                     /* screenOnTime= */ 0L,
@@ -687,7 +697,7 @@ public final class DataProcessor {
         return new BatteryDiffData(
                 context,
                 startTimestamp,
-                getCurrentTimeMillis(),
+                TimestampUtils.getCurrentTimeMillis(),
                 /* startBatteryLevel= */ 100,
                 getCurrentLevel(context),
                 /* screenOnTime= */ 0L,
@@ -718,6 +728,7 @@ public final class DataProcessor {
         // Attributes the list of AppUsagePeriod into device events and instance events for further
         // use.
         final List<AppUsageEvent> deviceEvents = new ArrayList<>();
+        final ArrayMap<Long, List<AppUsageEvent>> appOnTopEventsByUid = new ArrayMap<>();
         final ArrayMap<Integer, List<AppUsageEvent>> usageEventsByInstanceId = new ArrayMap<>();
         for (final AppUsageEvent event : appUsageEvents) {
             final AppUsageEventType eventType = event.getType();
@@ -728,9 +739,16 @@ public final class DataProcessor {
                     usageEventsByInstanceId.put(instanceId, new ArrayList<>());
                 }
                 usageEventsByInstanceId.get(instanceId).add(event);
-            } else if (eventType == AppUsageEventType.DEVICE_SHUTDOWN) {
+            } else if (eventType == AppUsageEventType.DEVICE_SHUTDOWN
+                    || eventType == AppUsageEventType.SCREEN_NON_INTERACTIVE) {
                 // Track device-wide events in their own list as they affect any app.
                 deviceEvents.add(event);
+            } else if (eventType == AppUsageEventType.ACTIVITY_ON_TOP) {
+                final long uid = event.getUid();
+                if (appOnTopEventsByUid.get(uid) == null) {
+                    appOnTopEventsByUid.put(uid, new ArrayList<>());
+                }
+                appOnTopEventsByUid.get(uid).add(event);
             }
         }
         if (usageEventsByInstanceId.isEmpty()) {
@@ -749,16 +767,18 @@ public final class DataProcessor {
             // The same instance must have same userId and packageName.
             final AppUsageEvent firstEvent = usageEvents.get(0);
             final long eventUserId = firstEvent.getUserId();
+            final long uid = firstEvent.getUid();
             final String packageName =
                     getEffectivePackageName(
                             context,
                             sUsageStatsManager,
                             firstEvent.getPackageName(),
                             firstEvent.getTaskRootPackageName());
-            usageEvents.addAll(deviceEvents);
-            // Sorts the usageEvents in ascending order based on the timestamp before computing the
-            // period.
-            Collections.sort(usageEvents, APP_USAGE_EVENT_TIMESTAMP_COMPARATOR);
+
+            // Append the device events to the per-instance app events list, then sort the
+            // usageEvents in ascending order, handling reverse order event cases.
+            combineDeviceEventsToCurrentUsageEvent(usageEvents, deviceEvents,
+                    appOnTopEventsByUid.get(uid));
 
             // A package might have multiple instances. Computes the usage period per instance id
             // and then merges them into the same user-package map.
@@ -794,15 +814,46 @@ public final class DataProcessor {
         for (final AppUsageEvent event : usageEvents) {
             final long eventTime = event.getTimestamp();
 
-            if (event.getType() == AppUsageEventType.ACTIVITY_RESUMED) {
-                // If there is an existing start time, simply ignore this start event.
-                // If there was no start time, then start a new period.
-                if (!pendingUsagePeriod.hasStartTime()) {
+            if (event.getType() == AppUsageEventType.ACTIVITY_RESUMED
+                    || event.getType() == AppUsageEventType.ACTIVITY_ON_TOP) {
+                if (pendingUsagePeriod.hasStartTime()) {
+                    // If there is an existing start time that is further back than the max usage
+                    // duration, then close the previous usage period and start a new one.
+                    // Otherwise, simply ignore this start event.
+                    if (isLastActiveTimeEarlierThanQueryBufferDuration(
+                            pendingUsagePeriod, eventTime)) {
+                        pendingUsagePeriod.setPotentialTimeDefect(true);
+                        pendingUsagePeriod.setEndTime(
+                                getEndTimeForIncompleteUsagePeriod(pendingUsagePeriod, eventTime));
+                        validateAndAddToPeriodList(
+                                usagePeriodList, pendingUsagePeriod.build(), startTime, endTime);
+                        pendingUsagePeriod.clear();
+                        pendingUsagePeriod.setStartTime(eventTime);
+                    }
+                } else {
+                    // If there was no start time, then start a new period.
                     pendingUsagePeriod.setStartTime(eventTime);
                 }
+                // Always update last active time for period with only start time.
+                pendingUsagePeriod.setLastActiveTimeMs(eventTime);
             } else if (event.getType() == AppUsageEventType.ACTIVITY_STOPPED) {
+                // If there is an existing start time longer than the max query buffer duration,
+                // close the previous usage period by adding a default end time to match the
+                // start event. Treat current end event as an unmatched event.
+                if (pendingUsagePeriod.hasStartTime()
+                        && isLastActiveTimeEarlierThanQueryBufferDuration(
+                                pendingUsagePeriod, eventTime)) {
+                    pendingUsagePeriod.setPotentialTimeDefect(true);
+                    pendingUsagePeriod.setEndTime(
+                            getEndTimeForIncompleteUsagePeriod(pendingUsagePeriod, eventTime));
+                    validateAndAddToPeriodList(
+                            usagePeriodList, pendingUsagePeriod.build(), startTime, endTime);
+                    pendingUsagePeriod.clear();
+                }
                 pendingUsagePeriod.setEndTime(eventTime);
+                // If there's no start time, then add one for the default duration.
                 if (!pendingUsagePeriod.hasStartTime()) {
+                    pendingUsagePeriod.setPotentialTimeDefect(true);
                     pendingUsagePeriod.setStartTime(
                             getStartTimeForIncompleteUsagePeriod(pendingUsagePeriod));
                 }
@@ -810,7 +861,8 @@ public final class DataProcessor {
                 validateAndAddToPeriodList(
                         usagePeriodList, pendingUsagePeriod.build(), startTime, endTime);
                 pendingUsagePeriod.clear();
-            } else if (event.getType() == AppUsageEventType.DEVICE_SHUTDOWN) {
+            } else if (event.getType() == AppUsageEventType.DEVICE_SHUTDOWN
+                    || event.getType() == AppUsageEventType.SCREEN_NON_INTERACTIVE) {
                 // The end event might be lost when device is shutdown. Use the estimated end
                 // time for the period.
                 if (pendingUsagePeriod.hasStartTime()) {
@@ -822,10 +874,11 @@ public final class DataProcessor {
                 }
             }
         }
-        // If there exists unclosed period, the stop event might happen in the next time
-        // slot. Use the endTime for the period.
+        // If there exists unclosed period, since we already fetched events with query buffer,
+        // the stop event will not happened in the [endTime, endTime + buffer).
         if (pendingUsagePeriod.hasStartTime() && pendingUsagePeriod.getStartTime() < endTime) {
-            pendingUsagePeriod.setEndTime(endTime);
+            pendingUsagePeriod.setEndTime(
+                    getEndTimeForIncompleteUsagePeriod(pendingUsagePeriod, endTime));
             validateAndAddToPeriodList(
                     usagePeriodList, pendingUsagePeriod.build(), startTime, endTime);
             pendingUsagePeriod.clear();
@@ -889,12 +942,34 @@ public final class DataProcessor {
     static long getScreenOnTime(
             final Map<Long, Map<String, List<AppUsagePeriod>>> appUsageMap,
             final long userId,
-            final String packageName) {
+            final String packageName,
+            @Nullable final Set<DataErrorType> dataErrorTypes,
+            @Nullable final StringBuilder mergedErrorMsgBuilder) {
         if (appUsageMap == null || appUsageMap.get(userId) == null) {
             return 0;
         }
 
-        return getScreenOnTime(appUsageMap.get(userId).get(packageName));
+        final List<AppUsagePeriod> appUsagePeriodList = appUsageMap.get(userId).get(packageName);
+        if (appUsagePeriodList == null || appUsagePeriodList.isEmpty()) {
+            return 0;
+        }
+
+        if (dataErrorTypes != null && mergedErrorMsgBuilder != null) {
+            final StringBuilder errorMsgBuilder = new StringBuilder();
+            appUsagePeriodList.stream()
+                    .filter(AppUsagePeriod::getPotentialTimeDefect)
+                    .forEach(period -> errorMsgBuilder.append(
+                            String.format("[%d, %d],", period.getStartTime(), period.getEndTime())
+                    ));
+            if (!errorMsgBuilder.isEmpty()) {
+                dataErrorTypes.add(DataErrorType.ERROR_TYPE_POTENTIAL_SCREEN_TIME_DEFECT);
+                mergedErrorMsgBuilder.append(
+                        String.format("\n\t[SCREEN_ON] userId=%d, pkg=%s, %s |",
+                                userId, packageName, errorMsgBuilder));
+            }
+        }
+
+        return getScreenOnTime(appUsagePeriodList);
     }
 
     static Map<Long, BatteryDiffData> getBatteryDiffDataMapFromStatsService(
@@ -950,6 +1025,56 @@ public final class DataProcessor {
         return result;
     }
 
+    /** Gets the {@link BatteryUsageStats} from system service with tolerance age. */
+    @NonNull
+    private static BatteryUsageStats getBatteryUsageStats(final Context context,
+            final long maxStatsAgeMs) {
+        final long startTime = System.currentTimeMillis();
+        final BatteryUsageStatsQuery.Builder builder = new BatteryUsageStatsQuery.Builder();
+        if (maxStatsAgeMs != BATTERY_STATS_MAX_AGE_UNSET) {
+            builder.setMaxStatsAgeMs(maxStatsAgeMs);
+        }
+        builder
+                .includeBatteryHistory()
+                .includeProcessStateData()
+                .accumulated();
+        final BatteryUsageStats batteryUsageStats =
+                context.getSystemService(BatteryStatsManager.class)
+                        .getBatteryUsageStats(builder.build());
+        Log.d(TAG,
+                String.format(
+                        "getBatteryUsageStats() from BatteryStatsManager in %d/ms, "
+                                + "maxStatsAgeMs=%d",
+                        System.currentTimeMillis() - startTime, maxStatsAgeMs));
+        return batteryUsageStats;
+    }
+
+    @VisibleForTesting
+    static void combineDeviceEventsToCurrentUsageEvent(
+            final List<AppUsageEvent> usageEvents,
+            final List<AppUsageEvent> deviceEvents,
+            @Nullable final List<AppUsageEvent> appOnTopEvents) {
+        usageEvents.addAll(deviceEvents);
+        if (appOnTopEvents != null) {
+            usageEvents.addAll(appOnTopEvents);
+        }
+        Collections.sort(usageEvents, APP_USAGE_EVENT_TIMESTAMP_COMPARATOR);
+
+        // For the top activity with screen-off events, the UsageStatsManager usually records the
+        // screen-off device event first, then records the stop events for activities.
+        // We swap the adjacent screen-off and stop events if they happen within a short duration
+        for (int i = 0; i < usageEvents.size() - 1; i++) {
+            AppUsageEvent firstEvent = usageEvents.get(i);
+            AppUsageEvent secondEvent = usageEvents.get(i + 1);
+            if (firstEvent.getType() == AppUsageEventType.SCREEN_NON_INTERACTIVE
+                    && secondEvent.getType() == AppUsageEventType.ACTIVITY_STOPPED
+                    && secondEvent.getTimestamp() - firstEvent.getTimestamp()
+                        <= MAX_REVERSE_ORDER_DURATION) {
+                Collections.swap(usageEvents, i, i + 1);
+            }
+        }
+    }
+
     /**
      * Generates the list of {@link AppUsageEvent} within the specific time range. The buffer is
      * added to make sure the app usage calculation near the boundaries is correct.
@@ -974,6 +1099,31 @@ public final class DataProcessor {
             }
         }
         return resultList;
+    }
+
+    private static List<AppUsageEvent> getCurrentAppOnTopEvents(final Context context) {
+        final long startTime = System.currentTimeMillis();
+        final long currentTimeMs = TimestampUtils.getCurrentTimeMillis();
+        final ActivityManager activityManager = context.getSystemService(ActivityManager.class);
+        final List<ActivityManager.RunningAppProcessInfo> runningAppProcesses =
+                activityManager.getRunningAppProcesses();
+        if (runningAppProcesses == null || runningAppProcesses.isEmpty()) {
+            return  new ArrayList<>();
+        }
+        final List<AppUsageEvent> appOnScreenEvents = new ArrayList<>(runningAppProcesses.size());
+        for (ActivityManager.RunningAppProcessInfo appProcessInfo : runningAppProcesses) {
+            if (appProcessInfo.processState == PROCESS_STATE_TOP) {
+                final int uid = appProcessInfo.uid;
+                appOnScreenEvents.add(AppUsageEvent.newBuilder()
+                        .setTimestamp(currentTimeMs)
+                        .setUid(uid)
+                        .setType(AppUsageEventType.ACTIVITY_ON_TOP)
+                        .setUserId(UserHandle.getUserId(uid)).build());
+            }
+        }
+        Log.d(TAG, String.format("getCurrentAppOnTopEvents() from ActivityManager in %d/ms",
+                System.currentTimeMillis() - startTime));
+        return appOnScreenEvents;
     }
 
     private static void validateAndAddToPeriodList(
@@ -1013,17 +1163,25 @@ public final class DataProcessor {
         packageNameMap.get(packageName).addAll(usagePeriodList);
     }
 
-    /** Returns the start time that gives {@code usagePeriod} the default usage duration. */
+    private static boolean isLastActiveTimeEarlierThanQueryBufferDuration(
+            final AppUsagePeriodOrBuilder appUsagePeriod, final long eventTime) {
+        final long lastActiveTimeMs = appUsagePeriod.hasLastActiveTimeMs()
+                ? appUsagePeriod.getLastActiveTimeMs() : appUsagePeriod.getStartTime();
+        return lastActiveTimeMs + DatabaseUtils.USAGE_QUERY_BUFFER_HOURS < eventTime;
+    }
+
+    /** Returns the start time that gives {@code appUsagePeriod} the default usage duration. */
     private static long getStartTimeForIncompleteUsagePeriod(
-            final AppUsagePeriodOrBuilder usagePeriod) {
-        return usagePeriod.getEndTime() - DEFAULT_USAGE_DURATION_FOR_INCOMPLETE_INTERVAL;
+            final AppUsagePeriodOrBuilder appUsagePeriod) {
+        return appUsagePeriod.getEndTime() - DEFAULT_USAGE_DURATION_FOR_INCOMPLETE_INTERVAL;
     }
 
     /** Returns the end time that gives {@code usagePeriod} the default usage duration. */
     private static long getEndTimeForIncompleteUsagePeriod(
-            final AppUsagePeriodOrBuilder usagePeriod, final long eventTime) {
+            final AppUsagePeriodOrBuilder appUsagePeriod, final long eventTime) {
         return Math.min(
-                usagePeriod.getStartTime() + DEFAULT_USAGE_DURATION_FOR_INCOMPLETE_INTERVAL,
+                appUsagePeriod.getLastActiveTimeMs()
+                        + DEFAULT_USAGE_DURATION_FOR_INCOMPLETE_INTERVAL,
                 eventTime);
     }
 
@@ -1063,7 +1221,8 @@ public final class DataProcessor {
                             .setEventTypes(
                                     Event.ACTIVITY_RESUMED,
                                     Event.ACTIVITY_STOPPED,
-                                    Event.DEVICE_SHUTDOWN
+                                    Event.DEVICE_SHUTDOWN,
+                                    Event.SCREEN_NON_INTERACTIVE
                             )
                             .build();
             events = usageStatsManager.queryEventsWithFilter(usageEventsQuery, callingPackage);
@@ -1081,7 +1240,8 @@ public final class DataProcessor {
 
     @Nullable
     private static List<BatteryHistEntry> getBatteryHistListFromFromStatsService(Context context) {
-        try (BatteryUsageStats batteryUsageStats = getBatteryUsageStats(context)) {
+        try (BatteryUsageStats batteryUsageStats = getBatteryUsageStats(
+                context, /* isFromPeriodJob= */ false)) {
             final List<BatteryEntry> batteryEntryList =
                     generateBatteryEntryListFromBatteryUsageStats(context, batteryUsageStats);
             return convertToBatteryHistEntry(batteryEntryList, batteryUsageStats);
@@ -1323,7 +1483,8 @@ public final class DataProcessor {
     }
 
     @Nullable
-    private static BatteryDiffData insertHourlyUsageDiffDataPerSlot(
+    @VisibleForTesting
+    static BatteryDiffData insertHourlyUsageDiffDataPerSlot(
             final Context context,
             final long startTimestamp,
             final long endTimestamp,
@@ -1386,6 +1547,8 @@ public final class DataProcessor {
             }
 
             BatteryHistEntry selectedBatteryEntry = null;
+            final Set<DataErrorType> dataErrorTypes = new ArraySet<>();
+            final StringBuilder mergedErrorMsg = new StringBuilder();
             final List<BatteryHistEntry> batteryHistEntries = new ArrayList<>();
             for (Map<String, BatteryHistEntry> slotBatteryHistMap : slotBatteryHistoryList) {
                 BatteryHistEntry entry =
@@ -1418,35 +1581,52 @@ public final class DataProcessor {
             for (int i = 0; i < batteryHistEntries.size() - 1; i++) {
                 final BatteryHistEntry currentEntry = batteryHistEntries.get(i);
                 final BatteryHistEntry nextEntry = batteryHistEntries.get(i + 1);
+                final StringBuilder errorMsg = new StringBuilder();
                 foregroundUsageTimeInMs +=
                         getDiffValue(
                                 currentEntry.mForegroundUsageTimeInMs,
-                                nextEntry.mForegroundUsageTimeInMs);
+                                nextEntry.mForegroundUsageTimeInMs,
+                                "foregroundUsageTime", dataErrorTypes, errorMsg);
                 foregroundServiceUsageTimeInMs +=
                         getDiffValue(
                                 currentEntry.mForegroundServiceUsageTimeInMs,
-                                nextEntry.mForegroundServiceUsageTimeInMs);
+                                nextEntry.mForegroundServiceUsageTimeInMs,
+                                "foregroundServiceUsageTime", dataErrorTypes, errorMsg);
                 backgroundUsageTimeInMs +=
                         getDiffValue(
                                 currentEntry.mBackgroundUsageTimeInMs,
-                                nextEntry.mBackgroundUsageTimeInMs);
-                consumePower += getDiffValue(currentEntry.mConsumePower, nextEntry.mConsumePower);
+                                nextEntry.mBackgroundUsageTimeInMs,
+                                "backgroundUsageTime", dataErrorTypes, errorMsg);
+                consumePower +=
+                        getDiffValue(currentEntry.mConsumePower, nextEntry.mConsumePower,
+                                "totalConsumePower", dataErrorTypes, errorMsg);
                 foregroundUsageConsumePower +=
                         getDiffValue(
                                 currentEntry.mForegroundUsageConsumePower,
-                                nextEntry.mForegroundUsageConsumePower);
+                                nextEntry.mForegroundUsageConsumePower,
+                                "foregroundUsageConsumePower", dataErrorTypes, errorMsg);
                 foregroundServiceUsageConsumePower +=
                         getDiffValue(
                                 currentEntry.mForegroundServiceUsageConsumePower,
-                                nextEntry.mForegroundServiceUsageConsumePower);
+                                nextEntry.mForegroundServiceUsageConsumePower,
+                                "foregroundServiceUsageConsumePower", dataErrorTypes, errorMsg);
                 backgroundUsageConsumePower +=
                         getDiffValue(
                                 currentEntry.mBackgroundUsageConsumePower,
-                                nextEntry.mBackgroundUsageConsumePower);
+                                nextEntry.mBackgroundUsageConsumePower,
+                                "backgroundUsageConsumePower", dataErrorTypes, errorMsg);
                 cachedUsageConsumePower +=
                         getDiffValue(
                                 currentEntry.mCachedUsageConsumePower,
-                                nextEntry.mCachedUsageConsumePower);
+                                nextEntry.mCachedUsageConsumePower,
+                                "cachedUsageConsumePower", dataErrorTypes, errorMsg);
+                if (!errorMsg.isEmpty()) {
+                    mergedErrorMsg.append(
+                            String.format("\n\t[Diff] startTime = %d, endTime = %d, tag = {%s} |",
+                                    currentEntry.mTimestamp,
+                                    nextEntry.mTimestamp,
+                                    errorMsg));
+                }
             }
             if (isSystemConsumer(selectedBatteryEntry.mConsumerType)
                     && selectedBatteryEntry.mDrainType == BatteryConsumer.POWER_COMPONENT_SCREEN) {
@@ -1495,7 +1675,9 @@ public final class DataProcessor {
                             getScreenOnTime(
                                     appUsageMap,
                                     selectedBatteryEntry.mUserId,
-                                    selectedBatteryEntry.mPackageName));
+                                    selectedBatteryEntry.mPackageName,
+                                    dataErrorTypes,
+                                    mergedErrorMsg));
             // Ensure the following value will not exceed the threshold.
             // value = background + foregroundService + screen-on
             backgroundUsageTimeInMs =
@@ -1527,6 +1709,11 @@ public final class DataProcessor {
             if (currentBatteryDiffEntry.isSystemEntry()) {
                 systemEntries.add(currentBatteryDiffEntry);
             } else {
+                if (!dataErrorTypes.isEmpty()) {
+                    currentBatteryDiffEntry.setDataMetadata(
+                            new BatteryDiffEntry.DataMetadata(
+                                    new ArrayList<>(dataErrorTypes), mergedErrorMsg.toString()));
+                }
                 appEntries.add(currentBatteryDiffEntry);
             }
         }
@@ -1890,16 +2077,44 @@ public final class DataProcessor {
         return true;
     }
 
-    private static long getDiffValue(long v1, long v2) {
-        return v2 > v1 ? v2 - v1 : 0;
+    private static long getDiffValue(long v1, long v2, String tag,
+            Set<DataErrorType> dataErrorTypes, StringBuilder errorMsgBuilder) {
+        long delta = v2 - v1;
+        if (delta < 0L) {
+            long threshold = FeatureFactory.getFeatureFactory()
+                    .getPowerUsageFeatureProvider().getBatteryUsageResetErrorTimeThresholdMs();
+            if (Math.abs(delta) > threshold) {
+                dataErrorTypes.add(DataErrorType.ERROR_TYPE_UNEXPECTED_RESET);
+                errorMsgBuilder.append(String.format("|[RESET] %s: %d -> %d", tag, v1, v2));
+            }
+            return 0L;
+        }
+        return delta;
     }
 
-    private static double getDiffValue(double v1, double v2) {
-        return v2 > v1 ? v2 - v1 : 0;
-    }
+    private static double getDiffValue(
+            double v1, double v2, String tag,
+            Set<DataErrorType> dataErrorTypes, StringBuilder errorMsgBuilder) {
+        double delta = v2 - v1;
+        if (delta < 0.0) {
+            final double resetThreshold = FeatureFactory.getFeatureFactory()
+                    .getPowerUsageFeatureProvider().getBatteryUsageResetErrorPowerThreshold();
+            if (Math.abs(delta) > resetThreshold) {
+                dataErrorTypes.add(DataErrorType.ERROR_TYPE_UNEXPECTED_RESET);
+                errorMsgBuilder.append(String.format("|[RESET] %s: %.2f -> %.2f", tag, v1, v2));
+            }
+            return 0.0;
+        }
 
-    private static long getCurrentTimeMillis() {
-        return sTestCurrentTimeMillis > 0 ? sTestCurrentTimeMillis : System.currentTimeMillis();
+        final double overCalcPowerDrainThreshold = FeatureFactory.getFeatureFactory()
+                .getPowerUsageFeatureProvider().getBatteryUsageOverCalcPowerDrainThreshold();
+        if (overCalcPowerDrainThreshold > 0 && delta > overCalcPowerDrainThreshold) {
+            dataErrorTypes.add(DataErrorType.ERROR_TYPE_OVER_CALC_POWER_DRAIN_BY_CAPACITY);
+            errorMsgBuilder.append(String.format("|[OVER_CALC_CAP] %s: (%.2f - %.2f) > %.2f",
+                    tag, v2, v1, overCalcPowerDrainThreshold));
+            return 0.0;
+        }
+        return delta;
     }
 
     private static void log(

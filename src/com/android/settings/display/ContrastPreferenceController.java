@@ -27,7 +27,6 @@ import android.content.Context;
 import androidx.annotation.NonNull;
 
 import com.android.settings.R;
-import com.android.settings.accessibility.Flags;
 import com.android.settings.core.BasePreferenceController;
 
 import java.util.Map;
@@ -35,6 +34,7 @@ import java.util.Map;
 /**
  * Controller for {@link ColorContrastFragment}.
  */
+// LINT.IfChange
 public class ContrastPreferenceController extends BasePreferenceController {
 
     public ContrastPreferenceController(@NonNull Context context, @NonNull String preferenceKey) {
@@ -43,7 +43,7 @@ public class ContrastPreferenceController extends BasePreferenceController {
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.enableColorContrastControl() ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
+        return AVAILABLE;
     }
 
     @Override
@@ -58,3 +58,4 @@ public class ContrastPreferenceController extends BasePreferenceController {
         return mContext.getString(mContrastLevelToResId.get(toContrastLevel(contrastLevel)));
     }
 }
+// LINT.ThenChange(ColorContrastApiScreen.java)

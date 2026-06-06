@@ -23,7 +23,6 @@ import android.annotation.UserIdInt;
 import android.app.Activity;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.EnforcingAdmin;
-import android.content.ComponentName;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Process;
@@ -171,7 +170,7 @@ public final class ActionDisabledByAdminDialogHelper {
 
     /** Updates the dialog view to show information about a restriction set by the given admin. */
     public void updateDialog(@Nullable String restriction, @Nullable EnforcingAdmin admin) {
-        if (mEnforcingAdmin.equals(admin) && Objects.equals(mRestriction, restriction)) {
+        if (Objects.equals(mEnforcingAdmin, admin) && Objects.equals(mRestriction, restriction)) {
             return;
         }
         mEnforcingAdmin = admin;
@@ -181,28 +180,14 @@ public final class ActionDisabledByAdminDialogHelper {
 
     private void initializeDialogViews(View root, EnforcedAdmin enforcedAdmin, int userId,
             String restriction) {
-        ComponentName admin = enforcedAdmin.component;
-        if (admin == null) {
+        if (enforcedAdmin.component == null) {
             return;
         }
 
         mActionDisabledByAdminController.updateEnforcedAdmin(enforcedAdmin, userId);
         setAdminSupportIcon(root);
-
-        if (isNotCurrentUserOrProfile(admin, userId)) {
-            admin = null;
-        }
-
         setAdminSupportTitle(root, restriction);
-
-        final UserHandle user;
-        if (userId == UserHandle.USER_NULL) {
-            user = null;
-        } else {
-            user = UserHandle.of(userId);
-        }
-
-        setAdminSupportDetails(mActivity, root, new EnforcedAdmin(admin, user));
+        setAdminSupportDetails(mActivity, root, enforcedAdmin);
     }
 
     private void initializeDialogViews(
@@ -214,11 +199,6 @@ public final class ActionDisabledByAdminDialogHelper {
         setAdminSupportIcon(root);
         setAdminSupportTitle(root, restriction);
         setAdminSupportDetails(mActivity, root, enforcingAdmin);
-    }
-
-    private boolean isNotCurrentUserOrProfile(ComponentName admin, int userId) {
-        return !RestrictedLockUtilsInternal.isAdminInCurrentUserOrProfile(mActivity, admin)
-                || !RestrictedLockUtils.isCurrentUserOrProfile(mActivity, userId);
     }
 
     void setAdminSupportIcon(View root) {

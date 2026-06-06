@@ -16,7 +16,10 @@
 
 package com.android.settings.connecteddevice.display
 
+import android.app.ActivityManager.LOCK_TASK_MODE_LOCKED
 import android.app.Application
+import android.app.TaskStackListener
+import android.hardware.display.DisplayManager
 import android.provider.Settings
 import android.view.Display
 import android.view.Display.DEFAULT_DISPLAY
@@ -30,7 +33,11 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentCaptor
+import org.mockito.Captor
 import org.mockito.Mock
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.verify
 
 /** Unit test for [DisplayPreferenceViewModel] */
 @RunWith(AndroidJUnit4::class)
@@ -41,21 +48,32 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Mock private lateinit var uiStateObserver: Observer<DisplayPreferenceViewModel.DisplayUiState>
 
-    private lateinit var application: Application
+    @Captor private lateinit var taskStackListenerCaptor: ArgumentCaptor<TaskStackListener>
+
     private lateinit var viewModel: DisplayPreferenceViewModel
+    private lateinit var application: Application
 
     @Before
     override fun setUp() {
         super.setUp()
         application = ApplicationProvider.getApplicationContext()
-
-        viewModel = DisplayPreferenceViewModel(application, mMockedInjector)
-        viewModel.uiState.observeForever(uiStateObserver)
     }
 
     @After
     fun tearDown() {
         viewModel.uiState.removeObserver(uiStateObserver)
+    }
+
+    private fun setupViewModel() {
+        viewModel =
+            DisplayPreferenceViewModel(
+                application,
+                mMockedInjector,
+                mActivityManager,
+                mActivityTaskManager,
+                mDevicePolicyManager,
+            )
+        viewModel.uiState.observeForever(uiStateObserver)
     }
 
     private fun setMirroringMode(enable: Boolean) {
@@ -78,6 +96,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Test
     fun init_loadsEnabledDisplaysAndSetsDefaultDisplay() {
+        setupViewModel()
         val state = viewModel.uiState.value!!
 
         assertThat(state.enabledDisplays).hasSize(2)
@@ -89,7 +108,8 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
-    fun mirrorModeSettingChanged_updatesUiState() {
+    fun mirrorModeSettingChanged_updatesUiState_isMirroring() {
+        setupViewModel()
         assertThat(viewModel.uiState.value!!.isMirroring).isFalse()
 
         setMirroringMode(true)
@@ -102,7 +122,69 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
+    fun mirrorModeSettingChanged_lockTaskModeLocked_isMirroringIsTrue() {
+        setupViewModel()
+        verify(mActivityTaskManager).registerTaskStackListener(taskStackListenerCaptor.capture())
+        setMirroringMode(true)
+        assertThat(viewModel.uiState.value!!.isMirroring).isTrue()
+
+        taskStackListenerCaptor.value.onLockTaskModeChanged(LOCK_TASK_MODE_LOCKED)
+        mHandler.flush()
+        setMirroringMode(false)
+
+        assertThat(viewModel.uiState.value!!.isMirroring).isTrue()
+    }
+
+    @Test
+    fun mirrorModeSettingChanged_updatesUiState_showIncludeDefaultDisplayInTopologyPref() {
+        setupViewModel()
+        assertThat(viewModel.uiState.value!!.showIncludeDefaultDisplayInTopologyPref).isTrue()
+
+        setMirroringMode(true)
+
+        assertThat(viewModel.uiState.value!!.showIncludeDefaultDisplayInTopologyPref).isFalse()
+
+        setMirroringMode(false)
+
+        assertThat(viewModel.uiState.value!!.showIncludeDefaultDisplayInTopologyPref).isTrue()
+    }
+
+    @Test
+    fun mirrorModeSettingChanged_notProjectedMode_showIncludeDefaultDisplayInTopologyPref_false() {
+        setupViewModel()
+        doReturn(false).`when`(mMockedInjector).isProjectedModeEnabled()
+        setMirroringMode(false)
+
+        assertThat(viewModel.uiState.value!!.showIncludeDefaultDisplayInTopologyPref).isFalse()
+    }
+
+    @Test
+    fun initialLockTaskModeLockedupdatesUiState() {
+        doReturn(LOCK_TASK_MODE_LOCKED).`when`(mActivityManager).lockTaskModeState
+        setupViewModel()
+
+        assertThat(viewModel.uiState.value!!.lockTaskPolicyInfo.lockTaskMode)
+            .isEqualTo(LOCK_TASK_MODE_LOCKED)
+        assertThat(viewModel.uiState.value!!.isMirroring).isTrue()
+        assertThat(viewModel.uiState.value!!.showIncludeDefaultDisplayInTopologyPref).isFalse()
+    }
+
+    @Test
+    fun lockTaskModeChanged_updatesUiState() {
+        setupViewModel()
+        verify(mActivityTaskManager).registerTaskStackListener(taskStackListenerCaptor.capture())
+        taskStackListenerCaptor.value.onLockTaskModeChanged(LOCK_TASK_MODE_LOCKED)
+        mHandler.flush()
+
+        assertThat(viewModel.uiState.value!!.lockTaskPolicyInfo.lockTaskMode)
+            .isEqualTo(LOCK_TASK_MODE_LOCKED)
+        assertThat(viewModel.uiState.value!!.isMirroring).isTrue()
+        assertThat(viewModel.uiState.value!!.showIncludeDefaultDisplayInTopologyPref).isFalse()
+    }
+
+    @Test
     fun includeDefaultDisplayInTopologySettingChanged_updatesUiState() {
+        setupViewModel()
         assertThat(viewModel.uiState.value!!.includeDefaultDisplayInTopology).isFalse()
 
         setIncludeDefaultDisplayInTopology(true)
@@ -116,6 +198,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Test
     fun updateSelectedDisplay_selectedDisplayUpdated() {
+        setupViewModel()
         viewModel.updateSelectedDisplay(123)
 
         val state = viewModel.uiState.value!!
@@ -124,6 +207,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Test
     fun updateEnabledDisplays_includeBuiltinDisplay_selectedDisplayIdKept_enabledDisplaysUpdated() {
+        setupViewModel()
         val primaryDisplayId = mDisplayTopology.primaryDisplayId
         includeBuiltinDisplay()
 
@@ -138,6 +222,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Test
     fun updateEnabledDisplays_excludeNonConnectedDisplaysAndNotDefaultDisplay() {
+        setupViewModel()
         val initialState = viewModel.uiState.value!!
         assertThat(initialState.enabledDisplays).hasSize(2)
 
@@ -153,6 +238,8 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
                 listOf(mode),
                 DisplayIsEnabled.YES,
                 /* isConnectedDisplay= */ false,
+                /* rotation= */ 0,
+                /* isHdrSupported= */ true,
             )
         )
         updateDisplaysAndTopology(updatedEnabledDisplays)
@@ -165,6 +252,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Test
     fun updateEnabledDisplays_excludeNonEnabledDisplaysAndNotDefaultDisplay() {
+        setupViewModel()
         val initialState = viewModel.uiState.value!!
         assertThat(initialState.enabledDisplays).hasSize(2)
 
@@ -180,6 +268,8 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
                 listOf(mode),
                 DisplayIsEnabled.NO,
                 /* isConnectedDisplay= */ true,
+                /* rotation= */ 0,
+                /* isHdrSupported= */ true,
             )
         )
         updateDisplaysAndTopology(updatedEnabledDisplays)
@@ -192,6 +282,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
 
     @Test
     fun updateEnabledDisplays_removeSelectedDisplay_selectedDisplayUpdated() {
+        setupViewModel()
         val initialState = viewModel.uiState.value!!
         assertThat(initialState.enabledDisplays).hasSize(2)
 
@@ -206,5 +297,35 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
         assertThat(state.enabledDisplays).hasSize(1)
         assertThat(state.enabledDisplays.keys).containsExactly(updatedEnabledDisplays[0].id)
         assertThat(state.selectedDisplayId).isEqualTo(mDisplayTopology.primaryDisplayId)
+    }
+
+    @Test
+    fun updateUserHdrPreference_callsInjectorAndUpdatesDisplays() {
+        setupViewModel()
+        val displayId = EXTERNAL_DISPLAY_ID
+
+        viewModel.updateUserHdrPreference(displayId, true)
+
+        verify(mMockedInjector)
+            .setUserHdrPreference(displayId, DisplayManager.HDR_PREFERENCE_HDR_ALLOWED)
+        val display = viewModel.uiState.value!!.enabledDisplays[displayId]!!
+        assertThat(display.hdrPreference).isEqualTo(DisplayManager.HDR_PREFERENCE_HDR_ALLOWED)
+    }
+
+    @Test
+    fun updateUserHdrPreference_disableHdr_callsInjectorAndUpdatesDisplays() {
+        setupViewModel()
+        val displayId = EXTERNAL_DISPLAY_ID
+
+        // Action: update user HDR preference to disable
+        viewModel.updateUserHdrPreference(displayId, /* enable= */ false)
+
+        // Verify injector is called with SDR_ONLY preference
+        verify(mMockedInjector)
+            .setUserHdrPreference(displayId, DisplayManager.HDR_PREFERENCE_SDR_ONLY)
+
+        // Verify UI state is updated with the new preference
+        val display = viewModel.uiState.value!!.enabledDisplays[displayId]!!
+        assertThat(display.hdrPreference).isEqualTo(DisplayManager.HDR_PREFERENCE_SDR_ONLY)
     }
 }

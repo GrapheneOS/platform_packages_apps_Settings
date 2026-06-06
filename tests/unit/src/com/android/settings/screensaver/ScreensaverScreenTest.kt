@@ -47,6 +47,7 @@ class ScreensaverScreenTest : SettingsCatalystTestCase() {
     private val dreamBackend: DreamBackend = mock(DreamBackend::class.java)
     private var dreamEnabled = false
     private var activeDreamName = DREAM_NAME
+    private var activeDreamsCount = 1
 
     override val preferenceScreenCreator =
         ScreensaverScreen(context).also {
@@ -72,12 +73,24 @@ class ScreensaverScreenTest : SettingsCatalystTestCase() {
                 override fun dreamOn(context: Context, activeDreamName: CharSequence) =
                     getSummaryOnWithDreamName(activeDreamName)
 
+                override fun dreamOnMultiple(
+                    context: Context,
+                    activeDreamName: CharSequence,
+                    extraCount: Int,
+                ) = getSummaryOnWithMultipleDreams(activeDreamName, extraCount)
+
                 override fun dreamOffBedtime(context: Context) = SCREENSAVER_SUMMARY_OFF_BEDTIME
             }
         )
         settingsStore.stub {
             on { getString(SCREENSAVER_COMPONENTS) } doAnswer { activeDreamName }
             on { getBoolean(SCREENSAVER_ENABLED) } doAnswer { dreamEnabled }
+        }
+        dreamBackend.stub {
+            on { activeDreams } doAnswer
+                {
+                    List(activeDreamsCount) { android.content.ComponentName("pkg", "comp$it") }
+                }
         }
     }
 
@@ -162,11 +175,31 @@ class ScreensaverScreenTest : SettingsCatalystTestCase() {
             .isEqualTo(getSummaryOnWithDreamName(DREAM_NAME_2))
     }
 
+    @Test
+    fun getSummary_onActiveDreamChanged_multiple() {
+        mockResources.stub {
+            on { getBoolean(config_dreamsDisabledByAmbientModeSuppressionConfig) } doReturn false
+        }
+
+        dreamBackend.stub {
+            on { isEnabled } doReturn true
+            on { activeDreamName } doReturn DREAM_NAME
+        }
+
+        activeDreamName = DREAM_NAME
+        activeDreamsCount = 2
+
+        assertThat(preferenceScreenCreator.getSummary(context))
+            .isEqualTo(getSummaryOnWithMultipleDreams(DREAM_NAME, 1))
+    }
+
     private fun getSummaryOnWithDreamName(dreamName: CharSequence) =
         SCREENSAVER_SUMMARY_ON + dreamName
 
-    @Test
-    override fun migration() {}
+    private fun getSummaryOnWithMultipleDreams(dreamName: CharSequence, extraCount: Int) =
+        "On / $dreamName and $extraCount more"
+
+    @Test override fun migration() {}
 
     private companion object {
         const val SCREENSAVER_SUMMARY_OFF = "screensaver_summary_dream_off"

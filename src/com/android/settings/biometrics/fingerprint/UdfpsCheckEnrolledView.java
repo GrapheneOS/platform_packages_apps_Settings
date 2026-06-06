@@ -17,6 +17,7 @@
 package com.android.settings.biometrics.fingerprint;
 
 import android.content.Context;
+import android.graphics.Point;
 import android.graphics.Rect;
 import android.graphics.RectF;
 import android.hardware.fingerprint.FingerprintSensorPropertiesInternal;
@@ -26,8 +27,10 @@ import android.util.RotationUtils;
 import android.view.DisplayInfo;
 import android.view.MotionEvent;
 import android.view.Surface;
+import android.view.accessibility.AccessibilityManager;
 import android.widget.ImageView;
 import android.widget.RelativeLayout;
+import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -42,17 +45,20 @@ import com.android.systemui.biometrics.shared.model.UdfpsOverlayParams;
 public class UdfpsCheckEnrolledView extends RelativeLayout {
     private static final String TAG = "UdfpsCheckEnrolledView";
     @NonNull
+    private final AccessibilityManager mAccessibilityManager;
+    @NonNull
     private final UdfpsFingerprintDrawable mFingerprintDrawable;
     private ImageView mFingerprintView;
+    private TextView mAccessibilityAnnouncer;
     private UdfpsUtils mUdfpsUtils;
 
     private @Nullable Rect mSensorRect;
     private @Nullable UdfpsOverlayParams mOverlayParams;
     private @Nullable FingerprintSensorPropertiesInternal mSensorProperties;
 
-
     public UdfpsCheckEnrolledView(@NonNull Context context, @Nullable AttributeSet attrs) {
         super(context, attrs);
+        mAccessibilityManager = getContext().getSystemService(AccessibilityManager.class);
         mFingerprintDrawable = new UdfpsFingerprintDrawable(mContext, attrs);
         mUdfpsUtils = new UdfpsUtils();
     }
@@ -66,6 +72,53 @@ public class UdfpsCheckEnrolledView extends RelativeLayout {
             if (event.getAction() == MotionEvent.ACTION_DOWN) {
                 Log.d(TAG, "Fingerprint view touched!");
                 return true;
+            }
+            return false;
+        });
+        mAccessibilityAnnouncer = findViewById(R.id.udfps_check_enrolled_accessibility_announcer);
+        mAccessibilityManager.addAccessibilityStateChangeListener(
+                new AccessibilityManager.AccessibilityStateChangeListener() {
+                    @Override
+                    public void onAccessibilityStateChanged(boolean enabled) {
+                        Log.d(TAG, "onAccessibilityStateChanged enabled=" + enabled);
+                        if (enabled) {
+                            setHoverListener();
+                        } else {
+                            setOnHoverListener(null);
+                        }
+                    }
+                });
+        if (mAccessibilityManager.isEnabled()) {
+            setHoverListener();
+        } else {
+            setOnHoverListener(null);
+        }
+    }
+
+    private void setHoverListener() {
+        setOnHoverListener((v, event) -> {
+            if (mOverlayParams == null) {
+                return false;
+            }
+
+            // Map the touch to portrait mode if the device is in
+            // landscape mode.
+            final Point scaledTouch =
+                    mUdfpsUtils.getTouchInNativeCoordinates(
+                            event.getPointerId(0),
+                            event, mOverlayParams);
+
+            if (mUdfpsUtils.isWithinSensorArea(event.getPointerId(0), event,
+                    mOverlayParams)) {
+                return false;
+            }
+
+            final String theStr = mUdfpsUtils.onTouchOutsideOfSensorArea(
+                    mAccessibilityManager.isTouchExplorationEnabled(),
+                    getContext(),
+                    scaledTouch.x, scaledTouch.y, mOverlayParams);
+            if (theStr != null && mAccessibilityAnnouncer != null) {
+                mAccessibilityAnnouncer.setText(theStr);
             }
             return false;
         });

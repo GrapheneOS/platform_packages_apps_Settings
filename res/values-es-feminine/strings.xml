@@ -16,10 +16,18 @@
 
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="wifi_conflict_dialog_message" msgid="3192435395074097168">"Estás conectada a una red <xliff:g id="SHARED_0">%1$s</xliff:g> con el mismo nombre. Cuando cambies, te desconectarás de la red <xliff:g id="SHARED_1">%2$s</xliff:g> y te volverás a conectar a la red <xliff:g id="PRIVATE">%3$s</xliff:g>. Puede que temporalmente no tengas conexión a Internet."</string>
+    <string name="show_dev_on" msgid="2840850085134853754">"Ahora eres desarrolladora"</string>
+    <string name="show_dev_already" msgid="7041756429707644630">"No hace falta, ya eres desarrolladora."</string>
+    <string name="modifier_keys_reset_message" msgid="5236994817619936058">"¿Estás segura de que quieres restablecer todas las teclas modificadoras a sus valores predeterminados?"</string>
+    <string name="vpn_replace_always_on_vpn_disable_message" msgid="4299175336198481106">"Ya estás conectada a una red VPN siempre activada. Si te conectas a otra, esta sustituirá a la VPN actual y se desactivará el modo de VPN siempre activada."</string>
     <string name="vpn_replace_vpn_message" msgid="1094297700371463386">"Ya estás conectada a una red VPN. Si te conectas a otra, esta sustituirá a la VPN actual."</string>
     <string name="vpn_lockdown_summary" msgid="4700625960550559029">"Selecciona un perfil de VPN para permanecer conectada de forma continua. Solo se permitirá el tráfico de red cuando estés conectada a esta red VPN."</string>
     <string name="vpn_disconnected" msgid="7694522069957717501">"Desconectada de la VPN"</string>
     <string name="user_owner" msgid="2079206733011361994">"Propietaria"</string>
     <string name="user_admin" msgid="4024553191395768119">"Administradora"</string>
+    <string name="user_revoke_admin_for_self_confirm_title" msgid="5661292626700927475">"¿Seguro que quieres quitarte los privilegios de administradora?"</string>
+    <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Eres la única administradora de este dispositivo, por lo que tu perfil de usuaria no se puede eliminar. Si quieres eliminarlo, puedes asignar el rol de administración a otro/a usuario/a o borrar todos los datos del dispositivo yendo a Sistema &gt; Opciones de restablecimiento &gt; Volver al estado de fábrica (borrar todo)."</string>
+    <string name="user_revoke_last_admin_message" msgid="8342553797960950789">"Solo tú tienes acceso de administrador de este dispositivo. Si ya no quieres ser administradora, primero debes asignar ese rol a otro usuario."</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Estoy lista"</string>
+    <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Debes verificar que eres la madre"</string>
 </resources>

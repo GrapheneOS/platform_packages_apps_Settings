@@ -16,7 +16,10 @@
 
 package com.android.settings.users;
 
+import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.flags.Flags;
 import android.content.Context;
 import android.content.pm.UserInfo;
 import android.os.UserHandle;
@@ -42,7 +45,13 @@ public class UserCapabilities {
     boolean mDisallowAddUser;
     boolean mDisallowAddUserSetByAdmin;
     boolean mDisallowSwitchUser;
+    // TODO(b/414733570): Remove when cleaning up Flags.policyTransparencyRefactorEnabled() and
+    //  all callers are updated to use mDisallowAddUserEnforcementInfo.
     RestrictedLockUtils.EnforcedAdmin mEnforcedAdmin;
+    // PolicyEnforcementInfo contains the information about user restriction both set by admins
+    // or system entities.
+    PolicyEnforcementInfo mDisallowAddUserRestrictionEnforcementInfo;
+    PolicyEnforcementInfo mDisallowSwitchUserRestrictionEnforcementInfo;
 
     private UserCapabilities() {
     }
@@ -67,7 +76,7 @@ public class UserCapabilities {
         boolean offerRestricted =
                 context.getResources().getBoolean(R.bool.config_offer_restricted_profiles);
         caps.mCanAddRestrictedProfile =
-                offerRestricted && !dpm.isDeviceManaged() && userManager.isUserTypeEnabled(
+                offerRestricted && !dpm.isDeviceManaged() && userManager.isUserTypeSupported(
                         UserManager.USER_TYPE_FULL_RESTRICTED);
         caps.mUserSwitchingUiEnabled = context.getResources().getBoolean(
                 com.android.internal.R.bool.config_allowChangeUserSwitcherEnabled);
@@ -81,19 +90,14 @@ public class UserCapabilities {
         final UserInfo myUserInfo = userManager.getUserInfo(UserHandle.myUserId());
         mIsAdmin = myUserInfo.isAdmin();
 
-        mEnforcedAdmin = RestrictedLockUtilsInternal.checkIfRestrictionEnforced(context,
-                UserManager.DISALLOW_ADD_USER, UserHandle.myUserId());
-        final boolean hasBaseUserRestriction = RestrictedLockUtilsInternal.hasBaseUserRestriction(
-                context, UserManager.DISALLOW_ADD_USER, UserHandle.myUserId());
-        mDisallowAddUserSetByAdmin = mEnforcedAdmin != null && !hasBaseUserRestriction;
-        mDisallowAddUser = (mEnforcedAdmin != null || hasBaseUserRestriction);
+        updateAddUserRestriction(context);
+
         mUserSwitcherEnabled = userManager.isUserSwitcherEnabled();
         mCanAddUser = true;
         if (!mIsAdmin
-                || UserManager.getMaxSupportedUsers() < 2
                 || !UserManager.supportsMultipleUsers()
                 || mDisallowAddUser
-                || (!userManager.isUserTypeEnabled(UserManager.USER_TYPE_FULL_SECONDARY)
+                || (!userManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_SECONDARY)
                     && !mCanAddRestrictedProfile)) {
             mCanAddUser = false;
         }
@@ -104,9 +108,9 @@ public class UserCapabilities {
                 !mIsGuest
                         && !mDisallowAddUser
                         && canAddUsersWhenLocked
-                        && userManager.isUserTypeEnabled(UserManager.USER_TYPE_FULL_GUEST)
+                        && userManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_GUEST)
                         && !isGuestEphemeralAndUnswitchable(context);
-        mDisallowSwitchUser = userManager.hasUserRestriction(UserManager.DISALLOW_USER_SWITCH);
+        updateSwitchUserRestriction(context);
     }
 
     public boolean isAdmin() {
@@ -156,5 +160,48 @@ public class UserCapabilities {
                 ", mUserSwitchingUiEnabled=" + mUserSwitchingUiEnabled +
                 ", mUserSwitcherEnabled=" + mUserSwitcherEnabled +
                 '}';
+    }
+
+    private void updateAddUserRestriction(Context context) {
+        if (Flags.policyTransparencyRefactorEnabled()) {
+            DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+            if (dpm == null) {
+                return;
+            }
+            String identifier = DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                    UserManager.DISALLOW_ADD_USER);
+            PolicyEnforcementInfo policyEnforcementInfo = dpm.getEnforcingAdminsForPolicy(
+                    identifier, UserHandle.myUserId());
+            // policyEnforcementInfo contains both the base restrictions (system enforced) and
+            // admin restrictions.
+            mDisallowAddUser = !policyEnforcementInfo.getAllAdmins().isEmpty();
+            mDisallowAddUserSetByAdmin =
+                    mDisallowAddUser && !policyEnforcementInfo.isOnlyEnforcedBySystem();
+            mDisallowAddUserRestrictionEnforcementInfo = policyEnforcementInfo;
+        } else {
+            mEnforcedAdmin = RestrictedLockUtilsInternal.checkIfRestrictionEnforced(context,
+                    UserManager.DISALLOW_ADD_USER, UserHandle.myUserId());
+            final boolean hasBaseUserRestriction = RestrictedLockUtilsInternal.hasBaseUserRestriction(
+                    context, UserManager.DISALLOW_ADD_USER, UserHandle.myUserId());
+            mDisallowAddUserSetByAdmin = mEnforcedAdmin != null && !hasBaseUserRestriction;
+            mDisallowAddUser = (mEnforcedAdmin != null || hasBaseUserRestriction);
+        }
+    }
+
+    private void updateSwitchUserRestriction(Context context) {
+        if (Flags.policyTransparencyRefactorEnabled()) {
+            DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+            if (dpm == null) {
+                return;
+            }
+            PolicyEnforcementInfo policyEnforcementInfo = dpm.getEnforcingAdminsForPolicy(
+                    DevicePolicyIdentifiers.getIdentifierForUserRestriction(
+                            UserManager.DISALLOW_USER_SWITCH), UserHandle.myUserId());
+            mDisallowSwitchUser = !policyEnforcementInfo.getAllAdmins().isEmpty();
+            mDisallowSwitchUserRestrictionEnforcementInfo = policyEnforcementInfo;
+        } else {
+            UserManager userManager = context.getSystemService(UserManager.class);
+            mDisallowSwitchUser = userManager.hasUserRestriction(UserManager.DISALLOW_USER_SWITCH);
+        }
     }
 }

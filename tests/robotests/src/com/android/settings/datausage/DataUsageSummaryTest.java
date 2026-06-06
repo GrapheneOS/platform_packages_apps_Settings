@@ -75,7 +75,9 @@ public class DataUsageSummaryTest {
     @Before
     public void setUp() {
         doReturn(mUserManager).when(mContext).getSystemService(UserManager.class);
-        doReturn(false).when(mUserManager).isGuestUser();
+        doReturn(true).when(mUserManager).isAdminUser();
+        doReturn(false).when(mUserManager).hasUserRestriction(
+                UserManager.DISALLOW_CONFIG_MOBILE_NETWORKS);
 
         ShadowUserManager.getShadow().setIsAdminUser(true);
 
@@ -191,5 +193,17 @@ public class DataUsageSummaryTest {
         mDataUsageSummary.onCreate(null);
 
         verify(mDataUsageSummary).finish();
+    }
+
+    @Test
+    public void onCreate_hsuAppManagementFlagOn_doesNotFinish() {
+        // Verify that when headless system user mode is enabled, the settings page
+        // loads successfully for the system user to allow managing HSU apps' data usage.
+        ShadowUserManager.getShadow().setHeadlessSystemUserMode(true);
+        doReturn(false).when(mUserManager).isGuestUser();
+
+        mDataUsageSummary.onCreate(null);
+
+        verify(mDataUsageSummary, never()).finish();
     }
 }

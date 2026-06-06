@@ -17,18 +17,38 @@
 package com.android.settings.core
 
 import android.content.Context
+import android.content.Intent
 import androidx.annotation.StringRes
 import androidx.fragment.app.Fragment
 import com.android.settings.CatalystFragment
+import com.android.settings.utils.makeLaunchpadIntent
 import com.android.settingslib.core.instrumentation.Instrumentable
+import com.android.settingslib.metadata.CatalystFlagProviderFactory
+import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA_LAUNCH_SCREEN
 import com.android.settingslib.preference.PreferenceScreenCreator
 
 /** Mixin for settings preference screen. */
 interface PreferenceScreenMixin : PreferenceScreenCreator, Instrumentable {
 
-    override fun isIndexable(context: Context) = false
+    override val indexable
+        get() = false
 
     override fun fragmentClass(): Class<out Fragment>? = CatalystFragment::class.java
+
+    override fun getLaunchIntent(context: Context, metadata: PreferenceMetadata?): Intent? {
+        return if (
+            CatalystFlagProviderFactory.catalystUseKeyParameters() && keyParameters != null
+        ) {
+            makeLaunchpadIntent(context, key, keyParameters!!, metadata?.key).apply {
+                getLaunchScreenExtra(context)?.let { putExtra(EXTRA_LAUNCH_SCREEN, it) }
+            }
+        } else if (arguments != null) {
+            makeLaunchpadIntent(context, key, arguments!!, metadata?.key)
+        } else {
+            makeLaunchpadIntent(context, key, metadata?.key)
+        }
+    }
 
     /**
      * A string resource indicates the menu item that should be highlighted on settings home menu.

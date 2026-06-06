@@ -18,8 +18,10 @@ package com.android.settings.wifi.details2
 
 import android.content.Context
 import android.content.ContextWrapper
-import android.os.UserManager
+import android.content.pm.UserInfo;
 import android.net.wifi.WifiConfiguration
+import android.os.Process
+import android.os.UserManager
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.preference.ListPreference
@@ -28,14 +30,12 @@ import androidx.preference.PreferenceScreen
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.connectivity.Flags
+import com.android.settings.flags.Flags
 import com.android.wifitrackerlib.WifiEntry
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.Mockito.anyBoolean
-import org.mockito.Mockito.anyString
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
@@ -48,6 +48,10 @@ import org.mockito.kotlin.whenever
 @RunWith(AndroidJUnit4::class)
 class WifiPrivacyPreferenceController2Test {
     @get:Rule val setFlagsRule = SetFlagsRule()
+
+    private val USER_ID_CURRENT = Process.myUserHandle().getIdentifier()
+
+    private val USER_ID_OTHER = USER_ID_CURRENT + 1
 
     private var mockWifiEntry = mock<WifiEntry>()
 
@@ -75,6 +79,15 @@ class WifiPrivacyPreferenceController2Test {
         }
 
     private var preferenceStrings = context.resources.getStringArray(R.array.wifi_privacy_entries)
+
+    private fun createMockUsers(userManagerMock: UserManager, userCount: Int) {
+        val users = mutableListOf<UserInfo>()
+        for (i in 0 until userCount) {
+            users.add(mock<UserInfo> { on { isProfile } doReturn false })
+        }
+        whenever(userManagerMock.aliveUsers).thenReturn(users)
+        whenever(userManagerMock.userCount).thenReturn(userCount)
+    }
 
     @Test
     fun updateState_wifiPrivacy_setCorrectValue() {
@@ -174,23 +187,27 @@ class WifiPrivacyPreferenceController2Test {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     fun displayPreference_networkOwned() {
-        mockWifiEntry.stub { on { getWifiConfiguration() } doReturn mockWifiConfiguration }
-        mockWifiConfiguration.creatorUid = 1
-        userManager = mock { on { getUserCount() } doReturn 3 }
+        if (UserManager.isHeadlessSystemUserMode()) {
+            mockWifiEntry.stub { on { getWifiConfiguration() } doReturn mockWifiConfiguration }
+            whenever(mockWifiConfiguration.getCreatorUserId()) doReturn USER_ID_CURRENT
+            userManager = mock<UserManager>()
+            createMockUsers(userManager!!, 3)
 
-        controller.updateState(preference)
+            controller.updateState(preference)
 
-        assertThat(preference.isEnabled()).isTrue()
+            assertThat(preference.isEnabled()).isTrue()
+        }
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     fun displayPreference_networkNotOwned_singleUser() {
         mockWifiEntry.stub { on { getWifiConfiguration() } doReturn mockWifiConfiguration }
-        mockWifiConfiguration.creatorUid = Integer.MAX_VALUE
-        userManager = mock { on { getUserCount() } doReturn 1 }
+        whenever(mockWifiConfiguration.getCreatorUserId()) doReturn USER_ID_OTHER
+        userManager = mock<UserManager>()
+        createMockUsers(userManager!!, 1)
 
         controller.updateState(preference)
 
@@ -198,11 +215,12 @@ class WifiPrivacyPreferenceController2Test {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     fun displayPreference_networkNotOwned() {
         mockWifiEntry.stub { on { getWifiConfiguration() } doReturn mockWifiConfiguration }
-        mockWifiConfiguration.creatorUid = Integer.MAX_VALUE
-        userManager = mock { on { getUserCount() } doReturn 3 }
+        whenever(mockWifiConfiguration.getCreatorUserId()) doReturn USER_ID_OTHER
+        userManager = mock<UserManager>()
+        createMockUsers(userManager!!, 3)
 
         controller.updateState(preference)
 

@@ -38,9 +38,11 @@ import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
 
 import com.android.internal.logging.nano.MetricsProto;
+import com.android.settings.R;
 import com.android.settings.applications.AppStateBaseBridge;
 import com.android.settings.datausage.AppStateDataUsageBridge.DataUsageState;
 import com.android.settings.testutils.FakeFeatureFactory;
+import com.android.settings.testutils.shadow.ShadowDataUsageUtils;
 import com.android.settings.testutils.shadow.ShadowRestrictedLockUtils;
 import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal;
 import com.android.settingslib.applications.ApplicationsState;
@@ -63,6 +65,7 @@ import java.util.ArrayList;
 @Config(shadows = {
         ShadowRestrictedLockUtils.class,
         ShadowRestrictedLockUtilsInternal.class,
+        ShadowDataUsageUtils.class,
         UnrestrictedDataAccessPreferenceControllerTest.ShadowAppStateBaseBridge.class
 })
 public class UnrestrictedDataAccessPreferenceControllerTest {
@@ -100,6 +103,22 @@ public class UnrestrictedDataAccessPreferenceControllerTest {
         final int uid = Process.FIRST_APPLICATION_UID - 10;
         final AppEntry entry = createAppEntry(uid);
         assertThat(UnrestrictedDataAccessPreferenceController.shouldAddPreference(entry)).isFalse();
+    }
+
+    @Test
+    public void displayPreference_whenMobileDataCapable_setTitleUnrestrictedDataSaver() {
+        ShadowDataUsageUtils.IS_MOBILE_DATA_SUPPORTED = true;
+        final PreferenceScreen screen = mock(PreferenceScreen.class);
+        mController.displayPreference(screen);
+        verify(screen).setTitle(R.string.unrestricted_data_saver);
+    }
+
+    @Test
+    public void displayPreference_whenNotMobileDataCapable_setTitleUnrestrictedDataSaverWifiOnly() {
+        ShadowDataUsageUtils.IS_MOBILE_DATA_SUPPORTED = false;
+        final PreferenceScreen screen = mock(PreferenceScreen.class);
+        mController.displayPreference(screen);
+        verify(screen).setTitle(R.string.unrestricted_data_saver_wifi_only);
     }
 
     @Test

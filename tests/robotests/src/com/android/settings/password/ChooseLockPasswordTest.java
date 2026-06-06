@@ -46,10 +46,12 @@ import android.app.admin.PasswordMetrics;
 import android.app.admin.PasswordPolicy;
 import android.content.Intent;
 import android.os.Looper;
+import android.os.SystemClock;
 import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.View;
+import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.TextView;
 
@@ -60,6 +62,10 @@ import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment;
 import com.android.settings.password.ChooseLockPassword.IntentBuilder;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingScreen;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
@@ -67,6 +73,7 @@ import com.android.settings.testutils.shadow.ShadowUtils;
 import com.android.settings.widget.ScrollToParentEditText;
 import com.android.settingslib.widget.theme.flags.Flags;
 
+import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupdesign.GlifLayout;
 
 import org.junit.After;
@@ -190,6 +197,19 @@ public class ChooseLockPasswordTest {
     }
 
     @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
+    public void intentBuilder_setForSupervisionReset_shouldAddExtra() {
+        Intent intent = new IntentBuilder(application)
+                .setForSupervisionReset(true)
+                .build();
+
+        assertWithMessage("EXTRA_KEY_FOR_SUPERVISION_RESET").that(
+                        intent.getBooleanExtra(
+                                ChooseLockPassword.EXTRA_KEY_FOR_SUPERVISION_RESET, false))
+                .isTrue();
+    }
+
+    @Test
     public void activity_shouldHaveSecureFlag() {
         PasswordPolicy policy = new PasswordPolicy();
         policy.quality = PASSWORD_QUALITY_ALPHABETIC;
@@ -202,6 +222,33 @@ public class ChooseLockPasswordTest {
         ChooseLockPassword activity = buildChooseLockPasswordActivity(intent);
         final int flags = activity.getWindow().getAttributes().flags;
         assertThat(flags & FLAG_SECURE).isEqualTo(FLAG_SECURE);
+    }
+
+    @Test
+    public void handleOnBackPressed_shouldPopulateOnboardingEvent() {
+        ChooseLockPassword activity = buildChooseLockPasswordActivity(
+                new IntentBuilder(application).build());
+        ChooseLockPasswordFragment fragment = (ChooseLockPasswordFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        fragment.mOnboardingHelper = new LockSettingsOnboardingHelper(event);
+        fragment.mOnboardingHelper.setScreenId(OnboardingScreen.SCREEN_CHOOSE_LOCK_PASSWORD_VALUE);
+        fragment.mOnboardingHelper.setScreenStartTime(SystemClock.elapsedRealtime());
+
+        activity.getOnBackPressedDispatcher().onBackPressed();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        assertThat(event.getScreenInfos().get(0).getScreen()).isEqualTo(
+                OnboardingScreen.SCREEN_CHOOSE_LOCK_PASSWORD_VALUE);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        boolean hasCancelAction = false;
+        for (int action : actions) {
+            if (action == OnboardingAction.ACTION_CANCEL_VALUE) {
+                hasCancelAction = true;
+                break;
+            }
+        }
+        assertThat(hasCancelAction).isTrue();
     }
 
     @Test
@@ -543,41 +590,41 @@ public class ChooseLockPasswordTest {
     }
 
     @Test
-    public void defaultMessage_shouldBeInTextColorPrimary() {
+    public void defaultMessage_shouldBeInMaterialColorOnSurface() {
         final ChooseLockPassword passwordActivity = setupActivityWithPinTypeAndDefaultPolicy();
 
         final ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(passwordActivity);
         final ScrollToParentEditText passwordEntry = passwordActivity.findViewById(R.id.password_entry);
         final RecyclerView view = (RecyclerView) fragment.getPasswordRequirementsView();
-        @ColorInt final int textColorPrimary = Utils.getColorAttrDefaultColor(passwordActivity,
-                android.R.attr.textColorPrimary);
+        @ColorInt final int onSurfaceColor = passwordActivity.getColor(
+                com.android.systemui.dynamiccolors.R.color.materialColorOnSurface);
 
         passwordEntry.setText("");
         fragment.updateUi();
         shadowOf(Looper.getMainLooper()).idle();
         TextView textView = (TextView)view.getLayoutManager().findViewByPosition(0);
 
-        assertThat(textView.getCurrentTextColor()).isEqualTo(textColorPrimary);
+        assertThat(textView.getCurrentTextColor()).isEqualTo(onSurfaceColor);
     }
 
     @Test
     @EnableFlags(Flags.FLAG_IS_EXPRESSIVE_DESIGN_ENABLED)
-    public void defaultMessage_shouldBeInTextColorPrimary_referGlifExpressiveFlag() {
+    public void defaultMessage_shouldBeInMaterialColorOnSurface_referGlifExpressiveFlag() {
         final ChooseLockPassword passwordActivity = setupActivityWithPinTypeAndDefaultPolicy();
 
         final ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(passwordActivity);
         final ScrollToParentEditText passwordEntry = passwordActivity.findViewById(
                 R.id.password_entry);
         final RecyclerView view = (RecyclerView) fragment.getPasswordRequirementsView();
-        @ColorInt final int textColorPrimary = Utils.getColorAttrDefaultColor(passwordActivity,
-                android.R.attr.textColorPrimary);
+        @ColorInt final int onSurfaceColor = passwordActivity.getColor(
+                com.android.systemui.dynamiccolors.R.color.materialColorOnSurface);
 
         passwordEntry.setText("");
         fragment.updateUi();
         shadowOf(Looper.getMainLooper()).idle();
         TextView textView = (TextView) view.getLayoutManager().findViewByPosition(0);
 
-        assertThat(textView.getCurrentTextColor()).isEqualTo(textColorPrimary);
+        assertThat(textView.getCurrentTextColor()).isEqualTo(onSurfaceColor);
     }
 
     @Test
@@ -587,8 +634,8 @@ public class ChooseLockPasswordTest {
         final ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(passwordActivity);
         final ScrollToParentEditText passwordEntry = passwordActivity.findViewById(R.id.password_entry);
         final RecyclerView view = (RecyclerView) fragment.getPasswordRequirementsView();
-        @ColorInt final int textColorPrimary = Utils.getColorAttrDefaultColor(passwordActivity,
-                android.R.attr.textColorPrimary);
+        @ColorInt final int onSurfaceColor = passwordActivity.getColor(
+                com.android.systemui.dynamiccolors.R.color.materialColorOnSurface);
         @ColorInt final int colorError = Utils.getColorAttrDefaultColor(passwordActivity,
                 android.R.attr.colorError);
 
@@ -597,7 +644,7 @@ public class ChooseLockPasswordTest {
         shadowOf(Looper.getMainLooper()).idle();
         TextView textView = (TextView)view.getLayoutManager().findViewByPosition(0);
 
-        assertThat(textView.getCurrentTextColor()).isEqualTo(textColorPrimary);
+        assertThat(textView.getCurrentTextColor()).isEqualTo(onSurfaceColor);
 
         // Password must be fewer than 17 digits, so this should give an error.
         passwordEntry.setText("a".repeat(17));
@@ -606,6 +653,40 @@ public class ChooseLockPasswordTest {
         textView = (TextView)view.getLayoutManager().findViewByPosition(0);
 
         assertThat(textView.getCurrentTextColor()).isEqualTo(colorError);
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_CHOOSE_LOCK_PASSWORD_KEYBOARD_NAVIGATION)
+    public void testKeyboardNavigationFocusChain() {
+        ChooseLockPassword passwordActivity = setupActivityWithPinTypeAndDefaultPolicy();
+
+        ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(passwordActivity);
+        ScrollToParentEditText passwordEntry = passwordActivity.findViewById(R.id.password_entry);
+
+        // Enter a valid PIN to ensure the Next button is enabled and visible
+        passwordEntry.setText("12345678");
+        fragment.updateUi();
+
+        // Get the buttons from the layout's FooterBarMixin
+        GlifLayout layout = passwordActivity.findViewById(R.id.setup_wizard_layout);
+        FooterBarMixin mixin = layout.getMixin(FooterBarMixin.class);
+        Button secondaryButton = mixin.getSecondaryButtonView();
+        Button primaryButton = mixin.getPrimaryButtonView();
+
+        // Tab forward from the password entry should go to the secondary/clear button if visible
+        int nextFocusId = passwordEntry.getNextFocusForwardId();
+        if (secondaryButton != null && secondaryButton.getVisibility() == View.VISIBLE) {
+            assertThat(nextFocusId).isEqualTo(secondaryButton.getId());
+        } else if (primaryButton != null && primaryButton.getVisibility() == View.VISIBLE) {
+            assertThat(nextFocusId).isEqualTo(primaryButton.getId());
+        }
+
+        // Back button should go to the credential entry widget
+        View backButton = passwordActivity.findViewById(
+                com.google.android.setupdesign.R.id.sud_floating_back_button);
+        if (backButton != null) {
+            assertThat(backButton.getNextFocusForwardId()).isEqualTo(passwordEntry.getId());
+        }
     }
 
     private ChooseLockPassword setupActivityWithPinTypeAndDefaultPolicy() {
@@ -667,5 +748,76 @@ public class ChooseLockPasswordTest {
         intent.putExtra(ChooseLockPassword.EXTRA_KEY_MIN_METRICS, minMetrics);
         intent.putExtra(ChooseLockPassword.EXTRA_KEY_MIN_COMPLEXITY, minComplexity);
         return intent;
+    }
+
+    @Test
+    public void onChosenLockSaveFinished_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new IntentBuilder(application)
+                .setUserId(UserHandle.myUserId())
+                .build();
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        ChooseLockPassword activity = Robolectric.buildActivity(ChooseLockPassword.class, intent)
+                .setup().get();
+        ChooseLockPasswordFragment fragment = (ChooseLockPasswordFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onChosenLockSaveFinished(false, null);
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+    }
+
+    @Test
+    public void title_shouldUpdateOnFailureAndResetOnTyping() {
+        ChooseLockPassword activity = setupActivityWithPinTypeAndDefaultPolicy();
+        ChooseLockPasswordFragment fragment = getChooseLockPasswordFragment(activity);
+        ScrollToParentEditText passwordEntry = activity.findViewById(R.id.password_entry);
+
+        GlifLayout layout = activity.findViewById(R.id.setup_wizard_layout);
+        FooterBarMixin mixin = layout.getMixin(FooterBarMixin.class);
+        Button nextButton = mixin.getPrimaryButtonView();
+
+        // 1. Enter first PIN
+        passwordEntry.setText("482619");
+        fragment.updateUi();
+        nextButton.performClick();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert we are in NeedToConfirm
+        assertThat(fragment.mUiStage).isEqualTo(ChooseLockPasswordFragment.Stage.NeedToConfirm);
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_reenter_your_pin_header));
+
+        // 2. Enter wrong PIN (Attempt 1)
+        passwordEntry.setText("916284");
+        fragment.updateUi();
+        nextButton.performClick();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert we are in ConfirmWrong
+        assertThat(fragment.mUiStage).isEqualTo(ChooseLockPasswordFragment.Stage.ConfirmWrong);
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_confirm_pins_dont_match));
+
+        // 3. Start typing again (change text)
+        passwordEntry.setText("91628");
+        fragment.updateUi();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert title resets to "Re-enter your PIN"
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_reenter_your_pin_header));
+
+        // 4. Enter wrong PIN again (Attempt 2)
+        passwordEntry.setText("916284");
+        fragment.updateUi();
+        nextButton.performClick();
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Assert title changes back to "PINs don't match"
+        assertThat(fragment.mUiStage).isEqualTo(ChooseLockPasswordFragment.Stage.ConfirmWrong);
+        assertThat(activity.getTitle().toString()).isEqualTo(
+                activity.getString(R.string.lockpassword_confirm_pins_dont_match));
     }
 }

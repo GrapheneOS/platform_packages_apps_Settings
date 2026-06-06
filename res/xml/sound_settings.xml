@@ -97,6 +97,15 @@
             android:order="-140"
             settings:userRestriction="no_adjust_volume"
             settings:controller="com.android.settings.notification.AlarmVolumePreferenceController"/>
+
+        <!-- Assistant volume -->
+        <com.android.settings.sound.VolumeSliderPreference
+            android:key="assistant_volume"
+            android:icon="@*android:drawable/ic_volume_voice_chat"
+            android:title="@string/assistant_volume_option_title"
+            android:order="-130"
+            settings:userRestriction="no_adjust_volume"
+            settings:controller="com.android.settings.notification.AssistantVolumePreferenceController"/>
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 
     <!-- Vibrations and haptics category -->
@@ -184,6 +193,12 @@
         android:key="system_sounds_and_vibrations_category"
         android:order="-111"
         android:title="@string/system_sounds_and_vibrations_category_title">
+        <!-- Notification sounds enabled -->
+        <SwitchPreferenceCompat
+            android:key="notification_sound_enabled"
+            android:title="@string/notification_sound_enabled_title"
+            android:order="-55"/>
+
         <!-- Dial pad tones -->
         <SwitchPreferenceCompat
             android:key="dtmf_tone"

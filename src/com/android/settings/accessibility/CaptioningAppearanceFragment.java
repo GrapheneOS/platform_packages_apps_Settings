@@ -17,14 +17,17 @@
 package com.android.settings.accessibility;
 
 import android.app.settings.SettingsEnums;
+import android.content.Context;
 
 import com.android.settings.R;
+import com.android.settings.accessibility.captionpreferences.ui.CaptioningAppearanceScreen;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
 
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+// TODO(b/445978289): Use CatalystFragment
 /** Settings fragment containing font style of captioning properties. */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class CaptioningAppearanceFragment extends DashboardFragment {
 
     private static final String TAG = "CaptioningAppearanceFragment";
@@ -36,7 +39,12 @@ public class CaptioningAppearanceFragment extends DashboardFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.captioning_appearance;
+        return 0;
+    }
+
+    @Override
+    public @Nullable String getPreferenceScreenBindingKey(@NotNull Context context) {
+        return CaptioningAppearanceScreen.KEY;
     }
 
     @Override
@@ -48,8 +56,4 @@ public class CaptioningAppearanceFragment extends DashboardFragment {
     public int getHelpResource() {
         return R.string.help_url_caption;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.captioning_appearance);
 }
-

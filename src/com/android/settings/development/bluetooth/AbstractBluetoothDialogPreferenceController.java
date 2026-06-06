@@ -27,45 +27,40 @@ import android.util.Log;
 
 import androidx.preference.Preference;
 
-import com.android.settings.development.BluetoothA2dpConfigStore;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 
 import java.util.List;
 
-/**
- * Abstract class for Bluetooth A2DP config dialog controller in developer option.
- */
-public abstract class AbstractBluetoothDialogPreferenceController extends
-        AbstractBluetoothPreferenceController implements BaseBluetoothDialogPreference.Callback {
+/** Abstract class for Bluetooth A2DP config dialog controller in developer option. */
+public abstract class AbstractBluetoothDialogPreferenceController
+        extends AbstractBluetoothPreferenceController
+        implements BaseBluetoothDialogPreference.Callback {
 
     private static final String TAG = "AbstractBtDlgCtr";
 
-    protected static final int[] CODEC_TYPES = {
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_OPUS,
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_LC3,
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_LDAC,
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_APTX_HD,
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_APTX,
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_AAC,
-            BluetoothCodecConfig.SOURCE_CODEC_TYPE_SBC};
-    protected static final int[] SAMPLE_RATES = {BluetoothCodecConfig.SAMPLE_RATE_192000,
-            BluetoothCodecConfig.SAMPLE_RATE_176400,
-            BluetoothCodecConfig.SAMPLE_RATE_96000,
-            BluetoothCodecConfig.SAMPLE_RATE_88200,
-            BluetoothCodecConfig.SAMPLE_RATE_48000,
-            BluetoothCodecConfig.SAMPLE_RATE_44100};
-    protected static final int[] BITS_PER_SAMPLES = {BluetoothCodecConfig.BITS_PER_SAMPLE_32,
-            BluetoothCodecConfig.BITS_PER_SAMPLE_24,
-            BluetoothCodecConfig.BITS_PER_SAMPLE_16};
-    protected static final int[] CHANNEL_MODES = {BluetoothCodecConfig.CHANNEL_MODE_STEREO,
-            BluetoothCodecConfig.CHANNEL_MODE_MONO};
+    protected static final int[] SAMPLE_RATES = {
+        BluetoothCodecConfig.SAMPLE_RATE_192000,
+        BluetoothCodecConfig.SAMPLE_RATE_176400,
+        BluetoothCodecConfig.SAMPLE_RATE_96000,
+        BluetoothCodecConfig.SAMPLE_RATE_88200,
+        BluetoothCodecConfig.SAMPLE_RATE_48000,
+        BluetoothCodecConfig.SAMPLE_RATE_44100
+    };
+    protected static final int[] BITS_PER_SAMPLES = {
+        BluetoothCodecConfig.BITS_PER_SAMPLE_32,
+        BluetoothCodecConfig.BITS_PER_SAMPLE_24,
+        BluetoothCodecConfig.BITS_PER_SAMPLE_16
+    };
+    protected static final int[] CHANNEL_MODES = {
+        BluetoothCodecConfig.CHANNEL_MODE_STEREO, BluetoothCodecConfig.CHANNEL_MODE_MONO
+    };
 
-    protected final BluetoothA2dpConfigStore mBluetoothA2dpConfigStore;
+    protected final A2dpConfigStore mA2dpConfigStore;
 
-    public AbstractBluetoothDialogPreferenceController(Context context, Lifecycle lifecycle,
-                                                       BluetoothA2dpConfigStore store) {
+    public AbstractBluetoothDialogPreferenceController(
+            Context context, Lifecycle lifecycle, A2dpConfigStore store) {
         super(context, lifecycle, store);
-        mBluetoothA2dpConfigStore = store;
+        mA2dpConfigStore = store;
     }
 
     @Override
@@ -75,8 +70,8 @@ public abstract class AbstractBluetoothDialogPreferenceController extends
 
     @Override
     public CharSequence getSummary() {
-        return ((BaseBluetoothDialogPreference) mPreference).generateSummary(
-                getCurrentConfigIndex());
+        return ((BaseBluetoothDialogPreference) mPreference)
+                .generateSummary(getCurrentConfigIndex());
     }
 
     @Override
@@ -85,16 +80,16 @@ public abstract class AbstractBluetoothDialogPreferenceController extends
         if (bluetoothA2dp == null) {
             return;
         }
-        // update the cache of a2dp config(mBluetoothA2dpConfigStore) before writing config.
+        // update the cache of a2dp config(mA2dpConfigStore) before writing config.
         initConfigStore();
         writeConfigurationValues(index);
-        final BluetoothCodecConfig codecConfig = mBluetoothA2dpConfigStore.createCodecConfig();
+        final BluetoothCodecConfig codecConfig = mA2dpConfigStore.createCodecConfig();
         BluetoothDevice activeDevice = getA2dpActiveDevice();
         if (activeDevice != null) {
             bluetoothA2dp.setCodecConfigPreference(activeDevice, codecConfig);
         }
-        mPreference.setSummary(((BaseBluetoothDialogPreference) mPreference).generateSummary(
-                index));
+        mPreference.setSummary(
+                ((BaseBluetoothDialogPreference) mPreference).generateSummary(index));
     }
 
     @Override
@@ -118,16 +113,16 @@ public abstract class AbstractBluetoothDialogPreferenceController extends
         if (config == null) {
             return;
         }
-        mBluetoothA2dpConfigStore.setCodecType(config.getExtendedCodecType());
-        mBluetoothA2dpConfigStore.setSampleRate(config.getSampleRate());
-        mBluetoothA2dpConfigStore.setBitsPerSample(config.getBitsPerSample());
-        mBluetoothA2dpConfigStore.setChannelMode(config.getChannelMode());
-        mBluetoothA2dpConfigStore.setCodecPriority(CODEC_PRIORITY_HIGHEST);
-        mBluetoothA2dpConfigStore.setCodecSpecific1Value(config.getCodecSpecific1());
+        mA2dpConfigStore.setCodecType(config.getExtendedCodecType());
+        mA2dpConfigStore.setSampleRate(config.getSampleRate());
+        mA2dpConfigStore.setBitsPerSample(config.getBitsPerSample());
+        mA2dpConfigStore.setChannelMode(config.getChannelMode());
+        mA2dpConfigStore.setCodecPriority(CODEC_PRIORITY_HIGHEST);
+        mA2dpConfigStore.setCodecSpecific1Value(config.getCodecSpecific1());
     }
 
     /**
-     * Updates the new value to the {@link BluetoothA2dpConfigStore}.
+     * Updates the new value to the {@link A2dpConfigStore}.
      *
      * @param newValue the new setting value
      */
@@ -163,8 +158,7 @@ public abstract class AbstractBluetoothDialogPreferenceController extends
             Log.d(TAG, "Unable to get current codec config. No active device.");
             return null;
         }
-        final BluetoothCodecStatus codecStatus =
-                bluetoothA2dp.getCodecStatus(activeDevice);
+        final BluetoothCodecStatus codecStatus = bluetoothA2dp.getCodecStatus(activeDevice);
         if (codecStatus == null) {
             Log.d(TAG, "Unable to get current codec config. Codec status is null");
             return null;
@@ -182,8 +176,7 @@ public abstract class AbstractBluetoothDialogPreferenceController extends
         if (bluetoothA2dp == null) {
             return null;
         }
-        BluetoothDevice bluetoothDevice =
-                (device != null) ? device : getA2dpActiveDevice();
+        BluetoothDevice bluetoothDevice = (device != null) ? device : getA2dpActiveDevice();
         if (bluetoothDevice == null) {
             return null;
         }
@@ -221,27 +214,6 @@ public abstract class AbstractBluetoothDialogPreferenceController extends
      * @param enabled Is {@code true} when the setting is enabled.
      */
     public void onHDAudioEnabled(boolean enabled) {}
-
-    static int getHighestCodec(BluetoothA2dp bluetoothA2dp, BluetoothDevice activeDevice,
-            List<BluetoothCodecConfig> configs) {
-        if (configs == null) {
-            Log.d(TAG, "Unable to get highest codec. Configs are empty");
-            return BluetoothCodecConfig.SOURCE_CODEC_TYPE_INVALID;
-        }
-        // If HD audio is not enabled, SBC is the only one available codec.
-        if (bluetoothA2dp.isOptionalCodecsEnabled(activeDevice)
-                != BluetoothA2dp.OPTIONAL_CODECS_PREF_ENABLED) {
-            return BluetoothCodecConfig.SOURCE_CODEC_TYPE_SBC;
-        }
-        for (int i = 0; i < CODEC_TYPES.length; i++) {
-            for (BluetoothCodecConfig config : configs) {
-                if (config.getCodecType() == CODEC_TYPES[i]) {
-                    return CODEC_TYPES[i];
-                }
-            }
-        }
-        return BluetoothCodecConfig.SOURCE_CODEC_TYPE_INVALID;
-    }
 
     static int getHighestSampleRate(BluetoothCodecConfig config) {
         if (config == null) {

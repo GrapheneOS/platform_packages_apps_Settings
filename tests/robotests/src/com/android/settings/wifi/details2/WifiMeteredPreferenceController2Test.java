@@ -23,6 +23,7 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.net.wifi.WifiConfiguration;
+import android.os.Process;
 import android.os.UserManager;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -32,7 +33,8 @@ import androidx.preference.DropDownPreference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
-import com.android.settings.connectivity.Flags;
+import com.android.settings.flags.Flags;
+import com.android.settings.wifi.WifiTestUtils;
 import com.android.wifitrackerlib.WifiEntry;
 
 import org.junit.Before;
@@ -51,6 +53,9 @@ public class WifiMeteredPreferenceController2Test {
     private static final int METERED_OVERRIDE_NONE = 0;
     private static final int METERED_OVERRIDE_METERED = 1;
     private static final int METERED_OVERRIDE_NOT_METERED = 2;
+    private static final int USER_ID_CURRENT = Process.myUserHandle().getIdentifier();
+    private static final int USER_ID_OTHER = USER_ID_CURRENT + 1;
+
 
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
@@ -112,7 +117,8 @@ public class WifiMeteredPreferenceController2Test {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @DisableFlags({com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_MULTIUSER,
+            com.android.settings.connectivity.Flags.FLAG_WIFI_MULTIUSER})
     public void displayPreference_flagDisabled() {
         mPreferenceController.updateState(mDropDownPreference);
 
@@ -120,11 +126,11 @@ public class WifiMeteredPreferenceController2Test {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void displayPreference_networkOwned() {
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
-        mWifiConfiguration.creatorUid = 1;
+        when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_CURRENT);
 
         mPreferenceController.updateState(mDropDownPreference);
 
@@ -132,11 +138,11 @@ public class WifiMeteredPreferenceController2Test {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void displayPreference_networkNotOwned_singleUser() {
-        when(mUserManager.getUserCount()).thenReturn(1);
+        WifiTestUtils.createMockUsers(mUserManager, 1, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
-        mWifiConfiguration.creatorUid = Integer.MAX_VALUE;
+        when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
 
         mPreferenceController.updateState(mDropDownPreference);
 
@@ -144,11 +150,11 @@ public class WifiMeteredPreferenceController2Test {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_WIFI_MULTIUSER)
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_MULTIUSER)
     public void displayPreference_networkNotOwned() {
-        when(mUserManager.getUserCount()).thenReturn(3);
+        WifiTestUtils.createMockUsers(mUserManager, 3, 0);
         when(mWifiEntry.getWifiConfiguration()).thenReturn(mWifiConfiguration);
-        mWifiConfiguration.creatorUid = Integer.MAX_VALUE;
+        when(mWifiConfiguration.getCreatorUserId()).thenReturn(USER_ID_OTHER);
 
         mPreferenceController.updateState(mDropDownPreference);
 

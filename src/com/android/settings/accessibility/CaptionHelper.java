@@ -18,8 +18,6 @@ package com.android.settings.accessibility;
 
 import static com.android.settings.accessibility.AccessibilityUtil.State.OFF;
 import static com.android.settings.accessibility.AccessibilityUtil.State.ON;
-import static com.android.settings.core.BasePreferenceController.AVAILABLE;
-import static com.android.settings.core.BasePreferenceController.AVAILABLE_UNSEARCHABLE;
 
 import android.content.ContentResolver;
 import android.content.Context;
@@ -112,16 +110,6 @@ public class CaptionHelper {
     }
 
     /**
-     * Sets the user's preferred captioning background color.
-     *
-     * @param color The captioning background color
-     */
-    public void setBackgroundColor(int color) {
-        Settings.Secure.putInt(mContentResolver,
-                Settings.Secure.ACCESSIBILITY_CAPTIONING_BACKGROUND_COLOR, color);
-    }
-
-    /**
      * Returns the captioning background color.
      */
     public int getBackgroundColor() {
@@ -130,31 +118,11 @@ public class CaptionHelper {
     }
 
     /**
-     * Sets the user's preferred captioning foreground color.
-     *
-     * @param color The captioning foreground color
-     */
-    public void setForegroundColor(int color) {
-        Settings.Secure.putInt(mContentResolver,
-                Settings.Secure.ACCESSIBILITY_CAPTIONING_FOREGROUND_COLOR, color);
-    }
-
-    /**
      * Returns the captioning foreground color.
      */
     public int getForegroundColor() {
         final CaptionStyle attrs = CaptionStyle.getCustomStyle(mContentResolver);
         return attrs.hasForegroundColor() ? attrs.foregroundColor : CaptionStyle.COLOR_UNSPECIFIED;
-    }
-
-    /**
-     * Sets the user's preferred captioning window color.
-     *
-     * @param color The captioning window color
-     */
-    public void setWindowColor(int color) {
-        Settings.Secure.putInt(mContentResolver,
-                Settings.Secure.ACCESSIBILITY_CAPTIONING_WINDOW_COLOR, color);
     }
 
     /**
@@ -230,13 +198,5 @@ public class CaptionHelper {
      */
     public Locale getLocale() {
         return mCaptioningManager.getLocale();
-    }
-
-    /**
-     * Returns availability for custom caption preferences, depending on current user style.
-     */
-    public int getCustomCaptionAvailability() {
-        return (getRawUserStyle() == CaptionStyle.PRESET_CUSTOM)
-                ? AVAILABLE : AVAILABLE_UNSEARCHABLE;
     }
 }

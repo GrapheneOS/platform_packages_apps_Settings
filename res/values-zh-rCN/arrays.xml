@@ -99,7 +99,7 @@
   </string-array>
   <string-array name="bluetooth_audio_routing_titles">
     <item msgid="3488687531285795335">"使用应用默认设置"</item>
-    <item msgid="5112879855377353813">"在助听装置上播放"</item>
+    <item msgid="5112879855377353813">"在助听设备上播放"</item>
     <item msgid="4853360663119482646">"用手机扬声器播放"</item>
   </string-array>
   <string-array name="wifi_signal">
@@ -109,23 +109,9 @@
     <item msgid="7468449584777730187">"良好"</item>
     <item msgid="202124107702016530">"极佳"</item>
   </string-array>
-  <string-array name="wifi_peap_phase2_entries">
-    <item msgid="8082624033981656770">"MSCHAPV2"</item>
-    <item msgid="4182817453412578800">"GTC"</item>
-  </string-array>
-  <string-array name="wifi_peap_phase2_entries_with_sim_auth">
-    <item msgid="5943169794516984261">"MSCHAPV2"</item>
-    <item msgid="2379904471264702148">"GTC"</item>
-    <item msgid="5248162884898921025">"SIM"</item>
-    <item msgid="3148964951886919224">"AKA"</item>
-    <item msgid="8987072060394684912">"AKA\'"</item>
-  </string-array>
-  <string-array name="wifi_ttls_phase2_entries">
-    <item msgid="7970149422845752634">"PAP"</item>
-    <item msgid="5204890303748068014">"MSCHAP"</item>
-    <item msgid="2210309879499032393">"MSCHAPV2"</item>
-    <item msgid="6686694694122598353">"GTC"</item>
-  </string-array>
+    <!-- no translation found for wifi_peap_phase2_entries:0 (216057524135120526) -->
+    <!-- no translation found for wifi_peap_phase2_entries_with_sim_auth:0 (7299975321525223825) -->
+    <!-- no translation found for wifi_ttls_phase2_entries:0 (155063150538826206) -->
   <string-array name="wifi_ip_settings">
     <item msgid="6665889765350160154">"DHCP"</item>
     <item msgid="6215795691318745695">"静态"</item>
@@ -305,16 +291,6 @@
     <item msgid="3756073389408535680">"在后台运行"</item>
     <item msgid="2114661179947426734">"无障碍功能音量"</item>
   </string-array>
-  <string-array name="long_press_timeout_selector_titles">
-    <item msgid="6926391290986427331">"短"</item>
-    <item msgid="5118829513010894576">"中"</item>
-    <item msgid="6740026006576843477">"长"</item>
-  </string-array>
-  <string-array name="long_press_timeout_selector_list_titles">
-    <item msgid="8908021508913038488">"短"</item>
-    <item msgid="7397961711906421599">"中"</item>
-    <item msgid="4079132024502041928">"长"</item>
-  </string-array>
   <string-array name="ethernet_ip_settings">
     <item msgid="7618681915649929019">"DHCP"</item>
     <item msgid="4425163520864432692">"静态"</item>
@@ -358,14 +334,6 @@
     <item msgid="1119043472912497241">"黑底黄字"</item>
     <item msgid="2836895041823327816">"蓝底黄字"</item>
     <item msgid="747238414788976867">"自定义"</item>
-  </string-array>
-  <string-array name="accessibility_button_location_selector_titles">
-    <item msgid="6485511780196327736">"悬浮在其他应用上"</item>
-    <item msgid="3605616699204153590">"导航栏"</item>
-  </string-array>
-  <string-array name="accessibility_button_size_selector_titles">
-    <item msgid="7482952318152486459">"小"</item>
-    <item msgid="1666628329913333563">"大"</item>
   </string-array>
   <string-array name="vpn_proxy_settings">
     <item msgid="7165538292837266997">"无"</item>
@@ -542,5 +510,12 @@
   </string-array>
   <string-array name="display_over_apps_permission_change_exempt">
   </string-array>
-    <!-- no translation found for action_corner_action_titles:5 (5454862951059393431) -->
+  <string-array name="action_corner_action_titles">
+    <item msgid="8199124402836468201">"无"</item>
+    <item msgid="321837941231023175">"主屏幕"</item>
+    <item msgid="953234843613969792">"最近用过的应用"</item>
+    <item msgid="1713942773283586136">"通知"</item>
+    <item msgid="5687603742365489342">"快捷设置"</item>
+    <item msgid="5454862951059393431">"锁屏"</item>
+  </string-array>
 </resources>

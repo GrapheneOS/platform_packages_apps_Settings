@@ -78,8 +78,15 @@ public class SatelliteAppListFragmentTest {
     @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
     public void displayPreference_has4SatSupportedApps_showMaxPreference() throws Exception {
         when(mRepository.getSatelliteDataOptimizedApps()).thenReturn(PACKAGE_NAMES);
-        when(mPackageManager.getApplicationInfoAsUser(any(), anyInt(), anyInt())).thenReturn(
-                new ApplicationInfo());
+
+        ApplicationInfo appInfo = new ApplicationInfo();
+        appInfo.packageName = "com.android.settings";
+        appInfo.name = "Settings";
+        appInfo.nonLocalizedLabel = "Settings";
+
+        when(mPackageManager.getApplicationInfoAsUser(any(), anyInt(), anyInt()))
+            .thenReturn(appInfo);
+
         mController = new SatelliteAppListFragment.SatelliteAppListPreferenceController(mContext);
         mController.init(mRepository);
         PreferenceManager preferenceManager = new PreferenceManager(mContext);
@@ -88,5 +95,54 @@ public class SatelliteAppListFragmentTest {
         mController.displayPreference(preferenceScreen);
 
         assertThat(preferenceScreen.getPreferenceCount() == PACKAGE_NAMES.size()).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
+    public void displayPreference_nullRepository_doesNotAddPreferences() {
+        mController = new SatelliteAppListFragment.SatelliteAppListPreferenceController(mContext);
+        PreferenceManager preferenceManager = new PreferenceManager(mContext);
+        PreferenceScreen preferenceScreen = preferenceManager.createPreferenceScreen(mContext);
+
+        mController.displayPreference(preferenceScreen);
+
+        assertThat(preferenceScreen.getPreferenceCount()).isEqualTo(0);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
+    public void displayPreference_emptyAppList_doesNotAddPreferences() {
+        when(mRepository.getSatelliteDataOptimizedApps()).thenReturn(List.of());
+        mController = new SatelliteAppListFragment.SatelliteAppListPreferenceController(mContext);
+        mController.init(mRepository);
+        PreferenceManager preferenceManager = new PreferenceManager(mContext);
+        PreferenceScreen preferenceScreen = preferenceManager.createPreferenceScreen(mContext);
+
+        mController.displayPreference(preferenceScreen);
+
+        assertThat(preferenceScreen.getPreferenceCount()).isEqualTo(0);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
+    public void displayPreference_someAppsNotFound_addsOnlyFoundApps() throws Exception {
+        when(mRepository.getSatelliteDataOptimizedApps()).thenReturn(PACKAGE_NAMES);
+
+        ApplicationInfo appInfo = new ApplicationInfo();
+        appInfo.packageName = "com.android.settings";
+        appInfo.nonLocalizedLabel = "Settings";
+
+        when(mPackageManager.getApplicationInfoAsUser(any(), anyInt(), anyInt()))
+                .thenReturn(appInfo)
+                .thenThrow(new PackageManager.NameNotFoundException());
+
+        mController = new SatelliteAppListFragment.SatelliteAppListPreferenceController(mContext);
+        mController.init(mRepository);
+        PreferenceManager preferenceManager = new PreferenceManager(mContext);
+        PreferenceScreen preferenceScreen = preferenceManager.createPreferenceScreen(mContext);
+
+        mController.displayPreference(preferenceScreen);
+
+        assertThat(preferenceScreen.getPreferenceCount()).isEqualTo(1);
     }
 }

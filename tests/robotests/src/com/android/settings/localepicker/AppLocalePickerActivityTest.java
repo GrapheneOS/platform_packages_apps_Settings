@@ -53,7 +53,6 @@ import androidx.annotation.ArrayRes;
 import com.android.internal.app.LocaleStore;
 import com.android.settings.applications.AppInfoBase;
 import com.android.settings.applications.AppLocaleUtil;
-import com.android.settings.flags.Flags;
 import com.android.settings.testutils.FakeFeatureFactory;
 
 import org.junit.After;
@@ -270,7 +269,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void onLocaleSelected_evaluateNotification_simpleLocaleUpdate_localeCreatedWithUid()
             throws Exception {
         sUid = 100;
@@ -296,7 +294,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void onLocaleSelected_evaluateNotification_twoLocaleUpdate_triggerNotification()
             throws Exception {
         // App with uid 101 changed its locale from System to en-US.
@@ -323,7 +320,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void onLocaleSelected_evaluateNotification_oddLocaleUpdate_uidAddedWithoutNotification()
             throws Exception {
         // App with uid 102 changed its locale from System to en-US.
@@ -352,7 +348,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void onLocaleSelected_evaluateNotification_frequentLocaleUpdate_uidAddedNoNotification()
             throws Exception {
         // App with uid 103 changed its locale from System to en-US.
@@ -381,7 +376,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void onLocaleSelected_evaluateNotification_2ndOddLocaleUpdate_uidAddedNoNotification()
             throws Exception {
         // App with uid 104 changed its locale from System to en-US.
@@ -410,7 +404,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void testEvaluateLocaleNotification_evenLocaleUpdate_trigger2ndNotification()
             throws Exception {
         sUid = 105;
@@ -441,7 +434,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void testEvaluateLocaleNotification_localeUpdateReachThreshold_noUidNorNotification()
             throws Exception {
         // App with uid 106 changed its locale from System to en-US.
@@ -471,7 +463,6 @@ public class AppLocalePickerActivityTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(Flags.FLAG_LOCALE_NOTIFICATION_ENABLED)
     public void testEvaluateLocaleNotification_appChangedLocales_newLocaleCreated()
             throws Exception {
         sUid = 100;

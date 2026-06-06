@@ -106,9 +106,12 @@ public class PrivateSpaceMaintainer {
             try {
                 mUserHandle = mUserManager.createProfile(
                         userName, USER_TYPE_PROFILE_PRIVATE, new ArraySet<>());
+            } catch (UserManager.UserOperationException uoe) {
+                Log.e(TAG, "UserOperationException when creating private space", uoe);
+                mErrorCode = uoe.getUserOperationResult();
+                return false;
             } catch (Exception e) {
                 Log.e(TAG, "Error creating private space", e);
-                mErrorCode = ((UserManager.UserOperationException) e).getUserOperationResult();
                 return false;
             }
 
@@ -385,7 +388,7 @@ public class PrivateSpaceMaintainer {
      * {@link BroadcastReceiver} which handles the private profile's availability and deletion
      * related broadcasts.
      */
-    private final class ProfileBroadcastReceiver extends BroadcastReceiver {
+    final class ProfileBroadcastReceiver extends BroadcastReceiver {
         void register() {
             IntentFilter filter = new IntentFilter();
             filter.addAction(Intent.ACTION_PROFILE_UNAVAILABLE);
@@ -394,8 +397,11 @@ public class PrivateSpaceMaintainer {
         }
 
         void unregister() {
-            Log.d(TAG, "Unregistering the receiver");
-            mContext.unregisterReceiver(/* receiver= */ this);
+            try {
+                mContext.unregisterReceiver(/* receiver= */ this);
+            } catch (IllegalArgumentException e) {
+                Log.w(TAG, "Receiver not registered, ignoring unregister call", e);
+            }
         }
 
         @GuardedBy("PrivateSpaceMaintainer.this")

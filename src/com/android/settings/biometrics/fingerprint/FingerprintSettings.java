@@ -17,6 +17,7 @@
 package com.android.settings.biometrics.fingerprint;
 
 
+import static android.app.admin.DevicePolicyIdentifiers.KEYGUARD_DISABLED_FEATURES_POLICY;
 import static android.app.admin.DevicePolicyResources.Strings.Settings.FINGERPRINT_UNLOCK_DISABLED_EXPLANATION;
 import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROFILE_FINGERPRINT_LAST_DELETE_MESSAGE;
 import static android.app.admin.DevicePolicyResources.UNDEFINED;
@@ -32,18 +33,19 @@ import static com.android.settings.biometrics.BiometricEnrollBase.EXTRA_KEY_CHAL
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 
-import android.animation.ArgbEvaluator;
 import android.animation.ValueAnimator;
 import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.app.Dialog;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.PolicyEnforcementInfo;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.res.ResourceId;
 import android.graphics.drawable.Drawable;
+import android.graphics.drawable.LayerDrawable;
 import android.hardware.fingerprint.Fingerprint;
 import android.hardware.fingerprint.FingerprintManager;
 import android.hardware.fingerprint.FingerprintSensorPropertiesInternal;
@@ -52,8 +54,6 @@ import android.os.CancellationSignal;
 import android.os.Handler;
 import android.os.UserHandle;
 import android.os.UserManager;
-import android.os.VibrationEffect;
-import android.os.Vibrator;
 import android.text.InputFilter;
 import android.text.Spanned;
 import android.text.TextUtils;
@@ -90,11 +90,13 @@ import com.android.settings.SubSettings;
 import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
+import com.android.settings.biometrics.BiometricsOnboardingProto;
 import com.android.settings.biometrics.GatekeeperPasswordProvider;
 import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
 import com.android.settings.biometrics.fingerprint.feature.ChallengeGeneratedInvoker;
 import com.android.settings.biometrics.fingerprint.feature.FingerprintExtPreferencesProvider;
 import com.android.settings.biometrics.fingerprint.feature.PrimarySwitchIntentPreference;
+import com.android.settings.biometrics.metrics.BiometricsLogger;
 import com.android.settings.core.SettingsBaseActivity;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.dashboard.DashboardFragment;
@@ -107,7 +109,6 @@ import com.android.settings.password.ConfirmDeviceCredentialActivity;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.HelpUtils;
 import com.android.settingslib.RestrictedLockUtils;
-import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.RestrictedSwitchPreference;
@@ -138,9 +139,6 @@ public class FingerprintSettings extends SubSettings {
 
     private static final int RESULT_FINISHED = BiometricEnrollBase.RESULT_FINISHED;
     private static final int RESULT_TIMEOUT = BiometricEnrollBase.RESULT_TIMEOUT;
-    @VisibleForTesting
-    static final VibrationEffect SUCCESS_VIBRATION_EFFECT =
-            VibrationEffect.get(VibrationEffect.EFFECT_CLICK);
 
     @Override
     public Intent getIntent() {
@@ -287,7 +285,8 @@ public class FingerprintSettings extends SubSettings {
                 "security_settings_screen_off_unlock_udfps";
         private static final String KEY_FINGERPRINTS_ENROLLED_CATEGORY =
                 "security_settings_fingerprints_enrolled";
-        private static final String KEY_FINGERPRINT_UNLOCK_CATEGORY =
+        @VisibleForTesting
+        static final String KEY_FINGERPRINT_UNLOCK_CATEGORY =
                 "security_settings_fingerprint_unlock_category";
         private static final String KEY_FINGERPRINT_UNLOCK_FOOTER =
                 "security_settings_fingerprint_footer";
@@ -297,6 +296,8 @@ public class FingerprintSettings extends SubSettings {
                 "biometrics_authentication_requested";
         private static final String KEY_BIOMETRICS_USE_FINGERPRINT_TO_CATEGORY =
                 "biometric_settings_use_fingerprint_to";
+        @VisibleForTesting static final String KEY_GK_PW_HANDLE =
+                "gk_pw_handle";
 
         private static final int MSG_REFRESH_FINGERPRINT_TEMPLATES = 1000;
         private static final int MSG_FINGER_AUTH_SUCCESS = 1001;
@@ -319,7 +320,8 @@ public class FingerprintSettings extends SubSettings {
         private List<AbstractPreferenceController> mControllers;
         private FingerprintUnlockCategoryController
                 mFingerprintUnlockCategoryPreferenceController;
-        private FingerprintSettingsRequireScreenOnToAuthPreferenceController
+        @VisibleForTesting
+        public FingerprintSettingsRequireScreenOnToAuthPreferenceController
                 mRequireScreenOnToAuthPreferenceController;
         private FingerprintSettingsScreenOffUnlockUdfpsPreferenceController
                 mScreenOffUnlockUdfpsPreferenceController;
@@ -350,13 +352,13 @@ public class FingerprintSettings extends SubSettings {
         private boolean mHasRunChallengeInvoker = false;
 
         private long mChallenge;
+        private long mGkPwHandle;
 
         private static final String TAG_AUTHENTICATE_SIDECAR = "authenticate_sidecar";
         private static final String TAG_REMOVAL_SIDECAR = "removal_sidecar";
         private FingerprintAuthenticateSidecar mAuthenticateSidecar;
         private FingerprintRemoveSidecar mRemovalSidecar;
         private HashMap<Integer, String> mFingerprintsRenaming;
-        private Vibrator mVibrator;
 
         @Nullable
         private UdfpsEnrollCalibrator mCalibrator;
@@ -431,7 +433,7 @@ public class FingerprintSettings extends SubSettings {
                         retryFingerprint();
                         break;
                     case MSG_FINGER_AUTH_FAIL:
-                        // No action required... fingerprint will allow up to 5 of these
+                        MSDLPlayerWrapper.INSTANCE.playToken(MSDLToken.FAILURE);
                         break;
                     case MSG_FINGER_AUTH_ERROR:
                         handleError(msg.arg1 /* errMsgId */, (CharSequence) msg.obj /* errStr */);
@@ -462,7 +464,7 @@ public class FingerprintSettings extends SubSettings {
          * FingerprintExtPreferencesProvider
          */
         private boolean onExtIntentPreferenceClick(@NonNull Preference preference) {
-            if (!(preference instanceof PrimarySwitchIntentPreference)) {
+            if (!(preference instanceof PrimarySwitchIntentPreference) || mToken == null) {
                 return false;
             }
 
@@ -518,6 +520,12 @@ public class FingerprintSettings extends SubSettings {
                 @NonNull Context context) {
             return FeatureFactory.getFeatureFactory().getFingerprintFeatureProvider()
                     .getExtPreferenceProvider(context);
+        }
+
+        @Nullable
+        static BiometricsLogger getBiometricsLogger() {
+            return FeatureFactory.getFeatureFactory()
+                    .getBiometricsFeatureProvider().getBiometricsLogger();
         }
 
         /**
@@ -640,6 +648,7 @@ public class FingerprintSettings extends SubSettings {
                         mHasFirstEnrolled);
                 mBiometricsAuthenticationRequested = savedInstanceState.getBoolean(
                         KEY_BIOMETRICS_AUTHENTICATION_REQUESTED);
+                mGkPwHandle = savedInstanceState.getLong(KEY_GK_PW_HANDLE);
             }
 
             // (mLaunchedConfirm or mIsEnrolling) means that we are waiting an activity result.
@@ -653,7 +662,6 @@ public class FingerprintSettings extends SubSettings {
                     addFirstFingerprint(null);
                 }
             }
-            mVibrator = getContext().getSystemService(Vibrator.class);
             final PreferenceScreen root = getPreferenceScreen();
             root.removeAll();
             addPreferencesFromResource(getPreferenceScreenResId());
@@ -661,8 +669,20 @@ public class FingerprintSettings extends SubSettings {
         }
 
         private void updateFooterColumns(@NonNull Activity activity) {
-            final EnforcedAdmin admin = RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(
-                    activity, DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT, mUserId);
+            boolean isFingerprintDisabledByAdmin;
+            if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()
+                    && android.app.admin.flags.Flags.setKeyguardDisabledFeaturesCoexistence()) {
+                PolicyEnforcementInfo info =
+                        RestrictedLockUtilsInternal.getEnforcingAdminsForKeyguardFeatures(activity,
+                                DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT, mUserId);
+                isFingerprintDisabledByAdmin =
+                        info != null && info.getMostImportantEnforcingAdmin() != null;
+            } else {
+                isFingerprintDisabledByAdmin =
+                        RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(activity,
+                                DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT, mUserId) != null;
+            }
+
             final Intent helpIntent = HelpUtils.getHelpIntent(
                     activity, getString(getHelpResource()), activity.getClass().getName());
             final View.OnClickListener learnMoreClickListener = (v) -> {
@@ -670,7 +690,7 @@ public class FingerprintSettings extends SubSettings {
             };
 
             mFooterColumns.clear();
-            if (admin != null) {
+            if (isFingerprintDisabledByAdmin) {
                 final DevicePolicyManager devicePolicyManager =
                         getSystemService(DevicePolicyManager.class);
                 final FooterColumn column1 = new FooterColumn();
@@ -680,8 +700,26 @@ public class FingerprintSettings extends SubSettings {
                                 R.string.security_fingerprint_disclaimer_lockscreen_disabled_1
                         )
                 );
-                column1.mLearnMoreClickListener = (v) -> RestrictedLockUtils
-                        .sendShowAdminSupportDetailsIntent(activity, admin);
+
+                if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()
+                        && android.app.admin.flags.Flags.setKeyguardDisabledFeaturesCoexistence()) {
+                    PolicyEnforcementInfo info =
+                            RestrictedLockUtilsInternal.getEnforcingAdminsForKeyguardFeatures(
+                                    activity, DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT,
+                                    mUserId);
+                    column1.mLearnMoreClickListener =
+                            (v) -> RestrictedLockUtils.sendShowAdminSupportDetailsIntent(activity,
+                                    info.getMostImportantEnforcingAdmin(),
+                                    KEYGUARD_DISABLED_FEATURES_POLICY);
+                } else {
+                    column1.mLearnMoreClickListener =
+                            (v) -> RestrictedLockUtils.sendShowAdminSupportDetailsIntent(activity,
+                                    RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(
+                                            activity,
+                                            DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT,
+                                            mUserId));
+                }
+
                 column1.mLearnMoreOverrideText = getText(R.string.admin_support_more_info);
                 mFooterColumns.add(column1);
 
@@ -873,16 +911,25 @@ public class FingerprintSettings extends SubSettings {
         /**
          * Lambda function for setCategoryHasChildrenSupplier
          */
-        private boolean fingerprintUnlockCategoryHasChild() {
-            return mFingerprintUnlockCategory.getPreferenceCount() > 0;
+        private boolean fingerprintUnlockCategoryHasVisibleChild() {
+            if (!mExtPrefKeys.isEmpty()) return true;
+            boolean hasVisibleChild = false;
+            for (int i = 0; i < mFingerprintUnlockCategory.getPreferenceCount(); i++) {
+                if (mFingerprintUnlockCategory.getPreference(i).isVisible()) {
+                    hasVisibleChild = true;
+                    break;
+                }
+            }
+            return hasVisibleChild;
         }
 
         private void addFingerprintUnlockCategory() {
             mFingerprintUnlockCategory = findPreference(KEY_FINGERPRINT_UNLOCK_CATEGORY);
             if (mFingerprintUnlockCategoryPreferenceController != null) {
                 mFingerprintUnlockCategoryPreferenceController.setCategoryHasChildrenSupplier(
-                        this::fingerprintUnlockCategoryHasChild);
+                        this::fingerprintUnlockCategoryHasVisibleChild);
             }
+
             if (isSfps()) {
                 setupFingerprintUnlockCategoryPreferencesForScreenOnToAuth();
             } else if (screenOffUnlockUdfps() && isScreenOffUnlcokSupported()) {
@@ -893,10 +940,6 @@ public class FingerprintSettings extends SubSettings {
         }
 
         private void updateFingerprintUnlockCategoryVisibility() {
-            final int categoryStatus =
-                    mFingerprintUnlockCategoryPreferenceController.getAvailabilityStatus();
-            updatePreferenceVisibility(categoryStatus, mFingerprintUnlockCategory);
-
             if (mRequireScreenOnToAuthPreferenceController != null) {
                 final int status =
                         mRequireScreenOnToAuthPreferenceController.getAvailabilityStatus();
@@ -907,6 +950,11 @@ public class FingerprintSettings extends SubSettings {
                         mScreenOffUnlockUdfpsPreferenceController.getAvailabilityStatus();
                 updatePreferenceVisibility(status, mScreenOffUnlockUdfpsPreference);
             }
+
+            final int categoryStatus =
+                    mFingerprintUnlockCategoryPreferenceController.getAvailabilityStatus();
+            updatePreferenceVisibility(categoryStatus, mFingerprintUnlockCategory);
+
             if (!mExtPrefKeys.isEmpty()) {
                 for (String key: mExtPrefKeys) {
                     Preference preference = mFingerprintUnlockCategory.findPreference(key);
@@ -1023,15 +1071,26 @@ public class FingerprintSettings extends SubSettings {
             // retryFingerprint() will be called when remove finishes
             // need to disable enroll or have a way to determine if enroll is in progress
             final boolean removalInProgress = mRemovalSidecar.inProgress();
-            final boolean isDeviceOwnerBlockingAuth =
-                    RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(
-                            getContext(), DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT,
-                            mUserId) != null;
+            boolean iAdminBlockingAuth;
+            if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()
+                    && android.app.admin.flags.Flags.setKeyguardDisabledFeaturesCoexistence()) {
+                final PolicyEnforcementInfo policyInfo =
+                        RestrictedLockUtilsInternal.getEnforcingAdminsForKeyguardFeatures(
+                                getContext(), DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT,
+                                mUserId);
+                iAdminBlockingAuth =
+                        (policyInfo != null && policyInfo.getMostImportantEnforcingAdmin() != null);
+            } else {
+                iAdminBlockingAuth =
+                        RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(
+                                getContext(), DevicePolicyManager.KEYGUARD_DISABLE_FINGERPRINT,
+                                mUserId) != null;
+            }
 
             CharSequence maxSummary = tooMany ?
                     getContext().getString(R.string.fingerprint_add_max, max) : "";
             mAddFingerprintPreference.setSummary(maxSummary);
-            mAddFingerprintPreference.setEnabled(!isDeviceOwnerBlockingAuth
+            mAddFingerprintPreference.setEnabled(!iAdminBlockingAuth
                     && !tooMany && !removalInProgress && mToken != null);
         }
 
@@ -1148,6 +1207,7 @@ public class FingerprintSettings extends SubSettings {
             outState.putBoolean(KEY_HAS_RUN_CHALLENGE_INVOKER, mHasRunChallengeInvoker);
             outState.putBoolean(KEY_BIOMETRICS_AUTHENTICATION_REQUESTED,
                     mBiometricsAuthenticationRequested);
+            outState.putLong(KEY_GK_PW_HANDLE, mGkPwHandle);
         }
 
         @Override
@@ -1311,30 +1371,18 @@ public class FingerprintSettings extends SubSettings {
                 if (resultCode == RESULT_FINISHED || resultCode == RESULT_OK) {
                     runChallengeGeneratedInvokers();
                     if (BiometricUtils.containsGatekeeperPasswordHandle(data)) {
+                        mGkPwHandle = BiometricUtils.getGatekeeperPasswordHandle(data);
                         final Utils.BiometricStatus biometricAuthStatus =
                                 Utils.requestBiometricAuthenticationForMandatoryBiometrics(
                                         getActivity(),
                                         mBiometricsAuthenticationRequested,
                                         mUserId);
-                        if (android.hardware.biometrics.Flags.bpFallbackOptions()) {
-                            if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
-                                Utils.launchBiometricPromptForMandatoryBiometrics(this,
-                                        BIOMETRIC_AUTH_REQUEST,
-                                        mUserId, true /* hideBackground */, data);
-                            } else {
-                                handleAuthenticationSuccessful(data);
-                            }
-                        } else if (biometricAuthStatus == Utils.BiometricStatus.OK) {
+                        if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
                             Utils.launchBiometricPromptForMandatoryBiometrics(this,
                                     BIOMETRIC_AUTH_REQUEST,
-                                    mUserId, true /* hideBackground */, data);
-                        } else if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
-                            IdentityCheckBiometricErrorDialog
-                                    .showBiometricErrorDialogAndFinishActivityOnDismiss(
-                                            getActivity(),
-                                            biometricAuthStatus);
+                                    mUserId, true /* hideBackground */);
                         } else {
-                            handleAuthenticationSuccessful(data);
+                            handleAuthenticationSuccessful(mGkPwHandle);
                         }
                     } else {
                         Log.d(TAG, "Data null or GK PW missing");
@@ -1389,7 +1437,11 @@ public class FingerprintSettings extends SubSettings {
             } else if (requestCode == BIOMETRIC_AUTH_REQUEST) {
                 mBiometricsAuthenticationRequested = false;
                 if (resultCode == RESULT_OK) {
-                    handleAuthenticationSuccessful(data);
+                    if (mGkPwHandle == 0L) {
+                        Log.e(TAG, "Gatekeeper password not set.");
+                    } else {
+                        handleAuthenticationSuccessful(mGkPwHandle);
+                    }
                 } else {
                     if (resultCode
                             == ConfirmDeviceCredentialActivity.BIOMETRIC_LOCKOUT_ERROR_RESULT) {
@@ -1445,7 +1497,7 @@ public class FingerprintSettings extends SubSettings {
             }
         }
 
-        private void handleAuthenticationSuccessful(Intent data) {
+        private void handleAuthenticationSuccessful(long gkPwHandle) {
             if (!mHasFirstEnrolled && !mIsEnrolling) {
                 final Activity activity = getActivity();
                 if (activity != null) {
@@ -1460,8 +1512,7 @@ public class FingerprintSettings extends SubSettings {
                 // Token and challenge will be updated later through the activity result
                 // of AUTO_ADD_FIRST_FINGERPRINT_REQUEST.
                 mIsEnrolling = true;
-                addFirstFingerprint(
-                        BiometricUtils.getGatekeeperPasswordHandle(data));
+                addFirstFingerprint(gkPwHandle);
             } else {
                 mFingerprintManager.generateChallenge(mUserId,
                         (sensorId, userId, challenge) -> {
@@ -1475,10 +1526,10 @@ public class FingerprintSettings extends SubSettings {
                             final GatekeeperPasswordProvider provider =
                                     new GatekeeperPasswordProvider(
                                             new LockPatternUtils(activity));
-                            mToken = provider.requestGatekeeperHat(data, challenge,
+                            mToken = provider.requestGatekeeperHat(gkPwHandle, challenge,
                                     mUserId);
                             mChallenge = challenge;
-                            provider.removeGatekeeperPasswordHandle(data, false);
+                            provider.removeGatekeeperPasswordHandle(gkPwHandle);
                             updateAddPreference();
                         });
             }
@@ -1503,11 +1554,7 @@ public class FingerprintSettings extends SubSettings {
         }
 
         private void highlightFingerprintItem(int fpId) {
-            if (Flags.msdlFeedback()) {
-                MSDLPlayerWrapper.INSTANCE.playToken(MSDLToken.UNLOCK);
-            } else {
-                mVibrator.vibrate(SUCCESS_VIBRATION_EFFECT);
-            }
+            MSDLPlayerWrapper.INSTANCE.playToken(MSDLToken.UNLOCK);
             String prefName = genKey(fpId);
             FingerprintPreference fpref = (FingerprintPreference) findPreference(prefName);
             if (fpref == null) {
@@ -1525,6 +1572,9 @@ public class FingerprintSettings extends SubSettings {
         private void setupFingerprintRecognition(
                 @NonNull FingerprintPreference fpref, Fingerprint fp) {
             final View view = fpref.getView();
+            if (view == null) {
+                return;
+            }
             final AccessibilityManager a11y =
                     view.getContext().getSystemService(AccessibilityManager.class);
             if (a11y == null || !a11y.isTouchExplorationEnabled()) return;
@@ -1699,6 +1749,14 @@ public class FingerprintSettings extends SubSettings {
                     FingerprintSettingsFragment parent
                             = (FingerprintSettingsFragment) getTargetFragment();
                     parent.deleteFingerPrint(mFp);
+                    if (getBiometricsLogger() != null) {
+                        final FingerprintManager fingerprintManager =
+                                Utils.getFingerprintManagerOrNull(getContext());
+                        getBiometricsLogger().logUnenrollmentSuccess(
+                                BiometricsOnboardingProto.Modality.MODALITY_FINGERPRINT_VALUE,
+                                parent.mUserId,
+                                fingerprintManager.getEnrolledFingerprints(parent.mUserId).size());
+                    }
                 }
             }
         }
@@ -1801,7 +1859,6 @@ public class FingerprintSettings extends SubSettings {
 
                 final TextView message =
                         dialog.findViewById(R.id.udfps_fingerprint_sensor_message);
-                final Vibrator vibrator = getContext().getSystemService(Vibrator.class);
                 final FingerprintManager fpm = Utils.getFingerprintManagerOrNull(getContext());
                 mCancellationSignal = new CancellationSignal();
                 fpm.authenticate(
@@ -1834,12 +1891,7 @@ public class FingerprintSettings extends SubSettings {
 
                             @Override
                             public void onAuthenticationFailed() {
-                                if (Flags.msdlFeedback()) {
-                                    MSDLPlayerWrapper.INSTANCE.playToken(MSDLToken.FAILURE);
-                                } else {
-                                    vibrator.vibrate(
-                                        VibrationEffect.get(VibrationEffect.EFFECT_DOUBLE_CLICK));
-                                }
+                                MSDLPlayerWrapper.INSTANCE.playToken(MSDLToken.FAILURE);
                                 message.setText(R.string.fingerprint_check_enroll_not_recognized);
                                 message.postDelayed(() -> {
                                     message.setText(R.string.fingerprint_check_enroll_touch_sensor);
@@ -2090,17 +2142,34 @@ public class FingerprintSettings extends SubSettings {
             clearHighlight();
             final int backgroundFrom = getBackgroundRes(false /* isHighlighted */);
             final int backgroundTo = getBackgroundRes(true /* isHighlighted */);
-            if (backgroundTo == 0 || backgroundFrom == 0) {
+            if (backgroundFrom == 0 || backgroundTo == 0) {
                 return;
             }
-            mHighlightAnimator = ValueAnimator.ofObject(
-                    new ArgbEvaluator(), backgroundFrom, backgroundTo);
+
+            final Drawable fromDrawable = getContext().getDrawable(backgroundFrom);
+            final Drawable toDrawable = getContext().getDrawable(backgroundTo);
+            if (fromDrawable == null || toDrawable == null) {
+                return;
+            }
+            fromDrawable.mutate();
+            toDrawable.mutate();
+            toDrawable.setAlpha(0);
+
+            final LayerDrawable layerDrawable = new LayerDrawable(
+                    new Drawable[]{fromDrawable, toDrawable});
+            layerDrawable.setPaddingMode(LayerDrawable.PADDING_MODE_STACK);
+            mView.setBackground(layerDrawable);
+
+            mHighlightAnimator = ValueAnimator.ofFloat(0f, 1f);
             mHighlightAnimator.setDuration(HIGHLIGHT_DURATION);
-            mHighlightAnimator.addUpdateListener(
-                    animator -> mView.setBackgroundResource((int) animator.getAnimatedValue()));
             mHighlightAnimator.setRepeatMode(ValueAnimator.REVERSE);
             mHighlightAnimator.setRepeatCount(4);
+            mHighlightAnimator.addUpdateListener(animator -> {
+                final float fraction = (float) animator.getAnimatedValue();
+                toDrawable.setAlpha((int) (255 * fraction));
+            });
             mHighlightAnimator.start();
+
             mView.postDelayed(mClearHighlightRunnable, RESET_HIGHLIGHT_DURATION);
         }
 
@@ -2123,6 +2192,11 @@ public class FingerprintSettings extends SubSettings {
                 mHighlightAnimator.cancel();
                 mHighlightAnimator = null;
             }
+
+            if (mView == null) {
+                return;
+            }
+
             clearDescription();
             mView.removeCallbacks(mClearHighlightRunnable);
             final int backgroundRes = getBackgroundRes(false /* isHighlighted */);

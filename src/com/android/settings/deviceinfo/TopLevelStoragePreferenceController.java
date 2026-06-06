@@ -29,6 +29,7 @@ import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.dashboard.profileselector.ProfileSelectFragment.ProfileType;
 import com.android.settings.deviceinfo.storage.StorageCacheHelper;
+import com.android.settings.flags.Flags;
 import com.android.settingslib.deviceinfo.PrivateStorageInfo;
 import com.android.settingslib.deviceinfo.StorageManagerVolumeProvider;
 import com.android.settingslib.utils.ThreadUtils;
@@ -91,10 +92,18 @@ public class TopLevelStoragePreferenceController extends BasePreferenceControlle
     }
 
     private String getSummary(long usedBytes, long totalBytes) {
-        NumberFormat percentageFormat = NumberFormat.getPercentInstance();
 
-        return mContext.getString(R.string.storage_toplevel_summary,
-                totalBytes == 0L ? "0" : percentageFormat.format(((double) usedBytes) / totalBytes),
+        NumberFormat percentageFormat = NumberFormat.getPercentInstance();
+        double usedFraction = totalBytes == 0L ? 0.0 : ((double) usedBytes / totalBytes);
+        String percentage = percentageFormat.format(usedFraction);
+
+        if (Flags.storageSummaryPercentageAlignment()) {
+            // Apply the ALM fix for Persian/Arabic/Urdu to ensure the % sign
+            // correctly renders on the visual left in these RTL scripts.
+            percentage = Utils.fixArabicPercentage(percentage);
+        }
+
+        return mContext.getString(R.string.storage_toplevel_summary, percentage,
                 Formatter.formatFileSize(mContext, totalBytes - usedBytes));
     }
 }

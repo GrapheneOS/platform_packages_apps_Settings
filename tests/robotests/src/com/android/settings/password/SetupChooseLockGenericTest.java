@@ -25,6 +25,7 @@ import static com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_S
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 import static org.robolectric.RuntimeEnvironment.application;
 
@@ -40,7 +41,11 @@ import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 
 import com.android.settings.R;
+import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
 import com.android.settings.password.SetupChooseLockGeneric.SetupChooseLockGenericFragment;
+import com.android.settings.password.metrics.LockSettingsLogger;
+import com.android.settings.password.metrics.LockSettingsOnboardingEvent;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
 import com.android.settings.testutils.shadow.ShadowPasswordUtils;
@@ -97,6 +102,8 @@ public class SetupChooseLockGenericTest {
 
         when(mFaceManager.isHardwareDetected()).thenReturn(true);
         when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+        when(mFakeFeatureFactory.mLockSettingsFeatureProvider.getLockSettingsLogger())
+                .thenReturn(mock(LockSettingsLogger.class));
     }
 
     @After
@@ -282,5 +289,32 @@ public class SetupChooseLockGenericTest {
         static void setExpressiveTheme(boolean isExpressiveTheme) {
             sIsExpressiveTheme = isExpressiveTheme;
         }
+    }
+
+    @Test
+    public void onPreferenceTreeClick_skipButton_shouldPopulateOnboardingEvent() {
+        LockSettingsOnboardingEvent event = new LockSettingsOnboardingEvent();
+        Intent intent = new Intent(application, SetupChooseLockGeneric.class);
+        intent.putExtra(LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT, event);
+
+        SetupChooseLockGeneric activity = Robolectric.buildActivity(
+                SetupChooseLockGeneric.class, intent).setup().get();
+        SetupChooseLockGenericFragment fragment = (SetupChooseLockGenericFragment)
+                activity.getSupportFragmentManager().findFragmentById(R.id.main_content);
+
+        fragment.onPreferenceTreeClick(fragment.findPreference("unlock_set_do_later"));
+        fragment.getFragmentManager().executePendingTransactions();
+
+        SetupSkipDialog dialog = (SetupSkipDialog) fragment.getFragmentManager()
+                .findFragmentByTag("skip_dialog");
+        assertThat(dialog).isNotNull();
+
+        dialog.getOnButtonClickListener().onPositiveButtonClicked();
+
+        assertThat(event.getScreenInfos()).hasSize(1);
+        int[] actions = event.getScreenInfos().get(0).getActions();
+        assertThat(actions).asList().containsAtLeast(
+                OnboardingAction.ACTION_SKIP_VALUE,
+                OnboardingAction.ACTION_SKIP_DIALOG_SKIP_VALUE);
     }
 }

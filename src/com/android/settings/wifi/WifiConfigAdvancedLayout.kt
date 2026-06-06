@@ -21,6 +21,9 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.ImageView
 import android.widget.LinearLayout
 import androidx.core.content.ContextCompat
+import androidx.core.view.AccessibilityDelegateCompat
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import com.android.settings.R
 
 class WifiConfigAdvancedLayout(val view: View) {
@@ -36,8 +39,45 @@ class WifiConfigAdvancedLayout(val view: View) {
 
     private var isExpanded = false
 
+    private val accessibilityDelegate =
+        object : AccessibilityDelegateCompat() {
+            override fun onInitializeAccessibilityNodeInfo(
+                host: View,
+                info: AccessibilityNodeInfoCompat,
+            ) {
+                super.onInitializeAccessibilityNodeInfo(host, info)
+
+                info.expandedState =
+                    if (isExpanded) AccessibilityNodeInfoCompat.EXPANDED_STATE_FULL
+                    else AccessibilityNodeInfoCompat.EXPANDED_STATE_COLLAPSED
+
+                val actionLabelRes =
+                    if (isExpanded) R.string.wifi_advanced_toggle_action_collapse
+                    else R.string.wifi_advanced_toggle_action_expand
+
+                setAccessibilityAction(info, host, actionLabelRes)
+            }
+        }
+
+    private fun setAccessibilityAction(
+        info: AccessibilityNodeInfoCompat,
+        host: View,
+        actionLabelRes: Int,
+    ) {
+        info.removeAction(AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_CLICK)
+
+        val customClick =
+            AccessibilityNodeInfoCompat.AccessibilityActionCompat(
+                AccessibilityNodeInfoCompat.ACTION_CLICK,
+                host.context.getString(actionLabelRes),
+            )
+
+        info.addAction(customClick)
+    }
+
     init {
         layout.setOnClickListener { expanded = !isExpanded }
+        ViewCompat.setAccessibilityDelegate(layout, accessibilityDelegate)
     }
 
     var expanded: Boolean

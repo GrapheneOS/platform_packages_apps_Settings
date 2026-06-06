@@ -27,6 +27,7 @@ import com.android.settings.notification.zen.SettingsZenDurationDialog;
 import com.android.settingslib.notification.modes.ZenMode;
 import com.android.settingslib.notification.modes.ZenModesBackend;
 
+// LINT.IfChange
 public class ManualDurationPreferenceController extends AbstractZenModePreferenceController {
     private static final String TAG = "QsDurationPrefController";
 
@@ -47,7 +48,7 @@ public class ManualDurationPreferenceController extends AbstractZenModePreferenc
         if (!super.isAvailable(zenMode)) {
             return false;
         }
-        return zenMode.isManualDnd();
+        return zenMode.isManualDnd() && zenMode.isEnabled();
     }
 
     // Called by parent fragment onStart().
@@ -85,3 +86,4 @@ public class ManualDurationPreferenceController extends AbstractZenModePreferenc
         });
     }
 }
+// LINT.ThenChange(ZenModeApiScreen.kt)

@@ -16,36 +16,24 @@
 
 package com.android.settings.accessibility;
 
-import static com.android.internal.accessibility.AccessibilityShortcutController.AUTOCLICK_COMPONENT_NAME;
-
 import android.app.settings.SettingsEnums;
-import android.content.ComponentName;
 import android.content.Context;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 
 import com.android.settings.R;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
+import com.android.settings.accessibility.autoclick.ui.AutoclickScreen;
+import com.android.settings.dashboard.DashboardFragment;
 
+// TODO(b/445978289): Use CatalystFragment
 /**
  * Fragment for preference screen for settings related to Automatically click after mouse stops
  * feature.
  */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
-public class ToggleAutoclickPreferenceFragment extends BaseSupportFragment {
+public class ToggleAutoclickPreferenceFragment extends DashboardFragment {
 
     private static final String TAG = "AutoclickPrefFragment";
-
-    @NonNull
-    private ComponentName getFeatureComponentName() {
-        return AUTOCLICK_COMPONENT_NAME;
-    }
-
-    @NonNull
-    private CharSequence getFeatureName() {
-        return getText(R.string.accessibility_autoclick_preference_title);
-    }
 
     @Override
     public int getMetricsCategory() {
@@ -64,31 +52,11 @@ public class ToggleAutoclickPreferenceFragment extends BaseSupportFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.accessibility_autoclick_settings;
+        return 0;
     }
 
     @Override
-    public void onAttach(@NonNull Context context) {
-        super.onAttach(context);
-
-        // Set up delay controller.
-        use(ToggleAutoclickDelayBeforeClickController.class).setFragment(this);
-
-        // Set up the main switch controller.
-        use(ToggleAutoclickMainSwitchPreferenceController.class).setFragment(this);
-
-        ToggleShortcutPreferenceController shortcutPreferenceController =
-                use(ToggleAutoclickShortcutPreferenceController.class);
-        if (shortcutPreferenceController != null) {
-            shortcutPreferenceController.initialize(
-                    getFeatureComponentName(),
-                    getChildFragmentManager(),
-                    getFeatureName(),
-                    getMetricsCategory()
-            );
-        }
+    public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
+        return AutoclickScreen.KEY;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.accessibility_autoclick_settings);
 }

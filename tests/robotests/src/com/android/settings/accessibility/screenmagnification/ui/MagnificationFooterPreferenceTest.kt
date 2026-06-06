@@ -17,6 +17,7 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.content.pm.PackageManager
+import android.hardware.input.InputManager
 import android.icu.text.MessageFormat
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -27,21 +28,31 @@ import androidx.test.core.app.ApplicationProvider
 import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityUtil
-import com.android.settings.accessibility.screenmagnification.OneFingerPanningPreferenceController
+import com.android.settings.accessibility.Flags as SettingsFlag
 import com.android.settings.testutils.inflateViewHolder
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.android.settings.testutils.shadow.ShadowInputDevice.makeFullKeyboardInputDevicebyId
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.FooterPreference
 import com.google.common.truth.Truth.assertThat
+import java.util.concurrent.TimeUnit
 import kotlin.toString
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.reset
+import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowPackageManager
 
 @Config(shadows = [SettingsShadowResources::class, ShadowInputDevice::class])
@@ -50,7 +61,8 @@ class MagnificationFooterPreferenceTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val preference = MagnificationFooterPreference()
+    private val preference = MagnificationFooterPreference(R.string.help_url_magnification)
+    private val mockInputManager = mock<InputManager>()
     private val oneFingerPanningOnDefaultSummary =
         Html.fromHtml(
                 MessageFormat.format(
@@ -112,23 +124,6 @@ class MagnificationFooterPreferenceTest {
                 Html.FROM_HTML_MODE_COMPACT,
             )
             .toString()
-    private val keyboardOnlyShortcutsFlagOffSummary =
-        Html.fromHtml(
-                MessageFormat.format(
-                    context.getString(
-                        R.string
-                            .accessibility_screen_magnification_keyboard_shortcuts_flag_off_summary,
-                        metaString,
-                        altString,
-                    ),
-                    1,
-                    2,
-                    3,
-                    4,
-                ),
-                Html.FROM_HTML_MODE_COMPACT,
-            )
-            .toString()
     private val keyboardTouchSummary =
         Html.fromHtml(
                 MessageFormat.format(
@@ -153,28 +148,66 @@ class MagnificationFooterPreferenceTest {
     }
 
     @Test
-    fun isIndexable() {
-        assertThat(preference.isIndexable(context)).isFalse()
+    @EnableFlags(
+        SettingsFlag.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER
+    )
+    fun onStart_inputDeviceAdded_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        ShadowLooper.idleMainLooper(1, TimeUnit.SECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
     }
 
-    @DisableFlags(
-        Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE,
-        com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES,
-    )
     @Test
-    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerPanningFlagOff_shortcutsFlagOff() {
-        assertContentDescriptionAndTitle(
-            touchScreenSupported = true,
-            hardKeyboardAvailable = true,
-            oneFingerPanningEnabled = false,
-            expectedSummary = "$keyboardOnlyShortcutsFlagOffSummary\n\n$touchOnlyDefaultSummary",
-        )
+    @EnableFlags(
+        SettingsFlag.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER
+    )
+    fun onStart_multipleInputDeviceChanges_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        listener.onInputDeviceChanged(1)
+        // Less than DELAY_MS
+        ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS)
+        listener.onInputDeviceRemoved(1)
+        // Pass the full DELAY_MS
+        ShadowLooper.idleMainLooper(1000, TimeUnit.MILLISECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @DisableFlags(
+        SettingsFlag.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER
+    )
+    fun onStart_flagOff_neverRegisterInputDeviceListener() {
+        val mockLifecycleContext = createMockLifecycleContext()
+
+        preference.onStart(mockLifecycleContext)
+
+        verify(mockInputManager, never()).registerInputDeviceListener(any(), any())
+    }
+
+    @Test
+    fun isIndexable() {
+        assertThat(preference.indexable).isFalse()
     }
 
     @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE)
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES)
     @Test
-    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerPanningFlagOff_shortcutsFlagOn() {
+    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerPanningFlagOff() {
         assertContentDescriptionAndTitle(
             touchScreenSupported = true,
             hardKeyboardAvailable = true,
@@ -194,24 +227,9 @@ class MagnificationFooterPreferenceTest {
         )
     }
 
-    @DisableFlags(
-        Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE,
-        com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES,
-    )
-    @Test
-    fun getTitle_touchScreenNotSupported_hasHardKeyboard_oneFingerPanningFlagOff_shortcutsFlagOff() {
-        assertContentDescriptionAndTitle(
-            touchScreenSupported = false,
-            hardKeyboardAvailable = true,
-            oneFingerPanningEnabled = false,
-            expectedSummary = keyboardOnlyShortcutsFlagOffSummary,
-        )
-    }
-
     @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE)
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES)
     @Test
-    fun getTitle_touchScreenNotSupported_hasHardKeyboard_oneFingerPanningFlagOff_shortcutsFlagOn() {
+    fun getTitle_touchScreenNotSupported_hasHardKeyboard_oneFingerPanningFlagOff() {
         assertContentDescriptionAndTitle(
             touchScreenSupported = false,
             hardKeyboardAvailable = true,
@@ -231,25 +249,9 @@ class MagnificationFooterPreferenceTest {
         )
     }
 
-    @DisableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES)
     @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE)
     @Test
-    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerSettingsOff_shortcutsFlagOff() {
-        assertContentDescriptionAndTitle(
-            touchScreenSupported = true,
-            hardKeyboardAvailable = true,
-            oneFingerPanningEnabled = false,
-            expectedSummary =
-                "$keyboardOnlyShortcutsFlagOffSummary\n\n$oneFingerPanningOffDefaultSummary",
-        )
-    }
-
-    @EnableFlags(
-        Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE,
-        com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES,
-    )
-    @Test
-    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerSettingsOff_shortcutsFlagOn() {
+    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerSettingsOff() {
         assertContentDescriptionAndTitle(
             touchScreenSupported = true,
             hardKeyboardAvailable = true,
@@ -258,30 +260,14 @@ class MagnificationFooterPreferenceTest {
         )
     }
 
-    @EnableFlags(
-        Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE,
-        com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES,
-    )
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE)
     @Test
-    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerSettingsOn_shortcutsFlagOn() {
+    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerSettingsOn() {
         assertContentDescriptionAndTitle(
             touchScreenSupported = true,
             hardKeyboardAvailable = true,
             oneFingerPanningEnabled = true,
             expectedSummary = keyboardTouchSummary,
-        )
-    }
-
-    @DisableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES)
-    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE)
-    @Test
-    fun getTitle_touchScreenSupported_hasHardKeyboard_oneFingerSettingsOn_shortcutsFlagOff() {
-        assertContentDescriptionAndTitle(
-            touchScreenSupported = true,
-            hardKeyboardAvailable = true,
-            oneFingerPanningEnabled = true,
-            expectedSummary =
-                "$keyboardOnlyShortcutsFlagOffSummary\n\n$oneFingerPanningOnDefaultSummary",
         )
     }
 
@@ -296,24 +282,9 @@ class MagnificationFooterPreferenceTest {
         )
     }
 
-    @DisableFlags(com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES)
     @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE)
     @Test
     fun getTitle_touchScreenNotSupported_hasHardKeyboard_oneFingerSettingsOff() {
-        assertContentDescriptionAndTitle(
-            touchScreenSupported = false,
-            hardKeyboardAvailable = true,
-            oneFingerPanningEnabled = false,
-            expectedSummary = keyboardOnlyShortcutsFlagOffSummary,
-        )
-    }
-
-    @EnableFlags(
-        Flags.FLAG_ENABLE_MAGNIFICATION_ONE_FINGER_PANNING_GESTURE,
-        com.android.hardware.input.Flags.FLAG_ENABLE_TALKBACK_AND_MAGNIFIER_KEY_GESTURES,
-    )
-    @Test
-    fun getTitle_touchScreenNotSupported_hasHardKeyboard_oneFingerSettingsOff_shortcutsFlagOn() {
         assertContentDescriptionAndTitle(
             touchScreenSupported = false,
             hardKeyboardAvailable = true,
@@ -367,7 +338,7 @@ class MagnificationFooterPreferenceTest {
     private fun setOneFingerPanningEnabled(enabled: Boolean) {
         Settings.Secure.putInt(
             context.contentResolver,
-            OneFingerPanningPreferenceController.SETTING_KEY,
+            OneFingerPanningSwitchPreference.KEY,
             if (enabled) AccessibilityUtil.State.ON else AccessibilityUtil.State.OFF,
         )
     }
@@ -384,4 +355,10 @@ class MagnificationFooterPreferenceTest {
 
     private fun createFooterPreferenceWidget(): FooterPreference =
         preference.createAndBindWidget<FooterPreference>(context).apply { inflateViewHolder() }
+
+    private fun createMockLifecycleContext(): PreferenceLifecycleContext = mock {
+        on { applicationContext } doReturn context
+        on { contentResolver } doReturn context.contentResolver
+        on { getSystemService(InputManager::class.java) } doReturn mockInputManager
+    }
 }

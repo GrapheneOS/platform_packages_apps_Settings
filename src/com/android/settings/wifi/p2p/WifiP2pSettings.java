@@ -63,6 +63,7 @@ import com.android.settingslib.core.AbstractPreferenceController;
 import java.util.ArrayList;
 import java.util.List;
 
+// LINT.IfChange
 /*
  * Displays Wi-fi p2p settings UI
  */
@@ -671,7 +672,7 @@ public class WifiP2pSettings extends DashboardFragment
             return true;
         }
         if (mWifiP2pManager != null) {
-            sChannel = mWifiP2pManager.initialize(getActivity().getApplicationContext(),
+            sChannel = mWifiP2pManager.initialize(getActivity(),
                     getActivity().getMainLooper(), null);
         }
         if (sChannel == null) {
@@ -681,3 +682,4 @@ public class WifiP2pSettings extends DashboardFragment
         return true;
     }
 }
+// LINT.ThenChange(WifiDirectApiScreen.kt)

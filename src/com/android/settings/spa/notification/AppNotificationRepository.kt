@@ -18,10 +18,13 @@ package com.android.settings.spa.notification
 
 import android.Manifest
 import android.annotation.IntRange
+import android.app.ActivityManager
 import android.app.INotificationManager
 import android.app.NotificationChannel
 import android.app.NotificationManager.IMPORTANCE_NONE
 import android.app.NotificationManager.IMPORTANCE_UNSPECIFIED
+import android.app.NotificationRule
+import android.app.admin.DevicePolicyManager
 import android.app.usage.IUsageStatsManager
 import android.app.usage.UsageEvents
 import android.content.Context
@@ -31,7 +34,9 @@ import android.os.IUserManager
 import android.os.RemoteException
 import android.os.ServiceManager
 import android.util.Log
+
 import com.android.settings.R
+import com.android.settingslib.RestrictedLockUtils
 import com.android.settingslib.spa.framework.util.formatString
 import com.android.settingslib.spaprivileged.model.app.IPackageManagers
 import com.android.settingslib.spaprivileged.model.app.PackageManagers
@@ -70,6 +75,8 @@ class AppNotificationRepository(
     private val userManager: IUserManager = IUserManager.Stub.asInterface(
             ServiceManager.getService(Context.USER_SERVICE)
     ),
+    private val dpm: DevicePolicyManager =
+            context.getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager,
 ) : IAppNotificationRepository {
     fun getAggregatedUsageEvents(userIdFlow: Flow<Int>): Flow<Map<String, NotificationSentState>> =
         userIdFlow.map { userId ->
@@ -106,6 +113,15 @@ class AppNotificationRepository(
             return false
         }
 
+        val admin: RestrictedLockUtils.EnforcedAdmin? =
+            RestrictedLockUtils.getProfileOrDeviceOwner(context, context.getUser())
+        val devicePolicyEnforced: Boolean = admin?.let {
+            dpm.getPermissionPolicy(it.component) != DevicePolicyManager.PERMISSION_POLICY_PROMPT
+        } ?: false
+        if (devicePolicyEnforced) {
+            return false
+        }
+
         // If the app targets T but has not requested the permission, we cannot change the
         // permission state.
         return app.targetSdkVersion < Build.VERSION_CODES.TIRAMISU ||
@@ -137,6 +153,34 @@ class AppNotificationRepository(
             Boolean {
         return try {
             notificationManager.setAdjustmentSupportedForPackage(app.userId, key, app.packageName, enabled)
+            true
+        } catch (e: Exception) {
+            Log.w(TAG, "Error calling INotificationManager", e)
+            false
+        }
+    }
+
+    fun isRuleAllowedForPackage(app: ApplicationInfo, ruleId: Int) : Boolean =
+        !isRuleDeniedForPackage(app, ruleId)
+
+    fun isRuleDeniedForPackage(app: ApplicationInfo, ruleId: Int) : Boolean =
+        notificationManager.getNotificationRule(ActivityManager.getCurrentUser(), ruleId)
+            .filters.firstOrNull()?.excludedPackageUids?.contains(app.uid) ?: false
+
+    fun setRuleAllowedForPackage(app: ApplicationInfo, ruleId: Int, enabled: Boolean):
+            Boolean {
+        return try {
+            val rule = notificationManager.getNotificationRule(
+                ActivityManager.getCurrentUser(), ruleId)
+            if (enabled) {
+                rule.filters.firstOrNull()?.excludedPackageUids?.remove(app.uid)
+            } else {
+                if (rule.filters.isEmpty()) {
+                    rule.filters.add(NotificationRule.Filter.Builder().build())
+                }
+                rule.filters.first().excludedPackageUids.add(app.uid)
+            }
+            notificationManager.updateNotificationRule(ActivityManager.getCurrentUser(), rule);
             true
         } catch (e: Exception) {
             Log.w(TAG, "Error calling INotificationManager", e)

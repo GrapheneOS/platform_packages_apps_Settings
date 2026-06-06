@@ -22,6 +22,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.media.MediaRouter2Manager;
 import android.media.RoutingSessionInfo;
+import android.os.UserHandle;
 import android.text.TextUtils;
 
 import androidx.annotation.VisibleForTesting;
@@ -70,7 +71,6 @@ public class RemoteVolumeGroupController extends BasePreferenceController implem
         if (mLocalMediaManager == null) {
             mLocalMediaManager = new LocalMediaManager(mContext, /* packageName= */ null);
             mLocalMediaManager.registerCallback(this);
-            mLocalMediaManager.startScan();
         }
         mRouterManager = MediaRouter2Manager.getInstance(context);
     }
@@ -85,7 +85,6 @@ public class RemoteVolumeGroupController extends BasePreferenceController implem
         mLocalMediaManager = localMediaManager;
         mRouterManager = mediaRouter2Manager;
         mLocalMediaManager.registerCallback(this);
-        mLocalMediaManager.startScan();
     }
 
     @Override
@@ -112,7 +111,6 @@ public class RemoteVolumeGroupController extends BasePreferenceController implem
     @Override
     public void onDestroy() {
         mLocalMediaManager.unregisterCallback(this);
-        mLocalMediaManager.stopScan();
     }
 
     private synchronized void refreshPreference() {
@@ -217,8 +215,9 @@ public class RemoteVolumeGroupController extends BasePreferenceController implem
                         .setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
                         .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME)
                         .putExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME,
-                                info.getClientPackageName());
-                mContext.sendBroadcast(intent);
+                                info.getClientPackageName())
+                        .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mContext.getUser());
+                mContext.sendBroadcastAsUser(intent, UserHandle.SYSTEM);
                 return true;
             }
         }

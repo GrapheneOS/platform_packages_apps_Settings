@@ -92,14 +92,12 @@ public class BubbleNotificationPreferenceController extends
 
     @Override
     public boolean isChecked() {
-        return Settings.Global.getInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES,
-                BubbleHelper.SYSTEM_WIDE_ON) == BubbleHelper.SYSTEM_WIDE_ON;
+        return BubbleHelper.isEnabledUserWide(mContext);
     }
 
     @Override
     public boolean setChecked(boolean isChecked) {
-        Settings.Global.putInt(mContext.getContentResolver(), NOTIFICATION_BUBBLES,
-                isChecked ? BubbleHelper.SYSTEM_WIDE_ON : BubbleHelper.SYSTEM_WIDE_OFF);
+        BubbleHelper.setEnabledUserWide(mContext, isChecked);
         return true;
     }
 

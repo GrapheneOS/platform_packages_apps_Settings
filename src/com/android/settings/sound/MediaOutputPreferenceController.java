@@ -16,9 +16,6 @@
 
 package com.android.settings.sound;
 
-import static com.android.settingslib.media.flags.Flags.enableOutputSwitcherForSystemRouting;
-import static com.android.media.flags.Flags.enableOutputSwitcherPersonalAudioSharing;
-
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeBroadcast;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
@@ -27,6 +24,7 @@ import android.content.Intent;
 import android.media.AudioManager;
 import android.media.session.MediaController;
 import android.media.session.MediaSessionManager;
+import android.os.UserHandle;
 import android.text.TextUtils;
 
 import androidx.annotation.NonNull;
@@ -152,8 +150,7 @@ public class MediaOutputPreferenceController extends AudioSwitchPreferenceContro
             return;
         }
 
-        mPreference.setVisible(!Utils.isAudioModeOngoingCall(mContext)
-                && (enableOutputSwitcherForSystemRouting() ? true : mMediaController != null));
+        mPreference.setVisible(!Utils.isAudioModeOngoingCall(mContext));
     }
 
     @Override
@@ -173,14 +170,7 @@ public class MediaOutputPreferenceController extends AudioSwitchPreferenceContro
             return;
         }
 
-        if (enableOutputSwitcherForSystemRouting()) {
-            mMediaController = MediaOutputUtils.getActiveLocalMediaController(mMediaSessionManager);
-        } else {
-            if (mMediaController == null) {
-                // No active local playback
-                return;
-            }
-        }
+        mMediaController = MediaOutputUtils.getActiveLocalMediaController(mMediaSessionManager);
 
         mPreference.setEnabled(true);
         if (Utils.isAudioModeOngoingCall(mContext) &&
@@ -215,9 +205,6 @@ public class MediaOutputPreferenceController extends AudioSwitchPreferenceContro
         }
         if (isDeviceBroadcasting()) {
             mPreference.setSummary(R.string.media_output_audio_sharing);
-            if (!enableOutputSwitcherPersonalAudioSharing()) {
-                mPreference.setEnabled(false);
-            }
         } else {
             if (mLocalMediaManager != null
                     && mLocalMediaManager.getCurrentConnectedDevice() != null) {
@@ -273,19 +260,21 @@ public class MediaOutputPreferenceController extends AudioSwitchPreferenceContro
     @Override
     public boolean handlePreferenceTreeClick(Preference preference) {
         if (TextUtils.equals(preference.getKey(), getPreferenceKey())) {
-            if (enableOutputSwitcherForSystemRouting() && mMediaController == null) {
-                mContext.sendBroadcast(new Intent()
-                        .setAction(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG)
-                        .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME));
-            } else if (mMediaController != null) {
-                mContext.sendBroadcast(new Intent()
-                        .setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
-                        .setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME)
+            var intent = new Intent().setPackage(MediaOutputConstants.SYSTEMUI_PACKAGE_NAME);
+            if (mMediaController == null) {
+                intent.setAction(MediaOutputConstants.ACTION_LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG)
+                        .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE, mContext.getUser());
+            } else {
+                intent.setAction(MediaOutputConstants.ACTION_LAUNCH_MEDIA_OUTPUT_DIALOG)
                         .putExtra(MediaOutputConstants.EXTRA_PACKAGE_NAME,
                                 mMediaController.getPackageName())
                         .putExtra(MediaOutputConstants.KEY_MEDIA_SESSION_TOKEN,
-                                mMediaController.getSessionToken()));
+                                mMediaController.getSessionToken())
+                        .putExtra(MediaOutputConstants.EXTRA_USER_HANDLE,
+                                UserHandle.getUserHandleForUid(
+                                        mMediaController.getSessionToken().getUid()));
             }
+            mContext.sendBroadcastAsUser(intent, UserHandle.SYSTEM);
             return true;
         }
         return false;

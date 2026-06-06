@@ -21,15 +21,23 @@ import com.android.settings.R
 import com.android.settings.accessibility.FlashNotificationsUtil
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.TopIntroPreference
 
 // LINT.IfChange
-class FlashNotificationsTopIntroPreference : PreferenceMetadata,
-    PreferenceTitleProvider,
-    PreferenceBinding {
+class FlashNotificationsTopIntroPreference :
+    PreferenceMetadata, PreferenceTitleProvider, PreferenceBinding {
     override val key: String
         get() = "flash_notifications_intro"
+
+    override val purpose: Int
+        get() = R.string.flash_notifications_intro_purpose
+
+    override val indexable
+        get() = false
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun createWidget(context: Context) = TopIntroPreference(context)
 
@@ -40,7 +48,5 @@ class FlashNotificationsTopIntroPreference : PreferenceMetadata,
             context.getString(R.string.flash_notifications_intro_without_camera_flash)
         }
     }
-
-    override fun isIndexable(context: Context): Boolean = false
 }
 // LINT.ThenChange(/src/com/android/settings/accessibility/FlashNotificationsIntroPreferenceController.java)

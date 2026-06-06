@@ -15,15 +15,18 @@
  */
 package com.android.settings.display
 
+import android.app.Activity
 import android.app.ActivityOptions
 import android.app.settings.SettingsEnums.ACTION_BRIGHTNESS_LEVEL
 import android.content.Context
 import android.content.Intent
 import android.content.Intent.ACTION_SHOW_BRIGHTNESS_DIALOG
 import android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH
-import android.hardware.display.BrightnessInfo
+import android.content.Intent.EXTRA_BRIGHTNESS_DIALOG_WINDOW_TOKEN
 import android.hardware.display.DisplayManager
 import android.hardware.display.DisplayManager.DisplayListener
+import android.os.Bundle
+import android.os.UserHandle
 import android.os.UserManager
 import android.provider.Settings.System
 import androidx.preference.Preference
@@ -40,17 +43,17 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.datastore.SettingsSystemStore
-import com.android.settingslib.display.BrightnessUtils.GAMMA_SPACE_MAX
-import com.android.settingslib.display.BrightnessUtils.GAMMA_SPACE_MIN
-import com.android.settingslib.display.BrightnessUtils.convertLinearToGammaFloat
 import com.android.settingslib.metadata.IntRangeValuePreference
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceChangeReason
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.transition.SettingsTransitionHelper
+import com.android.systemui.shared.Flags.brightnessSystemUiDialog
 import java.math.BigDecimal
 import java.text.NumberFormat
 
@@ -61,10 +64,14 @@ class BrightnessLevelPreference :
     PreferenceRestrictionMixin,
     PreferenceActionMetricsProvider,
     PreferenceSummaryProvider,
-    Preference.OnPreferenceClickListener {
+    Preference.OnPreferenceClickListener,
+    PreferenceAvailabilityProvider {
 
     override val key: String
         get() = KEY
+
+    override val purpose: Int
+        get() = R.string.brightness_purpose
 
     override val title: Int
         get() = R.string.brightness
@@ -78,7 +85,18 @@ class BrightnessLevelPreference :
     override fun tags(context: Context) = arrayOf(KEY_BRIGHTNESS_LEVEL)
 
     override fun getSummary(context: Context): CharSequence? =
-        NumberFormat.getPercentInstance().format(context.brightnessPercent)
+        NumberFormat.getPercentInstance()
+            .format(
+                context.displayManager.getBrightness(
+                    context.display?.displayId ?: android.view.Display.DEFAULT_DISPLAY,
+                    DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE,
+                ) / 100.0
+            )
+
+    override fun getEnabledDescription(): String =
+        "This setting must not be restricted by a device administrator."
+
+    override fun getEnabledStability() = PreconditionStability.UNSTABLE
 
     override fun isEnabled(context: Context) = super<PreferenceRestrictionMixin>.isEnabled(context)
 
@@ -96,6 +114,14 @@ class BrightnessLevelPreference :
                 SettingsTransitionHelper.TransitionType.TRANSITION_NONE,
             )
             .putExtra(EXTRA_BRIGHTNESS_DIALOG_IS_FULL_WIDTH, true)
+            .putExtras(
+                Bundle().apply {
+                    putBinder(
+                        EXTRA_BRIGHTNESS_DIALOG_WINDOW_TOKEN,
+                        (context as? Activity)?.window?.decorView?.windowToken,
+                    )
+                }
+            )
 
     override fun createWidget(context: Context) = RestrictedPreference(context)
 
@@ -120,8 +146,9 @@ class BrightnessLevelPreference :
         ReadWritePermit.ALLOW
 
     override fun getWritePermit(context: Context, callingPid: Int, callingUid: Int) =
-        ReadWritePermit.DISALLOW
+        ReadWritePermit.ALLOW
 
+    override val supportsWrite = true
     override val sensitivityLevel
         get() = SensitivityLevel.NO_SENSITIVITY
 
@@ -130,6 +157,8 @@ class BrightnessLevelPreference :
     override fun getMinValue(context: Context) = 0
 
     override fun getMaxValue(context: Context) = 100
+
+    override fun getUnitOfMeasurement() = "percentage"
 
     private class BrightnessStorage(private val context: Context) :
         AbstractKeyedDataObservable<String>(),
@@ -141,11 +170,26 @@ class BrightnessLevelPreference :
 
         @Suppress("UNCHECKED_CAST")
         override fun <T : Any> getValue(key: String, valueType: Class<T>) =
-            BigDecimal(context.brightnessPercent * 100)
+            BigDecimal(
+                    context.displayManager
+                        .getBrightness(
+                            context.display?.displayId ?: android.view.Display.DEFAULT_DISPLAY,
+                            DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE,
+                        )
+                        .toDouble()
+                )
                 .setScale(0, NumberFormat.getPercentInstance().roundingMode)
                 .toInt() as T
 
-        override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {}
+        override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
+            if (value is Int) {
+                context.displayManager.setBrightness(
+                    context.display?.displayId ?: android.view.Display.DEFAULT_DISPLAY,
+                    value.toFloat(),
+                    DisplayManager.BRIGHTNESS_UNIT_PERCENTAGE,
+                )
+            }
+        }
 
         override fun onFirstObserverAdded() {
             SettingsSystemStore.get(context)
@@ -185,31 +229,32 @@ class BrightnessLevelPreference :
                 android.R.anim.fade_in,
                 android.R.anim.fade_out,
             )
-        context.startActivityForResult(preference.key, intent(context), 0, options.toBundle())
+        if (brightnessSystemUiDialog()) {
+            val intent = intent(context)!!
+            intent.addFlags(Intent.FLAG_RECEIVER_REGISTERED_ONLY)
+            context.sendBroadcastAsUser(intent, UserHandle.SYSTEM)
+        } else {
+            options.setOverrideTaskTransition(true)
+            context.startActivityAsUser(
+                intent(context)!!,
+                options.toBundle(),
+                UserHandle.SYSTEM,
+            )
+        }
         return true
     }
+
+    override val availabilityDescription = "The default display must be internal."
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
+    override fun isAvailable(context: Context) = context.isBrightnessLevelSettingsAvailable
 
     companion object {
         const val KEY = "brightness"
 
         private val Context.displayManager: DisplayManager
             get() = getSystemService(DisplayManager::class.java)!!
-
-        private val Context.brightnessPercent: Double
-            get() {
-                val info: BrightnessInfo = display.brightnessInfo ?: return 0.0
-                return info.brightnessInGammaSpace.toPercentage()
-            }
-
-        private val BrightnessInfo.brightnessInGammaSpace: Int
-            get() = convertLinearToGammaFloat(brightness, brightnessMinimum, brightnessMaximum)
-
-        private fun Int.toPercentage(): Double =
-            when {
-                this > GAMMA_SPACE_MAX -> 1.0
-                this < GAMMA_SPACE_MIN -> 0.0
-                else -> (this - GAMMA_SPACE_MIN).toDouble() / (GAMMA_SPACE_MAX - GAMMA_SPACE_MIN)
-            }
     }
 }
 // LINT.ThenChange(BrightnessLevelPreferenceController.java)

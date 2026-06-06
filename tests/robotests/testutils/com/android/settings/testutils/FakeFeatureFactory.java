@@ -32,6 +32,7 @@ import com.android.settings.connecteddevice.audiosharing.AudioSharingFeatureProv
 import com.android.settings.connecteddevice.fastpair.FastPairFeatureProvider;
 import com.android.settings.connecteddevice.stylus.StylusFeatureProvider;
 import com.android.settings.connecteddevice.threadnetwork.ThreadNetworkFeatureProvider;
+import com.android.settings.connecteddevice.usb.UsbFeatureProvider;
 import com.android.settings.dashboard.DashboardFeatureProvider;
 import com.android.settings.dashboard.suggestions.SuggestionFeatureProvider;
 import com.android.settings.display.DisplayFeatureProvider;
@@ -43,6 +44,7 @@ import com.android.settings.homepage.contextualcards.ContextualCardFeatureProvid
 import com.android.settings.i18n.RegionalCustomizationFeatureProvider;
 import com.android.settings.inputmethod.KeyboardSettingsFeatureProvider;
 import com.android.settings.localepicker.LocaleFeatureProvider;
+import com.android.settings.network.telephony.TelephonyFeatureProvider;
 import com.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeatureProvider;
 import com.android.settings.onboarding.OnboardingFeatureProvider;
 import com.android.settings.overlay.DockUpdaterFeatureProvider;
@@ -50,6 +52,7 @@ import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.overlay.SupportFeatureProvider;
 import com.android.settings.overlay.SurveyFeatureProvider;
 import com.android.settings.panel.PanelFeatureProvider;
+import com.android.settings.password.LockSettingsFeatureProvider;
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProvider;
 import com.android.settings.search.SearchFeatureProvider;
 import com.android.settings.security.SecurityFeatureProvider;
@@ -111,6 +114,9 @@ public class FakeFeatureFactory extends FeatureFactory {
     public AccessibilityFeedbackFeatureProvider mAccessibilityFeedbackFeatureProvider;
     public AudioSharingFeatureProvider mAudioSharingFeatureProvider;
     public RegionalCustomizationFeatureProvider mRegionalCustomizationFeatureProvider;
+    public UsbFeatureProvider mUsbFeatureProvider;
+    public TelephonyFeatureProvider mTelephonyFeatureProvider;
+    public LockSettingsFeatureProvider mLockSettingsFeatureProvider;
 
     /**
      * Call this in {@code @Before} method of the test class to use fake factory.
@@ -164,6 +170,8 @@ public class FakeFeatureFactory extends FeatureFactory {
         mDisplayFeatureProvider = mock(DisplayFeatureProvider.class);
         mSyncAcrossDevicesFeatureProvider = mock(SyncAcrossDevicesFeatureProvider.class);
         mAudioSharingFeatureProvider = mock(AudioSharingFeatureProvider.class);
+        mTelephonyFeatureProvider = mock(TelephonyFeatureProvider.class);
+        mLockSettingsFeatureProvider = mock(LockSettingsFeatureProvider.class);
     }
 
     @Override
@@ -370,5 +378,20 @@ public class FakeFeatureFactory extends FeatureFactory {
     @Override
     public RegionalCustomizationFeatureProvider getRegionalCustomizationFeatureProvider() {
         return mRegionalCustomizationFeatureProvider;
+    }
+
+    @Override
+    public @NotNull UsbFeatureProvider getUsbFeatureProvider() {
+        return mUsbFeatureProvider;
+    }
+
+    @Override
+    public @NotNull TelephonyFeatureProvider getTelephonyFeatureProvider() {
+        return mTelephonyFeatureProvider;
+    }
+
+    @Override
+    public @NotNull LockSettingsFeatureProvider getLockSettingsFeatureProvider() {
+        return mLockSettingsFeatureProvider;
     }
 }

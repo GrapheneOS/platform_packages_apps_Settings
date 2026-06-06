@@ -21,18 +21,12 @@ import static android.service.notification.Adjustment.KEY_TYPE;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.junit.Assert.assertFalse;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyString;
-import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
-import android.app.Flags;
-import android.app.NotificationChannel;
 import android.content.Context;
 import android.os.UserHandle;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 
 import com.android.settings.notification.NotificationBackend;
@@ -49,7 +43,6 @@ import org.robolectric.RuntimeEnvironment;
 import java.util.ArrayList;
 import java.util.List;
 
-@EnableFlags({Flags.FLAG_NOTIFICATION_CLASSIFICATION_UI, Flags.FLAG_NM_SUMMARIZATION})
 @RunWith(RobolectricTestRunner.class)
 public class AiCategoryPreferenceControllerTest {
     @Rule
@@ -81,6 +74,12 @@ public class AiCategoryPreferenceControllerTest {
     }
 
     @Test
+    public void testIsAvailable_noCrashIfWrongPackage() {
+        mController.onResume(null, null, null, null, null, null, null);
+        assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
     public void testIsAvailable_notIfAppBlocked() {
         NotificationBackend.AppRow appRow = new NotificationBackend.AppRow();
         appRow.banned = true;
@@ -101,6 +100,7 @@ public class AiCategoryPreferenceControllerTest {
 
         when(mBackend.hasSentValidMsg(anyString(), anyInt())).thenReturn(true);
         when(mBackend.getAllowedAssistantAdjustments()).thenReturn(List.of(KEY_SUMMARIZATION));
+        when(mBackend.showSummarizationSettings()).thenReturn(true);
         assertThat(mController.isAvailable()).isTrue();
 
         when(mBackend.getAllowedAssistantAdjustments()).thenReturn(

@@ -17,6 +17,7 @@
 package com.android.settings.applications.appinfo;
 
 import static com.android.settings.applications.appinfo.AppButtonsPreferenceController.KEY_REMOVE_TASK_WHEN_FINISHING;
+import static com.android.settings.testutils.DevicePolicyUtils.DPC_ADMIN;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -38,6 +39,7 @@ import static org.mockito.Mockito.when;
 
 import android.app.ActivityManager;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.PolicyEnforcementInfo;
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
@@ -48,8 +50,10 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.RemoteException;
+import android.os.UserHandle;
 import android.os.UserManager;
 import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.util.ArraySet;
 import android.view.View;
@@ -60,7 +64,10 @@ import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.core.InstrumentedPreferenceFragment;
 import com.android.settings.testutils.FakeFeatureFactory;
+import com.android.settings.testutils.shadow.ShadowRestrictedLockUtils;
+import com.android.settings.testutils.shadow.ShadowRestrictedLockUtilsInternal;
 import com.android.settings.testutils.shadow.ShadowUtils;
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.applications.AppUtils;
 import com.android.settingslib.applications.ApplicationsState;
 import com.android.settingslib.applications.instantapps.InstantAppDataProvider;
@@ -85,9 +92,14 @@ import org.robolectric.annotation.Implements;
 import org.robolectric.annotation.Resetter;
 import org.robolectric.util.ReflectionHelpers;
 
+import java.util.List;
 import java.util.Set;
 
-@Config(shadows = {ShadowUtils.class})
+@Config(shadows = {
+        ShadowUtils.class,
+        ShadowRestrictedLockUtils.class,
+        ShadowRestrictedLockUtilsInternal.class
+})
 @RunWith(RobolectricTestRunner.class)
 public class AppButtonsPreferenceControllerTest {
 
@@ -557,8 +569,8 @@ public class AppButtonsPreferenceControllerTest {
 
     @Test
     @Config(shadows = ShadowAppUtils.class)
-    public void getAvailabilityStatus_mainlineModule() {
-        ShadowAppUtils.addMainlineModule(mController.mPackageName);
+    public void getAvailabilityStatus_limitedAppInfoPackage() {
+        ShadowAppUtils.addLimitedAppInfoPackage(mController.mPackageName);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(
                 AppButtonsPreferenceController.DISABLED_FOR_USER);
     }
@@ -589,14 +601,14 @@ public class AppButtonsPreferenceControllerTest {
 
     @Test
     @Config(shadows = ShadowAppUtils.class)
-    public void isAvailable_nonMainlineModule_isTrue() {
+    public void isAvailable_nonLimitedAppInfoPackage_isTrue() {
         assertThat(mController.isAvailable()).isTrue();
     }
 
     @Test
     @Config(shadows = ShadowAppUtils.class)
-    public void isAvailable_mainlineModule_isFalse() {
-        ShadowAppUtils.addMainlineModule(mController.mPackageName);
+    public void isAvailable_limitedAppInfoPackage_isFalse() {
+        ShadowAppUtils.addLimitedAppInfoPackage(mController.mPackageName);
         assertThat(mController.isAvailable()).isFalse();
     }
 
@@ -650,18 +662,79 @@ public class AppButtonsPreferenceControllerTest {
                 false /* isStatic */);
     }
 
+    @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    public void onClick_uninstallBlockedByAdmin_flagDisabled_shouldShowAdminSupportAndNotUninstallOrDisable() {
+        // Arrange
+        doReturn(AppButtonsPreferenceController.AVAILABLE).when(
+                mController).getAvailabilityStatus();
+        doReturn(mButtonPrefs).when(mScreen).findPreference(anyString());
+        mController.displayPreference(mScreen);
+
+        // Capture the listener
+        ArgumentCaptor<View.OnClickListener> captor = ArgumentCaptor.forClass(
+                View.OnClickListener.class);
+        verify(mButtonPrefs).setButton2OnClickListener(captor.capture());
+        View.OnClickListener listener = captor.getValue();
+
+        // Set up shadow to return blocked by admin
+        EnforcedAdmin admin = new EnforcedAdmin(new ComponentName("admin.package", "admin.class"),
+                UserHandle.of(0));
+        ShadowRestrictedLockUtilsInternal.setUninstallBlockedAdmin(admin);
+        ShadowRestrictedLockUtils.clearAdminSupportDetailsIntentLaunch();
+
+        // Act
+        listener.onClick(null);
+
+        // Assert
+        // Verify admin support intent was launched
+        assertThat(ShadowRestrictedLockUtils.hasAdminSupportDetailsIntentLaunched()).isTrue();
+        // Verify we did not try to uninstall
+        verify(mController, never()).uninstallPkg(anyString(), anyBoolean());
+    }
+
+    @Test
+    @EnableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    public void onClick_uninstallBlockedByAdmin_flagEnabled_shouldShowAdminSupportAndNotUninstallOrDisable() {
+        // Arrange
+        doReturn(AppButtonsPreferenceController.AVAILABLE).when(
+                mController).getAvailabilityStatus();
+        doReturn(mButtonPrefs).when(mScreen).findPreference(anyString());
+        mController.displayPreference(mScreen);
+
+        // Capture the listener
+        ArgumentCaptor<View.OnClickListener> captor = ArgumentCaptor.forClass(
+                View.OnClickListener.class);
+        verify(mButtonPrefs).setButton2OnClickListener(captor.capture());
+        View.OnClickListener listener = captor.getValue();
+
+        // Set up shadow to return blocked by admin
+        PolicyEnforcementInfo policyInfo = new PolicyEnforcementInfo(List.of(DPC_ADMIN));
+        ShadowRestrictedLockUtilsInternal.setUninstallBlockedPolicy(policyInfo);
+        ShadowRestrictedLockUtils.clearAdminSupportDetailsIntentLaunch();
+
+        // Act
+        listener.onClick(null);
+
+        // Assert
+        // Verify admin support intent was launched
+        assertThat(ShadowRestrictedLockUtils.hasAdminSupportDetailsIntentLaunched()).isTrue();
+        // Verify we did not try to uninstall
+        verify(mController, never()).uninstallPkg(anyString(), anyBoolean());
+    }
+
     @Implements(AppUtils.class)
     public static class ShadowAppUtils {
 
         // TODO(b/382016780): to be removed after flag cleanup.
         public static Set<String> sSystemModules = new ArraySet<>();
-        public static Set<String> sMainlineModules = new ArraySet<>();
+        public static Set<String> sLimitedAppInfoPackages = new ArraySet<>();
 
         @Resetter
         public static void reset() {
             // TODO(b/382016780): to be removed after flag cleanup.
             sSystemModules.clear();
-            sMainlineModules.clear();
+            sLimitedAppInfoPackages.clear();
         }
 
         // TODO(b/382016780): to be removed after flag cleanup.
@@ -669,8 +742,8 @@ public class AppButtonsPreferenceControllerTest {
             sSystemModules.add(pkg);
         }
 
-        public static void addMainlineModule(String pkg) {
-            sMainlineModules.add(pkg);
+        public static void addLimitedAppInfoPackage(String pkg) {
+            sLimitedAppInfoPackages.add(pkg);
         }
 
         @Implementation
@@ -685,8 +758,8 @@ public class AppButtonsPreferenceControllerTest {
         }
 
         @Implementation
-        protected static boolean isMainlineModule(PackageManager pm, String packageName) {
-            return sMainlineModules.contains(packageName);
+        protected static boolean isLimitedAppInfoPackage(PackageManager pm, String packageName) {
+            return sLimitedAppInfoPackages.contains(packageName);
         }
     }
 }

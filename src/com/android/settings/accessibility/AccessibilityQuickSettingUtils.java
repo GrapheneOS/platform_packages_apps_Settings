@@ -19,10 +19,15 @@ package com.android.settings.accessibility;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.provider.Settings;
 import android.text.TextUtils;
 
 import androidx.annotation.NonNull;
 
+import com.android.internal.accessibility.common.ShortcutConstants;
+
+import java.util.Arrays;
+import java.util.Optional;
 import java.util.StringJoiner;
 
 /** Provides utility methods to accessibility quick settings only. */
@@ -95,6 +100,34 @@ public final class AccessibilityQuickSettingUtils {
 
     private static SharedPreferences getSharedPreferences(Context context) {
         return context.getSharedPreferences(ACCESSIBILITY_PERF, Context.MODE_PRIVATE);
+    }
+
+    /**
+     * Returns whether the Quick Settings tile for the given accessibility feature component is
+     * currently added to the active QS panel.
+     *
+     * @param context The current context.
+     * @param componentName The component name of the accessibility feature.
+     * @return {@code true} if the QS tile is added, {@code false} otherwise.
+     */
+    public static boolean isQsTileAdded(Context context, @NonNull ComponentName componentName) {
+        return Optional.ofNullable(
+                ShortcutConstants.A11Y_FEATURE_TO_SYSTEMUI_TILE.get(componentName))
+            .map(tileSpec -> isQsTileActive(context, tileSpec))
+            .orElse(false);
+    }
+
+    private static boolean isQsTileActive(Context context, String tileSpec) {
+        String activeTilesSetting = Settings.Secure.getString(
+                context.getContentResolver(), Settings.Secure.QS_TILES);
+
+        if (TextUtils.isEmpty(activeTilesSetting)) {
+            return false;
+        }
+
+        return Arrays.stream(activeTilesSetting.split(","))
+                .map(String::trim)
+                .anyMatch(tile -> TextUtils.equals(tile, tileSpec));
     }
 
     private AccessibilityQuickSettingUtils(){}

@@ -21,73 +21,91 @@ import android.text.Html
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.accessibility.HearingAidHelper
-import com.android.settings.widget.FooterPreferenceBinding
-import com.android.settings.widget.FooterPreferenceMetadata
+import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceBinding
+import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceMetadata
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceTitleProvider
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.FooterPreference
 
 class HearingDevicesFooterPreference(
     private val context: Context,
     private val helper: HearingAidHelper = HearingAidHelper(context),
 ) :
-    FooterPreferenceMetadata,
-    FooterPreferenceBinding,
+    AccessibilityFooterPreferenceMetadata,
+    AccessibilityFooterPreferenceBinding,
     PreferenceTitleProvider,
     PreferenceAvailabilityProvider {
     override val key: String
         get() = KEY
 
+    override val purpose: Int
+        get() = R.string.hearing_device_footer_purpose
+
+    override val introductionTitle: Int
+        get() = R.string.accessibility_hearing_device_about_title
+
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
+
+        if (!preference.isVisible) {
+            return
+        }
 
         val footerPreference = preference as FooterPreference
         footerPreference.isSelectable = false
 
-        val aboutTitle = context.getString(R.string.accessibility_hearing_device_about_title)
-        footerPreference.contentDescription =
-            "$aboutTitle\n${context.getString(getSummaryResId(true))}"
+        val summaryTts = getSummary(context, isTts = true)
+        if (summaryTts != null) {
+            val aboutTts = context.getString(introductionTitle)
+            footerPreference.contentDescription = "$aboutTts\n$summaryTts"
+        }
     }
 
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
+
     override fun getTitle(context: Context): CharSequence? {
-        // We use html tag inside footer string, so it is better to load from html to have better
-        // html tag support.
+        if (!isAvailable(context)) {
+            return null
+        }
+
+        val summary = getSummary(context, isTts = false) ?: return null
+
         return Html.fromHtml(
-            context.getString(getSummaryResId(false)),
+            summary,
             Html.FROM_HTML_MODE_COMPACT,
             /* imageGetter= */ null,
             /* tagHandler= */ null,
         )
     }
 
-    private fun getSummaryResId(isTts: Boolean): Int {
+    private fun getSummary(context: Context, isTts: Boolean): String? {
         val isAshaProfileSupported = helper.isAshaProfileSupported()
         val isHapClientProfileSupported = helper.isHapClientProfileSupported()
-        val (htmlResId, ttsResId) =
+        val resId =
             when {
                 isAshaProfileSupported && isHapClientProfileSupported ->
-                    Pair(
-                        R.string.accessibility_hearing_device_footer_summary,
-                        R.string.accessibility_hearing_device_footer_summary_tts,
-                    )
+                    if (isTts) R.string.accessibility_hearing_device_footer_summary_tts
+                    else R.string.accessibility_hearing_device_footer_summary
 
                 isAshaProfileSupported ->
-                    Pair(
-                        R.string.accessibility_hearing_device_footer_asha_only_summary,
-                        R.string.accessibility_hearing_device_footer_asha_only_summary_tts,
-                    )
+                    if (isTts) R.string.accessibility_hearing_device_footer_asha_only_summary_tts
+                    else R.string.accessibility_hearing_device_footer_asha_only_summary
 
                 isHapClientProfileSupported ->
-                    Pair(
-                        R.string.accessibility_hearing_device_footer_hap_only_summary,
-                        R.string.accessibility_hearing_device_footer_hap_only_summary_tts,
-                    )
+                    if (isTts) R.string.accessibility_hearing_device_footer_hap_only_summary_tts
+                    else R.string.accessibility_hearing_device_footer_hap_only_summary
 
-                else -> Pair(0, 0)
+                else -> null
             }
-        return if (isTts) ttsResId else htmlResId
+        return resId?.let { context.getString(it) }
     }
+
+    override val availabilityDescription = UI_ONLY_PREFERENCE
+
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
     override fun isAvailable(context: Context): Boolean = helper.isHearingAidSupported
 

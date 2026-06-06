@@ -1,0 +1,45 @@
+/*
+ * Copyright 2025 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.appfunctions
+
+enum class DeviceStateAppFunctionType(val functionId: String) {
+    // AppFunctions for getting device state
+    GET_UNCATEGORIZED("getUncategorizedDeviceState"),
+    GET_STORAGE("getStorageDeviceState"),
+    GET_BATTERY("getBatteryDeviceState"),
+    GET_MOBILE_DATA("getMobileDataUsageDeviceState"),
+    GET_NOTIFICATIONS("getNotificationsDeviceState"),
+    GET_APPS("getAppsDeviceState"),
+
+    // AppFunctions for getting device state metadata
+    GET_METADATA("getDeviceStateMetadata"),
+
+    // AppFunctions for getting device state
+    GET_DEVICE_STATE("getDeviceStateItem"),
+    GET_DEVICE_STATE_ITEMS("getDeviceStateItems"),
+
+    // AppFunctions for setting device state
+    SET_DEVICE_STATE("setDeviceStateItem"),
+    ADJUST_DEVICE_STATE_BY_PERCENTAGE("adjustNumericDeviceStateItemByPercentage"),
+    OFFSET_DEVICE_STATE_BY_VALUE("offsetNumericDeviceStateItemByValue");
+
+    companion object {
+        fun fromId(functionId: String): DeviceStateAppFunctionType? {
+            return entries.firstOrNull { it.functionId == functionId }
+        }
+    }
+}

@@ -16,12 +16,14 @@
 
 package com.android.settings.testutils.shadow;
 
+import android.app.Activity;
 import android.content.Context;
 
 import com.android.settings.activityembedding.ActivityEmbeddingUtils;
 
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
+import org.robolectric.annotation.Resetter;
 
 /**
  * Shadow class for {@link ActivityEmbeddingUtils} to test embedding activity features.
@@ -29,13 +31,46 @@ import org.robolectric.annotation.Implements;
 @Implements(ActivityEmbeddingUtils.class)
 public class ShadowActivityEmbeddingUtils {
     private static boolean sIsEmbeddingActivityEnabled;
+    private static boolean sIsAlreadyEmbedded;
+    private static boolean sIsSearchInPrimaryPaneEnabled;
 
     @Implementation
     public static boolean isEmbeddingActivityEnabled(Context context) {
         return sIsEmbeddingActivityEnabled;
     }
 
+    /**
+     * Shadow for {@link ActivityEmbeddingUtils#isAlreadyEmbedded(Activity)}.
+     */
+    @Implementation
+    public static boolean isAlreadyEmbedded(Activity activity) {
+        return sIsAlreadyEmbedded;
+    }
+
+    @Implementation
+    public static boolean isSearchInPrimaryPaneEnabled(Context context) {
+        return sIsSearchInPrimaryPaneEnabled;
+    }
+
     public static void setIsEmbeddingActivityEnabled(boolean isEmbeddingActivityEnabled) {
         sIsEmbeddingActivityEnabled = isEmbeddingActivityEnabled;
+    }
+
+    public static void setIsAlreadyEmbedded(boolean isAlreadyEmbedded) {
+        sIsAlreadyEmbedded = isAlreadyEmbedded;
+    }
+
+    public static void setIsSearchInPrimaryPaneEnabled(boolean isSearchInPrimaryPaneEnabled) {
+        sIsSearchInPrimaryPaneEnabled = isSearchInPrimaryPaneEnabled;
+    }
+
+    /**
+     * Resets the static states for this shadow class.
+     */
+    @Resetter
+    public static void reset() {
+        sIsEmbeddingActivityEnabled = false;
+        sIsAlreadyEmbedded = false;
+        sIsSearchInPrimaryPaneEnabled = false;
     }
 }

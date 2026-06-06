@@ -24,14 +24,12 @@ import android.content.Context;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
-import com.android.settings.testutils.XmlTestUtils;
+import com.android.settings.accessibility.actiontimeout.ui.ActionTimeoutSettingsScreen;
 
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
-
-import java.util.List;
 
 /** Tests for {@link AccessibilityControlTimeoutPreferenceFragment}. */
 @RunWith(RobolectricTestRunner.class)
@@ -52,9 +50,14 @@ public class AccessibilityControlTimeoutPreferenceFragmentTest {
     }
 
     @Test
+    public void getPreferenceScreenBindingKey_returnsCorrectScreenKey() {
+        assertThat(mFragment.getPreferenceScreenBindingKey(mContext)).isEqualTo(
+                ActionTimeoutSettingsScreen.KEY);
+    }
+
+    @Test
     public void getPreferenceScreenResId_returnsCorrectXml() {
-        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(
-                R.xml.accessibility_control_timeout_settings);
+        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(0);
     }
 
     @Test
@@ -66,17 +69,5 @@ public class AccessibilityControlTimeoutPreferenceFragmentTest {
     public void getLogTag_returnsCorrectTag() {
         assertThat(mFragment.getLogTag()).isEqualTo(
                 "AccessibilityControlTimeoutPreferenceFragment");
-    }
-
-    @Test
-    public void getNonIndexableKeys_existInXmlLayout() {
-        final List<String> niks =
-                AccessibilityControlTimeoutPreferenceFragment.SEARCH_INDEX_DATA_PROVIDER
-                        .getNonIndexableKeys(mContext);
-        final List<String> keys =
-                XmlTestUtils.getKeysFromPreferenceXml(mContext,
-                        R.xml.accessibility_control_timeout_settings);
-
-        assertThat(keys).containsAtLeastElementsIn(niks);
     }
 }

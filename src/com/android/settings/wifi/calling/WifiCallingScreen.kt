@@ -26,10 +26,19 @@ import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.flags.Flags
 import com.android.settings.network.SubscriptionUtil
 import com.android.settings.network.telephony.wificalling.WifiCallingRepository
+import com.android.settings.utils.getSubId
+import com.android.settings.utils.putSubId
 import com.android.settings.wifi.calling.WifiCallingSettingsForSub.EXTRA_SUB_ID
+import com.android.settingslib.metadata.CatalystFlagProviderFactory
+import com.android.settingslib.metadata.KeyParametersSchema
+import com.android.settingslib.metadata.ParameterizedPreferenceScreenArgumentsFactory
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.ValidatedKeyParameters
 import com.android.settingslib.metadata.preferenceHierarchy
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_MOBILE_DATA
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.types.SubscriptionId
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.asFlow
@@ -40,13 +49,39 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.merge
 
 @ProvidePreferenceScreen(WifiCallingScreen.KEY, parameterized = true, parameterizedMigration = true)
-open class WifiCallingScreen(override val arguments: Bundle) :
-    PreferenceScreenMixin, PreferenceAvailabilityProvider {
+open class WifiCallingScreen
+private constructor(
+    @Deprecated(
+        "This property will be removed once the catalyst framework stops passing the arguments as a bundle. Use the keyParameters instead."
+    )
+    final override val arguments: Bundle?,
+    final override val keyParameters: ValidatedKeyParameters?,
+) : PreferenceScreenMixin, PreferenceAvailabilityProvider {
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_MOBILE_DATA)
 
-    private val subId = arguments.getInt(EXTRA_SUB_ID, getDefaultSubscriptionId())
+    private val subId: Int =
+        if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
+            keyParameters!![EXTRA_SUB_ID]?.toIntOrNull() ?: getDefaultSubscriptionId()
+        } else {
+            arguments!!.getSubId(EXTRA_SUB_ID, getDefaultSubscriptionId())
+        }
+
+    @Deprecated(
+        "This constructor will be removed once the catalyst framework stops passing the arguments as a bundle. Use the other constructor instead."
+    )
+    constructor(args: Bundle) : this(args, null)
+
+    constructor(keyParameters: ValidatedKeyParameters) : this(null, keyParameters)
 
     override val key: String
         get() = KEY
+
+    override val keyParametersSchema: KeyParametersSchema
+        get() = parametersSchema
+
+    // TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    override val purpose: Int
+        get() = R.string.wifi_calling_purpose
 
     override val title: Int
         get() = R.string.wifi_calling_settings_title
@@ -59,6 +94,10 @@ open class WifiCallingScreen(override val arguments: Bundle) :
 
     override fun getMetricsCategory() = SettingsEnums.WIFI_CALLING_FOR_SUB
 
+    override val availabilityDescription = "The subscription ID must be valid."
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
     override fun isAvailable(context: Context) = isValidSubscriptionId(subId)
 
     override fun isFlagEnabled(context: Context) = Flags.catalystWifiCalling()
@@ -70,18 +109,47 @@ open class WifiCallingScreen(override val arguments: Bundle) :
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) { +WifiCallingMainSwitchPreference(subId) }
 
-    companion object {
+    override fun getLaunchScreenExtra(context: Context): Bundle? {
+        val bundle = super.getLaunchScreenExtra(context) ?: Bundle()
+        // WifiCallingSettingsForSub reads the subId from FRAGMENT_BUNDLE_SUBID as an int
+        bundle.putInt(WifiCallingSettingsForSub.FRAGMENT_BUNDLE_SUBID, subId)
+        return bundle
+    }
+
+    companion object : ParameterizedPreferenceScreenArgumentsFactory {
         const val KEY = "wifi_calling"
 
-        /**
-         * Provides arguments to generate [WifiCallingScreen].
-         *
-         * This method is used by annotation processor to produce
-         * `PreferenceScreenMetadataParameterizedFactory`).
-         */
+        @JvmStatic
+        override val parametersSchema = KeyParametersSchema {
+            parameter(
+                EXTRA_SUB_ID,
+                "The subscription ID. If it's not provided, the default system subscription will be used.",
+                required = false,
+                type = SubscriptionId(includeInactive = false),
+            )
+        }
+
+        @JvmStatic
+        override fun keyParameters(context: Context): Flow<ValidatedKeyParameters> {
+            // TODO (b/457649430): when the catalyst framework stops passing the arguments as a
+            // bundle: replace the parameters(context) call to the actual implementation,
+            // or make this function the primary implementation and the legacy parameters() should
+            // call this one.
+            return parameters(context).map { bundle ->
+                if (bundle.isEmpty) {
+                    parametersSchema.prepareEmpty()
+                } else {
+                    parametersSchema.prepare(bundle)
+                }
+            }
+        }
+
+        @Deprecated(
+            "This method will be removed once the catalyst framework stops passing the arguments as a bundle. Use keyParameters instead."
+        )
         @JvmStatic
         fun parameters(context: Context): Flow<Bundle> {
-            fun Int.toArguments() = Bundle(1).also { it.putInt(EXTRA_SUB_ID, this) }
+            fun Int.toArguments() = Bundle(1).also { it.putSubId(EXTRA_SUB_ID, this) }
             // handle backward compatibility with default subscription id
             val defaultSubId = getDefaultSubscriptionId()
             val flow =

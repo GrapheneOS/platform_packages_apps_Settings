@@ -18,15 +18,11 @@ package com.android.settings.inputmethod;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.InputDevice;
 
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.core.BasePreferenceController;
-import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowInputDevice;
 
 import org.junit.Before;
@@ -42,8 +38,6 @@ import org.robolectric.annotation.Config;
         ShadowInputDevice.class,
 })
 public class ActionCornerPreferenceControllerTest {
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     private static final String PREFERENCE_KEY = "preference_key";
 
     private ActionCornerPreferenceController mController;
@@ -63,16 +57,8 @@ public class ActionCornerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ACTION_CORNER_CUSTOMIZATION)
-    public void getAvailabilityStatus_flagsEnabled_shouldReturnAvailable() {
+    public void getAvailabilityStatus_shouldReturnAvailable() {
         assertThat(mController.getAvailabilityStatus())
                 .isEqualTo(BasePreferenceController.AVAILABLE);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ACTION_CORNER_CUSTOMIZATION)
-    public void getAvailabilityStatus_flagsDisabled_shouldReturnUnavailable() {
-        assertThat(mController.getAvailabilityStatus())
-                .isEqualTo(BasePreferenceController.CONDITIONALLY_UNAVAILABLE);
     }
 }

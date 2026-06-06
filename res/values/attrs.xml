@@ -155,15 +155,20 @@
         <attr name="textOff" format="reference" />
     </declare-styleable>
 
+    <attr name="iconStart" format="reference" />
+    <attr name="iconStartContentDescription" format="reference" />
+    <attr name="iconEnd" format="reference" />
+    <attr name="iconEndContentDescription" format="reference" />
+
     <!-- For LabeledSeekBarPreference -->
     <declare-styleable name="LabeledSeekBarPreference">
         <attr name="textStart" format="reference" />
         <attr name="textEnd" format="reference" />
         <attr name="tickMark" format="reference" />
-        <attr name="iconStart" format="reference" />
-        <attr name="iconEnd" format="reference" />
-        <attr name="iconStartContentDescription" format="reference" />
-        <attr name="iconEndContentDescription" format="reference" />
+        <attr name="iconStart" />
+        <attr name="iconEnd" />
+        <attr name="iconStartContentDescription"/>
+        <attr name="iconEndContentDescription" />
     </declare-styleable>
 
     <declare-styleable name="TintDrawable">
@@ -197,4 +202,42 @@
     <attr name="notification_importance_button_background_color_selected" format="color" />
     <attr name="notification_importance_button_border_color_selected" format="color" />
     <attr name="notification_importance_button_foreground_color_selected" format="color" />
+
+    <attr name="colorScIconInfo" format="color" />
+    <attr name="colorScIconRecommend" format="color" />
+    <attr name="colorScIconWarn" format="color" />
+    <attr name="colorScIconNull" format="color" />
+    <attr name="colorScShieldAccent" format="color" />
+    <attr name="colorScStatusIconBackgroundInfo" format="color" />
+    <attr name="colorScStatusIconBackgroundRecommend" format="color" />
+    <attr name="colorScStatusIconBackgroundWarn" format="color" />
+
+    <declare-styleable name="IllustrationItem">
+        <attr name="android:drawable" />
+        <attr name="lottie_rawRes" format="reference" />
+    </declare-styleable>
+
+    <declare-styleable name="SliderItem">
+        <attr name="min" format="integer" />
+        <attr name="max" format="integer" />
+        <attr name="adjustable" format="boolean" />
+        <attr name="updatesContinuously" format="boolean" />
+        <attr name="seekBarIncrement" format="integer" />
+        <attr name="showSliderValue" format="boolean" />
+        <attr name="iconStart" />
+        <attr name="iconStartContentDescription" />
+        <attr name="iconEnd" />
+        <attr name="iconEndContentDescription" />
+    </declare-styleable>
+
+    <declare-styleable name="TextReadingPreviewItem">
+        <attr name="android:enabled" />
+    </declare-styleable>
+
+    <declare-styleable name="RestrictedItem">
+        <!-- The user restriction on which the item disabled by admin state will be based on. -->
+        <attr name="userRestriction" format="string" />
+        <!-- If true then we can use enabled/disabled by admin strings for summary. -->
+        <attr name="useAdminDisabledSummary" format="boolean" />
+    </declare-styleable>
 </resources>

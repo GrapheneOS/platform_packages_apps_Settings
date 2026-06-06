@@ -16,10 +16,7 @@
 
 package com.android.settings.accessibility;
 
-import static com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME;
-
 import android.app.settings.SettingsEnums;
-import android.content.ComponentName;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.View;
@@ -28,31 +25,13 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
 import com.android.settings.R;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
+import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionScreen;
+import com.android.settings.dashboard.DashboardFragment;
 
 /** Settings for daltonizer. */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
-public class ToggleDaltonizerPreferenceFragment extends BaseSupportFragment {
+public class ToggleDaltonizerPreferenceFragment extends DashboardFragment {
 
     private static final String TAG = "ToggleDaltonizerPreferenceFragment";
-
-    @Override
-    public void onAttach(@NonNull Context context) {
-        super.onAttach(context);
-        ToggleShortcutPreferenceController shortcutPreferenceController =
-                use(ToggleShortcutPreferenceController.class);
-        if (shortcutPreferenceController != null) {
-            shortcutPreferenceController.initialize(
-                    getFeatureComponentName(),
-                    getChildFragmentManager(),
-                    getFeatureName(),
-                    getMetricsCategory()
-            );
-        }
-        use(FeedbackButtonPreferenceController.class).initialize(
-                new FeedbackManager(context, getMetricsCategory()));
-    }
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
@@ -62,17 +41,6 @@ public class ToggleDaltonizerPreferenceFragment extends BaseSupportFragment {
             rootView.setAccessibilityPaneTitle(getString(com.android.settingslib.R
                     .string.accessibility_display_daltonizer_preference_title));
         }
-    }
-
-    @NonNull
-    private CharSequence getFeatureName() {
-        return getText(com.android.settingslib.R
-                .string.accessibility_display_daltonizer_preference_title);
-    }
-
-    @NonNull
-    private ComponentName getFeatureComponentName() {
-        return DALTONIZER_COMPONENT_NAME;
     }
 
     @Override
@@ -87,7 +55,7 @@ public class ToggleDaltonizerPreferenceFragment extends BaseSupportFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.accessibility_daltonizer_settings;
+        return 0;
     }
 
     @Override
@@ -95,6 +63,9 @@ public class ToggleDaltonizerPreferenceFragment extends BaseSupportFragment {
         return TAG;
     }
 
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.accessibility_daltonizer_settings);
+    @Override
+    public @Nullable String getPreferenceScreenBindingKey(
+            @NonNull Context context) {
+        return ColorCorrectionScreen.KEY;
+    }
 }

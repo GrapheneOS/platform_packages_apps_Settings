@@ -16,11 +16,14 @@
 
 package com.android.settings.fuelgauge.batteryusage;
 
+import com.android.internal.annotations.VisibleForTesting;
+
 import java.time.Duration;
 import java.util.Calendar;
 
 /** A utility class for timestamp operations. */
 final class TimestampUtils {
+    @VisibleForTesting static long sTestCurrentTimeMillis = 0;
 
     static long getNextHourTimestamp(final long timestamp) {
         final Calendar calendar = getSharpHourCalendar(timestamp);
@@ -51,6 +54,10 @@ final class TimestampUtils {
 
     static long getSeconds(final long timeInMs) {
         return Duration.ofMillis(timeInMs).getSeconds();
+    }
+
+    static long getCurrentTimeMillis() {
+        return sTestCurrentTimeMillis > 0 ? sTestCurrentTimeMillis : System.currentTimeMillis();
     }
 
     static boolean isMidnight(final long timestamp) {

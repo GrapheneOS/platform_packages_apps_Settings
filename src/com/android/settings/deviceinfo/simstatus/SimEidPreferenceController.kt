@@ -64,12 +64,13 @@ class SimEidPreferenceController(context: Context, preferenceKey: String) :
      * Also check [getIsAvailableAndUpdateEid] for other availability check which retrieved
      * asynchronously later.
      */
-    override fun getAvailabilityStatus() = when {
-        !Utils.isMobileDataCapable(mContext)
-            && !Utils.isVoiceCapable(mContext) -> UNSUPPORTED_ON_DEVICE
-        !mContext.userManager.isAdminUser -> DISABLED_FOR_USER
-        else -> AVAILABLE
-    }
+    override fun getAvailabilityStatus() =
+        when {
+            !Utils.isMobileDataCapable(mContext) && !Utils.isVoiceCapable(mContext) ->
+                UNSUPPORTED_ON_DEVICE
+            !mContext.userManager.isAdminUser -> DISABLED_FOR_USER
+            else -> AVAILABLE
+        }
 
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
@@ -79,24 +80,18 @@ class SimEidPreferenceController(context: Context, preferenceKey: String) :
     override fun onViewCreated(viewLifecycleOwner: LifecycleOwner) {
         coroutineScope = viewLifecycleOwner.lifecycleScope
         coroutineScope?.launch {
-            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                update()
-            }
+            viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) { update() }
         }
     }
 
     private suspend fun update() {
-        val isAvailable = withContext(Dispatchers.Default) {
-            getIsAvailableAndUpdateEid()
-        }
+        val isAvailable = withContext(Dispatchers.Default) { getIsAvailableAndUpdateEid() }
         preference.isVisible = isAvailable
         if (isAvailable) {
-            val title = withContext(Dispatchers.Default) {
-                getTitle()
-            }
+            val title = withContext(Dispatchers.Default) { getTitle() }
             preference.title = title
             preference.dialogTitle = title
-            preference.summary = eid
+            preference.summary = PhoneNumberUtil.expandByTts(eid)
             updateDialog()
         }
     }
@@ -108,17 +103,7 @@ class SimEidPreferenceController(context: Context, preferenceKey: String) :
 
     /** Constructs title string. */
     private fun getTitle(): String {
-        val slotSize = slotSimStatus?.size() ?: 0
-        if (slotSize <= 1) {
-            return mContext.getString(R.string.status_eid)
-        }
-        // Only append slot index to title when more than 1 is available
-        for (idxSlot in 0 until slotSize) {
-            val subInfo = slotSimStatus?.getSubscriptionInfo(idxSlot)
-            if (subInfo != null && subInfo.isEmbedded) {
-                return mContext.getString(R.string.eid_multi_sim, idxSlot + 1)
-            }
-        }
+        // Since there is the MEP feature, there is one EID item.
         return mContext.getString(R.string.status_eid)
     }
 
@@ -126,7 +111,7 @@ class SimEidPreferenceController(context: Context, preferenceKey: String) :
         val dialog = preference.dialog ?: return
         dialog.window?.setFlags(
             WindowManager.LayoutParams.FLAG_SECURE,
-            WindowManager.LayoutParams.FLAG_SECURE
+            WindowManager.LayoutParams.FLAG_SECURE,
         )
         dialog.setCanceledOnTouchOutside(false)
         val textView = dialog.requireViewById<TextView>(R.id.esim_id_value)
@@ -138,9 +123,7 @@ class SimEidPreferenceController(context: Context, preferenceKey: String) :
 
     override fun handlePreferenceTreeClick(preference: Preference): Boolean {
         if (preference.key != preferenceKey) return false
-        this.preference.setOnShowListener {
-            coroutineScope?.launch { updateDialog() }
-        }
+        this.preference.setOnShowListener { coroutineScope?.launch { updateDialog() } }
         return true
     }
 
@@ -156,17 +139,19 @@ class SimEidPreferenceController(context: Context, preferenceKey: String) :
 
         /**
          * Gets the QR code for EID
+         *
          * @param eid is the EID string
          * @return a Bitmap of QR code
          */
-        private suspend fun getEidQrCode(eid: String): Bitmap? = withContext(Dispatchers.Default) {
-            try {
-                QrCodeGenerator.encodeQrCode(contents = eid, size = QR_CODE_SIZE)
-            } catch (exception: Exception) {
-                Log.w(TAG, "Error when creating QR code width $QR_CODE_SIZE", exception)
-                null
+        private suspend fun getEidQrCode(eid: String): Bitmap? =
+            withContext(Dispatchers.Default) {
+                try {
+                    QrCodeGenerator.encodeQrCode(contents = eid, size = QR_CODE_SIZE)
+                } catch (exception: Exception) {
+                    Log.w(TAG, "Error when creating QR code width $QR_CODE_SIZE", exception)
+                    null
+                }
             }
-        }
     }
 }
 // LINT.ThenChange(SimEidPreference.kt)

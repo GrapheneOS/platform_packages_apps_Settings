@@ -406,7 +406,12 @@ public class SubscriptionUtil {
     public static CharSequence getUniqueSubscriptionDisplayName(
             Integer subscriptionId, Context context) {
         final Map<Integer, CharSequence> displayNames = getUniqueSubscriptionDisplayNames(context);
-        return displayNames.getOrDefault(subscriptionId, "");
+        final CharSequence name = displayNames.getOrDefault(subscriptionId, "");
+        if (!TextUtils.isEmpty(name)) {
+            return BidiFormatter.getInstance().unicodeWrap(
+                    name.toString(), TextDirectionHeuristics.FIRSTSTRONG_LTR);
+        }
+        return name;
     }
 
     /**

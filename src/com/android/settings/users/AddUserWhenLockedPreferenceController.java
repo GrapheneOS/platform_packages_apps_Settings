@@ -15,7 +15,9 @@
  */
 package com.android.settings.users;
 
+import android.app.supervision.flags.Flags;
 import android.content.Context;
+import android.os.UserManager;
 import android.provider.Settings;
 
 import androidx.preference.Preference;
@@ -44,14 +46,26 @@ public class AddUserWhenLockedPreferenceController extends TogglePreferenceContr
         } else {
             restrictedSwitchPreference.setVisible(true);
             if (mUserCaps.mDisallowAddUserSetByAdmin) {
-                restrictedSwitchPreference.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
+                if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                    // It's necessary for a restricted preference's associated restriction to be
+                    // made available to RestrictedPreferenceHelper in order to apply the correct
+                    // Preference behavior when there is more than one reason the restriction is
+                    // enforced.
+                    restrictedSwitchPreference.setUserRestriction(UserManager.DISALLOW_ADD_USER);
+                } else {
+                    restrictedSwitchPreference.setDisabledByAdmin(mUserCaps.mEnforcedAdmin);
+                }
             }
         }
     }
 
     @Override
     public int getAvailabilityStatus() {
-        if (!mUserCaps.isAdmin()) {
+        if (mContext.getResources()
+                .getBoolean(
+                        com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen)) {
+            return UNSUPPORTED_ON_DEVICE;
+        } else if (!mUserCaps.isAdmin()) {
             return DISABLED_FOR_USER;
         } else if (mUserCaps.mDisallowAddUser && !mUserCaps.mDisallowAddUserSetByAdmin) {
             return DISABLED_FOR_USER;

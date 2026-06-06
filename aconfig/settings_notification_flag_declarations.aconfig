@@ -1,12 +1,3 @@
 package: "com.android.settings.flags"
 container: "system_ext"
 
-flag {
-  name: "notifications_remember_channel_list_state"
-  namespace: "notifications"
-  description: "Remember expanded categories in app channels page. Also improve layout a bit"
-  bug: "412613378"
-  metadata {
-    purpose: PURPOSE_BUGFIX
-  }
-}

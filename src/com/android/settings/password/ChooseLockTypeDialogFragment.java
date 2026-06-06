@@ -16,6 +16,8 @@
 
 package com.android.settings.password;
 
+import static com.android.settings.password.metrics.LockSettingsOnboardingHelper.EXTRA_KEY_ONBOARDING_EVENT;
+
 import android.app.Activity;
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
@@ -27,10 +29,14 @@ import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
+import android.view.View.AccessibilityDelegate;
 import android.view.ViewGroup;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.ArrayAdapter;
 import android.widget.TextView;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog.Builder;
 import androidx.fragment.app.Fragment;
 
@@ -38,6 +44,7 @@ import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment;
+import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
 
@@ -66,7 +73,8 @@ public class ChooseLockTypeDialogFragment extends InstrumentedDialogFragment
     public interface OnLockTypeSelectedListener {
         void onLockTypeSelected(ScreenLockType lock);
 
-        default void startChooseLockActivity(ScreenLockType selectedLockType, Activity activity) {
+        default void startChooseLockActivity(ScreenLockType selectedLockType, Activity activity,
+                @Nullable LockSettingsOnboardingHelper onboardingHelper) {
             Intent activityIntent = activity.getIntent();
             Intent intent = new Intent(activity, SetupChooseLockGeneric.class);
             intent.addFlags(Intent.FLAG_ACTIVITY_FORWARD_RESULT);
@@ -83,10 +91,26 @@ public class ChooseLockTypeDialogFragment extends InstrumentedDialogFragment
             }
             intent.putExtra(LockPatternUtils.PASSWORD_TYPE_KEY, selectedLockType.defaultQuality);
             WizardManagerHelper.copyWizardManagerExtras(activityIntent, intent);
+
+            if (onboardingHelper != null) {
+                intent.putExtra(EXTRA_KEY_ONBOARDING_EVENT,
+                        onboardingHelper.getOnboardingEvent().toByteArray());
+            }
+
             activity.startActivity(intent);
             activity.finish();
         }
 
+        void onDialogCanceled();
+    }
+
+    @Override
+    public void onCancel(@NonNull DialogInterface dialog) {
+        super.onCancel(dialog);
+        OnLockTypeSelectedListener listener = getListener();
+        if (listener != null) {
+            listener.onDialogCanceled();
+        }
     }
 
     private static void copyBooleanExtra(Intent from, Intent to, String name,
@@ -106,19 +130,24 @@ public class ChooseLockTypeDialogFragment extends InstrumentedDialogFragment
 
     @Override
     public void onClick(DialogInterface dialogInterface, int i) {
-        OnLockTypeSelectedListener listener = null;
-        Fragment parentFragment = getParentFragment();
-        if (parentFragment instanceof OnLockTypeSelectedListener) {
-            listener = (OnLockTypeSelectedListener) parentFragment;
-        } else {
-            Context context = getContext();
-            if (context instanceof OnLockTypeSelectedListener) {
-                listener = (OnLockTypeSelectedListener) context;
-            }
-        }
+        OnLockTypeSelectedListener listener = getListener();
         if (listener != null) {
             listener.onLockTypeSelected(mAdapter.getItem(i));
         }
+    }
+
+    @Nullable
+    private OnLockTypeSelectedListener getListener() {
+        Fragment parentFragment = getParentFragment();
+        if (parentFragment instanceof OnLockTypeSelectedListener) {
+            return (OnLockTypeSelectedListener) parentFragment;
+        } else {
+            Context context = getContext();
+            if (context instanceof OnLockTypeSelectedListener) {
+                return (OnLockTypeSelectedListener) context;
+            }
+        }
+        return null;
     }
 
     @Override
@@ -162,6 +191,15 @@ public class ChooseLockTypeDialogFragment extends InstrumentedDialogFragment
             textView.setText(mController.getTitle(lock));
             textView.setCompoundDrawablesRelativeWithIntrinsicBounds(
                     getIconForScreenLock(context, lock), null, null, null);
+
+            textView.setAccessibilityDelegate(new AccessibilityDelegate() {
+                @Override
+                public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                    super.onInitializeAccessibilityNodeInfo(host, info);
+                    info.setClassName(android.widget.Button.class.getName());
+                }
+            });
+
             return view;
         }
 

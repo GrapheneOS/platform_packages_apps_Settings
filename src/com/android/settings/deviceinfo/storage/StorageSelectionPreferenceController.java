@@ -124,7 +124,7 @@ public class StorageSelectionPreferenceController extends BasePreferenceControll
         @Override
         public View getView(int position, View view, ViewGroup parent) {
             if (view == null) {
-                view = getDefaultView(position, view, parent);
+                view = getDefaultView(parent);
             }
             asTextView(view).setText(getItem(position).getDescription());
             return view;
@@ -133,7 +133,7 @@ public class StorageSelectionPreferenceController extends BasePreferenceControll
         @Override
         public View getDropDownView(int position, View view, ViewGroup parent) {
             if (view == null) {
-                view = getDefaultDropDownView(position, view, parent);
+                view = getDefaultDropDownView(parent);
             }
             asTextView(view).setText(getItem(position).getDescription());
             return view;

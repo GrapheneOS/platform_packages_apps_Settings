@@ -23,20 +23,21 @@ import android.util.Log
 import com.android.settings.network.telephony.safeGetConfig
 
 class ClientInitiatedActionRepository(private val context: Context) {
-    private val configManager = context.getSystemService(CarrierConfigManager::class.java)!!
+    private val configManager = context.getSystemService(CarrierConfigManager::class.java)
 
-    /**
-     * Trigger client initiated action (send intent) on system update
-     */
+    /** Trigger client initiated action (send intent) on system update */
     fun onSystemUpdate() {
+        configManager ?: return
+
         val bundle =
             configManager.safeGetConfig(
-                keys = listOf(
-                    CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_BOOL,
-                    CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_INTENT_STRING,
-                    CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_EXTRA_STRING,
-                    CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_EXTRA_VAL_STRING,
-                ),
+                keys =
+                    listOf(
+                        CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_BOOL,
+                        CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_INTENT_STRING,
+                        CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_EXTRA_STRING,
+                        CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_EXTRA_VAL_STRING,
+                    )
             )
 
         if (!bundle.getBoolean(CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_BOOL)) return
@@ -48,10 +49,11 @@ class ClientInitiatedActionRepository(private val context: Context) {
         val extraValue =
             bundle.getString(CarrierConfigManager.KEY_CI_ACTION_ON_SYS_UPDATE_EXTRA_VAL_STRING)
         Log.d(TAG, "onSystemUpdate: broadcasting intent $action with extra $extra, $extraValue")
-        val intent = Intent(action).apply {
-            if (!extra.isNullOrEmpty()) putExtra(extra, extraValue)
-            addFlags(Intent.FLAG_RECEIVER_INCLUDE_BACKGROUND)
-        }
+        val intent =
+            Intent(action).apply {
+                if (!extra.isNullOrEmpty()) putExtra(extra, extraValue)
+                addFlags(Intent.FLAG_RECEIVER_INCLUDE_BACKGROUND)
+            }
         context.applicationContext.sendBroadcast(intent)
     }
 

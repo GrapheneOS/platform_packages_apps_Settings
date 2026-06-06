@@ -114,38 +114,41 @@ public class SourceAddedStateTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_AUDIO_STREAM_MEDIA_SERVICE_BY_RECEIVE_STATE)
-    public void testPerformAction_startService() {
-        mInstance.setAudioStreamsRepositoryForTesting(mRepository);
-        BluetoothLeBroadcastMetadata mockMetadata = mock(BluetoothLeBroadcastMetadata.class);
-        when(mRepository.getCachedMetadata(anyInt())).thenReturn(mockMetadata);
-        when(mPreference.getContext()).thenReturn(mContext);
-        when(mPreference.getSourceOriginForLogging())
-                .thenReturn(SourceOriginForLogging.QR_CODE_SCAN_SETTINGS);
+    public void testGetDynamicSummary_hasProgramInfo_returnsProgramInfo() {
+        when(mHelper.getProgramInfo(BROADCAST_ID)).thenReturn("Program Info Test");
 
-        mInstance.onEnter(mPreference, mController, mHelper, mScanHelper);
+        CharSequence summary = mInstance.getDynamicSummary(mPreference, mHelper);
 
-        verify(mRepository).saveMetadata(eq(mContext), eq(mockMetadata));
-        verify(mFeatureFactory.metricsFeatureProvider)
-                .action(
-                        eq(mContext),
-                        eq(SettingsEnums.ACTION_AUDIO_STREAM_JOIN_SUCCEED),
-                        eq(SourceOriginForLogging.QR_CODE_SCAN_SETTINGS.ordinal()));
-        verify(mHelper).startMediaService(eq(mContext), eq(BROADCAST_ID), eq(BROADCAST_TITLE));
+        assertThat(summary.toString()).isEqualTo("Program Info Test");
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_AUDIO_STREAM_MEDIA_SERVICE_BY_RECEIVE_STATE)
-    public void testPerformAction_skipStartService() {
+    public void testGetDynamicSummary_programInfoEqualsBroadcastName_returnsNull() {
+        when(mHelper.getProgramInfo(BROADCAST_ID)).thenReturn(BROADCAST_TITLE);
+
+        CharSequence summary = mInstance.getDynamicSummary(mPreference, mHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
+    public void testGetDynamicSummary_noProgramInfo_returnsNull() {
+        when(mHelper.getProgramInfo(BROADCAST_ID)).thenReturn(null);
+
+        CharSequence summary = mInstance.getDynamicSummary(mPreference, mHelper);
+
+        assertThat(summary).isNull();
+    }
+
+    @Test
+    public void testPerformAction_doesNotStartService() {
         mInstance.setAudioStreamsRepositoryForTesting(mRepository);
         BluetoothLeBroadcastMetadata mockMetadata = mock(BluetoothLeBroadcastMetadata.class);
         when(mRepository.getCachedMetadata(anyInt())).thenReturn(mockMetadata);
         when(mPreference.getContext()).thenReturn(mContext);
         when(mPreference.getSourceOriginForLogging())
                 .thenReturn(SourceOriginForLogging.QR_CODE_SCAN_SETTINGS);
-
         mInstance.onEnter(mPreference, mController, mHelper, mScanHelper);
-
         verify(mRepository).saveMetadata(eq(mContext), eq(mockMetadata));
         verify(mFeatureFactory.metricsFeatureProvider)
                 .action(

@@ -94,7 +94,6 @@ public class MediaOutputIndicatorWorker extends SliceBackgroundWorker implements
                 mLocalMediaManager = new LocalMediaManager(mContext, mPackageName);
             }
             mLocalMediaManager.registerCallback(this);
-            mLocalMediaManager.startScan();
         });
     }
 
@@ -102,7 +101,6 @@ public class MediaOutputIndicatorWorker extends SliceBackgroundWorker implements
     protected void onSliceUnpinned() {
         if (mLocalMediaManager != null) {
             mLocalMediaManager.unregisterCallback(this);
-            mLocalMediaManager.stopScan();
         }
 
         if (mLocalBluetoothManager == null) {

@@ -16,9 +16,8 @@
 
 package com.android.settings.network.telephony.satellite;
 
+import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID;
 import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL;
-import static android.telephony.CarrierConfigManager.KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT;
-import static android.telephony.CarrierConfigManager.KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL;
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING;
 import static android.telephony.CarrierConfigManager.SATELLITE_DATA_SUPPORT_BANDWIDTH_CONSTRAINED;
 import static android.telephony.CarrierConfigManager.SATELLITE_DATA_SUPPORT_ONLY_RESTRICTED;
@@ -28,8 +27,8 @@ import android.content.Intent;
 import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
 import android.net.Uri;
-import android.os.PersistableBundle;
 import android.telephony.TelephonyManager;
+import android.util.Log;
 import android.text.SpannableString;
 import android.text.Spanned;
 import android.text.style.StyleSpan;
@@ -41,8 +40,10 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
+import com.android.internal.telephony.flags.Flags;
 import com.android.settings.R;
 import com.android.settings.network.telephony.TelephonyBasePreferenceController;
+import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.Utils;
 
 /** A controller to control content of "Your mobile plan". */
@@ -62,7 +63,6 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
     private boolean mIsDataAvailable;
     private boolean mIsSatelliteEligible;
     private int mDataMode = SATELLITE_DATA_SUPPORT_ONLY_RESTRICTED;
-    private PersistableBundle mConfigBundle = new PersistableBundle();
 
     public SatelliteSettingAccountInfoController(@NonNull Context context,
             @NonNull String preferenceKey) {
@@ -70,9 +70,8 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
     }
 
     /** Initialize the UI settings. */
-    public void init(int subId, @NonNull PersistableBundle configBundle) {
+    public void init(int subId) {
         mSubId = subId;
-        mConfigBundle = configBundle;
         mSimOperatorName = mContext.getSystemService(TelephonyManager.class).getSimOperatorName(
                 mSubId);
     }
@@ -100,13 +99,13 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
 
     @Override
     public int getAvailabilityStatus(int subId) {
-        if (mConfigBundle.getInt(KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT)
-                == CARRIER_ROAMING_NTN_CONNECT_MANUAL) {
-            return AVAILABLE_UNSEARCHABLE;
+        SatelliteSettingsRepository repository =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getSatelliteSettingsRepository();
+        if (!repository.isSatelliteHardwareSupported()) {
+            return UNSUPPORTED_ON_DEVICE;
         }
-        return mConfigBundle.getBoolean(KEY_SATELLITE_ENTITLEMENT_SUPPORTED_BOOL)
-                ? AVAILABLE_UNSEARCHABLE
-                : CONDITIONALLY_UNAVAILABLE;
+        return AVAILABLE_UNSEARCHABLE;
     }
 
     private void updatePreferences() {
@@ -118,6 +117,9 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
         // Your mobile plan
         prefCategory.setTitle(mContext.getString(R.string.category_title_your_satellite_plan,
                 mSimOperatorName));
+
+        Log.d(TAG, "updatePreferences: subId=" + mSubId + ", mIsSatelliteEligible="
+            + mIsSatelliteEligible);
 
         if (mIsSatelliteEligible) {
             handleEligibleUI();
@@ -133,6 +135,7 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
                the check icon with guidance that satellite is included in user's mobile plan */
         messagingPreference.setTitle(R.string.title_have_satellite_plan);
         messagingPreference.setSummary(null);
+        messagingPreference.setOnPreferenceClickListener(null);
         if (mIsDataAvailable && mDataMode > SATELLITE_DATA_SUPPORT_ONLY_RESTRICTED) {
             Preference connectivityPreference = mScreen.findPreference(
                     PREF_KEY_YOUR_SATELLITE_DATA_PLAN);
@@ -150,26 +153,42 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
 
     private void handleIneligibleUI() {
         Preference messagingPreference = mScreen.findPreference(PREF_KEY_YOUR_SATELLITE_PLAN);
-        /* Or, it will show the blocked icon with the guidance that satellite is not included
-               in user's mobile plan */
-        messagingPreference.setTitle(R.string.title_no_satellite_plan);
-        String url = mConfigBundle.getString(KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING, "");
-        if (!url.isEmpty()) {
-            /* And, the link url provides more information via web page will be shown */
-            SpannableString spannable = new SpannableString(
-                    mContext.getString(R.string.summary_add_satellite_setting));
-            spannable.setSpan(new UnderlineSpan(), 0, spannable.length(),
-                    Spanned.SPAN_INCLUSIVE_INCLUSIVE);
-            spannable.setSpan(new StyleSpan(Typeface.BOLD), 0, spannable.length(),
-                    Spanned.SPAN_INCLUSIVE_INCLUSIVE);
-            messagingPreference.setSummary(spannable);
-            /* The link will lead users to a guide page */
-            messagingPreference.setOnPreferenceClickListener(pref -> {
-                Uri uri = Uri.parse(url);
-                Intent intent = new Intent(Intent.ACTION_VIEW, uri);
-                mContext.startActivity(intent);
-                return true;
-            });
+        if (messagingPreference == null) return;
+
+        SatelliteSettingsRepository repository =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getSatelliteSettingsRepository();
+        boolean isEntitled = repository.isSatelliteEntitlementSupported(mSubId);
+
+        if (!isEntitled) {
+            Log.d(TAG, "handleIneligibleUI: subId=" + mSubId
+                + ", carrier does not support entitlement. Forcing 'Not Entitled' message.");
+            messagingPreference.setTitle(R.string.satellite_setting_summary_without_entitlement);
+            messagingPreference.setSummary(null);
+            messagingPreference.setVisible(true);
+        } else {
+            Log.d(TAG, "handleIneligibleUI: subId=" + mSubId
+                + ", carrier supports entitlement but account is ineligible.");
+            messagingPreference.setTitle(R.string.title_no_satellite_plan);
+            messagingPreference.setVisible(true);
+            String url = FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                    .getCarrierConfigRepository().getString(mSubId,
+                            KEY_SATELLITE_INFORMATION_REDIRECT_URL_STRING);
+            if (url != null && !url.isEmpty()) {
+                SpannableString spannable = new SpannableString(
+                        mContext.getString(R.string.summary_add_satellite_setting));
+                spannable.setSpan(new UnderlineSpan(), 0, spannable.length(),
+                        Spanned.SPAN_INCLUSIVE_INCLUSIVE);
+                spannable.setSpan(new StyleSpan(Typeface.BOLD), 0, spannable.length(),
+                        Spanned.SPAN_INCLUSIVE_INCLUSIVE);
+                messagingPreference.setSummary(spannable);
+                messagingPreference.setOnPreferenceClickListener(pref -> {
+                    Uri uri = Uri.parse(url);
+                    Intent intent = new Intent(Intent.ACTION_VIEW, uri);
+                    mContext.startActivity(intent);
+                    return true;
+                });
+            }
         }
 
         Drawable icon = mContext.getDrawable(R.drawable.ic_block_24px);
@@ -179,10 +198,31 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
 
     @VisibleForTesting
     protected boolean isSatelliteEligible() {
-        if (mConfigBundle.getInt(KEY_CARRIER_ROAMING_NTN_CONNECT_TYPE_INT)
+        SatelliteSettingsRepository repository =
+                FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
+                        .getSatelliteSettingsRepository();
+
+        if (repository.getSatelliteNtnConnectType(mSubId)
                 == CARRIER_ROAMING_NTN_CONNECT_MANUAL) {
             return mIsSmsAvailable;
         }
+
+        if (Flags.vzwAstSkyloFallback()
+                && repository.getSatelliteNtnConnectType(mSubId)
+                == CARRIER_ROAMING_NTN_CONNECT_HYBRID) {
+            if (repository.isSatelliteEntitlementSupported(mSubId)) {
+                if (SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)) {
+                    return true;
+                } else {
+                    return mIsSmsAvailable;
+                }
+            }
+        }
+
+        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
+            return false;
+        }
+
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId);
     }
 }

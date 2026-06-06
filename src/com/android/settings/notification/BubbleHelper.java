@@ -55,11 +55,19 @@ public class BubbleHelper {
     /**
      * Returns true if the device supports bubbles and the global settings is enabled.
      */
-    public static boolean isEnabledSystemWide(Context context) {
+    public static boolean isEnabledUserWide(Context context) {
         if (!isSupportedByDevice(context)) {
             return false;
         }
         return Settings.Secure.getInt(context.getContentResolver(), NOTIFICATION_BUBBLES,
                 SYSTEM_WIDE_ON) == SYSTEM_WIDE_ON;
+    }
+
+    /**
+     * Sets whether bubbles are enabled on the device.
+     */
+    public static void setEnabledUserWide(Context context, boolean enabled) {
+        Settings.Secure.putInt(context.getContentResolver(), NOTIFICATION_BUBBLES,
+                enabled ? BubbleHelper.SYSTEM_WIDE_ON : BubbleHelper.SYSTEM_WIDE_OFF);
     }
 }

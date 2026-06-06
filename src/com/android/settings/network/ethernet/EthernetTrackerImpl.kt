@@ -20,6 +20,7 @@ import android.content.Context
 import android.net.EthernetManager
 import android.net.IpConfiguration
 import androidx.core.content.ContextCompat
+import com.android.internal.annotations.VisibleForTesting
 
 class EthernetTrackerImpl
 private constructor(private val context: Context) :
@@ -75,6 +76,15 @@ private constructor(private val context: Context) :
                 listener.onInterfaceListChanged(ethernetInterfaces.values.toList())
             }
         }
+    }
+
+    @VisibleForTesting
+    fun reset() {
+        if (interfaceListeners.isNotEmpty()) {
+            ethernetManager?.removeInterfaceStateListener(this)
+        }
+        ethernetInterfaces.clear()
+        interfaceListeners.clear()
     }
 
     companion object {

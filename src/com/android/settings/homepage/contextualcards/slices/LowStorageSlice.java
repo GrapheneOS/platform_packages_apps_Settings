@@ -34,6 +34,7 @@ import com.android.settings.R;
 import com.android.settings.SubSettings;
 import com.android.settings.Utils;
 import com.android.settings.deviceinfo.StorageDashboardFragment;
+import com.android.settings.flags.Flags;
 import com.android.settings.slices.CustomSliceRegistry;
 import com.android.settings.slices.CustomSliceable;
 import com.android.settings.slices.SliceBuilderUtils;
@@ -63,8 +64,13 @@ public class LowStorageSlice implements CustomSliceable {
         final double usedPercentage = (double) (info.totalBytes - info.freeBytes) / info.totalBytes;
 
         // Generate Low storage Slice.
-        final String percentageString = NumberFormat.getPercentInstance().format(usedPercentage);
         final String freeSizeString = Formatter.formatFileSize(mContext, info.freeBytes);
+        String percentageString = NumberFormat.getPercentInstance().format(usedPercentage);
+
+        if (Flags.storageSummaryPercentageAlignment()) {
+            percentageString = Utils.fixArabicPercentage(percentageString);
+        }
+
         final ListBuilder listBuilder = new ListBuilder(mContext,
                 CustomSliceRegistry.LOW_STORAGE_SLICE_URI, ListBuilder.INFINITY).setAccentColor(
                 Utils.getColorAccentDefaultColor(mContext));

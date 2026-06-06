@@ -17,6 +17,7 @@
 package com.android.settings.wifi.calling;
 
 import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT;
+import static com.android.settings.wifi.calling.WifiCallingSettingsForSub.FRAGMENT_BUNDLE_SUBID;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -42,10 +43,10 @@ import android.os.Bundle;
 import android.os.PersistableBundle;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.CarrierConfigManager;
-import android.telephony.NetworkRegistrationInfo;
-import android.telephony.ServiceState;
+import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.telephony.ims.ImsMmTelManager;
+import android.telephony.satellite.SatelliteManager;
 import android.view.View;
 
 import androidx.annotation.NonNull;
@@ -60,6 +61,7 @@ import com.android.settings.network.ims.MockWifiCallingQueryImsState;
 import com.android.settings.network.ims.WifiCallingQueryImsState;
 import com.android.settings.network.telephony.wificalling.IWifiCallingRepository;
 import com.android.settings.testutils.shadow.ShadowFragment;
+import com.android.settings.testutils.shadow.ShadowTelecomDependencies;
 import com.android.settings.widget.SettingsMainSwitchBar;
 import com.android.settings.widget.SettingsMainSwitchPreference;
 import com.android.settingslib.widget.TopIntroPreference;
@@ -79,15 +81,15 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
 import org.robolectric.util.ReflectionHelpers;
 
-@Config(shadows = ShadowFragment.class)
+@Config(shadows = {ShadowFragment.class, ShadowTelecomDependencies.class})
 @RunWith(RobolectricTestRunner.class)
 public class WifiCallingSettingsForSubTest {
     @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     private static final int SUB_ID = 2;
 
-    private static final String PREFERENCE_WFC_TOP_INTRO = "wfc_top_intro";
     private static final String SWITCH_BAR = "wifi_calling_switch_bar";
     private static final String BUTTON_WFC_MODE = "wifi_calling_mode";
+    private static final String PREFERENCE_NO_OPTIONS_DESC = "no_options_description";
     private static final String BUTTON_WFC_ROAMING_MODE = "wifi_calling_roaming_mode";
     private static final String TEST_EMERGENCY_ADDRESS_CARRIER_APP =
             "com.android.settings/.wifi.calling.TestEmergencyAddressCarrierApp";
@@ -109,6 +111,8 @@ public class WifiCallingSettingsForSubTest {
     @Mock
     private TelephonyManager mTelephonyManager;
     @Mock
+    private SatelliteManager mSatelliteManager;
+    @Mock
     private PreferenceScreen mPreferenceScreen;
     @Mock
     private SettingsActivity mActivity;
@@ -117,7 +121,7 @@ public class WifiCallingSettingsForSubTest {
     @Mock
     private SettingsMainSwitchPreference mSwitchBarPreference;
     @Mock
-    private TopIntroPreference mTopIntroPreference;
+    private TopIntroPreference mDescriptionView;
     @Mock
     private ListWithEntrySummaryPreference mButtonWfcMode;
     @Mock
@@ -128,6 +132,7 @@ public class WifiCallingSettingsForSubTest {
     @Before
     public void setUp() throws Exception {
         MockitoAnnotations.initMocks(this);
+        mSetFlagsRule.enableFlags(android.telecom.flags.Flags.FLAG_TELECOM_MAINLINE_API);
 
         mContext = RuntimeEnvironment.application;
         doReturn(mContext.getTheme()).when(mActivity).getTheme();
@@ -142,6 +147,7 @@ public class WifiCallingSettingsForSubTest {
         doReturn(mTelephonyManager).when(mTelephonyManager).createForSubscriptionId(anyInt());
         doReturn(mock(LifecycleOwner.class)).when(mFragment).getViewLifecycleOwner();
         final Bundle bundle = new Bundle();
+        bundle.putInt(FRAGMENT_BUNDLE_SUBID, SUB_ID);
         when(mFragment.getArguments()).thenReturn(bundle);
         doNothing().when(mFragment).addPreferencesFromResource(anyInt());
         doNothing().when(mFragment).finish();
@@ -210,6 +216,17 @@ public class WifiCallingSettingsForSubTest {
     }
 
     @Test
+    public void onViewCreated_invalidSubId_shouldFinish() {
+        ReflectionHelpers.setField(mFragment, "mSubId",
+              SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+
+        mFragment.onViewCreated(mView, null);
+
+        verify(mFragment).finish();
+        verify(mFragment, never()).getWifiCallingRepository();
+    }
+
+    @Test
     public void onResume_useWfcHomeModeConfigFalseAndEditable_shouldShowWfcRoaming() {
         // Call onResume to update the WFC roaming preference.
         mFragment.onResume();
@@ -251,14 +268,8 @@ public class WifiCallingSettingsForSubTest {
         mBundle.putBoolean(CarrierConfigManager.KEY_EDITABLE_WFC_ROAMING_MODE_BOOL, true);
         mBundle.putBoolean(
                 CarrierConfigManager.KEY_OVERRIDE_WFC_ROAMING_MODE_WHILE_USING_NTN_BOOL, true);
-
         // Phone connected to non-terrestrial network
-        NetworkRegistrationInfo nri = new NetworkRegistrationInfo.Builder()
-                .setIsNonTerrestrialNetwork(true)
-                .build();
-        ServiceState ss = new ServiceState();
-        ss.addNetworkRegistrationInfo(nri);
-        doReturn(ss).when(mTelephonyManager).getServiceState();
+        doReturn(true).when(mSatelliteManager).isInCarrierRoamingNtnMode(anyInt());
 
         // Call onResume to update the WFC roaming preference.
         mFragment.onResume();
@@ -381,9 +392,6 @@ public class WifiCallingSettingsForSubTest {
 
         @Override
         public <T extends Preference> T findPreference(CharSequence key) {
-            if (PREFERENCE_WFC_TOP_INTRO.contentEquals(key)) {
-                return (T) mTopIntroPreference;
-            }
             if (SWITCH_BAR.contentEquals(key)) {
                 return (T) mSwitchPref;
             }
@@ -392,6 +400,9 @@ public class WifiCallingSettingsForSubTest {
             }
             if (BUTTON_WFC_ROAMING_MODE.contentEquals(key)) {
                 return (T) mButtonWfcRoamingMode;
+            }
+            if (PREFERENCE_NO_OPTIONS_DESC.contentEquals(key)) {
+                return (T) mDescriptionView;
             }
             if (PREFERENCE_EMERGENCY_ADDRESS.contentEquals(key)) {
                 return (T) mUpdateAddress;
@@ -419,6 +430,11 @@ public class WifiCallingSettingsForSubTest {
         @Override
         TelephonyManager getTelephonyManagerForSub(int subId) {
             return mTelephonyManager;
+        }
+
+        @Override
+        SatelliteManager getSatelliteManager() {
+            return mSatelliteManager;
         }
 
         @Override

@@ -22,6 +22,7 @@ import android.text.method.LinkMovementMethod;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.view.View;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.TextView;
 
 import androidx.annotation.DrawableRes;
@@ -49,6 +50,19 @@ public class ShortcutOptionPreference extends CheckBoxPreference {
     private int mIntroImageRawResId = Resources.ID_NULL;
 
     private int mSummaryTextLineHeight;
+
+    @Nullable
+    private OnBindListener mOnBindListener;
+
+    /**
+     * Interface to listen in on when {@link #onBindViewHolder(PreferenceViewHolder)} occurs.
+     */
+    public interface OnBindListener {
+        /**
+         * Called when when {@link #onBindViewHolder(PreferenceViewHolder)} occurs.
+         */
+        void onBind(@NonNull View view);
+    }
 
     public ShortcutOptionPreference(
             @NonNull Context context, @Nullable AttributeSet attrs,
@@ -92,7 +106,7 @@ public class ShortcutOptionPreference extends CheckBoxPreference {
                         Log.w(TAG,
                                 "Invalid image raw resource id: "
                                         + getContext().getResources()
-                                                .getResourceEntryName(mIntroImageRawResId),
+                                        .getResourceEntryName(mIntroImageRawResId),
                                 result));
                 imageView.setAnimation(mIntroImageRawResId);
                 // Follow the Motion Stoppable requirement by using a finite animation.
@@ -109,10 +123,33 @@ public class ShortcutOptionPreference extends CheckBoxPreference {
         if (summaryView != null) {
             mSummaryTextLineHeight = summaryView.getLineHeight();
             summaryView.setMovementMethod(LinkMovementMethod.getInstance());
-            summaryView.setFocusable(false);
+
+            // Setting the view focusable ensures keyboard TAB navigation, while
+            // setting the AccessibilityDelegate to not focusable ensures TalkBack
+            // correctly groups the readout.
+            summaryView.setFocusable(true);
+            summaryView.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+                @Override
+                public void onInitializeAccessibilityNodeInfo(View host,
+                        AccessibilityNodeInfo info) {
+                    super.onInitializeAccessibilityNodeInfo(host, info);
+                    info.setFocusable(false);
+                    info.removeAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_FOCUS);
+                }
+            });
         }
 
         syncSummaryView(holder);
+        if (mOnBindListener != null) {
+            mOnBindListener.onBind(holder.itemView);
+        }
+    }
+
+    /**
+     * Sets a listener to be notified when the views are bound.
+     */
+    public void setOnBindListener(@Nullable OnBindListener listener) {
+        mOnBindListener = listener;
     }
 
 

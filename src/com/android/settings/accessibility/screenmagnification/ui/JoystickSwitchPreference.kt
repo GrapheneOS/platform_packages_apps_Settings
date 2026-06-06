@@ -25,12 +25,14 @@ import com.android.settings.accessibility.extensions.isWindowMagnificationSuppor
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SwitchPreference
 
-// LINT.IfChange
 class JoystickSwitchPreference :
     SwitchPreference(
         KEY,
+        R.string.accessibility_magnification_joystick_enabled_purpose,
         R.string.accessibility_screen_magnification_joystick_title,
         R.string.accessibility_screen_magnification_joystick_summary,
     ),
@@ -42,10 +44,27 @@ class JoystickSwitchPreference :
 
     override fun getWritePermissions(context: Context) = SettingsSecureStore.getWritePermissions()
 
+    override fun getReadPermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int = ReadWritePermit.ALLOW
+
+    override fun getWritePermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int? = ReadWritePermit.ALLOW
+
+    override val availabilityDescription =
+        "The device must not be during setup, must support window magnification, and must support the joystick magnification setting."
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
     override fun isAvailable(context: Context): Boolean {
         return !context.isInSetupWizard() &&
-                context.isWindowMagnificationSupported() &&
-                isJoystickSupported()
+            context.isWindowMagnificationSupported() &&
+            isJoystickSupported()
     }
 
     private fun isJoystickSupported(): Boolean {
@@ -60,4 +79,3 @@ class JoystickSwitchPreference :
         const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_JOYSTICK_ENABLED
     }
 }
-// LINT.ThenChange(/src/com/android/settings/accessibility/screenmagnification/JoystickPreferenceController.java)

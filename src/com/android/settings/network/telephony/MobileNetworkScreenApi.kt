@@ -1,0 +1,214 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.network.telephony
+
+import android.os.UserHandle
+import android.os.UserManager
+import android.provider.Settings
+import android.telephony.CarrierConfigManager
+import android.telephony.SubscriptionManager
+import android.util.Log
+import com.android.settings.R
+import com.android.settings.flags.Flags
+import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settingslib.RestrictedLockUtilsInternal
+import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.safe
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
+import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
+import com.android.settingslib.metadata.preferencesapi.unsafe
+
+// LINT.IfChange
+@ProvidePreferenceScreen(MobileNetworkScreenApi.KEY, parameterized = true)
+class MobileNetworkScreenApi :
+    PreferencesApiScreen(
+        key = KEY,
+        topLevelSettingsCategory = Category.NETWORK,
+        fragment = MobileNetworkSettings::class,
+        purpose = R.string.mobile_network_pref_screen_purpose_api,
+        alreadyPartiallyMigrated = MobileNetworkScreen::class,
+    ) {
+
+    init {
+        flag { Flags.catalystMigration26q2() }
+
+        val subscriptionRepository = featureFactory.telephonyFeatureProvider.subscriptionRepository
+        val telephonyRepository = featureFactory.telephonyFeatureProvider.telephonyRepository
+        val carrierConfigRepository =
+            featureFactory.telephonyFeatureProvider.carrierConfigRepository
+
+        parameters {
+            parameter(
+                name = Settings.EXTRA_SUB_ID,
+                purpose = R.string.mobile_network_pref_screen_parameter_sub_id_purpose,
+                required = true,
+                type =
+                    GeneratedParameterType(
+                        R.string.mobile_network_pref_screen_parameter_sub_id_description,
+                        key = "MobileNetworkSubscriptionId",
+                    ) {
+                        subscriptionRepository.visibleActiveSubscriptionInfoList.map { info ->
+                            GeneratedValue(
+                                info.subscriptionId.toString().safe(),
+                                info.displayName.toString().unsafe(),
+                            )
+                        }
+                    },
+            )
+
+            // Maps the API parameter to the Intent Extra for the Fragment
+            prepareScreenExtras { extras ->
+                val subIdString = parameters[Settings.EXTRA_SUB_ID]
+                Log.d(TAG, "subIdString: $subIdString")
+                if (subIdString != null) {
+                    val subId = subIdString.toInt()
+                    extras.putInt(Settings.EXTRA_SUB_ID, subId)
+                }
+            }
+        }
+
+        preference(
+            key = KEY_ROAMING_SWITCHING,
+            purpose = R.string.mobile_network_data_roaming_switching_purpose,
+            type = AnyBoolean,
+        ) {
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
+
+            precondition(R.string.data_roaming_switch_preconditions) {
+                val subId =
+                    keyParameters?.get(Settings.EXTRA_SUB_ID)?.toInt()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+
+                if (!SubscriptionManager.isValidSubscriptionId(subId)) {
+                    Custom(
+                        "This is not a valid subscription id",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
+                } else {
+                    Allowed
+                }
+            }
+            get {
+                execute {
+                    val subId = keyParameters?.get(Settings.EXTRA_SUB_ID)!!.toInt()
+                    // Accesses the roaming state via TelephonyManager/Repository
+                    telephonyRepository.isDataRoamingEnabled(subId)
+                }
+            }
+
+            set {
+                precondition(R.string.data_roaming_work_policy_precondition) {
+                    val enforcedAdmin =
+                        RestrictedLockUtilsInternal.checkIfRestrictionEnforced(
+                            context,
+                            UserManager.DISALLOW_DATA_ROAMING,
+                            UserHandle.myUserId(),
+                        )
+                    if (enforcedAdmin != null) {
+                        EnterpriseRestriction(R.string.user_settings_restricted_by_work_policy)
+                    } else {
+                        Allowed
+                    }
+                }
+                precondition(R.string.data_roaming_carrier_config_precondition) {
+                    val subId =
+                        keyParameters?.get(Settings.EXTRA_SUB_ID)?.toInt()
+                            ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+
+                    if (
+                        carrierConfigRepository.getBoolean(
+                            subId,
+                            CarrierConfigManager.KEY_FORCE_HOME_NETWORK_BOOL,
+                        )
+                    ) {
+                        Custom(
+                            "Roaming is disallowed by the carrier",
+                            stability = PreconditionStability.UNSTABLE,
+                        )
+                    } else {
+                        Allowed
+                    }
+                }
+                execute { value ->
+                    val subId = keyParameters?.get(Settings.EXTRA_SUB_ID)!!.toInt()
+                    telephonyRepository.setDataRoamingEnabled(subId, value)
+                }
+            }
+        }
+
+        preference(
+            key = KEY_AUTO_DATA_SWITCHING,
+            purpose = R.string.mobile_network_auto_data_switching_purpose,
+            type = AnyBoolean,
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
+            precondition(R.string.auto_data_switching_preconditions) {
+                val subId =
+                    keyParameters?.get(Settings.EXTRA_SUB_ID)?.toInt()
+                        ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                if (!SubscriptionManager.isValidSubscriptionId(subId)) {
+                    Custom(
+                        "This is not a valid subscription id",
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    )
+                } else if (subscriptionRepository.getDefaultDataSubscriptionId() == subId) {
+                    Custom(
+                        "This is the default data subscription",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
+                } else if (!telephonyRepository.isMobileDataCable()) {
+                    Custom(
+                        "Mobile data is not available",
+                        stability = PreconditionStability.UNSTABLE,
+                    )
+                } else {
+                    Allowed
+                }
+            }
+            get {
+                execute {
+                    val subId = keyParameters?.get(Settings.EXTRA_SUB_ID)!!.toInt()
+                    telephonyRepository.isMobileDataSwitchPolicyEnabled(subId)
+                }
+            }
+            set {
+                execute { value ->
+                    val subId = keyParameters?.get(Settings.EXTRA_SUB_ID)!!.toInt()
+                    telephonyRepository.setMobileDataSwitchPolicyEnabled(subId, value)
+                }
+            }
+        }
+    }
+
+    companion object {
+        private const val TAG = "MobileNetworkScreenApi"
+        const val KEY = "api_mobile_network_pref_screen"
+        const val KEY_AUTO_DATA_SWITCHING = "auto_data_switch"
+        const val KEY_ROAMING_SWITCHING = "button_roaming_key"
+    }
+}
+// LINT.ThenChange(MobileNetworkSettings.java,
+//                 MobileNetworkScreen.kt)

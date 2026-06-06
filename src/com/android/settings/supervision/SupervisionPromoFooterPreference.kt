@@ -15,6 +15,7 @@
  */
 package com.android.settings.supervision
 
+import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Icon
@@ -27,6 +28,7 @@ import com.android.settings.supervision.ipc.PreferenceData
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.CardPreference
 import com.android.settingslib.widget.mainswitch.R as MainSwitchPreferenceR
@@ -39,6 +41,7 @@ import kotlinx.coroutines.withContext
 /** A bottom banner promoting other supervision features offered by the supervision app. */
 class SupervisionPromoFooterPreference(
     private val preferenceDataProvider: PreferenceDataProvider,
+    private val isSupervisorAccountProvider: IsSupervisorAccountProvider,
     private val coroutineDispatcher: CoroutineDispatcher = Dispatchers.IO,
 ) : PreferenceMetadata, PreferenceBinding, PreferenceLifecycleProvider {
 
@@ -47,11 +50,22 @@ class SupervisionPromoFooterPreference(
 
     private var preferenceData: PreferenceData? = null
 
+    /** Whether the user is a supervisor account. */
+    private var isSupervisorAccount: Boolean = false
+
+    private var lifeCycleContext: PreferenceLifecycleContext? = null
+
     override val key: String
         get() = KEY
 
+    override val purpose: Int
+        get() = R.string.promo_footer_purpose
+
     // Non indexable as the metadata (title, summary, etc.) is provided by another app with IPC
-    override fun isIndexable(context: Context) = false
+    override val indexable
+        get() = false
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun createWidget(context: Context): Preference = FooterPreference(context)
 
@@ -68,12 +82,11 @@ class SupervisionPromoFooterPreference(
             intent = if (targetIntent.isValid(context)) targetIntent else null
 
             val leadingIconResId = preferenceData?.icon
-            val leadingIcon =
-                leadingIconResId?.let {
-                    val resourcePackage = preferenceDataProvider.packageName
-                    val icon = Icon.createWithResource(resourcePackage, it)
-                    icon.loadDrawable(context)
-                }
+            val leadingIcon = leadingIconResId?.let {
+                val resourcePackage = preferenceDataProvider.packageName
+                val icon = Icon.createWithResource(resourcePackage, it)
+                icon.loadDrawable(context)
+            }
 
             preference.intent = intent
             preference.title = preferenceData?.title ?: preference.title
@@ -93,20 +106,57 @@ class SupervisionPromoFooterPreference(
 
         // Icon, Title, Summary may be null but at least one of title or summary must be valid
         // and the action has to be valid for the preference to be visible.
-        preference.isVisible =
+        val hasValidData =
             intent != null && (preferenceData?.title != null || preferenceData?.summary != null)
+        preference.isVisible =
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                !isSupervisorAccount && hasValidData
+            } else {
+                hasValidData
+            }
+        if (Flags.enableSupervisionSettingsUiUpdates()) {
+            updateParentVisibility(lifeCycleContext)
+        }
+    }
+
+    override fun onCreate(context: PreferenceLifecycleContext) {
+        this.lifeCycleContext = context
     }
 
     override fun onResume(context: PreferenceLifecycleContext) {
         context.lifecycleScope.launch {
-            // Immediately update the UI with cached data
-            preferenceData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
-            if (preferenceData != null) {
-                initialized = true
-            }
-            context.notifyPreferenceChange(KEY)
+            // Immediately update the UI with cached data first.
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                val cachedIsSupervisorAccount =
+                    isSupervisorAccountProvider.getCachedIsSupervisorAccount()
 
-            // Asynchronously fetch fresh data and update the UI
+                if (cachedIsSupervisorAccount != null) {
+                    isSupervisorAccount = cachedIsSupervisorAccount
+                }
+            }
+
+            if (!Flags.enableSupervisionPackageUsageApis() || !isSupervisorAccount) {
+                preferenceData = preferenceDataProvider.getCachedPreferenceData(listOf(KEY))[KEY]
+                if (preferenceData != null) {
+                    initialized = true
+                }
+                context.notifyPreferenceChange(KEY)
+            }
+
+            // Then asynchronously fetch fresh data and update the UI.
+            if (Flags.enableSupervisionPackageUsageApis()) {
+                val freshIsSupervisorAccount = isSupervisorAccountProvider.getIsSupervisorAccount()
+                if (freshIsSupervisorAccount != isSupervisorAccount) {
+                    isSupervisorAccount = freshIsSupervisorAccount
+                }
+
+                // No need to fetch the preference data if the user is a supervisor.
+                if (freshIsSupervisorAccount) {
+                    preferenceData = null
+                    context.notifyPreferenceChange(KEY)
+                    return@launch
+                }
+            }
             val freshPreferenceData =
                 withContext(coroutineDispatcher) {
                     preferenceDataProvider.getPreferenceData(listOf(KEY))[KEY]
@@ -121,6 +171,10 @@ class SupervisionPromoFooterPreference(
 
     private fun Intent.isValid(context: Context) =
         context.packageManager.queryIntentActivitiesAsUser(this, 0, context.userId).isNotEmpty()
+
+    private fun updateParentVisibility(context: PreferenceLifecycleContext?) {
+        context?.notifyPreferenceChange(SupervisionDashboardScreen.AVAILABLE_SUPERVISION_APPS_GROUP)
+    }
 
     companion object {
         const val KEY = "promo_footer"

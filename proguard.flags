@@ -11,6 +11,14 @@
     void <init>();
 }
 
+# Keep DisplaySizeData to prevent the contructor hollowing.
+# Constructor hollowing is a code optimization performed by tools like ProGuard or R8
+# where the internal logic of a constructor is removed because the optimizer determines that
+# its work—such as initializing fields—is never actually used by the application.
+-keep class com.android.settings.accessibility.DisplaySizeData {
+    *;
+}
+
 # Keep all preference controllers needed by slice and DashboardFragment.
 -keep class * extends com.android.settings.core.BasePreferenceController {
     *;
@@ -67,13 +75,16 @@
     public <init>(android.content.Context, android.net.Uri);
 }
 
-# Keep WM Jetpack classes and callbacks
--keep class androidx.window.extensions.** { *; }
--dontwarn androidx.window.extensions.**
--keep class androidx.window.** { *; }
-
 # Keep the com.android.settings.media_drm.FakeFeatureFlagsImpl
 -keep class com.android.settings.media_drm.FakeFeatureFlagsImpl { *; }
 
 # Keep the device state AppFunction schema
+# Note that there may be class resolution discrepancies between the prebuilt
+# schema and platform appfunction libs. For now we suppress warnings to avoid
+# build breakage.
 -keep class com.google.android.appfunctions.schema.common.v1.devicestate.** { *; }
+-dontwarn com.google.android.appfunctions.**
+
+# Keep LockSettingsFeatureProvider used by reflection or test factories.
+-keep class com.android.settings.password.LockSettingsFeatureProvider { *; }
+-keep class com.android.settings.password.LockSettingsFeatureProviderImpl { *; }

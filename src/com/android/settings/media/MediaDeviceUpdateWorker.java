@@ -76,14 +76,12 @@ public class MediaDeviceUpdateWorker extends SliceBackgroundWorker
         mLocalMediaManager.registerCallback(this);
         final IntentFilter intentFilter = new IntentFilter(STREAM_DEVICES_CHANGED_ACTION);
         mContext.registerReceiver(mReceiver, intentFilter);
-        mLocalMediaManager.startScan();
     }
 
     @Override
     protected void onSliceUnpinned() {
         mLocalMediaManager.unregisterCallback(this);
         mContext.unregisterReceiver(mReceiver);
-        mLocalMediaManager.stopScan();
     }
 
     @Override

@@ -24,6 +24,8 @@ import android.icu.text.SimpleDateFormat;
 import android.icu.util.Calendar;
 import android.icu.util.TimeZone;
 
+import android.text.TextUtils;
+
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
@@ -65,14 +67,10 @@ public class TimeZoneInfoPreferenceController extends BasePreferenceController {
 
     private CharSequence formatOffsetAndName(TimeZoneInfo item) {
         String name = item.getGenericName();
-        if (name == null) {
-            if (item.getTimeZone().inDaylightTime(mDate)) {
-                name = item.getDaylightName();
-            } else {
-                name = item.getStandardName();
-            }
+        if (TextUtils.isEmpty(name)) {
+            name = item.isInDaylightTime() ? item.getDaylightName() : item.getStandardName();
         }
-        if (name == null) {
+        if (TextUtils.isEmpty(name)) {
             return item.getGmtOffset().toString();
         } else {
             return SpannableUtil.getResourcesText(mContext.getResources(),

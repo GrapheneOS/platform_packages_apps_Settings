@@ -24,13 +24,16 @@ import androidx.compose.material.icons.outlined.SignalCellularAlt
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import com.android.settings.R
+import com.android.settings.Utils
 import com.android.settings.network.SimOnboardingService
 import com.android.settingslib.spa.framework.theme.SettingsDimension
 import com.android.settingslib.spa.widget.dialog.AlertDialogButton
@@ -52,10 +55,17 @@ fun SimOnboardingLabelSimImpl(
     cancelAction: () -> Unit,
     onboardingService: SimOnboardingService
 ) {
+    val context = LocalContext.current
+    val descriptionId =
+        if (Utils.isVoiceCapable(context)) {
+            R.string.sim_onboarding_label_sim_msg
+        } else {
+            R.string.sim_onboarding_label_sim_msg_no_call
+        }
     GlifScaffold(
         imageVector = Icons.Outlined.SignalCellularAlt,
         title = stringResource(R.string.sim_onboarding_label_sim_title),
-        description = stringResource(R.string.sim_onboarding_label_sim_msg),
+        description = stringResource(descriptionId),
         actionButton = BottomAppBarButton(
             text = stringResource(R.string.sim_onboarding_next),
             onClick = nextAction
@@ -72,7 +82,9 @@ fun SimOnboardingLabelSimImpl(
 @Composable
 private fun LabelSimBody(onboardingService: SimOnboardingService) {
     for (subInfo in onboardingService.getSelectableSubscriptionInfoList()) {
-        LabelSimPreference(onboardingService, subInfo)
+        key(subInfo.subscriptionId) {
+            LabelSimPreference(onboardingService, subInfo)
+        }
     }
 }
 
@@ -82,10 +94,10 @@ private fun LabelSimPreference(
     subInfo: SubscriptionInfo,
 ) {
     val currentSimName = onboardingService.getSubscriptionInfoDisplayName(subInfo)
-    var prefTitle by remember {
+    var prefTitle by remember(subInfo.subscriptionId) {
         mutableStateOf(currentSimName)
     }
-    var dialogInputContent by remember {
+    var dialogInputContent by remember(subInfo.subscriptionId) {
         mutableStateOf(currentSimName)
     }
     val phoneNumber = phoneNumber(subInfo)

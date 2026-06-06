@@ -1,0 +1,5152 @@
+{
+  "screens": [
+    {
+      "screenKey": "Apn_edit_screen",
+      "purpose": "Allows users to edit the details of a specific Access Point Name (APN).",
+      "parameters": [
+        {
+          "name": "apn_key",
+          "type": "ApnKey",
+          "purpose": "APNs",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "account_detail_screen",
+      "purpose": "Allows the user to view and manage the details of a specific account on the device, including the option to remove it entirely.",
+      "parameters": [
+        {
+          "name": "ACCOUNT_NAME",
+          "type": "Accounts",
+          "purpose": "The account name.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a valid account.",
+        "The user profile must be enabled."
+      ]
+    },
+    {
+      "screenKey": "account_security_subpage_screen",
+      "purpose": "Displays account security status and checkup information from safety sources.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "There must be safety information made available for this screen from on-device safety sources."
+      ]
+    },
+    {
+      "screenKey": "advanced_power_usage_detail",
+      "purpose": "Allows users to manage background power consumption modes for the selected app. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "alarms_and_reminders_app_detail",
+      "purpose": "Allows users to control whether the app can set alarms and reminders",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "AlarmsAndRemindersPackageName:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "alarms_and_reminders_app_list_screen",
+      "purpose": "Allows users to manage which apps can set alarms and reminders, which can be used to interrupt the user or get their attention.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_adaptive_connectivity",
+      "purpose": "Allows users to manage adaptive connectivity features, such as automatically switching between Wi-Fi and mobile networks to ensure connection stability or optimize battery life.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_app_data_usage_screen",
+      "purpose": "Provides a detailed breakdown of mobile data and Wi-Fi consumption for a specific app, and allows users to manage background data permissions and data saver exceptions.",
+      "parameters": [
+        {
+          "name": "app",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the app",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_app_storage_settings",
+      "purpose": "Provides detailed storage and cache usage statistics for a specified installed application and allows clearing storage and cache.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application to inspect.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_auto_brightness_entry",
+      "purpose": "Allows users to enable or disable Adaptive brightness, which automatically adjusts the screen brightness based on environment and activities.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "This device must support auto-brightness and must not be disallowed by a device administrator."
+      ]
+    },
+    {
+      "screenKey": "api_battery_usage_summary",
+      "purpose": "Provides a detailed summary of battery consumption since the last full charge, including a usage chart, total screen time, and a breakdown of consumption by apps or system services.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support showing battery usage in settings."
+      ]
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "purpose": "Allows users to configure mobile data usage cycles, set data usage warnings, and establish hard data limits to manage cellular data consumption.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_bluetooth_switchbar_screen",
+      "purpose": "Allows users to control whether apps and services can scan for nearby Bluetooth devices even when Bluetooth is turned off, primarily to enhance location accuracy. This screen is identical on device with: bluetooth_switchbar_screen",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_bubble_notification_settings_screen",
+      "purpose": "Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_button_navigation_settings_page",
+      "purpose": "Allows users to configure Three Button Navigation settings such as the button order.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_color_mode_settings",
+      "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support color mode configuration"
+      ]
+    },
+    {
+      "screenKey": "api_configure_network_settings",
+      "purpose": "Allows users to manage advanced Wi-Fi settings, including automatic Wi-Fi activation based on location, public network notifications, and the usage of less secure WEP networks. This screen is identical on device with: configure_network_settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_connection_preferences",
+      "purpose": "Allows users to manage various device connection settings, including Bluetooth, NFC, file sharing, printing, and cross-device integration.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_conversations",
+      "purpose": "Allows users to view and manage their priority conversations and any conversations with modified notification settings.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_daltonizer_preference",
+      "purpose": "Allows users to configure color correction settings for users with color vision deficiency.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_dark_ui_mode",
+      "purpose": "Allows users to enable and customize the system-wide dark theme, including options for forcing dark theme on unsupported apps and setting an automatic schedule. This screen is identical on device with: dark_ui_mode",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "purpose": "Allows users to manage the device's date, time, and time zone settings. This includes configuring automatic date, time, and time zone detection; manually setting the date, time, and time zone; configuring if location should be used to determine the time zone; and choosing between 12-hour and 24-hour time formats. Users can also configure whether to receive notifications for time zone changes or upcoming scheduled clock changes, such as Daylight Saving Time.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_device_model",
+      "purpose": "Provides detailed information about the device's hardware, including its model name, serial number, hardware version, and manufacturing year. This screen is identical on device with: device_model",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_display_settings_screen",
+      "purpose": "Allows users to manage the display and touch settings of the device screen such as brightness, theme, color profiles, screen timeout, and screen refresh rate.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support top-level display settings."
+      ]
+    },
+    {
+      "screenKey": "api_double_tap_power_screen",
+      "purpose": "Allows the user to open an application when they quickly press the power button twice. The available options are Camera or Wallet. This screen is identical on device with: gesture_double_tap_power_input_summary",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support the double-press power button gesture.",
+        "The device must support the wallet feature."
+      ]
+    },
+    {
+      "screenKey": "api_installed_app_detail_settings_screen",
+      "purpose": "Provides detailed information and management options for a specified installed application, including permissions, storage, notifications, and state.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_language_and_region_settings",
+      "purpose": "Allows users to manage preferred system languages and customize regional preferences such as region, temperature units, measurement systems, and the first day of the week.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_location_services",
+      "purpose": "Allows users to manage various services that use the device's location, such as emergency alerts, location history, and scanning for nearby networks.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_location_settings",
+      "purpose": "Allows users to manage system-wide location settings, including toggling location access on or off and accessing sub-settings for app permissions and location services.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
+      "purpose": "Allows users to configure specific SIM card preferences connectivity, including data usage tracking, roaming toggles, network type selection, calling preferences like Wi-Fi Calling, hardware identification like IMEI, and cellular security features like 2G protection. This screen is identical on device with: mobile_network_pref_screen",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
+      "purpose": "Allows users to view comprehensive information about their device, such as the device name, model, IMEI, Android version, hardware identifiers, and uptime. This screen is identical on device with: my_device_info_pref_screen",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_nfc_and_payment_screen",
+      "purpose": "Allows users to toggle NFC for data exchange and contactless payments, select a default payment app, and manage security settings for contactless transactions.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_night_display",
+      "purpose": "Allows users to manage Night Light, which tints the screen in warmer colors to make it easier to look at the screen or read in dim light, and may help users to fall asleep more easily.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support the Night Light feature."
+      ]
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "purpose": "Allows users to monitor current battery level and status, view detailed usage statistics, and manage power-saving and battery health features such as Battery Saver and Adaptive Charging.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support showing the top level battery category in settings."
+      ]
+    },
+    {
+      "screenKey": "api_safety_center_device_finders_subpage",
+      "purpose": "Provides options and settings for device finding services, allowing the user to locate, lock, or erase a lost device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_screensaver",
+      "purpose": "Allows users to manage the device's screensaver (Dream) settings, including when the screensaver is shown, what content is displayed, and low-light mode options.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_sound_screen",
+      "purpose": "Allows users to manage device audio settings, including adjusting volume levels for various streams, selecting sound patterns for ringtones and notifications, and toggling specific system-wide sounds and vibration behaviors. This screen is identical on device with: sound_screen",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_tether_settings",
+      "purpose": "Configure tethering and hotspot preferences, such as Wi-Fi, USB, Bluetooth, and Ethernet tethering. This screen is identical on device with: tether_settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_top_level_priority_modes",
+      "purpose": "Allows users to manage and create Modes that control how notifications and other distractions are handled during specific activities or times of day.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_top_level_system",
+      "purpose": "Allows users to modify settings that are directly available within the System Settings page. This includes modifying the circle to search toggle.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_vibration_intensity_screen",
+      "purpose": "Allows users to customize the vibration intensity of their device. This includes adjusting the vibration intensity for call, notification, alarm, media, and keyboard. This screen is only available on devices with adjustable vibration motors and is mutually exclusive with vibration_screen screen.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "api_vibration_screen",
+      "purpose": "Allows users to customize the vibration settings of their device. This includes turning on/off the vibration for call, notification, alarm, media, and keyboard. This does not allow the user to adjust the intensity of the vibration. This screen is only available on devices that do not support variable vibration intensity and is mutually exclusive with the vibration_intensity_screen screen.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "app_battery_usage_list",
+      "purpose": "Allows users to manage background power consumption for all installed applications. This allows configuring background usage, and disabling or force stopping an app.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "app_bubble_notification_settings",
+      "purpose": "Allows users to specify whether notifications from a specific app should always bubble, never bubble, or selectively bubble (assuming the app supports bubbles).",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "app_notifications",
+      "purpose": "Allows the user to manage permissions and other settings related to a specific app's usage of notifications.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "app_security_subpage",
+      "purpose": "Displays app security status and scanning information from safety sources.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "There must be safety information made available for this screen from on-device safety sources."
+      ]
+    },
+    {
+      "screenKey": "aspect_ratio_app",
+      "purpose": "Allows users to view and manage aspect ratio of an app.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to manage aspect ratio of.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The app must support changing its aspect ratio and must be launchable.",
+        "The device must support changing the aspect ratio of apps."
+      ]
+    },
+    {
+      "screenKey": "aspect_ratio_apps",
+      "purpose": "Allows users to view and manage aspect ratio of all eligible apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support users changing aspect ratio of apps."
+      ]
+    },
+    {
+      "screenKey": "available_virtual_keyboard_screen",
+      "purpose": "Allows users to enable and disable input method editors and to invoke settings activities specific to each input method editor.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "battery_info_screen",
+      "purpose": "Displays information about the battery, including the date the battery was manufactured, the date the battery was first used, and the battery charge cycle count.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The battery settings provider must provide the battery information feature."
+      ]
+    },
+    {
+      "screenKey": "binary_transparency_screen",
+      "purpose": "Allows users to verify the integrity of their device by validating its software information locally or via a trusted device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Requires OEM support for Android OS verification."
+      ]
+    },
+    {
+      "screenKey": "bluetooth_always_scanning_screen",
+      "purpose": "Allows users to enable or disable 'bluetooth scanning', which lets apps and services scan for nearby devices at any time, even when Bluetooth is off. This can be used, for example, to improve location-based features and services.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "cellular_security_settings_screen",
+      "purpose": "Allows users to manage advanced mobile security for each SIM card, specifically providing the ability to enable or disable 2G connectivity to protect calls, messages, and data from interception or surveillance on unencrypted networks.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "certificate_management_app",
+      "purpose": "Allows users to choose an app to manage client certificates.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "color_contrast_screen",
+      "purpose": "Allows users to customize the contrast. Includes the ability to change contrast of UI elements and the ability to outline all text with a black or white background.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "configure_notification_settings",
+      "purpose": "Allows users to configure notification settings, including history, bubbles, and advanced options.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "contacts_storage_settings",
+      "purpose": "Allow users to manage their default account for storing and syncing contacts, or to choose to store contents only on the device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a valid default account."
+      ]
+    },
+    {
+      "screenKey": "content_protection_preference_subpage",
+      "purpose": "Allows users to enable or disable scanning for deceptive apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support changing Content Protection settings."
+      ]
+    },
+    {
+      "screenKey": "device_admin_settings",
+      "purpose": "Allows users to view and manage applications that have device administrator privileges, which can control the security and settings of the device",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support the device admin settings screen."
+      ]
+    },
+    {
+      "screenKey": "device_state_auto_rotate_pref_screen",
+      "purpose": "Allows the user to toggle automatic screen rotation, also known as auto-rotate. This screen is only available on foldables.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "device_unlock_pref_screen",
+      "purpose": "Allows users to manage their screen lock settings. This includes setting or modifying their device credential, like a PIN or password, as well as managing their biometrics and other authenticators, like watches, and related preferences for each of these modalities.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Device unlock data must be available in Safety Center."
+      ]
+    },
+    {
+      "screenKey": "double_tap_screen",
+      "purpose": "Allows the user to configure the 'double tap to wake' feature which allows waking the display to check notifications and other information by double-tapping the screen while it is off",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a double-tap sensor."
+      ]
+    },
+    {
+      "screenKey": "double_twist_gesture_screen",
+      "purpose": "Allows the user to toggle the feature that enables switching between the front and rear cameras when in the camera app by twisting the device twice",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a Double Twist sensor."
+      ]
+    },
+    {
+      "screenKey": "encryption_and_credential",
+      "purpose": "Allows users to manage disk encryption and credentials on their device, including adding and removing certificates.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "ethernet_screen",
+      "purpose": "Allows the user to view the connectivity status, network configuration details (such as IP address and DNS), and data usage for a wired Ethernet connection.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have an active Ethernet interface."
+      ]
+    },
+    {
+      "screenKey": "external_display_resolution_refresh_rate_screen",
+      "purpose": "Allows users to fine-tune the visual output for a connected external monitor by selecting a specific physical screen resolution and adjusting the refresh rate (Hz) to optimize clarity and performance.",
+      "parameters": [
+        {
+          "name": "display_id",
+          "type": "DisplayId_ExternalOnly",
+          "purpose": "The unique system identifier of the specific external display the user wants to configure or query.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have at least one external display connected."
+      ]
+    },
+    {
+      "screenKey": "external_display_screen",
+      "purpose": "Allows users to manage displays when operating in a multi-display mode. This includes selecting the display mode (such as mirroring the device screen or extending it), adjusting screen rotation, and toggling High Dynamic Range (HDR) capabilities.",
+      "parameters": [
+        {
+          "name": "display_id",
+          "type": "DisplayId_InternalAndExternal",
+          "purpose": "The unique system identifier of the specific external display the user wants to configure or query.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have at least one external display connected."
+      ]
+    },
+    {
+      "screenKey": "files_storage_manager_screen",
+      "purpose": "Allows the user to browse, search, and manage files stored on the device across different categories like images, videos, and downloads to help identify and remove content to free up storage space.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "gesture_navigation_settings_page",
+      "purpose": "Allows users to configuring Gesture Navigation settings and access the Gesture Navigation Demo.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "gesture_settings_screen",
+      "purpose": "Provides a centralized menu for users to manage gesture-based shortcuts and device interactions, such as back-of-phone taps, power button shortcuts, and motion-activated features like flip-to-shhh.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have an available gesture controller."
+      ]
+    },
+    {
+      "screenKey": "gesture_swipe_down_fingerprint_screen",
+      "purpose": "Allows the user to enable or disable the gesture of swiping down on the fingerprint sensor to open the notification panel",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have the fingerprint hardware."
+      ]
+    },
+    {
+      "screenKey": "hdr_brightness_detail",
+      "purpose": "Allows the user to configure Enhanced HDR brightness which brightens and expands the color range and clarity in High Dynamic Range (HDR) images and videos. Also allows configuring the intensity of the effect.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a display that supports High Dynamic Range (HDR)."
+      ]
+    },
+    {
+      "screenKey": "hearing_device_control",
+      "purpose": "Allows users to directly adjust and control current active settings, such as switching preset programs, changing ambient volume or configuring the input microphone routing, for a specific connected hearing device.",
+      "parameters": [
+        {
+          "name": "device_address",
+          "type": "ConnectedHearingDeviceAddress",
+          "purpose": "The MAC address of the connected Bluetooth hearing device.",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "install_certificate",
+      "purpose": "Allows users to install different types of digital certificate, including ca certificates, VPN and app certificates, or Wi-Fi certificates.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "key_app_language_picker_page",
+      "purpose": "app_locale_picker",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "Language code of the selected language",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Allow to show the screen to setup the app's language."
+      ]
+    },
+    {
+      "screenKey": "key_system_language_picker_page",
+      "purpose": "Allows users to select a new language to add to the system's list of preferred languages.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "key_system_region_picker_page",
+      "purpose": "Allows users to choose their geographical region, which affects system-wide formatting for dates, times, temperatures, and other measurement systems.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "keyboard_settings_screen",
+      "purpose": "Allows users to manage keyboard settings, including virtual and physical keyboards, and other input assistance options.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "launch_by_default",
+      "purpose": "Allows the user to manage whether the app automatically intercepts and opens specific supported web links (URLs) directly, bypassing the web browser.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The app must be installed and enabled, and must not be an instant app or a browser app."
+      ]
+    },
+    {
+      "screenKey": "lock_screen_notifications",
+      "purpose": "Allows users to configure lock screen notification settings, including what content to show and display style.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "long_background_tasks_apps",
+      "purpose": "Allows the user to grant specific apps the permission to execute prolonged background operations, such as large downloads or data synchronization, without being terminated by the system's battery optimization measures.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "long_press_power_pref_screen",
+      "purpose": "Allows users to customize the behavior when the physical power button is long pressed. The available options are Assistant or Power Menu.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Requires that long pressing the power button can be configured for Assistant"
+      ]
+    },
+    {
+      "screenKey": "manage_domain_url_screen",
+      "purpose": "Allows users to manage how installed apps handle supported web links",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "managed_profile_settings_screen",
+      "purpose": "Manage settings for the work profile, including app notifications in work profile, and what the organization can see and change.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a work profile."
+      ]
+    },
+    {
+      "screenKey": "media_management_apps",
+      "purpose": "Allows users to view and manage which apps are permitted to modify or delete media files created by other apps without needing to ask for user confirmation for each individual file.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "media_management_apps_detail",
+      "purpose": "Allows users to toggle the permission for an app to modify or delete media files created by other apps without needing to ask for user confirmation for each individual file.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:android.permission.MANAGE_MEDIA:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "media_routing_control",
+      "purpose": "Allows users to manage which apps are granted the permission to route or transfer audio and video playback to different output devices, such as Bluetooth speakers or remote screens.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "modes_new_custom",
+      "purpose": "Allows users to create new custom Modes (to control interruptions such as notifications in a similar way to built-in modes such as Do Not Disturb, Bedtime, etc). They can be set to trigger on a fixed weekly schedule or by calendar events.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "more_security_privacy_settings",
+      "purpose": "Allows users to manage additional security and privacy settings, including lock screen notifications and content capture.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "mouse_keys_main_page",
+      "purpose": "Allows users to manage mouse keys settings, enabling them to control the mouse pointer using the physical keyboard.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Physical keyboard must be attached."
+      ]
+    },
+    {
+      "screenKey": "nfc_tag_apps_settings",
+      "purpose": "Allows users to manage which apps are permitted to automatically launch or execute actions when the device scans a compatible Near Field Communication (NFC) tag.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "nfc_tag_apps_settings_app_detail",
+      "purpose": "Allows users to control whether the app can automatically launch or execute actions when the device scans a compatible Near Field Communication (NFC) tag.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "NfcTagAppsPackageName:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "non_carrier_data_usage_settings",
+      "purpose": "Displays the amount of data used over Wi-Fi connections. This is totalled and also broken down by app.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a Wi-Fi radio and must have some data usage."
+      ]
+    },
+    {
+      "screenKey": "notification_all_apps",
+      "purpose": "Displays the list of apps for which notification permissions and channels can be managed.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "notification_bundles",
+      "purpose": "Allows users to configure whether and how notifications should be automatically categorized and bundled (as Promotions, News, Social, etc).",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "notification_cooldown_screen",
+      "purpose": "Allows users to manage notification cooldown settings, which automatically reduce the volume of successive notifications to minimize distractions and alert fatigue",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "notification_history_screen",
+      "purpose": "Allows users to see a list of recently dismissed or snoozed notifications, as well as a summary of the notifications received in the last 24 hours.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "notification_intelligence_bundles",
+      "purpose": "Allows users to configure whether and how notifications should be automatically categorized and bundled (as Promotions, News, Social, etc).",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "one_handed_preference_screen",
+      "purpose": "Allow users to manage the one-handed system gesture which pulls down the top half of the screen",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "This device must support One-handed mode."
+      ]
+    },
+    {
+      "screenKey": "pickup_gesture_screen",
+      "purpose": "Allows the user to toggle the feature that automatically wakes the screen or activates the ambient display when the device is physically lifted",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a pickup gesture sensor that is recognized by the system's Ambient Display configuration."
+      ]
+    },
+    {
+      "screenKey": "power_background_usage_detail",
+      "purpose": "Allows users to manage background power consumption modes for the selected app. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must be configured to allow the specific app to change background power consumption mode."
+      ]
+    },
+    {
+      "screenKey": "print_job_settings",
+      "purpose": "Allows users to view and manage settings for a specific print job.",
+      "parameters": [
+        {
+          "name": "EXTRA_PRINT_JOB_ID",
+          "type": "print_job_id_parameter",
+          "purpose": "The ID of the print job",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "print_service_settings",
+      "purpose": "Allows users to enable, disable, or configure a print service.",
+      "parameters": [
+        {
+          "name": "EXTRA_SERVICE_COMPONENT_NAME",
+          "type": "PrintServiceComponent",
+          "purpose": "The print component name",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "print_settings",
+      "purpose": "Allows users to manage print services and add new printing options for their device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "purpose": "Allows users to manage privacy-related controls like camera and microphone access, and view location data sharing updates. This includes the ability to manage activity controls, location access, appfunction access, health connect settings, and more.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "There must be safety information made available for this screen from on-device safety sources."
+      ]
+    },
+    {
+      "screenKey": "regional_preference_first_day_of_week",
+      "purpose": "Allows users to choose which day is considered the first day of the week for apps and system features.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "regional_preference_measurement_system",
+      "purpose": "Allows users to select their preferred measurement system, such as Metric, US, or UK, for apps to use where possible.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "regional_preference_numbering_system",
+      "purpose": "Set the numbering system used for each language",
+      "parameters": [
+        {
+          "name": "key_selected_language",
+          "type": "NumberingSystemLanguageCode",
+          "purpose": "Language code of the selected language",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "At least one language in the user's language list must have a numbering system, such as Arabic."
+      ]
+    },
+    {
+      "screenKey": "regional_preference_temperature",
+      "purpose": "Allows user to set the preference of the temperature unit",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "repeat_keys_main_page",
+      "purpose": "Allows users to manage physical keyboard repeat key settings, including enabling or disabling repeat keys, adjusting the delay before a key starts repeating, and setting the rate at which a key repeats.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Physical keyboard must be attached."
+      ]
+    },
+    {
+      "screenKey": "safety_center_screen",
+      "purpose": "Provides a centralized dashboard for managing device security and privacy, including app security, device unlock methods, account protection, system updates, privacy controls, and private space. It surfaces recommendations and warnings to the user.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support the Safety Center feature."
+      ]
+    },
+    {
+      "screenKey": "screen_resolution",
+      "purpose": "Allows users to change the screen resolution.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support screen resolution configuration."
+      ]
+    },
+    {
+      "screenKey": "sim_lock_settings",
+      "purpose": "Allows users to manage the SIM card lock settings, including enabling or disabling the SIM PIN and changing the PIN code.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "smart_auto_rotate_pref_screen",
+      "purpose": "Allows the user to view and enable automatic screen rotation, also known as auto-rotate.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "spatial_audio_screen",
+      "purpose": "Allows users to configure Spatial Audio settings for an immersive sound experience with speakers and headphones.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a spatializer."
+      ]
+    },
+    {
+      "screenKey": "spellchecker_language",
+      "purpose": "Allows users to toggle the spellchecker, select the default spellchecker, and select the languages to use the spellchecker for",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "storage_manager_screen",
+      "purpose": "Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "stylus_usi_details_api_screen",
+      "purpose": "Allows configuring behavior and viewing details for a specific connected stylus, including enabling handwriting in text fields and managing physical button presses.",
+      "parameters": [
+        {
+          "name": "device_input_id",
+          "type": "StylusDeviceInputId",
+          "purpose": "The unique input device identifier representing the specific connected stylus to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "system_and_updates_subpage",
+      "purpose": "Displays system update status and Google Play system update information.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "There must be safety information made available for this screen from on-device safety sources."
+      ]
+    },
+    {
+      "screenKey": "system_navigation_gesture_settings_page",
+      "purpose": "Allows users to manage the device's navigation mode. This includes choosing between Gesture Navigation and 3-Button Navigation.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "tap_screen_gesture",
+      "purpose": "Allows the user configure the 'tap to check phone' feature which allows checking the device's time, notifications, and other info by tapping the screen.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support a tap sensor for Ambient Display configuration."
+      ]
+    },
+    {
+      "screenKey": "terms_of_address",
+      "purpose": "Allows users to personalize how they’re addressed",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The default system language should be either any French locale (except for fr-CA) or one of the pseudo-locales (en-XA or ar-XB)."
+      ]
+    },
+    {
+      "screenKey": "text_to_speech_settings",
+      "purpose": "Allows the user to manage default text-to-speech settings, including preferred engine, default language, speech rate, and pitch.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "trust_agents",
+      "purpose": "Allows users to enable or disable trust agents, which are apps that can keep the device unlocked in certain trusted situations.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support managing trust agents from settings.",
+        "The user must have a lock screen set."
+      ]
+    },
+    {
+      "screenKey": "trusted_credentials",
+      "purpose": "Allows users to view and manage all trusted digital certificates (Root CAs) on their device. Includes Root CAs shipped as part of the system image, as well as user-added ones.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "turn_screen_on_apps",
+      "purpose": "Allows users to manage which apps have the permission to wake up the device's display, typically to light up the screen for incoming notifications or alarms.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "turn_screen_on_apps_detail",
+      "purpose": "Allows users to toggle the permission for an app to wake up the device's display, typically to light up the screen for incoming notifications or alarms.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:android.permission.TURN_SCREEN_ON:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "unrestricted_data_screen",
+      "purpose": "Allows users to manage which apps have unrestricted access to mobile data when Data Saver is on.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "usage_data_app_detail",
+      "purpose": "Allows users to control whether the app can track general device usage habits",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "UsageDataPackageName:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "usage_data_app_list",
+      "purpose": "Allows users to manage which apps have the ability to track general device usage habits, including which other apps you use, how frequently you open them, and the duration of their use.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "usb_details_fragment",
+      "purpose": "Allows users to configure USB preferences, such as file transfer, tethering, and MIDI.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "user_credentials",
+      "purpose": "Allows users to view and manage client certificates.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "user_details_settings_screen",
+      "purpose": "Manages settings for a specific user. All users can view details and switch to another user, if user switch is allowed. Users can edit their own details. Admins can modify settings for and remove other users.",
+      "parameters": [
+        {
+          "name": "targetUserId",
+          "type": "UserDetailsTargetUserId",
+          "purpose": "Which user the details page belongs to.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "permissions": [],
+      "preconditions": [
+        "The device must support multiple users.",
+        "User details for the current user must be enabled."
+      ]
+    },
+    {
+      "screenKey": "user_dict_list",
+      "purpose": "Allows the user to manage the words in their personal dictionary. Note that this screen only works on devices which have two or more languages. To configure the same on devices with a single language, the user must visit the \"Personal dictionary\" section of Settings manually",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Personal dictionaries for more than one language must exist."
+      ]
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "purpose": "Allows admin users to manage all users on the device, including creating new users or guests, deleting existing users, switching between users, and modifying multiuser-related preferences. Separately, it allows each user to control their own settings, such as changing their name and avatar or deleting their own account.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Requires multiuser configuration to be enabled."
+      ]
+    },
+    {
+      "screenKey": "wifi_always_scanning_screen",
+      "purpose": "Allow the user to configure whether apps and services can scan for Wi-Fi networks at any time, even when Wi-Fi is off, to improve location-based features.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_app_data_usage_screen",
+      "purpose": "Displays the amount of data used by the app over mobile data and Wi-Fi connections",
+      "parameters": [
+        {
+          "name": "app",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the app",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_control_app_detail",
+      "purpose": "Allows users to toggle the permission for an app to control Wi-Fi connectivity, such as turning Wi-Fi on or off.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "WifiControlPackageName:all",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_control_app_list_screen",
+      "purpose": "Allows users to view and manage which apps are permitted to control Wi-Fi connectivity, such as turning Wi-Fi on or off.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_details_settings",
+      "purpose": "Allows users to view and manage the saved Wi-Fi network, including network details, forgetting or sharing the Wi-Fi network.",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_direct_screen",
+      "purpose": "Allows users to manage peer-to-peer Wi-Fi connections and view the device name for Wi-Fi Direct.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_hotspot_security",
+      "purpose": "Allows users to choose the security level for their personal hotspot.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_hotspot_speed",
+      "purpose": "Allows users to choose the preferred frequency and connection speed for their personal hotspot.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "wifi_privacy_screen",
+      "purpose": "Allows users to view and manage the privacy settings of a saved Wi-Fi network.",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "zen_access_detail",
+      "purpose": "Allows users to grant or revoke the selected app the permission to read the state of or modify system-level focus modes, such as Do Not Disturb, Bedtime mode, or Driving mode.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:android.permission.ACCESS_NOTIFICATION_POLICY:non-system",
+          "purpose": "The package whose modes access will be modified.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "zen_mode_apps_screen",
+      "purpose": "Allows users to configure which apps and notification channels are allowed to break through while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "In order to edit the set of apps that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+      ]
+    },
+    {
+      "screenKey": "zen_mode_calls_screen",
+      "purpose": "Allows users to configure which calls, if any, are allowed to break through while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+      ]
+    },
+    {
+      "screenKey": "zen_mode_display_settings_screen",
+      "purpose": "Allows users to configure what device effects (e.g. suppress always-on display, force dark theme, etc.) are applied while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "In order to edit its display settings, the mode must be enabled"
+      ]
+    },
+    {
+      "screenKey": "zen_mode_messages_screen",
+      "purpose": "Allows users to configure which messages, if any, are allowed to break through while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "In order to edit the set of messages that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+      ]
+    },
+    {
+      "screenKey": "zen_mode_notification_visibility_screen",
+      "purpose": "Allows users to configure what happens to notifications that do NOT break through the mode's filter. For example, whether they should pop-in when they arrive, be shown in the notification shade at all, etc.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+      ]
+    },
+    {
+      "screenKey": "zen_mode_other_interruptions_screen",
+      "purpose": "Allows users to configure what interruptions (e.g. alarms, media sounds, etc.) are allowed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+      ]
+    },
+    {
+      "screenKey": "zen_mode_screen",
+      "purpose": "Allows users to manage and customize a specific mode (including Do Not Disturb, Bedtime, Driving, etc.), including its name, icon, people, apps, display settings, and automatic activation triggers.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    }
+  ],
+  "preferences": [
+    {
+      "screenKey": "advanced_power_usage_detail",
+      "prefKey": "background_usage_allowability_switch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the app is allowed to perform background work. Apps with this toggle disabled may not work as expected. Notifications may be delayed.",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must be configured to allow the specific app to change background power consumption mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "advanced_power_usage_detail",
+      "prefKey": "battery_usage_background_time",
+      "type": "TimeDuration",
+      "purpose": "Seconds the app spent active in background since the last full charge",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "advanced_power_usage_detail",
+      "prefKey": "battery_usage_percentage",
+      "type": "IntInRange:0:100:1",
+      "purpose": "Percentage of battery used by an app",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "advanced_power_usage_detail",
+      "prefKey": "battery_usage_screen_time",
+      "type": "TimeDuration",
+      "purpose": "Seconds the app has been used on screen since the last full charge",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_adaptive_connectivity",
+      "prefKey": "adaptive_connectivity_mobile_network_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether to automatically select the best network connection to extend battery life.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_adaptive_connectivity",
+      "prefKey": "adaptive_connectivity_wifi_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether to automatically switch to the mobile network when the Wi-Fi connection is poor or unavailable.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_app_data_usage_screen",
+      "prefKey": "app_background_data_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether the app can use mobile data in the background",
+      "parameters": [
+        {
+          "name": "app",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the app",
+          "required": true
+        }
+      ],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_app_data_usage_screen",
+      "prefKey": "app_unrestricted_mobile_data_usage_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether the app can use mobile data without restrictions when Data Saver is on",
+      "parameters": [
+        {
+          "name": "app",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the app",
+          "required": true
+        }
+      ],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Unrestricted mobile data usage requires background data to be enabled first"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Unrestricted mobile data usage requires background data to be enabled first"
+        ]
+      }
+    },
+    {
+      "screenKey": "api_app_storage_settings",
+      "prefKey": "app_size",
+      "type": "AnyInt",
+      "purpose": "The size of the application's core code and executable files).",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application to inspect.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_app_storage_settings",
+      "prefKey": "cache_size",
+      "type": "AnyInt",
+      "purpose": "The size of the temporary cache files created by the application.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application to inspect.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_app_storage_settings",
+      "prefKey": "data_size",
+      "type": "AnyInt",
+      "purpose": "The size of the user data and settings stored by the application.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application to inspect.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_app_storage_settings",
+      "prefKey": "total_size",
+      "type": "AnyInt",
+      "purpose": "The total storage space consumed by the application (including code, data, and cache).",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application to inspect.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_auto_brightness_entry",
+      "prefKey": "auto_brightness_entry_preference",
+      "type": "AnyBoolean",
+      "purpose": "Whether or not Adaptive brightness is enabled",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support auto-brightness and must not be disallowed by a device administrator."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": [
+          "This device must support auto-brightness and must not be disallowed by a device administrator."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_battery_usage_summary",
+      "prefKey": "screen_on_time_since_last_full_charge",
+      "type": "TimeDuration",
+      "purpose": "Total seconds any app has been active on screen since the last full charge",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing battery usage in settings."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "data_limit_summary",
+      "type": "AnyString",
+      "purpose": "Summary of the current data limit.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "data_limit_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether to enable mobile data usage limits.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "data_warning_limit",
+      "type": "AnyString",
+      "purpose": "Summary of the current data warning limit.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "data_warning_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether to enable mobile data usage warnings when approaching the set limit.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_bluetooth_switchbar_screen",
+      "prefKey": "bluetooth_auto_on_settings_toggle",
+      "type": "AnyBoolean",
+      "purpose": "Whether Bluetooth will turn on automatically the next day.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device hardware and bluetooth adapter must support Bluetooth and Auto-on."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device hardware and bluetooth adapter must support Bluetooth and Auto-on."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_bubble_notification_settings_screen",
+      "prefKey": "global_bubbles_toggle",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support Bubbles."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support Bubbles."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_color_mode_settings",
+      "prefKey": "color_mode",
+      "type": "GeneratedType:color_mode_options_purpose",
+      "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support color mode configuration"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support color mode configuration"
+        ]
+      }
+    },
+    {
+      "screenKey": "api_configure_network_settings",
+      "prefKey": "wifi_allow_wep_networks",
+      "type": "AnyBoolean",
+      "purpose": "Allows the device to connect to legacy Wi-Fi networks using the insecure WEP security protocol.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD"
+        ],
+        "preconditions": [
+          "This setting is only available on devices that support WEP networks."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD"
+        ],
+        "preconditions": [
+          "This setting is only available on devices that support WEP networks.",
+          "You cannot turn off this setting while connected to a WEP network."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_configure_network_settings",
+      "prefKey": "wifi_notify_open_networks",
+      "type": "AnyBoolean",
+      "purpose": "Whether or not to show a notification when a high-quality public Wi-Fi network is available.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_connection_preferences",
+      "prefKey": "uwb_settings",
+      "type": "AnyBoolean",
+      "purpose": "Controls the device's ability to perform position ranging through UWB technology.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The use of ultra-wideband must be supported by the hardware and must not be restricted by device policy",
+          "Ultra-wideband must not be restricted for the current user."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.UWB_PRIVILEGED"
+        ],
+        "preconditions": [
+          "The use of ultra-wideband must be supported by the hardware and must not be restricted by device policy",
+          "Ultra-wideband must not be restricted for the current user.",
+          "Ultra-wideband settings cannot be changed during airplane mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_daltonizer_preference",
+      "prefKey": "daltonizer_mode_selector",
+      "type": "CustomEnum:com.android.settings.accessibility.colorcorrection.ui.DaltonizerMode",
+      "purpose": "Allows users to set color correction mode, selecting from Deuteranomaly, Protanomaly, Tritanomaly, or Grayscale",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Color correction must be on."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Color correction must be on."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_dark_ui_mode",
+      "prefKey": "dark_theme_end_time",
+      "type": "TimeOfDay",
+      "purpose": "The time when dark theme is scheduled to turn off",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": [
+          "The device must be configured to use a custom dark theme schedule."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": [
+          "Battery Saver must be off.",
+          "The device must be configured to use a custom dark theme schedule."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_dark_ui_mode",
+      "prefKey": "dark_theme_mode_selector",
+      "type": "CustomEnum:com.android.settings.display.darkmode.DarkThemeMode",
+      "purpose": "The dark theme mode, either standard (for explicitly supported apps) or expanded (applying to most apps)",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_dark_ui_mode",
+      "prefKey": "dark_theme_start_time",
+      "type": "TimeOfDay",
+      "purpose": "The time when dark theme is scheduled to turn on",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": [
+          "The device must be configured to use a custom dark theme schedule."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_DAY_NIGHT_MODE"
+        ],
+        "preconditions": [
+          "Battery Saver must be off.",
+          "The device must be configured to use a custom dark theme schedule."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "24_hour",
+      "type": "GeneratedType:time_format_type_description",
+      "purpose": "Sets the time display format.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "auto_time",
+      "type": "AnyBoolean",
+      "purpose": "Controls the user's ability to automatically set the date and time based on network and wireless signals.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "auto_zone",
+      "type": "AnyBoolean",
+      "purpose": "Controls the user's ability to automatically set the time zone based on network and wireless signals.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "date",
+      "type": "Date",
+      "purpose": "Allows users to get and manually set the current date.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Automatic date and time detection must be disabled"
+        ]
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "location_time_zone_detection",
+      "type": "AnyBoolean",
+      "purpose": "Whether to use location for time zone detection.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires location time zone detection to be supported."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires automatic time zone detection to be enabled.",
+          "Requires location time zone detection to be supported."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "time",
+      "type": "TimeOfDay",
+      "purpose": "Allows users to get and manually set the current time.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Automatic date and time detection must be disabled"
+        ]
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "time_zone_change_notifications",
+      "type": "AnyBoolean",
+      "purpose": "Whether to receive a notification when the time zone automatically updates",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires time zone change notifications to be supported and automatic time zone detection to be enabled."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires time zone change notifications to be supported and automatic time zone detection to be enabled."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "time_zone_offset_change_footer",
+      "type": "Date",
+      "purpose": "The date of the next scheduled time zone offset transition for the current time zone.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Requires time zone offset change notifications to be supported."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "time_zone_offset_change_notification",
+      "type": "AnyBoolean",
+      "purpose": "Whether to receive a notification when the time zone offset automatically updates",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires time zone offset change notifications to be supported."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Requires time zone offset change notifications to be supported."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_date_time_settings",
+      "prefKey": "timezone",
+      "type": "GeneratedType:time_zone_type_description",
+      "purpose": "Allows users to manually set the time zone.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION"
+        ],
+        "preconditions": [
+          "Automatic time zone detection must be disabled",
+          "Requires a valid time zone ID."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_device_model",
+      "prefKey": "manufactured_year",
+      "type": "Year",
+      "purpose": "The year the device was manufactured.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_device_model",
+      "prefKey": "serial_number",
+      "type": "AnyString",
+      "purpose": "The unique serial number of the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PRIVILEGED_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_display_settings_screen",
+      "prefKey": "brightness",
+      "type": "IntInRange:0:100:1",
+      "purpose": "The brightness level of the device screen",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The current default screen must be a built-in display to support brightness level control.",
+          "The device must support top-level display settings."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": [
+          "The current default screen must be a built-in display to support brightness level control.",
+          "The device must support top-level display settings."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_double_tap_power_screen",
+      "prefKey": "gesture_double_power_tap_app",
+      "type": "CustomEnum:com.android.settings.gestures.PowerButtonLaunchApp",
+      "purpose": "The action to be performed when using the double-press shortcut",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the double-press power button gesture.",
+          "The device must support the wallet feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support the double-press power button gesture.",
+          "The device must support the wallet feature.",
+          "The double press power action must be enabled.",
+          "The wallet service must be available."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_installed_app_detail_settings_screen",
+      "prefKey": "unused_apps_switch",
+      "type": "AnyBoolean",
+      "purpose": "If enabled, will remove permissions, delete temporary files, stop notifications, and archive the app if it is unused for an extended period of time.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package name of the installed application.",
+          "required": true
+        }
+      ],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "App hibernation must be available on the device.",
+          "The app must be installed and must not be archived."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "App hibernation must be available on the device.",
+          "The app must be installed and must not be archived.",
+          "The app must not be a critical system app."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_language_and_region_settings",
+      "prefKey": "default_system_language_preference",
+      "type": "GeneratedType:default_system_language_description",
+      "purpose": "The primary language used by the device, apps, and websites.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "auto_data_switch",
+      "type": "AnyBoolean",
+      "purpose": "If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "A secondary SIM must be inserted and the device must have mobile data capability."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "A secondary SIM must be inserted and the device must have mobile data capability."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_mobile_network_pref_screen",
+      "prefKey": "button_roaming_key",
+      "type": "AnyBoolean",
+      "purpose": "If enabled, allows the device to connect to data services when roaming outside your primary network area.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "MobileNetworkSubscriptionId",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Available when the mobile network is active and a SIM is present."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Available when the mobile network is active and a SIM is present.",
+          "Data roaming must not be restricted by work policy.",
+          "The carrier must allow manual roaming configuration."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "build_number",
+      "type": "AnyString",
+      "purpose": "The Android build number currently running on the device.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "device_name",
+      "type": "AnyString",
+      "purpose": "The current name of the device. Used for identification across services like Bluetooth and Wi-Fi Direct.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The current user must not be a guest user.",
+          "The device must support showing and editing the device name."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.BLUETOOTH_ADMIN",
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.OVERRIDE_WIFI_CONFIG",
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The current user must not be a guest user.",
+          "The device must support showing and editing the device name.",
+          "Valid device name is required. A valid name is any non-whitespace string between 1 and 16 characters."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_my_device_info_pref_screen",
+      "prefKey": "uptime",
+      "type": "AnyString",
+      "purpose": "How long the device has been running since the last reboot.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_nfc_and_payment_screen",
+      "prefKey": "require_device_unlock_for_nfc",
+      "type": "AnyBoolean",
+      "purpose": "Require device to be unlocked to use NFC",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have an NFC adapter that supports Secure NFC.",
+          "The device must support the require device unlock for NFC payments feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have an NFC adapter that supports Secure NFC.",
+          "The device must support the require device unlock for NFC payments feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_nfc_and_payment_screen",
+      "prefKey": "use_nfc",
+      "type": "AnyBoolean",
+      "purpose": "Enable or disable NFC (Near Field Communication)",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have near field communication(NFC) capability."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have near field communication(NFC) capability."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_night_display",
+      "prefKey": "night_display_activated",
+      "type": "AnyBoolean",
+      "purpose": "Whether the Night Light feature is enabled. Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the Night Light feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_night_display",
+      "prefKey": "night_display_auto_mode",
+      "type": "CustomEnum:com.android.settings.display.NightDisplayAutoMode",
+      "purpose": "Allows users to manage the automatic activation of the Night Light feature based on sunset and sunrise or a custom schedule. The Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "The device must support the Night Light feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "Device location must be enabled for automatic activation based on sunset and sunrise times.",
+          "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_night_display",
+      "prefKey": "night_display_end_time",
+      "type": "TimeOfDay",
+      "purpose": "Allows users to set the end time for the automatic deactivation of the Night Light feature.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Night Light must be set to activate automatically at custom times.",
+          "The device must support the Night Light feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "Night Light must be set to activate automatically at custom times.",
+          "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_night_display",
+      "prefKey": "night_display_start_time",
+      "type": "TimeOfDay",
+      "purpose": "Allows users to set the start time for the automatic activation of the Night Light feature.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Night Light must be set to activate automatically at custom times.",
+          "The device must support the Night Light feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "Night Light must be set to activate automatically at custom times.",
+          "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_night_display",
+      "prefKey": "night_display_temperature",
+      "type": "IntInRange:0:100:1",
+      "purpose": "Allows users to adjust the intensity of the night light feature as a percentage. The higher the intensity, the warmer the screen colors will be.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Night Light must be enabled.",
+          "The device must support the Night Light feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "Night Light must be enabled.",
+          "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "battery_level",
+      "type": "IntInRange:0:100:1",
+      "purpose": "The current battery level percentage.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the top level battery category in settings."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "battery_status",
+      "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.BatteryStatusType",
+      "purpose": "The general state of the battery, such as whether it is charging, discharging, full, etc.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the top level battery category in settings."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "expected_remaining_time",
+      "type": "TimeDuration",
+      "purpose": "The predicted amount of time the device will stay powered on based on current usage.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must be discharging.",
+          "The device must support showing the top level battery category in settings."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "plugged_status",
+      "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.PluggedStatusType",
+      "purpose": "The power source type the battery is plugged into, such as a usb charger, wireless charger etc.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must be connected to a power source.",
+          "The device must support showing the top level battery category in settings."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_power_usage_summary_screen",
+      "prefKey": "time_until_done_charging",
+      "type": "TimeDuration",
+      "purpose": "The estimated remaining time duration until the battery reaches a done charging state.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support showing the top level battery category in settings.",
+          "The device should be charging and the charger and charging strategy are able to estimate the remaining time."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_screensaver",
+      "prefKey": "low_light_mode",
+      "type": "AnyBoolean",
+      "purpose": "Low light mode dims the screen brightness and filters blue light to reduce eye strain in low-light environments.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support low light mode for screensaver."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support low light mode for screensaver."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_screensaver",
+      "prefKey": "when_to_start",
+      "type": "WhenToDream",
+      "purpose": "Controls when the screensaver (Dream) is activated, such as while charging, while docked, while upright and charging, or never.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support configuring when to start screensaver."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support configuring when to start screensaver."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_sound_screen",
+      "prefKey": "vibrate_icon",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether a vibration indicator icon appears in the status bar when the device is set to vibrate.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must have a vibration motor."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must have a vibration motor."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_tether_settings",
+      "prefKey": "enable_ethernet_tethering",
+      "type": "AnyBoolean",
+      "purpose": "Whether or not Ethernet tethering is enabled",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.TETHER_PRIVILEGED"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_tether_settings",
+      "prefKey": "usb_tether_settings",
+      "type": "AnyBoolean",
+      "purpose": "Whether or not USB tethering is enabled",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.TETHER_PRIVILEGED"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "api_top_level_system",
+      "prefKey": "search_gesture_press_hold",
+      "type": "AnyBoolean",
+      "purpose": "Whether touch and hold of the home button or the navigation handle will enter circle to search mode.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "app_bubble_notification_settings",
+      "prefKey": "app_bubble_setting",
+      "type": "CustomEnum:com.android.settings.notification.app.AppBubbleNotificationSettingsApiScreen.BubbleOption",
+      "purpose": "Whether notifications from a specific app should always bubble, never bubble, or selectively bubble.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Bubbles need to be enabled on the device.",
+          "The device must support Bubbles."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Bubbles need to be enabled on the device.",
+          "The device must support Bubbles."
+        ]
+      }
+    },
+    {
+      "screenKey": "app_notifications",
+      "prefKey": "notification_dot",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support notification badging."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support notification badging."
+        ]
+      }
+    },
+    {
+      "screenKey": "app_notifications",
+      "prefKey": "permission_toggle",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the app is allowed to post notifications.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.STATUS_BAR_SERVICE"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.STATUS_BAR_SERVICE"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "battery_info_screen",
+      "prefKey": "battery_info_cycle_count",
+      "type": "AnyInt",
+      "purpose": "Displays the battery charge cycle count.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The battery settings provider must provide the battery information feature."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "battery_info_screen",
+      "prefKey": "battery_info_first_use_date",
+      "type": "Date",
+      "purpose": "Displays the date the battery was first used.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The battery settings provider must provide the battery information feature."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "battery_info_screen",
+      "prefKey": "battery_info_manufacture_date",
+      "type": "Date",
+      "purpose": "Displays the date the battery was manufactured.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The battery settings provider must provide the battery information feature."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "color_contrast_screen",
+      "prefKey": "color_contrast_selector",
+      "type": "CustomEnum:com.android.settings.display.ContrastLevelApiWithRes",
+      "purpose": "The contrast level of UI elements on the screen",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "configure_notification_settings",
+      "prefKey": "notification_assistant",
+      "type": "AnyBoolean",
+      "purpose": "Whether to use a notification assistant to enhance notifications.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "A default notification assistant must be configured."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "A default notification assistant must be configured."
+        ]
+      }
+    },
+    {
+      "screenKey": "configure_notification_settings",
+      "prefKey": "notification_badging",
+      "type": "AnyBoolean",
+      "purpose": "Whether to show a dot on app icons when they have notifications.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support notification badging."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support notification badging."
+        ]
+      }
+    },
+    {
+      "screenKey": "configure_notification_settings",
+      "prefKey": "show_snooze_options",
+      "type": "AnyBoolean",
+      "purpose": "Whether to allow snoozing notifications.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "configure_notification_settings",
+      "prefKey": "silent_icons",
+      "type": "AnyBoolean",
+      "purpose": "Whether to hide silent notifications in the status bar.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The user must support toggling the hiding of silent notifications in the status bar."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The user must support toggling the hiding of silent notifications in the status bar."
+        ]
+      }
+    },
+    {
+      "screenKey": "content_protection_preference_subpage",
+      "prefKey": "content_protection_preference_user_consent_switch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether scanning for deceptive apps is enabled.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support changing Content Protection settings.",
+          "User needs to be an admin user."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Only admin users can modify Content Protection settings, and only if no work policy restricts it.",
+          "The device must support changing Content Protection settings.",
+          "User needs to be an admin user."
+        ]
+      }
+    },
+    {
+      "screenKey": "double_tap_screen",
+      "prefKey": "gesture_double_tap_screen",
+      "type": "AnyBoolean",
+      "purpose": "Whether the 'double tap to wake' feature is enabled. When enabled, this allows waking the display to check notifications and other information by double-tapping the screen while it is off",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a double-tap sensor."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have a double-tap sensor."
+        ]
+      }
+    },
+    {
+      "screenKey": "double_twist_gesture_screen",
+      "prefKey": "gesture_double_twist",
+      "type": "AnyBoolean",
+      "purpose": "Enables the gesture to switch cameras when in the camera app by twisting the device twice",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a Double Twist sensor."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have a Double Twist sensor.",
+          "UserManager must be available. This is the case for most devices in most circumstances."
+        ]
+      }
+    },
+    {
+      "screenKey": "gesture_navigation_settings_page",
+      "prefKey": "assistant_gesture_corner_swipe",
+      "type": "AnyBoolean",
+      "purpose": "Whether to enable swipe up to invoke assistant.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "gesture_navigation_settings_page",
+      "prefKey": "gesture_left_back_sensitivity",
+      "type": "IntInRange:0:2:1",
+      "purpose": "Back sensitivity level of the left edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and value 2 has the highest sensitivity level.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "gesture_navigation_settings_page",
+      "prefKey": "gesture_right_back_sensitivity",
+      "type": "IntInRange:0:2:1",
+      "purpose": "Back sensitivity level of the right edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and 2 has the highest sensitivity level.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "gesture_swipe_down_fingerprint_screen",
+      "prefKey": "gesture_swipe_down_fingerprint",
+      "type": "AnyBoolean",
+      "purpose": "Enables the gesture of swiping down on the fingerprint sensor to open the notification panel",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have the fingerprint hardware."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have the fingerprint hardware."
+        ]
+      }
+    },
+    {
+      "screenKey": "hdr_brightness_detail",
+      "prefKey": "hdr_brightness_boost_level",
+      "type": "IntInRange:0:100:1",
+      "purpose": "Allows the user to control the High Dynamic Range (HDR) brightness intensity as a percentage to make HDR images and videos dimmer or brighter.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "High Dynamic Range (HDR) brightness must be enabled.",
+          "The device must have a display that supports High Dynamic Range (HDR)."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "High Dynamic Range (HDR) brightness must be enabled.",
+          "The device must have a display that supports High Dynamic Range (HDR)."
+        ]
+      }
+    },
+    {
+      "screenKey": "hdr_brightness_detail",
+      "prefKey": "hdr_brightness_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Allows the user to enable High Dynamic Range (HDR) images and videos.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a display that supports High Dynamic Range (HDR)."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have a display that supports High Dynamic Range (HDR)."
+        ]
+      }
+    },
+    {
+      "screenKey": "hearing_device_control",
+      "prefKey": "ambient_volume",
+      "type": "IntInRange:0:100:1",
+      "purpose": "Allows the user to view or adjust the current ambient volume level of the hearing device.",
+      "parameters": [
+        {
+          "name": "device_address",
+          "type": "ConnectedHearingDeviceAddress",
+          "purpose": "The MAC address of the connected Bluetooth hearing device.",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED"
+        ],
+        "preconditions": [
+          "The hearing device must be connected and support ambient volume control."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED"
+        ],
+        "preconditions": [
+          "The hearing device must be connected and support ambient volume control."
+        ]
+      }
+    },
+    {
+      "screenKey": "hearing_device_control",
+      "prefKey": "preset",
+      "type": "HearingDevicePreset",
+      "purpose": "Allows the user to view or change the active preset program (e.g. Restaurant, Outdoors) currently running on the hearing device.",
+      "parameters": [
+        {
+          "name": "device_address",
+          "type": "ConnectedHearingDeviceAddress",
+          "purpose": "The MAC address of the connected Bluetooth hearing device.",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED"
+        ],
+        "preconditions": [
+          "The hearing device must be connected and support preset control."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED"
+        ],
+        "preconditions": [
+          "The hearing device must be connected and support preset control.",
+          "The selected preset must be one of the available programs supported by the hearing device."
+        ]
+      }
+    },
+    {
+      "screenKey": "key_app_language_picker_page",
+      "prefKey": "app_language_picker_preference",
+      "type": "GeneratedType:app_locale_picker_description",
+      "purpose": "Set the language for the selected app",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "Language code of the selected language",
+          "required": false
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Allow to show the screen to setup the app's language."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Allow to show the screen to setup the app's language."
+        ]
+      }
+    },
+    {
+      "screenKey": "key_system_region_picker_page",
+      "prefKey": "default_system_language_region_preference",
+      "type": "SystemRegionCountryCode",
+      "purpose": "The geographical region used by the system to determine regional formatting for dates, times, and measurements.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "keyboard_settings_screen",
+      "prefKey": "ime_switcher_button_in_navbar_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to show or hide the input method switcher button in the navigation bar.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "launch_by_default",
+      "prefKey": "app_launch_mode_selector",
+      "type": "CustomEnum:com.android.settings.applications.intentpicker.AppLaunchMode",
+      "purpose": "The app launch mode, either open in app or open in browser",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user's preference for those links.",
+          "The app must be installed and enabled, and must not be an instant app or a browser app."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.UPDATE_DOMAIN_VERIFICATION_USER_SELECTION"
+        ],
+        "preconditions": [
+          "The \"app domain verification state\" must be available. This represents whether the app is configured to handle App Links for specific domains and the user's preference for those links.",
+          "The app must be installed and enabled, and must not be an instant app or a browser app."
+        ]
+      }
+    },
+    {
+      "screenKey": "long_press_power_pref_screen",
+      "prefKey": "gesture_power_menu_long_press_category",
+      "type": "CustomEnum:com.android.settings.gestures.LongPressPowerActions",
+      "purpose": "Allows users to configure the action performed when the power button is long pressed, such as launching the Assistant or opening the Power Menu",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Requires that long pressing the power button can be configured for Assistant"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requires that long pressing the power button can be configured for Assistant"
+        ]
+      }
+    },
+    {
+      "screenKey": "long_press_power_pref_screen",
+      "prefKey": "gesture_power_menu_long_press_for_assist_sensitivity",
+      "type": "LongPressButtonTime",
+      "purpose": "Sets the duration the power button must be held to trigger the assigned long-press action.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Long press power for Assistant must be enabled.",
+          "Requires that long pressing the power button can be configured for Assistant",
+          "The device must support multiple long press power durations."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Long press power for Assistant must be enabled.",
+          "Requires that long pressing the power button can be configured for Assistant",
+          "The device must support multiple long press power durations."
+        ]
+      }
+    },
+    {
+      "screenKey": "more_security_privacy_settings",
+      "prefKey": "content_capture",
+      "type": "AnyBoolean",
+      "purpose": "Whether apps can use on-device intelligence to personalize experiences.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support content capture",
+          "The feature must not be disabled by enterprise restrictions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support content capture",
+          "The feature must not be disabled by enterprise restrictions"
+        ]
+      }
+    },
+    {
+      "screenKey": "more_security_privacy_settings",
+      "prefKey": "privacy_camera_extensions_fallback",
+      "type": "AnyBoolean",
+      "purpose": "Whether software fallback is allowed for camera extensions.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "more_security_privacy_settings",
+      "prefKey": "privacy_media_controls_lockscreen",
+      "type": "AnyBoolean",
+      "purpose": "Whether media controls are shown on the lock screen.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "mouse_keys_main_page",
+      "prefKey": "mouse_keys_acceleration_slider",
+      "type": "IntInRange:0:10:1",
+      "purpose": "Controls the acceleration of the mouse pointer when moved using the physical keyboard.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "mouse_keys_main_page",
+      "prefKey": "mouse_keys_main_switch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the mouse keys feature is enabled, allowing the mouse pointer to be moved using the physical keyboard.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "mouse_keys_main_page",
+      "prefKey": "mouse_keys_max_speed_slider",
+      "type": "IntInRange:1:10:1",
+      "purpose": "Controls the maximum speed of the mouse pointer when moved using the physical keyboard.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "mouse_keys_main_page",
+      "prefKey": "mouse_keys_shortcut_preference",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the accessibility shortcut is enabled for quickly toggling the mouse keys feature.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "mouse_keys_main_page",
+      "prefKey": "mouse_keys_use_primary_key_preference",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the primary keys (letters and numbers) on the physical keyboard can be used to control the mouse pointer.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "notification_cooldown_screen",
+      "prefKey": "polite_notification_global_pref",
+      "type": "AnyBoolean",
+      "purpose": "Enable the notification cooldown feature to reduce the volume of successive notifications",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "notification_history_screen",
+      "prefKey": "notification_history",
+      "type": "AnyBoolean",
+      "purpose": "Whether notifications will appear in Notification History. Turning it on will only affect future notifications; turning it off will also clear the history.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "one_handed_preference_screen",
+      "prefKey": "gesture_one_handed_mode_enabled_main_switch",
+      "type": "AnyBoolean",
+      "purpose": "Toggles the one-handed system gesture which pulls down the top half of the screen",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support One-handed mode."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support One-handed mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "one_handed_preference_screen",
+      "prefKey": "gesture_one_handed_mode_swipe_down",
+      "type": "CustomEnum:com.android.settings.gestures.OneHandedApiScreen.SwipeDownState",
+      "purpose": "Sets the behavior for swiping down, whether to move the screen down or to show notifications",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support One-handed mode."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support One-handed mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "one_handed_preference_screen",
+      "prefKey": "one_handed_shortcuts_preference",
+      "type": "AnyBoolean",
+      "purpose": "Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support One-handed mode."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support One-handed mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "pickup_gesture_screen",
+      "prefKey": "gesture_pick_up",
+      "type": "AnyBoolean",
+      "purpose": "Whether the screen should automatically wake or show the ambient display when the device is physically lifted",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a pickup gesture sensor that is recognized by the system's Ambient Display configuration."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have a pickup gesture sensor that is recognized by the system's Ambient Display configuration."
+        ]
+      }
+    },
+    {
+      "screenKey": "power_background_usage_detail",
+      "prefKey": "background_usage_allowability_switch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the app is allowed to perform background work. Apps with this toggle disabled may not work as expected. Notifications may be delayed.",
+      "parameters": [
+        {
+          "name": "extra_package_name",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to change the background power consumption modes.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must be configured to allow the specific app to change background power consumption mode."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must be configured to allow the specific app to change background power consumption mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "print_service_settings",
+      "prefKey": "print_service_switch",
+      "type": "AnyBoolean",
+      "purpose": "Enable or disable the print service.",
+      "parameters": [
+        {
+          "name": "EXTRA_SERVICE_COMPONENT_NAME",
+          "type": "PrintServiceComponent",
+          "purpose": "The print component name",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PRINT_SERVICES"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "prefKey": "privacy_camera_toggle",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether apps can access the device camera.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the camera sensor toggle.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the camera sensor toggle.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      }
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "prefKey": "privacy_mic_toggle",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether apps can access the device microphone.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the microphone sensor toggle.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the microphone sensor toggle.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      }
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "prefKey": "show_clip_access_notification",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether a notification is shown when an app accesses the clipboard.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      }
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "prefKey": "show_password",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether passwords are shown briefly as you type them.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      }
+    },
+    {
+      "screenKey": "regional_preference_first_day_of_week",
+      "prefKey": "first_day_of_week_item_preference",
+      "type": "CustomEnum:com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen.FirstDayOfWeekOptions",
+      "purpose": "The day considered the first day of the week",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "regional_preference_measurement_system",
+      "prefKey": "measurement_system_item_preference",
+      "type": "CustomEnum:com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen.MeasurementSystemOptions",
+      "purpose": "The preferred measurement system used by the device and apps",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "regional_preference_numbering_system",
+      "prefKey": "numbering_system_preference",
+      "type": "GeneratedType:numbering_system_description",
+      "purpose": "Set the numbering system for the selected language",
+      "parameters": [
+        {
+          "name": "key_selected_language",
+          "type": "NumberingSystemLanguageCode",
+          "purpose": "Language code of the selected language",
+          "required": false
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "At least one language in the user's language list must have a numbering system, such as Arabic."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "At least one language in the user's language list must have a numbering system, such as Arabic."
+        ]
+      }
+    },
+    {
+      "screenKey": "regional_preference_temperature",
+      "prefKey": "temperature_unit_preference",
+      "type": "CustomEnum:com.android.settings.regionalpreferences.TemperatureUnitApiFirstScreen.TemperatureUnitOptions",
+      "purpose": "The preferred unit of measurement for temperature",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "repeat_keys_main_page",
+      "prefKey": "repeat_keys_delay_preference",
+      "type": "IntInRange:0:8:1",
+      "purpose": "Controls the speed or rate at which a physical keyboard key repeats once it has started repeating.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "repeat_keys_main_page",
+      "prefKey": "repeat_keys_main_switch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether pressing and holding a key on a physical keyboard will repeatedly input that key.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "repeat_keys_main_page",
+      "prefKey": "repeat_keys_timeout_preference",
+      "type": "IntInRange:0:6:1",
+      "purpose": "Controls the amount of time a physical keyboard key must be held down before it starts repeating.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "Physical keyboard must be attached."
+        ]
+      }
+    },
+    {
+      "screenKey": "screen_resolution",
+      "prefKey": "screen_resolution_preference",
+      "type": "CustomEnum:com.android.settings.display.ScreenResolutionOption",
+      "purpose": "Which level of screen resolution to use; high or full resolution; to balance clarity with battery life and performance.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support screen resolution configuration."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MODIFY_USER_PREFERRED_DISPLAY_MODE"
+        ],
+        "preconditions": [
+          "The device must support screen resolution configuration."
+        ]
+      }
+    },
+    {
+      "screenKey": "spatial_audio_screen",
+      "prefKey": "spatial_audio",
+      "type": "AnyBoolean",
+      "purpose": "Enables spatial audio on the device's built-in speakers for a more immersive sound experience",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a spatializer.",
+          "The device must have a speaker which supports spacial audio."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a spatializer.",
+          "The device must have a speaker which supports spacial audio."
+        ]
+      }
+    },
+    {
+      "screenKey": "spatial_audio_screen",
+      "prefKey": "spatial_audio_wired_headphones",
+      "type": "AnyBoolean",
+      "purpose": "Enable spatial audio on connected wired headphones for a more immersive sound experience",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a spatializer.",
+          "The device must support wired headphones."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a spatializer.",
+          "The device must support wired headphones."
+        ]
+      }
+    },
+    {
+      "screenKey": "stylus_usi_details_api_screen",
+      "prefKey": "handwriting_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether the user can use a stylus to handwrite directly into standard text input fields across the system.",
+      "parameters": [
+        {
+          "name": "device_input_id",
+          "type": "StylusDeviceInputId",
+          "purpose": "The unique input device identifier representing the specific connected stylus to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Requires the current system input method (keyboard) to support stylus handwriting."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requires the current system input method (keyboard) to support stylus handwriting."
+        ]
+      }
+    },
+    {
+      "screenKey": "stylus_usi_details_api_screen",
+      "prefKey": "ignore_button",
+      "type": "AnyBoolean",
+      "purpose": "Prevents accidental inputs by globally ignoring all physical button presses on the stylus.",
+      "parameters": [
+        {
+          "name": "device_input_id",
+          "type": "StylusDeviceInputId",
+          "purpose": "The unique input device identifier representing the specific connected stylus to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "tap_screen_gesture",
+      "prefKey": "gesture_tap",
+      "type": "AnyBoolean",
+      "purpose": "Enables the gesture to check device's time, notifications, and other info by tapping the device screen.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support a tap sensor for Ambient Display configuration."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support a tap sensor for Ambient Display configuration."
+        ]
+      }
+    },
+    {
+      "screenKey": "terms_of_address",
+      "prefKey": "terms_of_address_preference",
+      "type": "GeneratedType:default_system_grammatical_gender_description",
+      "purpose": "Set how you’re addressed",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The default system language should be either any French locale (except for fr-CA) or one of the pseudo-locales (en-XA or ar-XB)."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The default system language should be either any French locale (except for fr-CA) or one of the pseudo-locales (en-XA or ar-XB)."
+        ]
+      }
+    },
+    {
+      "screenKey": "text_to_speech_settings",
+      "prefKey": "tts_default_pitch",
+      "type": "IntInRange:25:400:1",
+      "purpose": "Pitch value that affects the tone of the synthesized speech with normal value 100 in range of 25 to 400.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "text_to_speech_settings",
+      "prefKey": "tts_default_rate",
+      "type": "IntInRange:10:600:1",
+      "purpose": "Speech speed at which the text is spoken with normal value 100 in range of 10 to 600.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "usb_details_fragment",
+      "prefKey": "usb_details_power_role",
+      "type": "AnyBoolean",
+      "purpose": "Allow this device to supply power to the connected USB device.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The USB must be connected.",
+          "The hardware must support power role switching."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The USB must be connected.",
+          "The hardware must support power role switching."
+        ]
+      }
+    },
+    {
+      "screenKey": "usb_details_fragment",
+      "prefKey": "usb_transcode_files",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to convert videos to AVC format during USB transfer to ensure they can be played on more media players.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The USB must be connected and set to File Transfer (MTP) or PTP mode."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The USB must be connected and set to File Transfer (MTP) or PTP mode."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_details_settings_screen",
+      "prefKey": "enable_calling",
+      "type": "AnyBoolean",
+      "purpose": "Whether selected user can make calls.",
+      "parameters": [
+        {
+          "name": "targetUserId",
+          "type": "UserDetailsTargetUserId",
+          "purpose": "Which user the details page belongs to.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [
+          "android.permission.INTERACT_ACROSS_USERS",
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "The current user must be an admin and the target user must be eligible for calling.",
+          "The device must support multiple users.",
+          "The device must support voice calling.",
+          "User details for the current user must be enabled."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "The current user must be an admin and the target user must be eligible for calling.",
+          "The device must support multiple users.",
+          "The device must support voice calling.",
+          "User details for the current user must be enabled."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_details_settings_screen",
+      "prefKey": "user_grant_admin",
+      "type": "AnyBoolean",
+      "purpose": "Whether selected user is an admin.",
+      "parameters": [
+        {
+          "name": "targetUserId",
+          "type": "UserDetailsTargetUserId",
+          "purpose": "Which user the details page belongs to.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [
+          "android.permission.CREATE_USERS",
+          "android.permission.MANAGE_USERS",
+          "android.permission.QUERY_USERS"
+        ],
+        "preconditions": [
+          "The current user must be an admin and the target user must be eligible to be an administrator.",
+          "The device must support multiple administrators.",
+          "The device must support multiple users.",
+          "User details for the current user must be enabled."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.INTERACT_ACROSS_USERS_FULL",
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "The current user must be an admin and the target user must be eligible to be an administrator.",
+          "The device must support multiple administrators.",
+          "The device must support multiple users.",
+          "User details for the current user must be enabled."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "edit_user_name",
+      "type": "AnyString",
+      "purpose": "Updates a name for a user.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [
+          "android.permission.CREATE_USERS",
+          "android.permission.GET_ACCOUNTS_PRIVILEGED",
+          "android.permission.MANAGE_USERS",
+          "android.permission.QUERY_USERS"
+        ],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "Only full users who are not guests can modify their user name.",
+          "Requires multiuser configuration to be enabled."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "enable_guest_calling",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the guest user can make calls and access call history.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device must support telephony features."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device must support telephony features."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "multiple_users_main_switch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether user switching is enabled. If it is disabled, then the UI for user switching gets hidden as well.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [
+          "android.permission.CREATE_USERS",
+          "android.permission.MANAGE_USERS",
+          "android.permission.QUERY_USERS"
+        ],
+        "preconditions": [
+          "Changing the user switcher must be enabled in the system configuration.",
+          "Requires multiuser configuration to be enabled.",
+          "The current user must not be a guest user."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CREATE_USERS",
+          "android.permission.MANAGE_USERS",
+          "android.permission.QUERY_USERS"
+        ],
+        "preconditions": [
+          "Changing the user switcher must be enabled in the system configuration.",
+          "Only owner user can modify this setting and only if no work policy restricts it.",
+          "Requires multiuser configuration to be enabled.",
+          "The current user must not be a guest user."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "remove_guest_on_exit",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the guest user is removed after it is exited. If true, a user is deleted; if false, then it is saved and can be accessed again.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device must support changing the guest user's ephemeral state."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device must support changing the guest user's ephemeral state."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "user_settings_add_users_when_locked",
+      "type": "AnyBoolean",
+      "purpose": "Set whether new users can be added from the lock screen, without authentication.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Adding users must not be restricted by work policy.",
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device configuration must allow adding users from the lock screen."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Adding users must not be restricted by work policy.",
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device configuration must allow adding users from the lock screen."
+        ]
+      }
+    },
+    {
+      "screenKey": "wifi_always_scanning_screen",
+      "prefKey": "wifi_scanning",
+      "type": "AnyBoolean",
+      "purpose": "Let apps use Wi-Fi for more accurate location detection, even when Wi-Fi is off.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This setting is only available on devices that support WiFi scanning."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS"
+        ],
+        "preconditions": [
+          "The user must not be restricted from changing location settings by a device owner or a profile owner.",
+          "This setting is only available on devices that support WiFi scanning."
+        ]
+      }
+    },
+    {
+      "screenKey": "wifi_privacy_screen",
+      "prefKey": "wifi_privacy_send_device_name_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether to send the device name to the Wi-Fi network",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [
+          "android.permission.ACCESS_FINE_LOCATION",
+          "android.permission.ACCESS_WIFI_STATE",
+          "android.permission.NEARBY_WIFI_DEVICES",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD",
+          "android.permission.NETWORK_STACK"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "zen_mode_calls_screen",
+      "prefKey": "zen_mode_repeat_callers",
+      "type": "AnyBoolean",
+      "purpose": "Whether repeat callers (i.e. the same person calling again within a time window) are allowed to break through while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Cannot change 'repeat callers' if all calls are allowed",
+          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_calls_screen",
+      "prefKey": "zen_mode_settings_category_calls",
+      "type": "CustomEnum:com.android.settings.notification.modes.CallerType",
+      "purpose": "Which callers (e.g. only contacts, anyone, etc) are allowed to break through while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_display_settings_screen",
+      "prefKey": "modes_effect_dark_theme",
+      "type": "AnyBoolean",
+      "purpose": "Whether the device will use Dark Theme while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_display_settings_screen",
+      "prefKey": "modes_effect_dim_wallpaper",
+      "type": "AnyBoolean",
+      "purpose": "Whether the launcher and lock-screen wallpapers will be dimmed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_display_settings_screen",
+      "prefKey": "modes_effect_grayscale",
+      "type": "AnyBoolean",
+      "purpose": "Whether the screen content will be displayed in grayscale instead of full color while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_display_settings_screen",
+      "prefKey": "modes_effect_keep_screen_dark",
+      "type": "AnyBoolean",
+      "purpose": "Whether the always-on display will be temporarily suppressed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its display settings, the mode must be enabled"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_notification_visibility_screen",
+      "prefKey": "zen_effect_ambient",
+      "type": "AnyBoolean",
+      "purpose": "Whether filtered notifications are prevented from waking the device when the screen is off.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_notification_visibility_screen",
+      "prefKey": "zen_effect_intent",
+      "type": "AnyBoolean",
+      "purpose": "Whether filtered notifications are prevented from turning on the screen when it is off.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_notification_visibility_screen",
+      "prefKey": "zen_effect_list",
+      "type": "AnyBoolean",
+      "purpose": "Whether filtered notifications are hidden in the notification list, when the user opens the shade.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_notification_visibility_screen",
+      "prefKey": "zen_effect_peek",
+      "type": "AnyBoolean",
+      "purpose": "Whether filtered notifications are prevented from \"popping up\" when the device is in use.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_other_interruptions_screen",
+      "prefKey": "modes_category_alarm",
+      "type": "AnyBoolean",
+      "purpose": "Whether alarm sounds are allowed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_other_interruptions_screen",
+      "prefKey": "modes_category_events",
+      "type": "AnyBoolean",
+      "purpose": "Whether interruptions from calendar event notifications are allowed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_other_interruptions_screen",
+      "prefKey": "modes_category_media",
+      "type": "AnyBoolean",
+      "purpose": "Whether media sounds (e.g. games, music and video playback, etc.) are allowed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_other_interruptions_screen",
+      "prefKey": "modes_category_reminders",
+      "type": "AnyBoolean",
+      "purpose": "Whether interruptions from reminder notifications are allowed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_other_interruptions_screen",
+      "prefKey": "modes_category_system",
+      "type": "AnyBoolean",
+      "purpose": "Whether system sounds (e.g. touch sounds from the keyboard and buttons) are allowed while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit its allowed interruption categories, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_screen",
+      "prefKey": "is_active",
+      "type": "AnyBoolean",
+      "purpose": "Whether the mode is currently active. When active, a mode's interruption filters and other effects are being applied.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "To be activated, a mode must be enabled. Moreover, not all modes can be activated manually, but any active mode can be deactivated"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_screen",
+      "prefKey": "mode_manual_duration",
+      "type": "CustomEnum:com.android.settings.notification.modes.DurationType",
+      "purpose": "(Only supported in Do Not Disturb mode) The specific duration for Do Not Disturb mode to be active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This setting is specific to the Do Not Disturb mode and cannot be configured for any other modes."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "This setting is specific to the Do Not Disturb mode and cannot be configured for any other modes."
+        ]
+      }
+    }
+  ]
+}

@@ -21,10 +21,12 @@ import static com.android.settings.network.telephony.satellite.SatelliteAppListC
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
 import android.graphics.drawable.Drawable;
 import android.os.UserManager;
 import android.util.Log;
 
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
@@ -79,8 +81,8 @@ public class SatelliteAppListFragment extends RestrictedDashboardFragment {
     static class SatelliteAppListPreferenceController extends BasePreferenceController {
         private static final String TAG = "SatelliteAppListPreferenceController";
         private static final String KEY = "key_satellite_app_list";
-
-        private List<ApplicationInfo> mApplicationInfoList = List.of();
+        @Nullable
+        private SatelliteRepository mSatelliteRepository = null;
 
         SatelliteAppListPreferenceController(@NonNull Context context) {
             super(context, KEY);
@@ -92,24 +94,32 @@ public class SatelliteAppListFragment extends RestrictedDashboardFragment {
         }
 
         void init(@NonNull SatelliteRepository satelliteRepository) {
-            mApplicationInfoList =
-                    satelliteRepository.getSatelliteDataOptimizedApps()
-                            .stream()
-                            .map(name -> getApplicationInfo(mContext, name))
-                            .collect(Collectors.toList());
+            mSatelliteRepository = satelliteRepository;
         }
 
         @Override
         public void displayPreference(PreferenceScreen screen) {
             super.displayPreference(screen);
-            if (mApplicationInfoList.isEmpty()) {
+            if (mSatelliteRepository == null) {
                 return;
             }
-            mApplicationInfoList.forEach(appInfo -> {
+            List<ApplicationInfo> applicationInfoList =
+                    mSatelliteRepository.getSatelliteDataOptimizedApps()
+                            .stream()
+                            .map(name -> getApplicationInfo(mContext, name))
+                            .collect(Collectors.toList());
+            if (applicationInfoList.isEmpty()) {
+                return;
+            }
+            PackageManager pm = mContext.getPackageManager();
+            if (pm == null) {
+                return;
+            }
+            applicationInfoList.forEach(appInfo -> {
                 if (appInfo != null) {
                     Log.i(TAG, "Add preference to UI : " + appInfo.packageName);
                     Drawable icon = Utils.getBadgedIcon(mContext, appInfo);
-                    CharSequence name = appInfo.loadLabel(mContext.getPackageManager());
+                    CharSequence name = appInfo.loadLabel(pm);
                     Preference pref = new Preference(mContext);
                     pref.setIcon(icon);
                     pref.setTitle(name);

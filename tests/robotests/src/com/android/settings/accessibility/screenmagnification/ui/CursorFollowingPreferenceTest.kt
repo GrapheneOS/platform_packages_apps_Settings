@@ -18,6 +18,7 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.content.Intent
+import android.hardware.input.InputManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -39,20 +40,29 @@ import com.android.settings.testutils.AccessibilityTestUtils.assertDialogShown
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.ShadowInputDevice
 import com.android.settingslib.datastore.KeyValueStore
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.android.setupcompat.util.WizardManagerHelper.EXTRA_IS_SETUP_FLOW
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameters
+import java.util.concurrent.TimeUnit
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.reset
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.android.controller.ActivityController
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowLooper
 
 @Config(shadows = [ShadowInputDevice::class])
 @RunWith(RobolectricTestParameterInjector::class)
@@ -62,6 +72,7 @@ class CursorFollowingPreferenceTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val preference = CursorFollowingPreference()
+    private val mockInputManager = mock<InputManager>()
 
     @Test
     fun key() {
@@ -73,6 +84,28 @@ class CursorFollowingPreferenceTest {
     fun getTitle() {
         assertThat(preference.title)
             .isEqualTo(R.string.accessibility_magnification_cursor_following_title)
+    }
+
+    @Test
+    fun getReadPermissions_returnsSettingsSecureStoreReadPermissions() {
+        assertThat(preference.getReadPermissions(context))
+            .isEqualTo(SettingsSecureStore.getReadPermissions())
+    }
+
+    @Test
+    fun getWritePermissions_returnsSettingsSecureStoreWritePermissions() {
+        assertThat(preference.getWritePermissions(context))
+            .isEqualTo(SettingsSecureStore.getWritePermissions())
+    }
+
+    @Test
+    fun getReadPermit_returnsAllow() {
+        assertThat(preference.getReadPermit(context, 0, 0)).isEqualTo(ReadWritePermit.ALLOW)
+    }
+
+    @Test
+    fun getWritePermit_returnsAllow() {
+        assertThat(preference.getWritePermit(context, 0, 0)).isEqualTo(ReadWritePermit.ALLOW)
     }
 
     @Test
@@ -95,7 +128,9 @@ class CursorFollowingPreferenceTest {
 
         assertThat(preference.getSummary(context))
             .isEqualTo(
-                context.getString(R.string.accessibility_magnification_cursor_following_center)
+                context.getString(
+                    R.string.accessibility_magnification_cursor_following_center_full_screen
+                )
             )
     }
 
@@ -107,7 +142,9 @@ class CursorFollowingPreferenceTest {
 
         assertThat(preference.getSummary(context))
             .isEqualTo(
-                context.getString(R.string.accessibility_magnification_cursor_following_edge)
+                context.getString(
+                    R.string.accessibility_magnification_cursor_following_edge_full_screen
+                )
             )
     }
 
@@ -119,7 +156,9 @@ class CursorFollowingPreferenceTest {
 
         assertThat(preference.getSummary(context))
             .isEqualTo(
-                context.getString(R.string.accessibility_magnification_cursor_following_continuous)
+                context.getString(
+                    R.string.accessibility_magnification_cursor_following_continuous_full_screen
+                )
             )
     }
 
@@ -159,7 +198,94 @@ class CursorFollowingPreferenceTest {
         assertThat(preference.isEnabled(context)).isEqualTo(expectedEnabled)
     }
 
-    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_CURSOR_FOLLOWING_DIALOG)
+    @Test
+    fun onStart_capabilityValueChanged_notifyPreferenceChange() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        preference.onStart(mockLifecycleContext)
+        reset(mockLifecycleContext)
+
+        getStorage().setInt(MagnificationCapabilities.KEY_CAPABILITY, MagnificationMode.WINDOW)
+        ShadowLooper.idleMainLooper()
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    fun onStop_capabillityValueChanged_nonNotifyPreferenceChange() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        preference.onStart(mockLifecycleContext)
+        ShadowLooper.idleMainLooper()
+        preference.onStop(mockLifecycleContext)
+        reset(mockLifecycleContext)
+
+        getStorage().setInt(MagnificationCapabilities.KEY_CAPABILITY, MagnificationMode.WINDOW)
+        ShadowLooper.idleMainLooper()
+
+        verify(mockLifecycleContext, never()).notifyPreferenceChange(any())
+    }
+
+    @Test
+    fun onKeyChanged_notifiesPreferenceChange() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+
+        preference.onKeyChanged(MagnificationCapabilities.KEY_CAPABILITY, 0)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_inputDeviceAdded_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        ShadowLooper.idleMainLooper(1, TimeUnit.SECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_multipleInputDeviceChanges_notifiesPreferenceChangeAfterDelay() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+        val captor = argumentCaptor<InputManager.InputDeviceListener>()
+        preference.onStart(mockLifecycleContext)
+        verify(mockInputManager).registerInputDeviceListener(captor.capture(), any())
+        val listener = captor.firstValue
+        reset(mockLifecycleContext)
+
+        listener.onInputDeviceAdded(1)
+        listener.onInputDeviceChanged(1)
+        // Less than DELAY_MS
+        ShadowLooper.idleMainLooper(500, TimeUnit.MILLISECONDS)
+        listener.onInputDeviceRemoved(1)
+        // Pass the full DELAY_MS
+        ShadowLooper.idleMainLooper(1000, TimeUnit.MILLISECONDS)
+
+        verify(mockLifecycleContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_PREFERENCE_DYNAMIC_UPDATE_VIA_INPUT_LISTENER)
+    fun onStart_flagOff_neverRegisterInputDeviceListener() {
+        val mockLifecycleContext = createMockLifecycleContext()
+        preference.onCreate(mockLifecycleContext)
+
+        preference.onStart(mockLifecycleContext)
+
+        verify(mockInputManager, never()).registerInputDeviceListener(any(), any())
+    }
+
     @Test
     @TestParameters(
         "{inSetupWizard: false, hasConnectedMouse: false, expectedAvailable: false}",
@@ -167,23 +293,7 @@ class CursorFollowingPreferenceTest {
         "{inSetupWizard: true, hasConnectedMouse: false, expectedAvailable: false}",
         "{inSetupWizard: true, hasConnectedMouse: true, expectedAvailable: false}",
     )
-    fun isAvailable_flagOn(
-        inSetupWizard: Boolean,
-        hasConnectedMouse: Boolean,
-        expectedAvailable: Boolean,
-    ) {
-        assertIsAvailable(inSetupWizard, hasConnectedMouse, expectedAvailable)
-    }
-
-    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_CURSOR_FOLLOWING_DIALOG)
-    @Test
-    @TestParameters(
-        "{inSetupWizard: false, hasConnectedMouse: false, expectedAvailable: false}",
-        "{inSetupWizard: false, hasConnectedMouse: true, expectedAvailable: false}",
-        "{inSetupWizard: true, hasConnectedMouse: false, expectedAvailable: false}",
-        "{inSetupWizard: true, hasConnectedMouse: true, expectedAvailable: false}",
-    )
-    fun isAvailable_flagOff(
+    fun isAvailable(
         inSetupWizard: Boolean,
         hasConnectedMouse: Boolean,
         expectedAvailable: Boolean,
@@ -213,6 +323,12 @@ class CursorFollowingPreferenceTest {
         } finally {
             activityController?.destroy()
         }
+    }
+
+    private fun createMockLifecycleContext(): PreferenceLifecycleContext = mock {
+        on { applicationContext } doReturn context
+        on { contentResolver } doReturn context.contentResolver
+        on { getSystemService(InputManager::class.java) } doReturn mockInputManager
     }
 
     private fun setCursorFollowingMode(@AccessibilityMagnificationCursorFollowingMode mode: Int) {

@@ -1,0 +1,628 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.safetycenter.ui.applock
+
+import android.app.Application
+import android.app.KeyguardManager
+import android.app.settings.SettingsEnums
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ActivityInfo
+import android.content.pm.PackageManager
+import android.hardware.biometrics.BiometricEnrollmentStatus
+import android.hardware.biometrics.BiometricManager
+import android.hardware.biometrics.BiometricPrompt
+import android.os.Bundle
+import android.os.UserHandle
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.text.Spannable
+import android.text.style.BulletSpan
+import android.view.View
+import androidx.core.net.toUri
+import androidx.fragment.app.testing.launchFragmentInContainer
+import androidx.lifecycle.Lifecycle
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.espresso.Espresso.onView
+import androidx.test.espresso.action.ViewActions.click
+import androidx.test.espresso.assertion.ViewAssertions.doesNotExist
+import androidx.test.espresso.intent.Intents.intended
+import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
+import androidx.test.espresso.intent.matcher.IntentMatchers.hasData
+import androidx.test.espresso.intent.rule.IntentsRule
+import androidx.test.espresso.matcher.ViewMatchers.withText
+import com.android.internal.widget.LockPatternUtils
+import com.android.settings.R
+import com.android.settings.TestUtils
+import com.android.settings.testutils.FakeFeatureFactory
+import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
+import com.android.settings.testutils.shadow.ShadowUtils
+import com.android.settingslib.widget.FooterPreference
+import com.android.settingslib.widget.TopIntroPreference
+import com.google.common.truth.Truth.assertThat
+import com.google.testing.junit.testparameterinjector.TestParameter
+import org.hamcrest.Matchers.allOf
+import org.junit.After
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.Mock
+import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.whenever
+import org.robolectric.RobolectricTestParameterInjector
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowKeyguardManager
+import org.robolectric.shadows.ShadowLooper
+
+@RunWith(RobolectricTestParameterInjector::class)
+@Config(
+    shadows =
+        [
+            ShadowUtils::class,
+            SettingsShadowResources::class,
+            ShadowKeyguardManager::class,
+            ShadowAppLockAuthHelper::class,
+        ]
+)
+class AppLockFragmentTest {
+    @get:Rule val setFlagsRule = SetFlagsRule()
+    @get:Rule val intentsRule = IntentsRule()
+
+    @Mock private lateinit var biometricManager: BiometricManager
+    @Mock private lateinit var lockPatternUtils: LockPatternUtils
+
+    private lateinit var application: Application
+    private lateinit var closeable: AutoCloseable
+    private lateinit var shadowKeyguardManager: ShadowKeyguardManager
+
+    @Before
+    fun setUp() {
+        ShadowUtils.reset()
+        closeable = MockitoAnnotations.openMocks(this)
+        application = ApplicationProvider.getApplicationContext()
+
+        // TODO(b/507668866): Update with ShadowBiometricManager with getEnrollmentStatus
+        // implemented
+        shadowOf(application).setSystemService(Context.BIOMETRIC_SERVICE, biometricManager)
+
+        val keyguardManager = application.getSystemService(KeyguardManager::class.java)!!
+        shadowKeyguardManager = shadowOf(keyguardManager)
+        ShadowAppLockAuthHelper.reset()
+
+        val featureFactory = FakeFeatureFactory.setupForTest()
+        whenever(featureFactory.securityFeatureProvider.getLockPatternUtils(any()))
+            .thenReturn(lockPatternUtils)
+
+        // Default active credential type
+        whenever(lockPatternUtils.getCredentialTypeForUser(anyInt()))
+            .thenReturn(LockPatternUtils.CREDENTIAL_TYPE_PIN)
+    }
+
+    @After
+    fun tearDown() {
+        ShadowUtils.reset()
+        ShadowAppLockAuthHelper.reset()
+        closeable.close()
+    }
+
+    private fun runTest(args: Bundle? = null, testBlock: (AppLockFragment) -> Unit) {
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            testBlock(fragment)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun getMetricsCategory_returnsAppLockSettings() {
+        val fragment = AppLockFragment()
+        assertThat(fragment.metricsCategory).isEqualTo(SettingsEnums.APP_LOCK_SETTINGS)
+    }
+
+    @Test
+    fun searchIndexProvider_xmlResourcesToIndex_containsSafetyCenterAppLockPage() {
+        val resources =
+            AppLockFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(
+                application,
+                /* enabled= */ true,
+            )
+        assertThat(resources).isNotEmpty()
+        assertThat(resources.size).isEqualTo(1)
+        assertThat(resources[0].xmlResId).isEqualTo(R.xml.safety_center_app_lock_page)
+    }
+
+    @Test
+    @EnableFlags(
+        android.security.Flags.FLAG_APP_LOCK_APIS,
+        android.security.Flags.FLAG_APP_LOCK_CORE,
+    )
+    fun searchIndexProvider_isPageSearchEnabled_whenAvailable_pageIndexIncluded() {
+        val indexProvider = AppLockFragment.SEARCH_INDEX_DATA_PROVIDER
+
+        val allXmlKeys = TestUtils.getAllXmlKeys(application, indexProvider)
+        val nonIndexableKeys = indexProvider.getNonIndexableKeys(application)
+        allXmlKeys.removeAll(nonIndexableKeys)
+
+        assertThat(allXmlKeys).isNotEmpty()
+    }
+
+    @Test
+    @DisableFlags(android.security.Flags.FLAG_APP_LOCK_APIS)
+    fun searchIndexProvider_isPageSearchEnabled_whenFlagsDisabled_pageIndexExcluded() {
+        val indexProvider = AppLockFragment.SEARCH_INDEX_DATA_PROVIDER
+
+        val allXmlKeys = TestUtils.getAllXmlKeys(application, indexProvider)
+        val nonIndexableKeys = indexProvider.getNonIndexableKeys(application)
+        allXmlKeys.removeAll(nonIndexableKeys)
+
+        assertThat(allXmlKeys).isEmpty()
+    }
+
+    @Test
+    @EnableFlags(
+        android.security.Flags.FLAG_APP_LOCK_APIS,
+        android.security.Flags.FLAG_APP_LOCK_CORE,
+    )
+    fun searchIndexProvider_isPageSearchEnabled_whenUnsupportedDevice_pageIndexExcluded() {
+        shadowOf(application.packageManager).setSystemFeature(PackageManager.FEATURE_WATCH, true)
+
+        val indexProvider = AppLockFragment.SEARCH_INDEX_DATA_PROVIDER
+
+        val allXmlKeys = TestUtils.getAllXmlKeys(application, indexProvider)
+        val nonIndexableKeys = indexProvider.getNonIndexableKeys(application)
+        allXmlKeys.removeAll(nonIndexableKeys)
+
+        assertThat(allXmlKeys).isEmpty()
+    }
+
+    @Test
+    fun onCreatePreferences_authIntroStrings(@TestParameter testCase: AuthIntroTestCase) {
+        val enrollmentMap = mutableMapOf<Int, BiometricEnrollmentStatus>()
+        if (testCase.fingerprintCount > 0) {
+            enrollmentMap[BiometricManager.TYPE_FINGERPRINT] =
+                BiometricEnrollmentStatus(testCase.fingerprintStrength, testCase.fingerprintCount)
+        }
+        if (testCase.faceCount > 0) {
+            enrollmentMap[BiometricManager.TYPE_FACE] =
+                BiometricEnrollmentStatus(testCase.faceStrength, testCase.faceCount)
+        }
+        whenever(biometricManager.enrollmentStatus).thenReturn(enrollmentMap)
+        whenever(lockPatternUtils.getCredentialTypeForUser(anyInt()))
+            .thenReturn(testCase.credentialType)
+
+        runTest { fragment ->
+            val introPreference =
+                fragment.findPreference<TopIntroPreference>(AppLockFragment.KEY_APP_LOCK_INTRO)
+            val expectedTitle = application.getString(testCase.expectedStringResId)
+            assertThat(introPreference?.title.toString()).isEqualTo(expectedTitle)
+        }
+    }
+
+    @Test
+    fun onCreatePreferences_helpLinkEmpty_footerHasNoLearnMoreAction() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.string.config_appLockHelpLink,
+            "",
+        )
+
+        runTest {
+            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            onView(withText(learnMoreText)).check(doesNotExist())
+        }
+    }
+
+    @Test
+    fun onCreatePreferences_helpLinkWhitespace_footerHasNoLearnMoreAction() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.string.config_appLockHelpLink,
+            "   ",
+        )
+
+        runTest {
+            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            onView(withText(learnMoreText)).check(doesNotExist())
+        }
+    }
+
+    @Test
+    fun onCreatePreferences_helpLinkNoSchemeResolvable_footerHasLearnMoreAction() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.string.config_appLockHelpLink,
+            "test.url",
+        )
+        registerHelpLinkMockResolution("https://test.url")
+
+        runTest {
+            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            onView(withText(learnMoreText)).perform(click())
+
+            intended(allOf(hasAction(Intent.ACTION_VIEW), hasData("https://test.url".toUri())))
+        }
+    }
+
+    @Test
+    fun onCreatePreferences_helpLinkWithSchemeNotResolvable_footerHasNoLearnMoreAction() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.string.config_appLockHelpLink,
+            "https://test.url",
+        )
+        // Do not register resolve info
+
+        runTest {
+            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            onView(withText(learnMoreText)).check(doesNotExist())
+        }
+    }
+
+    @Test
+    fun onCreatePreferences_helpLinkWithSchemeResolvable_footerHasLearnMoreAction() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.string.config_appLockHelpLink,
+            "http://test.url",
+        )
+        registerHelpLinkMockResolution("http://test.url")
+
+        runTest {
+            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            onView(withText(learnMoreText)).perform(click())
+
+            intended(allOf(hasAction(Intent.ACTION_VIEW), hasData("http://test.url".toUri())))
+        }
+    }
+
+    @Test
+    fun onCreatePreferences_footerHasFormattedBulletPoints() {
+        runTest { fragment ->
+            val footerPreference =
+                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_APP_LOCK_FOOTER)
+            val summary = footerPreference?.summary
+            assertThat(summary).isInstanceOf(Spannable::class.java)
+            val spannable = summary as Spannable
+
+            // Verify BulletSpans exist and have correct gap width (40). Real string has 3 bullets.
+            val bulletSpans = spannable.getSpans(0, spannable.length, BulletSpan::class.java)
+            assertThat(bulletSpans).hasLength(3)
+            assertThat(bulletSpans[0].gapWidth).isEqualTo(40)
+        }
+    }
+
+    @Test
+    fun onResume_refreshesIntroPreference() {
+        // 1. Start with no biometrics enrolled
+        whenever(biometricManager.enrollmentStatus).thenReturn(emptyMap())
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            val introPreference =
+                fragment.findPreference<TopIntroPreference>(AppLockFragment.KEY_APP_LOCK_INTRO)
+            val expectedTitle = application.getString(R.string.app_lock_intro_auth_pin)
+            assertThat(introPreference?.title.toString()).isEqualTo(expectedTitle)
+
+            // 2. Simulate user enrolling fingerprint while fragment is paused
+            scenario.moveToState(Lifecycle.State.STARTED)
+            whenever(biometricManager.enrollmentStatus)
+                .thenReturn(
+                    mapOf(
+                        BiometricManager.TYPE_FINGERPRINT to
+                            BiometricEnrollmentStatus(
+                                BiometricManager.Authenticators.BIOMETRIC_STRONG,
+                                /* enrollmentCount= */ 1,
+                            )
+                    )
+                )
+
+            // 3. Resume fragment
+            scenario.moveToState(Lifecycle.State.RESUMED)
+
+            // 4. Verify intro text updated to reflect new enrollment
+            val expectedTitleFingerprint =
+                application.getString(R.string.app_lock_intro_auth_fp_pin)
+            assertThat(introPreference?.title.toString()).isEqualTo(expectedTitleFingerprint)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun launch_preAuthenticated_doesNotShowBiometricPromptAndViewVisible() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        runTest(args) { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+    }
+
+    @Test
+    fun launch_notPreAuthenticated_showsBiometricPromptAndViewInvisible() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        runTest { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+            assertThat(ShadowAppLockAuthHelper.lastCallback).isNotNull()
+            assertThat(fragment.view?.visibility).isEqualTo(View.INVISIBLE)
+        }
+    }
+
+    @Test
+    fun onStop_resetsAuth_showsBiometricPromptAndViewInvisibleOnRestart() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            ShadowLooper.idleMainLooper()
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+            assertThat(fragment.view?.visibility).isEqualTo(View.INVISIBLE)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun rotation_preservesAuthAndViewVisible() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+
+        scenario.recreate()
+
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun launch_deviceInsecure_showsContentWithoutPrompt() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        ShadowAppLockAuthHelper.reset()
+
+        runTest { fragment ->
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+    }
+
+    @Test
+    fun onAuthError_finishesActivity() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        ShadowAppLockAuthHelper.reset()
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isTrue()
+            assertThat(ShadowAppLockAuthHelper.lastCallback).isNotNull()
+
+            // Trigger error
+            ShadowAppLockAuthHelper.lastCallback!!.onAuthenticationError(
+                BiometricPrompt.BIOMETRIC_ERROR_USER_CANCELED,
+                "User cancelled",
+            )
+            ShadowLooper.idleMainLooper()
+
+            assertThat(fragment.activity?.isFinishing).isTrue()
+        }
+        scenario.close()
+    }
+
+    private fun registerHelpLinkMockResolution(url: String) {
+        val componentName = android.content.ComponentName("fake.package", "fake.class")
+        val activityInfo =
+            ActivityInfo().apply {
+                packageName = "fake.package"
+                name = "fake.class"
+            }
+        val shadowPackageManager = shadowOf(application.packageManager)
+
+        shadowPackageManager.addOrUpdateActivity(activityInfo)
+
+        val uri = url.toUri()
+        val intentFilter =
+            android.content.IntentFilter(Intent.ACTION_VIEW).apply {
+                addDataScheme(uri.scheme)
+                addDataAuthority(uri.host, if (uri.port != -1) uri.port.toString() else null)
+                addCategory(Intent.CATEGORY_DEFAULT)
+                addCategory(Intent.CATEGORY_BROWSABLE)
+            }
+
+        shadowPackageManager.addIntentFilterForActivity(componentName, intentFilter)
+    }
+
+    enum class AuthIntroTestCase(
+        val fingerprintCount: Int,
+        val faceCount: Int,
+        val credentialType: Int,
+        val expectedStringResId: Int,
+        val fingerprintStrength: Int = BiometricManager.Authenticators.BIOMETRIC_STRONG,
+        val faceStrength: Int = BiometricManager.Authenticators.BIOMETRIC_STRONG,
+    ) {
+        // Group 1: Biometrics None
+        PIN_ONLY(
+            fingerprintCount = 0,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_pin,
+        ),
+        PATTERN_ONLY(
+            fingerprintCount = 0,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PATTERN,
+            expectedStringResId = R.string.app_lock_intro_auth_pattern,
+        ),
+        PASSWORD_ONLY(
+            fingerprintCount = 0,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PASSWORD,
+            expectedStringResId = R.string.app_lock_intro_auth_password,
+        ),
+
+        // Group 2: Biometrics FP (Single)
+        FP_PIN(
+            fingerprintCount = 1,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_pin,
+        ),
+        FP_PATTERN(
+            fingerprintCount = 1,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PATTERN,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_pattern,
+        ),
+        FP_PASSWORD(
+            fingerprintCount = 1,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PASSWORD,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_password,
+        ),
+
+        // Group 3: Biometrics Face (Single)
+        FACE_PIN(
+            fingerprintCount = 0,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_face_pin,
+        ),
+        FACE_PATTERN(
+            fingerprintCount = 0,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PATTERN,
+            expectedStringResId = R.string.app_lock_intro_auth_face_pattern,
+        ),
+        FACE_PASSWORD(
+            fingerprintCount = 0,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PASSWORD,
+            expectedStringResId = R.string.app_lock_intro_auth_face_password,
+        ),
+
+        // Group 4: Biometrics Both (Single)
+        FP_FACE_PIN(
+            fingerprintCount = 1,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_face_pin,
+        ),
+        FP_FACE_PATTERN(
+            fingerprintCount = 1,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PATTERN,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_face_pattern,
+        ),
+        FP_FACE_PASSWORD(
+            fingerprintCount = 1,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PASSWORD,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_face_password,
+        ),
+
+        // Group 5: Biometrics Multiple (2 FPs, 2 Faces)
+        FP_MULTIPLE_PIN(
+            fingerprintCount = 2,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_pin,
+        ),
+        FACE_MULTIPLE_PIN(
+            fingerprintCount = 0,
+            faceCount = 2,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_face_pin,
+        ),
+        FP_MULTIPLE_FACE_MULTIPLE_PIN(
+            fingerprintCount = 2,
+            faceCount = 2,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_fp_face_pin,
+        ),
+
+        // Group 6: Weak / Convenience Biometrics (Ignored)
+        FP_WEAK_PIN(
+            fingerprintCount = 1,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_pin,
+            fingerprintStrength = BiometricManager.Authenticators.BIOMETRIC_WEAK,
+        ),
+        FACE_CONVENIENCE_PIN(
+            fingerprintCount = 0,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_pin,
+            faceStrength = BiometricManager.Authenticators.BIOMETRIC_CONVENIENCE,
+        ),
+        FP_WEAK_FACE_STRONG_PIN(
+            fingerprintCount = 1,
+            faceCount = 1,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN,
+            expectedStringResId = R.string.app_lock_intro_auth_face_pin,
+            fingerprintStrength = BiometricManager.Authenticators.BIOMETRIC_WEAK,
+        ),
+
+        // Group 7: Fallbacks
+        MISSING_LOCK(
+            fingerprintCount = 0,
+            faceCount = 0,
+            credentialType = LockPatternUtils.CREDENTIAL_TYPE_NONE,
+            expectedStringResId = R.string.app_lock_intro_auth_missing_lock,
+        ),
+    }
+}

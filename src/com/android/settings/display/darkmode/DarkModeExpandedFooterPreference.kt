@@ -17,27 +17,27 @@
 package com.android.settings.display.darkmode
 
 import android.content.Context
-import android.view.accessibility.Flags
 import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.widget.FooterPreferenceBinding
 import com.android.settings.widget.FooterPreferenceMetadata
 import com.android.settingslib.HelpUtils
-import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceMetadata
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.widget.FooterPreference
 
-// LINT.IfChange
-class DarkModeExpandedFooterPreference :
-    FooterPreferenceMetadata, FooterPreferenceBinding, PreferenceAvailabilityProvider {
+class DarkModeExpandedFooterPreference : FooterPreferenceMetadata, FooterPreferenceBinding {
 
     override val key: String
         get() = KEY
 
-    override fun isAvailable(context: Context): Boolean = Flags.forceInvertColor()
+    override val purpose: Int
+        get() = R.string.dark_theme_expanded_footer_purpose
+
+    override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override val title: Int
-        get() = R.string.accessibility_dark_theme_preference_footer_content
+        get() = R.string.accessibility_expanded_dark_theme_footer
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
@@ -65,4 +65,3 @@ class DarkModeExpandedFooterPreference :
         const val KEY = "dark_theme_expanded_footer"
     }
 }
-// LINT.ThenChange(DarkModeExpandedFooterPreferenceController.java)

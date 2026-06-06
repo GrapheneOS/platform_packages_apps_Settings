@@ -30,6 +30,12 @@
     </Preference>
 
     <Preference
+        android:key="computer_control_automation"
+        android:title="@string/computer_control_automation_page_title"
+        android:order="-1850"
+        settings:controller="com.android.settings.spa.app.specialaccess.ComputerControlAutomationPreferenceController" />
+
+    <Preference
         android:key="interact_across_profiles"
         android:title="@string/interact_across_profiles_title"
         android:order="-1800"
@@ -183,6 +189,14 @@
     </Preference>
 
     <Preference
+        android:key="access_hid"
+        android:title="@string/access_hid_title"
+        android:order="-450"
+        settings:controller="com.android.settings.spa.app.specialaccess.HidAccessPreferenceController"
+        settings:keywords="@string/keywords_access_hid">
+    </Preference>
+
+    <Preference
         android:key="enabled_vr_listeners"
         android:title="@string/vr_listeners_title"
         android:order="-400"
@@ -192,6 +206,14 @@
         <extra
             android:name="classname"
             android:value="com.android.settings.Settings$VrListenersSettingsActivity" />
+    </Preference>
+
+    <Preference
+        android:key="manage_peripheral_customization"
+        android:title="@string/peripheral_customization_page_title"
+        android:order="-350"
+        settings:controller="com.android.settings.spa.app.specialaccess.PeripheralCustomizationController"
+        settings:keywords="@string/keywords_peripheral_customization">
     </Preference>
 
     <Preference

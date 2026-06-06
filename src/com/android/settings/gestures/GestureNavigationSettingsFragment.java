@@ -23,6 +23,7 @@ import android.content.res.Resources;
 import android.content.res.TypedArray;
 import android.os.Bundle;
 import android.provider.Settings;
+import android.view.Display;
 import android.view.WindowManager;
 
 import com.android.settings.R;
@@ -39,6 +40,7 @@ import java.util.Locale;
 /**
  * A fragment to include all the settings related to Gesture Navigation mode.
  */
+// LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class GestureNavigationSettingsFragment extends DashboardFragment {
 
@@ -141,6 +143,7 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
     private boolean isGestureTutorialAvailable() {
         Context context = getContext();
         return context != null
+                && context.getDisplayId() == Display.DEFAULT_DISPLAY
                 && mLaunchTutorialIntent.resolveActivity(context.getPackageManager()) != null;
     }
 
@@ -156,16 +159,7 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
         final float initScale = Settings.Secure.getFloat(
                 getContext().getContentResolver(), settingsKey, 1.0f);
 
-        // Find the closest value to initScale
-        float minDistance = Float.MAX_VALUE;
-        int minDistanceIndex = -1;
-        for (int i = 0; i < mBackGestureInsetScales.length; i++) {
-            float d = Math.abs(mBackGestureInsetScales[i] - initScale);
-            if (d < minDistance) {
-                minDistance = d;
-                minDistanceIndex = i;
-            }
-        }
+        int minDistanceIndex = getInsetScale(mBackGestureInsetScales, initScale);
         pref.setValue(minDistanceIndex);
         pref.setSliderStateDescription(formatStateDescription(pref, minDistanceIndex));
         pref.setOnPreferenceChangeListener((p, v) -> {
@@ -193,7 +187,12 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
         return Math.floor(Math.max(0.0f, Math.min(1.0f, percent)) * 100) / 100;
     }
 
-    private static float[] getFloatArray(TypedArray array) {
+    /**
+     * Converts a TypedArray into a float array.
+     * @param array The TypedArray that should be converted.
+     * @return A converted float array.
+     */
+    static float[] getFloatArray(TypedArray array) {
         int length = array.length();
         float[] floatArray = new float[length];
         for (int i = 0; i < length; i++) {
@@ -212,4 +211,26 @@ public class GestureNavigationSettingsFragment extends DashboardFragment {
                 }
             };
 
+    /**
+     * Finds the closest int value to the given float.
+     * @param backGestureInsetScales The array of available inset scales
+     * @param initScale The desired value
+     * @return The closest int to the `initScale` variable.
+     */
+    public static int getInsetScale(float[] backGestureInsetScales, final float initScale) {
+        // Find the closest value to initScale
+        float minDistance = Float.MAX_VALUE;
+        int minDistanceIndex = -1;
+        for (int i = 0; i < backGestureInsetScales.length; i++) {
+            float d = Math.abs(backGestureInsetScales[i] - initScale);
+            if (d < minDistance) {
+                minDistance = d;
+                minDistanceIndex = i;
+            }
+        }
+
+        return minDistanceIndex;
+    }
+
 }
+// LINT.ThenChange(GestureNavigationSettingsApiScreen.kt)

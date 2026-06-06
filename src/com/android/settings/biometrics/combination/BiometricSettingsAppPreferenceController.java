@@ -18,10 +18,15 @@ package com.android.settings.biometrics.combination;
 import static android.provider.Settings.Secure.BIOMETRIC_APP_ENABLED;
 
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
 import android.content.Context;
+import android.hardware.biometrics.BiometricManager;
 import android.hardware.face.FaceManager;
 import android.hardware.fingerprint.FingerprintManager;
 import android.provider.Settings;
+
+import androidx.annotation.Nullable;
 
 import com.android.settings.Utils;
 import com.android.settings.biometrics.activeunlock.ActiveUnlockStatusUtils;
@@ -38,11 +43,13 @@ public class BiometricSettingsAppPreferenceController extends TogglePreferenceCo
     private static final int DEFAULT = ON;
 
     private int mUserId;
+    private BiometricManager mBiometricManager;
     private FaceManager mFaceManager;
     private FingerprintManager mFingerprintManager;
 
     public BiometricSettingsAppPreferenceController(Context context, String key) {
         super(context, key);
+        mBiometricManager = context.getSystemService(BiometricManager.class);
         mFaceManager = Utils.getFaceManagerOrNull(context);
         mFingerprintManager = Utils.getFingerprintManagerOrNull(context);
     }
@@ -50,6 +57,14 @@ public class BiometricSettingsAppPreferenceController extends TogglePreferenceCo
     protected EnforcedAdmin getRestrictingAdmin() {
         return RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(mContext,
                 DevicePolicyManager.KEYGUARD_DISABLE_BIOMETRICS, mUserId);
+    }
+
+    @Nullable
+    protected EnforcingAdmin getEnforcingAdmin() {
+        PolicyEnforcementInfo info =
+                RestrictedLockUtilsInternal.getEnforcingAdminsForKeyguardFeatures(mContext,
+                        DevicePolicyManager.KEYGUARD_DISABLE_BIOMETRICS, mUserId);
+        return info == null ? null : info.getMostImportantEnforcingAdmin();
     }
 
     public void setUserId(int userId) {
@@ -78,6 +93,11 @@ public class BiometricSettingsAppPreferenceController extends TogglePreferenceCo
         }
         if (mFaceManager == null || mFingerprintManager == null) {
             return AVAILABLE_UNSEARCHABLE;
+        }
+        if (mBiometricManager == null
+                || mBiometricManager.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_WEAK)
+                != BiometricManager.BIOMETRIC_SUCCESS) {
+            return UNSUPPORTED_ON_DEVICE;
         }
         // This preference will be available only if the user has registered either face auth
         // or fingerprint.

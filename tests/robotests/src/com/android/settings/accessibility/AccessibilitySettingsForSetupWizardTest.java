@@ -46,6 +46,7 @@ import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
+import com.android.settings.accessibility.data.AccessibilityRepositoryProvider;
 import com.android.settings.display.BrightnessLevelPreferenceControllerForSetupWizard;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.core.AbstractPreferenceController;
@@ -53,6 +54,7 @@ import com.android.settingslib.core.AbstractPreferenceController;
 import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupdesign.GlifPreferenceLayout;
 
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Rule;
 import org.junit.Test;
@@ -103,6 +105,11 @@ public class AccessibilitySettingsForSetupWizardTest {
         doReturn(mActivity).when(mFragment).getActivity();
         doReturn(mock(LifecycleOwner.class)).when(mFragment).getViewLifecycleOwner();
         doReturn(mFooterBarMixin).when(mGlifLayoutView).getMixin(FooterBarMixin.class);
+    }
+
+    @After
+    public void tearDown() {
+        AccessibilityRepositoryProvider.resetInstanceForTesting();
     }
 
     @Test

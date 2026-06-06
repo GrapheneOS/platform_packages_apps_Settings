@@ -121,6 +121,20 @@ class AccessibilityServiceWarningDialogFragmentTest {
     }
 
     @Test
+    fun cancelDialog_replyDeny() {
+        val alertDialog = launchDialog()
+        alertDialog.cancel()
+
+        // Wait for the DialogFragment's onCancel listener to process the event on the main thread
+        ShadowLooper.idleMainLooper()
+
+        verify(mockFragResultListener).onFragmentResult(eq(requestKey), responseCaptor.capture())
+        val response = responseCaptor.value
+        assertThat(getResultStatus(response)).isEqualTo(RESULT_STATUS_DENY)
+        assertThat(getResultDialogContext(response)).isEqualTo(sourceDialogEnum)
+    }
+
+    @Test
     fun clickUninstallButton_sendUninstallRequest() {
         val alertDialog = launchDialog()
         getUninstallAppButton(alertDialog)!!.performClick()

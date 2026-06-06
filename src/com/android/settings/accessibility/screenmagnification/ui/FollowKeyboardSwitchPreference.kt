@@ -18,40 +18,59 @@ package com.android.settings.accessibility.screenmagnification.ui
 
 import android.content.Context
 import android.provider.Settings
-import android.view.accessibility.Flags
-
 import com.android.settings.R
 import com.android.settings.accessibility.extensions.isInSetupWizard
 import com.android.settings.inputmethod.InputPeripheralsSettingsUtils
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 
-// LINT.IfChange
 class FollowKeyboardSwitchPreference :
     SwitchPreference(
         KEY,
+        R.string.accessibility_magnification_follow_keyboard_enabled_purpose,
         R.string.accessibility_screen_magnification_follow_keyboard_title,
-        R.string.accessibility_screen_magnification_follow_keyboard_summary),
+        R.string.accessibility_screen_magnification_follow_keyboard_summary,
+    ),
     PreferenceAvailabilityProvider {
 
-    override fun storage(context: Context): KeyValueStore = SettingsSecureStore.get(context)
+    override fun storage(context: Context): KeyValueStore = context.dataStore
 
     override fun getReadPermissions(context: Context) = SettingsSecureStore.getReadPermissions()
 
     override fun getWritePermissions(context: Context) = SettingsSecureStore.getWritePermissions()
 
+    override fun getReadPermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int = ReadWritePermit.ALLOW
+
+    override fun getWritePermit(
+        context: Context,
+        callingPid: Int,
+        callingUid: Int,
+    ): @ReadWritePermit Int? = ReadWritePermit.ALLOW
+
+    override val availabilityDescription =
+        "The device must not be during setup and must have a keyboard connected."
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
     override fun isAvailable(context: Context): Boolean {
-        return !context.isInSetupWizard() && isMagnificationKeyboardFollowingSupported()
+        return !context.isInSetupWizard() && InputPeripheralsSettingsUtils.isHardKeyboard()
     }
 
-    private fun isMagnificationKeyboardFollowingSupported(): Boolean {
-        return Flags.requestRectangleWithSource() && InputPeripheralsSettingsUtils.isHardKeyboard()
-    }
+    override val sensitivityLevel: Int
+        get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
         const val KEY = Settings.Secure.ACCESSIBILITY_MAGNIFICATION_FOLLOW_KEYBOARD_ENABLED
+        private val Context.dataStore: KeyValueStore
+            get() = SettingsSecureStore.get(this).apply { setDefaultValue(KEY, true) }
     }
 }
-// LINT.ThenChange(/src/com/android/settings/accessibility/screenmagnification/FollowKeyboardPreferenceController.java)

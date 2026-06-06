@@ -18,13 +18,14 @@ package com.android.settings.testutils.shadow;
 
 import android.content.Context;
 
-import com.android.settings.development.WirelessDebuggingPreferenceController;
+import com.android.settings.development.AdbWirelessDebuggingPreferenceController;
 
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 
-@Implements(WirelessDebuggingPreferenceController.class)
+@Implements(AdbWirelessDebuggingPreferenceController.class)
 public class ShadowWirelessDebuggingPreferenceController {
+    public static boolean sIsAvailable = true;
     private static boolean sIsWifiConnected;
 
     public static void setIsWifiConnected(boolean isConnected) {
@@ -32,11 +33,17 @@ public class ShadowWirelessDebuggingPreferenceController {
     }
 
     public static void reset() {
+        sIsAvailable = true;
         sIsWifiConnected = false;
     }
 
     @Implementation
     protected static boolean isWifiConnected(Context context) {
         return sIsWifiConnected;
+    }
+
+    @Implementation
+    public static boolean isAvailable(Context context) {
+        return sIsAvailable;
     }
 }

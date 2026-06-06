@@ -20,7 +20,6 @@ import static androidx.lifecycle.Lifecycle.Event.ON_START;
 import static androidx.lifecycle.Lifecycle.Event.ON_STOP;
 
 import android.Manifest;
-import android.app.Activity;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
@@ -51,17 +50,17 @@ import com.android.settingslib.mobile.dataservice.SubscriptionInfoEntity;
 
 import org.jetbrains.annotations.NotNull;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceController implements
         LifecycleObserver, MobileNetworkRepository.MobileNetworkCallback {
     private static final String TAG = "ConvertToEsimPreference";
+    private static final String KEY_ESIM_CONVERSION = "esim_conversion";
+
     private Preference mPreference;
     private LifecycleOwner mLifecycleOwner;
     private MobileNetworkRepository mMobileNetworkRepository;
-    private List<SubscriptionInfoEntity> mSubscriptionInfoEntityList = new ArrayList<>();
-    private SubscriptionInfoEntity mSubscriptionInfoEntity;
+
     private static int sQueryFlag =
             PackageManager.MATCH_SYSTEM_ONLY | PackageManager.MATCH_DIRECT_BOOT_AUTO
                     | PackageManager.GET_RESOLVED_FILTER;
@@ -81,9 +80,14 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
         mMobileNetworkRepository = MobileNetworkRepository.getInstance(context);
     }
 
-    public void init(int subId, SubscriptionInfoEntity subInfoEntity) {
+    /** Initializes the controller with the subscription id. */
+    public void init(int subId) {
         mSubId = subId;
-        mSubscriptionInfoEntity = subInfoEntity;
+    }
+
+    public void init(int subId, LifecycleOwner lifecycleOwner) {
+        mSubId = subId;
+        mLifecycleOwner = lifecycleOwner;
     }
 
     @OnLifecycleEvent(ON_START)
@@ -105,6 +109,11 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
 
     @Override
     public int getAvailabilityStatus(int subId) {
+        if (getPreferenceKey() != null && getPreferenceKey().startsWith(KEY_ESIM_CONVERSION)
+                && !android.security.Flags.enableAutoSimPinUi()) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
         // TODO(b/315073761) : Add a new API to set whether the profile has been
         // converted/transferred. Remove any confusion to the user according to the set value.
 
@@ -123,12 +132,20 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
 
         SubscriptionManager subscriptionManager = mContext.getSystemService(
                 SubscriptionManager.class);
+        if (subscriptionManager == null) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
         SubscriptionInfo subInfo = subscriptionManager.getActiveSubscriptionInfo(subId);
         if (subInfo == null) {
             return CONDITIONALLY_UNAVAILABLE;
         }
-        EuiccManager euiccManager = (EuiccManager)
-                mContext.getSystemService(Context.EUICC_SERVICE);
+
+        EuiccManager euiccManager = mContext.getSystemService(EuiccManager.class);
+        if (euiccManager == null) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
         try {
             if (!euiccManager.isPsimConversionSupported(subInfo.getCarrierId())) {
                 Log.i(TAG, "subId is not matched with pSIM conversion"
@@ -136,11 +153,7 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
                 return CONDITIONALLY_UNAVAILABLE;
             }
             if (findConversionSupportComponent()) {
-                return mSubscriptionInfoEntity != null
-                        && mSubscriptionInfoEntity.isActiveSubscriptionId
-                        && !mSubscriptionInfoEntity.isEmbedded && isActiveSubscription(subId)
-                        ? AVAILABLE
-                        : CONDITIONALLY_UNAVAILABLE;
+                return !subInfo.isEmbedded() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
             }
         } catch (RuntimeException e) {
             Log.e(TAG, "Fail to check pSIM conversion supported carrier: " + e.getMessage());
@@ -154,6 +167,13 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
             return;
         }
         mPreference.setVisible(getAvailabilityStatus(mSubId) == AVAILABLE);
+        mPreference.setEnabled(!mIsAirplaneModeOn);
+    }
+
+    @Override
+    public void updateState(Preference preference) {
+        super.updateState(preference);
+        update();
     }
 
     @Override
@@ -165,34 +185,21 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
         Intent intent = new Intent(EuiccManager.ACTION_CONVERT_TO_EMBEDDED_SUBSCRIPTION);
         intent.putExtra("subId", mSubId);
         mContext.startActivity(intent);
-        ((Activity) mContext).finish();
         return true;
-    }
-
-    @VisibleForTesting
-    public void setSubscriptionInfoEntity(SubscriptionInfoEntity subscriptionInfoEntity) {
-        mSubscriptionInfoEntity = subscriptionInfoEntity;
     }
 
     @Override
     public void onActiveSubInfoChanged(List<SubscriptionInfoEntity> subInfoEntityList) {
-        mSubscriptionInfoEntityList = subInfoEntityList;
-        mSubscriptionInfoEntityList.forEach(entity -> {
-            if (Integer.parseInt(entity.subId) == mSubId) {
-                mSubscriptionInfoEntity = entity;
-                update();
-            }
-        });
-    }
+        if (subInfoEntityList == null) return;
 
-    private boolean isActiveSubscription(int subId) {
-        SubscriptionManager subscriptionManager = mContext.getSystemService(
-                SubscriptionManager.class);
-        SubscriptionInfo subInfo = subscriptionManager.getActiveSubscriptionInfo(subId);
-        if (subInfo == null) {
-            return false;
+        // Use the callback strictly as a trigger. We don't save the state.
+        // If our subId is part of the updated list, we instruct the UI to recalculate.
+        for (SubscriptionInfoEntity entity : subInfoEntityList) {
+            if (entity.getSubId() == mSubId) {
+                update();
+                break;
+            }
         }
-        return true;
     }
 
     private boolean findConversionSupportComponent() {
@@ -200,17 +207,18 @@ public class ConvertToEsimPreferenceController extends TelephonyBasePreferenceCo
         PackageManager packageManager = mContext.getPackageManager();
         List<ResolveInfo> resolveInfoList = packageManager
                 .queryIntentActivities(intent, sQueryFlag);
+
         if (resolveInfoList == null || resolveInfoList.isEmpty()) {
             return false;
         }
+
         for (ResolveInfo resolveInfo : resolveInfoList) {
-            if (!isValidEuiccComponent(packageManager, resolveInfo)) {
-                continue;
-            } else {
+            if (isValidEuiccComponent(packageManager, resolveInfo)) {
                 return true;
             }
         }
-        return true;
+
+        return false;
     }
 
     private boolean isValidEuiccComponent(

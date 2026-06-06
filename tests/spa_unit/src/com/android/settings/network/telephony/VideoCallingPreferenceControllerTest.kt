@@ -23,6 +23,7 @@ import androidx.preference.PreferenceManager
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.network.ims.VolteQueryImsState
 import com.android.settings.network.ims.VtQueryImsState
 import com.google.common.truth.Truth.assertThat
@@ -36,6 +37,7 @@ import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 
 @RunWith(AndroidJUnit4::class)
 class VideoCallingPreferenceControllerTest {
@@ -48,7 +50,7 @@ class VideoCallingPreferenceControllerTest {
 
     private val mockCallStateRepository = mock<CallStateRepository> {}
     private val mockVideoCallingRepository = mock<VideoCallingRepository> {}
-
+    private val mockCallingPreferenceCategoryController = mock<CallingPreferenceCategoryController>()
 
     private var controller =
         spy(
@@ -56,7 +58,7 @@ class VideoCallingPreferenceControllerTest {
                 context = context,
                 key = TEST_KEY,
                 callStateRepository = mockCallStateRepository,
-                videoCallingRepository = mockVideoCallingRepository
+                videoCallingRepository = mockVideoCallingRepository,
             )
         ) {
             on { queryImsState(SUB_ID) } doReturn mockVtQueryImsState
@@ -68,15 +70,15 @@ class VideoCallingPreferenceControllerTest {
 
     @Before
     fun setUp() {
-        controller.init(SUB_ID, CallingPreferenceCategoryController(context, "calling_category"))
+        controller.init(SUB_ID, mockCallingPreferenceCategoryController)
         preferenceScreen.addPreference(preference)
         controller.displayPreference(preferenceScreen)
     }
 
-
     @Test
     fun displayPreference_uiInitState_isHidden() {
         assertThat(preference.isVisible).isFalse()
+        verify(mockCallingPreferenceCategoryController).updateChildVisible(TEST_KEY, false)
     }
 
     @Test
@@ -107,6 +109,7 @@ class VideoCallingPreferenceControllerTest {
         delay(100)
 
         assertThat(preference.isVisible).isTrue()
+        verify(mockCallingPreferenceCategoryController).updateChildVisible(TEST_KEY, true)
     }
 
     @Test
@@ -160,6 +163,46 @@ class VideoCallingPreferenceControllerTest {
 
         assertThat(preference.isEnabled).isTrue()
         assertThat(preference.isChecked).isTrue()
+    }
+
+    @Test
+    fun notifyAirplaneModeChanged_isAirplaneModeOn_setEnableFalse() = runBlocking {
+        mockVideoCallingRepository.stub {
+            on { isVideoCallReadyFlow(SUB_ID) } doReturn flowOf(true)
+        }
+        mockVtQueryImsState.stub {
+            on { isEnabledByUser } doReturn true
+            on { isAllowUserControl } doReturn true
+        }
+        mockQueryVoLteState.stub { on { isEnabledByUser } doReturn true }
+        mockCallStateRepository.stub {
+            on { callStateFlow(SUB_ID) } doReturn flowOf(TelephonyManager.CALL_STATE_IDLE)
+        }
+
+        controller.onViewCreated(TestLifecycleOwner())
+        delay(100)
+        controller.notifyAirplaneModeChanged(true)
+        controller.updateState(preference)
+
+        assertThat(preference.isEnabled).isFalse()
+    }
+
+    @Test
+    fun getAvailabilityStatus_returnsAvailable() {
+        assertThat(controller.availabilityStatus).isEqualTo(AVAILABLE)
+    }
+
+    @Test
+    fun setChecked_withInvalidSubId_returnsFalse() {
+        val newController = VideoCallingPreferenceController(
+            context,
+            TEST_KEY,
+            mockCallStateRepository,
+            mockVideoCallingRepository
+        )
+        newController.init(-1, mockCallingPreferenceCategoryController)
+
+        assertThat(newController.setChecked(true)).isFalse()
     }
 
     @Test

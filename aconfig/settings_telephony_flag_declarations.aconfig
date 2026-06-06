@@ -2,15 +2,25 @@ package: "com.android.settings.flags"
 container: "system_ext"
 
 flag {
-    name: "remove_key_hide_enable_2g"
-    namespace: "cellular_security"
-    description: "Stop honoring CarrierConfigManager.KEY_HIDE_ENABLE_2G. Allow 2G toggle cannot be hidden from users by carriers."
-    bug: "300248708"
-}
-
-flag {
     name: "is_dual_sim_onboarding_enabled"
     namespace: "settings_experience"
     description: "Control the Dual SIM onobarding feature"
     bug: "298898436"
+}
+
+flag {
+    name: "keep_system_dialer_enabled"
+    namespace: "settings_experience"
+    description: "Enable this flag to keep system dialer enabled"
+    bug: "422974529"
+}
+
+flag {
+  name: "skip_onboarding_when_same_set"
+  namespace: "settings_experience"
+  description: "Retain previous settings when turning on the same 'second SIM'"
+  bug: "330893284"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
 }

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Copyright (C) 2025 The Android Open Source Project
+
+  Licensed under the Apache License, Version 2.0 (the "License");
+  you may not use this file except in compliance with the License.
+  You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+  Unless required by applicable law or agreed to in writing, software
+  distributed under the License is distributed on an "AS IS" BASIS,
+  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  See the License for the specific language governing permissions and
+  limitations under the License.
+-->
+
+<ItemGroup
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/accessibility_screen_in_suw">
+
+    <Item
+        android:id="@+id/text_reading_options_in_suw"
+        android:icon="@drawable/ic_adaptive_font_download"
+        android:title="@string/accessibility_text_reading_options_title"
+        android:summary="@string/accessibility_text_reading_options_subtext"/>
+
+    <com.android.settings.accessibility.setupwizard.items.RestrictedItem
+        android:id="@+id/brightness_level_in_suw"
+        android:icon="@drawable/ic_suw_brightness_level"
+        android:title="@string/brightness"
+        settings:useAdminDisabledSummary="true"
+        settings:userRestriction="no_config_brightness"/>
+
+    <com.android.settings.accessibility.setupwizard.items.RestrictedSwitchItem
+        android:id="@+id/auto_brightness_in_suw"
+        android:icon="@drawable/ic_suw_brightness_auto"
+        android:title="@string/auto_brightness_title"
+        settings:useAdminDisabledSummary="true"
+        settings:userRestriction="no_config_brightness"/>
+
+    <Item
+        android:id="@+id/color_inversion_in_suw"
+        android:icon="@drawable/ic_color_inversion"
+        android:title="@string/accessibility_display_inversion_preference_title"
+        android:summary="@string/accessibility_display_inversion_preference_intro_text"/>
+
+    <Item
+        android:id="@+id/screen_magnification_in_suw"
+        android:icon="@drawable/ic_accessibility_magnification"
+        android:title="@string/accessibility_screen_magnification_title"
+        android:summary="@string/accessibility_preference_magnification_summary"/>
+
+    <com.android.settings.accessibility.setupwizard.items.RestrictedItem
+        android:id="@+id/select_to_speak_in_suw"
+        settings:useAdminDisabledSummary="true"
+        android:summary="@string/select_to_speak_summary"/>
+
+    <com.android.settings.accessibility.setupwizard.items.RestrictedItem
+        android:id="@+id/screen_reader_in_suw"
+        settings:useAdminDisabledSummary="true"
+        android:summary="@string/talkback_summary"/>
+</ItemGroup>

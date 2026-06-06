@@ -16,8 +16,6 @@
 
 package com.android.settings.activityembedding;
 
-import static android.window.DesktopExperienceFlags.ENABLE_ACTIVITY_EMBEDDING_SUPPORT_FOR_CONNECTED_DISPLAYS;
-
 import android.app.Activity;
 import android.content.Context;
 import android.os.SystemProperties;
@@ -30,6 +28,7 @@ import androidx.window.embedding.ActivityEmbeddingController;
 import androidx.window.embedding.SplitController;
 
 import com.android.settings.R;
+import com.android.settings.flags.Flags;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
 
@@ -51,15 +50,20 @@ public class ActivityEmbeddingUtils {
      */
     private static final boolean SHOULD_ENABLE_LARGE_SCREEN_OPTIMIZATION =
             SystemProperties.getBoolean("persist.settings.large_screen_opt.enabled", false)
-                    || (ENABLE_ACTIVITY_EMBEDDING_SUPPORT_FOR_CONNECTED_DISPLAYS.isTrue()
-                    && SystemProperties.getBoolean(
-                            "persist.settings.large_screen_opt_for_dp.enabled", false));
+                    || SystemProperties.getBoolean(
+                            "persist.settings.large_screen_opt_for_dp.enabled", false);
 
     private static final String TAG = "ActivityEmbeddingUtils";
 
     /** Get the smallest width dp of the window when the split should be used. */
     public static int getMinCurrentScreenSplitWidthDp(Context context) {
         return context.getResources().getInteger(R.integer.config_activity_embed_split_min_cur_dp);
+    }
+
+    /** Get the smallest height dp of the window when the split should be used. */
+    public static int getMinCurrentScreenSplitHeightDp(Context context) {
+        return context.getResources().getInteger(
+                R.integer.config_activity_embed_split_min_height_dp);
     }
 
     /**
@@ -76,6 +80,14 @@ public class ActivityEmbeddingUtils {
      */
     public static float getSplitRatio(Context context) {
         return context.getResources().getFloat(R.dimen.config_activity_embed_split_ratio);
+    }
+
+    /**
+     * Get the maximum dp width of the primary pane of the activity embedding split.
+     */
+    public static int getPrimaryPaneMaxWidthDp(Context context) {
+        return context.getResources().getInteger(
+                R.integer.config_activity_embed_primary_pane_max_width_dp);
     }
 
     /**
@@ -130,5 +142,11 @@ public class ActivityEmbeddingUtils {
     public static boolean isAlreadyEmbedded(Activity activity) {
         return isEmbeddingActivityEnabled(activity) && ActivityEmbeddingController.getInstance(
                 activity).isActivityEmbedded(activity);
+    }
+
+    /** Whether to enable search in primary pane of a two-pane layout. */
+    public static boolean isSearchInPrimaryPaneEnabled(Context context) {
+        return Flags.enableSearchInPrimaryPane() &&
+            context.getResources().getBoolean(R.bool.config_enable_search_in_primary_pane);
     }
 }

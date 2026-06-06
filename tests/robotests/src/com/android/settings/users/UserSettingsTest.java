@@ -17,9 +17,12 @@
 package com.android.settings.users;
 
 import static android.os.UserManager.SWITCHABILITY_STATUS_OK;
+import static android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED;
 
-import static com.android.settings.flags.Flags.FLAG_HIDE_USER_LIST_FOR_NON_ADMINS;
 import static com.android.settings.flags.Flags.FLAG_SHOW_USER_DETAILS_SETTINGS_FOR_SELF;
+import static android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES;
+import static com.android.settings.testutils.DevicePolicyUtils.DPC_ADMIN;
+import static com.android.settings.testutils.DevicePolicyUtils.SYSTEM_ADMIN;
 import static com.android.settings.users.UserSettings.DIALOG_CONFIRM_REMOVE;
 import static com.android.settings.users.UserSettings.REQUEST_DELETE_USER;
 
@@ -42,6 +45,9 @@ import static org.robolectric.Shadows.shadowOf;
 
 import android.app.Dialog;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.SystemAuthority;
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
@@ -121,7 +127,6 @@ import java.util.List;
 public class UserSettingsTest {
 
     private static final String KEY_USER_GUEST = "user_guest";
-    private static final String KEY_ALLOW_MULTIPLE_USERS = "allow_multiple_users";
     private static final String KEY_USER_SETTINGS_SCREEN = "user_settings_screen";
     private static final String KEY_ADD_USER = "user_add";
     private static final int ACTIVE_USER_ID = 1;
@@ -179,6 +184,10 @@ public class UserSettingsTest {
         mFragment = spy(new UserSettings());
         ReflectionHelpers.setField(mFragment, "mAddUserWhenLockedPreferenceController",
                 mock(AddUserWhenLockedPreferenceController.class));
+        ReflectionHelpers.setField(mFragment, "mAddUserFromSignInPreferenceController",
+                mock(AddUserFromSignInPreferenceController.class));
+        ReflectionHelpers.setField(mFragment, "mAddGuestFromSignInPreferenceController",
+                mock(AddGuestFromSignInPreferenceController.class));
         ReflectionHelpers.setField(mFragment, "mGuestTelephonyPreferenceController",
                 mock(GuestTelephonyPreferenceController.class));
         ReflectionHelpers.setField(mFragment, "mMultiUserTopIntroPreferenceController",
@@ -223,6 +232,7 @@ public class UserSettingsTest {
         mFragment.mUserListCategory = mock(PreferenceCategory.class);
         mFragment.mGuestUserCategory = mock(PreferenceCategory.class);
         mFragment.mGuestCategory = mock(PreferenceCategory.class);
+        mFragment.mAddUserSettingsCategory = mock(PreferenceCategory.class);
         mFragment.mGuestResetPreference = mock(Preference.class);
         mFragment.mGuestExitPreference = mock(Preference.class);
     }
@@ -238,12 +248,12 @@ public class UserSettingsTest {
     @Test
     public void testAssignDefaultPhoto_ContextNull_ReturnFalseAndNotCrash() {
         // Should not crash here
-        assertThat(UserSettings.assignDefaultPhoto(null, ACTIVE_USER_ID)).isFalse();
+        assertThat(UserIconUtils.assignDefaultPhoto(null, ACTIVE_USER_ID)).isFalse();
     }
 
     @Test
     public void testGetRawDataToIndex_returnAllIndexablePreferences() {
-        String[] expectedKeys = {KEY_ALLOW_MULTIPLE_USERS, KEY_USER_SETTINGS_SCREEN, KEY_ADD_USER};
+        String[] expectedKeys = {KEY_USER_SETTINGS_SCREEN, KEY_ADD_USER};
         List<String> keysResultList = new ArrayList<>();
         ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
         givenUsers(getAdminUser(true));
@@ -258,14 +268,39 @@ public class UserSettingsTest {
     }
 
     @Test
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void testGetRawDataToIndex_addRestrictedProfileAllowed_addUserTitleIsCorrect() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        givenUsers(getAdminUser(true));
+        SettingsShadowResources.overrideResource(
+                com.android.settings.R.bool.config_offer_restricted_profiles, true);
+        when(mUserManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_RESTRICTED))
+                .thenReturn(true);
+
+        List<SearchIndexableRaw> rawData =
+                UserSettings.SEARCH_INDEX_DATA_PROVIDER.getRawDataToIndex(mContext, true);
+
+        String title = null;
+        for (SearchIndexableRaw rawDataItem : rawData) {
+            if (rawDataItem.key.equals(KEY_ADD_USER)) {
+                title = rawDataItem.title;
+            }
+        }
+
+        assertThat(title).isEqualTo(mContext.getString(
+                com.android.settings.R.string.user_add_user_or_profile_menu));
+    }
+
+    @Test
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    public void testGetRawDataToIndex_addRestrictedProfileAllowed_addUserTitleIsCorrect_refactorDisabled() {
         ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
         givenUsers(getAdminUser(true));
         SettingsShadowResources.overrideResource(
                 com.android.settings.R.bool.config_offer_restricted_profiles, true);
         when(mUserManager.hasBaseUserRestriction(UserManager.DISALLOW_ADD_USER, mContext.getUser()))
                 .thenReturn(false);
-        when(mUserManager.isUserTypeEnabled(UserManager.USER_TYPE_FULL_RESTRICTED))
+        when(mUserManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_RESTRICTED))
                 .thenReturn(true);
         when(mContext.getSystemService(Context.DEVICE_POLICY_SERVICE))
                 .thenReturn(mDevicePolicyManager);
@@ -306,6 +341,42 @@ public class UserSettingsTest {
     }
 
     @Test
+    public void testGetNonIndexableKeys_nonAdminUser_suppressesActionButtons() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        givenUsers(getSecondaryUser(true));
+
+        List<String> niks = UserSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeysFromXml(
+                mContext, com.android.settings.R.xml.user_settings, false);
+
+        assertThat(niks).containsAtLeast("user_add", "supervised_user_add", "guest_add",
+                "user_settings_add_users_when_locked", "add_users_from_signin",
+                "add_guests_from_signin", "enable_guest_calling", "guest_exit", "guest_reset",
+                "remove_guest_on_exit");
+    }
+
+    @Test
+    public void testGetNonIndexableKeys_adminUser_doesNotSuppressActionButtons() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        givenUsers(getAdminUser(true));
+        when(mUserManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_SECONDARY))
+                .thenReturn(true);
+        when(mUserManager.isUserTypeSupported(UserManager.USER_TYPE_FULL_GUEST))
+                .thenReturn(true);
+
+        SettingsShadowResources.overrideResource(
+                com.android.internal.R.string.config_supervisedUserCreationPackage, "test");
+
+        List<String> niks = UserSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeysFromXml(
+                mContext, com.android.settings.R.xml.user_settings, false);
+
+        assertThat(niks).doesNotContain("user_add");
+        assertThat(niks).doesNotContain("guest_add");
+        assertThat(niks).doesNotContain("supervised_user_add");
+        assertThat(niks).doesNotContain("user_settings_add_users_when_locked");
+        assertThat(niks).containsAtLeast("guest_exit", "guest_reset", "remove_guest_on_exit");
+    }
+
+    @Test
     public void testAssignDefaultPhoto_hasDefaultUserIconSize() {
         doReturn(mUserManager).when(mContext).getSystemService(Context.USER_SERVICE);
         int size = 100;
@@ -313,7 +384,7 @@ public class UserSettingsTest {
             SettingsShadowResources.overrideResource(
                     com.android.internal.R.dimen.user_icon_size,
                     size);
-            assertThat(UserSettings.assignDefaultPhoto(mContext, ACTIVE_USER_ID)).isTrue();
+            assertThat(UserIconUtils.assignDefaultPhoto(mContext, ACTIVE_USER_ID)).isTrue();
 
             int pxSize = mContext.getResources()
                     .getDimensionPixelSize(com.android.internal.R.dimen.user_icon_size);
@@ -345,7 +416,38 @@ public class UserSettingsTest {
     }
 
     @Test
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void withDisallowRemoveUser_ShouldDisableRemoveUser() {
+        // TODO(b/115781615): Tidy robolectric tests
+        // Arrange
+        ShadowDevicePolicyManager.getShadow().setPolicyEnforcementInfoForUserRestriction(
+                UserManager.DISALLOW_REMOVE_USER, new PolicyEnforcementInfo(List.of(DPC_ADMIN)));
+        doReturn(SWITCHABILITY_STATUS_OK).when(mUserManager).getUserSwitchability();
+        mUserCapabilities.mIsAdmin = false;
+        mUserCapabilities.mIsMain = false;
+
+        Menu menu = mock(Menu.class);
+        MenuItem menuItem = mock(MenuItem.class);
+        final String title = "title";
+
+        doReturn(title).when(menuItem).getTitle();
+        doReturn(menuItem).when(menu).add(
+                anyInt(), eq(Menu.FIRST), anyInt(), any(CharSequence.class));
+
+        // Act
+        mFragment.onCreateOptionsMenu(menu, mock(MenuInflater.class));
+
+        // Assert
+        // Expect that the click will be overridden and the color will be faded
+        // (by RestrictedLockUtilsInternal)
+        verify(menuItem).setOnMenuItemClickListener(notNull());
+        SpannableStringBuilder defaultTitle = new SpannableStringBuilder(title);
+        verify(menuItem).setTitle(AdditionalMatchers.not(eq(defaultTitle)));
+    }
+
+    @Test
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    public void withDisallowRemoveUser_ShouldDisableRemoveUser_refactorDisabled() {
         // TODO(b/115781615): Tidy robolectric tests
         // Arrange
         final int userId = UserHandle.myUserId();
@@ -361,6 +463,7 @@ public class UserSettingsTest {
 
         doReturn(SWITCHABILITY_STATUS_OK).when(mUserManager).getUserSwitchability();
         mUserCapabilities.mIsAdmin = false;
+        mUserCapabilities.mIsMain = false;
 
         Menu menu = mock(Menu.class);
         MenuItem menuItem = mock(MenuItem.class);
@@ -516,9 +619,9 @@ public class UserSettingsTest {
                 eq(REQUEST_DELETE_USER), any());
     }
 
-
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     @Test
-    public void updateUserList_canAddUserAndSwitchUser_shouldShowAddUser() {
+    public void updateUserList_canAddUserAndSwitchUser_refactoringEnabled_shouldShowAddUser() {
         mUserCapabilities.mCanAddUser = true;
         doReturn(true)
                 .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
@@ -530,7 +633,44 @@ public class UserSettingsTest {
         verify(mAddUserPreference).setVisible(true);
         verify(mAddUserPreference).setSummary(null);
         verify(mAddUserPreference).setEnabled(true);
-        verify(mAddUserPreference).setDisabledByAdmin(null);
+        verify(mAddUserPreference).setSelectable(true);
+    }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_canAddUserAndSwitchUser_refactoringDisabled_supervisionDisabled_shouldShowAddUser() {
+        mUserCapabilities.mCanAddUser = true;
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
+        doReturn(true).when(mAddUserPreference).isEnabled();
+        doReturn(SWITCHABILITY_STATUS_OK).when(mUserManager).getUserSwitchability();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setSummary(null);
+        verify(mAddUserPreference).setEnabled(true);
+        verify(mAddUserPreference).setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) null);
+        verify(mAddUserPreference).setSelectable(true);
+    }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_canAddUserAndSwitchUser_refactorDisabled_sessionEnabled_shouldShowAddUser() {
+        mUserCapabilities.mCanAddUser = true;
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
+        doReturn(true).when(mAddUserPreference).isEnabled();
+        doReturn(SWITCHABILITY_STATUS_OK).when(mUserManager).getUserSwitchability();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setSummary(null);
+        verify(mAddUserPreference).setEnabled(true);
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
         verify(mAddUserPreference).setSelectable(true);
     }
 
@@ -548,8 +688,48 @@ public class UserSettingsTest {
         verify(mAddGuestPreference).setSelectable(true);
     }
 
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @Test
-    public void updateUserList_disallowAddUser_shouldDisableAddUserAndAddGuest() {
+    public void updateUserList_disallowAddUser_refactoringEnabled_supervisionDisabled_shouldDisableAddUserAndAddGuest() {
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(DPC_ADMIN));
+        doReturn(true).when(mUserManager).canAddMoreUsers(anyString());
+        doReturn(SWITCHABILITY_STATUS_OK)
+                .when(mUserManager).getUserSwitchability();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setDisabledByAdmin(DPC_ADMIN);
+    }
+
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUser_refactoringEnabled_supervisionEnabled_shouldDisableAddUserAndAddGuest() {
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(DPC_ADMIN));
+        doReturn(true).when(mUserManager).canAddMoreUsers(anyString());
+        doReturn(SWITCHABILITY_STATUS_OK)
+                .when(mUserManager).getUserSwitchability();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUser_refactoringDisabled_supervisionDisabled_shouldDisableAddUserAndAddGuest() {
         mUserCapabilities.mDisallowAddUserSetByAdmin = true;
         doReturn(true).when(mUserManager).canAddMoreUsers(anyString());
         doReturn(SWITCHABILITY_STATUS_OK)
@@ -558,7 +738,67 @@ public class UserSettingsTest {
         mFragment.updateUserList();
 
         verify(mAddUserPreference).setVisible(true);
-        verify(mAddUserPreference).setDisabledByAdmin(any());
+        verify(mAddUserPreference)
+                .setDisabledByAdmin((RestrictedLockUtils.EnforcedAdmin) any());
+    }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUser_refactoringDisabled_supervisionEnabled_shouldDisableAddUserAndAddGuest() {
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        doReturn(true).when(mUserManager).canAddMoreUsers(anyString());
+        doReturn(SWITCHABILITY_STATUS_OK)
+                .when(mUserManager).getUserSwitchability();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
+    @Test
+    public void updateUserList_userSetupComplete_notSetUpSummaryNotAdded() {
+        mUserCapabilities.mIsAdmin = true;
+        UserInfo secondaryUser = getSecondaryUser(false);
+        givenUsers(getAdminUser(true), secondaryUser);
+        Settings.Secure.putIntForUser(mContext.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 1, secondaryUser.id);
+
+        mFragment.updateUserList();
+
+        ArgumentCaptor<UserPreference> captor = ArgumentCaptor.forClass(UserPreference.class);
+        verify(mFragment.mUserListCategory, times(2))
+                .addPreference(captor.capture());
+        UserPreference userPref = captor.getAllValues().get(1);
+        assertThat(userPref.getUserId()).isEqualTo(INACTIVE_SECONDARY_USER_ID);
+        assertThat(userPref.getTitle()).isEqualTo(SECONDARY_USER_NAME);
+        assertThat(userPref.getSummary()).isNotEqualTo(mContext.getString(
+                com.android.settings.R.string.user_summary_not_set_up));
+        assertThat(userPref.getKey()).isEqualTo("id=" + INACTIVE_SECONDARY_USER_ID);
+
+    }
+
+    @Test
+    public void updateUserList_userSetupNotComplete_notSetUpSummaryAdded() {
+        mUserCapabilities.mIsAdmin = true;
+        UserInfo secondaryUser = getSecondaryUser(false);
+        givenUsers(getAdminUser(true), secondaryUser);
+        Settings.Secure.putIntForUser(mContext.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 0, secondaryUser.id);
+
+        mFragment.updateUserList();
+
+        ArgumentCaptor<UserPreference> captor = ArgumentCaptor.forClass(UserPreference.class);
+        verify(mFragment.mUserListCategory, times(2))
+                .addPreference(captor.capture());
+        UserPreference userPref = captor.getAllValues().get(1);
+        assertThat(userPref.getUserId()).isEqualTo(INACTIVE_SECONDARY_USER_ID);
+        assertThat(userPref.getTitle()).isEqualTo(SECONDARY_USER_NAME);
+        assertThat(userPref.getSummary()).isEqualTo(mContext.getString(
+                com.android.settings.R.string.user_summary_not_set_up));
+        assertThat(userPref.getKey()).isEqualTo("id=" + INACTIVE_SECONDARY_USER_ID);
+
     }
 
     @Test
@@ -597,8 +837,44 @@ public class UserSettingsTest {
         verify(mAddUserPreference).setEnabled(true);
     }
 
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @Test
-    public void updateUserList_disallowAddUser_shouldShowButDisableAddActions() {
+    public void updateUserList_disallowAddUser_refactoringDisabled_shouldShowActionsDisabledBySystem() {
+        givenUsers(getAdminUser(true));
+        mUserCapabilities.mCanAddGuest = true;
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = false;
+        List<UserManager.EnforcingUser> enforcingUsers = new ArrayList<>();
+        enforcingUsers.add(new UserManager.EnforcingUser(UserHandle.myUserId(),
+                UserManager.RESTRICTION_SOURCE_SYSTEM));
+        when(mUserManager.getUserRestrictionSources(UserManager.DISALLOW_ADD_USER,
+                UserHandle.of(UserHandle.myUserId()))).thenReturn(enforcingUsers);
+
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_GUEST));
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
+
+        mFragment.updateUserList();
+
+        ArgumentCaptor<EnforcingAdmin> enforcingAdminCaptor = ArgumentCaptor.forClass(
+                EnforcingAdmin.class);
+        verify(mAddGuestPreference).setVisible(true);
+        verify(mAddGuestPreference).setDisabledByAdmin(enforcingAdminCaptor.capture());
+        EnforcingAdmin guestEnforcingAdminValue = enforcingAdminCaptor.getValue();
+        assertThat(guestEnforcingAdminValue.getAuthority()).isInstanceOf(SystemAuthority.class);
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setDisabledByAdmin(enforcingAdminCaptor.capture());
+        EnforcingAdmin userEnforcingAdminValue = enforcingAdminCaptor.getValue();
+        assertThat(userEnforcingAdminValue.getAuthority()).isInstanceOf(SystemAuthority.class);
+    }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUser_refactoringDisabled_supervisionEnabled_shouldShowActionsDisabledBySystem() {
         givenUsers(getAdminUser(true));
         mUserCapabilities.mCanAddGuest = true;
         mUserCapabilities.mCanAddUser = false;
@@ -618,13 +894,100 @@ public class UserSettingsTest {
         mFragment.updateUserList();
 
         verify(mAddGuestPreference).setVisible(true);
-        verify(mAddGuestPreference).setEnabled(false);
+        verify(mAddGuestPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
         verify(mAddUserPreference).setVisible(true);
-        verify(mAddUserPreference).setEnabled(false);
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
     }
 
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @Test
-    public void updateUserList_addUserDisallowedByAdmin_shouldShowPrefDisabledByAdmin() {
+    public void updateUserList_disallowAddUser_refactoringEnabled_shouldShowActionsDisabledByAdmin() {
+        givenUsers(getAdminUser(true));
+        mUserCapabilities.mCanAddGuest = true;
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = false;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(SYSTEM_ADMIN));
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_GUEST));
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
+
+        mFragment.updateUserList();
+        ArgumentCaptor<EnforcingAdmin> enforcingAdminCaptor = ArgumentCaptor.forClass(
+                EnforcingAdmin.class);
+        verify(mAddGuestPreference).setVisible(true);
+        verify(mAddGuestPreference).setDisabledByAdmin(enforcingAdminCaptor.capture());
+        EnforcingAdmin guestEnforcingAdminValue = enforcingAdminCaptor.getValue();
+        assertThat(guestEnforcingAdminValue.getAuthority()).isInstanceOf(SystemAuthority.class);
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setDisabledByAdmin(enforcingAdminCaptor.capture());
+        EnforcingAdmin userEnforcingAdminValue = enforcingAdminCaptor.getValue();
+        assertThat(userEnforcingAdminValue.getAuthority()).isInstanceOf(SystemAuthority.class);
+    }
+
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUser_refactoringEnabled_supervisionEnabled_shouldShowActionsDisabledByAdmin() {
+        givenUsers(getAdminUser(true));
+        mUserCapabilities.mCanAddGuest = true;
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = false;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(SYSTEM_ADMIN));
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_GUEST));
+        doReturn(true)
+                .when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
+
+        mFragment.updateUserList();
+
+        verify(mAddGuestPreference).setVisible(true);
+        verify(mAddGuestPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_addUserDisallowedByAdmin_refactoringEnabled_shouldShowPrefDisabledByAdmin() {
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(DPC_ADMIN));
+        doReturn(true).when(mAddUserPreference).isEnabled();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setDisabledByAdmin(DPC_ADMIN);
+    }
+
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_addUserDisallowedByAdmin_refactoringEnabled_supervisionEnabled_shouldShowPrefDisabledByAdmin() {
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(DPC_ADMIN));
+        doReturn(true).when(mAddUserPreference).isEnabled();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_addUserDisallowedByAdmin_refactoringDisabled_shouldShowPrefDisabledByAdmin() {
         RestrictedLockUtils.EnforcedAdmin enforcedAdmin = mock(
                 RestrictedLockUtils.EnforcedAdmin.class);
 
@@ -638,6 +1001,25 @@ public class UserSettingsTest {
 
         verify(mAddUserPreference).setDisabledByAdmin(enforcedAdmin);
     }
+
+    @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_addUserDisallowedByAdmin_refactoringDisabled_supervisionEnabled_shouldShowPrefDisabledByAdmin() {
+        RestrictedLockUtils.EnforcedAdmin enforcedAdmin = mock(
+                RestrictedLockUtils.EnforcedAdmin.class);
+
+        mUserCapabilities.mEnforcedAdmin = enforcedAdmin;
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        doReturn(true).when(mAddUserPreference).isEnabled();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
     @Test
     public void updateUserList_cannotAddUserButCanSwitchUser_shouldNotShowAddUser() {
         mUserCapabilities.mCanAddUser = false;
@@ -654,6 +1036,23 @@ public class UserSettingsTest {
         mFragment.updateUserList();
 
         verify(mAddGuestPreference).setVisible(false);
+    }
+
+    @Test
+    public void updateUserList_userIsNotGuest_shouldHideGuestPreferences() {
+        ShadowUserManager.getShadow().setSupportsMultipleUsers(true);
+        mUserCapabilities.mIsGuest = false;
+        givenUsers(getAdminUser(true));
+
+        mFragment.updateUserList();
+
+        verify(mFragment.mGuestCategory).setVisible(false);
+        verify(mFragment.mGuestResetPreference).setVisible(false);
+        verify(mFragment.mGuestExitPreference).setVisible(false);
+
+        List<String> niks = UserSettings.SEARCH_INDEX_DATA_PROVIDER.getNonIndexableKeysFromXml(
+                mContext, com.android.settings.R.xml.user_settings, false);
+        assertThat(niks).containsAtLeast("guest_exit", "guest_reset", "remove_guest_on_exit");
     }
 
     @Test
@@ -728,6 +1127,7 @@ public class UserSettingsTest {
     @Test
     public void updateUserList_existingGuest_shouldAddGuestUserPreference() {
         givenUsers(getAdminUser(true), getGuest(false));
+        mUserCapabilities.mUserSwitchingUiEnabled = true;
 
         mFragment.updateUserList();
 
@@ -747,6 +1147,7 @@ public class UserSettingsTest {
     @Test
     public void updateUserList_existingSecondaryUser_shouldAddSecondaryUserPreference() {
         givenUsers(getAdminUser(true), getSecondaryUser(false));
+        mUserCapabilities.mIsAdmin = true;
 
         mFragment.updateUserList();
 
@@ -782,6 +1183,7 @@ public class UserSettingsTest {
     @Test
     public void updateUserList_existingSecondaryUser_shouldAddSecondaryUser_MultiUserIsEnabled() {
         givenUsers(getAdminUser(true), getSecondaryUser(false));
+        mUserCapabilities.mIsAdmin = true;
 
         mFragment.updateUserList();
 
@@ -805,9 +1207,10 @@ public class UserSettingsTest {
     }
 
     @Test
-    public void updateUserList_existingRestrictedUser_shouldAddRestrictedUserPreference() {
+    public void updateUserList_existingRestrictedUserSetUp_shouldAddRestrictedUserPreference() {
         givenUsers(getAdminUser(true), getRestrictedUser(false));
-
+        Settings.Secure.putIntForUser(mContext.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 1, INACTIVE_RESTRICTED_USER_ID);
         mFragment.updateUserList();
 
         ArgumentCaptor<UserPreference> captor = ArgumentCaptor.forClass(UserPreference.class);
@@ -838,9 +1241,10 @@ public class UserSettingsTest {
     }
 
     @Test
-    public void updateUserList_uninitializedRestrictedUser_shouldAddUserPreference() {
+    public void updateUserList_restrictedUserNotSetup_shouldAddUserPreference() {
         UserInfo restrictedUser = getRestrictedUser(false);
-        removeFlag(restrictedUser, UserInfo.FLAG_INITIALIZED);
+        Settings.Secure.putIntForUser(mContext.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 0, restrictedUser.id);
         givenUsers(getAdminUser(true), restrictedUser);
         doReturn(SWITCHABILITY_STATUS_OK).when(mUserManager).getUserSwitchability();
         mUserCapabilities.mDisallowSwitchUser = false;
@@ -862,10 +1266,11 @@ public class UserSettingsTest {
     }
 
     @Test
-    public void updateUserList_guestWithoutInitializedFlag_shouldNotSetSummary() {
+    public void updateUserList_guestSetupNotComplete_shouldNotSetSummary() {
         UserInfo guest = getGuest(false);
-        removeFlag(guest, UserInfo.FLAG_INITIALIZED);
         givenUsers(getAdminUser(true), guest);
+        Settings.Secure.putIntForUser(mContext.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 0, guest.id);
 
         mFragment.updateUserList();
 
@@ -878,9 +1283,10 @@ public class UserSettingsTest {
     }
 
     @Test
-    public void updateUserList_activeUserWithoutInitializedFlag_shouldNotSetSummary() {
+    public void updateUserList_activeUserSetupNotComplete_shouldNotSetSummary() {
         UserInfo activeUser = getSecondaryUser(true);
-        removeFlag(activeUser, UserInfo.FLAG_INITIALIZED);
+        Settings.Secure.putIntForUser(mContext.getContentResolver(),
+                Settings.Secure.USER_SETUP_COMPLETE, 0, activeUser.id);
         givenUsers(activeUser);
 
         mFragment.updateUserList();
@@ -954,80 +1360,6 @@ public class UserSettingsTest {
         assertThat(adminPref).isSameInstanceAs(mMePreference);
         assertThat(adminPref.shouldHideSecondTarget()).isFalse();
         assertThat(secondaryPref.shouldHideSecondTarget()).isTrue();
-    }
-
-    @Test
-    @EnableFlags(FLAG_HIDE_USER_LIST_FOR_NON_ADMINS)
-    public void
-            updateUserList_nonAdminUsersWithSwitchingDisabledAndFeatureEnabled_userListIsHidden() {
-        SettingsShadowResources.overrideResource(
-                com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen, true);
-        mUserCapabilities.mIsAdmin = false;
-        givenUsers(getAdminUser(false), getSecondaryUser(true));
-
-        mFragment.updateUserList();
-
-        ArgumentCaptor<UserPreference> captor = ArgumentCaptor.forClass(UserPreference.class);
-        verify(mFragment.mUserListCategory, times(1)).addPreference(captor.capture());
-
-        UserPreference secondaryPref = captor.getAllValues().get(0);
-        assertThat(secondaryPref).isSameInstanceAs(mMePreference);
-    }
-
-    @Test
-    @EnableFlags(FLAG_HIDE_USER_LIST_FOR_NON_ADMINS)
-    public void updateUserList_adminUsersWithSwitchingDisabledAndFeatureEnabled_userListIsShown() {
-        SettingsShadowResources.overrideResource(
-                com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen, true);
-        mUserCapabilities.mIsAdmin = true;
-        givenUsers(getAdminUser(true), getSecondaryUser(false));
-
-        mFragment.updateUserList();
-
-        ArgumentCaptor<UserPreference> captor = ArgumentCaptor.forClass(UserPreference.class);
-        verify(mFragment.mUserListCategory, times(2)).addPreference(captor.capture());
-
-        List<UserPreference> userPrefs = captor.getAllValues();
-        UserPreference adminPref = userPrefs.get(0);
-        UserPreference secondaryPref = userPrefs.get(1);
-
-        assertThat(userPrefs.size()).isEqualTo(2);
-        assertThat(adminPref).isSameInstanceAs(mMePreference);
-        assertThat(secondaryPref.getUserId()).isEqualTo(INACTIVE_SECONDARY_USER_ID);
-        assertThat(secondaryPref.getTitle()).isEqualTo(SECONDARY_USER_NAME);
-        assertThat(secondaryPref.getIcon()).isNotNull();
-        assertThat(secondaryPref.getKey()).isEqualTo("id=" + INACTIVE_SECONDARY_USER_ID);
-        assertThat(secondaryPref.isEnabled()).isEqualTo(true);
-        assertThat(secondaryPref.isSelectable()).isEqualTo(true);
-        assertThat(secondaryPref.getOnPreferenceClickListener()).isSameInstanceAs(mFragment);
-    }
-
-    @Test
-    @DisableFlags(FLAG_HIDE_USER_LIST_FOR_NON_ADMINS)
-    public void
-            updateUserList_nonAdminUsersWithSwitchingDisabledAndFeatureDisabled_userListIsShown() {
-        SettingsShadowResources.overrideResource(
-                com.android.internal.R.bool.config_userSwitchingMustGoThroughLoginScreen, true);
-        mUserCapabilities.mIsAdmin = false;
-        givenUsers(getAdminUser(false), getSecondaryUser(true));
-
-        mFragment.updateUserList();
-
-        ArgumentCaptor<UserPreference> captor = ArgumentCaptor.forClass(UserPreference.class);
-        verify(mFragment.mUserListCategory, times(2)).addPreference(captor.capture());
-
-        List<UserPreference> userPrefs = captor.getAllValues();
-        UserPreference secondaryPref = userPrefs.get(0);
-        UserPreference adminPref = userPrefs.get(1);
-
-        assertThat(secondaryPref).isSameInstanceAs(mMePreference);
-        assertThat(adminPref.getUserId()).isEqualTo(INACTIVE_ADMIN_USER_ID);
-        assertThat(adminPref.getTitle()).isEqualTo(ADMIN_USER_NAME);
-        assertThat(adminPref.getIcon()).isNotNull();
-        assertThat(adminPref.getKey()).isEqualTo("id=" + INACTIVE_ADMIN_USER_ID);
-        assertThat(adminPref.isEnabled()).isEqualTo(true);
-        assertThat(adminPref.isSelectable()).isEqualTo(true);
-        assertThat(adminPref.getOnPreferenceClickListener()).isSameInstanceAs(mFragment);
     }
 
     @Test
@@ -1150,6 +1482,45 @@ public class UserSettingsTest {
         verify(mUserManager).getUsers();
     }
 
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUserByAdmin_sessionUpdates_setsRestriction() {
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = true;
+        mUserCapabilities.mEnforcedAdmin = mock(RestrictedLockUtils.EnforcedAdmin.class);
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(SYSTEM_ADMIN));
+        doReturn(true).when(mUserManager).canAddMoreUsers(anyString());
+        doReturn(SWITCHABILITY_STATUS_OK).when(mUserManager).getUserSwitchability();
+        doReturn(true).when(mAddUserPreference).isEnabled();
+
+        mFragment.updateUserList();
+
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    @Test
+    public void updateUserList_disallowAddUserBySystem_sessionUpdates_setsRestriction() {
+        givenUsers(getAdminUser(true));
+        mUserCapabilities.mCanAddGuest = true;
+        mUserCapabilities.mCanAddUser = false;
+        mUserCapabilities.mDisallowAddUser = true;
+        mUserCapabilities.mDisallowAddUserSetByAdmin = false;
+        mUserCapabilities.mDisallowAddUserRestrictionEnforcementInfo =
+                new PolicyEnforcementInfo(List.of(SYSTEM_ADMIN));
+        doReturn(true).when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_GUEST));
+        doReturn(true).when(mUserManager).canAddMoreUsers(eq(UserManager.USER_TYPE_FULL_SECONDARY));
+
+        mFragment.updateUserList();
+
+        verify(mAddGuestPreference).setVisible(true);
+        verify(mAddGuestPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+        verify(mAddUserPreference).setVisible(true);
+        verify(mAddUserPreference).setUserRestriction(UserManager.DISALLOW_ADD_USER);
+    }
+
     private void setConfigSupervisedUserCreationPackage(String value) {
         SettingsShadowResources.overrideResource(
                 com.android.internal.R.string.config_supervisedUserCreationPackage,
@@ -1226,5 +1597,4 @@ public class UserSettingsTest {
                 UserInfo.FLAG_FULL | UserInfo.FLAG_INITIALIZED | UserInfo.FLAG_GUEST,
                 UserManager.USER_TYPE_FULL_GUEST);
     }
-
 }

@@ -16,6 +16,7 @@
 package com.android.settings.location;
 
 import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
@@ -25,6 +26,7 @@ import android.content.Context;
 import android.os.Bundle;
 
 import com.android.settings.SettingsActivity;
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.widget.SettingsMainSwitchBar;
 
 import org.junit.Before;
@@ -39,6 +41,7 @@ import org.robolectric.annotation.Config;
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {
         com.android.settings.testutils.shadow.ShadowFragment.class,
+        com.android.settings.testutils.shadow.ShadowUserManager.class,
 })
 public class LocationSettingsTest {
 
@@ -55,6 +58,7 @@ public class LocationSettingsTest {
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
+        FakeFeatureFactory.setupForTest();
         mContext = RuntimeEnvironment.application;
         mLocationSettings = spy(new LocationSettings());
         doReturn(mActivity).when(mLocationSettings).getActivity();
@@ -68,5 +72,20 @@ public class LocationSettingsTest {
         mLocationSettings.onActivityCreated(new Bundle());
 
         verify(mSwitchBar).show();
+    }
+
+    @Test
+    public void onCreate_hsuMode_locationSettingsLoaded() {
+        // Verify that when headless system user mode is enabled, the settings page
+        // loads successfully and handles HSU apps correctly within Location settings.
+        com.android.settings.testutils.shadow.ShadowUserManager.getShadow()
+                .setHeadlessSystemUserMode(true);
+
+        mLocationSettings.onAttach(mContext);
+        mLocationSettings.onCreate(new Bundle());
+
+        // As long as the creation doesn't crash or finish immediately,
+        // the LocationSettings are properly surfacing the UI elements.
+        verify(mActivity, never()).finish();
     }
 }

@@ -49,6 +49,8 @@ public class NotificationAssistantDialogFragmentTest {
     private NotificationAssistantDialogFragment mDialogFragment;
     @Mock
     private FragmentActivity mActivity;
+    @Mock
+    private NotificationAssistantPreferenceController mPreferenceController;
 
     ComponentName mComponentName = new ComponentName("a", "b");
 
@@ -57,17 +59,16 @@ public class NotificationAssistantDialogFragmentTest {
         MockitoAnnotations.initMocks(this);
         mContext = spy(RuntimeEnvironment.application);
         mDialogFragment =
-                spy(NotificationAssistantDialogFragment.newInstance(mFragment, mComponentName));
+                spy(new NotificationAssistantDialogFragment(
+                        mFragment, mComponentName, mPreferenceController));
         doReturn(mActivity).when(mDialogFragment).getActivity();
         doReturn(mContext).when(mDialogFragment).getContext();
-
     }
-
 
     @Test
     public void testClickOK_callEnableNAS() {
         mDialogFragment.onClick(null, DialogInterface.BUTTON_POSITIVE);
 
-        verify(mFragment, times(1)).enableNAS(eq(mComponentName));
+        verify(mPreferenceController, times(1)).setNotificationAssistantGranted(eq(mComponentName));
     }
 }

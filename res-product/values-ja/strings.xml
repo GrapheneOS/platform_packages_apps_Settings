@@ -27,28 +27,32 @@
     <string name="bluetooth_footer_mac_message" product="desktop" msgid="8944917742814573320">"デバイスの Bluetooth アドレス: <xliff:g id="BLUETOOTH_MAC_ADDRESS">%1$s</xliff:g>"</string>
     <string name="bluetooth_ask_discovery" product="tablet" msgid="7430581669309228387">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間他の Bluetooth デバイスにこのタブレットを表示しようとしています。"</string>
     <string name="bluetooth_ask_discovery" product="default" msgid="3947027393224406367">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間他の Bluetooth デバイスにこのスマートフォンを表示しようとしています。"</string>
-    <string name="bluetooth_ask_discovery" product="desktop" msgid="5960803243956876943">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間他の Bluetooth デバイスにこのデバイスを表示しようとしています。"</string>
+    <string name="bluetooth_ask_discovery" product="desktop" msgid="3067808499809072108">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間他の Bluetooth デバイスにこのデバイスを表示しようとしています。"</string>
     <string name="bluetooth_ask_discovery_no_name" product="tablet" msgid="440976482246291783">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間他の Bluetooth デバイスにこのタブレットを表示しようとしています。"</string>
     <string name="bluetooth_ask_discovery_no_name" product="default" msgid="5164413774312648842">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間他の Bluetooth デバイスにこのスマートフォンを表示しようとしています。"</string>
-    <string name="bluetooth_ask_discovery_no_name" product="desktop" msgid="3353426051482286017">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間他の Bluetooth デバイスにこのデバイスを表示しようとしています。"</string>
+    <string name="bluetooth_ask_discovery_no_name" product="desktop" msgid="1777937067593913629">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間他の Bluetooth デバイスにこのデバイスを表示しようとしています。"</string>
     <string name="bluetooth_ask_lasting_discovery" product="tablet" msgid="750347558570909906">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が他の Bluetooth デバイスにこのタブレットを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_lasting_discovery" product="default" msgid="5844129004156080891">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が他の Bluetooth デバイスにこのスマートフォンを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
-    <string name="bluetooth_ask_lasting_discovery" product="desktop" msgid="3887794644497572519">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が他の Bluetooth デバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
+    <string name="bluetooth_ask_lasting_discovery" product="desktop" msgid="3640979928435371509">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が他の Bluetooth デバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_lasting_discovery_no_name" product="tablet" msgid="1062185767225450964">"アプリが他の Bluetooth デバイスにこのタブレットを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_lasting_discovery_no_name" product="default" msgid="7909547303183236140">"アプリが他の Bluetooth デバイスにこのスマートフォンを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_lasting_discovery_no_name" product="desktop" msgid="6517618973665289643">"アプリが他の Bluetooth デバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_enablement_and_discovery" product="tablet" msgid="6187874232925632790">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのタブレットを表示しようとしています。"</string>
     <string name="bluetooth_ask_enablement_and_discovery" product="default" msgid="1018495685727482700">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのスマートフォンを表示しようとしています。"</string>
-    <string name="bluetooth_ask_enablement_and_discovery" product="desktop" msgid="4841837610815256531">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。"</string>
+    <string name="bluetooth_ask_enablement_and_discovery" product="desktop" msgid="3963663600685390857">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が <xliff:g id="TIMEOUT">%2$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。"</string>
     <string name="bluetooth_ask_enablement_and_discovery_no_name" product="tablet" msgid="3469927640700478737">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのタブレットを表示しようとしています。"</string>
     <string name="bluetooth_ask_enablement_and_discovery_no_name" product="default" msgid="4847493437698663706">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのスマートフォンを表示しようとしています。"</string>
-    <string name="bluetooth_ask_enablement_and_discovery_no_name" product="desktop" msgid="2660699995682598369">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。"</string>
+    <string name="bluetooth_ask_enablement_and_discovery_no_name" product="desktop" msgid="4200605722063705557">"アプリが <xliff:g id="TIMEOUT">%1$d</xliff:g> 秒間 Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。"</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery" product="tablet" msgid="487436507630570730">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が Bluetooth を ON にして他のデバイスにこのタブレットを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery" product="default" msgid="5169934906530139494">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が Bluetooth を ON にして他のデバイスにこのスマートフォンを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
-    <string name="bluetooth_ask_enablement_and_lasting_discovery" product="desktop" msgid="2790161567276762264">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
+    <string name="bluetooth_ask_enablement_and_lasting_discovery" product="desktop" msgid="6083859715114907587">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」が Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="tablet" msgid="505214056751470551">"アプリが Bluetooth を ON にして他のデバイスにこのタブレットを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
     <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="default" msgid="6187216564831513193">"アプリが Bluetooth を ON にして他のデバイスにこのスマートフォンを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
-    <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="desktop" msgid="5587751002247136990">"アプリが Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
+    <string name="bluetooth_ask_enablement_and_lasting_discovery_no_name" product="desktop" msgid="1296067140931944135">"アプリが Bluetooth を ON にして他のデバイスにこのデバイスを表示しようとしています。これは後から Bluetooth の設定で変更できます。"</string>
+    <string name="bluetooth_hearing_device_input_routing_builtin_option" product="default" msgid="604940407490893699">"このスマートフォンのマイク"</string>
+    <string name="bluetooth_hearing_device_input_routing_builtin_option" product="desktop" msgid="899174913125357494">"このデバイスのマイク"</string>
+    <string name="bluetooth_audio_routing_summary" product="default" msgid="7087659154407454242">"補聴器またはスマートフォンのスピーカーに音を転送します"</string>
+    <string name="bluetooth_audio_routing_summary" product="desktop" msgid="4537882886747949240">"補聴器またはデバイスのスピーカーに音を転送します"</string>
     <string name="encryption_and_credential_settings_summary" product="default" msgid="3741475436042800617">"スマートフォンの暗号化"</string>
     <string name="encryption_and_credential_settings_summary" product="tablet" msgid="2220021007677215054">"デバイスの暗号化"</string>
     <string name="encryption_and_credential_settings_summary" product="desktop" msgid="2220021007677215054">"デバイスの暗号化"</string>
@@ -123,6 +127,26 @@
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="tablet" msgid="6983939010814873996"></string>
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="device" msgid="6983939010814873996"></string>
     <string name="security_settings_face_enroll_introduction_control_consent_message" product="desktop" msgid="6983939010814873996"></string>
+    <string name="security_settings_face_enroll_introduction_message_unlock_disabled" product="default" msgid="8906620058505772369">"顔認証を使用して、スマートフォンのロック解除や購入の承認を行うことができます。\n\n注: このデバイスのロック解除に顔認証を使用することはできません。詳しくは、組織の管理者にお問い合わせください。"</string>
+    <string name="security_settings_face_enroll_introduction_message_unlock_disabled" product="desktop" msgid="8527453843561896568">"顔認証を使用して、デバイスのロック解除や購入の承認を行うことができます。\n\n注: このデバイスのロック解除に顔認証を使用することはできません。詳しくは、組織の管理者にお問い合わせください。"</string>
+    <string name="security_settings_face_enroll_introduction_message_setup" product="default" msgid="5667326364825190475">"顔認証を使用して、スマートフォンのロック解除、購入の許可、アプリへのログインを行うことができます"</string>
+    <string name="security_settings_face_enroll_introduction_message_setup" product="desktop" msgid="8153291564425666563">"顔認証を使用して、デバイスのロック解除、購入の承認、アプリへのログインを行うことができます"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body" product="default" msgid="827881183869443564">"現在の顔モデルを削除して顔認証をもう一度設定してください。\n\n顔モデルは安全かつ完全に削除されます。\n\n削除後に、スマートフォンのロック解除やアプリでの認証を行うには、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body" product="desktop" msgid="3033159905539587695">"現在の顔モデルを削除して顔認証によるロック解除をもう一度設定してください。\n\n顔モデルは安全かつ完全に削除されます。\n\n削除後に、デバイスのロック解除やアプリでの認証を行うには、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body_fingerprint" product="default" msgid="657898108282284896">"現在の顔モデルを削除して顔認証をもう一度設定してください。\n\n顔モデルは安全かつ完全に削除されます。\n\n削除後に、スマートフォンのロック解除やアプリでの認証を行うには、指紋、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_body_fingerprint" product="desktop" msgid="4773722047433370821">"現在の顔モデルを削除して顔認証によるロック解除をもう一度設定してください。\n\n顔モデルは安全かつ完全に削除されます。\n\n削除後に、デバイスのロック解除やアプリでの認証を行うには、指紋、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_settings_require_attention_details" product="default" msgid="9055569538299306139">"スマートフォンのロックを解除する際に、目を開いていることを確認します"</string>
+    <string name="security_settings_face_settings_require_attention_details" product="desktop" msgid="6708465338217767003">"デバイスのロックを解除する際に、目を開いていることを確認します"</string>
+    <string name="security_settings_face_settings_remove_dialog_details" product="default" msgid="631912351020557148">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、スマートフォンのロック解除やアプリでの認証を行うには、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_settings_remove_dialog_details" product="desktop" msgid="6371830907687898599">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、デバイスのロック解除やアプリでの認証を行うには、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_settings_remove_dialog_details_convenience" product="default" msgid="4067458308624865583">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、スマートフォンのロックを解除するには、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_settings_remove_dialog_details_convenience" product="desktop" msgid="8773532142993444478">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、デバイスのロックを解除するには、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint" product="default" msgid="3697170798827306695">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、スマートフォンのロック解除やアプリでの認証を行うには、指紋、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint" product="desktop" msgid="540277269419613514">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、デバイスのロック解除やアプリでの認証を行うには、指紋、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint_conv" product="default" msgid="7229672458856399521">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、スマートフォンのロックを解除するには、指紋、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_remove_dialog_details_fingerprint_conv" product="desktop" msgid="2106529501669220799">"顔モデルは安全かつ完全に削除されます。\n\n削除後に、デバイスのロックを解除するには、指紋、PIN、パターン、パスワードのいずれかが必要になります。"</string>
+    <string name="security_settings_face_settings_context_subtitle" product="default" msgid="1322898999413079369">"顔認証を使用してスマートフォンのロックを解除できます"</string>
+    <string name="security_settings_face_settings_context_subtitle" product="desktop" msgid="2969929877374962497">"顔認証でデバイスのロックを解除する"</string>
     <string name="security_settings_face_settings_footer" product="default" msgid="3036403896485044957">"顔を使って、スマートフォンのロック解除やアプリでの認証（ログインや購入の承認など）を行います。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nスマートフォンに無意識に顔を向けても、ロックが解除されることがあります。\n\nスマートフォンを顔に近づけられた場合、他のユーザーによってスマートフォンのロックが解除されることがあります。\n\n双子など、あなたによく似た人でもスマートフォンのロックが解除されることがあります。"</string>
     <string name="security_settings_face_settings_footer" product="tablet" msgid="3467711032275909082">"顔を使って、タブレットのロック解除やアプリでの認証（ログインや購入の承認など）を行います。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nタブレットに無意識に顔を向けても、ロックが解除されることがあります。\n\nタブレットを顔に近づけられた場合、他のユーザーによってタブレットのロックが解除されることがあります。\n\n双子など、あなたによく似た人でもタブレットのロックが解除されることがあります。"</string>
     <string name="security_settings_face_settings_footer" product="device" msgid="6237815625247917310">"顔を使って、デバイスのロック解除やアプリでの認証（ログインや購入の承認など）を行います。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nデバイスに無意識に顔を向けても、ロックが解除されることがあります。\n\nデバイスを顔に近づけられた場合、他のユーザーによってデバイスのロックが解除されることがあります。\n\n双子など、あなたによく似た人でもデバイスのロックが解除されることがあります。"</string>
@@ -139,6 +163,7 @@
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="tablet" msgid="6790505667764631343">"顔認証を使用して、タブレットのロック解除や本人確認（アプリへのログインや購入の承認など）を行います。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nタブレットに無意識に顔を向けても、ロックが解除されることがあります。\n\n目を閉じているときでもタブレットを顔に近づけられた場合、他のユーザーによってタブレットのロックが解除されることがあります。\n\n双子など、あなたによく似た人でもタブレットのロックを解除されることがあります。"</string>
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="device" msgid="7858917821957779752">"顔認証を使用して、デバイスのロック解除や本人確認（アプリへのログインや購入の承認など）を行います。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nデバイスに無意識に顔を向けても、ロックが解除されることがあります。\n\n目を閉じているときでもデバイスを顔に近づけられた場合、他のユーザーによってデバイスのロックが解除されることがあります。\n\n双子など、あなたによく似た人でもデバイスのロックを解除されることがあります。"</string>
     <string name="security_settings_face_settings_footer_class3_attention_not_supported" product="desktop" msgid="7858917821957779752">"顔認証を使用して、デバイスのロック解除や本人確認（アプリへのログインや購入の承認など）を行います。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nデバイスに無意識に顔を向けても、ロックが解除されることがあります。\n\n目を閉じているときでもデバイスを顔に近づけられた場合、他のユーザーによってデバイスのロックが解除されることがあります。\n\n双子など、あなたによく似た人でもデバイスのロックを解除されることがあります。"</string>
+    <string name="security_settings_face_footer_description_class3" product="default" msgid="3460502249540215759"></string>
     <string name="security_settings_fingerprint_enroll_introduction_v3_message" msgid="2145273491174234191">"指紋を使って <xliff:g id="DEVICENAME">%s</xliff:g> のロック解除や本人確認（アプリへのログインや購入の承認など）を行えるようにします。"</string>
     <string name="security_settings_fingerprint_enroll_introduction_consent_message" product="default" msgid="5101253231118659496">"お子様に、指紋を使ってスマートフォンのロック解除や本人確認を行うことを許可します。アプリへのログインや購入の承認などに顔を使用できるようになります。"</string>
     <string name="security_settings_fingerprint_enroll_introduction_consent_message" product="tablet" msgid="3063978167545799342">"指紋を使ってタブレットのロック解除や本人確認を行うことをお子様に許可します。アプリへのログインや購入の承認などの際に利用できます。"</string>
@@ -164,22 +189,108 @@
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="tablet" msgid="8772005555323461143">"あなたとお子様はいつでも [設定] で指紋の画像や指紋モデルを削除したり指紋認証を OFF にしたりできます。指紋の画像と指紋モデルは、削除するまでタブレットに保存されたままになります。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="device" msgid="7254955922685507093">"あなたとお子様はいつでも [設定] で指紋の画像や指紋モデルを削除したり指紋認証を OFF にしたりできます。指紋の画像と指紋モデルは、削除するまでデバイスに保存されたままになります。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_4" product="desktop" msgid="7254955922685507093">"あなたとお子様はいつでも [設定] で指紋の画像や指紋モデルを削除したり指紋認証を OFF にしたりできます。指紋の画像と指紋モデルは、削除するまでデバイスに保存されたままになります。"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="default" msgid="6272159089589340181">"誰かがスマートフォンをあなたの指に近づけた場合など、意図せずスマートフォンのロックが解除されることがあります。"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="tablet" msgid="2420109998272019149">"あなたの指にタブレットを近づけられた場合など、意図せずタブレットのロックが解除されることがあります。"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="device" msgid="5915844445830045866">"あなたの指にデバイスを近づけられた場合など、意図せずデバイスのロックが解除されることがあります。"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="desktop" msgid="5915844445830045866">"あなたの指にデバイスを近づけられた場合など、意図せずデバイスのロックが解除されることがあります。"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="default" msgid="6838578698434849838">"誰かがスマートフォンをあなたの指に近づけた場合など、意図せずスマートフォンのロックが解除されることがあります"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="tablet" msgid="7796353046744228477">"誰かがタブレットをあなたの指に近づけた場合など、意図せずタブレットのロックが解除されることがあります"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="device" msgid="5075445491909690772">"誰かがデバイスをあなたの指に近づけた場合など、意図せずデバイスのロックが解除されることがあります"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_5" product="desktop" msgid="5075445491909690772">"誰かがデバイスをあなたの指に近づけた場合など、意図せずデバイスのロックが解除されることがあります"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="default" msgid="6556725426776167791">"お子様の指にスマートフォンを近づけられた場合など、意図せずお子様のスマートフォンのロックが解除されることがあります。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="tablet" msgid="5156581794964551571">"お子様の指にタブレットを近づけられた場合など、意図せずお子様のタブレットのロックが解除されることがあります。"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="device" msgid="8309101436391515400">"お子様の指にデバイスを近づけられた場合など、意図せずお子様のデバイスのロックが解除されることがあります。"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="8309101436391515400">"お子様の指にデバイスを近づけられた場合など、意図せずお子様のデバイスのロックが解除されることがあります。"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_5" product="desktop" msgid="3290957139576559580">"お子様の指にセンサーを近づけられた場合など、意図せずお子様のデバイスのロックが解除されることがあります。\n\n指紋認証を正しく機能させるために、指紋認証センサーに汚れやゴミが付着していないことを確認してください。"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="tablet" msgid="5074447304036758639">"指紋を使ってタブレットのロック解除や本人確認（アプリへのログインなど）を行えるようになります。"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="device" msgid="7398339851724524558">"指紋を使ってデバイストのロック解除や本人確認（アプリへのログインなど）を行えるようにします。"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="default" msgid="5376408603508393038">"指紋を使ってスマートフォンのロック解除や本人確認（アプリへのログインなど）を行えるようにします。"</string>
     <string name="security_settings_fingerprint_v2_home_screen_text" product="desktop" msgid="7398339851724524558">"指紋を使ってデバイストのロック解除や本人確認（アプリへのログインなど）を行えるようにします。"</string>
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="default" msgid="8536395298073746085">"指紋認証を使用して、スマートフォンのロック解除や購入の承認を行うことができます。\n\n注: このデバイスのロック解除に指紋認証を使用することはできません。詳しくは、組織の管理者にお問い合わせください。"</string>
+    <string name="security_settings_fingerprint_enroll_introduction_message_unlock_disabled" product="desktop" msgid="1449873608291132102">"指紋認証を使用して、デバイスのロック解除や購入の承認を行うことができます。\n\n注: このデバイスのロック解除に指紋認証を使用することはできません。詳しくは、組織の管理者にお問い合わせください。"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_message" product="default" msgid="548895260855476885">"ウォッチ認証を使用すると、指が濡れているときや顔が認識されないときなどでも、このスマートフォンをロック解除できます。\n\nスマートウォッチでスマートフォンをロック解除する手順は次のとおりです。"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_message" product="desktop" msgid="6975912914017982596">"ウォッチ認証を使用すると、指が濡れているときや顔が認識されないときなどでも、このデバイスをロック解除できます。\n\nスマートウォッチからこのデバイスをロック解除する手順は次のとおりです。"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_lock_open" product="default" msgid="5036235531555790028">"スマートウォッチをロック解除し、手首に着けて、このスマートフォンに近づける必要があります。すでに着けている場合は、スマートウォッチを再びロック解除する必要はありません。"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_lock_open" product="desktop" msgid="4379534816294081846">"スマートウォッチをロック解除し、手首に着けて、このデバイスに近づける必要があります。すでに着けている場合は、スマートウォッチを再びロック解除する必要はありません。"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_notifications" product="default" msgid="8236871030056883849">"このスマートフォンがロック解除されると、スマートウォッチに通知が届きます。意図せずロック解除された場合は、通知をタップしてスマートフォンをもう一度ロックしてください。"</string>
+    <string name="security_settings_remoteauth_enroll_introduction_info_notifications" product="desktop" msgid="1186235463250896267">"このデバイスがロック解除されると、スマートウォッチに通知が届きます。意図せずロック解除された場合は、通知をタップしてデバイスをもう一度ロックしてください。"</string>
+    <string name="security_settings_remoteauth_enroll_finish_description" product="default" msgid="553477510982159386">"ロック画面で上にスワイプするか通知をタップして、スマートウォッチからスマートフォンをロック解除できるようになりました"</string>
+    <string name="security_settings_remoteauth_enroll_finish_description" product="desktop" msgid="7745250450395684994">"ロック画面で上にスワイプするか通知をタップして、スマートウォッチからデバイスをロック解除できるようになりました"</string>
+    <string name="security_settings_remoteauth_settings_description" product="default" msgid="507676718189793752">"スマートフォンのロック画面で上にスワイプするか通知をタップした際に、スマートウォッチでロック解除できます"</string>
+    <string name="security_settings_remoteauth_settings_description" product="desktop" msgid="4266751960630500666">"ロック画面で上にスワイプするか通知をタップして、スマートウォッチからデバイスをロック解除できます"</string>
+    <string name="security_settings_remoteauth_settings_info_footer" product="default" msgid="7176165099467997157">"ウォッチ認証を使用するには、スマートウォッチがロック解除されていること、手首に装着されていること、このスマートフォンの近くにあること、このスマートフォンと接続済みであることが必要です。接続が中断された場合、ウォッチ認証を使用するにはスマートフォンをロック解除する必要があります。\n\n注意事項:\n一度にセットアップできるスマートウォッチは 1 つだけです。他のスマートウォッチを追加するには、セットアップ済みのスマートウォッチを削除してください。"</string>
+    <string name="security_settings_remoteauth_settings_info_footer" product="desktop" msgid="4888346924492807836">"ウォッチ認証を使用するには、スマートウォッチがロック解除されていること、手首に装着されていること、このデバイスの近くにあること、このデバイスと接続済みであることが必要です。接続が中断された場合、ウォッチ認証を使用するにはデバイスをロック解除する必要があります。\n\n注意事項:\n一度にセットアップできるスマートウォッチは 1 つだけです。他のスマートウォッチを追加するには、セットアップ済みのスマートウォッチを削除してください。"</string>
     <string name="biometric_settings_hand_back_to_guardian" product="tablet" msgid="9034560319613439593">"タブレットを保護者に渡してください"</string>
     <string name="biometric_settings_hand_back_to_guardian" product="device" msgid="2149647165743006307">"デバイスを保護者に渡してください"</string>
     <string name="biometric_settings_hand_back_to_guardian" product="default" msgid="2060265104488529949">"スマートフォンを保護者に渡してください"</string>
     <string name="biometric_settings_hand_back_to_guardian" product="desktop" msgid="2149647165743006307">"デバイスを保護者に渡してください"</string>
+    <string name="biometric_settings_intro_with_activeunlock" product="default" msgid="8858463763101227881">"顔認証と指紋認証を設定した場合、マスク着用時や暗い場所にいるときは指紋認証が求められます。\n\nウォッチ認証を使用すると、指が濡れているときや顔が認識されないときなどでも、スマートフォンをロック解除できます。"</string>
+    <string name="biometric_settings_intro_with_activeunlock" product="desktop" msgid="8647938561672414067">"顔認証によるロック解除と指紋認証を設定した場合、マスク着用時や暗い場所にいるときは指紋認証が求められます。\n\nウォッチ認証を使用すると、指が濡れているときや顔が認識されないときなどでも、デバイスをロック解除できます。"</string>
+    <string name="biometric_settings_intro_with_fingerprint" product="default" msgid="7057949977059277103">"ウォッチ認証を使用すると、指紋が認識されないときなどでも、スマートフォンをロック解除できます。"</string>
+    <string name="biometric_settings_intro_with_fingerprint" product="desktop" msgid="3405074735777726953">"ウォッチ認証を使用すると、指紋が認識されないときなどでも、デバイスをロック解除できます。"</string>
+    <string name="biometric_settings_intro_with_face" product="default" msgid="2726655588847229283">"ウォッチ認証を使用すると、顔が認識されないときなどでも、スマートフォンをロック解除できます。"</string>
+    <string name="biometric_settings_intro_with_face" product="desktop" msgid="1265319569297304712">"ウォッチ認証を使用すると、顔が認識されないときなどでも、デバイスをロック解除できます。"</string>
+    <string name="biometric_settings_intro" product="default" msgid="1110080686857635531">"顔認証と指紋認証を設定した場合、マスク着用時や暗い場所にいるときは指紋認証が求められます"</string>
+    <string name="biometric_settings_intro" product="desktop" msgid="5958563780867026412">"顔認証によるロック解除と指紋認証を設定した場合、マスク着用時や暗い場所にいるときは指紋認証が求められます"</string>
+    <string name="biometric_settings_use_biometric_unlock_phone" product="default" msgid="3409316849691305012">"スマートフォンのロックを解除する"</string>
+    <string name="biometric_settings_use_biometric_unlock_phone" product="desktop" msgid="6393832544950099600">"デバイスのロックを解除する"</string>
+    <string name="setup_fingerprint_enroll_enrolling_skip_message" product="default" msgid="4979485905634049022">"スマートフォンのロック解除方法として指紋認証を選択しています。スキップした場合は、後でセットアップする必要があります。セットアップの所要時間は 1 分程度です。"</string>
+    <string name="setup_fingerprint_enroll_enrolling_skip_message" product="desktop" msgid="2601670958752026992">"デバイスのロック解除方法として指紋認証を選択しています。スキップした場合は、後でセットアップする必要があります。セットアップの所要時間は 1 分程度です。"</string>
+    <string name="unlock_disable_frp_warning_content_pattern" product="default" msgid="5070116742207378028">"パターンは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです"</string>
+    <string name="unlock_disable_frp_warning_content_pattern" product="desktop" msgid="3828076488822985960">"パターンは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="default" msgid="7919767908076245408">"パターンは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルも削除されます。アプリで指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_fingerprint" product="desktop" msgid="9116397340044675886">"パターンは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルも削除されます。アプリで指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face" product="default" msgid="37951657146319620">"パターンは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、顔モデルも安全かつ完全に削除されます。アプリで顔認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face" product="desktop" msgid="5949258661260705528">"パターンは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、顔モデルも安全かつ完全に削除されます。アプリで顔認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="default" msgid="2099587344025095004">"パターンは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルが削除され、顔モデルも安全かつ完全に削除されます。アプリで顔認証や指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pattern_face_fingerprint" product="desktop" msgid="1894841959198314076">"パターンは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルが削除され、顔モデルも安全かつ完全に削除されます。アプリで顔認証や指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pin" product="default" msgid="4884453290870316484">"PIN は、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです"</string>
+    <string name="unlock_disable_frp_warning_content_pin" product="desktop" msgid="2069572855122085869">"PIN は、紛失したり盗難に遭ったりした場合にデバイスを保護するものです"</string>
+    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="default" msgid="2874913409506418991">"PIN は、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルも削除されます。アプリで指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pin_fingerprint" product="desktop" msgid="6361691886708081331">"PIN は、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルも削除されます。アプリで指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pin_face" product="default" msgid="263465132877970450">"PIN は、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、顔モデルも安全かつ完全に削除されます。アプリで顔認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pin_face" product="desktop" msgid="1495988088469298632">"PIN は、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、顔モデルも安全かつ完全に削除されます。アプリで顔認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="default" msgid="476636556062520667">"PIN は、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルが削除され、顔モデルも安全かつ完全に削除されます。アプリで顔認証や指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_pin_face_fingerprint" product="desktop" msgid="6813575631983953707">"PIN は、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルが削除され、顔モデルも安全かつ完全に削除されます。アプリで顔認証や指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_password" product="default" msgid="1127164258200398958">"パスワードは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです"</string>
+    <string name="unlock_disable_frp_warning_content_password" product="desktop" msgid="8367036366524786060">"パスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです"</string>
+    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="default" msgid="4593407083619543775">"パスワードは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルも削除されます。アプリで指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_password_fingerprint" product="desktop" msgid="1659299201470069003">"パスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルも削除されます。アプリで指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_password_face" product="default" msgid="2765003117110694527">"パスワードは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、顔モデルも安全かつ完全に削除されます。アプリで顔認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_password_face" product="desktop" msgid="912428236263888131">"パスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、顔モデルも安全かつ完全に削除されます。アプリで顔認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="default" msgid="5660327560346083891">"パスワードは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルが削除され、顔モデルも安全かつ完全に削除されます。アプリで顔認証や指紋認証を使用できなくなります。"</string>
+    <string name="unlock_disable_frp_warning_content_password_face_fingerprint" product="desktop" msgid="5615430301170627057">"パスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。<xliff:g id="EMPTY_LINE">
+
+</xliff:g>この情報を削除すると、デバイスに保存されている指紋モデルが削除され、顔モデルも安全かつ完全に削除されます。アプリで顔認証や指紋認証を使用できなくなります。"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="tablet" msgid="7526137517192538870">"デバイス保護機能は ON になりません。このタブレットの紛失、盗難、リセット時に、他人に使用されるのを阻止することはできません。"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="device" msgid="1350434793163709209">"デバイス保護機能は ON になりません。このデバイスの紛失、盗難、リセット時に、他人に使用されるのを阻止することはできません。"</string>
     <string name="lock_screen_intro_skip_dialog_text_frp" product="default" msgid="8367731653387033354">"デバイス保護機能は ON になりません。このスマートフォンの紛失、盗難、リセット時に、他人に使用されるのを阻止することはできません。"</string>
@@ -233,9 +344,9 @@
     <string name="lock_screen_pin_skip_face_message" product="default" msgid="358903382559327157">"顔認証を設定するには PIN が必要です。\n\nPIN は紛失・盗難時にスマートフォンを保護します。"</string>
     <string name="lock_screen_pattern_skip_face_message" product="default" msgid="6400426500859622964">"顔認証を設定するにはパターンが必要です。\n\nパターンは紛失・盗難時にスマートフォンを保護します。"</string>
     <string name="lock_screen_password_skip_face_message" product="default" msgid="1555954661782997039">"顔認証を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。"</string>
-    <string name="lock_screen_pin_skip_face_message" product="desktop" msgid="1932467886606343431">"顔認証を設定するには PIN が必要です。\n\nPIN は紛失・盗難時にデバイスを保護します。"</string>
-    <string name="lock_screen_pattern_skip_face_message" product="desktop" msgid="3670112640345602511">"顔認証を設定するにはパターンが必要です。\n\nパターンは紛失・盗難時にデバイスを保護します。"</string>
-    <string name="lock_screen_password_skip_face_message" product="desktop" msgid="256847653854178247">"顔認証を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
+    <string name="lock_screen_pin_skip_face_message" product="desktop" msgid="6077624122176446307">"顔認証によるロック解除を設定するには PIN が必要です。\n\nPIN は、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
+    <string name="lock_screen_pattern_skip_face_message" product="desktop" msgid="7817325312874210218">"顔認証によるロック解除を設定するにはパターンが必要です。\n\nパターンは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
+    <string name="lock_screen_password_skip_face_message" product="desktop" msgid="865444733831491817">"顔認証によるロック解除を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
     <string name="lock_screen_pin_skip_biometrics_message" product="tablet" msgid="6016574209955764097">"指紋認証と顔認証を設定するには PIN が必要です。\n\nPIN は紛失・盗難時にタブレットを保護します。"</string>
     <string name="lock_screen_pattern_skip_biometrics_message" product="tablet" msgid="5193008948766756870">"指紋認証と顔認証を設定するにはパターンが必要です。\n\nパターンは紛失・盗難時にタブレットを保護します。"</string>
     <string name="lock_screen_password_skip_biometrics_message" product="tablet" msgid="2157871617774498976">"指紋認証と顔認証を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にタブレットを保護するものです。"</string>
@@ -245,9 +356,9 @@
     <string name="lock_screen_pin_skip_biometrics_message" product="default" msgid="6614355211073480369">"指紋認証と顔認証を設定するには PIN が必要です。\n\nPIN は紛失・盗難時にスマートフォンを保護します。"</string>
     <string name="lock_screen_pattern_skip_biometrics_message" product="default" msgid="969489650005656159">"指紋認証と顔認証を設定するにはパターンが必要です。\n\nパターンは紛失・盗難時にスマートフォンを保護します。"</string>
     <string name="lock_screen_password_skip_biometrics_message" product="default" msgid="2934343185175325368">"指紋認証と顔認証を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にスマートフォンを保護するものです。"</string>
-    <string name="lock_screen_pin_skip_biometrics_message" product="desktop" msgid="3023595865822720071">"指紋認証と顔認証を設定するには PIN が必要です。\n\nPIN は紛失・盗難時にデバイスを保護します。"</string>
-    <string name="lock_screen_pattern_skip_biometrics_message" product="desktop" msgid="3039110875534893916">"指紋認証と顔認証を設定するにはパターンが必要です。\n\nパターンは紛失・盗難時にデバイスを保護します。"</string>
-    <string name="lock_screen_password_skip_biometrics_message" product="desktop" msgid="6506194961404887073">"指紋認証と顔認証を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
+    <string name="lock_screen_pin_skip_biometrics_message" product="desktop" msgid="589104020540379702">"顔認証によるロック解除と指紋認証を設定するには PIN が必要です。\n\nPIN は、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
+    <string name="lock_screen_pattern_skip_biometrics_message" product="desktop" msgid="753887465655237435">"顔認証によるロック解除と指紋認証を設定するにはパターンが必要です。\n\nパターンは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
+    <string name="lock_screen_password_skip_biometrics_message" product="desktop" msgid="5347114264507215823">"顔認証によるロック解除と指紋認証を設定するにはパスワードが必要です。\n\nパスワードは、紛失したり盗難に遭ったりした場合にデバイスを保護するものです。"</string>
     <string name="fingerprint_v2_delete_message" product="default" msgid="8723083814238510088">"「<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>」に関連付けられた指紋の画像とモデルがスマートフォンから削除されます"</string>
     <string name="fingerprint_v2_delete_message" product="tablet" msgid="527375244730792698">"「<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>」に関連付けられた指紋の画像とモデルがタブレットから削除されます"</string>
     <string name="fingerprint_v2_delete_message" product="device" msgid="4549780655045100171">"「<xliff:g id="FINGERPRINT_ID">%1$s</xliff:g>」に関連付けられた指紋の画像とモデルがデバイスから削除されます"</string>
@@ -271,6 +382,8 @@
     <string name="encrypt_title" product="tablet" msgid="8915795247786124547">"タブレットの暗号化"</string>
     <string name="encrypt_title" product="default" msgid="511146128799853404">"スマートフォンの暗号化"</string>
     <string name="encrypt_title" product="desktop" msgid="7536236095337188236">"デバイスを暗号化"</string>
+    <string name="suggested_lock_settings_title" product="default" msgid="2717909185701554381">"スマートフォンの保護"</string>
+    <string name="suggested_lock_settings_title" product="desktop" msgid="2170600598362998798">"デバイスの保護"</string>
     <string name="suggested_lock_settings_summary" product="tablet" msgid="8821254377043173267">"画面ロックを設定するとタブレットを保護できます"</string>
     <string name="suggested_lock_settings_summary" product="device" msgid="4863929838844014122">"画面ロックを設定するとデバイスを保護できます"</string>
     <string name="suggested_lock_settings_summary" product="default" msgid="8050809409337082738">"画面ロックを設定するとスマートフォンを保護できます"</string>
@@ -294,7 +407,7 @@
     <string name="bluetooth_unpair_dialog_with_associations_body" product="default" msgid="5994849277385675452">"お使いのスマートフォンと <xliff:g id="DEVICE_NAME">%1$s</xliff:g> とのペア設定が解除されます。<xliff:g id="APP_NAME">%2$s</xliff:g> はこのデバイスを管理できなくなります"</string>
     <string name="bluetooth_unpair_dialog_with_associations_body" product="tablet" msgid="1783141603173138886">"このタブレットと <xliff:g id="DEVICE_NAME">%1$s</xliff:g> とのペア設定を解除します。<xliff:g id="APP_NAME">%2$s</xliff:g> はこのデバイスを管理できなくなります"</string>
     <string name="bluetooth_unpair_dialog_with_associations_body" product="device" msgid="4096203730149218837">"このデバイスと <xliff:g id="DEVICE_NAME">%1$s</xliff:g> とのペア設定を解除します。<xliff:g id="APP_NAME">%2$s</xliff:g> はこのデバイスを管理できなくなります"</string>
-    <string name="bluetooth_unpair_dialog_with_associations_body" product="desktop" msgid="4096203730149218837">"このデバイスと <xliff:g id="DEVICE_NAME">%1$s</xliff:g> とのペア設定を解除します。<xliff:g id="APP_NAME">%2$s</xliff:g> はこのデバイスを管理できなくなります"</string>
+    <string name="bluetooth_unpair_dialog_with_associations_body" product="desktop" msgid="6878153881802282771">"このデバイスと <xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> とのペア設定を解除します。<xliff:g id="APP_NAME">%2$s</xliff:g> は <xliff:g id="DEVICE_NAME_1">%1$s</xliff:g> を管理できなくなります"</string>
     <string name="virtual_device_forget_dialog_body" product="default" msgid="2373694955133298944">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> とこのスマートフォンとの接続が解除されます。続行すると、一部のアプリやアプリ ストリーミングを使用できなくなる可能性があります。"</string>
     <string name="virtual_device_forget_dialog_body" product="tablet" msgid="6223163028932322388">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>とこのタブレットとの接続が解除されます。続行すると、一部のアプリやアプリ ストリーミングを使用できなくなる可能性があります。"</string>
     <string name="virtual_device_forget_dialog_body" product="device" msgid="1888180822338607328">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>とこのデバイスとの接続が解除されます。続行すると、一部のアプリやアプリ ストリーミングを使用できなくなる可能性があります。"</string>
@@ -303,28 +416,33 @@
     <string name="virtual_device_details_footer_title" product="tablet" msgid="1049988675804747535">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>を削除すると、このタブレットとの関連付けが解除されます。一部の権限が削除されます。また、一部のアプリやアプリ ストリーミングを使用できなくなる可能性があります。"</string>
     <string name="virtual_device_details_footer_title" product="device" msgid="7548402204973923744">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>を削除すると、このデバイスとの関連付けが解除されます。一部の権限が削除されます。また、一部のアプリやアプリ ストリーミングを使用できなくなる可能性があります。"</string>
     <string name="virtual_device_details_footer_title" product="desktop" msgid="7548402204973923744">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>を削除すると、このデバイスとの関連付けが解除されます。一部の権限が削除されます。また、一部のアプリやアプリ ストリーミングを使用できなくなる可能性があります。"</string>
-    <string name="nfc_secure_toggle_summary" product="default" msgid="3515508978581011683">"画面がロック解除されている場合のみ NFC の利用を許可します"</string>
+    <string name="nfc_secure_toggle_summary" product="default" msgid="3074277711174185931">"画面がロック解除されている場合のみ、タッチ決済を許可します"</string>
     <string name="wifi_add_app_single_network_summary" product="default" msgid="7742934005022827107">"<xliff:g id="APPNAME">%1$s</xliff:g> がスマートフォンにネットワークを保存しようとしています"</string>
     <string name="wifi_add_app_single_network_summary" product="tablet" msgid="93466057231937113">"<xliff:g id="APPNAME">%1$s</xliff:g> がタブレットにネットワークを保存しようとしています"</string>
     <string name="wifi_add_app_single_network_summary" product="desktop" msgid="2116663141004049983">"<xliff:g id="APPNAME">%1$s</xliff:g> がデバイスにネットワークを保存しようとしています"</string>
     <string name="wifi_add_app_networks_summary" product="default" msgid="7014504084783236696">"<xliff:g id="APPNAME">%1$s</xliff:g> がスマートフォンにこれらのネットワークを保存しようとしています"</string>
     <string name="wifi_add_app_networks_summary" product="tablet" msgid="6433255556506891439">"<xliff:g id="APPNAME">%1$s</xliff:g> がタブレットにこれらのネットワークを保存しようとしています"</string>
     <string name="wifi_add_app_networks_summary" product="desktop" msgid="4238956725252527159">"<xliff:g id="APPNAME">%1$s</xliff:g> がデバイスにこれらのネットワークを保存しようとしています"</string>
+    <string name="wifi_hidden_network_warning" product="default" msgid="5069866459200615493">"ネットワーク ID がルーター側からブロードキャストされていないネットワークに接続する場合は、非公開ネットワークとして設定できます。\n\n非公開ネットワークに設定すると、スマートフォンが定期的に信号をブロードキャストしてネットワークを探すため、セキュリティ上のリスクを伴います。\n\nここでネットワークを非公開に設定しても、ルーターの設定は変わりません。"</string>
+    <string name="wifi_hidden_network_warning" product="desktop" msgid="1145969827779463554">"ネットワーク ID がルーター側からブロードキャストされていないネットワークに接続する場合は、非公開ネットワークとして設定できます。\n\n非公開ネットワークに設定すると、デバイスが定期的に信号をブロードキャストしてネットワークを探すため、セキュリティ上のリスクを伴います。\n\nここでネットワークを非公開に設定しても、ルーターの設定は変わりません。"</string>
     <string name="auto_rotate_screen_summary" product="default" msgid="5562937346878935483">"スマートフォンの縦横の向きに合わせて、画面の向きを自動的に調整します"</string>
     <string name="auto_rotate_screen_summary" product="tablet" msgid="3163709742477804994">"タブレットの縦横の向きに合わせて、画面の向きを自動的に調整します"</string>
     <string name="auto_rotate_screen_summary" product="desktop" msgid="3805199344834364732">"デバイスを縦向きや横向きに動かすと、画面の向きが自動的に調整されます"</string>
     <string name="sim_lock_on" product="tablet" msgid="227481196121403470">"タブレット使用時にPIN入力が必要になります"</string>
-    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"デバイスでの使用時に PIN 入力が要求されます"</string>
+    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"スマートフォンでの使用時に PIN を要求します"</string>
     <string name="sim_lock_on" product="desktop" msgid="5734697047766184447">"デバイスの使用時に PIN を要求する"</string>
     <string name="sim_lock_off" product="tablet" msgid="4619320846576958981">"タブレット使用時にPIN入力が必要になります"</string>
     <string name="sim_lock_off" product="default" msgid="2064502270875375541">"ON にすると、デバイスでの使用時に PIN を要求します"</string>
     <string name="sim_lock_off" product="desktop" msgid="903164661366964150">"デバイスの使用時に PIN を要求する"</string>
-    <string name="status_number" product="tablet" msgid="6746773328312218158">"MDN"</string>
     <string name="status_number" product="default" msgid="2333455505912871374">"電話番号"</string>
-    <string name="status_number_sim_slot" product="tablet" msgid="2595836594107617972">"MDN（SIM スロット %1$d）"</string>
-    <string name="status_number_sim_slot" product="default" msgid="7154930998382872847">"電話番号（SIM スロット %1$d）"</string>
-    <string name="status_number_sim_status" product="tablet" msgid="9003886361856568694">"SIM の MDN"</string>
+    <string name="status_number" product="tablet" msgid="2610169120378692971">"MSISDN"</string>
+    <string name="status_number" product="desktop" msgid="2610169120378692971">"MSISDN"</string>
+    <string name="status_number_sim_slot" product="default" msgid="8033783200178721660">"電話番号 %1$d"</string>
+    <string name="status_number_sim_slot" product="tablet" msgid="105938472243665656">"MSISDN %1$d"</string>
+    <string name="status_number_sim_slot" product="desktop" msgid="105938472243665656">"MSISDN %1$d"</string>
     <string name="status_number_sim_status" product="default" msgid="7536755538266735352">"SIM の電話番号"</string>
+    <string name="status_number_sim_status" product="tablet" msgid="3380909445549639752">"SIM の MSISDN"</string>
+    <string name="status_number_sim_status" product="desktop" msgid="3380909445549639752">"SIM の MSISDN"</string>
     <string name="storage_wizard_init_v2_internal_title" product="tablet" msgid="2049551739429034707">"内部ストレージとして SD カードをフォーマット"</string>
     <string name="storage_wizard_init_v2_internal_summary" product="tablet" msgid="6130017080675241337">"このタブレットでのみ使用するアプリとメディアを保存します。&lt;a href=https://support.google.com/android/answer/12153449&gt;SD カードのセットアップの詳細&lt;/a&gt;."</string>
     <string name="storage_wizard_init_v2_internal_action" product="tablet" msgid="560506072518373839">"フォーマット"</string>
@@ -344,6 +462,7 @@
     <string name="main_clear_desc" product="default" msgid="1888412491866186706">"この操作を行うと、以下のデータを含め、スマートフォンの"<b>"内部ストレージ"</b>"の全データが消去されます。\n\n"<li>"Google アカウント"</li>\n<li>"システムやアプリのデータと設定"</li>\n<li>"ダウンロードしたアプリ"</li></string>
     <string name="main_clear_desc" product="desktop" msgid="405802272460355609">"この操作を行うと、以下のデータを含め、デバイスの"<b>"内部ストレージ"</b>"の全データが消去されます。\n\n"<li>"Google アカウント"</li>\n<li>"システムやアプリのデータと設定"</li>\n<li>"ダウンロードしたアプリ"</li></string>
     <string name="main_clear_accounts" product="default" msgid="3604029744509330786">\n\n"以下のアカウントにログインしています:\n"</string>
+    <string name="main_clear_accounts_count" product="default" msgid="8431492930725475832">"{count,plural, =1{\n\n以下のアカウントにログインしています。\n}other{\n\n以下のアカウントにログインしています。\n}}"</string>
     <string name="main_clear_other_users_present" product="default" msgid="7750368595882863399">\n\n"このデバイスには他にもユーザーがいます。\n"</string>
     <string name="main_clear_desc_erase_external_storage" product="nosdcard" msgid="5834269984459195918">\n\n"音楽、画像、その他のユーザーデータを消去する場合は "<b>"USB ストレージ データ"</b>"を消去する必要があります。"</string>
     <string name="main_clear_desc_erase_external_storage" product="default" msgid="2891180770413959600">\n\n"音楽、画像、その他のユーザーデータを消去するには、"<b>"SD カード"</b>"を消去する必要があります。"</string>
@@ -365,6 +484,10 @@
     <string name="ethernet_tethering_subtext" product="tablet" msgid="2227710549796706455">"タブレットのインターネット接続をイーサネット経由で共有"</string>
     <string name="ethernet_tethering_subtext" product="device" msgid="454840171632885947">"デバイスのインターネット接続をイーサネット経由で共有"</string>
     <string name="ethernet_tethering_subtext" product="desktop" msgid="454840171632885947">"デバイスのインターネット接続をイーサネット経由で共有"</string>
+    <string name="tethering_footer_info" product="default" msgid="236251915039869478">"テザリングによりこのデバイスをアクセス ポイントとして使い、データ通信のインターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
+    <string name="tethering_footer_info" product="desktop" msgid="659811790993138866">"テザリングによりこのデバイスをアクセス ポイントとして使い、インターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="default" msgid="5651990272048853836">"テザリングによりこのデバイスをアクセス ポイントとして使い、Wi-Fi またはモバイルデータ通信のインターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
+    <string name="tethering_footer_info_sta_ap_concurrency" product="desktop" msgid="2996293432652235846">"テザリングによりこのデバイスをアクセス ポイントとして使い、インターネット接続を周囲のデバイスと共有できます。アプリがアクセス ポイントを作成して、近くのデバイスに接続する場合もあります。"</string>
     <string name="about_settings" product="tablet" msgid="1471390492111370330">"タブレット情報"</string>
     <string name="about_settings" product="default" msgid="2621311564780208250">"デバイス情報"</string>
     <string name="about_settings" product="device" msgid="7595574154492383452">"デバイス情報"</string>
@@ -380,12 +503,14 @@
     <string name="testing_phone_info" product="tablet" msgid="8267746802132630741">"タブレット情報"</string>
     <string name="testing_phone_info" product="default" msgid="7507506297352160191">"携帯電話情報"</string>
     <string name="testing_phone_info" product="desktop" msgid="3607717850300762272">"デバイス情報"</string>
-    <string name="accessibility_text_reading_confirm_dialog_message" product="default" msgid="1773409172676594981">"ディスプレイのサイズとテキストの設定をスマートフォンの元の設定にリセットします"</string>
+    <string name="accessibility_text_reading_confirm_dialog_message" product="default" msgid="1773409172676594981">"ディスプレイのサイズとテキストをスマートフォンの初期設定にリセットします"</string>
     <string name="accessibility_text_reading_confirm_dialog_message" product="tablet" msgid="2547948891207211388">"ディスプレイのサイズとテキストの設定をタブレットの元の設定にリセットします"</string>
     <string name="accessibility_text_reading_confirm_dialog_message" product="desktop" msgid="4248088107680338580">"ディスプレイのサイズとテキストの設定をデバイスの元の設定にリセットします"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="default" msgid="5234458848997942613">"スマートフォンでの色表示を補正できます"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="tablet" msgid="5300401841391736534">"スマートフォンでの色表示を補正できます"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="desktop" msgid="8908526728447739478">"デバイスで色をどのように表示するかを調整できます"</string>
+    <string name="accessibility_hearing_device_ringtone_alarm_routing_title" product="default" msgid="6245455325032243921">"着信音とアラーム"</string>
+    <string name="accessibility_hearing_device_ringtone_alarm_routing_title" product="desktop" msgid="1096901437012239116">"アラーム"</string>
     <string name="reduce_bright_colors_preference_subtitle" product="default" msgid="9162440023310121356">"「さらに輝度を下げる」機能は次のような場合に便利です。&lt;ol&gt; &lt;li&gt; デフォルトの最低限の明るさでも、スマートフォンの画面が明るすぎる&lt;/li&gt; &lt;li&gt; 夜の時間帯や就寝前の照明を消した部屋など、暗い場所でスマートフォンを使用している&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="reduce_bright_colors_preference_subtitle" product="tablet" msgid="5747242697890472822">"「さらに輝度を下げる」機能は次のような場合に便利です。&lt;ol&gt; &lt;li&gt; デフォルトの最低限の明るさでも、タブレットの画面が明るすぎる&lt;/li&gt; &lt;li&gt; 夜の時間帯や就寝前の照明を消した部屋など、暗い場所でタブレットを使用している&lt;/li&gt; &lt;/ol&gt;"</string>
     <string name="reduce_bright_colors_preference_subtitle" product="desktop" msgid="3114657547062643684">"「さらに輝度を下げる」機能は次のような場合に便利です。&lt;ol&gt; &lt;li&gt; デフォルトの最低限の明るさでも、デバイスの画面が明るすぎる&lt;/li&gt; &lt;li&gt; 夜の時間帯や就寝前の照明を消した部屋など、暗い場所でデバイスを使用している&lt;/li&gt; &lt;/ol&gt;"</string>
@@ -419,9 +544,9 @@
     <string name="data_usage_auto_sync_on_dialog" product="tablet" msgid="7137933271689383781">"ウェブでアカウントに変更を加えると自動的にタブレットに反映されます。\n\nアカウントによっては、デバイスで加えた変更が自動的にウェブに反映されます。Google アカウントはその一例です。"</string>
     <string name="data_usage_auto_sync_on_dialog" product="default" msgid="7207326473052484970">"ウェブでアカウントに変更を加えると自動的にスマートフォンに反映されます。\n\nアカウントによっては、スマートフォンで加えた変更が自動的にウェブに反映されます。Google アカウントはその一例です。"</string>
     <string name="data_usage_auto_sync_on_dialog" product="desktop" msgid="7386532649309389029">"ウェブでアカウントに変更を加えると自動的にデバイスに反映されます。\n\nアカウントによっては、デバイスで加えた変更が自動的にウェブに反映されます。Google アカウントはその一例です。"</string>
-    <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"タブレットで設定した上限に達するとモバイルデータが OFF になります。\n\nデータ使用量はタブレットで測定された値ですが、携帯通信会社による測定結果とは異なることがあるため、余裕をもって上限を設定することをおすすめします。"</string>
-    <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"スマートフォンで設定した上限に達するとモバイルデータが OFF になります。\n\nデータ使用量はスマートフォンで測定された値ですが、携帯通信会社による測定結果とは異なることがあるため、余裕をもって上限を設定することをおすすめします。"</string>
-    <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"デバイスで設定した上限に達するとモバイルデータが OFF になります。\n\nデータ使用量はデバイスで測定された値ですが、携帯通信会社での使用量の計算はこれと異なることがあるため、余裕をもって上限を設定することをおすすめします。"</string>
+    <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"タブレットで設定した上限に達した場合に、モバイルデータを OFF にします。\n\nデータ使用量はタブレットで測定された値であり、携帯通信会社側の値とは異なることがあるため、上限は余裕をもって設定することをおすすめします。"</string>
+    <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"スマートフォンで設定した上限に達した場合に、モバイルデータを OFF にします。\n\nデータ使用量はスマートフォンで測定された値であり、携帯通信会社側の値とは異なることがあるため、上限は余裕をもって設定することをおすすめします。"</string>
+    <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"デバイスで設定した上限に達した場合に、モバイルデータを OFF にします。\n\nデータ使用量はデバイスで測定された値であり、携帯通信会社側の値とは異なることがあるため、上限は余裕をもって設定することをおすすめします。"</string>
     <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"新しいユーザーを追加してデバイスを共有できます。デバイス上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
     <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"新しいユーザーを追加してタブレットを共有できます。タブレット上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
     <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"新しいユーザーを追加してスマートフォンを共有できます。スマートフォン上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
@@ -481,9 +606,12 @@
     <string name="lockscreen_trivial_controls_summary" product="default" msgid="42562533085885152">"ロックを解除せずに使用できるようにします"</string>
     <string name="lockscreen_trivial_controls_summary" product="tablet" msgid="9052068482124729345">"タブレットのロックを解除せずに操作"</string>
     <string name="lockscreen_trivial_controls_summary" product="desktop" msgid="8183513643394359332">"デバイスのロックを解除せずに操作"</string>
-    <string name="device_supervision_switch_title" product="default" msgid="5711051584668311080">"このスマートフォンの管理"</string>
-    <string name="device_supervision_switch_title" product="tablet" msgid="5400384750840247844">"このタブレットの管理"</string>
-    <string name="device_supervision_switch_title" product="desktop" msgid="2140192989162020111">"このデバイスの管理"</string>
+    <string name="device_supervision_features_title" product="default" msgid="8612616791672564436">"このスマートフォンの管理"</string>
+    <string name="device_supervision_features_title" product="tablet" msgid="8301949957844501200">"このタブレットの管理"</string>
+    <string name="device_supervision_features_title" product="desktop" msgid="5041758196166273467">"このデバイスの管理"</string>
+    <string name="supervision_apps_managing_this_device_title" product="default" msgid="8369485156586947413">"このスマートフォンを管理しています"</string>
+    <string name="supervision_apps_managing_this_device_title" product="tablet" msgid="1795086998459265754">"このタブレットを管理しています"</string>
+    <string name="supervision_apps_managing_this_device_title" product="desktop" msgid="3365839381660880395">"このデバイスを管理しています"</string>
     <string name="supervision_pin_length_message" product="default" msgid="7142997986515800901">"{count,plural, =1{# 桁以上の PIN を入力してください。このスマートフォンの管理機能を設定するために必要です。}other{# 桁以上の PIN を入力してください。このスマートフォンの管理機能を設定するために必要です。}}"</string>
     <string name="supervision_pin_length_message" product="tablet" msgid="1772471880165492225">"{count,plural, =1{# 桁以上の PIN を入力してください。このタブレットの管理機能を設定するために必要です。}other{# 桁以上の PIN を入力してください。このタブレットの管理機能を設定するために必要です。}}"</string>
     <string name="supervision_pin_length_message" product="desktop" msgid="7689193597679628648">"{count,plural, =1{# 桁以上の PIN を入力してください。このデバイスの管理機能を設定するために必要です。}other{# 桁以上の PIN を入力してください。このデバイスの管理機能を設定するために必要です。}}"</string>
@@ -493,12 +621,18 @@
     <string name="supervision_delete_pin_confirm_message" product="default" msgid="4142432379507014709">"保護者による使用制限の PIN は完全に削除されます。この PIN を使用してこのスマートフォンのユーザーに設定した使用制限はすべて OFF になります。"</string>
     <string name="supervision_delete_pin_confirm_message" product="tablet" msgid="3676061526109959657">"保護者による使用制限の PIN は完全に削除されます。この PIN を使用してこのタブレットのユーザーに設定した使用制限はすべて OFF になります。"</string>
     <string name="supervision_delete_pin_confirm_message" product="desktop" msgid="9122403113168273844">"保護者による使用制限の PIN は完全に削除されます。この PIN を使用してこのデバイスのユーザーに設定した使用制限はすべて OFF になります。"</string>
+    <string name="supervision_multiple_providers_delete_pin_confirm_message" product="default" msgid="7121239686502410611">"保護者による使用制限の PIN は削除されます。このスマートフォンを管理しているアプリやサービスから、保護者による使用制限を引き続き管理できます。"</string>
+    <string name="supervision_multiple_providers_delete_pin_confirm_message" product="tablet" msgid="1918406961760478041">"保護者による使用制限の PIN は削除されます。このタブレットを管理しているアプリやサービスから、保護者による使用制限を引き続き管理できます。"</string>
+    <string name="supervision_multiple_providers_delete_pin_confirm_message" product="desktop" msgid="5187413417226276855">"保護者による使用制限の PIN は削除されます。このデバイスを管理しているアプリやサービスから、保護者による使用制限を引き続き管理できます。"</string>
     <string name="device_supervision_pin_management_footer" product="default" msgid="6890338658180593450">"保護者による使用制限の PIN は、このスマートフォンのすべてのユーザーに共通です"</string>
     <string name="device_supervision_pin_management_footer" product="tablet" msgid="4013172842200145374">"保護者による使用制限の PIN は、このタブレットのすべてのユーザーに共通です"</string>
     <string name="device_supervision_pin_management_footer" product="desktop" msgid="6539340160423866980">"保護者による使用制限の PIN は、このデバイスのすべてのユーザーに共通です"</string>
     <string name="supervision_multi_profile_error_message" product="default" msgid="4185376425933293903">"このスマートフォンには複数のプロファイルがあるため、保護者による使用制限を有効にできません。"</string>
     <string name="supervision_multi_profile_error_message" product="tablet" msgid="5021937906206996760">"このタブレットには複数のプロファイルがあるため、保護者による使用制限を有効にできません。"</string>
     <string name="supervision_multi_profile_error_message" product="desktop" msgid="7222938263475617299">"このデバイスには複数のプロファイルがあるため、保護者による使用制限を有効にできません。"</string>
+    <string name="supervision_setup_multi_profile_error_message" product="default" msgid="7949405920898610718">"このスマートフォンには複数のプロファイルがあります"</string>
+    <string name="supervision_setup_multi_profile_error_message" product="tablet" msgid="6028864049946511965">"このタブレットには複数のプロファイルがあります"</string>
+    <string name="supervision_setup_multi_profile_error_message" product="desktop" msgid="3447724427845313093">"このデバイスには複数のプロファイルがあります"</string>
     <string name="auto_rotate_summary_a11y" product="default" msgid="2813368383309985185">"スマートフォンを動かして縦向きと横向きを切り替えたとき"</string>
     <string name="auto_rotate_summary_a11y" product="tablet" msgid="4708833814245913981">"タブレットを動かして縦向きと横向きを切り替えたとき"</string>
     <string name="auto_rotate_summary_a11y" product="desktop" msgid="1342493478927297535">"デバイスを動かして縦向きと横向きを切り替えたとき"</string>
@@ -509,11 +643,11 @@
     <string name="spatial_audio_speaker" product="tablet" msgid="5452617980485166854">"タブレットのスピーカー"</string>
     <string name="spatial_audio_speaker" product="device" msgid="6204289590128303795">"デバイスのスピーカー"</string>
     <string name="spatial_audio_speaker" product="desktop" msgid="6204289590128303795">"デバイスのスピーカー"</string>
-    <string name="audio_sharing_dialog_share_content" product="default" msgid="708698992481271057">"このスマートフォンの音楽と動画は、両方のヘ⁠ッ⁠ド⁠フ⁠ォ⁠ンで再生されます"</string>
+    <string name="audio_sharing_dialog_share_content" product="default" msgid="708698992481271057">"このスマートフォンの音楽と動画が、両方のヘ⁠ッ⁠ド⁠フ⁠ォ⁠ンで再生されます"</string>
     <string name="audio_sharing_dialog_share_content" product="tablet" msgid="3459594795397910145">"このタブレットの音楽と動画は、両方のヘッドフォンで再生されます"</string>
     <string name="audio_sharing_dialog_share_content" product="device" msgid="1297019559878011896">"このデバイスの音楽と動画は、両方のヘッドフォンで再生されます"</string>
     <string name="audio_sharing_dialog_share_content" product="desktop" msgid="1297019559878011896">"このデバイスの音楽と動画は、両方のヘッドフォンで再生されます"</string>
-    <string name="audio_sharing_dialog_share_more_content" product="default" msgid="4517503016262565607">"このスマートフォンの音楽と動画は、接続されているヘッドフォンで再生されます"</string>
+    <string name="audio_sharing_dialog_share_more_content" product="default" msgid="4517503016262565607">"このスマートフォンの音楽と動画が、接続されているヘッドフォンで再生されます"</string>
     <string name="audio_sharing_dialog_share_more_content" product="tablet" msgid="7742344946644657414">"このタブレットの音楽と動画は、接続されているヘッドフォンで再生されます"</string>
     <string name="audio_sharing_dialog_share_more_content" product="device" msgid="3409470560712324580">"このデバイスの音楽と動画は、接続されているヘッドフォンで再生されます"</string>
     <string name="audio_sharing_dialog_share_more_content" product="desktop" msgid="3409470560712324580">"このデバイスの音楽と動画は、接続されているヘッドフォンで再生されます"</string>
@@ -535,4 +669,153 @@
     <string name="audio_sharing_confirm_dialog_content_with_link" product="desktop" msgid="668964968208427465">"音声の共有を開始するには、まず LE Audio 対応のヘッドフォンをデバイスに接続してください。"<annotation id="link">"対応デバイスについての詳細"</annotation></string>
     <string name="network_dashboard_summary_mobile" product="default" msgid="1856501121269595911">"モバイル、Wi-Fi、アクセス ポイント"</string>
     <string name="network_dashboard_summary_mobile" product="desktop" msgid="8770767156162473221">"Wi-Fi、モバイル、アクセス ポイント"</string>
+    <string name="top_intro_region_title" product="default" msgid="915184646302419632">"選択した地域によって、スマートフォン上での時刻、日付、温度などの表示形式が決まります"</string>
+    <string name="top_intro_region_title" product="desktop" msgid="4176286015398594299">"選択した地域によって、デバイス上での時刻、日付、温度などの表示形式が決まります"</string>
+    <string name="private_space_fingerprint_enroll_introduction_footer_message" product="default" msgid="5424764618312876122">"あなたの指にスマートフォンを近づけられた場合など、意図せずプライベート スペースのロックが解除されることがあります。"</string>
+    <string name="private_space_fingerprint_enroll_introduction_footer_message" product="desktop" msgid="1777628194784795967">"あなたの指にデバイスを近づけられた場合など、意図せずプライベート スペースのロックが解除されることがあります。"</string>
+    <string name="private_space_face_enroll_introduction_info_looking" product="default" msgid="305936839337361784">"スマートフォンに無意識に顔を向けても、プライベート スペースのロックが解除されることがあります。双子など、あなたによく似た人であったり、あなたの顔にデバイスを近づけられたりした場合も、ロックが解除されることがあります。"</string>
+    <string name="private_space_face_enroll_introduction_info_looking" product="desktop" msgid="7384750093083248112">"デバイスに無意識に顔を向けても、プライベート スペースのロックが解除されることがあります。双子など、あなたによく似た人であったり、あなたの顔にデバイスを近づけられたりした場合も、ロックが解除されることがあります。"</string>
+    <string name="private_space_face_settings_footer" product="default" msgid="212607111539219116">"顔認証を使用して、プライベート スペースのロックを解除できます。\n\n注意事項:\n一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nスマートフォンに無意識に顔を向けても、ロックが解除されることがあります。\n\nお持ちのデバイスが自分以外の人によって顔の前に掲げられたりしても、プライベート スペースのロックが解除されることがあります。\n\n双子など、あなたによく似た人であれば、プライベート スペースのロックを解除できる可能性があります。"</string>
+    <string name="private_space_face_settings_footer" product="desktop" msgid="5379113827824389147">"顔認証を使用して、プライベート スペースのロックを解除できます。\n\n注意事項:\n 一度に設定できる顔は 1 つのみです。別の顔を追加するには、現在の顔を削除してください。\n\nデバイスを見る動作を行うと、意図していなくてもロックが解除されることがあります。\nお持ちのデバイスが自分以外の人によって顔の前に掲げられたりしても、プライベート スペースのロックが解除されることがあります。\n\n\n双子など、あなたによく似た人であれば、プライベート スペースのロックを解除できる可能性があります。"</string>
+    <string name="private_space_delete_summary" product="default" msgid="6731333342020734606">"デバイスからプライベート スペースが完全に削除されます。\n\nスペースに含まれるすべてのアプリとそのデータも、スマートフォンの"<b>"内部ストレージ"</b>"から完全に削除されます。"</string>
+    <string name="private_space_delete_summary" product="desktop" msgid="2654261524341800235">"デバイスからプライベート スペースが完全に削除されます。\n\nスペースに含まれるすべてのアプリとそのデータも、デバイスの"<b>"内部ストレージ"</b>"から完全に削除されます。"</string>
+    <string name="reset_private_space_delete_dialog" product="default" msgid="8929854517683078216">"デバイスにプライベート スペースがある場合は完全に削除され、スペースに追加されていた Google アカウントはスペースから削除されます。\n\nスペースに含まれるすべてのアプリとそのデータも、スマートフォンの"<b>"内部ストレージ"</b>"から完全に削除されます。"</string>
+    <string name="reset_private_space_delete_dialog" product="desktop" msgid="212701183647817405">"デバイスにプライベート スペースがある場合は完全に削除され、スペースに追加されていた Google アカウントはスペースから削除されます。\n\nスペースに含まれるすべてのアプリとそのデータも、デバイスの"<b>"内部ストレージ"</b>"から完全に削除されます。"</string>
+    <string name="style_suggestion_title" product="default" msgid="5542169058581069091">"スマートフォンのカスタマイズ"</string>
+    <string name="style_suggestion_title" product="desktop" msgid="6633259602241390541">"デバイスのカスタマイズ"</string>
+    <string name="storage_os_detail_dialog_system" product="default" msgid="900519793933569665">"オペレーティング システムのほか、スマートフォンを常にスムーズに動作させるために必要なファイルも含まれます。完全性を保護するため、これらのファイルにはアクセスできません。"</string>
+    <string name="storage_os_detail_dialog_system" product="desktop" msgid="6775876458851128896">"オペレーティング システムのほか、デバイスを常にスムーズに動作させるために必要なファイルも含まれます。完全性を保護するため、これらのファイルにはアクセスできません。"</string>
+    <string name="activity_not_found" product="default" msgid="6925342827420626978">"アプリがスマートフォンにインストールされていません。"</string>
+    <string name="activity_not_found" product="desktop" msgid="2440711947892938614">"アプリがデバイスにインストールされていません。"</string>
+    <string name="notification_listener_security_warning_summary" product="default" msgid="6430760593378501603">"<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> アプリはすべての通知を読み取ることができます。通知には、連絡先名、写真などの個人情報や受信したメッセージの本文も含まれます。また、通知をスヌーズ、非表示にしたり、電話に出るなどの通知内のボタン操作を実行したりすることもできます。\n\nこれにより、アプリがサイレント モード設定を切り替えたり、関連する設定を変更したりすることも可能になります。"</string>
+    <string name="notification_listener_security_warning_summary" product="desktop" msgid="4220921495800674165">"<xliff:g id="NOTIFICATION_LISTENER_NAME">%1$s</xliff:g> アプリはすべての通知を読み取ることができます。通知には、連絡先名、写真などの個人情報や受信したメッセージの本文も含まれます。また、通知をスヌーズしたり、閉じたり、通知内のボタン操作を実行したりすることもできるようになります。\n\nこれにより、アプリがサイレント モード設定を切り替えたり、関連する設定を変更したりすることも可能になります。"</string>
+    <string name="notif_type_ongoing_summary" product="default" msgid="4609736750050399900">"使用中のアプリ、ナビ、着信などからの継続的な通知"</string>
+    <string name="notif_type_ongoing_summary" product="desktop" msgid="2095885335561216334">"使用中のアプリ、ナビなどからの継続的な通知"</string>
+    <string name="usb_default_info" product="default" msgid="3102841746337088387">"別のデバイスが接続されてスマートフォンのロックが解除されると、この設定が適用されます。信頼できるデバイスにのみ接続してください。"</string>
+    <string name="usb_default_info" product="desktop" msgid="4425262755067415698">"別のデバイスが接続されてデバイスのロックが解除されると、この設定が適用されます。信頼できるデバイスにのみ接続してください。"</string>
+    <string name="disabled_by_policy_content_biometric_parental_consent" product="default" msgid="1632474961586870159">"スマートフォンを保護者の方に渡し、設定してもらってください"</string>
+    <string name="disabled_by_policy_content_biometric_parental_consent" product="desktop" msgid="7693039404410022862">"デバイスを保護者の方に渡し、設定してもらってください"</string>
+    <string name="disabled_by_policy_parental_consent" product="default" msgid="3228137840263314415">"スマートフォンを保護者の方に渡し、この設定を変更してもらってください。"</string>
+    <string name="disabled_by_policy_parental_consent" product="desktop" msgid="1779899136601893549">"デバイスを保護者の方に渡し、この設定を変更してもらってください。"</string>
+    <string name="condition_zen_summary_phone_muted" product="default" msgid="1107174080067940534">"スマートフォンはミュートされています"</string>
+    <string name="condition_zen_summary_phone_muted" product="desktop" msgid="3749597102905584774">"デバイスはミュートされています"</string>
+    <string name="disabled_feature_reason_slow_down_phone" product="default" msgid="8659735491296581891">"この機能はスマートフォンのパフォーマンスを低下させるため OFF になっています"</string>
+    <string name="disabled_feature_reason_slow_down_phone" product="desktop" msgid="7800573784344580283">"この機能はデバイスのパフォーマンスを低下させるため OFF になっています"</string>
+    <string name="mobile_data_settings_summary_auto_switch" product="default" msgid="3598846878817104930">"スマートフォンは圏内に入るとこの携帯通信会社に自動的に切り替わります"</string>
+    <string name="mobile_data_settings_summary_auto_switch" product="desktop" msgid="524891657197879512">"デバイスは圏内に入るとこの携帯通信会社に自動的に切り替わります"</string>
+    <string name="thread_network_settings_footer_title" product="default" msgid="1317201778097436182">"Thread を使用すると、スマートホーム デバイスを接続して、効率とパフォーマンスを高めることができます。\n\nこの設定を有効にすると、Thread ネットワークに接続して、このスマートフォンから Matter 対応デバイスを管理できるようになります。"</string>
+    <string name="thread_network_settings_footer_title" product="desktop" msgid="2799861559795140920">"Thread を使用すると、スマートホーム デバイスを接続して、効率とパフォーマンスを高めることができます。\n\nこの設定を有効にすると、Thread ネットワークに接続して、このデバイスから Matter 対応デバイスを管理できるようになります。"</string>
+    <string name="bluetooth_connect_access_dialog_content" product="default" msgid="4057807008863531756">"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> がこのスマートフォンに接続しようとしています。\n\nこれまでに <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> に接続したことはありません。"</string>
+    <string name="bluetooth_connect_access_dialog_content" product="desktop" msgid="6980101860822297332">"<xliff:g id="DEVICE_NAME_0">%1$s</xliff:g> がこのデバイスに接続しようとしています。\n\nこれまでに <xliff:g id="DEVICE_NAME_1">%2$s</xliff:g> に接続したことはありません。"</string>
+    <string name="bluetooth_details_permissions_sync_title" product="default" msgid="8409065081160402814">"スマートフォンの権限と同期する"</string>
+    <string name="bluetooth_details_permissions_sync_title" product="desktop" msgid="2734017312695525620">"デバイスの権限と同期する"</string>
+    <string name="bluetooth_details_permissions_sync_summary" product="default" msgid="8315177725634711706">"このスマートフォンで許可したものと同じアプリの権限をスマートウォッチに付与してください"</string>
+    <string name="bluetooth_details_permissions_sync_summary" product="desktop" msgid="6376301353616747859">"このデバイスで許可したものと同じアプリの権限をスマートウォッチに付与してください"</string>
+    <string name="audio_sharing_comfirm_dialog_content" product="default" msgid="5014698176442588172">"音声の共有を開始するには、まず LE Audio 対応のヘッドフォンをスマートフォンに接続します"</string>
+    <string name="audio_sharing_comfirm_dialog_content" product="desktop" msgid="162861653770613243">"音声の共有を開始するには、まず LE Audio 対応のヘッドフォンをデバイスに接続します"</string>
+    <string name="supervision_web_content_filters_top_intro" product="default" msgid="4953123663358923689">"このスマートフォンの一部のアプリとブラウザで露骨な表現を含むコンテンツが除外されやすくなります。他のアプリ、デバイス、ブラウザでは、露骨な表現を含むコンテンツが引き続き表示される場合があります。"</string>
+    <string name="supervision_web_content_filters_top_intro" product="desktop" msgid="9032662719049305184">"このデバイスの一部のアプリとブラウザで露骨な表現を含むコンテンツが除外されやすくなります。他のアプリ、デバイス、ブラウザでは、露骨な表現を含むコンテンツが引き続き表示される場合があります。"</string>
+    <string name="dream_setup_description" product="default" msgid="8438386366154615008">"タブレットが装着されているときに画面に表示するものを選択してください。スクリーン セーバーを使用すると、デバイスの電力使用量が増えることがあります。"</string>
+    <string name="dream_setup_description" product="desktop" msgid="5397812906934631491">"デバイスが装着されているときに画面に表示するものを選択してください。スクリーン セーバーを使用すると、デバイスの電力使用量が増えることがあります。"</string>
+    <string name="display_settings" product="default" msgid="3387606354749476666">"ディスプレイ"</string>
+    <string name="sound_settings" product="default" msgid="1962377912191328861">"音とバイブレーション"</string>
+    <string name="sound_settings" product="desktop" msgid="9077346630096747379">"音"</string>
+    <string name="security_settings_face_enroll_consent_introduction_title" product="default" msgid="4756935885820420260">"顔認証の許可"</string>
+    <string name="security_settings_face_enroll_consent_introduction_title" product="desktop" msgid="7194334858085778245">"顔認証によるロック解除の許可"</string>
+    <string name="security_settings_face_enroll_introduction_title" product="default" msgid="193847167859538900">"顔認証によるロック解除"</string>
+    <string name="security_settings_face_enroll_introduction_title" product="desktop" msgid="193847167859538900">"顔認証によるロック解除"</string>
+    <string name="security_settings_face_footer_learn_more_description" product="default" msgid="2747425608262449212"></string>
+    <string name="security_settings_face_footer_learn_more_description" product="desktop" msgid="2747425608262449212"></string>
+    <string name="security_settings_fingerprint_description" product="default" msgid="1962781280961450006"></string>
+    <string name="security_settings_fingerprint_description" product="desktop" msgid="1962781280961450006"></string>
+    <string name="security_settings_fingerprint_description_no_face" msgid="6547859615994262465"></string>
+    <string name="security_settings_face_preference_title" product="default" msgid="1088234386271687481">"顔認証"</string>
+    <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"顔認証によるロック解除"</string>
+    <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"仕事用の顔認証"</string>
+    <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"仕事用の顔認証によるロック解除"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"顔認証の設定方法"</string>
+    <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"顔認証によるロック解除の設定方法"</string>
+    <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"顔認証の設定"</string>
+    <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"顔認証によるロック解除の設定"</string>
+    <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="default" msgid="2707415907634952273">"ユーザー補助の顔認証が OFF に設定されている場合、一部の設定手順は TalkBack を使用して適切に行えないことがあります。"</string>
+    <string name="security_settings_face_enroll_education_accessibility_dialog_message" product="desktop" msgid="2684063732021756512">"ユーザー補助の顔認証によるロック解除が OFF に設定されている場合、一部の設定手順は TalkBack を使用して適切に行えないことがあります。"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="default" msgid="7921760498772085571">"顔認証をまだ設定できません"</string>
+    <string name="security_settings_face_enroll_intro_timeout_dialog_title" product="desktop" msgid="4562947103359641841">"顔認証によるロック解除をまだ設定できません"</string>
+    <string name="security_settings_face_enroll_should_re_enroll_title" product="default" msgid="608503397130033829">"顔認証のパフォーマンスを向上させましょう"</string>
+    <string name="security_settings_face_enroll_should_re_enroll_title" product="desktop" msgid="6884989592846418817">"顔認証のパフォーマンスを向上させましょう"</string>
+    <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="default" msgid="4780958925117205199">"顔認証をもう一度設定してください"</string>
+    <string name="security_settings_face_enroll_should_re_enroll_subtitle" product="desktop" msgid="8465796920263573315">"顔認証をもう一度設定してください"</string>
+    <string name="security_settings_face_enroll_must_re_enroll_title" product="default" msgid="6236623084036789183">"顔認証をもう一度設定してください"</string>
+    <string name="security_settings_face_enroll_must_re_enroll_title" product="desktop" msgid="698089042328381491">"顔認証によるロック解除をもう一度設定してください"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_title" product="default" msgid="7920547352014027595">"顔認証を設定しましょう"</string>
+    <string name="security_settings_face_enroll_improve_face_alert_title" product="desktop" msgid="194826533308033819">"顔認証によるロック解除を設定しましょう"</string>
+    <string name="security_settings_face_settings_use_face_category" product="default" msgid="6762864609006881666">"顔認証の用途"</string>
+    <string name="security_settings_face_settings_use_face_category" product="desktop" msgid="8697471702832224831">"顔認証の用途"</string>
+    <string name="security_settings_face_settings_preferences_category" product="default" msgid="1702437691901552436">"顔認証を使用する場合"</string>
+    <string name="security_settings_face_settings_preferences_category" product="desktop" msgid="8363429360453118065">"顔認証によるロック解除を使用する場合"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="default" msgid="8094562591947583249">"アプリで顔認証を使用する場合に、確認の手順が毎回必要になります"</string>
+    <string name="security_settings_face_settings_require_confirmation_details" product="desktop" msgid="3454469557534188210">"アプリで顔認証を使用する場合に、確認の手順が毎回必要になります"</string>
+    <string name="security_settings_face_settings_enroll" product="default" msgid="478045480258037112">"顔認証を設定"</string>
+    <string name="security_settings_face_settings_enroll" product="desktop" msgid="1975696698406819144">"顔認証によるロック解除を設定"</string>
+    <string name="security_settings_activeunlock_require_face_fingerprint_setup_title" product="default" msgid="3091207415358585820">"顔認証または指紋認証を先に設定してください"</string>
+    <string name="security_settings_activeunlock_require_face_fingerprint_setup_title" product="desktop" msgid="3568327776503208253">"顔認証によるロック解除または指紋認証を先に設定してください"</string>
+    <string name="security_settings_activeunlock_require_face_setup_title" product="default" msgid="5451139327828979605">"顔認証を先に設定してください"</string>
+    <string name="security_settings_activeunlock_require_face_setup_title" product="desktop" msgid="491404270155205470">"顔認証によるロック解除を先に設定してください"</string>
+    <string name="security_settings_biometric_preference_title" product="default" msgid="301824710578384746">"顔認証と指紋認証"</string>
+    <string name="security_settings_biometric_preference_title" product="desktop" msgid="1931938360990718210">"顔認証によるロック解除と指紋認証"</string>
+    <string name="security_settings_work_biometric_preference_title" product="default" msgid="5408195383591972572">"仕事用の顔認証と指紋認証"</string>
+    <string name="security_settings_work_biometric_preference_title" product="desktop" msgid="3219742888338830428">"仕事用の顔認証によるロック解除と指紋認証"</string>
+    <string name="biometric_settings_add_face_in_split_mode_title" product="default" msgid="3738938046173770733">"顔認証を設定できない場合"</string>
+    <string name="biometric_settings_add_face_in_split_mode_title" product="desktop" msgid="4418550129265286960">"顔認証によるロック解除を設定できない場合"</string>
+    <string name="biometric_settings_add_face_in_split_mode_message" product="default" msgid="6022144462744038426">"顔認証の設定時は分割画面を終了してください"</string>
+    <string name="biometric_settings_add_face_in_split_mode_message" product="desktop" msgid="3957054157286969169">"顔認証によるロック解除の設定時は分割画面を終了してください"</string>
+    <string name="private_space_biometric_title" product="default" msgid="6023715691209902125">"顔認証と指紋認証"</string>
+    <string name="private_space_biometric_title" product="desktop" msgid="7653829341622235589">"顔認証によるロック解除と指紋認証"</string>
+    <string name="private_space_biometric_unlock_title" product="default" msgid="4621918727209012807">"プライベート スペースの顔認証と指紋認証"</string>
+    <string name="private_space_biometric_unlock_title" product="desktop" msgid="8876292883349974060">"プライベート スペースの顔認証によるロック解除と指紋認証"</string>
+    <string name="private_space_face_title" product="default" msgid="6298308773515063762">"顔認証"</string>
+    <string name="private_space_face_title" product="desktop" msgid="5330390437157810466">"顔認証によるロック解除"</string>
+    <string name="private_space_face_unlock_title" product="default" msgid="6728077494636366004">"プライベート スペースの顔認証"</string>
+    <string name="private_space_face_unlock_title" product="desktop" msgid="5927793887938524983">"プライベート スペースの顔認証によるロック解除"</string>
+    <string name="private_space_face_enroll_introduction_title" product="default" msgid="2639038889945177295">"プライベート スペースの顔認証の設定"</string>
+    <string name="private_space_face_enroll_introduction_title" product="desktop" msgid="2178134262452414008">"プライベート スペースの顔認証によるロック解除の設定"</string>
+    <string name="private_space_face_settings_require_confirmation_details" product="default" msgid="53946777371581345">"顔認証を使用する場合に、確認の手順が毎回必要になります"</string>
+    <string name="private_space_face_settings_require_confirmation_details" product="desktop" msgid="8714390228758015030">"顔認証でロックを解除する場合に、確認の手順が毎回必要になります"</string>
+    <string name="face_unlock_skip_face" product="default" msgid="4637244610483409257">"顔認証を設定せずに続行"</string>
+    <string name="face_unlock_skip_face" product="desktop" msgid="7830641351453909812">"顔認証によるロック解除を設定せずに続行"</string>
+    <string name="unlock_disable_frp_warning_content_face_authbound_keys" product="default" msgid="6653509931873771815">"画面ロックと顔認証が削除されます。<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>タッチ決済が使用できなくなります。<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>ウォレット、決済アプリなど、認証を必要とするアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="unlock_disable_frp_warning_content_face_authbound_keys" product="desktop" msgid="6850817681051261780">"画面ロックと顔認証によるロック解除が削除されます。<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>タッチ決済が使用できなくなります。<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>ウォレット、決済アプリなど、認証を必要とするアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="unlock_disable_frp_warning_content_face_fingerprint_authbound_keys" product="default" msgid="2154403457672365886">"画面ロック、顔認証、指紋認証が削除されます。<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>タッチ決済が使用できなくなります。<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>ウォレット、決済アプリなど、認証を必要とするアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="unlock_disable_frp_warning_content_face_fingerprint_authbound_keys" product="desktop" msgid="6493782879075394085">"画面ロック、顔認証によるロック解除、指紋認証が削除されます。<xliff:g id="EMPTY_LINE_0">
+
+</xliff:g>タッチ決済が使用できなくなります。<xliff:g id="EMPTY_LINE_1">
+
+</xliff:g>ウォレット、決済アプリなど、認証を必要とするアプリが正しく動作しなくなる可能性があります。"</string>
+    <string name="lockpassword_choose_your_password_header_for_face" product="default" msgid="6148777249889558666">"顔認証のバックアップの設定: パスワード"</string>
+    <string name="lockpassword_choose_your_password_header_for_face" product="desktop" msgid="3207282447348772055">"顔認証のバックアップの設定: パスワード"</string>
+    <string name="lockpassword_choose_your_pattern_header_for_face" product="default" msgid="2879540885525976497">"顔認証のバックアップの設定: パターン"</string>
+    <string name="lockpassword_choose_your_pattern_header_for_face" product="desktop" msgid="7936694877510431166">"顔認証のバックアップの設定: パターン"</string>
+    <string name="lockpassword_choose_your_pin_header_for_face" product="default" msgid="901192866812262140">"顔認証のバックアップの設定: PIN"</string>
+    <string name="lockpassword_choose_your_pin_header_for_face" product="desktop" msgid="2581974088529231135">"顔認証のバックアップの設定: PIN"</string>
+    <string name="identity_check_issue_card_summary" product="default" msgid="4376934098421152876">"ID チェックにより、アプリへの不要なアクセスを防ぐことができます。指紋認証または顔認証を使用するアプリで、この機能を利用できるようになりました。"</string>
+    <string name="identity_check_issue_card_summary" product="desktop" msgid="5618480959570778444">"ID チェックにより、アプリへの不要なアクセスを防ぐことができます。顔認証によるロック解除と指紋認証を使用するアプリで、この機能を利用できるようになりました。"</string>
+    <string name="identity_check_promo_card_summary" product="default" msgid="7603823818908679600">"更新内容:\n"<ul><li>"ID チェックで、指紋認証または顔認証を使用するアプリを保護できるようになりました"</li>\n<li>"今後、ID チェック機能により、本人確認やデバイス上のアプリの保護がさらに強化される可能性があります。"<a href="https://support.google.com/android?p=identity_check">"保護が適用されるタイミングと場所の詳細"</a></li></ul></string>
+    <string name="identity_check_promo_card_summary" product="desktop" msgid="1541590147680628039">"更新内容:\n"<ul><li>"ID チェックで、顔認証によるロック解除または指紋認証を使用するアプリを保護できるようになりました。"</li>\n<li>"今後、ID チェックにより、本人確認やデバイス上のアプリの保護がさらに強化される可能性があります。"<a href="https://support.google.com/android?p=identity_check">"保護が適用されるタイミングと場所の詳細"</a></li></ul></string>
+    <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"ID チェックにより、アプリへの不要なアクセスを防ぐことができます。指紋認証または顔認証を使用するアプリで、この機能を利用できるようになりました。"</string>
+    <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"ID チェックにより、アプリへの不要なアクセスを防ぐことができます。顔認証によるロック解除と指紋認証を使用するアプリで、この機能を利用できるようになりました。"</string>
+    <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ファイル転送"</string>
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"モバイルデータの無制限利用"</string>
+    <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"モバイルデータと従量制 Wi-Fi データの無制限利用"</string>
 </resources>

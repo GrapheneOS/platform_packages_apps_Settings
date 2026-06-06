@@ -76,6 +76,13 @@
             android:summary="@string/lockscreen_trivial_controls_summary"
             settings:controller="com.android.settings.display.ControlsTrivialPrivacyPreferenceController"/>
 
+        <SwitchPreferenceCompat
+            android:key="lockscreen_privacy_tiles_switch"
+            android:featureFlag="com.android.settingslib.flags.qs_global_lock"
+            android:title="@string/lockscreen_privacy_tiles_switch_title"
+            android:summary="@string/lockscreen_privacy_tiles_switch_summary"
+            settings:controller="com.android.settings.display.LockscreenTileAccessPreferenceController" />
+
         <!-- Shortcuts -->
         <Preference
             android:key="customizable_lock_screen_quick_affordances"
@@ -95,14 +102,6 @@
         android:title="@string/ambient_display_category_triggers"
         settings:controller="com.android.settings.display.AmbientDisplayWhenToShowPreferenceController"
         android:order="1000">
-
-        <com.android.settingslib.RestrictedSwitchPreference
-            android:key="ambient_display_always_on"
-            android:title="@string/doze_always_on_title"
-            android:summary="@string/doze_always_on_summary"
-            settings:keywords="@string/keywords_always_show_time_info"
-            settings:controller="com.android.settings.display.AmbientDisplayAlwaysOnPreferenceController"
-            settings:userRestriction="no_ambient_display" />
 
         <Preference
             android:key="ambient_display_tap"

@@ -29,25 +29,39 @@ import com.android.settings.accessibility.FlashNotificationsUtil
 import com.android.settings.accessibility.FlashNotificationsUtil.State
 import com.android.settings.core.PreferenceScreenMixin
 import com.android.settings.utils.makeLaunchIntent
+import com.android.settingslib.datastore.KeyValueStore
+import com.android.settingslib.metadata.METADATA_IN_UI
+import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 
 @ProvidePreferenceScreen(FlashNotificationsScreen.KEY)
 open class FlashNotificationsScreen :
     PreferenceScreenMixin, PreferenceAvailabilityProvider, PreferenceSummaryProvider {
+    override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED)
+
     override val key: String
         get() = KEY
+
+    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
+    override val purpose: Int
+        get() = R.string.flash_notifications_purpose
 
     override val title: Int
         get() = R.string.flash_notifications_title
 
     override val highlightMenuKey: Int
         get() = R.string.menu_key_accessibility
+
+    override val indexable
+        get() = true
 
     override val keywords: Int
         get() = R.string.flash_notifications_keywords
@@ -67,9 +81,13 @@ open class FlashNotificationsScreen :
 
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
+            +FlashNotificationsScreenPreference(this@FlashNotificationsScreen)
             +FlashNotificationsTopIntroPreference()
             +FlashNotificationsIllustrationPreference()
-            +UntitledPreferenceCategoryMetadata(CATEGORY_KEY) += {
+            +UntitledPreferenceCategoryMetadata(
+                CATEGORY_KEY,
+                purpose = R.string.flash_notifications_category_purpose
+            ) += {
                 +CameraFlashSwitchPreference()
                 +ScreenFlashSwitchPreference()
             }
@@ -77,10 +95,13 @@ open class FlashNotificationsScreen :
             +FlashNotificationsFooterPreference()
         }
 
+    override val availabilityDescription =
+        "The device must support the flash notifications feature."
+
+    override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
+
     override fun isAvailable(context: Context): Boolean =
         FeatureFlagUtils.isEnabled(context, FeatureFlagUtils.SETTINGS_FLASH_NOTIFICATIONS)
-
-    override fun isIndexable(context: Context): Boolean = true
 
     override fun getSummary(context: Context): CharSequence? {
         return when (FlashNotificationsUtil.getFlashNotificationsState(context)) {
@@ -89,6 +110,36 @@ open class FlashNotificationsScreen :
             State.CAMERA_SCREEN -> context.getString(R.string.flash_notifications_summary_on)
             else -> context.getString(R.string.flash_notifications_summary_off)
         }
+    }
+
+    class FlashNotificationsScreenPreference(
+        private val screenMetadata : FlashNotificationsScreen
+    ) : PreferenceMetadata, PreferenceAvailabilityProvider, PreferenceSummaryProvider, PersistentPreference<String> {
+        override val key : String
+            get() = "flash_notifications_preference"
+
+        override val purpose : Int
+            get() = screenMetadata.purpose
+
+        override fun tags(context: Context) = arrayOf(METADATA_IN_UI)
+
+        override val indexable = false
+
+        override fun isEnabled(context: Context) : Boolean = screenMetadata.isEnabled(context)
+
+        override fun getSummary(context: Context) : CharSequence? = screenMetadata.getSummary(context)
+
+        override val supportsWrite = false
+
+        override val valueType = String::class.javaObjectType
+
+        override fun storage(context: Context): KeyValueStore = createSummaryStorage(context, key)
+
+        override val availabilityDescription = screenMetadata.availabilityDescription
+
+    override fun getAvailabilityStability() = screenMetadata.getAvailabilityStability()
+
+        override fun isAvailable(context: Context) : Boolean = screenMetadata.isAvailable(context)
     }
 
     companion object {

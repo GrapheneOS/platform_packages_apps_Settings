@@ -34,6 +34,7 @@ import java.util.List;
 /**
  * App level settings for bubbles.
  */
+// LINT.IfChange
 @SearchIndexable
 public class AppBubbleNotificationSettings extends NotificationSettings implements
         GlobalBubblePermissionObserverMixin.Listener {
@@ -121,3 +122,4 @@ public class AppBubbleNotificationSettings extends NotificationSettings implemen
                 }
             };
 }
+// LINT.ThenChange(AppBubbleNotificationSettingsApiScreen.kt)

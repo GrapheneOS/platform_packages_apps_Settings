@@ -34,11 +34,11 @@ import com.android.settings.R;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.notification.modes.ZenIconLoader;
 import com.android.settingslib.notification.modes.ZenMode;
-import com.android.settingslib.widget.SettingsThemeHelper;
 
 import java.util.ArrayList;
 import java.util.List;
 
+// LINT.IfChange
 public class ZenModeFragment extends ZenModeFragmentBase {
 
     // for mode context menu
@@ -50,9 +50,7 @@ public class ZenModeFragment extends ZenModeFragmentBase {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return SettingsThemeHelper.isExpressiveTheme(requireContext())
-                ? R.xml.modes_rule_settings_expressive
-                : R.xml.modes_rule_settings;
+        return R.xml.modes_rule_settings_expressive;
     }
 
     @Override
@@ -62,30 +60,38 @@ public class ZenModeFragment extends ZenModeFragmentBase {
                 new ZenModeHeaderController(context, ZenIconLoader.getInstance(), "header", this));
         prefControllers.add(new ZenModeBlurbPreferenceController(context, "mode_blurb"));
         prefControllers.add(
-                new ZenModeButtonPreferenceController(context,
-                        ZenModeButtonPreferenceController.KEY, this, mBackend));
+                new ZenModeButtonPreferenceController(
+                        context, ZenModeButtonPreferenceController.KEY, this, mBackend));
         prefControllers.add(new ZenModePreferenceCategoryController(context, "modes_filters"));
-        prefControllers.add(new ZenModePeopleLinkPreferenceController(
-                context, "zen_mode_people", mHelperBackend));
-        prefControllers.add(new ZenModeAppsLinkPreferenceController(
-                context, "zen_mode_apps", this, mBackend, mHelperBackend));
-        prefControllers.add(new ZenModeOtherLinkPreferenceController(
-                context, "zen_other_settings", mHelperBackend));
+        prefControllers.add(
+                new ZenModePeopleLinkPreferenceController(
+                        context, "zen_mode_people", mHelperBackend));
+        prefControllers.add(
+                new ZenModeAppsLinkPreferenceController(
+                        context, "zen_mode_apps", this, mBackend, mHelperBackend));
+        prefControllers.add(
+                new ZenModeOtherLinkPreferenceController(
+                        context, "zen_other_settings", mHelperBackend));
         prefControllers.add(
                 new ZenModePreferenceCategoryController(context, "modes_additional_actions"));
-        prefControllers.add(new ZenModeDisplayLinkPreferenceController(
-                context, "mode_display_settings", mBackend, mHelperBackend));
-        prefControllers.add(new ZenModeTriggerCategoryPreferenceController(context,
-                "zen_automatic_trigger_category"));
-        prefControllers.add(new ZenModeTriggerUpdatePreferenceController(context,
-                "zen_automatic_trigger_settings", mBackend));
         prefControllers.add(
-                new ZenModeTriggerAddPreferenceController(context, "zen_add_automatic_trigger",
-                        this, mBackend));
-        prefControllers.add(new InterruptionFilterPreferenceController(
-                context, "allow_all", mBackend));
-        prefControllers.add(new ManualDurationPreferenceController(
-                context, "mode_manual_duration", this, mBackend));
+                new ZenModeDisplayLinkPreferenceController(
+                        context, "mode_display_settings", mBackend, mHelperBackend));
+        prefControllers.add(
+                new ZenModeTriggerCategoryPreferenceController(
+                        context, "zen_automatic_trigger_category"));
+        prefControllers.add(
+                new ZenModeTriggerUpdatePreferenceController(
+                        context, "zen_automatic_trigger_settings", mBackend));
+        prefControllers.add(
+                new ZenModeTriggerAddPreferenceController(
+                        context, "zen_add_automatic_trigger", this, mBackend));
+        prefControllers.add(
+                new InterruptionFilterPreferenceController(context, "allow_all", mBackend));
+        prefControllers.add(
+                new ManualDurationPreferenceController(
+                        context, "mode_manual_duration", this, mBackend));
+        prefControllers.add(new ZenModeMainSwitchPreferenceController(context, "mode_switch"));
         return prefControllers;
     }
 
@@ -179,13 +185,20 @@ public class ZenModeFragment extends ZenModeFragmentBase {
         @Override
         public boolean onMenuItemSelected(@NonNull MenuItem menuItem) {
             if (menuItem.getItemId() == RENAME_MODE) {
-                ZenSubSettingLauncher.forModeFragment(mContext, ZenModeEditNameIconFragment.class,
-                        mZenMode.getId(), getMetricsCategory()).launch();
+                ZenSubSettingLauncher.forModeFragment(
+                                mContext,
+                                ZenModeEditNameIconFragment.class,
+                                mZenMode.getId(),
+                                getMetricsCategory())
+                        .launch();
             } else if (menuItem.getItemId() == DELETE_MODE) {
                 new AlertDialog.Builder(mContext)
-                        .setTitle(mContext.getString(R.string.zen_mode_delete_mode_confirmation,
-                                mZenMode.getName()))
-                        .setPositiveButton(R.string.zen_mode_schedule_delete,
+                        .setTitle(
+                                mContext.getString(
+                                        R.string.zen_mode_delete_mode_confirmation,
+                                        mZenMode.getName()))
+                        .setPositiveButton(
+                                R.string.zen_mode_schedule_delete,
                                 (dialog, which) -> {
                                     // start finishing before calling removeMode() so that we
                                     // don't try to update this activity with a nonexistent mode
@@ -201,3 +214,4 @@ public class ZenModeFragment extends ZenModeFragmentBase {
         }
     }
 }
+// LINT.ThenChange(ZenModeApiScreen.kt)

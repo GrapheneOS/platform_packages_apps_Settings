@@ -18,10 +18,10 @@ package com.android.settings.appfunctions
 
 import android.app.appsearch.GenericDocument
 import androidx.annotation.Keep
-import com.android.settings.appfunctions.providers.DeviceStateExecutor
-import com.android.settings.appfunctions.providers.DeviceStateExecutorResult
+import com.android.settings.appfunctions.executors.DeviceStateExecutor
+import com.android.settings.appfunctions.executors.DeviceStateExecutorResult
 import com.google.android.appfunctions.schema.common.v1.devicestate.DeviceStateResponse
-import com.google.android.appfunctions.schema.common.v1.devicestate.SetDeviceStateResponse
+import com.google.android.appfunctions.schema.common.v1.devicestate.SetDeviceStateItemResponse
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 
@@ -29,7 +29,7 @@ import kotlinx.coroutines.coroutineScope
  * Orchestrates the collection and transformation of the device state setter results.
  *
  * This class executes from multiple [DeviceStateExecutor]s in parallel, aggregates the results to
- * produce the final [SetDeviceStateResponse].
+ * produce the final [SetDeviceStateItemResponse].
  *
  * @property executors The list of [DeviceStateExecutor]s to call for setting device state.
  */
@@ -47,7 +47,7 @@ class DeviceStateSetterAggregator(private val executors: List<DeviceStateExecuto
         appFunctionType: DeviceStateAppFunctionType,
         params: GenericDocument,
         deviceLocale: String,
-    ): SetDeviceStateResponse {
+    ): SetDeviceStateItemResponse {
         val executorResults = coroutineScope {
             executors
                 .map { executor ->
@@ -63,7 +63,15 @@ class DeviceStateSetterAggregator(private val executors: List<DeviceStateExecuto
         return when (validResults.size) {
             0 -> throw IllegalStateException("No valid executor found for $appFunctionType")
             1 -> validResults.first()
-            else -> throw IllegalStateException("Multiple executors found for $appFunctionType")
+            // TODO b/507415733: handle multiple executors gracefully
+            2 ->
+                validResults.find { it.isSuccessful }
+                    ?: validResults.find { it.failureReason != "Unsupported value type or value" }
+                    ?: validResults.first()
+            else ->
+                throw IllegalStateException(
+                    "Multiple executors found for" + "$appFunctionType" + "with params $params"
+                )
         }
     }
 }
@@ -73,5 +81,5 @@ class DeviceStateSetterAggregator(private val executors: List<DeviceStateExecuto
  * data class.
  */
 @Keep
-data class DeviceStateSetterExecutorResult(val result: SetDeviceStateResponse?) :
+data class DeviceStateSetterExecutorResult(val result: SetDeviceStateItemResponse?) :
     DeviceStateExecutorResult()

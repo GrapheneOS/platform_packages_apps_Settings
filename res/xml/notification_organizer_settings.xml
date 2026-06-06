@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The Android Open Source Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/notification_organizer_title">
+
+    <com.android.settingslib.widget.TopIntroPreference
+        android:key="feature_description"
+        settings:searchable="false"
+        android:title="@string/notification_organizer_summary_long"
+        />
+
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="notification_organizer_illustration"
+        settings:searchable="false"
+        android:selectable="false"
+        app:lottie_cacheComposition="false"
+        settings:dynamicColor="true"/>
+
+    <PreferenceCategory
+        android:key="enabled_settings">
+
+        <com.android.settingslib.widget.MainSwitchPreference
+            android:key="global_pref"
+            android:persistent="false"
+            android:title="@string/notification_organizer_switch"
+            settings:controller="com.android.settings.notification.OrganizerSwitchPreferenceController"/>
+
+        <com.android.settingslib.PrimarySwitchPreference
+            android:fragment="com.android.settings.notification.SystemHighlightPreferenceFragment"
+            android:key="highlight_notifications_preference"
+            android:persistent="false"
+            android:title="@string/notification_system_highlight_rule_title"
+            settings:controller="com.android.settings.notification.SystemHighlightPreferenceController"/>
+
+        <com.android.settingslib.PrimarySwitchPreference
+            android:fragment="com.android.settings.notification.IntelligenceBundlePreferenceFragment"
+            android:key="bundle_notifications_preference"
+            android:persistent="false"
+            android:title="@string/notification_bundle_rule_title"
+            settings:controller="com.android.settings.notification.IntelligenceBundlePreferenceController"/>
+
+        <Preference
+            android:key="notification_rules"
+            android:order="2"
+            android:title="@string/notification_rules_title"
+            settings:controller="com.android.settings.notification.IntelligenceRulesLinkPreferenceController">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.android.systemui"
+            android:targetClass="com.android.systemui.notifications.intelligence.rules.ui.composable.NotificationRulesActivity" />
+        </Preference>
+
+    </PreferenceCategory>
+
+
+</PreferenceScreen>

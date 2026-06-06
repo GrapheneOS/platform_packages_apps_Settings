@@ -17,11 +17,13 @@
 package com.android.settings.testutils.shadow;
 
 import android.app.Activity;
+import android.content.Context;
 
 import androidx.window.embedding.SplitController;
 
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
+import org.robolectric.annotation.Resetter;
 
 /**
  * Shadow class for {@link SplitController} to test embedding activity features.
@@ -29,6 +31,8 @@ import org.robolectric.annotation.Implements;
 @Implements(SplitController.class)
 public class ShadowSplitController {
     private static boolean sIsActivityEmbedded;
+    private static boolean sIsSplitAttributesCalculatorRegistered;
+    private static SplitController sInstance;
 
     @Implementation
     protected static boolean isActivityEmbedded(Activity activity) {
@@ -37,6 +41,31 @@ public class ShadowSplitController {
 
     public static void setIsActivityEmbedded(boolean isActivityEmbedded) {
         sIsActivityEmbedded = isActivityEmbedded;
+    }
+
+    public static boolean isSplitAttributesCalculatorRegistered() {
+        return sIsSplitAttributesCalculatorRegistered;
+    }
+
+    @Implementation
+    public void setSplitAttributesCalculator(Object calculator) {
+        sIsSplitAttributesCalculatorRegistered = true;
+    }
+
+    @Implementation
+    public static SplitController getInstance(Context context) {
+        return sInstance;
+    }
+
+    public static void setSplitController(SplitController splitController) {
+        sInstance = splitController;
+    }
+
+    @Resetter
+    public static void reset() {
+        sIsActivityEmbedded = false;
+        sIsSplitAttributesCalculatorRegistered = false;
+        sInstance = null;
     }
 }
 

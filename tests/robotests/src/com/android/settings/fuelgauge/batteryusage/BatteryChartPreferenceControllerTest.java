@@ -16,6 +16,7 @@
 
 package com.android.settings.fuelgauge.batteryusage;
 
+import static com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.SlotUpdateSource.HIGHLIGHT_SLOT;
 import static com.android.settings.fuelgauge.batteryusage.BatteryChartViewModel.SELECTED_INDEX_ALL;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -32,6 +33,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.reset;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.Intent;
@@ -76,6 +78,9 @@ public final class BatteryChartPreferenceControllerTest {
     @Mock private BatteryChartView mHourlyChartView;
     @Mock private ViewPropertyAnimator mViewPropertyAnimator;
     @Mock private LinearLayout.LayoutParams mLayoutParams;
+    @Mock
+    private BatteryChartPreferenceController.OnSelectedIndexUpdatedListener
+            mOnSelectedIndexUpdatedListener;
 
     private Context mContext;
     private FakeFeatureFactory mFeatureFactory;
@@ -103,6 +108,9 @@ public final class BatteryChartPreferenceControllerTest {
         doReturn(Set.of("com.android.gms.persistent"))
                 .when(mFeatureFactory.powerUsageFeatureProvider)
                 .getHideApplicationSet();
+        doReturn(false)
+                .when(mFeatureFactory.powerUsageFeatureProvider)
+                .isBatteryAdvanceInfoEnabled();
         doReturn(mLayoutParams).when(mDailyChartView).getLayoutParams();
         doReturn(mIntent).when(mContext).registerReceiver(any(), any());
         doReturn(100).when(mIntent).getIntExtra(eq(BatteryManager.EXTRA_SCALE), anyInt());
@@ -292,6 +300,62 @@ public final class BatteryChartPreferenceControllerTest {
     }
 
     @Test
+    public void onBatteryLevelDataUpdate_validIndexes_keepSelectedIndex() {
+        final BatteryLevelData batteryLevelData =
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0);
+        final int
+                dailyChartSlotCount =
+                batteryLevelData.getDailyBatteryLevels().getLevels().size() - 1;
+        final int hourlyChartSlotCountOfLastDay =
+                batteryLevelData.getHourlyBatteryLevelsPerDay().get(
+                        dailyChartSlotCount - 1).getLevels().size() - 1;
+
+        mBatteryChartPreferenceController.mDailyChartIndex = dailyChartSlotCount - 1;
+        mBatteryChartPreferenceController.mHourlyChartIndex = hourlyChartSlotCountOfLastDay - 1;
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(batteryLevelData);
+
+        assertThat(mBatteryChartPreferenceController.mDailyChartIndex).isEqualTo(
+                dailyChartSlotCount - 1);
+        assertThat(mBatteryChartPreferenceController.mHourlyChartIndex).isEqualTo(
+                hourlyChartSlotCountOfLastDay - 1);
+    }
+
+    @Test
+    public void onBatteryLevelDataUpdate_dailyIndexOutOfBound_dailyChartSelectAll() {
+        final BatteryLevelData batteryLevelData =
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0);
+
+        mBatteryChartPreferenceController.mDailyChartIndex =
+                batteryLevelData.getDailyBatteryLevels().getLevels().size() - 1;
+        mBatteryChartPreferenceController.mHourlyChartIndex = 1;
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(batteryLevelData);
+
+        assertThat(mBatteryChartPreferenceController.mDailyChartIndex)
+                .isEqualTo(SELECTED_INDEX_ALL);
+        assertThat(mBatteryChartPreferenceController.mHourlyChartIndex).isEqualTo(1);
+    }
+
+    @Test
+    public void onBatteryLevelDataUpdate_hourlyIndexOutOfBound_hourlyChartSelectAll() {
+        final BatteryLevelData batteryLevelData =
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0);
+        final int dailyChartSlotCount =
+                batteryLevelData.getDailyBatteryLevels().getLevels().size() - 1;
+        final int hourlyChartSlotCountOfLastDay =
+                batteryLevelData.getHourlyBatteryLevelsPerDay().get(
+                        dailyChartSlotCount - 1).getLevels().size() - 1;
+
+        mBatteryChartPreferenceController.mDailyChartIndex = dailyChartSlotCount - 1;
+        mBatteryChartPreferenceController.mHourlyChartIndex = hourlyChartSlotCountOfLastDay;
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(batteryLevelData);
+
+        assertThat(mBatteryChartPreferenceController.mDailyChartIndex).isEqualTo(
+                dailyChartSlotCount - 1);
+        assertThat(mBatteryChartPreferenceController.mHourlyChartIndex)
+                .isEqualTo(SELECTED_INDEX_ALL);
+    }
+
+    @Test
     public void onBatteryLevelDataUpdate_oneDay_showHourlyChartOnly() {
         doReturn(View.GONE).when(mHourlyChartView).getVisibility();
 
@@ -338,6 +402,45 @@ public final class BatteryChartPreferenceControllerTest {
         verify(mChartSummaryTextView).setVisibility(View.GONE);
         verify(mDailyChartView).setVisibility(View.GONE);
         verify(mHourlyChartView).setVisibility(View.GONE);
+    }
+
+    @Test
+    public void onBatteryLevelDataUpdate_featureEnabledAndFirstLaunch_selectDailyIndex() {
+        when(mFeatureFactory.powerUsageFeatureProvider.isBatteryAdvanceInfoEnabled())
+                .thenReturn(true);
+        BatteryLevelData batteryLevelData =
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0);
+
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(batteryLevelData);
+
+        assertThat(mBatteryChartPreferenceController.mDailyChartIndex).isEqualTo(2);
+    }
+
+    @Test
+    public void onBatteryLevelDataUpdate_featureEnabledButNotFirstLaunch_doesNotSelectIndex() {
+        when(mFeatureFactory.powerUsageFeatureProvider.isBatteryAdvanceInfoEnabled())
+                .thenReturn(true);
+        Bundle savedState = new Bundle();
+        savedState.putBoolean("first_launch_state", false);
+        mBatteryChartPreferenceController.onCreate(savedState);
+
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0));
+
+        assertThat(mBatteryChartPreferenceController.mDailyChartIndex)
+                .isEqualTo(SELECTED_INDEX_ALL);
+    }
+
+    @Test
+    public void onBatteryLevelDataUpdate_featureDisabledAndFirstLaunch_doesNotSelectIndex() {
+        when(mFeatureFactory.powerUsageFeatureProvider.isBatteryAdvanceInfoEnabled())
+                .thenReturn(false);
+
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0));
+
+        assertThat(mBatteryChartPreferenceController.mDailyChartIndex)
+                .isEqualTo(SELECTED_INDEX_ALL);
     }
 
     @Test
@@ -399,7 +502,8 @@ public final class BatteryChartPreferenceControllerTest {
         mBatteryChartPreferenceController.mDailyChartIndex = SELECTED_INDEX_ALL;
         mBatteryChartPreferenceController.mHourlyChartIndex = SELECTED_INDEX_ALL;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false)).isEqualTo(null);
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
+                .isNull();
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 100% to 66%");
     }
@@ -411,70 +515,72 @@ public final class BatteryChartPreferenceControllerTest {
         mBatteryChartPreferenceController.mDailyChartIndex = 0;
         mBatteryChartPreferenceController.mHourlyChartIndex = SELECTED_INDEX_ALL;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false)).isEqualTo(null);
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
+                .isNull();
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 100% to 66%");
     }
 
     @Test
-    public void selectedSlotText_selectADayAllHours_onlyDayText() {
+    public void selectedSlotText_selectADayAllHours_returnOnlyDayText() {
         mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
                 createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0));
         mBatteryChartPreferenceController.mDailyChartIndex = 1;
         mBatteryChartPreferenceController.mHourlyChartIndex = SELECTED_INDEX_ALL;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false)).isEqualTo("Sunday");
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
+                .isEqualTo("Sunday");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 83% to 59%");
     }
 
     @Test
-    public void selectedSlotText_onlyOneDayDataSelectAnHour_onlyHourText() {
+    public void selectedSlotText_onlyOneDayDataSelectAnHour_returnOnlyHourText() {
         mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
                 createBatteryLevelData(/* numOfHours= */ 6, /* levelOffset= */ 0));
         mBatteryChartPreferenceController.mDailyChartIndex = 0;
         mBatteryChartPreferenceController.mHourlyChartIndex = 2;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
                 .isEqualTo("10 AM - 12 PM");
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(true))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ true))
                 .isEqualTo("10 AM to 12 PM");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 97% to 95%");
     }
 
     @Test
-    public void selectedSlotText_SelectADayAnHour_dayAndHourText() {
+    public void selectedSlotText_SelectADayAnHour_returnDayAndHourText() {
         mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
                 createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0));
         mBatteryChartPreferenceController.mDailyChartIndex = 1;
         mBatteryChartPreferenceController.mHourlyChartIndex = 8;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
                 .isEqualTo("Sunday 4 PM - 6 PM");
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(true))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ true))
                 .isEqualTo("Sunday 4 PM to 6 PM");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 67% to 65%");
     }
 
     @Test
-    public void selectedSlotText_selectFirstSlotAfterFullCharged_withMinuteText() {
+    public void selectedSlotText_selectFirstSlotAfterFullCharged_returnWithMinuteText() {
         mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
                 createBatteryLevelData(/* numOfHours= */ 6, /* levelOffset= */ 0));
         mBatteryChartPreferenceController.mDailyChartIndex = 0;
         mBatteryChartPreferenceController.mHourlyChartIndex = 0;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
                 .isEqualTo("7:01 AM - 8 AM");
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(true))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ true))
                 .isEqualTo("7:01 AM to 8 AM");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 100% to 99%");
     }
 
     @Test
-    public void selectedSlotText_selectFirstSlotAfterTimeUpdated_withMinuteText() {
+    public void selectedSlotText_selectFirstSlotAfterTimeUpdated_returnWithMinuteText() {
         BatteryLevelData batteryLevelData =
                 createBatteryLevelData(/* numOfHours= */ 6, /* levelOffset= */ 10);
         assertThat(batteryLevelData.getHourlyBatteryLevelsPerDay().get(0).isStartTimestamp())
@@ -484,42 +590,78 @@ public final class BatteryChartPreferenceControllerTest {
         mBatteryChartPreferenceController.mDailyChartIndex = 0;
         mBatteryChartPreferenceController.mHourlyChartIndex = 0;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
                 .isEqualTo("7:01 AM - 8 AM");
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(true))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ true))
                 .isEqualTo("7:01 AM to 8 AM");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 90% to 89%");
     }
 
     @Test
-    public void selectedSlotText_selectLastSlot_withNowText() {
+    public void selectedSlotText_selectLastSlot_returnWithNowText() {
         mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
                 createBatteryLevelData(/* numOfHours= */ 6, /* levelOffset= */ 0));
         mBatteryChartPreferenceController.mDailyChartIndex = 0;
         mBatteryChartPreferenceController.mHourlyChartIndex = 3;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
                 .isEqualTo("12 PM - now");
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(true))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ true))
                 .isEqualTo("12 PM to now");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 95% to 66%");
     }
 
     @Test
-    public void selectedSlotText_selectOnlySlot_withMinuteAndNowText() {
+    public void selectedSlotText_selectOnlySlot_returnWithMinuteAndNowText() {
         mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
                 createBatteryLevelData(/* numOfHours= */ 1, /* levelOffset= */ 0));
         mBatteryChartPreferenceController.mDailyChartIndex = 0;
         mBatteryChartPreferenceController.mHourlyChartIndex = 0;
 
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(false))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
                 .isEqualTo("7:01 AM - now");
-        assertThat(mBatteryChartPreferenceController.getSlotInformation(true))
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ true))
                 .isEqualTo("7:01 AM to now");
         assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
                 .isEqualTo("Battery level percentage from 100% to 66%");
+    }
+
+    @Test
+    public void getDailyInformation_selectAllDays_returnNull() {
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0));
+        mBatteryChartPreferenceController.mDailyChartIndex = SELECTED_INDEX_ALL;
+
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
+                .isNull();
+        assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
+                .isEqualTo("Battery level percentage from 100% to 66%");
+    }
+
+    @Test
+    public void getDailyInformation_onlyOneDayData_returnNull() {
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
+                createBatteryLevelData(/* numOfHours= */ 6, /* levelOffset= */ 0));
+        mBatteryChartPreferenceController.mDailyChartIndex = 0;
+
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
+                .isNull();
+        assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
+                .isEqualTo("Battery level percentage from 100% to 66%");
+    }
+
+    @Test
+    public void getDailyInformation_selectADay_returnDayText() {
+        mBatteryChartPreferenceController.onBatteryLevelDataUpdate(
+                createBatteryLevelData(/* numOfHours= */ 60, /* levelOffset= */ 0));
+        mBatteryChartPreferenceController.mDailyChartIndex = 1;
+
+        assertThat(mBatteryChartPreferenceController.getSlotInformation(/* isA11y= */ false))
+                .isEqualTo("Sunday");
+        assertThat(mBatteryChartPreferenceController.getBatteryLevelPercentageInfo())
+                .isEqualTo("Battery level percentage from 83% to 59%");
     }
 
     @Test
@@ -555,6 +697,34 @@ public final class BatteryChartPreferenceControllerTest {
         assertThat(totalHour).isEqualTo(59);
     }
 
+    @Test
+    public void onHighlightSlotIndexUpdate_withSameIndex_skipsRefresh() {
+        // Set initial highlight indices.
+        mBatteryChartPreferenceController.mDailyHighlightSlotIndex = 1;
+        mBatteryChartPreferenceController.mHourlyHighlightSlotIndex = 2;
+        mBatteryChartPreferenceController.setOnSelectedIndexUpdatedListener(
+                mOnSelectedIndexUpdatedListener);
+        // Spy the controller to verify refreshUi() is not called.
+        final BatteryChartPreferenceController controller = spy(mBatteryChartPreferenceController);
+
+        // Action: Call with the same indices.
+        controller.onHighlightSlotIndexUpdate(1, 2);
+
+        // Assert: Verify that refreshUi() and the listener are not called.
+        verify(controller, never()).refreshUi();
+        verify(mOnSelectedIndexUpdatedListener, never()).onSelectedIndexUpdated(HIGHLIGHT_SLOT);
+
+        // Action: Call with different indices.
+        controller.onHighlightSlotIndexUpdate(3, 4);
+
+        // Assert: Verify that the indices are updated.
+        assertThat(controller.mDailyHighlightSlotIndex).isEqualTo(3);
+        assertThat(controller.mHourlyHighlightSlotIndex).isEqualTo(4);
+        // Assert: Verify that refreshUi() and the listener are called.
+        verify(controller).refreshUi();
+        verify(mOnSelectedIndexUpdatedListener).onSelectedIndexUpdated(HIGHLIGHT_SLOT);
+    }
+
     private static Long generateTimestamp(int index) {
         // "2021-04-23 07:00:00 UTC" + index hours
         return 1619247600000L + index * DateUtils.HOUR_IN_MILLIS;
@@ -575,7 +745,7 @@ public final class BatteryChartPreferenceControllerTest {
         batteryLevelMap.put(current, 66);
 
         BatteryLevelData.sTestCalendar.setTimeInMillis(current);
-        DataProcessor.sTestCurrentTimeMillis = current;
+        TimestampUtils.sTestCurrentTimeMillis = current;
         return new BatteryLevelData(batteryLevelMap);
     }
 

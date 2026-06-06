@@ -20,12 +20,14 @@ import static android.app.time.Capabilities.CAPABILITY_NOT_ALLOWED;
 import static android.app.time.Capabilities.CAPABILITY_NOT_APPLICABLE;
 import static android.app.time.Capabilities.CAPABILITY_NOT_SUPPORTED;
 import static android.app.time.Capabilities.CAPABILITY_POSSESSED;
-
+import android.annotation.NonNull;
+import android.app.admin.flags.Flags;
 import android.app.time.TimeManager;
 import android.app.time.TimeZoneCapabilities;
 import android.app.time.TimeZoneCapabilitiesAndConfig;
 import android.app.time.TimeZoneConfiguration;
 import android.content.Context;
+import android.os.UserManager;
 import android.util.Log;
 
 import androidx.preference.Preference;
@@ -33,6 +35,7 @@ import androidx.preference.Preference;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
+import com.android.settingslib.RestrictedPreferenceHelper;
 
 public class AutoTimeZonePreferenceController extends TogglePreferenceController {
 
@@ -138,6 +141,32 @@ public class AutoTimeZonePreferenceController extends TogglePreferenceController
     public void updateState(Preference preference) {
         super.updateState(preference);
         refreshSummary(preference);
+        if (Flags.policyStreamliningAutoTimeZone()) {
+            DateTimePolicyHelper.checkAutoTimeZonePolicyAndSetDisabledIfRequired(
+                    mContext, preference);
+        }
+    }
+
+    /**
+     * Checks if the preference is enforced by an admin either by the {@link
+     * UserManager#DISALLOW_CONFIG_DATE_TIME} or by the
+     * {@link DateTime#AUTO_TIME_ZONE_POLICY} policy for the given user.
+     *
+     * @param userRestriction the user restriction to check.
+     * @param userId the user id to check.
+     * @return {@code true} if the preference is enforced by an admin by a user restriction or by a
+     * policy.
+     */
+    @Override
+    public boolean isPreferenceEnforcedByAdmin(@NonNull String userRestriction, int userId) {
+        if(RestrictedPreferenceHelper.checkAdminRestrictionEnforced(mContext, userRestriction,
+                userId) != null) {
+            return true;
+        }
+        if (Flags.policyStreamliningAutoTimeZone()) {
+            return DateTimePolicyHelper.isAutoTimeZonePolicyEnforcedByAdmin(mContext, userId);
+        }
+        return false;
     }
 
     @Override

@@ -30,6 +30,7 @@ import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_FINISHE
 import static com.android.settings.biometrics.BiometricEnrollBase.RESULT_TIMEOUT;
 
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.PolicyEnforcementInfo;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.Intent;
@@ -44,13 +45,16 @@ import android.widget.Button;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 
+import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollBase;
 import com.android.settings.biometrics.BiometricUtils;
+import com.android.settings.biometrics.BiometricsOnboardingProto;
 import com.android.settings.biometrics.GatekeeperPasswordProvider;
 import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
+import com.android.settings.biometrics.metrics.BiometricsLogger;
 import com.android.settings.core.SettingsBaseActivity;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.flags.Flags;
@@ -123,6 +127,8 @@ public class FaceSettings extends DashboardFragment {
 
     private boolean mConfirmingPassword;
     private boolean mBiometricsAuthenticationRequested;
+    private long mGkPwHandle;
+    private GatekeeperPasswordProvider mGatekeeperPasswordProvider;
 
     private final FaceSettingsRemoveButtonPreferenceController.Listener mRemovalListener = () -> {
 
@@ -133,6 +139,15 @@ public class FaceSettings extends DashboardFragment {
 
         // Hide the "remove" button and show the "set up face authentication" button.
         updateFaceAddAndRemovePreference(false);
+
+        final BiometricsLogger logger = FeatureFactory.getFeatureFactory()
+                .getBiometricsFeatureProvider().getBiometricsLogger();
+        if (logger != null) {
+            logger.logUnenrollmentSuccess(
+                    BiometricsOnboardingProto.Modality.MODALITY_FACE_VALUE,
+                    mUserId,
+                    mFaceManager.getEnrolledFaces(mUserId).size());
+        }
     };
 
     private final FaceSettingsEnrollButtonPreferenceController.Listener mEnrollListener = intent ->
@@ -174,6 +189,9 @@ public class FaceSettings extends DashboardFragment {
         super.onSaveInstanceState(outState);
         outState.putByteArray(KEY_TOKEN, mToken);
         outState.putBoolean(KEY_CONFIRMING_PASSWORD, mConfirmingPassword);
+        if (Flags.faceSettingsCrashFix()) {
+            outState.putLong("gk_pw_handle", mGkPwHandle);
+        }
     }
 
     @Override
@@ -186,7 +204,7 @@ public class FaceSettings extends DashboardFragment {
             finish();
             return;
         }
-
+        mGatekeeperPasswordProvider = new GatekeeperPasswordProvider(new LockPatternUtils(context));
         mUserManager = context.getSystemService(UserManager.class);
         mFaceManager = context.getSystemService(FaceManager.class);
         mDevicePolicyManager = context.getSystemService(DevicePolicyManager.class);
@@ -255,8 +273,7 @@ public class FaceSettings extends DashboardFragment {
             }
         }
 
-        if (RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(
-                getContext(), DevicePolicyManager.KEYGUARD_DISABLE_FACE, mUserId) != null) {
+        if (isDisabledByAdmin()) {
             managePref.setTitle(getString(
                     com.android.settingslib.widget.restricted.R.string.disabled_by_admin));
         } else {
@@ -303,6 +320,9 @@ public class FaceSettings extends DashboardFragment {
         if (savedInstanceState != null) {
             mToken = savedInstanceState.getByteArray(KEY_TOKEN);
             mConfirmingPassword = savedInstanceState.getBoolean(KEY_CONFIRMING_PASSWORD);
+            if (Flags.faceSettingsCrashFix()) {
+                mGkPwHandle = savedInstanceState.getLong("gk_pw_handle");
+            }
         }
 
         if (Flags.biometricsOnboardingEducation()) {
@@ -391,11 +411,26 @@ public class FaceSettings extends DashboardFragment {
                 finish();
             }
             if (resultCode == RESULT_FINISHED || resultCode == RESULT_OK) {
-                final Utils.BiometricStatus biometricAuthStatus =
-                        Utils.requestBiometricAuthenticationForMandatoryBiometrics(getActivity(),
-                                mBiometricsAuthenticationRequested,
-                                mUserId);
-                if (android.hardware.biometrics.Flags.bpFallbackOptions()) {
+                if (Flags.faceSettingsCrashFix()) {
+                    mGkPwHandle = GatekeeperPasswordProvider.getGatekeeperPasswordHandle(data);
+                    final Utils.BiometricStatus biometricAuthStatus =
+                            Utils.requestBiometricAuthenticationForMandatoryBiometrics(
+                                    getActivity(),
+                                    mBiometricsAuthenticationRequested,
+                                    mUserId);
+                    if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
+                        Utils.launchBiometricPromptForMandatoryBiometrics(this,
+                                BIOMETRIC_AUTH_REQUEST,
+                                mUserId, true /* hideBackground */);
+                    } else {
+                        enrollFaceIfNeeded();
+                    }
+                } else {
+                    final Utils.BiometricStatus biometricAuthStatus =
+                            Utils.requestBiometricAuthenticationForMandatoryBiometrics(
+                                    getActivity(),
+                                    mBiometricsAuthenticationRequested,
+                                    mUserId);
                     if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
                         Utils.launchBiometricPromptForMandatoryBiometrics(this,
                                 BIOMETRIC_AUTH_REQUEST,
@@ -403,16 +438,6 @@ public class FaceSettings extends DashboardFragment {
                     } else {
                         enrollFaceIfNeeded(data);
                     }
-                } else if (biometricAuthStatus == Utils.BiometricStatus.OK) {
-                    Utils.launchBiometricPromptForMandatoryBiometrics(this,
-                            BIOMETRIC_AUTH_REQUEST,
-                            mUserId, true /* hideBackground */);
-                } else if (biometricAuthStatus != Utils.BiometricStatus.NOT_ACTIVE) {
-                    IdentityCheckBiometricErrorDialog
-                            .showBiometricErrorDialogAndFinishActivityOnDismiss(getActivity(),
-                                    biometricAuthStatus);
-                } else {
-                    enrollFaceIfNeeded(data);
                 }
             }
         } else if (requestCode == ENROLL_REQUEST) {
@@ -422,7 +447,9 @@ public class FaceSettings extends DashboardFragment {
             }
         } else if (requestCode == BIOMETRIC_AUTH_REQUEST) {
             mBiometricsAuthenticationRequested = false;
-            if (resultCode != RESULT_OK) {
+            if (Flags.faceSettingsCrashFix() && resultCode == RESULT_OK) {
+                enrollFaceIfNeeded();
+            } else if (resultCode != RESULT_OK) {
                 if (resultCode == ConfirmDeviceCredentialActivity.BIOMETRIC_LOCKOUT_ERROR_RESULT) {
                     IdentityCheckBiometricErrorDialog
                             .showBiometricErrorDialogAndFinishActivityOnDismiss(getActivity(),
@@ -503,6 +530,37 @@ public class FaceSettings extends DashboardFragment {
         }
     }
 
+    private void enrollFaceIfNeeded() {
+        final boolean hasEnrolled = mFaceManager.hasEnrolledTemplates(mUserId);
+        if (hasEnrolled) {
+            updateFaceAddAndRemovePreference(true);
+            mFaceManager.generateChallenge(mUserId, (sensorId, userId, challenge) -> {
+                mToken = mGatekeeperPasswordProvider.requestGatekeeperHat(mGkPwHandle,
+                        challenge, mUserId);
+                mSensorId = sensorId;
+                mChallenge = challenge;
+                mGatekeeperPasswordProvider.removeGatekeeperPasswordHandle(mGkPwHandle);
+                mGkPwHandle = 0L;
+                mAttentionController.setToken(mToken);
+                mEnrollController.setToken(mToken);
+                mConfirmingPassword = false;
+            });
+        } else {
+            if (mGkPwHandle == 0L) {
+                Log.d(TAG, "GK PW handle missing");
+                finish();
+            }
+            Intent intent = new Intent();
+            intent.setClassName(SETTINGS_PACKAGE_NAME, FaceEnroll.class.getName());
+            intent.putExtra(SettingsBaseActivity.EXTRA_PAGE_TRANSITION_TYPE,
+                    SettingsTransitionHelper.TransitionType.TRANSITION_SLIDE);
+            intent.putExtra(Intent.EXTRA_USER_ID, mUserId);
+            intent.putExtra(ChooseLockSettingsHelper.EXTRA_KEY_GK_PW_HANDLE, mGkPwHandle);
+            mGkPwHandle = 0L;
+            startActivityForResult(intent, AUTO_ADD_FACE_REQUEST);
+        }
+    }
+
     @Override
     public void onStop() {
         super.onStop();
@@ -557,6 +615,18 @@ public class FaceSettings extends DashboardFragment {
             mEnrollButton.setVisible(!hasEnrolled);
             mRemoveButton.setVisible(hasEnrolled);
         }
+    }
+
+    private boolean isDisabledByAdmin() {
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()
+                && android.app.admin.flags.Flags.setKeyguardDisabledFeaturesCoexistence()) {
+            PolicyEnforcementInfo info =
+                    RestrictedLockUtilsInternal.getEnforcingAdminsForKeyguardFeatures(getContext(),
+                            DevicePolicyManager.KEYGUARD_DISABLE_FACE, mUserId);
+            return info != null && info.getMostImportantEnforcingAdmin() != null;
+        }
+        return RestrictedLockUtilsInternal.checkIfKeyguardFeaturesDisabled(
+                getContext(), DevicePolicyManager.KEYGUARD_DISABLE_FACE, mUserId) != null;
     }
 
     private static List<AbstractPreferenceController> buildPreferenceControllers(Context context) {

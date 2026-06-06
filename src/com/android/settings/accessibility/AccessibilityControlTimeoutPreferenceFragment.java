@@ -17,14 +17,19 @@
 package com.android.settings.accessibility;
 
 import android.app.settings.SettingsEnums;
+import android.content.Context;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 
 import com.android.settings.R;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
+import com.android.settings.accessibility.actiontimeout.ui.ActionTimeoutSettingsScreen;
+import com.android.settings.dashboard.DashboardFragment;
+
+// TODO(b/445978289): Use CatalystFragment
 
 /** Settings fragment containing accessibility control timeout preference. */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
-public final class AccessibilityControlTimeoutPreferenceFragment extends BaseSupportFragment {
+public final class AccessibilityControlTimeoutPreferenceFragment extends DashboardFragment {
 
     static final String TAG = "AccessibilityControlTimeoutPreferenceFragment";
 
@@ -40,14 +45,17 @@ public final class AccessibilityControlTimeoutPreferenceFragment extends BaseSup
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.accessibility_control_timeout_settings;
+        return 0;
+    }
+
+    @Nullable
+    @Override
+    public String getPreferenceScreenBindingKey(@NonNull Context context) {
+        return ActionTimeoutSettingsScreen.KEY;
     }
 
     @Override
     public int getHelpResource() {
         return R.string.help_url_timeout;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.accessibility_control_timeout_settings);
 }

@@ -379,6 +379,34 @@ class VibrationIntensitySettingsStoreTest {
         assertThat(getStoredHardwareFeedbackIntensity()).isEqualTo(Vibrator.VIBRATION_INTENSITY_LOW)
     }
 
+    @Test
+    fun setValue_keyboardIntensity_syncsToEnabled() {
+        val keyboardStore =
+            VibrationIntensitySettingsStore(
+                context = context,
+                preferenceKey = "keyboard_key",
+                settingsProviderKey = Settings.System.KEYBOARD_VIBRATION_INTENSITY,
+                vibrationUsage = VibrationAttributes.USAGE_IME_FEEDBACK,
+                keyValueStoreDelegate = settingsStore,
+                defaultIntensity = DEFAULT_INTENSITY,
+                supportedIntensityLevels = SUPPORTED_INTENSITIES,
+            )
+
+        keyboardStore.setInt(
+            Settings.System.KEYBOARD_VIBRATION_INTENSITY,
+            Vibrator.VIBRATION_INTENSITY_HIGH,
+        )
+        assertThat(settingsStore.getInt(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+            .isEqualTo(State.ON)
+
+        keyboardStore.setInt(
+            Settings.System.KEYBOARD_VIBRATION_INTENSITY,
+            Vibrator.VIBRATION_INTENSITY_OFF,
+        )
+        assertThat(settingsStore.getInt(Settings.System.KEYBOARD_VIBRATION_ENABLED))
+            .isEqualTo(State.OFF)
+    }
+
     @Suppress("DEPRECATION")
     private fun getStoredVibrateWhenRinging() =
         SettingsSystemStore.get(context).getBoolean(Settings.System.VIBRATE_WHEN_RINGING)

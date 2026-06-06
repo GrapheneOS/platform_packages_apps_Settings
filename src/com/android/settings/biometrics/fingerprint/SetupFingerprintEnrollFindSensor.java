@@ -24,6 +24,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.view.View;
+import android.widget.Button;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
@@ -34,6 +35,7 @@ import com.android.settings.SetupWizardUtils;
 import com.android.settings.biometrics.BiometricUtils;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.password.ChooseLockSettingsHelper;
+import com.android.settings.flags.Flags;
 
 public class SetupFingerprintEnrollFindSensor extends FingerprintEnrollFindSensor {
 
@@ -72,16 +74,30 @@ public class SetupFingerprintEnrollFindSensor extends FingerprintEnrollFindSenso
 
         @Override
         public Dialog onCreateDialog(Bundle savedInstanceState) {
-            return onCreateDialogBuilder().create();
+            AlertDialog dialog = onCreateDialogBuilder().create();
+            if (Flags.defaultFocusDialogFingerprintEnroll()) {
+                dialog.setOnShowListener(new DialogInterface.OnShowListener() {
+                    @Override
+                    public void onShow(DialogInterface dialogInterface) {
+                        Button positiveButton =
+                            ((AlertDialog) dialogInterface).getButton(AlertDialog.BUTTON_POSITIVE);
+                        if (positiveButton != null) {
+                            positiveButton.requestFocus();
+                        }
+                    }
+                });
+            }
+            return dialog;
         }
 
         @NonNull
         public AlertDialog.Builder onCreateDialogBuilder() {
-            return new AlertDialog.Builder(getActivity(), R.style.Theme_AlertDialog)
-                    .setTitle(R.string.setup_fingerprint_enroll_skip_title)
+            AlertDialog.Builder builder = new AlertDialog.Builder(getActivity());
+            builder.setTitle(R.string.setup_fingerprint_enroll_skip_title)
                     .setPositiveButton(R.string.skip_anyway_button_label, this)
                     .setNegativeButton(R.string.go_back_button_label, this)
                     .setMessage(R.string.setup_fingerprint_enroll_skip_after_adding_lock_text);
+            return builder;
         }
 
         @Override

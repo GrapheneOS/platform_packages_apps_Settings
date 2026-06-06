@@ -17,40 +17,41 @@
 package com.android.settings.accessibility.textreading.ui
 
 import android.Manifest
+import android.app.Activity
 import android.content.Context
 import androidx.preference.Preference
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityQuickSettingUtils
 import com.android.settings.accessibility.AccessibilityQuickSettingsTooltipWindow
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint
 import com.android.settings.accessibility.TooltipSliderPreference
 import com.android.settings.accessibility.extensions.isInSetupWizard
-import com.android.settings.accessibility.shared.utils.DebounceConfigurationChangeCommitController
-import com.android.settings.accessibility.shared.utils.DebounceConfigurationChangeCommitController.Companion.CHANGE_BY_BUTTON_DELAY
-import com.android.settings.accessibility.shared.utils.DebounceConfigurationChangeCommitController.Companion.CHANGE_BY_SLIDER_DELAY
-import com.android.settings.accessibility.shared.utils.DebounceConfigurationChangeCommitController.Companion.MIN_COMMIT_DELAY
+import com.android.settings.accessibility.shared.utils.shouldShowFocusRingsInSuw
 import com.android.settings.accessibility.textreading.data.FontSizeDataStore
 import com.android.settingslib.R as SettingsLibR
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.metadata.IntRangeValuePreference
+import com.android.settingslib.metadata.MUSTPASS_SET
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.widget.SliderPreference
 import com.android.settingslib.widget.SliderPreferenceBinding
 import com.google.android.material.slider.Slider
-import kotlin.time.Duration
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
 
-internal class FontSizePreference(context: Context, @EntryPoint private val entryPoint: Int) :
-    IntRangeValuePreference, SliderPreferenceBinding, PreferenceLifecycleProvider {
+internal class FontSizePreference(
+    context: Context,
+    @EntryPoint private val entryPoint: Int,
+    val isUiOnly: Boolean,
+) : IntRangeValuePreference, SliderPreferenceBinding, PreferenceLifecycleProvider {
     private val fontSizeDataStore by lazy {
         FontSizeDataStore(context = context, entryPoint = entryPoint)
     }
@@ -62,16 +63,19 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
             }
             .toTypedArray()
     }
-    private var isDraggingSlider = false
-    private val _fontSizePreview by lazy { MutableStateFlow(fontSizeDataStore.fontSizeData.value) }
-    /**
-     * [fontSizePreview] is the temporary font size while the user is dragging and haven't commit
-     * the change. This is useful when trying to display preview of the size changes.
-     */
-    val fontSizePreview by lazy { _fontSizePreview.asStateFlow() }
 
-    private val debounceCommitController by lazy {
-        DebounceConfigurationChangeCommitController(minCommitDelay = MIN_COMMIT_DELAY)
+    private val delegate by lazy {
+        FontSizeDelegate(fontSizeDataStore = fontSizeDataStore, dataStoreKey = KEY)
+    }
+
+    val fontSizePreview
+        get() = delegate.sizePreview
+
+    override fun tags(context: Context): Array<String> {
+        if (isUiOnly) {
+            return arrayOf(UI_ONLY_PREFERENCE)
+        }
+        return arrayOf(MUSTPASS_SET)
     }
 
     override fun getReadPermissions(context: Context) = Permissions.EMPTY
@@ -93,11 +97,16 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
         return ReadWritePermit.ALLOW
     }
 
+    override val supportsWrite = true
+
     override val sensitivityLevel
         get() = SensitivityLevel.NO_SENSITIVITY
 
     override val key: String
         get() = KEY
+
+    override val purpose: Int
+        get() = R.string.font_size_purpose
 
     override val title: Int
         get() = R.string.title_font_size
@@ -115,18 +124,33 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
             setIconEnd(R.drawable.ic_add_24dp)
             setIconEndContentDescription(R.string.font_size_make_larger_desc)
             setTickVisible(true)
-            setDefaultValue(_fontSizePreview.value.currentIndex)
-            setExtraChangeListener { slider, value, fromUser ->
-                onValueChange(preference = this@apply, value = value)
+            setDefaultValue(delegate.sizePreview.value.currentIndex)
+            val onCommitAction: (Int) -> Unit = { committedIndex ->
+                if (committedIndex != fontSizeDataStore.getInt(KEY)) {
+                    showQuickSettingsTooltipIfNeeded(this)
+                }
+            }
+            val onUpdateUi: (Int) -> Unit = { index ->
+                // Updates the 'Percentage' text description for screen readers
+                setSliderStateDescription(fontSizesLabel[index])
+            }
+            setExtraChangeListener { _, value, _ ->
+                val index = value.toInt()
+                delegate.onValueChange(
+                    index = index,
+                    onUpdateUi = onUpdateUi,
+                    onCommitAction = onCommitAction,
+                )
             }
             setExtraTouchListener(
                 object : Slider.OnSliderTouchListener {
                     override fun onStartTrackingTouch(slider: Slider) {
-                        onStartTrackingTouch()
+                        delegate.onStartTrackingTouch()
                     }
 
                     override fun onStopTrackingTouch(slider: Slider) {
-                        onStopTrackingTouch(preference = this@apply, slider = slider)
+                        val index = slider.value.toInt()
+                        delegate.onStopTrackingTouch(index, onCommitAction)
                     }
                 }
             )
@@ -140,9 +164,14 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
         // preview before committing the changes.
         preference as SliderPreference
         preference.run {
-            value = _fontSizePreview.value.currentIndex
+            value = delegate.sizePreview.value.currentIndex
             setSliderStateDescription(fontSizesLabel[value])
             isPersistent = false
+            // This change makes the row that contains the "Font size" slider unable to be focused,
+            // but allows the slider and its buttons to be focusable.
+            if (shouldShowFocusRingsInSuw(context)) {
+                isSelectable = false
+            }
         }
     }
 
@@ -157,7 +186,7 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
             // widget won't save the correct index when
             // [View#onSaveInstanceState] is called.
 
-            value = _fontSizePreview.value.currentIndex
+            value = delegate.sizePreview.value.currentIndex
 
             if (needsQSTooltipReshow) {
                 context.lifecycleScope.launch(Dispatchers.Main) {
@@ -188,32 +217,6 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
         return fontSizeDataStore
     }
 
-    private fun onStartTrackingTouch() {
-        isDraggingSlider = true
-    }
-
-    private fun onStopTrackingTouch(preference: TooltipSliderPreference, slider: Slider) {
-        isDraggingSlider = false
-        commitChange(CHANGE_BY_SLIDER_DELAY, preference, slider.value.toInt())
-    }
-
-    private fun onValueChange(preference: TooltipSliderPreference, value: Float) {
-        preference.setSliderStateDescription(fontSizesLabel[value.toInt()])
-        _fontSizePreview.value = _fontSizePreview.value.copy(currentIndex = value.toInt())
-
-        if (!isDraggingSlider) {
-            // if not dragging call datastore to save the value
-            commitChange(CHANGE_BY_BUTTON_DELAY, preference, value.toInt())
-        }
-    }
-
-    private fun commitChange(delay: Duration, preference: TooltipSliderPreference, index: Int) {
-        if (index != fontSizeDataStore.getInt(KEY)) {
-            showQuickSettingsTooltipIfNeeded(preference)
-        }
-        debounceCommitController.commitDelayed(delay) { fontSizeDataStore.setInt(KEY, index) }
-    }
-
     private fun showQuickSettingsTooltipIfNeeded(preference: TooltipSliderPreference) {
         val context = preference.context
         if (context.isInSetupWizard()) {
@@ -222,6 +225,13 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
         }
 
         val tileComponentName = AccessibilityShortcutController.FONT_SIZE_COMPONENT_NAME
+        if (
+            Flags.redundantFontSizeTooltipFix() &&
+                AccessibilityQuickSettingUtils.isQsTileAdded(context, tileComponentName)
+        ) {
+            AccessibilityQuickSettingUtils.optInValueToSharedPreferences(context, tileComponentName)
+        }
+
         val shouldSkipShowingTooltip =
             !preference.needsQSTooltipReshow &&
                 AccessibilityQuickSettingUtils.hasValueInSharedPreferences(
@@ -234,12 +244,8 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
         }
 
         // TODO (b/287728819): Move tooltip showing to SystemUI
-        // Since the lifecycle of the PreferenceMetadata is independent of that of the preference,
-        // doing null check on slider is a temporary solution for the case that slider view
-        // is not ready when we would like to show the tooltip. If the slider is not ready,
-        // we give up showing the tooltip and also do not reshow it in the future.
-        val slider = preference.slider
-        if (slider != null) {
+        val decorView = (context as? Activity)?.window?.peekDecorView()
+        if (decorView != null) {
             val tooltipContent =
                 context.getText(R.string.accessibility_font_scaling_auto_added_qs_tooltip_content)
             val tooltipWindow: AccessibilityQuickSettingsTooltipWindow =
@@ -248,7 +254,7 @@ internal class FontSizePreference(context: Context, @EntryPoint private val entr
                 tooltipContent,
                 R.drawable.accessibility_auto_added_qs_tooltip_illustration,
             )
-            tooltipWindow.showAtTopCenter(slider)
+            tooltipWindow.showAtTopCenter(decorView)
         }
         AccessibilityQuickSettingUtils.optInValueToSharedPreferences(context, tileComponentName)
         preference.needsQSTooltipReshow = false

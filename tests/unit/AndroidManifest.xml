@@ -76,6 +76,11 @@
             android:authorities="${applicationId}.androidx-startup"
             tools:node="remove"/>
 
+        <provider
+            android:name="com.android.settings.slices.SettingsSliceProvider"
+            android:authorities="android.settings.slices"
+            tools:node="remove" />
+
     </application>
 
     <instrumentation android:name="androidx.test.runner.AndroidJUnitRunner"

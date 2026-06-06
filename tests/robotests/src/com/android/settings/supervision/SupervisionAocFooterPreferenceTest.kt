@@ -16,9 +16,13 @@
 
 package com.android.settings.supervision
 
+import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.pm.PackageManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -31,6 +35,7 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.runTest
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
@@ -67,53 +72,109 @@ class SupervisionAocFooterPreferenceTest {
                 }
             }
     }
+    private val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
+        onBlocking { getIsSupervisorAccount() }.thenReturn(false)
+        on { getCachedIsSupervisorAccount() }.thenReturn(null)
+    }
+
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Test
-    fun onResume_allGood_titleIsSet_preferenceIsVisible() =
-        testScope.runTest {
-            preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = true)
+    fun onResume_allGood_titleIsSet_preferenceIsVisible() = testScope.runTest {
+        preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = true)
 
-            val aosFooterPreference =
-                SupervisionAocFooterPreference(preferenceDataProvider, testDispatcher)
+        val aocFooterPreference =
+            SupervisionAocFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
 
-            aosFooterPreference.onResume(preferenceLifecycleContext)
-            verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
-            aosFooterPreference.bind(preference, mock())
+        aocFooterPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
+        aocFooterPreference.bind(preference, mock())
 
-            assertThat(preference.isVisible).isTrue()
-            assertThat(preference.title.toString()).isEqualTo(PREFERENCE_TITLE)
-        }
-
-    @Test
-    fun onResume_notVisible_preferenceIsHidden() =
-        testScope.runTest {
-            preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = false)
-
-            val aosFooterPreference =
-                SupervisionAocFooterPreference(preferenceDataProvider, testDispatcher)
-
-            aosFooterPreference.onResume(preferenceLifecycleContext)
-            verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
-            aosFooterPreference.bind(preference, mock())
-
-            assertThat(preference.isVisible).isFalse()
-            assertThat(preference.title.toString()).isEqualTo(PREFERENCE_TITLE)
-        }
+        assertThat(preference.isVisible).isTrue()
+        assertThat(preference.title.toString()).isEqualTo(PREFERENCE_TITLE)
+    }
 
     @Test
-    fun onResume_noTitle_preferenceIsHidden() =
-        testScope.runTest {
-            preferenceData = PreferenceData(isVisible = false)
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_notVisible_preferenceIsHidden() = testScope.runTest {
+        preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = false)
 
-            val aosFooterPreference =
-                SupervisionAocFooterPreference(preferenceDataProvider, testDispatcher)
+        val aocFooterPreference =
+            SupervisionAocFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
 
-            aosFooterPreference.onResume(preferenceLifecycleContext)
-            verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
-            aosFooterPreference.bind(preference, mock())
+        aocFooterPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
+        aocFooterPreference.bind(preference, mock())
 
-            assertThat(preference.isVisible).isFalse()
+        assertThat(preference.isVisible).isFalse()
+        assertThat(preference.title.toString()).isEqualTo(PREFERENCE_TITLE)
+    }
+
+    @Test
+    fun onResume_noTitle_preferenceIsHidden() = testScope.runTest {
+        preferenceData = PreferenceData(isVisible = false)
+
+        val aocFooterPreference =
+            SupervisionAocFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+
+        aocFooterPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
+        aocFooterPreference.bind(preference, mock())
+
+        assertThat(preference.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_supervisorAccount_preferenceIsHidden() = testScope.runTest {
+        preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = true)
+        val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
+            on { getCachedIsSupervisorAccount() }.thenReturn(null)
+            onBlocking { getIsSupervisorAccount() }.thenReturn(true)
         }
+        val aocFooterPreference =
+            SupervisionAocFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        aocFooterPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(1)).notifyPreferenceChange(KEY)
+        aocFooterPreference.bind(preference, mock())
+        assertThat(preference.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onResume_cachedSupervisorAccount_preferenceIsHidden() = testScope.runTest {
+        preferenceData = PreferenceData(title = PREFERENCE_TITLE, isVisible = true)
+        val isSupervisorAccountProvider: IsSupervisorAccountProvider = mock {
+            on { getCachedIsSupervisorAccount() }.thenReturn(true)
+            onBlocking { getIsSupervisorAccount() }.thenReturn(true)
+        }
+        val aocFooterPreference =
+            SupervisionAocFooterPreference(
+                preferenceDataProvider,
+                isSupervisorAccountProvider,
+                testDispatcher,
+            )
+        aocFooterPreference.onResume(preferenceLifecycleContext)
+        verify(preferenceLifecycleContext, times(0)).notifyPreferenceChange(KEY)
+        aocFooterPreference.bind(preference, mock())
+        assertThat(preference.isVisible).isFalse()
+    }
 
     private companion object {
         const val PREFERENCE_TITLE = "test title"

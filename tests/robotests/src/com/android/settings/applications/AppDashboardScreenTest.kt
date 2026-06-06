@@ -15,21 +15,25 @@
  */
 package com.android.settings.applications
 
+import android.content.Context
 import android.content.ContextWrapper
 import android.content.res.Resources
 import android.permission.PermissionControllerManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.annotation.NonNull
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.Settings
-import com.android.settings.flags.Flags
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.widget.theme.flags.Flags.FLAG_IS_EXPRESSIVE_DESIGN_ENABLED
 import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.Executor
 import java.util.function.IntConsumer
+import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.kotlin.mock
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.Implementation
@@ -38,8 +42,12 @@ import org.robolectric.shadows.ShadowPermissionControllerManager
 
 // To avoid NPE in HibernatedAppsPreferenceController.updatePreference
 @Config(shadows = [ShadowPermController::class])
-class AppDashboardScreenTest : SettingsCatalystTestCase() {
+@RunWith(AndroidJUnit4::class)
+class AppDashboardScreenTest {
 
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
+    private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val mockResources = mock<Resources>()
 
     private val context =
@@ -47,10 +55,7 @@ class AppDashboardScreenTest : SettingsCatalystTestCase() {
             override fun getResources(): Resources = mockResources
         }
 
-    override val preferenceScreenCreator = AppDashboardScreen()
-
-    override val flagName: String
-        get() = Flags.FLAG_DEEPLINK_APPS_25Q4
+    private val preferenceScreenCreator = AppDashboardScreen()
 
     @Test
     fun key_isEqualToStatic() {

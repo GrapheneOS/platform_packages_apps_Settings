@@ -25,18 +25,15 @@
             android:key="adb_device_name_pref"
             android:title="@string/my_device_info_device_name_preference_title"
             android:summary="@string/summary_placeholder"
-            android:selectable="false"
+            android:selectable="true"
             settings:controller="com.android.settings.development.AdbDeviceNamePreferenceController"
             settings:enableCopying="true"/>
 
-        <!-- IP address & port -->
-        <Preference
-            android:key="adb_ip_addr_pref"
-            android:title="@string/adb_wireless_ip_addr_preference_title"
-            android:summary="@string/summary_placeholder"
-            android:selectable="false"
-            settings:enableCopying="true"/>
     </com.android.settingslib.widget.UntitledPreferenceCategory>
+
+    <!-- Device addresses & port -->
+    <PreferenceCategory
+        android:key="adb_device_addr_category" />
 
     <!-- Pairing methods category -->
     <com.android.settingslib.widget.UntitledPreferenceCategory

@@ -21,9 +21,9 @@ import android.provider.Settings;
 
 import androidx.annotation.NonNull;
 
-import com.android.server.notification.Flags;
 import com.android.settings.core.TogglePreferenceController;
 
+// LINT.IfChange
 public class PoliteNotificationGlobalPreferenceController extends TogglePreferenceController {
 
     public static final int ON = 1;
@@ -35,11 +35,7 @@ public class PoliteNotificationGlobalPreferenceController extends TogglePreferen
 
     @Override
     public int getAvailabilityStatus() {
-        // TODO: b/291897570 - remove this when the feature flag is removed!
-        if (Flags.politeNotifications()) {
-            return AVAILABLE;
-        }
-        return CONDITIONALLY_UNAVAILABLE;
+        return AVAILABLE;
     }
 
     @Override
@@ -60,3 +56,4 @@ public class PoliteNotificationGlobalPreferenceController extends TogglePreferen
         return NO_RES;
     }
 }
+// LINT.ThenChange(PoliteNotificationsApiScreen.kt)

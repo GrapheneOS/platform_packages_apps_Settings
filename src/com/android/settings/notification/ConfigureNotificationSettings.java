@@ -22,7 +22,6 @@ import static android.app.admin.DevicePolicyResources.Strings.Settings.WORK_PROF
 import android.app.Activity;
 import android.app.Application;
 import android.app.settings.SettingsEnums;
-import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
@@ -31,7 +30,6 @@ import android.os.UserHandle;
 import androidx.annotation.VisibleForTesting;
 import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
-import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.RingtonePreference;
@@ -178,14 +176,4 @@ public class ConfigureNotificationSettings extends DashboardFragment implements
                     return keys;
                 }
             };
-
-    // Dialogs only have access to the parent fragment, not the controller, so pass the information
-    // along to keep business logic out of this file
-    protected void enableNAS(ComponentName cn) {
-        final PreferenceScreen screen = getPreferenceScreen();
-        NotificationAssistantPreferenceController napc =
-                use(NotificationAssistantPreferenceController.class);
-        napc.setNotificationAssistantGranted(cn);
-        napc.updateState(screen.findPreference(napc.getPreferenceKey()));
-    }
 }

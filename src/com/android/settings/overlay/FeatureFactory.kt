@@ -29,6 +29,7 @@ import com.android.settings.connecteddevice.audiosharing.AudioSharingFeatureProv
 import com.android.settings.connecteddevice.fastpair.FastPairFeatureProvider
 import com.android.settings.connecteddevice.stylus.StylusFeatureProvider
 import com.android.settings.connecteddevice.threadnetwork.ThreadNetworkFeatureProvider
+import com.android.settings.connecteddevice.usb.UsbFeatureProvider
 import com.android.settings.dashboard.DashboardFeatureProvider
 import com.android.settings.dashboard.suggestions.SuggestionFeatureProvider
 import com.android.settings.deviceinfo.hardwareinfo.HardwareInfoFeatureProvider
@@ -41,10 +42,12 @@ import com.android.settings.homepage.contextualcards.ContextualCardFeatureProvid
 import com.android.settings.i18n.RegionalCustomizationFeatureProvider
 import com.android.settings.inputmethod.KeyboardSettingsFeatureProvider
 import com.android.settings.localepicker.LocaleFeatureProvider
+import com.android.settings.network.telephony.TelephonyFeatureProvider
 import com.android.settings.notification.syncacrossdevices.SyncAcrossDevicesFeatureProvider
 import com.android.settings.onboarding.OnboardingFeatureProvider
 import com.android.settings.overlay.FeatureFactory.Companion.setFactory
 import com.android.settings.panel.PanelFeatureProvider
+import com.android.settings.password.LockSettingsFeatureProvider
 import com.android.settings.privatespace.PrivateSpaceLoginFeatureProvider
 import com.android.settings.search.SearchFeatureProvider
 import com.android.settings.security.SecurityFeatureProvider
@@ -164,6 +167,14 @@ abstract class FeatureFactory {
 
     /** Gets implementation for sync across devices related feature. */
     abstract val syncAcrossDevicesFeatureProvider: SyncAcrossDevicesFeatureProvider
+    /** Gets implementation for USB related feature. */
+    abstract val usbFeatureProvider: UsbFeatureProvider
+
+    /** Gets implementation for Telephony related feature. */
+    abstract val telephonyFeatureProvider: TelephonyFeatureProvider
+
+    /** Retrieves implementation for lock settings feature. */
+    abstract val lockSettingsFeatureProvider: LockSettingsFeatureProvider
 
     companion object {
         private var _factory: FeatureFactory? = null

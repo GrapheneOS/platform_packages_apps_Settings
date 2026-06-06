@@ -15,8 +15,6 @@
  */
 package com.android.settings.localepicker;
 
-import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT;
-import static com.android.settings.flags.Flags.FLAG_REGIONAL_PREFERENCES_API_ENABLED;
 import static com.android.settings.localepicker.LocalePickerBaseListPreferenceController.TAG_DIALOG_CHANGE_REGION_FOR_SYSTEM_LANGUAGE;
 import static com.android.settings.localepicker.LocalePickerBaseListPreferenceController.TAG_DIALOG_CHANGE_REGION_PREFERRED_LANGUAGE;
 
@@ -34,21 +32,16 @@ import static org.mockito.Mockito.when;
 import android.app.Activity;
 import android.app.IActivityManager;
 import android.content.Context;
-import android.content.Intent;
 import android.content.res.Configuration;
 import android.content.res.Resources;
 import android.os.LocaleList;
 import android.os.Looper;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
-import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.TelephonyManager;
 import android.util.ArrayMap;
 
 import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
-import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
@@ -59,7 +52,6 @@ import com.android.settings.testutils.shadow.ShadowActivityManager;
 import com.android.settings.testutils.shadow.ShadowFragment;
 
 import org.junit.Before;
-import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -78,7 +70,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
-import java.util.stream.Collectors;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {
@@ -99,7 +90,7 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     private SystemLocaleSuggestedListPreferenceController mController;
     private List<LocaleStore.LocaleInfo> mLocaleList;
     private List<LocaleStore.LocaleInfo> mSuggestedLocaleList;
-    private Map<String, Preference> mPreferences = new ArrayMap<>();
+    private Map<String, LocalePreference> mPreferences = new ArrayMap<>();
     @Mock
     private PreferenceManager mPreferenceManager;
     @Mock
@@ -112,8 +103,6 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     private FragmentTransaction mFragmentTransaction;
     @Mock
     private FragmentManager mFragmentManager;
-
-    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Before
     public void setUp() throws Exception {
@@ -200,39 +189,6 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_REGIONAL_PREFERENCES_API_ENABLED)
-    public void switchFragment_shouldShowLocaleEditor() {
-        when(mSuggestedLocaleInfo_1.isSuggested()).thenReturn(true);
-
-        mController.setFragmentManager(mFragmentManager);
-        mController.shouldShowLocaleEditor(mSuggestedLocaleInfo_1);
-        mController.switchFragment(mSuggestedLocaleInfo_1);
-
-        verify(mFragmentManager).popBackStack(
-                anyString(), eq(FragmentManager.POP_BACK_STACK_INCLUSIVE));
-    }
-
-    @Test
-    @DisableFlags(FLAG_REGIONAL_PREFERENCES_API_ENABLED)
-    public void switchFragment_shouldShowRegionNumberingPicker() {
-        Context activityContext = spy(Robolectric.setupActivity(Activity.class));
-        mController = new SystemLocaleSuggestedListPreferenceController(activityContext,
-                KEY_SUGGESTED);
-        when(mSuggestedLocaleInfo_1.isSuggested()).thenReturn(false);
-        when(mSuggestedLocaleInfo_1.isSystemLocale()).thenReturn(false);
-        when(mSuggestedLocaleInfo_1.getParent()).thenReturn(null);
-
-        mController.setFragmentManager(mFragmentManager);
-        mController.shouldShowLocaleEditor(mSuggestedLocaleInfo_1);
-        mController.switchFragment(mSuggestedLocaleInfo_1);
-
-        Intent intent = Shadows.shadowOf(mActivity.getApplication()).getNextStartedActivity();
-        assertThat(intent.getStringExtra(EXTRA_SHOW_FRAGMENT))
-                .isEqualTo(RegionAndNumberingSystemPickerFragment.class.getName());
-    }
-
-    @Test
-    @EnableFlags(FLAG_REGIONAL_PREFERENCES_API_ENABLED)
     public void disposedEvent_switchFragment_shouldShowLocaleEditor() {
         ShadowLocaleList.reset();
         Locale defaultLocale1 = new Locale("de", "DE");
@@ -250,7 +206,6 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_REGIONAL_PREFERENCES_API_ENABLED)
     public void changeSystemLanguageRegion_switchFragment_showDialogForTheEvent() {
         ShadowLocaleList.reset();
         Locale defaultLocale1 = new Locale("en", "IN"); //mSuggestedLocaleInfo_1 is en_US
@@ -268,7 +223,6 @@ public class SystemLocaleSuggestedListPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_REGIONAL_PREFERENCES_API_ENABLED)
     public void changePreferredLanguageRegion_switchFragment_showDialogForTheEvent() {
         ShadowLocaleList.reset();
         Locale defaultLocale1 = new Locale("fr", "FR");

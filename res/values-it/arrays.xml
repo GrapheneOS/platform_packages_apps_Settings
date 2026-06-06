@@ -109,23 +109,9 @@
     <item msgid="7468449584777730187">"Buona"</item>
     <item msgid="202124107702016530">"Ottima"</item>
   </string-array>
-  <string-array name="wifi_peap_phase2_entries">
-    <item msgid="8082624033981656770">"MSCHAPV2"</item>
-    <item msgid="4182817453412578800">"GTC"</item>
-  </string-array>
-  <string-array name="wifi_peap_phase2_entries_with_sim_auth">
-    <item msgid="5943169794516984261">"MSCHAPV2"</item>
-    <item msgid="2379904471264702148">"GTC"</item>
-    <item msgid="5248162884898921025">"SIM"</item>
-    <item msgid="3148964951886919224">"AKA"</item>
-    <item msgid="8987072060394684912">"AKA\'"</item>
-  </string-array>
-  <string-array name="wifi_ttls_phase2_entries">
-    <item msgid="7970149422845752634">"PAP"</item>
-    <item msgid="5204890303748068014">"MSCHAP"</item>
-    <item msgid="2210309879499032393">"MSCHAPV2"</item>
-    <item msgid="6686694694122598353">"GTC"</item>
-  </string-array>
+    <!-- no translation found for wifi_peap_phase2_entries:0 (216057524135120526) -->
+    <!-- no translation found for wifi_peap_phase2_entries_with_sim_auth:0 (7299975321525223825) -->
+    <!-- no translation found for wifi_ttls_phase2_entries:0 (155063150538826206) -->
   <string-array name="wifi_ip_settings">
     <item msgid="6665889765350160154">"DHCP"</item>
     <item msgid="6215795691318745695">"Statico"</item>
@@ -305,16 +291,6 @@
     <item msgid="3756073389408535680">"Esecuzione in background"</item>
     <item msgid="2114661179947426734">"Volume accessibilità"</item>
   </string-array>
-  <string-array name="long_press_timeout_selector_titles">
-    <item msgid="6926391290986427331">"Breve"</item>
-    <item msgid="5118829513010894576">"Medio"</item>
-    <item msgid="6740026006576843477">"Lungo"</item>
-  </string-array>
-  <string-array name="long_press_timeout_selector_list_titles">
-    <item msgid="8908021508913038488">"Breve"</item>
-    <item msgid="7397961711906421599">"Medio"</item>
-    <item msgid="4079132024502041928">"Lungo"</item>
-  </string-array>
   <string-array name="ethernet_ip_settings">
     <item msgid="7618681915649929019">"DHCP"</item>
     <item msgid="4425163520864432692">"Statico"</item>
@@ -343,7 +319,7 @@
     <item msgid="4132127611510627490">"Struttura"</item>
     <item msgid="1226216870460161087">"Ombreggiatura"</item>
     <item msgid="2328414188644618697">"In rilievo"</item>
-    <item msgid="7758730980218689351">"Incassato"</item>
+    <item msgid="7758730980218689351">"Abbassato"</item>
   </string-array>
   <string-array name="captioning_opacity_selector_titles">
     <item msgid="1140998823196874513">"25%"</item>
@@ -359,14 +335,6 @@
     <item msgid="2836895041823327816">"Giallo su blu"</item>
     <item msgid="747238414788976867">"Personalizzato"</item>
   </string-array>
-  <string-array name="accessibility_button_location_selector_titles">
-    <item msgid="6485511780196327736">"Mobile sopra altre app"</item>
-    <item msgid="3605616699204153590">"Barra di navigazione"</item>
-  </string-array>
-  <string-array name="accessibility_button_size_selector_titles">
-    <item msgid="7482952318152486459">"Piccolo"</item>
-    <item msgid="1666628329913333563">"Grande"</item>
-  </string-array>
   <string-array name="vpn_proxy_settings">
     <item msgid="7165538292837266997">"Nessuno"</item>
     <item msgid="2397017538263427575">"Manuale"</item>
@@ -377,7 +345,7 @@
     <item msgid="2234425878608626285">"Connessione…"</item>
     <item msgid="27547778933579155">"Connessa"</item>
     <item msgid="893506841727300393">"Timeout"</item>
-    <item msgid="2974952010554140659">"Operazione non riuscita"</item>
+    <item msgid="2974952010554140659">"Connessione non riuscita"</item>
   </string-array>
   <string-array name="security_settings_premium_sms_values">
     <item msgid="3985605994234635072">"Chiedi"</item>
@@ -542,5 +510,12 @@
   </string-array>
   <string-array name="display_over_apps_permission_change_exempt">
   </string-array>
-    <!-- no translation found for action_corner_action_titles:5 (5454862951059393431) -->
+  <string-array name="action_corner_action_titles">
+    <item msgid="8199124402836468201">"Nessuno"</item>
+    <item msgid="321837941231023175">"Home"</item>
+    <item msgid="953234843613969792">"App recenti"</item>
+    <item msgid="1713942773283586136">"Notifiche"</item>
+    <item msgid="5687603742365489342">"Impostazioni rapide"</item>
+    <item msgid="5454862951059393431">"Schermata di blocco"</item>
+  </string-array>
 </resources>

@@ -22,17 +22,17 @@ import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_HEARING_AID;
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_OTHER;
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_SPEAKER;
 import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_UNKNOWN;
+import static android.media.AudioManager.AUDIO_DEVICE_CATEGORY_WATCH;
 
 import android.content.Context;
 import android.media.AudioManager;
 import android.media.AudioManager.AudioDeviceCategory;
-import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.ListPreference;
 import androidx.preference.Preference;
-import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceFragmentCompat;
+import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
@@ -44,9 +44,7 @@ import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 
-/**
- * Controller responsible for the bluetooth audio device type selection
- */
+/** Controller responsible for the bluetooth audio device type selection */
 public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsController
         implements Preference.OnPreferenceChangeListener {
     private static final String TAG = "BluetoothDetailsAudioDeviceTypeController";
@@ -59,12 +57,11 @@ public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsC
 
     private final AudioManager mAudioManager;
 
-    private ListPreference mAudioDeviceTypePreference;
+    private Preference mAudioDeviceTypePreference;
 
     private final LocalBluetoothProfileManager mProfileManager;
 
-    @VisibleForTesting
-    PreferenceCategory mProfilesContainer;
+    @VisibleForTesting PreferenceGroup mProfilesContainer;
 
     public BluetoothDetailsAudioDeviceTypeController(
             Context context,
@@ -126,70 +123,103 @@ public class BluetoothDetailsAudioDeviceTypeController extends BluetoothDetailsC
     @Override
     protected void init(PreferenceScreen screen) {
         mProfilesContainer = screen.findPreference(getPreferenceKey());
-        if (Flags.enableBluetoothSettingsExpressiveDesign()) {
-            mProfilesContainer.setLayoutResource(
-                    com.android.settingslib.widget.category.R.layout
-                            .settingslib_expressive_untitled_preference_category);
-        } else {
-            mProfilesContainer.setLayoutResource(R.layout.preference_category_bluetooth_no_padding);
+        if (Flags.showUserSelectionDeviceTypePairingDialog()) {
+            mFragment
+                    .getChildFragmentManager()
+                    .setFragmentResultListener(
+                            BluetoothPairingDeviceInfoDialogFragment.REQUEST_KEY_DEVICE_TYPE,
+                            mFragment,
+                            (requestKey, bundle) -> {
+                                mCachedDevice.onAudioDeviceCategoryChanged();
+                            });
         }
         refresh();
     }
 
     @Override
     protected void refresh() {
-        mAudioDeviceTypePreference = mProfilesContainer.findPreference(
-                KEY_BT_AUDIO_DEVICE_TYPE);
+        mAudioDeviceTypePreference = mProfilesContainer.findPreference(KEY_BT_AUDIO_DEVICE_TYPE);
         if (mAudioDeviceTypePreference == null) {
             createAudioDeviceTypePreference(mProfilesContainer.getContext());
             mProfilesContainer.addPreference(mAudioDeviceTypePreference);
+        }
+        @AudioDeviceCategory
+        int deviceCategory =
+                mAudioManager.getBluetoothAudioDeviceCategory(mCachedDevice.getAddress());
+        if (Flags.showUserSelectionDeviceTypePairingDialog()) {
+            int stringResId =
+                    BluetoothPairingDeviceInfoDialogFragment.getAudioDeviceCategoryStringRes(
+                            deviceCategory);
+            mAudioDeviceTypePreference.setSummary(mContext.getString(stringResId));
+        } else {
+            if (mAudioDeviceTypePreference instanceof ListPreference) {
+                ListPreference listPref = (ListPreference) mAudioDeviceTypePreference;
+                listPref.setValue(Integer.toString(deviceCategory));
+                listPref.setSummary(listPref.getEntry());
+            }
         }
     }
 
     @VisibleForTesting
     void createAudioDeviceTypePreference(Context context) {
-        mAudioDeviceTypePreference = new ListPreference(context);
-        mAudioDeviceTypePreference.setKey(KEY_BT_AUDIO_DEVICE_TYPE);
-        mAudioDeviceTypePreference.setTitle(
-                mContext.getString(R.string.bluetooth_details_audio_device_types_title));
-        mAudioDeviceTypePreference.setDialogTitle(
-                mContext.getString(R.string.bluetooth_details_audio_device_types_title));
-        mAudioDeviceTypePreference.setEntries(new CharSequence[]{
-                mContext.getString(R.string.bluetooth_details_audio_device_type_unknown),
-                mContext.getString(R.string.bluetooth_details_audio_device_type_speaker),
-                mContext.getString(R.string.bluetooth_details_audio_device_type_headphones),
-                mContext.getString(R.string.bluetooth_details_audio_device_type_carkit),
-                mContext.getString(R.string.bluetooth_details_audio_device_type_hearing_aid),
-                mContext.getString(R.string.bluetooth_details_audio_device_type_other),
-        });
-        mAudioDeviceTypePreference.setEntryValues(new CharSequence[]{
-                Integer.toString(AUDIO_DEVICE_CATEGORY_UNKNOWN),
-                Integer.toString(AUDIO_DEVICE_CATEGORY_SPEAKER),
-                Integer.toString(AUDIO_DEVICE_CATEGORY_HEADPHONES),
-                Integer.toString(AUDIO_DEVICE_CATEGORY_CARKIT),
-                Integer.toString(AUDIO_DEVICE_CATEGORY_HEARING_AID),
-                Integer.toString(AUDIO_DEVICE_CATEGORY_OTHER),
-        });
+        if (Flags.showUserSelectionDeviceTypePairingDialog()) {
+            mAudioDeviceTypePreference = new Preference(context);
+            mAudioDeviceTypePreference.setKey(KEY_BT_AUDIO_DEVICE_TYPE);
+            mAudioDeviceTypePreference.setTitle(
+                    mContext.getString(R.string.bluetooth_details_audio_device_types_title));
 
-        @AudioDeviceCategory int deviceCategory = mAudioManager.getBluetoothAudioDeviceCategory(
-                mCachedDevice.getAddress());
-        if (DEBUG) {
-            Log.v(TAG, "getBluetoothAudioDeviceCategory() device: "
-                    + mCachedDevice.getDevice().getAnonymizedAddress()
-                    + ", has audio device category: " + deviceCategory);
+            if (mAudioManager.isBluetoothAudioDeviceCategoryFixed(mCachedDevice.getAddress())) {
+                mAudioDeviceTypePreference.setEnabled(false);
+            }
+
+            mAudioDeviceTypePreference.setOnPreferenceClickListener(
+                    preference -> {
+                        BluetoothPairingDeviceInfoDialogFragment fragment =
+                                BluetoothPairingDeviceInfoDialogFragment.newInstance(
+                                        mCachedDevice.getDevice(), false);
+                        fragment.show(
+                                mFragment.getChildFragmentManager(),
+                                BluetoothPairingDeviceInfoDialogFragment.TAG);
+                        return true;
+                    });
+            return;
         }
-        mAudioDeviceTypePreference.setValue(Integer.toString(deviceCategory));
 
+        ListPreference listPref = new ListPreference(context);
+        mAudioDeviceTypePreference = listPref;
+        listPref.setKey(KEY_BT_AUDIO_DEVICE_TYPE);
+        listPref.setTitle(mContext.getString(R.string.bluetooth_details_audio_device_types_title));
+        listPref.setDialogTitle(
+                mContext.getString(R.string.bluetooth_details_audio_device_types_title));
+        listPref.setEntries(
+                new CharSequence[] {
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_unknown),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_speaker),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_headphones),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_carkit),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_hearing_aid),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_watch),
+                    mContext.getString(R.string.bluetooth_details_audio_device_type_other),
+                });
+        listPref.setEntryValues(
+                new CharSequence[] {
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_UNKNOWN),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_SPEAKER),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_HEADPHONES),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_CARKIT),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_HEARING_AID),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_WATCH),
+                    Integer.toString(AUDIO_DEVICE_CATEGORY_OTHER),
+                });
         if (mAudioManager.isBluetoothAudioDeviceCategoryFixed(mCachedDevice.getAddress())) {
-            mAudioDeviceTypePreference.setEnabled(false);
+            listPref.setEnabled(false);
         }
 
-        mAudioDeviceTypePreference.setSummary(mAudioDeviceTypePreference.getEntry());
-        mAudioDeviceTypePreference.setOnPreferenceChangeListener(this);
+        listPref.setOnPreferenceChangeListener(this);
     }
 
     @VisibleForTesting
-    ListPreference getAudioDeviceTypePreference() {
+    Preference getAudioDeviceTypePreference() {
         return mAudioDeviceTypePreference;
     }
 }
