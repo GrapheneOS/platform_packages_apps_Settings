@@ -55,6 +55,7 @@ import com.android.settings.spa.app.specialaccess.runIfComputerControlEnabled
 import com.android.settings.spa.app.specialaccess.runIfHidAccessEnabled
 import com.android.settings.spa.app.specialaccess.runIfPeripheralCustomizationEnabled
 import com.android.settings.spa.app.storage.StorageAppListPageProvider
+import com.android.settings.spa.applock.AppLockPageProvider
 import com.android.settings.spa.core.instrumentation.SpaLogMetricsProvider
 import com.android.settings.spa.development.UsageStatsPageProvider
 import com.android.settings.spa.development.compat.PlatformCompatAppListPageProvider
@@ -116,6 +117,7 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
                 AppsMainPageProvider,
                 AllAppListPageProvider,
                 AppInfoSettingsProvider,
+                AppLockPageProvider,
                 SpecialAppAccessPageProvider,
                 NotificationMainPageProvider,
                 AppListNotificationsPageProvider.AllApps,

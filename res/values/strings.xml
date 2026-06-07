@@ -15958,6 +15958,16 @@
     <string name="app_lock_promote_biometrics_banner_positive_button">Add</string>
     <!-- Label for the negative action button on the promotion banner to decline biometrics enrollment. [CHAR LIMIT=30] -->
     <string name="app_lock_promote_biometrics_banner_negative_button">No thanks</string>
+    <!-- Title for App Lock settings sort criterion, sorting App Lock enabled apps first [CHAR LIMIT=50] -->
+    <string name="app_lock_sort_locked_at_top">Locked at top</string>
+    <!-- Title for App Lock settings sort criterion, sorting recently used apps first [CHAR LIMIT=50] -->
+    <string name="app_lock_sort_recent">Recent</string>
+    <!-- Title for App Lock settings sort criterion, showing all apps alphabetically [CHAR LIMIT=50] -->
+    <string name="app_lock_sort_all">All</string>
+    <!-- Section header for App Lock enabled apps in App Lock settings page [CHAR LIMIT=50] -->
+    <string name="app_lock_locked_header">Locked</string>
+    <!-- Section header for App Lock disabled apps in App Lock settings page [CHAR LIMIT=50] -->
+    <string name="app_lock_not_locked_header">Not locked</string>
     <!-- App Lock settings end -->
 
     <!-- Gesture Navigation Mode screen begin -->
