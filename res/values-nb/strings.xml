@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Stilalternativer"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Innstillinger for SIM-lås"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lås"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM-kortbeskyttelse"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Du kan beskytte SIM-kortet med en PIN-kode, slik at det ikke kan brukes hvis det fjernes fra denne enheten"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-kortet kan ikke fjernes fra denne enheten"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Når du beskytter SIM-kortet ditt med en PIN-kode, låses det automatisk når du starter enheten på nytt, tilbakestiller den til fabrikkstandard eller fjerner kortet fra enheten.\n\neSIM-kort kan bare beskyttes med manuell opplåsing.\n\nNødanrop er tilgjengelige selv om SIM-kortet er låst."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lås SIM-kortet"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Endre PIN-koden for SIM-kortet"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Angi en ny PIN-kode for SIM-kortet"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN-koden for SIM-kortet"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Lås SIM-kortet"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Lås opp SIM-kortet"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Avbryt"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Beskyttelsesmodus for SIM-lås"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Krev PIN-kode for SIM-kort"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Krev PIN-kode for eSIM-kort"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Administreres av Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Administreres ikke av Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registreringen er fullført"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Kunne ikke registrere"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Se PIN-koden for SIM-kortet"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Se PIN-koden som er angitt av enheten din"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Nå er SIM-kortet ditt beskyttet"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM-kortet ditt er beskyttet med PIN-koden <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nDu kan når som helst se PIN-koden i innstillingene for SIM-kortbeskyttelse."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Kunne ikke hente PIN-koden"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Krev PIN-kode for å bruke telefonen"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-koden for SIM-kortet administreres av Android"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Skriv inn PIN-koden for å slå av SIM-lås"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Bruk operatørstandarden"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Velg modus for SIM-beskyttelse"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manuell opplåsing"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Du angir en PIN-kode for SIM-kortet og skriver den inn for å låse opp SIM-kortet"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Automatisk opplåsing"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Enheten angir en PIN-kode for SIM-kortet og låser opp SIM-kortet når du låser opp enheten"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Angi en ny PIN-kode for SIM-kortet"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-koden for SIM-kortet må bestå av 4–8 sifre"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Skriv inn PIN-koden for SIM-kortet på nytt"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Kalenderaktiviteter"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Sengetidsrutine"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Under kjøring"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Mens du reiser"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Appinnstillinger"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informasjon og innstillinger i <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Administreres av <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blokker distraksjoner og forstyrrelser fra enheten for å fokusere"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Fjern alle distraksjoner for å få et stille miljø"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Gi enhetsopplevelser og innstillinger personlig preg for forskjellige brukere"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Reis bedre med kollektivtransport ved hjelp av automatiske justeringer av innstillingene"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimer distraksjoner ved å bare la viktige personer og apper nå deg"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Angi en modus som følger en regelmessig tidsplan"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Hold enheten synkronisert med dagens aktiviteter"</string>
@@ -4420,7 +4407,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Ta kontroll over oppmerksomheten"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Varsel"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Lukk"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Send tilbakemelding om enheten"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Skriv inn PIN-koden for administrator"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"På"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Av"</string>
@@ -4460,16 +4448,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"bekreftelse, åpenhet, binær, sikkerhet, delversjon"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS-sjekk sjekker at enheten din kjører en offisiell og sikker Android-versjon.\n\nSom et ekstra sikkerhetstiltak kan du bruke en klarert enhet nummer to til å utføre en uavhengig bekreftelse."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Ingen informasjon er tilgjengelig."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect-godkjenning"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Godkjent"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Ikke godkjent"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-sertifisering"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifisert"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke sertifisert"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Denne enheten har bestått Android-kompatibilitetstesten og kan kjøre apper fra Google og Play-butikken på en trygg måte."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enheten har ikke bestått Android-kompatibilitetstesten og kan være utrygg."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Delversjonsnummer"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribuert"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Ikke mye brukt"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Android-versjonen på enheten din brukes av mange andre enheter. Det er mer sannsynlig at delversjoner som er distribuert bredt, er sikre."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Den spesifikke Android-versjonen din deles ikke av mange enheter. Dette kan tyde på at programvaren er egendefinert eller utdatert. Vi anbefaler at du oppdaterer enhetene."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Oppstartsinnlaster"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ulåst"</string>
@@ -4481,9 +4471,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Selvsignert"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"En selvsignert oppstartstilstand indikerer et operativsystem som er signert med en egendefinert nøkkel i stedet for den offisielle produsentnøkkelen. Dette er vanlig for egendefinert programvare du har installert, men kan utgjøre en risiko hvis du ikke har godkjent den personlig."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ikke bekreftet"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"En uverifisert oppstartstilstand tyder på at oppstartsinnlasteren på enheten din er ulåst, noe som betyr at den sikre maskinvaren ikke kan verifisere integriteten til operativsystemet. En ulåst oppstartsinnlaster gjør at systemprogramvaren kan endres, og at dataene dine er mer utsatt for sikkerhetstrusler."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Mislyktes"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"En mislykket oppstartstilstand tyder på at enhetens programvare er endret, skadet eller tuklet med. Enheten anses som kompromittert og kan nekte å starte normalt for å beskytte dataene dine."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Bekreft med en annen enhet"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-verdi for bekreftet oppstart"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kan dobbeltsjekke om Android-versjonen din er ekte, ved å bruke en klarert enhet nummer to."</string>
@@ -6384,30 +6376,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Gi appen tilgang til inndataenhetene dine"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Tillat at denne appen endrer atferden til inndataenhetene dine. Hvis du gir appen tillatelse, kan den endre taster eller knapper for å utføre farlige handlinger uten at du er klar over det."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatur, mus, eksterne enheter, tilpasning"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med PIN-koden din"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med mønsteret ditt"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med passordet ditt"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med opplåsing med fingeravtrykk eller PIN-koden din"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med opplåsing med fingeravtrykk eller mønsteret ditt"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med opplåsing med fingeravtrykk eller passordet ditt"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med ansiktslås eller PIN-koden din"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med ansiktslås eller mønsteret ditt"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med ansiktslås eller passordet ditt"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med opplåsing med fingeravtrykk, ansiktslås eller PIN-koden din"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med opplåsing med fingeravtrykk, ansiktslås eller mønsteret ditt"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med opplåsing med fingeravtrykk, ansiktslås eller passordet ditt"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Av sikkerhetshensyn er det bare du som kan bruke en låst app med biometri eller skjermlåsen"</string>
 </resources>

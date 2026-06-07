@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Kalenteritapahtumat"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Nukkumaanmeno-ohjelma"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Ajon aikana"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Julkisessa liikenteessä"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Sovellusasetukset"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Tiedot ja asetukset: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Ylläpitäjä: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Estä häiriöt laitteelta, jotta voit keskittyä paremmin"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Eliminoi kaikki häiriöt, jotta voit nauttia hiljaisuudesta"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personoi laitteen käyttökokemuksia ja asetuksia eri käyttäjille"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Nauti paremmasta matkasta automaattisten asetusten säädöillä"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimoi häiriöt sallimalla ilmoitukset vain tärkeiltä ihmisiltä ja sovelluksilta"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Valitse tila, joka noudattaa säännöllistä aikataulua"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Pidä päivän tapahtumat synkronoituna laitteella"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Keskity tarkasti"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Varoitus"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Sulje"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Lähetä palautetta tästä laitteesta"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Anna järjestelmänvalvojan PIN-koodi"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Päällä"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Ei päällä"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"vahvistus, avoimuus, binaari, turvallisuus, koontiversio"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android-käyttöjärjestelmän vahvistus tarkistaa, että laitteella on virallinen ja turvallinen Android-versio.\n\nVoit lisätä turvallisuutta tekemällä erillisen vahvistuksen toisella luotetulla laitteella."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Tietoja ei ole saatavilla."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect ‑hyväksyntä"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Hyväksytty"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Ei hyväksytty"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect ‑sertifikaatti"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifioitu"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ei sertifioitu"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Laite läpäisi Androidin yhteensopivuustestauksen, ja se voi suorittaa Googlen ja Play Kaupan sovelluksia turvallisesti."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Tämä laite ei ole läpäissyt Androidin yhteensopivuustestausta, ja se voi olla vaarallinen."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Koontiversion numero"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Laajalti jaettu"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Ei laajasti käytössä"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Laitteesi Android-versio on sama kuin monilla muilla laitteilla. Laajasti jaetut koontiversiot ovat todennäköisemmin turvallisia."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Käyttämäsi Android-versio on eri kuin monilla muilla laitteilla. Tämä voi viitata omaan tai vanhentuneeseen ohjelmistoon. Laite kannattaa päivittää."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Käynnistysohjelma"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Lukittu"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Lukitus avattu"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Itse allekirjoitettu"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Itse allekirjoitettu käynnistystila tarkoittaa käyttöjärjestelmää, joka on allekirjoitettu omalla avaimella eikä virallisen valmistajan avaimella. Tämä on tyypillistä asentamillesi omille ohjelmistoille, mutta voi aiheuttaa riskejä, jos et ole itse valtuuttanut sitä."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Vahvistamaton"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Vahvistamaton käynnistystila tarkoittaa, että laitteen käynnistysohjelma on avattu. Tämä tarkoittaa, että suojattu laitteisto ei voi vahvistaa käyttöjärjestelmän eheyttä. Avattu käynnistysohjelma mahdollistaa järjestelmäohjelmiston muokkaamisen ja altistaa datasi suuremmalle tietoturvauhkien riskille."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Epäonnistunut"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Epäonnistunut käynnistystila viittaa siihen, että laitteen ohjelmistoa on muutettu, vioitettu tai peukaloitu. Laitetta pidetään vaarantuneena, ja se voi kieltäytyä käynnistymästä normaalisti datan suojaamiseksi."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Vahvista toisella laitteella"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Vahvistetun käynnistyksen hajautusarvo"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Voit tarkistaa toisella luotetulla laitteella, onko Android-versio aito."</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Estetty (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Kaikki sovellukset"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Salli sovellus"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Estetty"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Sovellus on nyt estetty tällä laitteella. Sitä ei voi nähdä tai käyttää."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jos estät sovelluksen, Android ja muut sovellukset eivät välttämättä enää toimi oikein. Muista, ettet voi poistaa sovellusta, sillä se tuli laitteen mukana. Estämällä sovelluksen käytön suljet sen ja piilotat sen laitteella."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Estä sovellus"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Peru"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Yritä myöhemmin uudelleen"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Takaisin"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Saatavilla olevat sovellukset ja palvelut"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Vanhemman sovellukset"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Valitse vahvistustapa"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Sinun on vahvistettava, että olet vanhempi"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Tunnistautuminen toimii useammissa sovelluksissa"</string>

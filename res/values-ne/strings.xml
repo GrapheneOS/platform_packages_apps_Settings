@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"शैलीसम्बन्धी विकल्पहरू"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM लकसम्बन्धी सेटिङ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM लक"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM को सुरक्षा"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"तपाईं आफ्नो SIM कार्डलाई PIN प्रयोग गरी सुरक्षित राख्न सक्नुहुन्छ, जसले गर्दा यो डिभाइसबाट निकालिएको खण्डमा कसैले पनि प्रयोग गर्न पाउने छैनन्।"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"यो डिभाइसबाट eSIM हटाउन मिल्दैन"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"तपाईंले आफ्नो SIM कार्डलाई PIN प्रयोग गरी सुरक्षित राख्नुभयो भने, तपाईंले आफ्नो डिभाइस रिस्टार्ट वा फ्याक्ट्री रिसेट गर्दा वा डिभाइसबाट कार्ड निकाल्दा उक्त कार्ड स्वतः लक हुने छ।\n\neSIM लाई म्यानुअल अनलक प्रयोग गरेर मात्र सुरक्षित राख्न सकिन्छ।\n\nतपाईंको SIM लक भएको अवस्थामा पनि आपत्कालीन कल गर्न सकिन्छ।"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM लक गर्नुहोस्"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM को PIN परिवर्तन गर्नुहोस्"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"आफ्नो SIM कार्डको नयाँ PIN सेट गर्नुहोस्"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM लक गर्नुहोस्"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM अनलक गर्नुहोस्"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"ठिक छ"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"रद्द गर्नुहोस्"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM लक सुरक्षा मोड"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN आवश्यक पर्ने बनाउनुहोस्"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM का लागि PIN आवश्यक पर्ने बनाउनुहोस्"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android ले व्यवस्थापन गरेको"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android ले व्यवस्थापन नगरेको"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"दर्ता गर्ने प्रक्रिया पूरा भयो"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"दर्ता गर्न सकिएन"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM को PIN हेर्नुहोस्"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"तपाईंको डिभाइसले सेट गरेको PIN हेर्नुहोस्"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"तपाईंको SIM अब सुरक्षित छ"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"तपाईंको SIM PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> द्वारा सुरक्षित गरिएको छ।\n\nतपाईं जुनसुकै बेला SIM को सुरक्षा सेटिङमा गई PIN हेर्न सक्नुहुन्छ।"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN प्राप्त गर्न सकिएन"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"फोन प्रयोग गर्न PIN चाहिने बनाउनुहोस्"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ले SIM को PIN व्यवस्थापन गर्छ"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM लक अफ गर्न PIN हाल्नुहोस्"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"सेवा प्रदायकको डिफल्ट PIN प्रयोग गर्नुहोस्"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM को सुरक्षा मोड छनौट गर्नुहोस्"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"म्यानुअल रूपमा अनलक गर्नुहोस्"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"तपाईंले SIM PIN सेट गर्नुभएको छ र आफ्नो SIM कार्ड अनलक गर्न उक्त PIN हाल्नुहुन्छ"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"स्वतः अनलक गर्ने सुविधा"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"तपाईंले आफ्नो डिभाइस अनलक गर्दा तपाईंको डिभाइसले SIM PIN सेट गर्छ र SIM कार्ड अनलक गर्छ"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"SIM को नयाँ PIN सेट गर्नुहोस्"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM को PIN ४ देखि ८ अङ्कको हुनु पर्छ"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"आफ्नो SIM को PIN फेरि हाल्नुहोस्"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"पात्रोमा सेट गरिएका कार्यक्रमहरू"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"सुत्ने समयको रुटिन"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"सवारी साधन चलाइरहेका बेला"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"सार्वजनिक यातायातमा यात्रा गर्ने क्रममा"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"एपका सेटिङ"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> मा रहेका जानकारी तथा सेटिङ"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> ले व्यवस्थापन गरेको"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"ध्यान केन्द्रित गर्न आफ्नो डिभाइसमा प्राप्त हुने अवरोध पुर्‍याउने खालका नोटिफिकेसनहरू ब्लक गर्नुहोस्"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"शान्त वातावरणका लागि सबै अवरोधहरू हटाउनुहोस्"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"विभिन्न प्रयोगकर्ताहरूका लागि डिभाइसका सुविधा तथा सेटिङ पर्सनलाइज गर्नुहोस्"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"सेटिङ स्वतः मिलाउने सुविधाका सहायताले सार्वजनिक यातायातमा अझ सहज तरिकाले यात्रा गर्नुहोस्"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"महत्त्वपूर्ण मान्छे तथा एपहरूलाई मात्र आफूलाई सम्पर्क गर्ने अनुमति दिएर अवरोधहरू कम गर्नुहोस्"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"नियमित रुटिन पालना गर्ने मोड सेट गर्नुहोस्"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"आफ्नो डिभाइसमा आफ्ना दिनभरिका गतिविधिहरू सिंक गरिराख्नुहोस्"</string>
@@ -4420,7 +4407,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"आफ्नो ध्यान नियन्त्रणमा राख्नुहोस्"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"चेतावनी"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"बन्द गर्नुहोस्"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"डिभाइसका बारेमा प्रतिक्रिया पठाउनुहोस्"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"प्रशासकको PIN हाल्नुहोस्"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"अन छ"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"अफ छ"</string>
@@ -4460,16 +4448,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"पुष्टि, पारदर्शिता, बाइनरी, सुरक्षा, बिल्ड"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS को पुष्टि गर्ने सुविधाले तपाईंको डिभाइसमा Android को आधिकारिक तथा सुरक्षित संस्करण चलिरहेको छ भन्ने कुरा जाँच गर्छ।\n\nथप सुरक्षाका लागि तपाईं विश्वसनीय दोस्रो डिभाइस प्रयोग गरी स्वतन्त्र रूपमा पुष्टि गर्न सक्नुहुन्छ।"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"कुनै पनि जानकारी उपलब्ध छैन।"</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect को स्वीकृति"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"स्वीकृत गरिएको छ"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"स्वीकृत गरिएको छैन"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect को प्रमाणीकरण"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"प्रमाणित गरिएको छ"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"प्रमाणित गरिएको छैन"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"यो डिभाइसले Android को कम्प्याटिबिलिटी परीक्षण पास गरेको छ र यसमा Google तथा Play स्टोरका एपहरू सुरक्षित रूपमा चल्छन्।"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"यो डिभाइसले Android को कम्प्याटिबिलिटी परीक्षण पास गरेको छैन र यो असुरक्षित हुन सक्छ।"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"बिल्ड नम्बर"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"व्यापक रूपमा वितरण गरिएको"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"धेरै डिभाइसमा प्रयोग गरिएको छैन"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"तपाईंको डिभाइसमा भएको Android को संस्करण अन्य धेरै डिभाइसहरूमा पनि प्रयोग गरिएको छ। व्यापक रूपमा वितरण गरिएका बिल्डहरू सुरक्षित हुने सम्भावना बढी हुन्छ।"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"तपाईंको Android को खास संस्करण धेरै डिभाइसहरूमा प्रयोग गरिएको छैन। यसले कस्टम वा पुरानो सफ्टवेयर प्रयोग गरिएको छ भन्ने कुरा जनाउन सक्छ। डिभाइस अपडेट गर्न सिफारिस गरिन्छ।"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बुटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लक गरिएको छ"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलक गरिएको छ"</string>
@@ -4481,9 +4471,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"आफैले हस्ताक्षर गरेको"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"आफैले हस्ताक्षर गरेको बुटको स्थितिले आधिकारिक उत्पादकको कीको साटो कस्टम की प्रयोग गरी साइन गरिएको अपरेटिङ सिस्टमलाई जनाउँछ। तपाईंले इन्स्टल गर्नुभएको कस्टम सफ्टवेयरका हकमा यस्तो हुनु सामान्य कुरा हो तर तपाईंले व्यक्तिगत रूपमा उक्त सफ्टवेयरलाई अनुमति दिनुभएको छैन भने यसले जोखिम निम्त्याउन सक्छ।"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"पुष्टि नगरिएको"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"बुटको स्थिति पुष्टि नगरिएको हुनाले तपाईंको डिभाइसको बुटलोडर अनलक गरिएको छ भन्ने कुरा बुझिन्छ। यसको अर्थ सुरक्षित हार्डवेयरले अपरेटिङ सिस्टमको इन्टिग्रिटी पुष्टि गर्न सक्दैन। बुटलोडर अनलक गरिएका खण्डमा सिस्टम सफ्टवेयर परिमार्जन गर्न सकिन्छ र तपाईंको डेटा सुरक्षासम्बन्धी जोखिममा पर्ने सम्भावना बढी हुन्छ।"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"बुट गर्न सकिएन"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"बुट गर्न नसकिएको अवस्थाले तपाईंको डिभाइसको सफ्टवेयर परिवर्तन गरिएको, करप्ट भएको वा छेडछाड गरिएको छ भन्ने कुरा जनाउँछ। यो डिभाइस ह्याक भएको मानिन्छ र तपाईंको डेटा सुरक्षित राख्न यसले सामान्य रूपमा स्टार्ट अप गर्न अस्वीकार गर्न सक्छ।"</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"अर्को डिभाइसमार्फत पुष्टि गर्नुहोस्"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पुष्टि गरिएको बुट ह्यास"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"तपाईं विश्वसनीय दोस्रो डिभाइस प्रयोग गरी आफ्नो Android को संस्करण आधिकारिक हो कि होइन भन्ने कुरा दोहोर्‍याएर जाँच्न सक्नुहुन्छ।"</string>
@@ -6384,30 +6376,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"एपलाई आफ्ना इन्पुट डिभाइसहरूको एक्सेस दिनुहोस्"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"यो एपलाई आफ्ना इन्पुट डिभाइसहरूको व्यवहार परिवर्तन गर्ने अनुमति दिनुहोस्। तपाईंले यो अनुमति दिनुभयो भने यसले तपाईंलाई जानकारी नदिइकनै खतरनाक कारबाहीहरू गर्न की वा बटनहरू परिमार्जन गर्न सक्छ।"</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"किबोर्ड, माउस, सहायक डिभाइस, कस्टमाइजेसन"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"तपाईंको सुरक्षाका लागि तपाईं मात्र आफ्नो PIN प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"तपाईंको सुरक्षाका लागि तपाईं मात्र आफ्नो प्याटर्न प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"तपाईंको सुरक्षाका लागि तपाईं मात्र आफ्नो पासवर्ड प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"तपाईंको सुरक्षाका लागि तपाईं मात्र फिंगरप्रिन्ट अनलक वा आफ्नो PIN प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"तपाईंको सुरक्षाका लागि तपाईं मात्र फिंगरप्रिन्ट अनलक वा आफ्नो प्याटर्न प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"तपाईंको सुरक्षाका लागि तपाईं मात्र फिंगरप्रिन्ट अनलक वा आफ्नो पासवर्ड प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"तपाईंको सुरक्षाका लागि तपाईं मात्र फेस अनलक वा आफ्नो PIN प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"तपाईंको सुरक्षाका लागि तपाईं मात्र फेस अनलक वा आफ्नो प्याटर्न प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"तपाईंको सुरक्षाका लागि तपाईं मात्र फेस अनलक वा आफ्नो पासवर्ड प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"तपाईंको सुरक्षाका लागि तपाईं मात्र फिंगरप्रिन्ट अनलक, फेस अनलक वा आफ्नो PIN प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"तपाईंको सुरक्षाका लागि तपाईं मात्र फिंगरप्रिन्ट अनलक, फेस अनलक वा आफ्नो प्याटर्न प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"तपाईंको सुरक्षाका लागि तपाईं मात्र फिंगरप्रिन्ट अनलक, फेस अनलक वा आफ्नो पासवर्ड प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"तपाईंको सुरक्षाका लागि तपाईं मात्र बायोमेट्रिक्स वा स्क्रिन लक प्रयोग गरी लक गरिएको एप एक्सेस गर्न सक्नुहुन्छ"</string>
 </resources>

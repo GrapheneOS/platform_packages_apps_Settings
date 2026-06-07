@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"የቀን መቁጠሪያ ክስተቶች"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"የመኝታ ሰዓት የዕለት ተዕለት ተግባር"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"እየነዱ ሳለ"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"በሽግግር ላይ ሳለ"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"የመተግበሪያ ቅንብሮች"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"መረጃ እና ቅንብሮች <xliff:g id="APP_NAME">%1$s</xliff:g> ውስጥ"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"በ<xliff:g id="APP_NAME">%1$s</xliff:g> የሚተዳደር"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"ትኩረትን ለማግኘት ከመሣሪያዎ የሚያዘናጉ ነገሮችን ወይም መቆራረጦችን ያግዱ"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"ጸጥ ላል አካባቢ ሁሉንም የሚያዘናጉ ነገሮች ያስወግዱ"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"ለተለያዩ ተጠቃሚዎች የመሣሪያ ተሞክሮዎች እና ቅንብሮችን ግላዊነት ያላብሱ"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"በራስ-ሰር የቅንብሮች ማስተካከያዎች በተሻለ የሽግግር ጉዞ ይደሰቱ"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"አስፈላጊ ሰዎች እና መተግበሪያዎች ብቻ እርስዎን እንዲደርሱ በመፍቀድ መቆራረጦችን ይቀንሱ"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"መደበኛ መርሐግብርን የሚከተል ሁነታን ያቀናብሩ"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"ከእርስዎ ቀን ክስተቶች ጋር መሣሪያዎን በስምረት ውስጥ ያቆዩ"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"ትኩረትዎን ይቆጣጠሩ"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"ማስጠንቀቂያ"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"ዝጋ"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"ስለዚህ መሣሪያ ግብረመልስ ላክ"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"የአስተዳዳሪ ፒን ያስገቡ"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"በርቷል"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ጠፍቷል"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"ማረጋገጫ፣ ግልፅነት፣ ሁለትዮሽ፣ ደኅንነት፣ ግንባታ"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"የAndroid ሥርዓተ ክወና ማረጋገጫ መሣሪያዎ ይፋዊ እና ደህንነቱ የተጠበቀ የAndroid ሥሪት እያሄደ መሆኑን ይፈትሻል።\n\nለተጨማሪ ደህንነት ገለልተኛ ማረጋገጫ ለማከናወን የታመነ ሁለተኛ መሣሪያ መጠቀም ይችላሉ።"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"ምንም መረጃ የለም።"</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"የPlay ጥቃት መከላከያ ማጽደቅ"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"ጸድቋል"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"አልጸደቀም"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play ጥቃት መከላከያ ማረጋገጫ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"የዕውቅና ማረጋገጫ የተሰጠው"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"የዕውቅና ማረጋገጫ የለውም"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አልፏል እና መተግበሪያዎችን ከGoogle እና ከPlay መደብር ደኀንነቱ በተጠበቀ ሁኔታ ማሄድ ይችላል።"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አላለፈም እና ደህንነቱ ያልተጠበቀ ሊሆን ይችላል።"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"የግንብ ቁጥር"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"በስፋት የተሰራጨ"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"በስፋት ጥቅም ላይ አይውልም"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"በመሣሪያዎ ላይ ያለው የandroid ሥሪት በብዙ ሌሎች መሣሪያዎች ጥቅም ላይ ይውላል። በስፋት የተሰራጩ ግንባታዎች ደኅንነታቸው የተጠበቀ የመሆን ዕድላቸው ከፍተኛ ነው።"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"የእርስዎ የተወሰነ የAndroid ሥሪት በብዙ መሣሪያዎች አይጋራም። ይህ ብጁ ወይም ጊዜው ያለፈበት ሶፍትዌርን ሊጠቁም ይችላል። የመሣሪያ ዝማኔዎች ይመከራሉ።"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ተቆልፏል"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ተከፍቷል"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"በራስ-ሰር በመለያ ገቢ"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"በራስ የተፈረመ የማስነሻ ሁኔታ ከይፋዊ የአምራች ቁልፉ ይልቅ በብጁ ቁልፍ የተፈረመ ሥርዓተ ክወናን ያመለክታል። ይህ እርስዎ ለጫኑት ብጁ ሶፍትዌር የተለመደ ነው፣ ነገር ግን በግል ፈቃድ ካልሰጡት አደጋዎችን ሊያስከትል ይችላል።"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ያልተረጋገጠ"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"ያልተረጋገጠ የማስነሻ ሁኔታ የመሣሪያዎ bootloader የተከፈተ መሆኑን ይጠቁማል፣ ይህም ማለት ደህንነቱ የተጠበቀው ሃርድዌር የሥርዓተ ክወናውን ታማኝነት ማረጋገጥ አይችልም ማለት ነው። የተከፈተ bootloader የሥርዓት ሶፍትዌሩን እንዲቀየር ያስችለዋል እና ውሂብዎን ለደኅንነት ስጋቶች የበለጠ አደጋ ላይ ይጥላል።"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"አልተሳካም"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ያልተሳካ የማስነሻ ሁኔታ የመሣሪያዎ ሶፍትዌር ተቀይሯል፣ ተበላሽቷል ወይም ተነካክቷል ማለት ነው። መሣሪያው የተጠለፈ እንደሆነ ይቆጠራል እና ውሂብዎን ለመጠበቅ በመደበኛነት ለመጀመር ፈቃደኛ ሊሆን ይችላል።"</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"በሌላ መሣሪያ ያረጋግጡ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"የተረጋገጠ ማስነሳት ሃሽ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"የታመነ ሁለተኛ መሣሪያ በመጠቀም የAndroid ሥሪትዎ ትክክለኛ መሆኑን በድጋሚ ማረጋገጥ ይችላሉ።"</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"የታገዱ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ሁሉም መተግበሪያዎች"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"መተግበሪያውን ፍቀድ"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ታግዷል"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ይህ መተግበሪያ አሁን በዚህ መሣሪያ ላይ ታግዷል። መታየት ወይም ጥቅም ላይ መዋል አይችልም።"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ይህን መተግበሪያ ካገዱ Android እና ሌሎች መተግበሪያዎች ከእንግዲህ እንደተፈለገው ላይሠሩ ይችላሉ። ያስታውሱ፣ በዚህ መሣሪያ ላይ አስቀድሞ ተጭኖ ስለሚመጣ ይህን መተግበሪያ መሰረዝ አይችሉም። በማገድዎ፣ ይህን መተግበሪያ ያጠፉታል እና በእርስዎ መሣሪያ ላይ ይደብቁታል።"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"መተግበሪያን አግድ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ይቅር"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"ቆይተው እንደገና ይሞክሩ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ወደኋላ ተመለስ"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"የሚገኙ መተግበሪያዎች እና አገልግሎቶች"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"የወላጅ መተግበሪያዎችዎ"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"የማረጋገጫ መንገድ ይምረጡ"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"ወላጅ መሆንዎን ማረጋገጥ አለብዎት"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"የማንነት ማረጋገጫ ከተጨማሪ መተግበሪያዎች ጋር ይሠራል"</string>

@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"گزینه‌های سبک"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"تنظیمات قفل سیم‌کارت"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"قفل سیم‌کارت"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"محافظت از سیم‌کارت"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"می‌توانید با پین از سیم‌کارتتان محافظت کنید تا درصورت خارج شدن سیم‌کارت از این دستگاه، نتوان از آن استفاده کرد"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"امکان برداشتن سیم‌کارت داخلی از این دستگاه وجود ندارد"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"وقتی که سیم‌کارتتان را با پین محافظت می‌کنید، سیم‌کارت به‌طور خودکار هنگام بازراه‌اندازی یا بازنشانی کارخانه‌ای دستگاه یا برداشتن سیم‌کارت از دستگاه قفل می‌شود.\n\nسیم‌کارت داخلی را فقط می‌توان بااستفاده از «باز کردن دستی قفل» محافظت کرد.\n\nحتی اگر سیم‌کارتتان قفل باشد، «تماس اضطراری گرفتن» ممکن است."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"قفل کردن سیم‌کارت"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"پین سیم کارت را تغییر دهید"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"پین جدیدی برای سیم‌کارتتان تنظیم کنید"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"پین سیم کارت"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"قفل کردن سیم‌کارت"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"باز کردن قفل سیم‌کارت"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"تأیید"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"لغو"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"حالت حفاظ قفل سیم‌کارت"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"الزامی کردن پین سیم‌کارت"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"الزامی کردن پین سیم‌کارت داخلی"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"‏تحت مدیریت Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"‏تحت‌مدیریت Android نیست"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ثبت انجام شد"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"ثبت‌نام ناموفق بو"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"مشاهده کردن پین سیم‌کارت"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"می‌توانید پین تنظیم‌شده توسط دستگاه را مشاهده کنید"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"اکنون از سیم‌کارتتان محافظت می‌شود"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"سیم‌کارتتان با پین <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> محافظت می‌شود.\n\nهمیشه می‌توانید پین را در تنظیمات «محافظت از سیم‌کارت» مشاهده کنید."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"پین دریافت نشد"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"درخواست کردن پین برای استفاده از تلفن"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏پین سیم‌کارت مدیریت‌شده توسط Android"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"برای خاموش کردن قفل سیم‌کارت، پین را وارد کنید"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"استفاده از پیش‌فرض شرکت مخابراتی"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"انتخاب حالت محافظت از سیم‌کارت"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"باز کردن دستی قفل"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"شما پین سیم‌کارت را تنظیم می‌کنید و آن را برای باز کردن قفل سیم‌کارت وارد می‌کنید"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"باز کردن خودکار قفل"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"دستگاهتان پین سیم‌کارت را تنظیم می‌کند و وقتی که قفل دستگاه را باز می‌کنید، قفل سیم‌کارت را باز می‌کند"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"پین سیم‌کارت جدید را تعیین کنید"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"پین سیم‌کارت باید ۴ تا ۸ رقم باشد"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"پین سیم‌کارت را دوباره وارد کنید"</string>
@@ -4392,7 +4377,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"رویدادهای تقویم"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"روال وقت خواب"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"هنگام رانندگی"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"هنگام استفادهٔ حمل‌ونقل عمومی"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"تنظیمات برنامه"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"اطلاعات و تنظیمات <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"تحت‌مدیریت <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4409,7 +4395,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"حواس‌پرتی‌ها یا مزاحمت‌هایی را که دستگاهتان ایجاد می‌کند مسدود کنید تا بتوانید تمرکز کنید"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"همه عوامل حواس‌پرتی را حذف کنید تا محیط آرامی داشته باشید"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"تجربه‌ها و تنظیمات دستگاه را برای کاربران مختلف شخصی‌سازی کنید"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"با اصلاحات خودکار تنظیمات، سفر بهتری با حمل‌ونقل عمومی داشته باشید"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"با اجازه دادن فقط به افراد و برنامه‌های مهم برای تماس با شما، مزاحمت‌ها را به‌حداقل برسانید"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"حالتی را تنظیم کنید که زمان‌بندی منظمی را دنبال می‌کند"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"دستگاهتان را با رویدادهای روزمره همگام نگه دارید"</string>
@@ -4422,7 +4409,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"کنترل حواس خود را به‌دست بگیرید"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"هشدار"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"بستن"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"ارسال بازخورد درباره این دستگاه"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"پین سرپرست را وارد کنید"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"روشن"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"خاموش"</string>
@@ -4462,16 +4450,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"درستی‌سنجی، شفاف‌سازی، دودویی، امنیت، ساخت"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"‏درستی‌سنجی سیستم‌عامل Android بررسی می‌کند که دستگاهتان از نسخه رسمی و ایمن Android استفاده می‌کند.\n\nبرای امنیت بیشتر، می‌توانید از دستگاه دوم مورد اعتماد برای انجام درستی‌سنجی مستقل استفاده کنید."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"اطلاعاتی دردسترس نیست."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"‏تأییدیه «سپر ایمنی Play»"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"تأییدشده"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"تأییدنشده"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏گواهینامه «سپر ایمنی Play»"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"دارای گواهی"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"بدون گواهی"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"‏این دستگاه آزمایش سازگاری Android را گذرانده است و می‌تواند برنامه‌های Google و «فروشگاه Play» را به‌طور ایمن اجرا کند."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"‏این دستگاه آزمایش سازگاری Android را باموفقیت نگذرانده است و ممکن است ناامن باشد."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"شماره ساخت"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"به‌طور گسترده توزیع شده است"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"به‌طور گسترده استفاده نمی‌شود"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"‏نسخه Android دستگاهتان در بسیاری از دستگاه‌های دیگر استفاده می‌شود. ساخت‌هایی که به‌طور گسترده توزیع می‌شوند احتمالاً ایمن‌تر هستند."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"‏نسخه خاص Android شما در دستگاه‌های زیادی استفاده نمی‌شود. این ممکن است نشان‌دهنده سفارشی بودن یا قدیمی بودن نرم‌افزار باشد. توصیه می‌شود به‌روزرسانی‌های دستگاه را نصب کنید."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"قفل است"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"باز است"</string>
@@ -4483,9 +4473,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"خودامضا"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"وضعیت راه‌اندازی خودامضا نشان‌دهنده سیستم‌عاملی است که با کلید سفارشی امضا شده است، نه با کلید رسمی سازنده. این امر برای نرم‌افزارهای سفارشی که نصب کرده‌اید معمول است، اما اگر شخصاً آن را مجاز نکرده باشید ممکن است خطراتی ایجاد کند."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"درستی‌سنجی‌نشده"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"‏وضعیت راه‌اندازی درستی‌سنجی‌نشده نشان می‌دهد که قفل bootloader دستگاهتان باز است، یعنی سخت‌افزار امن نمی‌تواند تمامیت سیستم‌عامل را درستی‌سنجی کند. باز بودن قفل bootloader اجازه می‌دهد نرم‌افزار سیستم تغییر کند و داده‌های شما را دربرابر تهدیدات امنیتی درمعرض خطر بیشتری قرار می‌دهد."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ناموفق"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"وضعیت راه‌اندازی ناموفق نشان می‌دهد که نرم‌افزار دستگاه شما تغییر کرده، خراب شده، یا دستکاری شده است. دستگاه آسیب‌دیده درنظر گرفته می‌شود و ممکن است برای محافظت از داده‌هایتان از راه‌اندازی عادی خودداری کند."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"درستی‌سنجی کردن با دستگاهی دیگر"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"درهم‌کردن راه‌اندازی درستی‌سنجی‌شده"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏بااستفاده از دستگاه دوم معتمد می‌توانید دوباره‌سنجی کنید که نسخه Android شما اصیل است یا نه."</string>
@@ -6386,30 +6378,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"اجازه دادن به برنامه برای دسترسی به دستگاه(های) ورودی"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"به این برنامه اجازه داده می‌شود عملکرد دستگاه‌های ورودی را تغییر دهد. در صورت اعطای این اجازه، ممکن است کلیدها یا دکمه‌ها برای انجام کنش‌های خطرناک بدون اطلاع صریح شما اصلاح شوند."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"صفحه‌کلید، موشواره، لوازم جانبی، سفارشی‌سازی"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"برای حفظ امنیت شما، فقط خودتان می‌توانید با پین به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"برای حفظ امنیت شما، فقط خودتان می‌توانید با الگو به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"برای امنیت شما، فقط خودتان می‌توانید با گذرواژه به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت» یا پین به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت» یا الگو به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت» یا گذرواژه به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با چهره» یا پین به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با چهره» یا الگو به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با چهره» یا گذرواژه به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت»، «قفل‌گشایی با چهره»، یا پین به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت»، «قفل‌گشایی با چهره»، یا الگو به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"برای حفظ امنیت شما، فقط خودتان می‌توانید با «قفل‌گشایی با اثر انگشت»، «قفل‌گشایی با چهره»، یا گذرواژه به برنامه قفل‌شده دسترسی داشته باشید"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"برای حفظ امنیت شما، فقط خودتان می‌توانید با داده‌های زیست‌سنجشی یا قفل صفحه به برنامه قفل‌شده دسترسی داشته باشید"</string>
 </resources>

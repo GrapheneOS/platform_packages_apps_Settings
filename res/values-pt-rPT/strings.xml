@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Eventos de calendário"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rotina da hora de dormir"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Durante a condução"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Em transportes públicos"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Definições da app"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informações e definições na app <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Gerido pela app <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloqueie as distrações ou interrupções do seu dispositivo para manter a concentração"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Elimine todas as distrações para um ambiente tranquilo"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalize as experiências e as definições do dispositivo para diferentes utilizadores"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Desfrute de uma melhor viagem de transportes públicos com ajustes automáticos das definições"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimize as interrupções permitindo que apenas as pessoas e apps importantes entrem em contacto consigo"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Defina um modo que siga um horário regular"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Mantenha o seu dispositivo sincronizado com os eventos do seu dia"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Controle a sua atenção"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Aviso"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Fechar"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Enviar feedback do dispositivo"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Introduzir o PIN do gestor"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Ativado"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Desativado"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"validação, transparência, binário, segurança, compilação"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"A validação do SO Android confirma que o seu dispositivo está a executar uma versão oficial e segura do Android.\n\nPara ter mais segurança, pode usar um segundo dispositivo fidedigno para fazer uma validação independente."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Não existem informações disponíveis."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Aprovação do Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Aprovada"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Não aprovada"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"certificação do Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Não certificada"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Este dispositivo passou nos testes de compatibilidade com o Android e pode executar apps da Google e da Play Store de forma segura."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Este dispositivo não passou nos testes de compatibilidade do Android e pode ser inseguro."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Número de compilação"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuída"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Não é amplamente usada"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"A versão do Android no seu dispositivo é usada por muitos outros dispositivos. As compilações amplamente distribuídas têm maior probabilidade de serem seguras."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"A sua versão específica do Android não é partilhada por muitos dispositivos. Isto pode sugerir software personalizado ou desatualizado. Recomendamos que faça as atualizações do dispositivo."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Carregador de arranque"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloqueado"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autoassinado"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Um estado de arranque autoassinado indica um sistema operativo que foi assinado com uma chave personalizada em vez da chave oficial do fabricante. Esta situação é típica do software personalizado que instalou, mas pode representar riscos se não o tiver autorizado pessoalmente."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Não validado"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Um estado de arranque não validado sugere que o carregador de arranque do dispositivo está desbloqueado, o que significa que o hardware seguro não consegue validar a integridade do sistema operativo. Um carregador de arranque desbloqueado permite a modificação do software do sistema e aumenta o risco de ameaças de segurança para os seus dados."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Falhou"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Um estado de arranque falhado sugere que o software do seu dispositivo foi alterado, corrompido ou adulterado. O dispositivo é considerado comprometido e, para proteger os seus dados, pode recusar o arranque normal."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Faça a validação com outro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash do arranque validado"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pode verificar se a sua versão do Android é autêntica através de um segundo dispositivo fidedigno."</string>
