@@ -414,8 +414,8 @@
   },
   {
     "preference_key": "airplane_mode_on",
-    "file_name": "NetworkDashboardScreen.kt",
-    "screen_key": "network_provider_and_internet_screen",
+    "file_name": "AirplaneModeSettingsScreen.kt",
+    "screen_key": "airplane_mode_settings",
     "writable": true,
     "type": "boolean"
   },
@@ -462,9 +462,16 @@
     "type": "-"
   },
   {
+    "preference_key": "ambient_volume",
+    "file_name": "HearingDeviceControlApiScreen.kt",
+    "screen_key": "hearing_device_control",
+    "writable": true,
+    "type": "integer"
+  },
+  {
     "preference_key": "animated_image",
-    "file_name": "A11yActivityScreen.kt",
-    "screen_key": "a11y_activity_detail_screen",
+    "file_name": "A11yServiceScreen.kt",
+    "screen_key": "a11y_service_detail_screen",
     "writable": false,
     "type": "-"
   },
@@ -497,9 +504,16 @@
     "type": "boolean"
   },
   {
+    "preference_key": "app_bubble_setting",
+    "file_name": "AppBubbleNotificationSettingsApiScreen.kt",
+    "screen_key": "app_bubble_notification_settings",
+    "writable": true,
+    "type": "-"
+  },
+  {
     "preference_key": "app_info_header",
-    "file_name": "InstallUnknownAppsAppDetailScreen.kt",
-    "screen_key": "special_access_install_unknown_apps_app_detail",
+    "file_name": "WifiControlAppDetailScreen.kt",
+    "screen_key": "special_access_wifi_control_app_detail",
     "writable": false,
     "type": "-"
   },
@@ -507,6 +521,13 @@
     "preference_key": "app_language_picker_preference",
     "file_name": "AppLocalePickerApiFirstScreen.kt",
     "screen_key": "key_app_language_picker_page",
+    "writable": true,
+    "type": "-"
+  },
+  {
+    "preference_key": "app_launch_mode_selector",
+    "file_name": "AppLaunchApiScreen.kt",
+    "screen_key": "launch_by_default",
     "writable": true,
     "type": "-"
   },
@@ -535,6 +556,13 @@
     "preference_key": "apply_ramping_ringer",
     "file_name": "VibrationIntensityScreen.kt",
     "screen_key": "vibration_intensity_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "assistant_gesture_corner_swipe",
+    "file_name": "GestureNavigationSettingsApiScreen.kt",
+    "screen_key": "gesture_navigation_settings_page",
     "writable": true,
     "type": "boolean"
   },
@@ -591,6 +619,13 @@
     "preference_key": "available_hearing_devices",
     "file_name": "HearingDevicesScreen.kt",
     "screen_key": "hearing_devices",
+    "writable": false,
+    "type": "-"
+  },
+  {
+    "preference_key": "available_parent_supervision_apps_group",
+    "file_name": "SupervisionDashboardScreen.kt",
+    "screen_key": "top_level_supervision",
     "writable": false,
     "type": "-"
   },
@@ -1366,8 +1401,8 @@
   },
   {
     "preference_key": "feedback",
-    "file_name": "HearingDevicesScreen.kt",
-    "screen_key": "hearing_devices",
+    "file_name": "TextReadingScreen.kt",
+    "screen_key": "text_reading_options",
     "writable": false,
     "type": "-"
   },
@@ -1436,15 +1471,15 @@
   },
   {
     "preference_key": "footer",
-    "file_name": "InstallUnknownAppsAppDetailScreen.kt",
-    "screen_key": "special_access_install_unknown_apps_app_detail",
+    "file_name": "WifiControlAppDetailScreen.kt",
+    "screen_key": "special_access_wifi_control_app_detail",
     "writable": false,
     "type": "-"
   },
   {
     "preference_key": "footer_info",
-    "file_name": "A11yActivityScreen.kt",
-    "screen_key": "a11y_activity_detail_screen",
+    "file_name": "A11yServiceScreen.kt",
+    "screen_key": "a11y_service_detail_screen",
     "writable": false,
     "type": "-"
   },
@@ -1457,8 +1492,8 @@
   },
   {
     "preference_key": "general_categories",
-    "file_name": "A11yActivityScreen.kt",
-    "screen_key": "a11y_activity_detail_screen",
+    "file_name": "A11yServiceScreen.kt",
+    "screen_key": "a11y_service_detail_screen",
     "writable": false,
     "type": "-"
   },
@@ -1482,6 +1517,13 @@
     "screen_key": "double_twist_gesture_screen",
     "writable": true,
     "type": "boolean"
+  },
+  {
+    "preference_key": "gesture_left_back_sensitivity",
+    "file_name": "GestureNavigationSettingsApiScreen.kt",
+    "screen_key": "gesture_navigation_settings_page",
+    "writable": true,
+    "type": "integer"
   },
   {
     "preference_key": "gesture_one_handed_mode_enabled_main_switch",
@@ -1519,6 +1561,13 @@
     "type": "-"
   },
   {
+    "preference_key": "gesture_right_back_sensitivity",
+    "file_name": "GestureNavigationSettingsApiScreen.kt",
+    "screen_key": "gesture_navigation_settings_page",
+    "writable": true,
+    "type": "integer"
+  },
+  {
     "preference_key": "gesture_swipe_down_fingerprint",
     "file_name": "SwipeToNotificationApiScreen.kt",
     "screen_key": "gesture_swipe_down_fingerprint_screen",
@@ -1536,6 +1585,13 @@
     "preference_key": "gesture_tap",
     "file_name": "TapScreenGestureApiScreen.kt",
     "screen_key": "tap_screen_gesture",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "global_bubbles_toggle",
+    "file_name": "BubbleNotificationSettingsApiScreen.kt",
+    "screen_key": "api_bubble_notification_settings_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -1653,15 +1709,15 @@
   },
   {
     "preference_key": "html_description",
-    "file_name": "ExtraDimScreen.kt",
-    "screen_key": "reduce_bright_colors_preference",
+    "file_name": "ColorInversionScreen.kt",
+    "screen_key": "toggle_inversion_preference",
     "writable": false,
     "type": "-"
   },
   {
     "preference_key": "html_footer_info",
-    "file_name": "A11yActivityScreen.kt",
-    "screen_key": "a11y_activity_detail_screen",
+    "file_name": "A11yServiceScreen.kt",
+    "screen_key": "a11y_service_detail_screen",
     "writable": false,
     "type": "-"
   },
@@ -1681,13 +1737,6 @@
   },
   {
     "preference_key": "imei_info1",
-    "file_name": "MyDeviceInfoScreen.kt",
-    "screen_key": "my_device_info_pref_screen",
-    "writable": false,
-    "type": "string"
-  },
-  {
-    "preference_key": "imei_info2",
     "file_name": "MyDeviceInfoScreen.kt",
     "screen_key": "my_device_info_pref_screen",
     "writable": false,
@@ -2219,6 +2268,13 @@
     "type": "string"
   },
   {
+    "preference_key": "parent_app",
+    "file_name": "SupervisionDashboardScreen.kt",
+    "screen_key": "top_level_supervision",
+    "writable": false,
+    "type": "-"
+  },
+  {
     "preference_key": "peak_refresh_rate",
     "file_name": "DisplayScreen.kt",
     "screen_key": "display_settings_screen",
@@ -2450,6 +2506,27 @@
     "type": "boolean"
   },
   {
+    "preference_key": "repeat_keys_delay_preference",
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "screen_key": "repeat_keys_main_page",
+    "writable": true,
+    "type": "integer"
+  },
+  {
+    "preference_key": "repeat_keys_main_switch",
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "screen_key": "repeat_keys_main_page",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "repeat_keys_timeout_preference",
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "screen_key": "repeat_keys_main_page",
+    "writable": true,
+    "type": "integer"
+  },
+  {
     "preference_key": "require_device_unlock_for_nfc",
     "file_name": "NfcAndPaymentApiScreen.kt",
     "screen_key": "api_nfc_and_payment_screen",
@@ -2532,6 +2609,13 @@
     "screen_key": "supervision_web_content_filters",
     "writable": false,
     "type": "-"
+  },
+  {
+    "preference_key": "search_gesture_press_hold",
+    "file_name": "SystemDashboardApiScreen.kt",
+    "screen_key": "api_top_level_system",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "security_key",
@@ -2751,6 +2835,20 @@
     "type": "-"
   },
   {
+    "preference_key": "supervision_app_limit_editor_app_blocked_text_key",
+    "file_name": "SupervisionAppLimitEditorScreen.kt",
+    "screen_key": "supervision_app_limit_editor",
+    "writable": false,
+    "type": "-"
+  },
+  {
+    "preference_key": "supervision_app_limit_editor_app_details_key",
+    "file_name": "SupervisionAppLimitEditorScreen.kt",
+    "screen_key": "supervision_app_limit_editor",
+    "writable": false,
+    "type": "-"
+  },
+  {
     "preference_key": "supervision_app_limit_editor_intro_preference_key",
     "file_name": "SupervisionAppLimitEditorScreen.kt",
     "screen_key": "supervision_app_limit_editor",
@@ -2796,6 +2894,13 @@
     "preference_key": "supervision_features_group_2",
     "file_name": "SupervisionDashboardScreen.kt",
     "screen_key": "top_level_supervision",
+    "writable": false,
+    "type": "-"
+  },
+  {
+    "preference_key": "supervision_manage_all_apps_filter_preference",
+    "file_name": "SupervisionManageAllAppsScreen.kt",
+    "screen_key": "supervision_manage_all_apps",
     "writable": false,
     "type": "-"
   },
@@ -2919,6 +3024,27 @@
     "type": "-"
   },
   {
+    "preference_key": "time_zone_change_notifications",
+    "file_name": "DateTimeSettingsApiScreen.kt",
+    "screen_key": "api_date_time_settings",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "time_zone_offset_change_footer",
+    "file_name": "DateTimeSettingsApiScreen.kt",
+    "screen_key": "api_date_time_settings",
+    "writable": false,
+    "type": "string"
+  },
+  {
+    "preference_key": "time_zone_offset_change_notification",
+    "file_name": "DateTimeSettingsApiScreen.kt",
+    "screen_key": "api_date_time_settings",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "timezone",
     "file_name": "DateTimeSettingsApiScreen.kt",
     "screen_key": "api_date_time_settings",
@@ -3011,8 +3137,8 @@
   },
   {
     "preference_key": "top_intro",
-    "file_name": "A11yActivityScreen.kt",
-    "screen_key": "a11y_activity_detail_screen",
+    "file_name": "A11yServiceScreen.kt",
+    "screen_key": "a11y_service_detail_screen",
     "writable": false,
     "type": "-"
   },
