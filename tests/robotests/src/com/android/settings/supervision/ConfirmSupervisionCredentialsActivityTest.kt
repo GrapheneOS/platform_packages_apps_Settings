@@ -1208,6 +1208,92 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
     }
 
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
+    fun onCreate_noSupervisingUser_flagDisabled_triggersErrorHandler() {
+        // Arrange: Return empty list so supervisingUserHandle() returns null
+        mockUserManager.stub { on { users } doReturn emptyList() }
+
+        // Act
+        mActivityController.setup()
+
+        // Assert: Activity finishes with RESULT_CANCELED
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+    }
+
+    @Test
+    fun onAuthenticationError_setsResultCanceledAndFinishes() {
+        // Arrange
+        setupDefaultMocks()
+        mActivityController.setup()
+
+        // Act: Simulate authentication error
+        mActivity.mAuthenticationCallback.onAuthenticationError(
+            android.hardware.biometrics.BiometricPrompt.BIOMETRIC_ERROR_CANCELED,
+            "Canceled"
+        )
+
+        // Assert: Activity finishes with RESULT_CANCELED
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+    }
+
+    @Test
+    fun onAuthenticationFailed_setsResultCanceledAndFinishes() {
+        // Arrange
+        setupDefaultMocks()
+        mActivityController.setup()
+
+        // Act: Simulate authentication failure
+        mActivity.mAuthenticationCallback.onAuthenticationFailed()
+
+        // Assert: Activity finishes with RESULT_CANCELED
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+    }
+
+    @Test
+    fun onCreate_withSavedInstanceState_restoresStateAndBypassesPrompt() {
+        // Arrange
+        setupDefaultMocks()
+        val savedInstanceState = Bundle().apply {
+            putBoolean(ConfirmSupervisionCredentialsActivity.KEY_PROFILE_STARTED, true)
+            putBoolean(ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN, true)
+        }
+
+        // Act: Create activity with savedInstanceState
+        mActivityController.create(savedInstanceState)
+            .start()
+            .restoreInstanceState(savedInstanceState)
+            .resume()
+            .visible()
+
+        // Assert: State is restored and startProfile is not called again
+        assertThat(mActivity.mProfileStarted).isTrue()
+        verify(mockActivityManager, never()).startProfile(any())
+    }
+
+    @Test
+    fun onDestroy_noSupervisingUser_doesNotAttemptToStopProfile() {
+        // Arrange: Setup activity normally so it starts
+        setupDefaultMocks()
+        mActivityController.setup()
+
+        // Ensure profile is marked as started
+        mActivity.mProfileStarted = true
+
+        // Change the mock to return no users, so supervisingUserHandle() returns null during onDestroy
+        mockUserManager.stub { on { users } doReturn emptyList() }
+
+        // Act: Finish and destroy the activity
+        mActivity.finish()
+        mActivityController.destroy()
+
+        // Assert: stopProfile is not called because supervising user is null
+        verify(mockActivityManager, never()).stopProfile(any())
+    }
+
     private fun setUpActivity(forceConfirm: Boolean, intent: Intent = Intent()) {
         // Note, we have to use ActivityController (instead of ActivityScenario) in order to access
         // the activity before it is created, so we can set up various mocked responses before they
