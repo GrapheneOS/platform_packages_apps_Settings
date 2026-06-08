@@ -16,6 +16,7 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.KeyguardManager
 import android.app.usage.UsageStats
 import android.app.usage.UsageStatsManager
 import android.content.ComponentName
@@ -39,7 +40,6 @@ import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settingslib.applications.ApplicationsState
 import com.android.settingslib.widget.ZeroStatePreference
 import com.google.common.truth.Truth.assertThat
-import java.util.ArrayList
 import java.util.concurrent.Executor
 import org.junit.After
 import org.junit.Before
@@ -52,11 +52,11 @@ import org.mockito.Mock
 import org.mockito.Mockito.anyBoolean
 import org.mockito.Mockito.anyLong
 import org.mockito.Mockito.anyString
+import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.clearInvocations
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.never
-import org.mockito.Mockito.reset
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
@@ -64,11 +64,12 @@ import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowKeyguardManager
 import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowPackageManager
 
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [ShadowApplicationPackageManager::class])
+@Config(shadows = [ShadowApplicationPackageManager::class, ShadowKeyguardManager::class])
 class AppLockMainAppListPreferenceControllerTest {
 
     @Mock lateinit var mAppState: ApplicationsState
@@ -78,6 +79,7 @@ class AppLockMainAppListPreferenceControllerTest {
     private lateinit var mZeroStatePref: ZeroStatePreference
     @Mock lateinit var mSession: ApplicationsState.Session
 
+    private lateinit var mShadowKeyguardManager: ShadowKeyguardManager
     private lateinit var mContext: Context
     private lateinit var mController: AppLockMainAppListPreferenceController
     private val mMainExecutor = Executor { runnable -> runnable.run() }
@@ -128,6 +130,10 @@ class AppLockMainAppListPreferenceControllerTest {
         doReturn(mUsageStatsManager)
             .whenever(mContext)
             .getSystemService(Context.USAGE_STATS_SERVICE)
+
+        val keyguardManager = mContext.getSystemService(KeyguardManager::class.java)
+        mShadowKeyguardManager = shadowOf(keyguardManager)
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
 
         mAllMockApps.clear()
         mUsageStatsList.clear()
@@ -201,8 +207,38 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
+    fun onStart_deviceInsecure_doesNotRegisterMonitorOrSession() {
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        clearInvocations(mAppState)
+        clearInvocations(mSpyPackageManager)
+
+        val controller =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        controller.displayPreference(mPreferenceScreen)
+
+        controller.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+
+        verify(mSpyPackageManager, never()).registerPackageMonitorCallback(any(), anyInt())
+        verify(mAppState, never()).newSession(any(), any())
+        verify(mCategory, atLeastOnce()).isVisible = false
+        verify(mSeeAllPref, atLeastOnce()).isVisible = false
+        assertThat(mZeroStatePref.isVisible).isFalse()
+    }
+
+    @Test
+    fun onStart_deviceSecure_registersMonitorAndSession() {
+        verify(mSpyPackageManager).registerPackageMonitorCallback(any(), anyInt())
+        verify(mAppState).newSession(any(), any())
+    }
+
+    @Test
     fun onResume_withoutPause_doesNotTriggerRebuild() {
-        reset(mSession)
+        clearInvocations(mSession)
 
         mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
 
@@ -213,11 +249,61 @@ class AppLockMainAppListPreferenceControllerTest {
     fun onResume_afterPause_triggersRebuild() {
         val lifecycleOwner = mock(LifecycleOwner::class.java)
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
-        reset(mSession)
+        clearInvocations(mSession)
 
         mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
 
         verify(mSession).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun onResume_afterPause_deviceBecomesInsecure_hidesUi() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        clearInvocations(mSpyPackageManager)
+        clearInvocations(mAppState)
+        clearInvocations(mCategory)
+        clearInvocations(mSeeAllPref)
+
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
+
+        verify(mCategory, atLeastOnce()).isVisible = false
+        verify(mSeeAllPref, atLeastOnce()).isVisible = false
+        assertThat(mZeroStatePref.isVisible).isFalse()
+        verify(mSpyPackageManager).unregisterPackageMonitorCallback(any())
+        verify(mSession).onDestroy()
+    }
+
+    @Test
+    fun onResume_afterPause_deviceBecomesSecure_registersMonitorAndSession() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        clearInvocations(mSpyPackageManager)
+        val controller =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        controller.displayPreference(mPreferenceScreen)
+
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+        verify(mSpyPackageManager, never()).registerPackageMonitorCallback(any(), anyInt())
+
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        clearInvocations(mSpyPackageManager)
+        clearInvocations(mAppState)
+
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
+        verify(mSpyPackageManager).registerPackageMonitorCallback(any(), anyInt())
+        verify(mAppState).newSession(any(), any())
     }
 
     @Test
@@ -548,7 +634,7 @@ class AppLockMainAppListPreferenceControllerTest {
             }!!
         assertThat(prefA.isChecked).isFalse()
 
-        mController.packageMonitor.onPackageAppLockEnabled(TEST_PKG_A)
+        mController.packageMonitor?.onPackageAppLockEnabled(TEST_PKG_A)
 
         assertThat(prefA.isChecked).isTrue()
     }
@@ -574,9 +660,19 @@ class AppLockMainAppListPreferenceControllerTest {
             }!!
         assertThat(prefA.isChecked).isTrue()
 
-        mController.packageMonitor.onPackageAppLockDisabled(TEST_PKG_A)
+        mController.packageMonitor?.onPackageAppLockDisabled(TEST_PKG_A)
 
         assertThat(prefA.isChecked).isFalse()
+    }
+
+    @Test
+    fun onLoadEntriesCompleted_deviceInsecure_doesNotTriggerRebuild() {
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        clearInvocations(mSession)
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+
+        verify(mSession, never()).rebuild(any(), any(), anyBoolean())
     }
 
     @Test
@@ -606,19 +702,119 @@ class AppLockMainAppListPreferenceControllerTest {
         mSessionCallbacks.onRebuildComplete(apps)
         ShadowLooper.idleMainLooper()
 
-        verify(mSeeAllPref).isVisible = false
+        verify(mSeeAllPref, atLeastOnce()).isVisible = false
         verify(mCategory, never()).addPreference(mSeeAllPref)
     }
 
     @Test
-    fun onStop_unregistersPackageMonitor() {
+    fun onRebuildComplete_deviceInsecure_doesNotDisplayAppsAndHidesUi() {
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        clearInvocations(mCategory)
+        clearInvocations(mSeeAllPref)
+
+        val apps = ArrayList<ApplicationsState.AppEntry>()
+        apps.add(setupMockApp("pkg.A", isSupported = true, isEnabled = false))
+
+        mSessionCallbacks.onRebuildComplete(apps)
+        ShadowLooper.idleMainLooper()
+
+        verify(mCategory, never()).setVisible(anyBoolean())
+        verify(mSeeAllPref, never()).setVisible(anyBoolean())
+        assertThat(mZeroStatePref.isVisible).isFalse()
+        verify(mCategory, never()).addPreference(any())
+    }
+
+    @Test
+    fun onStop_unregistersPackageMonitor_doesNotDestroySession() {
         // Clear invocations from ON_START in setUp
-        clearInvocations(mContext)
-        reset(mSession)
+        clearInvocations(mSession)
 
         mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
 
         verify(mSpyPackageManager).unregisterPackageMonitorCallback(any())
+        verify(mSession, never()).onDestroy()
+    }
+
+    @Test
+    fun onStart_afterStop_registersMonitorAndReusesSession() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        // 1. Go to stopped
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
+
+        clearInvocations(mSpyPackageManager)
+        clearInvocations(mAppState)
+
+        // 2. Start again
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+
+        verify(mSpyPackageManager).registerPackageMonitorCallback(any(), anyInt())
+        verify(mAppState, never()).newSession(any(), any())
+    }
+
+    @Test
+    fun onResume_afterStop_triggersRebuild() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        // 1. Go to stopped, then start
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+        clearInvocations(mSession)
+
+        // 2. Resume
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
+
+        verify(mSession).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun onStart_deviceBecomesInsecureWhileStopped_destroysSession() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        // 1. Go to stopped
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
+
+        // Become Insecure
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        clearInvocations(mSpyPackageManager)
+        clearInvocations(mAppState)
+
+        // 2. Start again (now insecure)
+        mController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+
+        verify(mSession).onDestroy()
+        verify(mSpyPackageManager, never()).registerPackageMonitorCallback(any(), anyInt())
+    }
+
+    @Test
+    fun onStart_deviceBecomesSecureWhileStopped_initializesSession() {
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        // Start Insecure
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+        val controller =
+            AppLockMainAppListPreferenceController(
+                mContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        controller.displayPreference(mPreferenceScreen)
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+
+        // Pause and Stop
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_PAUSE)
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
+
+        // Become Secure
+        mShadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        clearInvocations(mSpyPackageManager)
+        clearInvocations(mAppState)
+
+        // Start again (now secure)
+        controller.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+
+        verify(mSpyPackageManager).registerPackageMonitorCallback(any(), anyInt())
+        verify(mAppState).newSession(any(), any())
     }
 
     @Test
