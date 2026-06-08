@@ -1612,4 +1612,8 @@
     <!-- Button that leads to list of apps with unrestricted data access [CHAR LIMIT=60] -->
     <string name="unrestricted_data_saver" product="default">Unrestricted mobile data</string>
     <string name="unrestricted_data_saver" product="desktop">Unrestricted mobile and metered Wi-Fi data</string>
+
+    <!-- Configure lock screen: Summary for the option of unlocking directly to home. [CHAR LIMIT=150] -->
+    <string name="lockscreen_bypass_summary" product="default">After unlocking, go directly to last used screen. Notifications won\u2019t show on lock screen. Swipe down from top to see them.</string>
+    <string name="lockscreen_bypass_summary" product="desktop">After unlocking, go directly to last used screen. Notifications won\u2019t show on lock screen.</string>
 </resources>
