@@ -127,6 +127,10 @@ abstract class BaseExternalDisplayUpdater(
 
     private fun getEnforcingAdminForUsbDataSignaling(context: Context): EnforcingAdmin? {
         val dpm = context.getSystemService(DevicePolicyManager::class.java) ?: return null
+        // It can be explicitly enabled by admin. In that case, don't show as restricted by admin.
+        if (dpm.isUsbDataSignalingEnabled) {
+            return null
+        }
         return dpm.getEnforcingAdminsForPolicy(
                 DevicePolicyIdentifiers.USB_DATA_SIGNALING_POLICY,
                 UserHandle.myUserId()
