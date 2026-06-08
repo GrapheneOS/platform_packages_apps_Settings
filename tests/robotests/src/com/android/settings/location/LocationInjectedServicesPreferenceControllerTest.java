@@ -23,6 +23,7 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
@@ -146,7 +147,7 @@ public class LocationInjectedServicesPreferenceControllerTest {
         ShadowUserManager.getShadow().addProfile(new UserInfo(fakeWorkProfileId, "",
                 UserInfo.FLAG_MANAGED_PROFILE | UserInfo.FLAG_PROFILE));
         // Mock the admin restriction on the preference.
-        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(any(), anyInt())).thenReturn(
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(anyString(), anyInt())).thenReturn(
                 new PolicyEnforcementInfo(List.of(DPC_ADMIN)));
 
         mController.displayPreference(mScreen);
@@ -169,7 +170,7 @@ public class LocationInjectedServicesPreferenceControllerTest {
         ShadowUserManager.getShadow().addProfile(new UserInfo(fakeWorkProfileId, "",
                 UserInfo.FLAG_MANAGED_PROFILE | UserInfo.FLAG_PROFILE));
         // Mock restricted preference and make it return empty admins.
-        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(any(), anyInt())).thenReturn(
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(anyString(), anyInt())).thenReturn(
                 new PolicyEnforcementInfo(Collections.emptyList()));
 
         mController.displayPreference(mScreen);
@@ -191,7 +192,7 @@ public class LocationInjectedServicesPreferenceControllerTest {
         ShadowUserManager.getShadow().setPrivateProfile(fakePrivateProfileId, "private", 0);
         ShadowUserManager.getShadow().addUserProfile(UserHandle.of(fakePrivateProfileId));
         // Mock the admin restriction on the preference.
-        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(any(), anyInt())).thenReturn(
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(anyString(), anyInt())).thenReturn(
                 new PolicyEnforcementInfo(List.of(DPC_ADMIN)));
 
         mController.displayPreference(mScreen);
@@ -214,7 +215,7 @@ public class LocationInjectedServicesPreferenceControllerTest {
         ShadowUserManager.getShadow().setPrivateProfile(fakePrivateProfileId, "private", 0);
         ShadowUserManager.getShadow().addUserProfile(UserHandle.of(fakePrivateProfileId));
         // Mock restricted preference and make it return empty admins.
-        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(any(), anyInt())).thenReturn(
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(anyString(), anyInt())).thenReturn(
                 new PolicyEnforcementInfo(Collections.emptyList()));
 
         mController.displayPreference(mScreen);
@@ -237,7 +238,7 @@ public class LocationInjectedServicesPreferenceControllerTest {
     @EnableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void withUserRestriction_shouldDisableLocationAccuracy() {
         // Mock the admin restriction on the preference.
-        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(any(), anyInt())).thenReturn(
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(anyString(), anyInt())).thenReturn(
                 new PolicyEnforcementInfo(List.of(DPC_ADMIN)));
         final List<Preference> preferences = new ArrayList<>();
         final RestrictedAppPreference pref = new RestrictedAppPreference(mContext,
@@ -354,7 +355,7 @@ public class LocationInjectedServicesPreferenceControllerTest {
         ComponentName componentName = new ComponentName("test", "test");
         EnforcingAdmin enforcingAdmin = new EnforcingAdmin("test", DPC_AUTHORITY,
                 UserHandle.of(UserHandle.myUserId()), componentName);
-        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(any(), anyInt())).thenReturn(
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(anyString(), anyInt())).thenReturn(
                 new PolicyEnforcementInfo(List.of(enforcingAdmin)));
         final List<Preference> preferences = new ArrayList<>();
         final RestrictedAppPreference pref = new RestrictedAppPreference(mContext,

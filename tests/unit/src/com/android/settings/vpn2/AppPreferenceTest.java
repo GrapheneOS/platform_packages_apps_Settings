@@ -21,6 +21,7 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.junit.Assert.assertFalse;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
@@ -73,7 +74,7 @@ public class AppPreferenceTest {
         PolicyEnforcementInfo policyEnforcementInfo = new PolicyEnforcementInfo(
                 Collections.emptyList());
         doReturn(policyEnforcementInfo).when(mDevicePolicyManager).getEnforcingAdminsForPolicy(
-                any(), anyInt());
+                anyString(), anyInt());
     }
 
     @Test
