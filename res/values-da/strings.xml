@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Kalenderbegivenheder"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rutinen Sengetid"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Under kørsel"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Under transport"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Appindstillinger"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Oplysninger og indstillinger i <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Administreres af <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloker forstyrrelser eller afbrydelser fra din enhed, så du bedre kan koncentrere dig"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Fjern alle forstyrrelser for at få ro"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Tilpas brugeroplevelser og indstillinger på enheden til forskellige brugere"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Få en bedre rejse med offentlig transport ved hjælp af automatiske justeringer af indstillinger"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimer forstyrrelser ved kun at tillade, at vigtige personer og apps kan få fat på dig"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Indstil en tilstand, der følger en fast tidsplan"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Hold din enhed synkroniseret med dagens begivenheder"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Hold opmærksomheden på det vigtigste"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Advarsel"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Luk"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Send feedback om denne enhed"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Angiv administratorpinkoden"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Til"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Fra"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"verificering, gennemsigtighed, binært program, sikkerhed, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS-verificering tjekker, at din enhed kører en officiel og sikker Android-version.\n\nDu kan få ekstra beskyttelse ved at bruge en anden enhed, du har tillid til, til at udføre en uafhængig verificering."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Der er ingen tilgængelige oplysninger."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect-godkendelse"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Godkendt"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Ikke godkendt"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-certificering"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificeret"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ikke certificeret"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Denne enhed har bestået test af Android-kompatibilitet og kan køre apps fra Google og Play Butik på en sikker måde."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Denne enhed har ikke bestået test af Android-kompatibilitet og er muligvis ikke sikker."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Buildnummer"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Bredt distribueret"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Ikke særlig udbredt"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Android-versionen på din enhed bruges af mange andre enheder. Builds, der distribueres bredt, er mere tilbøjelige til at være sikre."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Din specifikke Android-version deles ikke af mange enheder. Dette kan tyde på, at softwaren er tilpasset eller forældet. Enhedsopdateringer anbefales."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Låst op"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Selvunderskrevet"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"En selvunderskrevet starttilstand angiver et operativsystem, der er signeret med en tilpasset nøgle i stedet for den officielle nøgle fra producenten. Dette er normalt for tilpasset software, du har installeret, men kan udgøre en risiko, hvis du ikke personligt har godkendt den."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ikke verificeret"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"En ikke-verificeret starttilstand tyder på, at din enheds bootloader er ulåst, hvilket betyder, at den sikre hardware ikke kan verificere operativsystemets integritet. En ulåst bootloader giver mulighed for at ændre systemsoftwaren og øger risikoen for, at dine data udsættes for sikkerhedstrusler."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Mislykket"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"En mislykket starttilstand tyder på, at din enheds software er blevet ændret, beskadiget eller manipuleret med. Enheden betragtes som kompromitteret og kan nægte at starte op som normalt for at beskytte dine data."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificer med en anden enhed"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-værdi for verificeret opstart"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kan dobbelttjekke, om din Android-version er autentisk, ved at bruge en anden enhed, du har tillid til."</string>

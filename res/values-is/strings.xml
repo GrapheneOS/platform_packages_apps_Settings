@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Stílvalmöguleikar"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Stillingar SIM-láss"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM-lás"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM-vörn"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Þú getur varið SIM-kortið þitt með PIN-númeri svo að ekki sé hægt að nota það ef það er fjarlægt úr þessu tæki"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Ekki er hægt að fjarlægja eSIM-kort úr þessu tæki"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Þegar þú verndar SIM-kortið þitt með PIN-númeri læsist það sjálfkrafa þegar þú endurræsir eða núllstillir tækið þitt eða fjarlægir kortið úr tækinu.\n\nAðeins er hægt að vernda eSIM með því að taka það úr lás handvirkt.\n\nHægt er að hringja í neyðarnúmer jafnvel þótt SIM-kortið sé læst."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Læsa SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Breyta PIN-númeri SIM-korts"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Veldu nýtt PIN-númer fyrir SIM-kortið"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN-númer SIM-korts"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Læsa SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Taka SIM úr lás"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"Í lagi"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Hætta við"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM-lásvörn"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Krefjast PIN-númers SIM-korts"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Krefjast PIN-númers eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Stjórnað af Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Ekki stjórnað af Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Skráning tókst"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Skráning mistókst"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Skoða PIN-númer SIM-korts"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Skoðaðu PIN-númerið sem tækið þitt stillti"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM-kortið þitt er nú varið"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM-kortið þitt er varið með PIN-númerinu <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nÞú getur séð PIN-númerið hvenær sem er í stillingum SIM-kortsverndar."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Ekki tókst að sækja PIN-númer"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Krefjast PIN-númers til að nota símann"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-númer SIM-korts sem Android stjórnar"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Sláðu inn PIN-númer til að slökkva á SIM-lás"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Nota sjálfgefið PIN símafyrirtækis"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Veldu SIM-kortavörn"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Handvirk opnun"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Þú stillir PIN-númer SIM-kortsins og slærð það inn til að opna SIM-kortið"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Sjálfvirk opnun"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Tækið þitt stillir PIN-númer SIM-kortsins og tekur það úr lás þegar þú tekur tækið úr lás"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Veldu nýtt PIN-númer SIM-korts"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-númer SIM-korts verður að vera fjórir til átta tölustafir"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Sláðu PIN-númer SIM-kortsins þíns inn aftur"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Dagatalsviðburðir"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Svefntímarútína"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Meðan á akstri stendur"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Á leiðinni"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Forritastillingar"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Upplýsingar og stillingar í <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Stýrt af <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Lokaðu fyrir áreiti og truflanir úr tækinu til að halda einbeitingu"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Útilokaðu allar truflanir og tryggðu þér rólegt umhverfi"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Sérsníddu upplifanir og stillingar tækisins fyrir ólíka notendur"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Njóttu þess að nota almenningssamgöngur með sjálfvirkum breytingum á stillingum"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Dragðu úr truflunum með því að leyfa aðeins mikilvægu fólki og forritum að ná í þig"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Veldu stillingu sem fylgir reglulegri áætlun"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Samstilltu tækið við viðburði dagsins"</string>
@@ -4420,7 +4407,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Náðu tökum á athyglinni"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Viðvörun"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Loka"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Senda ábendingar um þetta tæki"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Færðu inn PIN-númer kerfisstjóra"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Kveikt"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Slökkt"</string>
@@ -4460,16 +4448,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"staðfesting, gagnsæi, tvíundarkerfi, öryggi, smíð"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Staðfesting Android-stýrikerfis greinir hvort tækið þitt keyri opinbera og örugga útgáfu af Android.\n\nTil að auka öryggi enn frekar geturðu notað annað traust tæki til að framkvæma aðskilda staðfestingu."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Engar upplýsingar eru í boði."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect-samþykki"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Samþykkt"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Ekki samþykkt"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Vottun Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Vottað"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ekki vottað"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Þetta tæki stóðst samhæfisprófun Android og getur keyrt forrit frá Google og Play Store á öruggan hátt."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Þetta tæki hefur ekki staðist samhæfisprófun Android og kann að vera óöruggt."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Útgáfunúmer smíðar"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Mikið notuð"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Ekki víða notuð"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Android-útgáfan í tækinu þínu er notuð í mörgum öðrum tækjum. Útgáfur með mikilli útbreiðslu eru líklegri til að vera öruggar."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Android-útgáfan sem þú ert að nota er ekki notuð í mörgum tækjum. Þetta getur bent til þess að hugbúnaðurinn sé sérsniðinn eða úreltur. Mælt er með að tækið sé uppfært."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Ræsiforrit"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Læst"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Opið"</string>
@@ -4481,9 +4471,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Sjálfundirritað"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Sjálfundirritað ræsitilvik gefur til kynna að stýrikerfi hafi verið undirritað með sérsniðnum lykli í stað hins opinbera lykils framleiðanda. Þetta er algengt fyrir sérsniðinn hugbúnað sem þú hefur sett upp en getur haft áhættu í för með sér ef þú veittir ekki sjálf(ur) heimild fyrir því."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Óstaðfest"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Óstaðfest ræsingarstaða bendir til þess að ræsiforrit tækisins sé ólæst, sem þýðir að öruggur vélbúnaður getur ekki staðfest heilleika stýrikerfisins. Ólæstur ræsibúnaður gerir kleift að breyta kerfishugbúnaðinum og eykur hættu á að gögnin þín verði fyrir öryggisógnum."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Mistókst"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Ef ræsing mistekst bendir það til þess að hugbúnaði tækisins hafi verið breytt, hann hafi skemmst eða átt hafi verið við hann. Tækið er talið í hættu og ræsir sig hugsanlega ekki eins og venjulega til að vernda gögnin þín."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Staðfesta með öðru tæki"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Tætigildi traustrar ræsingar"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Þú getur gengið úr skugga um hvort Android-útgáfan þín sé ósvikin með því að nota annað traust tæki."</string>
@@ -6224,10 +6216,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Á bannlista (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Öll forrit"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Leyfa forrit"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Á bannlista"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Þetta forrit er nú á bannlista í þessu tæki. Hvorki er hægt að finna eða nota það."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ef þú lokar á þetta forrit er hugsanlegt að Android og önnur forrit virki ekki lengur sem skyldi. Hafðu í huga að þú getur ekki eytt þessu forriti þar sem það var foruppsett í tækinu þínu. Ef þú gerir forritið óvirkt slekkur þú á því og felur það í tækinu."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Setja forrit á bannlista"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Hætta við"</string>
@@ -6271,8 +6261,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Reyndu aftur síðar"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Til baka"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Tiltæk forrit og þjónustur"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Yfirforritin þín"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Veldu staðfestingaraðferð"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Þú verður að staðfesta að þú sért foreldri"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Sannvottun auðkennis virkar með fleiri forritum"</string>
@@ -6387,30 +6376,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Veita forriti aðgang að innsláttartæki/innsláttartækjum"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Leyfa þessu forriti að breyta virkni innsláttartækjanna þinna. Ef heimild er veitt er möguleiki á að lyklum eða hnöppum sé breytt þannig að þeir framkvæmi hættulegar aðgerðir án þess að þú vitir af því."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"lyklaborð, mús, jaðartæki, sérsnið"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Af öryggisástæðum getur aðeins þú opnað læst forrit með PIN-númerinu þínu"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Af öryggisástæðum getur aðeins þú opnað læst forrit með því að nota mynstur"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Af öryggisástæðum getur aðeins þú opnað læst forrit með aðgangsorðinu þínu"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Af öryggisástæðum getur aðeins þú opnað læst forrit með fingrafars- eða andlitskenni eða PIN-númerinu þínu"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Af öryggisástæðum getur aðeins þú opnað læst forrit með fingrafars- eða andlitskenni eða mynstrinu þínu"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Af öryggisástæðum getur aðeins þú opnað læst forrit með fingrafarskenni eða aðgangsorðinu þínu"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Af öryggisástæðum getur aðeins þú opnað læst forrit með andlitskenni eða PIN-númerinu þínu"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Af öryggisástæðum getur aðeins þú opnað læst forrit með andlitskenni eða mynstri"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Af öryggisástæðum getur aðeins þú opnað læst forrit með andlitskenni eða aðgangsorðinu þínu"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Af öryggisástæðum getur aðeins þú opnað læst forrit með fingrafars- eða andlitskenni eða PIN-númerinu þínu"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Af öryggisástæðum getur aðeins þú opnað læst forrit með fingrafars- eða andlitskenni eða með því að slá inn mynstrið þitt"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Af öryggisástæðum getur aðeins þú opnað læst forrit með fingrafars- eða andlitskenni eða aðgangsorðinu þínu"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Af öryggisástæðum getur aðeins þú opnað læst forrit með lífkennum eða skjálás"</string>
 </resources>

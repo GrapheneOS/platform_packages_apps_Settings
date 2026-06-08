@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Password (optional)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"The password is invalid"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Show password"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Hide password"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 GHz Band"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0 GHz Band preferred"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP settings"</string>
@@ -3863,8 +3862,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Custom"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Turn on now"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Turn off"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Allow <xliff:g id="MODE">%1$s</xliff:g> mode"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Mode not found"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Limit interruptions"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Block interruptions and distractions"</string>
@@ -3880,8 +3878,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Edit"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Schedules"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Schedule"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Mode settings"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Event schedule"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Turn on during events for"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Where invite reply is"</string>
@@ -4375,7 +4372,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Calendar events"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Bedtime routine"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"While driving"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"While transiting"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"App settings"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Info and settings in <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Managed by <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4392,7 +4390,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Block distractions or interruptions from your device to gain focus"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Eliminate all distractions for a quiet environment"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalize device experiences and settings for different users"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Enjoy a better transit ride with automatic settings adjustments"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimize interruptions by only allowing important people and apps to reach you"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Set a mode that follows a regular schedule"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Keep your device in sync with your day’s events"</string>
@@ -4405,7 +4404,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Take control of your attention"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Warning"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Close"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Send feedback about this device"</string>
+    <string name="device_feedback" msgid="4718363199853918701">"Send feedback"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Enter admin PIN"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"On"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Off"</string>
@@ -4445,16 +4444,16 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"verification, transparency, binary, security, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS verification checks that your device is running an official and secure Android version.\n\nFor extra security, you can use a trusted second device to perform an independent verification."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"No information available."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect approval"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Approved"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Not approved"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect certification"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Not certified"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"This device passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"This device has not passed Android compatibility testing and may be unsafe."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Your device is not Play Protect certified and may lack protection from security threats."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Build number"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Widely distributed"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Not widely used"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"The android version on your device is used by many other devices. Widely distributed builds are more likely to be secure."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Your specific Android version is not shared by many devices. This may suggest software that is custom or out of date. Device updates are recommended."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Your specific Android version is not shared by many devices. This may be due to recent software updates, custom software, or an older version on your device. Update your device to keep your Android version up to date."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Locked"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Unlocked"</string>
@@ -4466,9 +4465,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Self-signed"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"A self-signed boot state indicates an operating system that has been signed with a custom key rather than the official manufacturer\'s key. This is typical for custom software you\'ve installed, but may pose risks if you didn\'t personally authorize it."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Unverified"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"An unverified boot state suggests that your device\'s bootloader is unlocked, which means the secure hardware cannot verify the integrity of the operating system. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats."</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"An unverified boot state suggests that your device\'s bootloader is unlocked. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Failed"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"A failed boot state suggests that your device software has been altered, corrupted or tampered with. The device is considered compromised and may refuse to start up normally to protect your data."</string>
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"A failed boot state suggests that your device software has been modified or tampered with. Your device may not to start up normally or protect your data safely."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"You can double-check if your Android version is authentic by using a trusted second device."</string>
@@ -6199,10 +6198,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filter apps based on the maturity of their content"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Each store rates content differently. An app’s rating may vary across stores."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filter apps by content ratings"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"No app stores enabled"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"App store filters for content are unavailable because there are no app stores enabled on this device. To set content filters, re-enable app stores in Settings &gt; Apps"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
@@ -6214,8 +6211,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can’t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Block app"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancel"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App details"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

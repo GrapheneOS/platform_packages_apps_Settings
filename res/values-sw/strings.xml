@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Matukio ya kalenda"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Ratiba ya wakati wa kulala"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Unapoendesha gari"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Wakati wa usafiri"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Mipangilio ya programu"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Maelezo na mipangilio katika <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Inadhibitiwa na <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Zuia shughuli usizohitaji au usumbufu unaotokana na kifaa chako ili uweze kumakinika"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Ondoa shughuli zote usizohitaji ili uwe na mazingira tulivu"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Weka mapendeleo ya mipangilio na ya matumizi ya kifaa kwa watumiaji tofauti"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Furahia usafiri bora wa umma ukitumia marekebisho ya kiotomatiki ya mipangilio"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Punguza usumbufu kwa kuruhusu tu watu na programu muhimu kukufikia"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Weka hali inayofuata ratiba ya kawaida"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Hakikisha kifaa chako kimesawazishwa na kinalingana na matukio ya siku yako"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Dhibiti umakini wako"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Onyo"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Funga"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Tuma maoni kuhusu kifaa hiki"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Weka PIN ya msimamizi"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Imewashwa"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Imezimwa"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"uthibitishaji, uwazi, mfumo wa jozi, usalama, muundo"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Uthibitishaji wa Mfumo wa Uendeshaji wa Android hukagua ili kuhakikisha kifaa chako kinatumia toleo rasmi na salama la Android.\n\nUnaweza kutumia kifaa cha pili unachokiamini kufanya uthibitishaji wa kujitegemea ili upate usalama wa ziada."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Hakuna maelezo yanayopatikana."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Idhini ya Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Umeidhinishwa"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Haujaidhinishwa"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Cheti cha Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Umethibitishwa"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Haujathibitishwa"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Kifaa hiki kilifaulu jaribio la uoanifu wa Android na kinaweza kutekeleza programu zinazotoka Google na Duka la Google Play kwa usalama."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Kifaa hiki hakijafaulu jaribio la uoanifu wa Android na huenda si salama."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Namba ya muundo"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Imesambazwa kote"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Haitumiwi sana"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Toleo la Android lililo kwenye kifaa chako linaweza kufikiwa na vifaa vingine vingi. Miundo iliyosambazwa sana ina uwezekano mkubwa wa kuwa salama."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Toleo lako mahususi la Android haliwezi kufikiwa na vifaa vingi. Hali hii inaweza kuashiria kuwa programu ni maalum au imepitwa na wakati. Tunapendekeza usasishe kifaa."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Programu ya kuwasha mfumo wa uendeshaji"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Imefungwa"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Inaweza kutumia mitandao yote"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Inayojitia saini"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Hali ya kuwasha inayojitia saini inaashiria mfumo wa uendeshaji uliotiwa saini kwa kutumia ufunguo maalum badala ya ufunguo rasmi wa mtengenezaji. Hii ni kawaida kwa programu maalum uliyoweka, lakini inaweza kusababisha hatari ikiwa hukuiidhinisha mwenyewe."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Haijathibitishwa"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Hali ya kuwasha ambayo haijathibitishwa inaashiria kuwa programu ya kuwasha mfumo wa uendeshaji wa kifaa chako imefunguliwa, hali inayomaanisha kuwa maunzi salama hayawezi kuthibitisha uadilifu wa mfumo wa uendeshaji. Programu ya kuwasha mfumo wa uendeshaji iliyofunguliwa huruhusu programu ya mfumo ibadilishwe na kuweka data yako katika hatari kubwa zaidi ya usalama."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Imeshindwa"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Hali ya kushindwa kuwaka inaonyesha kuwa programu ya kifaa chako imebadilishwa, imeharibiwa au imevurugwa. Kifaa kinachukuliwa kuwa kimeathiriwa na kinaweza kukataa kuwaka katika hali ya kawaida ili kulinda data yako."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Thibitisha ukitumia kifaa kingine"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Kiwakilishi kifupi cha kukagua mfumo unapowaka"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Unaweza kukagua iwapo toleo lako la Android ni halisi kwa kutumia kifaa cha pili unachokiamini."</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Zilizozuiwa (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Programu zote"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Ruhusu programu"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Imezuiwa"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Sasa programu hii imezuiwa kwenye kifaa hiki. Huwezi kuiona wala kuitumia."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ukizuia programu hii, huenda Android na programu nyingine zikakosa kufanya kazi tena kama ilivyokusudiwa. Kumbuka, huwezi kufuta programu hii kwa kuwa iliwekwa mapema kwenye kifaa hiki. Kwa kuizuia, unazima programu hii na kuificha kwenye kifaa chako."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Zuia programu"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Acha"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Jaribu tena baadaye"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Rudi nyuma"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Programu na huduma zinazopatikana"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Programu zako kama mzazi"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Chagua mbinu ya kuthibitisha"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Ni lazima uthibitishe kuwa wewe ni mzazi"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Kipengele cha Kuthibitisha Utambulisho kinafanya kazi kwenye programu nyingi"</string>

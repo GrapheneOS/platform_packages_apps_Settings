@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Kalendertermine"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Schlafenszeitmodus"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Beim Fahren"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Während der Fahrt"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"App-Einstellungen"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Basierend auf Informationen und Einstellungen in <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Verwaltet von <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Für mehr Konzentration kannst du Ablenkungen und Unterbrechungen blockieren"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Für ein ruhigeres Umfeld kannst du Ablenkungen unterbinden"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Du kannst dein Gerät und die Einstellungen für unterschiedliche Personen anpassen"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Mit automatisch angepassten Einstellungen kannst noch entspannter mit öffentlichen Verkehrsmitteln fahren"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Um Ablenkungen zu minimieren, kannst du nur Benachrichtigungen von wichtigen Personen und Apps zulassen"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Du kannst einen Modus festlegen, der einem regulären Zeitplan folgt"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Dein Gerät wird mit den Ereignissen deines Tages synchronisiert"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Immer aufmerksam sein"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Warnung"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Schließen"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Feedback zu diesem Gerät senden"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Administrator-PIN eingeben"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"An"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Aus"</string>
@@ -4460,30 +4463,34 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"Überprüfung, Verifizierung, Transparenz, binär, Binärprogramm, Binärdatei, Sicherheit, Build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Bei der Android-Betriebssystemüberprüfung wird geprüft, ob auf deinem Gerät eine offizielle und sichere Version von Android ausgeführt wird.\n\nFür zusätzliche Sicherheit kannst du ein vertrauenswürdiges Zweitgerät verwenden, um eine unabhängige Überprüfung vorzunehmen."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Keine Informationen verfügbar."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect-Genehmigung"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Genehmigt"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Nicht genehmigt"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-Zertifizierung"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Zertifiziert"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nicht zertifiziert"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Dieses Gerät hat die Android-Kompatibilitätsprüfung bestanden und kann Apps von Google und aus dem Google Play Store sicher ausführen."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Dieses Gerät hat die Android-Kompatibilitätsprüfung nicht bestanden und ist möglicherweise unsicher."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Build-Nummer"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Weit verbreitet"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nicht weit verbreitet"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Auf deinem Gerät ist eine gängige Android-Version installiert. Weit verbreitete Builds sind in der Regel sicherer."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Auf deinem Gerät ist keine gängige Android-Version installiert. Möglicherweise ist die Software modifiziert oder veraltet. Wir empfehlen, das Gerät zu aktualisieren."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Gesperrt"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Entsperrt"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Ein gesperrter Bootloader sorgt dafür, dass auf diesem Gerät nur das offizielle, signierte Betriebssystem geladen werden kann."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Ein entsperrter Bootloader ermöglicht die Installation inoffizieller Versionen von Betriebssystemen, wodurch die beim Start verwendeten Sicherheitsprüfungen umgangen werden."</string>
-    <string name="abt_boot_state_title" msgid="3318728960268795934">"Bootstatus"</string>
-    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Bestätigt"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Der bestätigte Bootmodus zeigt an, dass das Betriebssystem offiziell und unverändert ist. Dies trägt dazu bei, unbefugte Änderungen an den Einstellungen zu verhindern."</string>
-    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Selbst signiert"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Ein selbst signierter Bootstatus weist auf ein Betriebssystem hin, das mit einem benutzerdefinierten Schlüssel und nicht mit dem offiziellen Schlüssel des Herstellers signiert wurde. Dies ist typisch für benutzerdefinierte Software, die du installiert hast, kann aber Risiken bergen, wenn du sie nicht selbst autorisiert hast."</string>
-    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Nicht bestätigt"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Ein nicht bestätigter Bootstatus deutet darauf hin, dass der Bootloader deines Geräts entsperrt ist. Das bedeutet, dass die sichere Hardware die Integrität des Betriebssystems nicht bestätigen kann. Wenn der Bootloader entsperrt ist, kann die Systemsoftware geändert werden und für deine Daten besteht ein höheres Sicherheitsrisiko."</string>
+    <string name="abt_boot_state_title" msgid="3318728960268795934">"Status des Bootmodus"</string>
+    <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Mit Verifikation"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Der Bootmodus-Status „Mit Verifikation“ zeigt an, dass es sich um eine offizielle, unveränderte Version des Betriebssystems handelt. Dies trägt dazu bei, unbefugte Änderungen an den Einstellungen zu verhindern."</string>
+    <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Mit Eigensignatur"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Der Bootmodus-Status „Mit Eigensignatur“ weist auf ein Betriebssystem hin, das mit einem benutzerdefinierten Schlüssel und nicht mit dem offiziellen Schlüssel des Herstellers signiert wurde. Dies ist typisch für benutzerdefinierte Software, die du installiert hast, kann aber Risiken bergen, wenn du sie nicht selbst autorisiert hast."</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ohne Verifikation"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Fehlgeschlagen"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Ein fehlgeschlagener Bootstatus deutet darauf hin, dass die Gerätesoftware geändert, beschädigt oder manipuliert wurde. Das Gerät wird als kompromittiert eingestuft und startet möglicherweise nicht normal, um deine Daten zu schützen."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Mit anderem Gerät verifizieren"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified-Boot-Hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kannst mit einem vertrauenswürdigen Zweitgerät überprüfen, ob deine Android-Version authentisch ist."</string>
@@ -4714,13 +4721,13 @@
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Auf alle Dateien zugreifen"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Bildschirmautomatisierung"</string>
     <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Digitalen Assistenten erlauben, Bildschirminhalte abzurufen und mit ihnen zu interagieren, um dir beim Erledigen von Aufgaben zu helfen"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Wenn eine App als dein standardmäßiger digitaler Assistent festgelegt ist, kann sie Bildschirminhalte von Apps, denen du erlaubt hast, dir beim Erledigen von Aufgaben zu helfen, abrufen und mit ihnen interagieren."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Wenn eine App als dein standardmäßiger digitaler Assistent festgelegt ist, kann sie Bildschirminhalte von Apps, für die du die Bildschirmautomatisierung erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Standardmäßiger digitaler Assistent"</string>
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Andere digitale Assistenten"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Digitale Assistenten"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Du hast keine Apps, die die Bildschirmautomatisierung nutzen können"</string>
-    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kann die Bildschirminhalte von Apps, die du erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
-    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Wenn <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als dein standardmäßiger digitaler Assistent festgelegt ist, kann die App Bildschirminhalte von Apps, die du erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> kann die Bildschirminhalte von Apps, für die du die Bildschirmautomatisierung erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Wenn <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als dein standardmäßiger digitaler Assistent festgelegt ist, kann die App Bildschirminhalte von Apps, für die du die Bildschirmautomatisierung erlaubt hast, abrufen und mit ihnen interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Hier werden Apps angezeigt, für die du in den Berechtigungen &lt;strong&gt;Immer zulassen&lt;/strong&gt; ausgewählt hast. Apps, für die du &lt;strong&gt;Nur dieses Mal&lt;/strong&gt; ausgewählt oder die du gar nicht zugelassen hast, werden nicht angezeigt."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Wenn du eine App auf diesem Bildschirm entfernst, kann <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> möglicherweise trotzdem auf andere Weise mit Apps interagieren, die mit <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> verbunden sind."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Auch wenn du für eine App die Option &lt;strong&gt;Jedes Mal fragen&lt;/strong&gt; oder &lt;strong&gt;Nicht erlauben&lt;/strong&gt; auswählst, kann <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> möglicherweise trotzdem mit dieser App interagieren, wenn sie auf andere Weise mit <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> verbunden ist."</string>
@@ -4733,8 +4740,8 @@
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Alle Apps entfernen"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Immer erlaubt"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nicht zulässig"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als Assistenten festlegen, um Bildschirmautomatisierung zu verwenden"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Diese Einstellungen gelten, wenn <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> der standardmäßige Assistent ist"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als Assistenten festlegen, um Bildschirmautomatisierung zu nutzen"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Die Einstellungen greifen, wenn <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> der standardmäßige Assistent ist"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Einstellungen für Assistenten"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Jedes Mal fragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Immer erlauben"</string>
@@ -4747,7 +4754,7 @@
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 digitaler Assistent}other{# digitale Assistenten}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Keine Apps sind immer erlaubt"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Keine digitalen Assistenten"</string>
-    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Wenn eine App als standardmäßiger digitaler Assistenten festgelegt ist, kann sie <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> abrufen und mit der App interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Wenn eine App als standardmäßiger digitaler Assistent festgelegt ist, kann sie <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> abrufen und mit der App interagieren, um dir beim Erledigen von Aufgaben zu helfen."</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Du hast keine Apps, die die Bildschirmautomatisierung mit <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> verwenden können"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Vollbildbenachrichtigungen"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Vollbildbenachrichtigungen von dieser App erlauben"</string>

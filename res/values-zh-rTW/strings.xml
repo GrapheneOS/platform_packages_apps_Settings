@@ -1553,7 +1553,7 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"設定新的 SIM 卡 PIN 碼"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡 PIN 碼須為 4 至 8 位數"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"重新輸入 SIM 卡 PIN 碼"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN 碼不相符。確認新的 SIM 卡 PIN 碼。"</string>
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN 碼不相符。請確認新的 SIM 卡 PIN 碼。"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 碼錯誤，還能再試 # 次。}other{PIN 碼錯誤，還能再試 # 次。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"輸入 SIM 卡 PIN 碼"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"第一個 SIM 卡插槽"</string>
@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"日曆活動"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"就寢時間日常安排"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"行車期間"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"使用大眾運輸工具時"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"應用程式設定"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」中的資訊和設定"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"由「<xliff:g id="APP_NAME">%1$s</xliff:g>」管理"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"封鎖來自裝置的干擾，保持專注"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"消除所有干擾，打造安靜的環境"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"為不同使用者打造個人化裝置體驗及調整設定"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"搭乘大眾運輸時自動調整設定，旅程更舒適"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"僅允許來自重要聯絡人和應用程式的通知，盡量減少干擾"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"設定按照固定時段啟用的模式"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"讓裝置與當天活動保持同步"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"掌控注意力"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"警告"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"關閉"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"傳送你對這個裝置的意見"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"輸入管理員 PIN 碼"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"已開啟"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"關閉"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"驗證, 透明度, 二進位檔, 安全性, 版本"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android 作業系統驗證功能會檢查裝置是否搭載安全的官方 Android 版本。\n\n如要進一步確保安全，可以使用信任的第二部裝置執行獨立驗證。"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"沒有相關資訊。"</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play 安全防護核准"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"已核准"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"未核准"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 安全防護認證"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已認證"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未通過認證"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"這部裝置通過 Android 相容性測試，可安全執行 Google 和 Play 商店的應用程式。"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"這部裝置未通過 Android 相容性測試，可能不安全。"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"版本號碼"</string>
-    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"常見"</string>
+    <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"廣泛發行"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"不常見"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"已有多部其他裝置採用你裝置上的 Android 版本，常見的版本通常安全性較高。"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"多數裝置並未採用你指定的 Android 版本，這可能表示軟體為自訂版本或已過時。建議你更新裝置。"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"許多其他裝置也搭載相同的 Android 版本。廣泛發行的版本通常比較安全。"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"系統啟動載入程式"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已鎖定"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解鎖"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"自行簽署"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"啟動狀態為「自行簽署」，表示作業系統是使用自訂金鑰簽署，而非官方製造商的金鑰。對於你安裝的自訂軟體，這屬於常見現象，但如果你並未親自授權，則可能會有風險。"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"未驗證"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"啟動狀態為「未驗證」，表示裝置的系統啟動載入程式已解鎖，這會導致安全硬體無法驗證作業系統的完整性。系統啟動載入程式解鎖後，系統軟體可能會遭到修改，進而導致資料面臨更高的安全威脅風險。"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"失敗"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"啟動狀態為「失敗」，表示裝置軟體可能已遭變更、損毀或竄改。系統判定裝置已遭入侵，為了保護你的資料，裝置可能會拒絕正常啟動。"</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"透過其他裝置驗證"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機程序雜湊"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"你可以使用信任的第二部裝置，再次確認是否為正版 Android。"</string>

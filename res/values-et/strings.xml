@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Kalendrisündmused"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Uneaja rutiin"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Sõitmise ajal"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Ühistranspordiga sõitmise ajal"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Rakenduse seaded"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Teave ja seaded rakenduses <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Haldab <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blokeerige seadme segavad märguanded, et tagada hea keskendumine"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Eemaldage kõik segajad, et tagada vaikne keskkond"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Isikupärastage seadme kasutuskogemust ja seadeid eri kasutajate jaoks"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Muutke ühistranspordiga sõitmine seadete automaatsete kohandamiste abil paremaks."</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Vähendage katkestusi, lubades ainult olulistel inimestel ja rakendustel teiega ühendust võtta."</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Seadistage režiim, mis järgib tavapärast ajakava."</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Hoidke oma seade päevasündmustega sünkroonis"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Haarake oma tähelepanu üle kontroll"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Hoiatus"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Sule"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Seadme kohta tagasiside saatmine"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Sisestage administraatori PIN-kood"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Sees"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Väljas"</string>
@@ -4455,39 +4458,43 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Taaskäivita"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Mitte praegu"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Vaadake Täiustatud mälukaitse kohta lisateavet."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Androidi operatsioonisüsteemi kinnitamine"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS-i kinnitamine"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Seadme järgunumbri ja järgu oleku turvalisuse kontrollimine"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"kinnitamine, läbipaistvus, kahendfail, turvalisus, järk"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Androidi operatsioonisüsteemi kinnitamine kontrollib, kas teie seadmes töötab Androidi ametlik ja turvaline versioon.\n\nLisaturvalisuse tagamiseks võite kasutada usaldusväärset teist seadet, et teha sõltumatu kinnitamine."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Teavet pole saadaval."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protecti heakskiit"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Heaks kiidetud"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Tagasi lükatud"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protecti sertifikaat"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifitseeritud"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifitseerimata"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"See seade läbis Androidi ühilduvustesti ja saab turvaliselt käitada Google\'i ja Play poe rakendusi."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"See seade ei ole läbinud Androidi ühilduvustesti ja võib olla ebaturvaline."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Järgunumber"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Laialdaselt levitatud"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Pole laialdaselt kasutusel"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Teie seadmes olevat Androidi versiooni kasutavad paljud teised seadmed. Laialdaselt levitatud järgud on suurema tõenäosusega turvalised."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Teie konkreetset Androidi versiooni ei kasuta paljud seadmed. See võib viidata kohandatud või aegunud tarkvarale. Seadme värskendused on soovitatavad."</string>
-    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Käivituslaadur:"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
+    <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Käivituslaadur"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Lukus"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Avatud"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Lukustatud käivituslaadur tagab, et selles seadmes saab laadida ainult ametlikku allkirjastatud operatsioonisüsteemi."</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Võrgulukuta käivituslaadur võimaldab installida operatsioonisüsteemide mitteametlikke versioone, mis mööduvad käivitamisel kasutatavatest turvakontrollidest."</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Käivitusolek"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Kinnitatud"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Kontrollitud käivitusolek viitab ametlikule ja muutmata operatsioonisüsteemile, mis aitab vältida volitamata muudatusi selle seadetes."</string>
+    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Kinnitatud käivitusolek viitab ametlikule ja muutmata operatsioonisüsteemile, mis aitab vältida volitamata muudatusi selle seadetes."</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Iseallkirjastatud"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Iseallkirjastatud käivitusolek viitab operatsioonisüsteemile, mis on tootja ametliku võtme asemel allkirjastatud kohandatud võtmega. See on teie paigaldatud eritarkvara puhul tavapärane, kuid võib olla ohtlik, kui te pole selleks ise luba andnud."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Kinnitamata"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Kinnitamata käivitusolek annab märku, et teie seadme käivituslaadur on avatud, mistõttu ei suuda turvariistvara operatsioonisüsteemi terviklust kontrollida. Avatud käivituslaadur võimaldab süsteemitarkvara muuta, mis ohustab teie andmete turvalisust."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Ebaõnnestunud"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Ebaõnnestunud käivitamise olek viitab sellele, et teie seadme tarkvara on muudetud, rikutud või sellega on manipuleeritud. Seadet peetakse ohustatuks ning teie andmete kaitsmiseks ei pruugi see tavapäraselt käivituda."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Teise seadmega kinnitamine"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Süsteemikontrolliga alglaadimise räsi"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Saate oma Androidi versiooni ehtsuse üle kontrollida, kasutades usaldusväärset teist seadet."</string>
-    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Ei saa ühendada."</string>
+    <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Ei saa ühendada"</string>
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Kontrollige WiFi- või mobiilsidevõrku ja proovige uuesti."</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Teie seadet ei saa kinnitada."</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Proovige hiljem uuesti või võtke probleemi püsimisel ühendust oma seadme tootjaga."</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokeeritud (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Kõik rakendused"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Luba rakendus"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blokeeritud"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"See rakendus on nüüd selles seadmes blokeeritud. Seda ei kuvata ja seda ei saa kasutada."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Selle rakenduse blokeerimisel ei pruugi Android ja muud rakendused enam ootuspäraselt töötada. Pange tähele, et seda rakendust ei saa kustutada, kuna see on seadmesse eelinstallitud. Rakenduse blokeerimisel lülitatakse see välja ja peidetakse seadmes."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokeeri rakendus"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Tühista"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Proovige hiljem uuesti."</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Mine tagasi"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Saadaolevad rakendused ja teenused"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Teie vanemarakendused"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Kinnitusmeetodi valimine"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Peate kinnitama, et olete vanem."</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identiteedikontroll töötab enamate rakendustega"</string>

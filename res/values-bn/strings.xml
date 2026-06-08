@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"ক্যালেন্ডার ইভেন্ট"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"বেডটাইম রুটিন"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ড্রাইভ করার সময়"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"ট্রানজিটের সময়"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"অ্যাপের সেটিংস"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> অ্যাপে তথ্য ও সেটিংস"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> ম্যানেজ করে"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"ফোকাস উন্নত করতে, আপনার ডিভাইসের এমন বিজ্ঞপ্তি ব্লক করুন যা আপনাকে বিভ্রান্ত করে বা আপনার কাজে বাধা দেয়"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"শান্ত পরিবেশের জন্য মনোসংযোগ বিঘ্ন ঘটাতে পারে এমন সব বিজ্ঞপ্তি বন্ধ করুন"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"বিভিন্ন ব্যবহারকারীর জন্য, ডিভাইসের অভিজ্ঞতা ও সেটিংস পছন্দমতো করে তুলুন"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"অটোমেটিক সেটিংস অ্যাডজাস্টমেন্টের মাধ্যমে আরও ভালো ট্রানজিট রাইড উপভোগ করুন"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"বাধা কমাতে, শুধুমাত্র প্রয়োজনীয় ব্যক্তি এবং অ্যাপে বিজ্ঞপ্তির অনুমতি দিন"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"নিয়মিত শিডিউল অনুসরণ করে এমন একটি মোড সেট করুন"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"আপনার সারাদিনের ইভেন্টের সাথে ডিভাইসটি সিঙ্ক করে রাখুন"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"আপনার ফোকাস রাখুন"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"সতর্কতা"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"বন্ধ করুন"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"এই ডিভাইস সম্পর্কে মতামত পাঠান"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"প্রশাসকের পিন লিখুন"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"চালু আছে"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"বন্ধ আছে"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"যাচাইকরণ, স্বচ্ছতা, বাইনারি, নিরাপত্তা, বিল্ড"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS যাচাইকরণে চেক করা হয় যে আপনার ডিভাইসের Android ভার্সনটি অফিসিয়াল এবং সুরক্ষিত কিনা।\n\nঅতিরিক্ত সুরক্ষার জন্য, বিশ্বস্ত দ্বিতীয় ডিভাইস ব্যবহার করে আলাদাভাবে যাচাইকরণ সম্পূর্ণ করতে পারেন।"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"কোনও তথ্য উপলভ্য নেই।"</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play নিরাপত্তা সংক্রান্ত অনুমোদন"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"অনুমোদিত"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"অনুমোদিত নয়"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Google Play Protect সার্টিফিকেশন"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"সার্টিফিকেট প্রাপ্ত"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"সার্টিফিকেট পায়নি"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"এই ডিভাইস Android কম্প্যাটিবিলিটি টেস্টিং পাস করেছে এবং Google ও Google Play Store থেকে অ্যাপটি নিরাপদে রান করতে পারবে।"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"এই ডিভাইস Android কম্প্যাটিবিলিটি টেস্টিং পাস করেনি এবং এটি নিরাপদ নাও হতে পারে।"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"বিল্ড নম্বর"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ব্যাপকভাবে ব্যবহৃত হয়েছে"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"খুব বেশি ব্যবহার করা হয় না"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"আপনার ডিভাইসের Android ভার্সনটি অন্যান্য অনেক ডিভাইসে ব্যবহার করা হচ্ছে। যেসব বিল্ড প্রচুর ডিভাইসে ব্যবহৃত হয় সেগুলি সুরক্ষিত হওয়ার সম্ভাবনা বেশি।"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"আপনার নির্দিষ্ট Android ভার্সনটি খুব বেশি ডিভাইসে ব্যবহার করা হচ্ছে না। এর থেকে বোঝা যাচ্ছে যে সফ্টওয়্যারটি হয় কাস্টম করা অথবা পুরনো। ডিভাইস আপডেট করার পরামর্শ দেওয়া হচ্ছে।"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"বুটলোডার"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"লক করা আছে"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"আনলক করা আছে"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"নিজে সাইন-ইন করা"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"নিজে সাইন-ইন করা বুট স্টেট এমন একটি অপারেটিং সিস্টেমকে নির্দেশ করে, যেটি অফিসিয়াল প্রস্তুতকারকের \'কী\'-এর পরিবর্তে কাস্টম \'কী\' দিয়ে সাইন করা হয়েছে। আপনার ইনস্টল করা কাস্টম সফটওয়্যারের ক্ষেত্রে এটি একটি সাধারণ বিষয়, তবে আপনি ব্যক্তিগতভাবে অনুমোদন না করে থাকলে ঝুঁকি তৈরি হতে পারে।"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"যাচাই করা নেই"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"যাচাই না করা বুট স্টেট থেকে বোঝা যায় যে আপনার ডিভাইসের বুটলোডার আনলক করা আছে। এর অর্থ হল সুরক্ষিত হার্ডওয়্যার, অপারেটিং সিস্টেমের ইন্টিগ্রিটি যাচাই করতে পারবে না। আনলক করা বুটলোডার, সিস্টেম সফ্টওয়্যার পরিবর্তন করার অনুমতি দেয় বলে নিরাপত্তা সংক্রান্ত ঝুঁকির কারণে আপনার ডেটা সম্পর্কিত ঝুঁকি আরও বেশি হয়।"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"করা যায়নি"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"বুট না হওয়ার অর্থ হল, আপনার ডিভাইসের সফ্টওয়্যার পরিবর্তন করা হয়েছে, খারাপ হয়ে গেছে বা ট্যাম্পার করা হয়েছে। ডিভাইসটি হ্যাক করা হয়েছে বলে মনে হওয়ায়, আপনার ডেটা সুরক্ষিত রাখতে এটি স্বাভাবিকভাবে চালু নাও করা যেতে পারে।"</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"অন্য একটি ডিভাইস ব্যবহার করে যাচাই করান"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"যাচাই করা বুট হ্যাশ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"আপনি অন্য কোনও বিশ্বস্ত ডিভাইস ব্যবহার করে আপনার Android ভার্সনটি আসল কিনা তা ডবল-চেক করতে পারবেন।"</string>
@@ -6225,10 +6232,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ব্লক করা হয়েছে (<xliff:g id="COUNT">%1$d</xliff:g>টি)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"সব অ্যাপ"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"অ্যাপকে অনুমতি দিন"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ব্লক করা হয়েছে"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"অ্যাপটি এখন এই ডিভাইসে ব্লক করা আছে। এটি দেখা বা ব্যবহার করা যাবে না।"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"আপনি এই অ্যাপটি ব্লক করলে, Android এবং অন্যান্য অ্যাপ সেগুলির উদ্দেশ্য মতো কাজ নাও করতে পারে। মনে রাখবেন যে এই অ্যাপ আপনার ডিভাইসে প্রি-ইনস্টল করা থাকে বলে আপনি এটি মুছে ফেলতে পারবেন না। ব্লক করার অর্থ হল আপনি অ্যাপটি বন্ধ করে আপনার ডিভাইসে লুকিয়ে রাখেন।"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"অ্যাপ ব্লক করুন"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"বাতিল করুন"</string>
@@ -6272,8 +6277,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"পরে আবার চেষ্টা করুন"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"ফিরে যান"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"উপলভ্য থাকা অ্যাপ ও পরিষেবা"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"আপনার পেরেন্ট অ্যাপ"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"যাচাইকরণ পদ্ধতি বেছে নিন"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"আপনাকে অবশ্যই অভিভাবক হিসেবে নিজের পরিচয় যাচাই করাতে হবে"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"আরও অনেক অ্যাপে পরিচয় যাচাই করার সুবিধা কাজ করে"</string>

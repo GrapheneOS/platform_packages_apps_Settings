@@ -4391,7 +4391,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Imicimbi yekhalenda"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Imijikelezo yesikhathi sokulala"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Ngenkathi ushayela"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Ngesikhathi usohambweni"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Amasethingi e-app"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Imininingwane kanye namasethingi ku-<xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Iphethwe yi-<xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,7 +4409,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Vimba okuphazamisayo noma iziphazamiso ezivela edivayisini yakho ukuze uthole ukugxila"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Qeda konke ukuphazamiseka kwimvelo ethulile"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Qondanisa nomuntu siqu umuzwa wedivayisi namasethingi abasebenzisi abahlukile"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Jabulela ezokuthutha ezingcono ngamasethingi alungiswa ngokuzenzekelayo"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Nciphisa ukuphazamiseka ngokuvumela kuphela abantu ababalulekile nama-app ukuba afinyelele kuwe"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Setha imodi elandela ishejuli evamile"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Gcina idivayisi yakho ivumelana nemicimbi yosuku lwakho"</string>
@@ -4421,7 +4423,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Lawula ukunaka kwakho"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Isexwayiso"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Vala"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Thumela impendulo mayelana nale divayisi"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Faka iphinikhodi yomlawuli"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Vuliwe"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Valiwe"</string>
@@ -4461,16 +4464,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"ukuqinisekiswa, ukubonisa ngale, unambambili, ukuvikeleka, ukwakha"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Ukuhlolwa kokuqinisekiswa kwe-Android OS kuhlola ukuthi idivayisi yakho isebenzisa uhlobo olusemthethweni noluvikelekile lwe-Android.\n\nUkuze uthole ukuvikeleka okwengeziwe, ungasebenzisa idivayisi yesibili ethenjwayo ukuze wenze ukuqinisekiswa okuzimele."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Alukho ulwazi olutholakalayo"</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Ukugunyazwa kwePlay Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Kugunyaziwe"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Akugunyaziwe"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Ukunikezwa isitifiketi kwePlay Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Iqinisekisiwe"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Ayiqinisekisiwe"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Le divayisi iphumelele lapho kuhlolwa ukuhambelana kwe-Android futhi ingasebenzisa ngokuphephile ama-app avela kuGoogle nakuPlay Store."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Le divayisi ayikaphumeleli ekuhlolweni kokuhambelana kwe-Android futhi ingase ingaphephile."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Inombolo yokwakhiwa"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Kusatshalaliswe kabanzi"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Akusetshenziswa kabanzi"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Uhlobo lwe-android kudivayisi yakho lusetshenziswa amanye amadivayisi amaningi. Ukwakhiwa okusatshalaliswe kabanzi kunamathuba amaningi okuvikeleka."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Uhlobo lwakho oluqondile lwe-Android alwabelwa amadivayisi amaningi. LLokhu kungase kubonise isofthiwe eyenziwe ngokwezifiso noma eshiywe yisikhathi. Izibuyekezo zedivayisi ziyanconywa."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"I-bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Kukhiyiwe"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Kuvuliwe"</string>
@@ -4482,9 +4487,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Ukuzisayinela"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Isimo sebhuthi esisayinwe ngokwaso sibonisa isistimu yokusebenza esayinwe ngokhiye womuntu ngamunye kunokhiye womkhiqizi osemthethweni. Lokhu kuvamile kusofthiwe yomuntu ngamunye oyifakile, kodwa kungase kubeke ubungozi uma ungazange uyigunyaze ngokwakho."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Akuqinisekisiwe"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Isimo se-boot esingaqinisekisiwe siphakamisa ukuthi i-bootloader yedivayisi yakho ivuliwe, okusho ukuthi ihadiwe evikelekile ayikwazi ukuqinisekisa ubuqotho besistimu yokusebenza. I-bootloader evuliwe ivumela isofthiwe yesistimu ukuthi iguqulwe futhi ibeka idatha yakho engcupheni enkulu kusukela kuzinsongo zokuvikela."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Yehlulekile"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Isimo sokuqalisa esihlulekile siphakamisa ukuthi isofthiwe yedivayisi yakho ishintshiwe, yonakalisiwe noma yaphazanyiswa. Idivayisi ibhekwa njengeyengozini futhi ingase yenqabe ukuqala ngokujwayelekile ukuze ivikele idatha yakho."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Qinisekisa ngenye idivayisi"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"I-hash ye-boot eqinisekisiwe"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Ungahlolisisa ukuthi uhlobo lwe-Android yakho lungokoqobo yini ngokusebenzisa idivayisi yesibili ethenjwayo."</string>

@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"캘린더 일정"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"취침 시간 루틴"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"운전 중"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"이동 중"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"앱 설정"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g>의 정보 및 설정"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"관리자: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"기기의 방해 요소를 차단하여 집중력을 높입니다."</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"조용한 환경을 위해 모든 방해 요소를 제거합니다."</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"다양한 사용자에 맞게 기기 환경 및 설정을 맞춤설정합니다."</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"자동 설정 조정으로 더욱 편리하게 대중교통을 이용합니다."</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"중요한 사람 및 앱만 연락할 수 있도록 허용하여 방해를 최소화합니다."</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"규칙적인 일정을 따르는 모드를 설정하세요"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"기기를 일정에 맞게 동기화하세요"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"주의력을 관리하세요"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"주의"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"닫기"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"이 기기에 대한 의견 보내기"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"관리자 PIN 입력"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"사용"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"사용 안함"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"인증, 투명성, 바이너리, 보안, 빌드"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS 확인은 기기가 공식적이고 안전한 Android 버전을 실행 중인지 확인합니다.\n\n보안을 강화하려면 신뢰할 수 있는 보조 기기를 사용하여 독립적인 확인을 수행할 수 있습니다."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"사용할 수 있는 정보가 없습니다."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play 프로텍트 승인"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"승인됨"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"승인되지 않음"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 프로텍트 인증"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"인증됨"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"인증되지 않음"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"이 기기는 Android 호환성 테스트를 통과했으며, Google 및 Play 스토어의 앱을 안전하게 실행할 수 있습니다."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"이 기기는 Android 호환성 테스트를 통과하지 않았으며 안전하지 않을 수 있습니다."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"빌드 번호"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"널리 배포됨"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"널리 사용되지 않음"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"지금 사용 중인 기기의 Android 버전이 다른 기기에서도 많이 사용되고 있습니다. 널리 배포된 빌드는 안전할 가능성이 높습니다."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"지금 사용 중인 Android 버전이 다른 기기에서 거의 공유되지 않습니다. 맞춤형이거나 오래된 소프트웨어일 가능성이 있습니다. 기기를 업데이트하는 것이 좋습니다."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"부트로더"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"잠김"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"잠금 해제됨"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"자체 서명됨"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"자체 서명된 부팅 상태는 공식 제조업체의 키가 아닌 커스텀 키로 서명된 운영체제를 나타냅니다. 사용자가 설치한 맞춤 소프트웨어에서는 흔하지만, 사용자가 직접 승인하지 않은 경우 위험할 수 있습니다."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"인증되지 않음"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"인증되지 않은 부팅 상태는 기기의 부트로더가 잠금 해제되어 있음을 나타냅니다. 즉, 보안 하드웨어에서 운영체제의 무결성을 확인할 수 없습니다. 잠금 해제된 부트로더를 사용하면 시스템 소프트웨어를 수정할 수 있으며 데이터가 더 큰 보안 위협에 처하게 됩니다."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"실패"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"부팅 실패 상태는 기기 소프트웨어가 변경, 손상 또는 조작되었음을 나타냅니다. 기기가 손상된 것으로 간주되며 데이터를 보호하기 위해 정상적으로 시작되지 않을 수 있습니다."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"다른 기기로 확인"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"자체 검사 부팅 해시"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"신뢰할 수 있는 다른 기기를 사용하여 Android 버전이 정품인지 재확인할 수 있습니다"</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"차단된 앱(<xliff:g id="COUNT">%1$d</xliff:g>개)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"모든 앱"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"차단됨"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"이제 이 기기에서 이 앱이 차단되었습니다. 앱이 표시되거나 사용될 수 없습니다."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"이 앱을 차단하면 Android와 다른 앱이 제대로 작동하지 않을 수도 있습니다. 기기에 사전 설치된 앱이므로 이 앱을 삭제할 수 없습니다. 차단하면 이 앱이 사용 중지되고 기기에서 숨겨집니다."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"앱 차단"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"취소"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"나중에 다시 시도하세요."</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"뒤로"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"사용 가능한 앱 및 서비스"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"상위 앱"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"인증 방법 선택"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"부모님임을 인증해야 합니다."</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"더 많은 앱에서 본인 확인 사용 가능"</string>

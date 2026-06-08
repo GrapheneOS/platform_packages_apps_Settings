@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Naptáresemények"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Alvásidő rutin"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Vezetés közben"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Átszállás közben"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Alkalmazásbeállítások"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Információk és beállítások a(z) <xliff:g id="APP_NAME">%1$s</xliff:g> appban"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Kezelő: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Zárja ki a zavaró vagy megszakító tényezőket az eszközről, hogy nyugodtan koncentrálhasson"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Szüntessen meg minden zavaró tényezőt a nyugodt környezet érdekében"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Szabja személyre az eszközélményt a különböző felhasználók számára"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Jobb tömegközlekedési élmények az automatikus beállításmódosításoknak köszönhetően"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimalizálja a zavaró tényezőket, hogy csak a fontos emberek és alkalmazások érjék el Önt."</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Állítson be egy rendszeres időbeosztást követő módot"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Tartsa szinkronban eszközét a napi eseményekkel"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Döntse el Ön, mire fordítja a figyelmét"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Figyelmeztetés"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Bezárás"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Visszajelzés küldése az eszközről"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Adja meg a rendszergazdai PIN-kódot"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Be"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Ki"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"ellenőrzés, átláthatóság, bináris program, biztonság, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Az Android operációsrendszer-ellenőrzése megvizsgálja, hogy az eszközén hivatalos és biztonságos Android-verzió fut-e.\n\nA nagyobb biztonság érdekében használhat egy megbízható második eszközt is független ellenőrzés végrehajtásához."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nincs rendelkezésre álló információ."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect-jóváhagyás"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Jóváhagyott"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Nem jóváhagyott"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-tanúsítvány"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Tanúsítvánnyal rendelkezik"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nem rendelkezik tanúsítvánnyal"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Ez az eszköz megfelelt az Android-kompatibilitási teszten, és képes biztonságosan futtatni a Google és a Google Play Áruház alkalmazásait."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Ez az eszköz nem felelt meg az Android-kompatibilitási teszten, ezért előfordulhat, hogy nem biztonságos."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Buildszám"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Széles körben terjesztett"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nem használják széles körben"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Az eszközén lévő Android-verziót sok más eszköz is használja. A széles körben terjesztett buildek nagyobb valószínűséggel biztonságosak."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Az Ön Android-verzióját nem sok eszköz használja. Ez egyéni vagy elavult szoftvert jelezhet. Javasolt az eszköz frissítése."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Rendszerindító"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Lezárva"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Feloldva"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Önaláíró"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Az Önaláíró rendszerindítási állapot olyan operációs rendszert jelez, amelyet nem a hivatalos gyártói kulccsal, hanem egyéni kulccsal írtak alá. Ez jellemző az Ön által telepített egyéni szoftverekre, de kockázatot jelenthet, ha nem Ön engedélyezte személyesen."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ellenőrizetlen"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Az Ellenőrizetlen rendszerindítási állapot arra utal, hogy az eszköz rendszerindítója fel van oldva, ami azt jelenti, hogy a biztonságos hardver nem tudja ellenőrizni az operációs rendszer integritását. A feloldott rendszerindító lehetővé teszi a rendszer szoftverének módosítását, és nagyobb biztonsági kockázatnak teszi ki az Ön adatait."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Sikertelen"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"A Sikertelen rendszerindítási állapot azt jelzi, hogy az eszköz szoftverét módosították, megbabrálták vagy manipulálták. Az eszköz feltörtnek minősül, és az Ön adatainak védelme érdekében megtagadhatja a normál indítást."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Ellenőrzés másik eszközzel"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Ellenőrzött rendszerbetöltés hash értéke"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Megbízható második eszköz használatával ellenőrizheti, hogy az Android-verzió eredeti-e."</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Letiltva (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Összes alkalmazás"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Alkalmazás engedélyezése"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Letiltva"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ez az alkalmazás mostantól le van tiltva ezen az eszközön. Nem látható és nem használható."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ha letiltja ezt az alkalmazást, akkor előfordulhat, hogy az Android és más alkalmazások nem működnek majd megfelelően. Ne feledje, hogy az alkalmazást nem törölheti, mert előre telepítették erre az eszközre. A letiltással kikapcsolja ezt az alkalmazást, és elrejti az eszközön."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Alkalmazás letiltása"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Mégse"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Próbálja újra később"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Vissza"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Rendelkezésre álló alkalmazások és szolgáltatások"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Az Ön szülői alkalmazásai"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Válasszon ellenőrzési módszert"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Igazolnia kell, hogy Ön szülő"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"A Személyazonosság-ellenőrzés több alkalmazással is működik"</string>

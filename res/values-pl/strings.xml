@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Wydarzenia w kalendarzu"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rutyna wieczorna"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Podczas jazdy"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Podczas przejazdów"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Ustawienia aplikacji"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informacje i ustawienia w aplikacji <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Zarządzane przez aplikację <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Ogranicz rozpraszające uwagę powiadomienia z urządzenia, aby lepiej się skupić"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Zadbaj o odpowiednie warunki, wyciszając rozpraszające uwagę powiadomienia"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Spersonalizuj ustawienia i działanie urządzenia dla różnych użytkowników"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Usprawnij przejazdy transportem publicznym dzięki automatycznemu dostosowywaniu ustawień"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Ogranicz rozpraszające uwagę powiadomienia, zezwalając tylko na te od najważniejszych osób i z niezbędnych aplikacji"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Ustaw tryb działający według zwyczajowego harmonogramu"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Synchronizuj urządzenie z wydarzeniami dnia"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Kontroluj swoją uwagę"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Ostrzeżenie"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Zamknij"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Prześlij opinię o tym urządzeniu"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Wpisz kod PIN administratora"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Wł."</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Wył."</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"weryfikacja, przejrzystość, plik binarny, bezpieczeństwo, kompilacja"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Weryfikacja systemu operacyjnego Android sprawdza, czy na urządzeniu działa oficjalna i bezpieczna wersja Androida.\n\nAby zwiększyć bezpieczeństwo, możesz użyć zaufanego drugiego urządzenia do przeprowadzenia niezależnej weryfikacji."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Brak informacji."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Akceptacja Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Zaakceptowano"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Nie zaakceptowano"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certyfikat Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certyfikowane"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Niecertyfikowane"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"To urządzenie przeszło test zgodności z Androidem i może bezpiecznie uruchamiać aplikacje od Google i ze Sklepu Play."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"To urządzenie nie przeszło testów zgodności z Androidem i może być niebezpieczne."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Numer kompilacji"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Szeroko rozpowszechniona"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Niezbyt często używane"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Wersja Androida na Twoim urządzeniu jest używana przez wiele innych urządzeń. Kompilacje powszechnie stosowane są bezpieczniejsze."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Twoja konkretna wersja Androida jest używana przez niewiele urządzeń. Może to wskazywać na niestandardowe lub nieaktualne oprogramowanie. Zaleca się zaktualizować urządzenie."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Program rozruchowy"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zablokowany"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Odblokowany"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Podpisany samodzielnie"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Stan uruchamiania „Podpisany samodzielnie” wskazuje, że system operacyjny został podpisany kluczem niestandardowym, a nie oficjalnym kluczem producenta. Jest to sytuacja typowa dla zainstalowanego oprogramowania niestandardowego, ale może stanowić zagrożenie, jeśli nie zostało ono przez Ciebie autoryzowane."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Niezweryfikowany"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Stan uruchamiania „Niezweryfikowany” sugeruje, że program rozruchowy urządzenia jest odblokowany, co oznacza, że bezpieczny sprzęt nie może zweryfikować integralności systemu operacyjnego. Odblokowany program rozruchowy umożliwia modyfikowanie oprogramowania systemowego, lecz zwiększa narażenie danych na zagrożenia bezpieczeństwa."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Niepowodzenie"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Stan uruchamiania „Niepowodzenie” sugeruje, że oprogramowanie urządzenia zostało zmienione, uszkodzone lub zmanipulowane. Urządzenie uważane jest za przejęte i może odmówić ono normalnego uruchomienia, aby chronić dane."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Zweryfikuj na innym urządzeniu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Wartość skrótu weryfikacji podczas uruchamiania"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Aby sprawdzić, czy wersja Androida, z której korzystasz, jest autentyczna, możesz użyć drugiego zaufanego urządzenia."</string>
@@ -4720,7 +4727,7 @@
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Asystenty cyfrowe"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Nie masz żadnych aplikacji, które mogą korzystać z automatyzacji ekranu"</string>
     <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> może odczytywać zawartość ekranu wybranych przez Ciebie aplikacji i wchodzić z nią w interakcje, aby pomagać w wykonywaniu zadań."</string>
-    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Gdy <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> jest domyślnym asystentem cyfrowym, może odczytywać zawartość ekranu wybranych przez Ciebie aplikacji i wchodzić w interakcje z wyświetlaną przez nie zawartością, aby pomagać w wykonywaniu zadań."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Gdy <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> jest domyślnym asystentem cyfrowym, może odczytywać zawartość ekranu wybranych przez Ciebie aplikacji i wchodzić z nią w interakcje, aby pomagać w wykonywaniu zadań."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Tutaj są widoczne aplikacje z uprawnieniem &lt;strong&gt;Zawsze zezwalaj&lt;/strong&gt;. Aplikacje z uprawnieniem &lt;strong&gt;Tylko tym razem&lt;/strong&gt; lub bez uprawnień nie są tutaj wyświetlane."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Po usunięciu aplikacji na tym ekranie <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> nadal będzie móc wchodzić w interakcje z aplikacjami połączonymi z <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> w inny sposób."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Nawet jeśli wybierzesz opcję &lt;strong&gt;Pytaj za każdym razem&lt;/strong&gt; lub &lt;strong&gt;Nie zezwalaj&lt;/strong&gt; w przypadku danej aplikacji, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> nadal będzie móc wchodzić z nią w interakcje, jeśli będzie ona połączona z <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> w inny sposób."</string>
@@ -4733,22 +4740,22 @@
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Usuń wszystkie aplikacje"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Zawsze zezwalaj"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Brak zezwolenia"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ustaw aplikację <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> jako asystenta, aby korzystać z automatyzacji ekranu"</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ustaw <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> jako asystenta, aby używać automatyzacji ekranu"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Te ustawienia obowiązują, gdy <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> jest domyślnym asystentem cyfrowym"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Ustawienia Asystenta"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Zawsze pytaj"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Zawsze zezwalaj"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nie zezwalaj"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Używam automatyzacji ekranu w aplikacji <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Używa automatyzacji ekranu w aplikacji <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Zezwól <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> na odczytywanie zawartości ekranu aplikacji <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> i wchodzenie z nią w interakcje, aby pomagać w wykonywaniu zadań."</string>
     <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Nawet jeśli wybierzesz opcję &lt;strong&gt;Pytaj za każdym razem&lt;/strong&gt; lub &lt;strong&gt;Nie zezwalaj&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> nadal będzie móc wchodzić w interakcje z tą aplikacją, jeśli będzie ona połączona z <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> w inny sposób."</string>
-    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 aplikacja jest zawsze dozwolona}few{# aplikacje są zawsze dozwolone}many{# aplikacji jest zawsze dozwolonych}other{# aplikacji jest zawsze dozwolonych}}"</string>
+    <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 aplikacja jest zawsze dozwolona}few{# aplikacje są zawsze dozwolone}many{# aplikacji jest zawsze dozwolonych}other{# aplikacji jest zawsze dozwolone}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 aplikacja dozwolona}few{# aplikacje dozwolone}many{# aplikacji dozwolonych}other{# aplikacji dozwolonej}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 asystent cyfrowy}few{# asystenty cyfrowe}many{# asystentów cyfrowych}other{# asystenta cyfrowego}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Brak zawsze dozwolonych aplikacji"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Brak asystentów cyfrowych"</string>
     <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Gdy dana aplikacja jest domyślnym asystentem cyfrowym, może odczytywać zawartość ekranu aplikacji <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> i wchodzić z nią w interakcje, aby pomagać w wykonywaniu zadań."</string>
-    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Nie masz żadnych aplikacji, w przypadku których <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> może stosować automatyzację ekranu."</string>
+    <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Nie masz żadnych aplikacji, które mogą korzystać z automatyzacji ekranu w aplikacji <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>."</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Powiadomienia pełnoekranowe"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Zezwalaj na powiadomienia pełnoekranowe z tej aplikacji"</string>
     <string name="footer_description_full_screen_intent" msgid="7716518411349225528">"Zezwalaj na wyświetlanie przez tę aplikację powiadomień zajmujących cały ekran, gdy urządzenie jest zablokowane. Aplikacje mogą używać tych uprawnień do powiadamiania o alarmach, połączeniach przychodzących i innych pilnych sprawach."</string>
@@ -6226,11 +6233,9 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Zablokowane (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Wszystkie aplikacje"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Zezwalaj na korzystanie z aplikacji"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
-    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jeśli zablokujesz tę aplikację, Android i inne aplikacje mogą działać nieprawidłowo. Pamiętaj, że nie możesz usunąć tej aplikacji, gdyż została ona fabrycznie zainstalowana na tym urządzeniu. Zablokowane aplikacje są wyłączane i ukrywane na urządzeniu."</string>
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Zablokowano"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ta aplikacja jest teraz zablokowana na tym urządzeniu. Nie można jej zobaczyć ani z niej korzystać."</string>
+    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jeśli zablokujesz tę aplikację, Android i inne aplikacje mogą działać nieprawidłowo. Pamiętaj, że nie możesz usunąć tej aplikacji, ponieważ została ona fabrycznie zainstalowana na tym urządzeniu. Zablokowane aplikacje są wyłączane i ukrywane na urządzeniu."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokuj aplikację"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Anuluj"</string>
     <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
@@ -6273,8 +6278,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Spróbuj ponownie później"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Wróć"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Dostępne aplikacje i usługi"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Aplikacje dla rodziców"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Wybierz metodę weryfikacji"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Musisz potwierdzić, że jesteś rodzicem"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Potwierdzenie tożsamości działa z większą liczbą aplikacji"</string>
