@@ -30,6 +30,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 
 import com.android.settings.core.BasePreferenceController;
 
+import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -62,6 +63,12 @@ public class HighTextContrastPreferenceControllerTest {
         mPreference.setKey(PREF_KEY);
         mScreen.addPreference(mPreference);
         mController = new HighTextContrastPreferenceController(mContext, PREF_KEY);
+    }
+
+    @After
+    public void tearDown() {
+        Settings.Secure.putInt(mContext.getContentResolver(),
+                Settings.Secure.ACCESSIBILITY_HIGH_TEXT_CONTRAST_ENABLED, OFF);
     }
 
     @Test
