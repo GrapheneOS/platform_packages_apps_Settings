@@ -19,7 +19,10 @@ package com.android.settings.network.telephony
 import android.content.Context
 import android.telephony.AccessNetworkConstants
 import android.telephony.CarrierConfigManager
+import android.telephony.CellIdentity
 import android.telephony.NetworkRegistrationInfo
+import android.telephony.ServiceState
+import android.telephony.TelephonyCallback
 import android.telephony.TelephonyManager
 import android.telephony.satellite.SatelliteManager
 import android.util.Log
@@ -28,10 +31,13 @@ import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-class NetworkSelectRepository(context: Context, private val subId: Int) {
+open class NetworkSelectRepository(private val context: Context, private val subId: Int) {
     private val telephonyManager =
         context.getSystemService(TelephonyManager::class.java)!!.createForSubscriptionId(subId)
     private val satelliteManager = context.getSystemService(SatelliteManager::class.java)
@@ -43,36 +49,115 @@ class NetworkSelectRepository(context: Context, private val subId: Int) {
     )
 
     /** TODO: Move this to UI layer, when UI layer migrated to Kotlin. */
-    fun launchUpdateNetworkRegistrationInfo(
+    open fun launchUpdateNetworkRegistrationInfo(
         lifecycleOwner: LifecycleOwner,
         action: (NetworkRegistrationAndForbiddenInfo) -> Unit,
     ) {
         lifecycleOwner.lifecycleScope.launch {
             lifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                withContext(Dispatchers.Default) {
-                    getNetworkRegistrationInfo()
-                }?.let(action)
+                withContext(Dispatchers.Default) { getNetworkRegistrationInfo() }?.let(action)
             }
         }
     }
 
-    fun getNetworkRegistrationInfo(): NetworkRegistrationAndForbiddenInfo? {
+    private sealed interface RegistrationChangeEvent {
+        data class StateChanged(val serviceState: ServiceState) : RegistrationChangeEvent
+
+        data class RegistrationFailed(val plmn: String) : RegistrationChangeEvent
+    }
+
+    private fun registrationChangeFlow(): Flow<RegistrationChangeEvent> =
+        context.telephonyCallbackFlow(subId) {
+            object :
+                TelephonyCallback(),
+                TelephonyCallback.ServiceStateListener,
+                TelephonyCallback.RegistrationFailedListener {
+                override fun onServiceStateChanged(serviceState: ServiceState) {
+                    trySend(RegistrationChangeEvent.StateChanged(serviceState))
+                }
+
+                override fun onRegistrationFailed(
+                    cellIdentity: CellIdentity,
+                    chosenPlmn: String,
+                    domain: Int,
+                    causeCode: Int,
+                    additionalCauseCode: Int,
+                ) {
+                    trySend(RegistrationChangeEvent.RegistrationFailed(chosenPlmn))
+                }
+            }
+        }
+
+    /**
+     * Launches a coroutine to monitor and wait for a target PLMN registration change to complete.
+     *
+     * This monitor filters and tracks unsolicited platform ServiceState broadcasts and verifies
+     * cellular camping outcomes exclusively on the WWAN transport type (cellular network).
+     *
+     * @param lifecycleOwner The [LifecycleOwner] to scope the coroutine.
+     * @param expectedPlmn The PLMN of the network being selected.
+     * @param action The action to be executed on the main thread once a terminal state is reached.
+     *   The boolean parameter is true if the selection was successful, false otherwise.
+     * @return A [Job] representing the launched coroutine. The caller is responsible for setting up
+     *   a timeout that will eventually cancel this [Job] in case a terminal state is never reached.
+     */
+    open fun launchWaitForRegistrationChange(
+        lifecycleOwner: LifecycleOwner,
+        expectedPlmn: String,
+        action: (Boolean) -> Unit,
+    ): Job {
+        return lifecycleOwner.lifecycleScope.launch(Dispatchers.Main.immediate) {
+            try {
+                registrationChangeFlow().first { event ->
+                    when (event) {
+                        is RegistrationChangeEvent.StateChanged -> {
+                            val serviceState = event.serviceState
+                            serviceState.isManualSelection &&
+                                serviceState
+                                    .getNetworkRegistrationInfoListForTransportType(
+                                        AccessNetworkConstants.TRANSPORT_TYPE_WWAN
+                                    )
+                                    .any { nri ->
+                                        nri.isNetworkRegistered &&
+                                            nri.registeredPlmn == expectedPlmn
+                                    }
+                        }
+                        is RegistrationChangeEvent.RegistrationFailed -> {
+                            if (event.plmn == expectedPlmn) {
+                                throw RegistrationFailedException()
+                            }
+                            false
+                        }
+                    }
+                }
+                action(true)
+            } catch (e: RegistrationFailedException) {
+                action(false)
+            }
+        }
+    }
+
+    private class RegistrationFailedException : Exception()
+
+    open fun getNetworkRegistrationInfo(): NetworkRegistrationAndForbiddenInfo? {
         if (telephonyManager.dataState != TelephonyManager.DATA_CONNECTED) return null
         // Try to get the network registration states
         val serviceState = telephonyManager.serviceState ?: return null
-        var networkList = serviceState.getNetworkRegistrationInfoListForTransportType(
-            AccessNetworkConstants.TRANSPORT_TYPE_WWAN
-        )
+        var networkList =
+            serviceState.getNetworkRegistrationInfoListForTransportType(
+                AccessNetworkConstants.TRANSPORT_TYPE_WWAN
+            )
         if (networkList.isEmpty()) return null
 
         val satellitePlmn = getSatellitePlmns()
         // If connected network is Satellite, filter out
         if (satellitePlmn.isNotEmpty()) {
-            val filteredNetworkList = networkList.filter {
-                val cellIdentity = it.cellIdentity
-                val plmn = cellIdentity?.plmn
-                plmn != null && !satellitePlmn.contains(plmn)
-            }
+            val filteredNetworkList =
+                networkList.filter {
+                    val cellIdentity = it.cellIdentity
+                    val plmn = cellIdentity?.plmn
+                    plmn != null && !satellitePlmn.contains(plmn)
+                }
             networkList = filteredNetworkList
         }
         // Due to the aggregation of cell between carriers, it's possible to get CellIdentity
@@ -82,16 +167,12 @@ class NetworkSelectRepository(context: Context, private val subId: Int) {
         return NetworkRegistrationAndForbiddenInfo(networkList, getForbiddenPlmns())
     }
 
-    /**
-     * Update forbidden PLMNs from the USIM App
-     */
+    /** Update forbidden PLMNs from the USIM App */
     private fun getForbiddenPlmns(): List<String> {
         return telephonyManager.forbiddenPlmns?.toList() ?: emptyList()
     }
 
-    /**
-     * Update satellite PLMNs from the satellite framework.
-     */
+    /** Update satellite PLMNs from the satellite framework. */
     private fun getSatellitePlmns(): List<String> {
         if (satelliteManager == null) {
             Log.d(TAG, "SatelliteManager is null")
@@ -103,14 +184,17 @@ class NetworkSelectRepository(context: Context, private val subId: Int) {
             return emptyList()
         }
 
-        val config = carrierConfigManager.getConfigForSubId(
-            subId,
-            CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL
-        )
+        val config =
+            carrierConfigManager.getConfigForSubId(
+                subId,
+                CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL,
+            )
 
-        val shouldFilter = config.getBoolean(
-            CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL,
-            true)
+        val shouldFilter =
+            config.getBoolean(
+                CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL,
+                true,
+            )
 
         return if (shouldFilter) {
             satelliteManager.getSatellitePlmnsForCarrier(subId)
