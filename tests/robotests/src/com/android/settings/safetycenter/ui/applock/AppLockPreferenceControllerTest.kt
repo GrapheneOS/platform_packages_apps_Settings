@@ -26,6 +26,7 @@ import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.core.BasePreferenceController
+import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settings.testutils.shadow.ShadowUtils
@@ -48,6 +49,7 @@ import org.robolectric.shadows.ShadowSupervisionManager
             ShadowDevicePolicyManager::class,
             ShadowSupervisionManager::class,
             ShadowUserManager::class,
+            SettingsShadowResources::class,
         ]
 )
 class AppLockPreferenceControllerTest {
@@ -63,6 +65,10 @@ class AppLockPreferenceControllerTest {
     @Before
     fun setUp() {
         ShadowUtils.reset()
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_enableAppLock,
+            true,
+        )
         context = ApplicationProvider.getApplicationContext()
         shadowDpm = ShadowDevicePolicyManager.getShadow()
         shadowUm = ShadowUserManager.getShadow()
@@ -127,6 +133,22 @@ class AppLockPreferenceControllerTest {
     )
     fun availability_isTv_returnsUnsupportedOnDevice() {
         shadowOf(context.packageManager).setSystemFeature(PackageManager.FEATURE_LEANBACK, true)
+
+        assertThat(controller.availabilityStatus)
+            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
+        assertThat(AppLockPreferenceController.isAvailable(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(
+        android.security.Flags.FLAG_APP_LOCK_APIS,
+        android.security.Flags.FLAG_APP_LOCK_CORE,
+    )
+    fun availability_resourceConfigEnableAppLockDisabled_returnsUnsupportedOnDevice() {
+        SettingsShadowResources.overrideResource(
+            com.android.internal.R.bool.config_enableAppLock,
+            false,
+        )
 
         assertThat(controller.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)

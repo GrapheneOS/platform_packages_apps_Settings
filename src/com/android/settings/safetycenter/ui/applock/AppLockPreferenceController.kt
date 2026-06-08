@@ -47,8 +47,11 @@ class AppLockPreferenceController(context: Context, preferenceKey: String) :
                 pm.hasSystemFeature(PackageManager.FEATURE_WATCH) ||
                     pm.hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE) ||
                     pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK)
-            // TODO(b/491851697): Check com.android.internal.R.boolean.config_enableAppLock
-            if (isUnsupportedFormFactor) {
+
+            val isDeviceSupportedForAppLock =
+                context.resources.getBoolean(com.android.internal.R.bool.config_enableAppLock)
+
+            if (isUnsupportedFormFactor || !isDeviceSupportedForAppLock) {
                 return UNSUPPORTED_ON_DEVICE
             }
 
