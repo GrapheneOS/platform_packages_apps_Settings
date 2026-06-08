@@ -43,13 +43,16 @@ class SignalStrengthRepository(
         context.serviceStateFlow(it)
     },
 ) {
-    fun signalStrengthDisplayFlow(subId: Int): Flow<String> =
+    fun signalStrengthDisplayFlow(subId: Int): Flow<Triple<String, Int?, Int?>> =
         serviceStateFlowFactory(subId)
             .flatMapLatest { serviceState ->
                 if (Utils.isInService(serviceState)) {
-                    signalStrengthFlow(subId).map { it.displayString() }
+                    signalStrengthFlow(subId).map {
+                        val (dbm, asu) = it.signalValues()
+                        Triple(it.displayString(), dbm, asu)
+                    }
                 } else {
-                    flowOf("0")
+                    flowOf(Triple("0", null, null))
                 }
             }
             .conflate()

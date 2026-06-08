@@ -372,6 +372,21 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_sim_status",
+      "purpose": "Allows users to view detailed status information for their SIM card, including network connectivity, signal strength, roaming status, and the ICCID (Integrated Circuit Card Identifier).",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_sound_screen",
       "purpose": "Allows users to manage device audio settings, including adjusting volume levels for various streams, selecting sound patterns for ringtones and notifications, and toggling specific system-wide sounds and vibration behaviors. This screen is identical on device with: sound_screen",
       "parameters": [],
@@ -2939,6 +2954,146 @@
           "The device must support configuring when to start screensaver."
         ]
       }
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "data_network_type",
+      "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimNetworkType",
+      "purpose": "The current radio technology being used for data connections (e.g., NR NSA, LTE).",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "iccid",
+      "type": "AnyString",
+      "purpose": "The unique identifier of the SIM card (Integrated Circuit Card Identifier).",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "roaming",
+      "type": "AnyBoolean",
+      "purpose": "Whether the device is currently roaming on another network.",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "service_state",
+      "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimServiceState",
+      "purpose": "The current registration state of the SIM on the mobile network (e.g., In service, Emergency only).",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "signal_strength_asu",
+      "type": "AnyInt",
+      "purpose": "The current signal strength of the mobile network in ASU (Arbitrary Strength Unit).",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "signal_strength_dbm",
+      "type": "AnyInt",
+      "purpose": "The current signal strength of the mobile network in dBm.",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "voice_network_type",
+      "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimNetworkType",
+      "purpose": "The current radio technology being used for voice calls (e.g., LTE, UMTS).",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": null
     },
     {
       "screenKey": "api_sound_screen",

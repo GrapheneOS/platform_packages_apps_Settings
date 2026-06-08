@@ -25,15 +25,21 @@ import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.onEach
 
-class SimSlotRepository(private val context: Context) {
+/**
+ * Repository for SIM slot information.
+ *
+ * This class is open to allow for inheritance in unit tests.
+ */
+open class SimSlotRepository(private val context: Context) {
     private val subscriptionManager = context.requireSubscriptionManager()
 
     fun subIdInSimSlotFlow(simSlotIndex: Int) =
-        context.subscriptionsChangedFlow()
+        context
+            .subscriptionsChangedFlow()
             .map {
-                subscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(simSlotIndex)
-                    ?.subscriptionId
-                    ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                subscriptionManager
+                    .getActiveSubscriptionInfoForSimSlotIndex(simSlotIndex)
+                    ?.subscriptionId ?: SubscriptionManager.INVALID_SUBSCRIPTION_ID
             }
             .conflate()
             .onEach { Log.d(TAG, "sub id in sim slot $simSlotIndex: $it") }
