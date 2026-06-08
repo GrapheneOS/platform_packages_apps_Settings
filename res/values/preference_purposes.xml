@@ -363,6 +363,15 @@
     <string name="imei_info_purpose" translatable="false">The International Mobile Equipment Identity (IMEI) for the first SIM slot</string>
     <string name="my_device_info_pref_screen_purpose" translatable="false">Allows users to view comprehensive information about their device, such as the device name, model, IMEI, Android version, hardware identifiers, and uptime. This screen is identical on device with: api_my_device_info_pref_screen</string>
     <string name="my_device_info_pref_screen_purpose_api" translatable="false">Allows users to view comprehensive information about their device, such as the device name, model, IMEI, Android version, hardware identifiers, and uptime. This screen is identical on device with: my_device_info_pref_screen</string>
+    <string name="sim_status_screen_purpose" translatable="false">Allows users to view detailed status information for their SIM card, including network connectivity, signal strength, roaming status, and the ICCID (Integrated Circuit Card Identifier).</string>
+    <string name="sim_status_slot_index_purpose" translatable="false">The index of the SIM slot to query information for.</string>
+    <string name="sim_status_service_state_purpose" translatable="false">The current registration state of the SIM on the mobile network (e.g., In service, Emergency only).</string>
+    <string name="sim_status_signal_strength_dbm_purpose" translatable="false">The current signal strength of the mobile network in dBm.</string>
+    <string name="sim_status_signal_strength_asu_purpose" translatable="false">The current signal strength of the mobile network in ASU (Arbitrary Strength Unit).</string>
+    <string name="sim_status_voice_network_type_purpose" translatable="false">The current radio technology being used for voice calls (e.g., LTE, UMTS).</string>
+    <string name="sim_status_data_network_type_purpose" translatable="false">The current radio technology being used for data connections (e.g., NR NSA, LTE).</string>
+    <string name="sim_status_roaming_purpose" translatable="false">Whether the device is currently roaming on another network.</string>
+    <string name="sim_status_iccid_purpose" translatable="false">The unique identifier of the SIM card (Integrated Circuit Card Identifier).</string>
     <string name="network_provider_and_internet_screen_airplane_mode_on_purpose" translatable="false">Whether or not airplane mode is currently enabled, which disables wireless communications.</string>
     <string name="network_provider_and_internet_screen_purpose" translatable="false">Allows users to manage the device\'s network and internet connections, including mobile data, airplane mode, hotspot, data usage, and advanced settings like VPN and DNS.</string>
     <string name="nfc_and_payment_settings_purpose" translatable="false">Allows users to toggle NFC for data exchange and contactless payments, select a default payment app, and manage security settings for contactless transactions.</string>

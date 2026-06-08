@@ -47,17 +47,20 @@ class SignalStrengthRepositoryTest {
 
     private var signalStrength = SignalStrength()
 
-    private val mockTelephonyManager = mock<TelephonyManager> {
-        on { createForSubscriptionId(SUB_ID) } doReturn mock
-        on { registerTelephonyCallback(any(), any()) } doAnswer {
-            val listener = it.getArgument<TelephonyCallback.SignalStrengthsListener>(1)
-            listener.onSignalStrengthsChanged(signalStrength)
+    private val mockTelephonyManager =
+        mock<TelephonyManager> {
+            on { createForSubscriptionId(SUB_ID) } doReturn mock
+            on { registerTelephonyCallback(any(), any()) } doAnswer
+                {
+                    val listener = it.getArgument<TelephonyCallback.SignalStrengthsListener>(1)
+                    listener.onSignalStrengthsChanged(signalStrength)
+                }
         }
-    }
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { getSystemService(TelephonyManager::class.java) } doAnswer { mockTelephonyManager }
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { getSystemService(TelephonyManager::class.java) } doAnswer { mockTelephonyManager }
+        }
 
     private val serviceState = ServiceState()
 
@@ -67,161 +70,168 @@ class SignalStrengthRepositoryTest {
     fun signalStrengthDisplayFlow_serviceStatePowerOff() = runBlocking {
         serviceState.state = ServiceState.STATE_POWER_OFF
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
-        assertThat(signalStrength).isEqualTo("0")
+        assertThat(result).isEqualTo(Triple("0", null, null))
     }
 
     @Test
     fun signalStrengthDisplayFlow_lteWcdma() = runBlocking {
         serviceState.state = ServiceState.STATE_IN_SERVICE
-        signalStrength = SignalStrength(
-            CellSignalStrengthCdma(),
-            CellSignalStrengthGsm(),
-            mock<CellSignalStrengthWcdma> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 40
-                on { asuLevel } doReturn 41
-            },
-            CellSignalStrengthTdscdma(),
-            mock<CellSignalStrengthLte> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 50
-                on { asuLevel } doReturn 51
-            },
-            CellSignalStrengthNr(),
-        )
+        signalStrength =
+            SignalStrength(
+                CellSignalStrengthCdma(),
+                CellSignalStrengthGsm(),
+                mock<CellSignalStrengthWcdma> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 40
+                    on { asuLevel } doReturn 41
+                },
+                CellSignalStrengthTdscdma(),
+                mock<CellSignalStrengthLte> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 50
+                    on { asuLevel } doReturn 51
+                },
+                CellSignalStrengthNr(),
+            )
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
-        assertThat(signalStrength).isEqualTo("50 dBm 51 asu")
+        assertThat(result).isEqualTo(Triple("50 dBm 51 asu", 50, 51))
     }
 
     @Test
     fun signalStrengthDisplayFlow_lteCdma() = runBlocking {
         serviceState.state = ServiceState.STATE_IN_SERVICE
-        signalStrength = SignalStrength(
-            mock<CellSignalStrengthCdma> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 30
-                on { asuLevel } doReturn 31
-            },
-            CellSignalStrengthGsm(),
-            CellSignalStrengthWcdma(),
-            CellSignalStrengthTdscdma(),
-            mock<CellSignalStrengthLte> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 50
-                on { asuLevel } doReturn 51
-            },
-            CellSignalStrengthNr(),
-        )
+        signalStrength =
+            SignalStrength(
+                mock<CellSignalStrengthCdma> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 30
+                    on { asuLevel } doReturn 31
+                },
+                CellSignalStrengthGsm(),
+                CellSignalStrengthWcdma(),
+                CellSignalStrengthTdscdma(),
+                mock<CellSignalStrengthLte> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 50
+                    on { asuLevel } doReturn 51
+                },
+                CellSignalStrengthNr(),
+            )
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
-        assertThat(signalStrength).isEqualTo("50 dBm 51 asu")
+        assertThat(result).isEqualTo(Triple("50 dBm 51 asu", 50, 51))
     }
 
     @Test
     fun signalStrengthDisplayFlow_lteOnly() = runBlocking {
         serviceState.state = ServiceState.STATE_IN_SERVICE
-        signalStrength = SignalStrength(
-            CellSignalStrengthCdma(),
-            CellSignalStrengthGsm(),
-            CellSignalStrengthWcdma(),
-            CellSignalStrengthTdscdma(),
-            mock<CellSignalStrengthLte> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 50
-                on { asuLevel } doReturn 51
-            },
-            CellSignalStrengthNr(),
-        )
+        signalStrength =
+            SignalStrength(
+                CellSignalStrengthCdma(),
+                CellSignalStrengthGsm(),
+                CellSignalStrengthWcdma(),
+                CellSignalStrengthTdscdma(),
+                mock<CellSignalStrengthLte> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 50
+                    on { asuLevel } doReturn 51
+                },
+                CellSignalStrengthNr(),
+            )
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
-        assertThat(signalStrength).isEqualTo("50 dBm 51 asu")
+        assertThat(result).isEqualTo(Triple("50 dBm 51 asu", 50, 51))
     }
 
     @Test
     fun signalStrengthDisplayFlow_unavailableRsrp() = runBlocking {
         // Verifies behavior when the RSRP level is unavailable, as mentioned in the changelist.
         serviceState.state = ServiceState.STATE_IN_SERVICE
-        signalStrength = SignalStrength(
-            CellSignalStrengthCdma(),
-            CellSignalStrengthGsm(),
-            CellSignalStrengthWcdma(),
-            CellSignalStrengthTdscdma(),
-            mock<CellSignalStrengthLte> {
-                on { isValid } doReturn true
-                on { dbm } doReturn CellInfo.UNAVAILABLE
-                on { asuLevel } doReturn 99
-            },
-            CellSignalStrengthNr(),
-        )
+        signalStrength =
+            SignalStrength(
+                CellSignalStrengthCdma(),
+                CellSignalStrengthGsm(),
+                CellSignalStrengthWcdma(),
+                CellSignalStrengthTdscdma(),
+                mock<CellSignalStrengthLte> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn CellInfo.UNAVAILABLE
+                    on { asuLevel } doReturn 99
+                },
+                CellSignalStrengthNr(),
+            )
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
         // Expect the fallback string when signal strength is unavailable.
-        assertThat(signalStrength).isEqualTo("0 dBm 99 asu")
+        assertThat(result).isEqualTo(Triple("0 dBm 99 asu", 0, 99))
     }
 
     @Test
     fun signalStrengthDisplayFlow_firstSignalUnavailable() = runBlocking {
-        // Verifies that the first available signal is chosen when preceding signals are unavailable.
+        // Verifies that the first available signal is chosen when preceding signals are
+        // unavailable.
         serviceState.state = ServiceState.STATE_IN_SERVICE
-        signalStrength = SignalStrength(
-            CellSignalStrengthCdma(),
-            CellSignalStrengthGsm(),
-            mock<CellSignalStrengthWcdma> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 40
-                on { asuLevel } doReturn 41
-            },
-            CellSignalStrengthTdscdma(),
-            mock<CellSignalStrengthLte> {
-                on { isValid } doReturn true
-                on { dbm } doReturn -1 // Unavailable dbm
-                on { asuLevel } doReturn 51
-            },
-            CellSignalStrengthNr(),
-        )
+        signalStrength =
+            SignalStrength(
+                CellSignalStrengthCdma(),
+                CellSignalStrengthGsm(),
+                mock<CellSignalStrengthWcdma> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 40
+                    on { asuLevel } doReturn 41
+                },
+                CellSignalStrengthTdscdma(),
+                mock<CellSignalStrengthLte> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn -1 // Unavailable dbm
+                    on { asuLevel } doReturn 51
+                },
+                CellSignalStrengthNr(),
+            )
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
         // Expect the values from the first available signal (WCDMA), as LTE is unavailable.
-        assertThat(signalStrength).isEqualTo("40 dBm 41 asu")
+        assertThat(result).isEqualTo(Triple("40 dBm 41 asu", 40, 41))
     }
 
     @Test
     fun signalStrengthDisplayFlow_allSignalsUnavailable() = runBlocking {
         // Verifies behavior when all provided cell signal strengths are unavailable.
         serviceState.state = ServiceState.STATE_IN_SERVICE
-        signalStrength = SignalStrength(
-            mock<CellSignalStrengthCdma> {
-                on { isValid } doReturn true
-                on { dbm } doReturn -1
-                on { asuLevel } doReturn -1
-            },
-            mock<CellSignalStrengthGsm> {
-                on { isValid } doReturn true
-                on { dbm } doReturn CellInfo.UNAVAILABLE
-                on { asuLevel } doReturn 0
-            },
-            mock<CellSignalStrengthWcdma> {
-                on { isValid } doReturn true
-                on { dbm } doReturn 40
-                on { asuLevel } doReturn 99 // Unavailable asuLevel
-            },
-            CellSignalStrengthTdscdma(),
-            CellSignalStrengthLte(),
-            CellSignalStrengthNr(),
-        )
+        signalStrength =
+            SignalStrength(
+                mock<CellSignalStrengthCdma> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn -1
+                    on { asuLevel } doReturn -1
+                },
+                mock<CellSignalStrengthGsm> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn CellInfo.UNAVAILABLE
+                    on { asuLevel } doReturn 0
+                },
+                mock<CellSignalStrengthWcdma> {
+                    on { isValid } doReturn true
+                    on { dbm } doReturn 40
+                    on { asuLevel } doReturn 99 // Unavailable asuLevel
+                },
+                CellSignalStrengthTdscdma(),
+                CellSignalStrengthLte(),
+                CellSignalStrengthNr(),
+            )
 
-        val signalStrength = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
+        val result = repository.signalStrengthDisplayFlow(SUB_ID).firstWithTimeoutOrNull()
 
-        // Expect the fallback string when all signals are unavailable.
-        assertThat(signalStrength).isEqualTo("0 dBm 99 asu")
+        // Expect the fallback values when all signals are unavailable.
+        assertThat(result).isEqualTo(Triple("0 dBm 99 asu", 0, 99))
     }
 
     private companion object {
