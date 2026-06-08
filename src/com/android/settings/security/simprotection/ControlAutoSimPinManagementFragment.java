@@ -19,10 +19,13 @@ package com.android.settings.security.simprotection;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
+import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
 import android.view.View;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.preference.PreferenceCategory;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
@@ -36,6 +39,10 @@ import com.android.settings.dashboard.DashboardFragment;
 public class ControlAutoSimPinManagementFragment extends DashboardFragment {
 
     private static final String TAG = "ControlAutoSimPinFrag";
+    private static final String PREF_KEY_RADIOBUTTON_GROUP = "radiobutton_group";
+
+    private int mSlotIndex = 0;
+    private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
     @Override
     protected String getLogTag() {
@@ -51,16 +58,17 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     public void onAttach(Context context) {
         super.onAttach(context);
 
+        mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(context);
+
         Bundle args = getArguments();
-        int slotIndex = 0;
         if (args != null) {
-            slotIndex = args.getInt("slot_index", 0);
+            mSlotIndex = args.getInt("slot_index", 0);
         }
 
-        use(ShowAutoManagedSimPinController.class).init(slotIndex, this);
-        use(ManualSimProtectionModePreferenceController.class).init(slotIndex, this);
-        use(AutomaticSimProtectionModePreferenceController.class).init(slotIndex, this);
-        use(ChangeSimPinPreferenceController.class).init(slotIndex, this);
+        use(ShowAutoManagedSimPinController.class).init(mSlotIndex, this);
+        use(ManualSimProtectionModePreferenceController.class).init(mSlotIndex, this);
+        use(AutomaticSimProtectionModePreferenceController.class).init(mSlotIndex, this);
+        use(ChangeSimPinPreferenceController.class).init(mSlotIndex, this);
     }
 
     @Override
@@ -69,6 +77,8 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
         use(ManualSimProtectionModePreferenceController.class).obtainViewModel();
         use(AutomaticSimProtectionModePreferenceController.class).obtainViewModel();
         use(ChangeSimPinPreferenceController.class).obtainViewModel();
+
+        updateSubscriptionTitle();
     }
 
     @Override
@@ -85,5 +95,26 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     @Override
     protected int getPreferenceScreenResId() {
         return R.xml.sim_protection_settings;
+    }
+
+    private void updateSubscriptionTitle() {
+        PreferenceCategory category = findPreference(PREF_KEY_RADIOBUTTON_GROUP);
+        if (category == null) {
+            return;
+        }
+
+        int subId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(mSlotIndex);
+        if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            return;
+        }
+
+        SubscriptionManager subscriptionManager =
+                getContext().getSystemService(SubscriptionManager.class);
+
+        if (subscriptionManager != null) {
+            SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
+            category.setTitle(
+                    AutoManagedSimPinHelper.getSubscriptionName(getContext(), info, mSlotIndex));
+        }
     }
 }
