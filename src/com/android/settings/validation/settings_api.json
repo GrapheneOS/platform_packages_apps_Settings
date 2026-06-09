@@ -1190,6 +1190,22 @@
       "preconditions": []
     },
     {
+      "screenKey": "status_bar_settings_notification_screen",
+      "purpose": "Manage status bar settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "status_bar_settings_system_screen",
+      "purpose": "Manage status bar settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "storage_manager_screen",
       "purpose": "Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.",
       "parameters": [],

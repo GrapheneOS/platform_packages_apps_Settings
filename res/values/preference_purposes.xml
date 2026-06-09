@@ -1009,4 +1009,8 @@
     <!-- 3 Button Navigation Settings screen begin -->
     <string name="three_button_nav_settings_screen_purpose" translatable="false">Allows users to configure Three Button Navigation settings such as the button order.</string>
     <!-- 3 Button Navigation Settings screen end -->
+
+    <!-- Status Bar settings begin -->
+    <string name="status_bar_settings_screen_purpose" translatable="false">Manage status bar settings</string>
+    <!-- Status Bar settings end -->
 </resources>
