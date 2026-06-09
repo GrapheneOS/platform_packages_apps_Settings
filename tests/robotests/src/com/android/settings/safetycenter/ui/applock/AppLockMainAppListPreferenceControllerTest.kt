@@ -38,6 +38,7 @@ import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.spa.SpaActivity
+import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settings.spa.applock.AppLockPageProvider
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settingslib.applications.ApplicationsState
@@ -101,6 +102,7 @@ class AppLockMainAppListPreferenceControllerTest {
     @Before
     fun setUp() {
         mCloseable = MockitoAnnotations.openMocks(this)
+        AppLockAuthTracker.resetForTesting()
 
         val appContext = ApplicationProvider.getApplicationContext<Context>()
         mShadowPackageManager = shadowOf(appContext.packageManager)
@@ -193,6 +195,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @After
     fun tearDown() {
+        AppLockAuthTracker.resetForTesting()
         if (::mScenario.isInitialized) {
             mScenario.close()
         }
@@ -985,7 +988,11 @@ class AppLockMainAppListPreferenceControllerTest {
         val clickListener = captor.firstValue
         assertThat(clickListener).isNotNull()
 
+        assertThat(AppLockAuthTracker.isTransitioningToSpa).isFalse()
+
         clickListener.onPreferenceClick(mSeeAllPref)
+
+        assertThat(AppLockAuthTracker.isTransitioningToSpa).isTrue()
 
         val intentCaptor = argumentCaptor<Intent>()
         verify(mContext).startActivity(intentCaptor.capture())
