@@ -418,12 +418,12 @@ public class SatelliteSettingAccountInfoControllerTest {
     }
 
     @Test
-    public void isSatelliteEligible_notEntitled_returnsFalse() {
+    public void isSatelliteEligible_notEntitled_returnsTrue() {
         when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
             .thenReturn(false);
         mController.init(TEST_SUB_ID);
 
-        assertThat(mController.isSatelliteEligible()).isFalse();
+        assertThat(mController.isSatelliteEligible()).isTrue();
     }
 
     @Test

@@ -157,17 +157,11 @@ class SatelliteSettingIndicatorController(context: Context?, preferenceKey: Stri
         }
 
         if (isCarrierRoamingNtnConnectedTypeHybrid) {
-            if (repository.isSatelliteEntitlementSupported(mSubId)) {
-                if (SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)) {
-                    return true
-                } else {
-                    return mIsSmsAvailable
-                }
+            if (SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)) {
+                return true
+            } else {
+                return mIsSmsAvailable
             }
-        }
-
-        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
-            return false
         }
 
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)

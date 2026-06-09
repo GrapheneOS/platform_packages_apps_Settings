@@ -96,7 +96,7 @@ class SatelliteSettingPreferenceControllerTest {
         mockContext = spy(appProviderContext)
         doReturn(mockPm).whenever(mockContext).packageManager
         whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
-        whenever(mockContext.getSystemService(SatelliteManager::class.java)).thenReturn(null)
+        doReturn(null).whenever(mockContext).getSystemService(SatelliteManager::class.java)
 
         FeatureFactory.setFactory(mockContext, mockFeatureFactory)
         whenever(mockFeatureFactory.telephonyFeatureProvider).thenReturn(mockTelephonyFeatureProvider)
@@ -158,17 +158,20 @@ class SatelliteSettingPreferenceControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SATELLITE_TOGGLE)
-    fun updateState_notEntitled_hidesToggleAndSetsSummary() {
+    fun updateState_entitlementNotSupported_showsToggleAndSetsSummary() {
         whenever(mockSatelliteSettingsRepository.isSatelliteAttachSupported(anyInt()))
             .thenReturn(true)
         whenever(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
             .thenReturn(false)
 
+        whenever(mockSatelliteManagerWrapper.getAttachRestrictionReasonsForCarrier(anyInt()))
+            .thenReturn(Collections.emptySet())
+
         controller.initialize(TEST_SUB_ID)
         controller.updateState(preference)
 
         assertThat(preference.isVisible).isTrue()
-        assertThat(getSwitchVisibility(preference)).isFalse()
+        assertThat(getSwitchVisibility(preference)).isTrue()
         assertThat(preference.summary.toString().lowercase()).contains("operator")
     }
 

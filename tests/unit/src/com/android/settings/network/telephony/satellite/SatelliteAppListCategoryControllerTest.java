@@ -273,9 +273,7 @@ public class SatelliteAppListCategoryControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
-    public void getAvailabilityStatus_entitlementSupportedButAccountIneligible_returnUnavailable() {
-        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
-                true);
+    public void getAvailabilityStatus_accountIneligible_returnUnavailable() {
         mController = new SatelliteAppListCategoryController(mContext, KEY) {
             @Override
             protected boolean isSatelliteEligible() {
@@ -298,9 +296,7 @@ public class SatelliteAppListCategoryControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_SATELLITE_25Q4_APIS)
-    public void getAvailabilityStatus_entitlementSupportedAndAccountEligible_returnAvailable() {
-        when(mSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt())).thenReturn(
-                true);
+    public void getAvailabilityStatus_accountEligible_returnAvailable() {
         mController = new SatelliteAppListCategoryController(mContext, KEY) {
             @Override
             protected boolean isSatelliteEligible() {

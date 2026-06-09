@@ -105,6 +105,18 @@ public class SatelliteSettingFooterControllerTest {
 
     @Test
     public void displayPreferenceScreen_updateContent_hasBasicContent() {
+        mController = new SatelliteSettingFooterController(mContext,
+                KEY_FOOTER_PREFERENCE) {
+            @Override
+            protected List<String> getSatelliteDataOptimizedApps() {
+                return List.of("com.android.settings");
+            }
+        };
+        CarrierConfigRepository.Companion.setBooleanForTest(TEST_SUB_ID,
+                KEY_SATELLITE_CARRIER_WEBSITE_CONTAIN_SUPPORTED_APPS_BOOL, true);
+        when(mSatelliteSettingsRepository.getSatelliteNtnConnectType(anyInt())).thenReturn(
+                CARRIER_ROAMING_NTN_CONNECT_MANUAL);
+
         PreferenceScreen screen = new PreferenceManager(mContext).createPreferenceScreen(mContext);
         when(mFooterPreference.getKey()).thenReturn(KEY_FOOTER_PREFERENCE);
         screen.addPreference(mFooterPreference);
@@ -115,23 +127,23 @@ public class SatelliteSettingFooterControllerTest {
         ArgumentCaptor<CharSequence> summary = ArgumentCaptor.forClass(CharSequence.class);
                 verify(mFooterPreference).setSummary(summary.capture());
         assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_8"))).isTrue();
+                summary.getValue().toString()).contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_8"));
         assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_0"))).isTrue();
+                summary.getValue().toString()).contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_0"));
         assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_1"))).isTrue();
+                summary.getValue().toString()).contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_1"));
         assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_2"))).isTrue();
+                summary.getValue().toString()).contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_2"));
         assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_3"))).isTrue();
+                summary.getValue().toString()).contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_3"));
         assertThat(
-                summary.getValue().toString().contains(ResourcesUtils.getResourcesString(mContext,
-                        "satellite_footer_content_section_4"))).isTrue();
+                summary.getValue().toString()).contains(ResourcesUtils.getResourcesString(mContext,
+                        "satellite_footer_content_section_4"));
     }
 
     @Test
