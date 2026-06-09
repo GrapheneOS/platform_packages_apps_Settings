@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2018 The Android Open Source Project
+ * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -49,13 +49,15 @@ import com.google.common.collect.Lists;
 import java.util.List;
 
 /**
- * Fragment that allows users to customize their automatic battery saver mode settings. <br>
- * <br>
- * Location: Settings > Battery > Battery Saver > Set a Schedule <br>
- * See {@link BatterySaverSchedulePreferenceController} for the controller that manages navigation
- * to this screen from "Settings > Battery > Battery Saver" and the summary. <br>
- * See {@link BatterySaverScheduleRadioButtonsController} & {@link
- * BatterySaverScheduleSeekBarController} for the controller that manages user interactions in this
+ * Fragment that allows users to customize their automatic battery saver mode settings.
+ *
+ * <p>Location: Settings > Battery > Battery Saver > Set a Schedule
+ *
+ * <p>See {@link BatterySaverSchedulePreferenceController} for the controller that manages
+ * navigation to this screen from "Settings > Battery > Battery Saver" and the summary.
+ *
+ * <p>See {@link BatterySaverScheduleRadioButtonsController} & {@link
+ * BatterySaverScheduleSliderController} for the controller that manages user interactions in this
  * screen.
  */
 public class BatterySaverScheduleSettings extends RadioButtonPickerFragment {
@@ -64,7 +66,7 @@ public class BatterySaverScheduleSettings extends RadioButtonPickerFragment {
     @VisibleForTesting Context mContext;
     private int mSaverPercentage;
     private String mSaverScheduleKey;
-    private BatterySaverScheduleSeekBarController mSeekBarController;
+    private BatterySaverScheduleSliderController mSliderController;
 
     @VisibleForTesting
     final ContentObserver mSettingsObserver =
@@ -84,9 +86,9 @@ public class BatterySaverScheduleSettings extends RadioButtonPickerFragment {
     @Override
     public void onAttach(Context context) {
         super.onAttach(context);
-        mSeekBarController = new BatterySaverScheduleSeekBarController(context);
+        mSliderController = new BatterySaverScheduleSliderController(context);
         mRadioButtonController =
-                new BatterySaverScheduleRadioButtonsController(context, mSeekBarController);
+                new BatterySaverScheduleRadioButtonsController(context, mSliderController);
         mContext = context;
     }
 
@@ -160,8 +162,8 @@ public class BatterySaverScheduleSettings extends RadioButtonPickerFragment {
 
     @Override
     protected void addStaticPreferences(PreferenceScreen screen) {
-        mSeekBarController.updateSeekBar();
-        mSeekBarController.addToScreen(screen);
+        mSliderController.updateSliderPreference();
+        mSliderController.addToScreen(screen);
     }
 
     @Override

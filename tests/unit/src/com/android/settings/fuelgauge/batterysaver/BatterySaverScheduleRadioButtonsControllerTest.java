@@ -38,14 +38,14 @@ public class BatterySaverScheduleRadioButtonsControllerTest {
     private Context mContext;
     private ContentResolver mResolver;
     private BatterySaverScheduleRadioButtonsController mController;
-    private BatterySaverScheduleSeekBarController mSeekBarController;
+    private BatterySaverScheduleSliderController mSliderController;
 
     @Before
     public void setUp() {
         mContext = ApplicationProvider.getApplicationContext();
-        mSeekBarController = new BatterySaverScheduleSeekBarController(mContext);
+        mSliderController = new BatterySaverScheduleSliderController(mContext);
         mController = new BatterySaverScheduleRadioButtonsController(
-                mContext, mSeekBarController);
+                mContext, mSliderController);
         mResolver = mContext.getContentResolver();
     }
 
