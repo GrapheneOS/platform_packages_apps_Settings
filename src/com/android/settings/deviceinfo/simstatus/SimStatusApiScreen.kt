@@ -16,7 +16,10 @@
 
 package com.android.settings.deviceinfo.simstatus
 
+import android.annotation.SuppressLint
+import android.content.Context
 import android.telephony.ServiceState
+import android.telephony.SubscriptionInfo
 import android.telephony.SubscriptionManager
 import android.telephony.TelephonyManager
 import com.android.settings.R
@@ -24,6 +27,7 @@ import com.android.settings.deviceinfo.aboutphone.MyDeviceInfoFragment
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settingslib.Utils
+import com.android.settingslib.datastore.Permissions
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -62,6 +66,68 @@ class SimStatusApiScreen :
                 required = true,
                 type = SimSlotId(),
             )
+        }
+
+        preference(
+            key = KEY_NETWORK_PROVIDER,
+            purpose = R.string.sim_status_network_provider_purpose,
+            type = AnyString,
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(Permissions.anyOf(android.Manifest.permission.READ_PHONE_STATE))
+                execute {
+                    val subInfo = getSubscriptionInfo(context, parameters[PARAM_SLOT_INDEX])
+                    subInfo?.carrierName?.toString()
+                        ?: context.getString(R.string.device_info_default)
+                }
+            }
+        }
+
+        preference(
+            key = KEY_PHONE_NUMBER,
+            purpose = R.string.sim_status_phone_number_purpose,
+            type = AnyString,
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(
+                    Permissions.anyOf(
+                        android.Manifest.permission.READ_PHONE_STATE,
+                        android.Manifest.permission.READ_SMS,
+                        android.Manifest.permission.READ_PHONE_NUMBERS,
+                    )
+                )
+                execute {
+                    val subInfo = getSubscriptionInfo(context, parameters[PARAM_SLOT_INDEX])
+                    val subManager = context.getSystemService(SubscriptionManager::class.java)
+                    val rawNumber = subInfo?.let { subManager?.getPhoneNumber(it.subscriptionId) }
+                    rawNumber ?: context.getString(R.string.device_info_default)
+                }
+            }
+        }
+
+        preference(
+            key = KEY_MOBILE_NETWORK_STATE,
+            purpose = R.string.sim_status_mobile_network_state_purpose,
+            type = CustomEnum(SimDataState::class, R.string.sim_data_state_enum_description),
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(Permissions.anyOf(android.Manifest.permission.READ_PHONE_STATE))
+                execute {
+                    val subInfo = getSubscriptionInfo(context, parameters[PARAM_SLOT_INDEX])
+                    if (subInfo != null) {
+                        val tm =
+                            context
+                                .getSystemService(TelephonyManager::class.java)
+                                ?.createForSubscriptionId(subInfo.subscriptionId)
+                        SimDataState.fromInt(tm?.dataState ?: TelephonyManager.DATA_DISCONNECTED)
+                    } else {
+                        SimDataState.UNKNOWN
+                    }
+                }
+            }
         }
 
         preference(
@@ -171,9 +237,20 @@ class SimStatusApiScreen :
         }
     }
 
+    @SuppressLint("MissingPermission")
+    private fun getSubscriptionInfo(context: Context, slotIndexString: String?): SubscriptionInfo? {
+        val slotIndex = slotIndexString?.toIntOrNull() ?: SubscriptionManager.INVALID_SIM_SLOT_INDEX
+        val subManager = context.getSystemService(SubscriptionManager::class.java)
+        return subManager?.getActiveSubscriptionInfoForSimSlotIndex(slotIndex)
+    }
+
     companion object {
         const val KEY = "api_sim_status"
         const val PARAM_SLOT_INDEX = "slot_index"
+
+        const val KEY_NETWORK_PROVIDER = "network_provider"
+        const val KEY_PHONE_NUMBER = "phone_number"
+        const val KEY_MOBILE_NETWORK_STATE = "mobile_network_state"
 
         const val KEY_SERVICE_STATE = "service_state"
         const val KEY_SIGNAL_STRENGTH_DBM = "signal_strength_dbm"
@@ -290,6 +367,27 @@ enum class SimNetworkType(override val asApiValue: String, override val purpose:
                 TelephonyManager.NETWORK_TYPE_TD_SCDMA -> TD_SCDMA
                 TelephonyManager.NETWORK_TYPE_IWLAN -> IWLAN
                 TelephonyManager.NETWORK_TYPE_NR -> NR
+                else -> UNKNOWN
+            }
+        }
+    }
+}
+
+enum class SimDataState(override val asApiValue: Int, override val purpose: Int) :
+    EnumApiWithRes<Int> {
+    CONNECTED(TelephonyManager.DATA_CONNECTED, R.string.radioInfo_data_connected),
+    SUSPENDED(TelephonyManager.DATA_SUSPENDED, R.string.radioInfo_data_suspended),
+    CONNECTING(TelephonyManager.DATA_CONNECTING, R.string.radioInfo_data_connecting),
+    DISCONNECTED(TelephonyManager.DATA_DISCONNECTED, R.string.radioInfo_data_disconnected),
+    UNKNOWN(TelephonyManager.DATA_UNKNOWN, R.string.radioInfo_unknown);
+
+    companion object {
+        fun fromInt(value: Int): SimDataState {
+            return when (value) {
+                TelephonyManager.DATA_CONNECTED -> CONNECTED
+                TelephonyManager.DATA_SUSPENDED -> SUSPENDED
+                TelephonyManager.DATA_CONNECTING -> CONNECTING
+                TelephonyManager.DATA_DISCONNECTED -> DISCONNECTED
                 else -> UNKNOWN
             }
         }

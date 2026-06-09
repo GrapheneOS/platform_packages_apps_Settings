@@ -372,6 +372,12 @@
     <string name="sim_status_data_network_type_purpose" translatable="false">The current radio technology being used for data connections (e.g., NR NSA, LTE).</string>
     <string name="sim_status_roaming_purpose" translatable="false">Whether the device is currently roaming on another network.</string>
     <string name="sim_status_iccid_purpose" translatable="false">The unique identifier of the SIM card (Integrated Circuit Card Identifier).</string>
+    <string name="sim_status_network_provider_purpose" translatable="false">The name of the cellular network provider or carrier currently in use by the SIM card.</string>
+    <string name="sim_status_phone_number_purpose" translatable="false">The phone number associated with the SIM card.</string>
+    <string name="sim_status_mobile_network_state_purpose" translatable="false">The current connection state of the mobile data network, such as connected, disconnected, connecting, or suspended.</string>
+    <string name="sim_service_state_enum_description" translatable="false">Possible registration states of the SIM on the mobile network.</string>
+    <string name="sim_data_state_enum_description" translatable="false">Possible connection states of the mobile data network.</string>
+    <string name="sim_network_type_enum_description" translatable="false">Possible cellular network radio technologies.</string>
     <string name="network_provider_and_internet_screen_airplane_mode_on_purpose" translatable="false">Whether or not airplane mode is currently enabled, which disables wireless communications.</string>
     <string name="network_provider_and_internet_screen_purpose" translatable="false">Allows users to manage the device\'s network and internet connections, including mobile data, airplane mode, hotspot, data usage, and advanced settings like VPN and DNS.</string>
     <string name="nfc_and_payment_settings_purpose" translatable="false">Allows users to toggle NFC for data exchange and contactless payments, select a default payment app, and manage security settings for contactless transactions.</string>
