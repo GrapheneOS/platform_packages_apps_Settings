@@ -26,6 +26,9 @@ import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
 import android.app.supervision.flags.Flags
 import android.content.Context
+import android.content.Intent
+import android.content.pm.ResolveInfo
+import android.content.pm.ServiceInfo
 import android.content.pm.UserInfo
 import android.content.res.ColorStateList
 import android.os.UserHandle
@@ -66,6 +69,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.anyOrNull
+import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
@@ -79,6 +83,7 @@ import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowContextImpl
 import org.robolectric.shadows.ShadowKeyguardManager
 import org.robolectric.shadows.ShadowLooper
+import org.robolectric.shadows.ShadowPackageManager
 import org.robolectric.shadows.ShadowServiceManager
 
 @RunWith(AndroidJUnit4::class)
@@ -90,6 +95,7 @@ class SetupSupervisionActivityTest {
     private val mockUserManager = mock<UserManager>()
 
     private lateinit var shadowKeyguardManager: ShadowKeyguardManager
+    private lateinit var shadowPackageManager: ShadowPackageManager
     private val mockISupervisionManager = mock<ISupervisionManager>()
 
     private val testDispatcher = UnconfinedTestDispatcher()
@@ -102,6 +108,7 @@ class SetupSupervisionActivityTest {
         Dispatchers.setMain(testDispatcher)
         SetupSupervisionActivity.ioDispatcher = testDispatcher
         shadowKeyguardManager = shadowOf(context.getSystemService(KeyguardManager::class.java))
+        shadowPackageManager = shadowOf(context.packageManager)
         Shadow.extract<ShadowContextImpl>((context as Application).baseContext).apply {
             setSystemService(Context.SUPERVISION_SERVICE, mockSupervisionManager)
             setSystemService(Context.USER_SERVICE, mockUserManager)
@@ -171,12 +178,85 @@ class SetupSupervisionActivityTest {
 
         verify(mockUserManager)
             .createProfileForUserEvenWhenDisallowed(
-                "Supervising",
-                USER_TYPE_PROFILE_SUPERVISING,
-                /* flags= */ 0,
-                UserHandle.USER_NULL,
-                null,
+                eq("Supervising"),
+                eq(USER_TYPE_PROFILE_SUPERVISING),
+                /* flags= */ eq(0),
+                eq(UserHandle.USER_NULL),
+                anyOrNull(),
             )
+    }
+
+    @Test
+    @EnableFlags(
+        android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISING_PROFILE_PACKAGE_ALLOWLISTING
+    )
+    fun onCreate_createsProfileWithOnlyAllowlistedPackages() = runTest {
+        val imeServiceInfo = ServiceInfo().apply { packageName = "com.example.custom.ime" }
+        val imeResolveInfo = ResolveInfo().apply { serviceInfo = imeServiceInfo }
+        shadowPackageManager.addResolveInfoForIntent(
+            Intent("android.view.InputMethod"),
+            imeResolveInfo,
+        )
+        mockUserManager.stub {
+            on { users } doReturn emptyList()
+            on {
+                createProfileForUserEvenWhenDisallowed(any(), any(), any(), any(), anyOrNull())
+            } doReturn SUPERVISING_USER_INFO
+        }
+        shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
+
+        ActivityScenario.launch(SetupSupervisionActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                clickNextOnIntroductionScreen(activity)
+
+                val captor = argumentCaptor<Array<String>>()
+                verify(mockUserManager)
+                    .createProfileForUserEvenWhenDisallowed(
+                        eq("Supervising"),
+                        eq(USER_TYPE_PROFILE_SUPERVISING),
+                        /* flags= */ eq(0),
+                        eq(UserHandle.USER_NULL),
+                        captor.capture(),
+                    )
+
+                val disallowedPackages = captor.firstValue
+                val allowlisted =
+                    activity.resources.getStringArray(
+                        R.array.supervising_profile_allowlisted_packages
+                    )
+                assertThat(disallowedPackages).asList().containsNoneIn(allowlisted)
+                assertThat(disallowedPackages).asList().doesNotContain("com.example.custom.ime")
+            }
+        }
+    }
+
+    @Test
+    @DisableFlags(
+        android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISING_PROFILE_PACKAGE_ALLOWLISTING
+    )
+    fun onCreate_flagDisabled_createsProfileWithNullDisallowedPackages() = runTest {
+        mockUserManager.stub {
+            on { users } doReturn emptyList()
+            on {
+                createProfileForUserEvenWhenDisallowed(any(), any(), any(), any(), anyOrNull())
+            } doReturn SUPERVISING_USER_INFO
+        }
+        shadowKeyguardManager.setIsDeviceSecure(SUPERVISING_USER_ID, true)
+
+        ActivityScenario.launch(SetupSupervisionActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                clickNextOnIntroductionScreen(activity)
+
+                verify(mockUserManager)
+                    .createProfileForUserEvenWhenDisallowed(
+                        eq("Supervising"),
+                        eq(USER_TYPE_PROFILE_SUPERVISING),
+                        /* flags= */ eq(0),
+                        eq(UserHandle.USER_NULL),
+                        eq(null),
+                    )
+            }
+        }
     }
 
     @Test
