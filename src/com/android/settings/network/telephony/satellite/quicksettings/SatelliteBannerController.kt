@@ -87,7 +87,8 @@ class SatelliteBannerController(
             bannersToShow.add { setupNotDefaultMessagingAppBanner(this) }
         }
         if (state.isSatelliteEnabledByCarrier) {
-            bannersToShow.add { setupSatelliteEnabledByCarrierBanner(this) }
+            bannersToShow.add {
+                setupSatelliteEnabledByCarrierBanner(this, showButton = !state.isUserRestricted) }
         }
 
         // Apply to Views (Max 2 banners)
@@ -171,13 +172,14 @@ class SatelliteBannerController(
         )
     }
 
-    private fun setupSatelliteEnabledByCarrierBanner(banner: BannerMessagePreference) {
+    private fun setupSatelliteEnabledByCarrierBanner(banner: BannerMessagePreference,
+                                                     showButton: Boolean) {
         setupBannerPreference(
             banner,
             titleRes = 0,
             summaryRes = R.string.satellite_carrier_enabled_info_summary,
-            buttonTextRes = R.string.satellite_view_carrier_settings_button,
-            intent = SatelliteUtils.getCarrierSettingsIntent(context),
+            buttonTextRes = if (showButton) R.string.satellite_view_carrier_settings_button else 0,
+            intent = if (showButton) SatelliteUtils.getCarrierSettingsIntent(context) else null,
         )
     }
 
