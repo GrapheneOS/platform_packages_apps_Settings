@@ -3499,6 +3499,8 @@
 
     <!-- SIM lock settings title  [CHAR LIMIT=40] -->
     <string name="sim_lock_settings">SIM lock settings</string>
+    <!-- SIM protection settings title  [CHAR LIMIT=40] -->
+    <string name="sim_protection_settings_title">SIM protection</string>
     <!-- Security & screen lock settings screen, SIM lock setting option name  [CHAR LIMIT=40] -->
     <string name="sim_lock_settings_category">SIM lock</string>
     <!-- Title of the page that offers manual and automatic SIM protection  [CHAR LIMIT=60] -->
@@ -3546,7 +3548,7 @@
     <string name="sim_enter_cancel">Cancel</string>
 
     <!-- More security and Privacy, SIM protection setting screen title  [CHAR LIMIT=40] -->
-    <string name="automatic_sim_lock_protection">SIM lock protection mode</string>
+    <string name="automatic_sim_lock_protection">SIM protection settings</string>
     <!-- SIM protection settings screen, primary setting for turning on automatic PIN management. [CHAR LIMIT=40] -->
     <string name="sim_auto_pin_management_toggle">Require SIM PIN</string>
     <!-- SIM protection settings screen, primary setting for turning on manual PIN management for an eSIM. [CHAR LIMIT=40] -->
@@ -9689,9 +9691,6 @@
 
     <!-- Configure lock screen: Title for the option of unlocking directly to home. [CHAR LIMIT=30] -->
     <string name="lockscreen_bypass_title">Skip lock screen</string>
-
-    <!-- Configure lock screen: Summary for the option of unlocking directly to home. [CHAR LIMIT=150] -->
-    <string name="lockscreen_bypass_summary">After unlocking, go directly to last used screen. Notifications won’t show on lock screen. Swipe down from top to see them.</string>
 
     <!-- Configure lock screen: Search keywords for the option of unlocking directly to home. [CHAR LIMIT=100] -->
     <string name="keywords_lockscreen_bypass">Lock screen, Lockscreen, Skip, Bypass</string>

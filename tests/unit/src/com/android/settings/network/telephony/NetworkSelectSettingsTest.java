@@ -17,14 +17,21 @@ package com.android.settings.network.telephony;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.times;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.res.Resources;
+import android.os.Handler;
+import android.os.Message;
 import android.os.PersistableBundle;
 import android.telephony.CarrierConfigManager;
 import android.telephony.CellIdentity;
@@ -38,20 +45,28 @@ import android.telephony.CellSignalStrengthGsm;
 import android.telephony.CellSignalStrengthLte;
 import android.telephony.TelephonyManager;
 
+import androidx.lifecycle.Lifecycle;
+import androidx.lifecycle.LifecycleOwner;
+import androidx.lifecycle.LifecycleRegistry;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceManager;
 import androidx.test.annotation.UiThreadTest;
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.internal.telephony.OperatorInfo;
+import com.android.settings.R;
 import com.android.settings.network.telephony.scan.NetworkScanRepository;
 import com.android.settings.network.telephony.scan.NetworkScanRepository.NetworkScanResult;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 
 import com.google.common.collect.ImmutableList;
 
+import kotlinx.coroutines.Job;
+
 import org.junit.Before;
 import org.junit.Test;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 
@@ -84,6 +99,10 @@ public class NetworkSelectSettingsTest {
 
     @Mock
     public PreferenceManager mPreferenceManager;
+    @Mock
+    public NetworkSelectRepository mNetworkSelectRepository;
+    public LifecycleOwner mLifecycleOwner;
+    public LifecycleRegistry mLifecycleRegistry;
 
     public Context mContext;
     public PreferenceCategory mPreferenceCategory;
@@ -94,6 +113,10 @@ public class NetworkSelectSettingsTest {
     @UiThreadTest
     public void setUp() {
         MockitoAnnotations.initMocks(this);
+        mLifecycleOwner = mock(LifecycleOwner.class);
+        mLifecycleRegistry = new LifecycleRegistry(mLifecycleOwner);
+        mLifecycleRegistry.setCurrentState(Lifecycle.State.RESUMED);
+        when(mLifecycleOwner.getLifecycle()).thenReturn(mLifecycleRegistry);
 
         mContext = spy(ApplicationProvider.getApplicationContext());
         doReturn(mResources).when(mContext).getResources();
@@ -107,7 +130,7 @@ public class NetworkSelectSettingsTest {
         doReturn(mCellId2).when(mCellInfo2).getCellIdentity();
         doReturn(mock(CellSignalStrength.class)).when(mCellInfo2).getCellSignalStrength();
         doReturn(CARRIER_NAME2).when(mCellId2).getOperatorAlphaLong();
-        mNetworkSelectSettings = spy(new TargetClass(this));
+        mNetworkSelectSettings = new TargetClass(this);
 
         PersistableBundle config = new PersistableBundle();
         config.putBoolean(CarrierConfigManager.KEY_SHOW_4G_FOR_LTE_DATA_ICON_BOOL, true);
@@ -120,7 +143,8 @@ public class NetworkSelectSettingsTest {
 
     public static class TargetClass extends NetworkSelectSettings {
         private final NetworkSelectSettingsTest mTestEnv;
-        private boolean mIsPreferenceScreenEnabled;
+        public boolean mIsPreferenceScreenEnabled;
+        public boolean mIsProgressBarVisible;
 
         public TargetClass(NetworkSelectSettingsTest env) {
             mTestEnv = env;
@@ -167,6 +191,18 @@ public class NetworkSelectSettingsTest {
         }
 
         @Override
+        protected void setProgressBarVisible(boolean visible) {
+            mIsProgressBarVisible = visible;
+        }
+
+        public List<String> mMockSatellitePlmns = new ArrayList<>();
+
+        @Override
+        protected List<String> getSatellitePlmnsForCarrierWrapper() {
+            return mMockSatellitePlmns;
+        }
+
+        @Override
         protected NetworkOperatorPreference createNetworkOperatorPreference(CellInfo cellInfo) {
             NetworkOperatorPreference pref = super.createNetworkOperatorPreference(cellInfo);
             if (cellInfo == mTestEnv.mCellInfo1) {
@@ -180,6 +216,16 @@ public class NetworkSelectSettingsTest {
         @Override
         protected int getSubId() {
             return SUB_ID;
+        }
+
+        @Override
+        protected NetworkSelectRepository getNetworkSelectRepository(Context context, int subId) {
+            return mTestEnv.mNetworkSelectRepository;
+        }
+
+        @Override
+        protected LifecycleOwner getLifecycleOwner() {
+            return mTestEnv.mLifecycleOwner;
         }
     }
 
@@ -222,8 +268,7 @@ public class NetworkSelectSettingsTest {
                 eq(CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL));
 
         List<String> testSatellitePlmn = new ArrayList<>(Arrays.asList("123232", "123235"));
-        doReturn(testSatellitePlmn).when(
-                mNetworkSelectSettings).getSatellitePlmnsForCarrierWrapper();
+        mNetworkSelectSettings.mMockSatellitePlmns = testSatellitePlmn;
 
         /* Expect filter out satellite plmns when
            KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL is true, and there is available
@@ -250,14 +295,12 @@ public class NetworkSelectSettingsTest {
                 eq(CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL));
 
         List<String> testSatellitePlmn = new ArrayList<>(Arrays.asList("123232", "123235"));
-        doReturn(testSatellitePlmn).when(
-                mNetworkSelectSettings).getSatellitePlmnsForCarrierWrapper();
+        mNetworkSelectSettings.mMockSatellitePlmns = testSatellitePlmn;
 
         // Expect no filter out when there is no available satellite plmns.
         mNetworkSelectSettings.onCreateInitialization();
         testSatellitePlmn = new ArrayList<>();
-        doReturn(testSatellitePlmn).when(
-                mNetworkSelectSettings).getSatellitePlmnsForCarrierWrapper();
+        mNetworkSelectSettings.mMockSatellitePlmns = testSatellitePlmn;
         mNetworkSelectSettings.onCreateInitialization();
         List<CellInfo> testList = Arrays.asList(
                 createLteCellInfo(true, 123, "123", "232", "CarrierA"),
@@ -288,8 +331,7 @@ public class NetworkSelectSettingsTest {
                 eq(CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL));
 
         List<String> testSatellitePlmn = new ArrayList<>(Arrays.asList("123232", "123235"));
-        doReturn(testSatellitePlmn).when(
-                mNetworkSelectSettings).getSatellitePlmnsForCarrierWrapper();
+        mNetworkSelectSettings.mMockSatellitePlmns = testSatellitePlmn;
 
         // Expect no filter out when KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL is false.
         config.putBoolean(
@@ -343,5 +385,304 @@ public class NetworkSelectSettingsTest {
         mNetworkSelectSettings.enablePreferenceScreen(true);
 
         mNetworkSelectSettings.onPreferenceTreeClick(new Preference(mContext));
+    }
+
+    @Test
+    @UiThreadTest
+    public void onPreferenceTreeClick_nullOperatorInfo_returnsFalse() {
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        when(mockPref.getOperatorInfo()).thenReturn(null);
+
+        boolean result = mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+        assertThat(result).isFalse();
+    }
+
+    @Test
+    @UiThreadTest
+    public void onPreferenceTreeClick_emptyOperatorNumeric_returnsFalse() {
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        boolean result = mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+        assertThat(result).isFalse();
+    }
+
+    @Test
+    @UiThreadTest
+    public void onPreferenceTreeClick_validOperator_callsRepository() {
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        boolean result = mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+        assertThat(result).isTrue();
+
+        verify(mNetworkSelectRepository).launchWaitForRegistrationChange(
+                org.mockito.Mockito.any(), eq("12345"), org.mockito.Mockito.any());
+    }
+
+    @Test
+    @UiThreadTest
+    public void testAsyncRegistration_successUpdatesUI() throws Exception {
+        Job mockJob = mock(Job.class);
+        ArgumentCaptor<kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit>>
+                callbackCaptor =
+                ArgumentCaptor.forClass(kotlin.jvm.functions.Function1.class);
+        when(mNetworkSelectRepository.launchWaitForRegistrationChange(
+                any(), eq("12345"), callbackCaptor.capture())).thenReturn(mockJob);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        // 1. Click preference (launches job)
+        mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+        kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit> callback =
+                callbackCaptor.getValue();
+
+        // 2. Trigger async registration success callback
+        callback.invoke(true);
+
+        // Fetch private handler
+        java.lang.reflect.Field handlerField =
+                NetworkSelectSettings.class.getDeclaredField("mHandler");
+        handlerField.setAccessible(true);
+        Handler handler = (Handler) handlerField.get(mNetworkSelectSettings);
+
+        // Process registration outcome event
+        Message reportMsg = handler.obtainMessage(3); // EVENT_REGISTRATION_CHANGE_REPORTED = 3
+        reportMsg.obj = true;
+        handler.handleMessage(reportMsg);
+
+        // ASSERT: UI is NOT updated to success yet, as RIL command has not completed!
+        verify(mockPref, never()).setSummary(R.string.network_connected);
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isTrue();
+        assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isFalse();
+
+        // 3. Post EVENT_MANUAL_NETWORK_SELECT_DONE = 1 success (RIL returns success)
+        Message msg = handler.obtainMessage(1);
+        msg.obj = true;
+        handler.handleMessage(msg);
+
+        // Verify UI states reset to success
+        verify(mockPref).setSummary(R.string.network_connected);
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
+        assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
+
+        // Verify job reference nulled out
+        java.lang.reflect.Field jobField =
+                NetworkSelectSettings.class.getDeclaredField("mRegistrationChangeJob");
+        jobField.setAccessible(true);
+        Job activeJob = (Job) jobField.get(mNetworkSelectSettings);
+        assertThat(activeJob).isNull();
+    }
+
+    @Test
+    @UiThreadTest
+    public void testGatedTimeout_doesNotOverwriteSuccess() throws Exception {
+        Job mockJob = mock(Job.class);
+        ArgumentCaptor<kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit>>
+                callbackCaptor =
+                ArgumentCaptor.forClass(kotlin.jvm.functions.Function1.class);
+        when(mNetworkSelectRepository.launchWaitForRegistrationChange(
+                any(), eq("12345"), callbackCaptor.capture())).thenReturn(mockJob);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        // 1. Click preference
+        mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+        kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit> callback =
+                callbackCaptor.getValue();
+
+        // 2. Simulate registration success (resets UI, nulls job reference)
+        callback.invoke(true);
+
+        // Get private mHandler
+        java.lang.reflect.Field handlerField =
+                NetworkSelectSettings.class.getDeclaredField("mHandler");
+        handlerField.setAccessible(true);
+        Handler handler = (Handler) handlerField.get(mNetworkSelectSettings);
+
+        // Process registration outcome
+        Message reportMsg = handler.obtainMessage(3); // EVENT_REGISTRATION_CHANGE_REPORTED = 3
+        reportMsg.obj = true;
+        handler.handleMessage(reportMsg);
+
+        // 3. Post EVENT_MANUAL_NETWORK_SELECT_DONE = 1 success
+        Message msg = handler.obtainMessage(1);
+        msg.obj = true;
+        handler.handleMessage(msg);
+
+        // Verify summary is Connected
+        verify(mockPref).setSummary(R.string.network_connected);
+
+        // 4. Force post late timeout EVENT_WAIT_FOR_REGISTRATION_TIMEOUT = 2
+        Message timeoutMsg = handler.obtainMessage(2);
+        handler.handleMessage(timeoutMsg);
+
+        // EXPECTATION: Gated timeout MUST NOT overwrite UI connected state to failed
+        verify(mockPref, never()).setSummary(R.string.network_could_not_connect);
+        verify(mockPref).setSummary(R.string.network_connected);
+    }
+
+    @Test
+    @UiThreadTest
+    public void testGatedTimeout_resetsUIIfStillWaiting() throws Exception {
+        Job mockJob = mock(Job.class);
+        ArgumentCaptor<kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit>>
+                callbackCaptor =
+                ArgumentCaptor.forClass(kotlin.jvm.functions.Function1.class);
+        when(mNetworkSelectRepository.launchWaitForRegistrationChange(
+                any(), eq("12345"), callbackCaptor.capture())).thenReturn(mockJob);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        // 1. Click preference
+        mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+
+        java.lang.reflect.Field handlerField =
+                NetworkSelectSettings.class.getDeclaredField("mHandler");
+        handlerField.setAccessible(true);
+        Handler handler = (Handler) handlerField.get(mNetworkSelectSettings);
+
+        // 2. Post EVENT_MANUAL_NETWORK_SELECT_DONE = 1 success
+        // Since mRegistrationChangeJob is active, this schedules the timeout!
+        Message msg = handler.obtainMessage(1);
+        msg.obj = true;
+        handler.handleMessage(msg);
+
+        // Verify UI remains connecting
+        verify(mockPref, times(1)).setSummary(anyInt());
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isTrue();
+
+        // 3. Post EVENT_WAIT_FOR_REGISTRATION_TIMEOUT = 2
+        Message timeoutMsg = handler.obtainMessage(2);
+        handler.handleMessage(timeoutMsg);
+
+        // EXPECTATION: Gated timeout cancels job and resets UI to could_not_connect
+        verify(mockJob).cancel(null);
+        verify(mockPref).setSummary(R.string.network_could_not_connect);
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
+        assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
+    }
+
+    @Test
+    @UiThreadTest
+    public void testGracePeriodCompletion_succeedsOnDelayedResponse() throws Exception {
+        Job mockJob = mock(Job.class);
+        ArgumentCaptor<kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit>>
+                callbackCaptor =
+                ArgumentCaptor.forClass(kotlin.jvm.functions.Function1.class);
+        when(mNetworkSelectRepository.launchWaitForRegistrationChange(
+                any(), eq("12345"), callbackCaptor.capture())).thenReturn(mockJob);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        // 1. Click preference
+        mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+        kotlin.jvm.functions.Function1<? super Boolean, kotlin.Unit> callback =
+                callbackCaptor.getValue();
+
+        java.lang.reflect.Field handlerField =
+                NetworkSelectSettings.class.getDeclaredField("mHandler");
+        handlerField.setAccessible(true);
+        Handler handler = (Handler) handlerField.get(mNetworkSelectSettings);
+
+        // 2. Post EVENT_MANUAL_NETWORK_SELECT_DONE = 1 success -> Enters Grace Period (schedules
+        // timeout)
+        Message msg = handler.obtainMessage(1);
+        msg.obj = true;
+        handler.handleMessage(msg);
+
+        // Verify UI remains connecting
+        verify(mockPref, times(1)).setSummary(anyInt());
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isTrue();
+
+        // 3. Simulate delayed registration success (during grace period)
+        callback.invoke(true);
+
+        // Process registration outcome message
+        Message reportMsg = handler.obtainMessage(3); // EVENT_REGISTRATION_CHANGE_REPORTED = 3
+        reportMsg.obj = true;
+        handler.handleMessage(reportMsg);
+
+        // EXPECTATION: UI updates to Connected, progress stops, screen enabled
+        verify(mockPref).setSummary(R.string.network_connected);
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
+        assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
+
+        // 4. Force post late timeout (simulating a timeout event that was in flight)
+        Message timeoutMsg = handler.obtainMessage(2);
+        handler.handleMessage(timeoutMsg);
+
+        // ASSERT: Late timeout does not overwrite success
+        verify(mockPref, never()).setSummary(R.string.network_could_not_connect);
+    }
+
+    @Test
+    @UiThreadTest
+    public void testOnDestroyView_clearsJobsAndTimeouts() throws Exception {
+        Job mockJob = mock(Job.class);
+        when(mNetworkSelectRepository.launchWaitForRegistrationChange(
+                any(), eq("12345"), any())).thenReturn(mockJob);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        // 1. Click preference (creates job)
+        mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+
+        java.lang.reflect.Field jobField =
+                NetworkSelectSettings.class.getDeclaredField("mRegistrationChangeJob");
+        jobField.setAccessible(true);
+        Job activeJobBefore = (Job) jobField.get(mNetworkSelectSettings);
+        assertThat(activeJobBefore).isNotNull();
+
+        // 2. Trigger onDestroyView
+        mNetworkSelectSettings.onDestroyView();
+
+        // EXPECTATION: job cancelled, reference nulled, timeout cleared
+        verify(mockJob).cancel(null);
+        Job activeJobAfter = (Job) jobField.get(mNetworkSelectSettings);
+        assertThat(activeJobAfter).isNull();
     }
 }

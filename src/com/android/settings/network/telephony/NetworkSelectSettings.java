@@ -32,6 +32,7 @@ import android.telephony.SignalStrength;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.telephony.satellite.SatelliteManager;
+import android.text.TextUtils;
 import android.util.Log;
 import android.view.View;
 
@@ -39,6 +40,7 @@ import androidx.annotation.Keep;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
 
@@ -74,7 +76,23 @@ public class NetworkSelectSettings extends DashboardFragment {
 
     private static final String TAG = "NetworkSelectSettings";
 
-    private static final int EVENT_SET_NETWORK_SELECTION_MANUALLY_DONE = 1;
+    // Standard states representing the execution outcome of an asynchronous operation.
+    private static final int STATE_IDLE = 0;
+    private static final int STATE_RUNNING = 1;
+    private static final int STATE_SUCCEEDED = 2;
+    private static final int STATE_FAILED = 3;
+
+    private static final int EVENT_MANUAL_NETWORK_SELECT_DONE = 1;
+    private static final int EVENT_WAIT_FOR_REGISTRATION_TIMEOUT = 2;
+    private static final int EVENT_REGISTRATION_CHANGE_REPORTED = 3;
+
+    // Grace period allowed for cellular registration outcome reporting after the manual network
+    // selection mode setting RIL call completes. Under the modern HAL contract, RIL setting
+    // blocks until camping finishes, meaning the final registration event should already be
+    // reported by RIL completion. However, because Telephony Binder callbacks execute on
+    // separate threads, we provide a 1-second grace window to absorb any transient event
+    // delivery sequencing delays/races.
+    private static final long REGISTRATION_GRACE_PERIOD_MS = 1000;
 
     private static final String PREF_KEY_NETWORK_OPERATORS = "network_operators_preference";
 
@@ -100,8 +118,26 @@ public class NetworkSelectSettings extends DashboardFragment {
     private NetworkScanRepository mNetworkScanRepository;
     @Nullable
     private Job mNetworkScanJob = null;
+    @Nullable
+    private Job mRegistrationChangeJob = null;
 
     private NetworkSelectRepository mNetworkSelectRepository;
+
+    /**
+     * The state of the manual network selection RIL command setting execution.
+     * Transitions from {@link #STATE_IDLE} to {@link #STATE_RUNNING} during background
+     * execution, and terminates at either {@link #STATE_SUCCEEDED}
+     * or {@link #STATE_FAILED}.
+     */
+    private int mManualSelectionState = STATE_IDLE;
+
+    /**
+     * The state of the asynchronous cellular WWAN registration camping monitor.
+     * Transitions from {@link #STATE_IDLE} to {@link #STATE_RUNNING} while actively
+     * listening to updates, and terminates at either {@link #STATE_SUCCEEDED}
+     * or {@link #STATE_FAILED}.
+     */
+    private int mRegistrationState = STATE_IDLE;
 
     @Override
     public void onCreate(Bundle icicle) {
@@ -138,7 +174,17 @@ public class NetworkSelectSettings extends DashboardFragment {
         mCarrierConfigManager.registerCarrierConfigChangeListener(mNetworkScanExecutor,
                 mCarrierConfigChangeListener);
         mNetworkScanRepository = new NetworkScanRepository(context, mSubId);
-        mNetworkSelectRepository = new NetworkSelectRepository(context, mSubId);
+        mNetworkSelectRepository = getNetworkSelectRepository(context, mSubId);
+    }
+
+    @VisibleForTesting
+    protected NetworkSelectRepository getNetworkSelectRepository(Context context, int subId) {
+        return new NetworkSelectRepository(context, subId);
+    }
+
+    @VisibleForTesting
+    protected LifecycleOwner getLifecycleOwner() {
+        return getViewLifecycleOwner();
     }
 
     @Keep
@@ -205,7 +251,7 @@ public class NetworkSelectSettings extends DashboardFragment {
                 com.android.settingslib.widget.progressbar.R.layout.progress_header
         ).findViewById(com.android.settingslib.widget.progressbar.R.id.progress_bar_animation);
         mNetworkSelectRepository.launchUpdateNetworkRegistrationInfo(
-                getViewLifecycleOwner(),
+                getLifecycleOwner(),
                 (info) -> {
                     forceUpdateConnectedPreferenceCategory(info);
                     return Unit.INSTANCE;
@@ -215,7 +261,7 @@ public class NetworkSelectSettings extends DashboardFragment {
 
     private void launchNetworkScan() {
         setProgressBarVisible(true);
-        mNetworkScanJob = mNetworkScanRepository.launchNetworkScan(getViewLifecycleOwner(),
+        mNetworkScanJob = mNetworkScanRepository.launchNetworkScan(getLifecycleOwner(),
                 (networkScanResult) -> {
                     if (isPreferenceScreenEnabled() && !isFinishingOrDestroyed()) {
                         scanResultHandler(networkScanResult);
@@ -237,6 +283,18 @@ public class NetworkSelectSettings extends DashboardFragment {
                 : new ArrayList<>();
     }
 
+    /**
+     * Handles manual network preference item clicks.
+     *
+     * Closes outstanding background network searches, clears current registration tracking
+     * monitors, sets up execution states to {@link #STATE_RUNNING}, and launches both:
+     * 1. The asynchronous coroutines task
+     *    {@link NetworkSelectRepository#launchWaitForRegistrationChange}
+     *    to monitor cellular attachment updates.
+     * 2. The background thread RIL request
+     *    {@link TelephonyManager#setNetworkSelectionModeManual}
+     *    to set manual selection on the modem.
+     */
     @Override
     public boolean onPreferenceTreeClick(Preference preference) {
         if (preference == mSelectedPreference) {
@@ -253,6 +311,13 @@ public class NetworkSelectSettings extends DashboardFragment {
             mNetworkScanJob.cancel(null);
             mNetworkScanJob = null;
         }
+        if (mRegistrationChangeJob != null) {
+            mRegistrationChangeJob.cancel(null);
+            mRegistrationChangeJob = null;
+        }
+        mManualSelectionState = STATE_RUNNING;
+        mRegistrationState = STATE_RUNNING;
+        mHandler.removeMessages(EVENT_WAIT_FOR_REGISTRATION_TIMEOUT);
 
         // Refresh the last selected item in case users reselect network.
         clearPreferenceSummary();
@@ -272,9 +337,28 @@ public class NetworkSelectSettings extends DashboardFragment {
         enablePreferenceScreen(false);
 
         final OperatorInfo operator = mSelectedPreference.getOperatorInfo();
+        if (operator == null || TextUtils.isEmpty(operator.getOperatorNumeric())) {
+            Log.e(TAG, "onPreferenceTreeClick: OperatorInfo is "
+                    + (operator == null ? "null" : "empty"));
+            setProgressBarVisible(false);
+            enablePreferenceScreen(true);
+            return false;
+        }
+        final String expectedPlmn = operator.getOperatorNumeric();
+        mRegistrationChangeJob = mNetworkSelectRepository
+                .launchWaitForRegistrationChange(
+                        getLifecycleOwner(),
+                        expectedPlmn,
+                        (success) -> {
+                            final Message msg = mHandler.obtainMessage(
+                                    EVENT_REGISTRATION_CHANGE_REPORTED);
+                            msg.obj = success;
+                            msg.sendToTarget();
+                            return Unit.INSTANCE;
+                        });
         ThreadUtils.postOnBackgroundThread(() -> {
             final Message msg = mHandler.obtainMessage(
-                    EVENT_SET_NETWORK_SELECTION_MANUALLY_DONE);
+                    EVENT_MANUAL_NETWORK_SELECT_DONE);
             msg.obj = mTelephonyManager.setNetworkSelectionModeManual(
                     operator, true /* persistSelection */);
             msg.sendToTarget();
@@ -302,22 +386,67 @@ public class NetworkSelectSettings extends DashboardFragment {
         @Override
         public void handleMessage(Message msg) {
             switch (msg.what) {
-                case EVENT_SET_NETWORK_SELECTION_MANUALLY_DONE:
+                case EVENT_MANUAL_NETWORK_SELECT_DONE:
                     final boolean isSucceed = (boolean) msg.obj;
-                    setProgressBarVisible(false);
-                    enablePreferenceScreen(true);
+                    mManualSelectionState = isSucceed ? STATE_SUCCEEDED : STATE_FAILED;
 
-                    if (mSelectedPreference != null) {
-                        mSelectedPreference.setSummary(isSucceed
-                                ? R.string.network_connected
-                                : R.string.network_could_not_connect);
+                    if (!isSucceed) {
+                        cancelRegistrationChangeJob();
+                        mRegistrationState = STATE_FAILED;
+                        updateFinalUiOutcome(false);
                     } else {
-                        Log.e(TAG, "No preference to update!");
+                        switch (mRegistrationState) {
+                            case STATE_SUCCEEDED -> updateFinalUiOutcome(true);
+                            case STATE_FAILED -> updateFinalUiOutcome(false);
+                            case STATE_RUNNING -> mHandler.sendEmptyMessageDelayed(
+                                    EVENT_WAIT_FOR_REGISTRATION_TIMEOUT,
+                                    REGISTRATION_GRACE_PERIOD_MS);
+                        }
+                    }
+                    break;
+
+                case EVENT_REGISTRATION_CHANGE_REPORTED:
+                    final boolean isRegistered = (boolean) msg.obj;
+                    mRegistrationState = isRegistered ? STATE_SUCCEEDED : STATE_FAILED;
+
+                    if (mManualSelectionState == STATE_SUCCEEDED) {
+                        mHandler.removeMessages(EVENT_WAIT_FOR_REGISTRATION_TIMEOUT);
+                        updateFinalUiOutcome(isRegistered);
+                    }
+                    break;
+
+                case EVENT_WAIT_FOR_REGISTRATION_TIMEOUT:
+                    if (mRegistrationState == STATE_RUNNING) {
+                        mRegistrationState = STATE_FAILED;
+                        cancelRegistrationChangeJob();
+                        updateFinalUiOutcome(false);
                     }
                     break;
             }
         }
     };
+
+    private void updateFinalUiOutcome(boolean success) {
+        setProgressBarVisible(false);
+        enablePreferenceScreen(true);
+        if (mSelectedPreference != null) {
+            mSelectedPreference.setSummary(success
+                    ? R.string.network_connected
+                    : R.string.network_could_not_connect);
+        } else {
+            Log.e(TAG, "No preference to update!");
+        }
+        mManualSelectionState = STATE_IDLE;
+        mRegistrationState = STATE_IDLE;
+        mRegistrationChangeJob = null;
+    }
+
+    private void cancelRegistrationChangeJob() {
+        if (mRegistrationChangeJob != null) {
+            mRegistrationChangeJob.cancel(null);
+            mRegistrationChangeJob = null;
+        }
+    }
 
     /* We do not want to expose carrier satellite plmns to the user when manually scan the
        cellular network. Therefore, it is needed to filter out satellite plmns from current cell
@@ -494,6 +623,21 @@ public class NetworkSelectSettings extends DashboardFragment {
         mStatusMessagePreference.setTitle(messageId);
         mPreferenceCategory.removeAll();
         mPreferenceCategory.addPreference(mStatusMessagePreference);
+    }
+
+    @Override
+    public void onDestroyView() {
+        if (mNetworkScanJob != null) {
+            mNetworkScanJob.cancel(null);
+            mNetworkScanJob = null;
+        }
+        cancelRegistrationChangeJob();
+        mManualSelectionState = STATE_IDLE;
+        mRegistrationState = STATE_IDLE;
+        mHandler.removeMessages(EVENT_MANUAL_NETWORK_SELECT_DONE);
+        mHandler.removeMessages(EVENT_REGISTRATION_CHANGE_REPORTED);
+        mHandler.removeMessages(EVENT_WAIT_FOR_REGISTRATION_TIMEOUT);
+        super.onDestroyView();
     }
 
     @Override

@@ -28,9 +28,11 @@ import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
+import android.text.TextUtils;
 
 import androidx.annotation.Nullable;
 
+import com.android.settings.R;
 import com.android.settings.network.SubscriptionUtil;
 import com.android.settingslib.utils.ThreadUtils;
 
@@ -200,6 +202,27 @@ public class AutoManagedSimPinHelper {
         }
 
         return info.getSubscriptionId();
+    }
+
+    /** Gets the display name for the given subscription, and includes fallback logic if empty. */
+    public static CharSequence getSubscriptionName(
+            Context context, @Nullable SubscriptionInfo info, int slotIndex) {
+        if (info != null) {
+            // 1. Try getDisplayName
+            CharSequence displayName = info.getDisplayName();
+            if (!TextUtils.isEmpty(displayName)) {
+                return displayName;
+            }
+
+            // 2. Try getCarrierName
+            CharSequence carrierName = info.getCarrierName();
+            if (!TextUtils.isEmpty(carrierName)) {
+                return carrierName;
+            }
+        }
+
+        // 3. Fallback title if info is null, or both names are unavailable
+        return context.getString(R.string.sim_editor_title, slotIndex + 1);
     }
 
     /**

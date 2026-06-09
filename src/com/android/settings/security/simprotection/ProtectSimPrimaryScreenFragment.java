@@ -21,7 +21,6 @@ import android.content.Context;
 import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
-import android.text.TextUtils;
 import android.util.Log;
 import android.view.View;
 
@@ -177,26 +176,8 @@ public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
                 getContext().getSystemService(SubscriptionManager.class);
         SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
 
-        category.setTitle(getSubscriptionName(info, slotIndex));
+        category.setTitle(
+                AutoManagedSimPinHelper.getSubscriptionName(getContext(), info, slotIndex));
         category.setVisible(true);
-    }
-
-    private CharSequence getSubscriptionName(SubscriptionInfo info, int slotIndex) {
-        if (info != null) {
-            // 1. Try getDisplayName
-            CharSequence displayName = info.getDisplayName();
-            if (!TextUtils.isEmpty(displayName)) {
-                return displayName;
-            }
-
-            // 2. Try getCarrierName
-            CharSequence carrierName = info.getCarrierName();
-            if (!TextUtils.isEmpty(carrierName)) {
-                return carrierName;
-            }
-        }
-
-        // 3. Fallback title if info is null, or both names are unavailable
-        return getContext().getResources().getString(R.string.sim_editor_title, slotIndex + 1);
     }
 }
