@@ -910,6 +910,7 @@
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": [
+        "The device must have a work profile.",
         "The device must have a work profile."
       ]
     },
@@ -3956,6 +3957,49 @@
           "Long press power for Assistant must be enabled.",
           "Requires that long pressing the power button can be configured for Assistant",
           "The device must support multiple long press power durations."
+        ]
+      }
+    },
+    {
+      "screenKey": "managed_profile_settings_screen",
+      "prefKey": "contacts_search",
+      "type": "AnyBoolean",
+      "purpose": "Whether work apps should show up alongside personal apps in the search functionality.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile.",
+          "Whether the functionality of work apps showing up in search is available or not."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requirements for toggling whether work apps show up in personal apps search.",
+          "The device must have a work profile.",
+          "Whether the functionality of work apps showing up in search is available or not."
+        ]
+      }
+    },
+    {
+      "screenKey": "managed_profile_settings_screen",
+      "prefKey": "work_mode",
+      "type": "AnyBoolean",
+      "purpose": "Whether to pause work apps.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile."
         ]
       }
     },
