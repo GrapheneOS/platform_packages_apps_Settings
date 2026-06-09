@@ -22,7 +22,6 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
-import com.android.hardware.input.Flags.FLAG_ENABLE_COLOR_INVERSION_KEY_GESTURES
 import com.android.hardware.input.Flags.FLAG_ENABLE_SELECT_TO_SPEAK_KEY_GESTURES
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
@@ -188,10 +187,7 @@ class EditKeyboardShortcutControllerTest {
     }
 
     @Test
-    @EnableFlags(
-        FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS,
-        FLAG_ENABLE_COLOR_INVERSION_KEY_GESTURES,
-    )
+    @EnableFlags(FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS)
     fun bindData_colorInversionTarget_withFlagsEnabled_showsItem() {
         val target = COLOR_INVERSION_COMPONENT_NAME.flattenToString()
         val controller = createController(setOf(target))

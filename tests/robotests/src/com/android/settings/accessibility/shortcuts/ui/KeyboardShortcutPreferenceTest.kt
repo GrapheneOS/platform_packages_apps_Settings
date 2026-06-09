@@ -199,7 +199,6 @@ class KeyboardShortcutPreferenceTest {
     @Test
     @EnableFlags(
         com.android.server.accessibility.Flags.FLAG_ENABLE_KEY_GESTURE_SHORTCUT_SETTINGS,
-        com.android.hardware.input.Flags.FLAG_ENABLE_COLOR_INVERSION_KEY_GESTURES,
     )
     fun isAvailable_whenTargetIsColorInversion_returnsTrue() {
         preference =

@@ -109,8 +109,7 @@ class KeyboardShortcutPreference(context: Context, targets: Set<String>) :
         return targetsContainsMagnification() ||
             targetsContainsVoiceAccess(context) ||
             targetsContainsScreenReader(context) ||
-            (com.android.hardware.input.Flags.enableColorInversionKeyGestures() &&
-                targetsContainsColorInversion()) ||
+            targetsContainsColorInversion() ||
             (com.android.hardware.input.Flags.enableSelectToSpeakKeyGestures() &&
                 targetsContainsSelectToSpeak(context))
     }
