@@ -80,7 +80,7 @@ open class DisplayScreen :
             ) order -200 +=
                 {
                     +BrightnessLevelPreference()
-                    if (Flags.catalystScreenBrightnessMode()) +AutoBrightnessScreen.KEY
+                    +AutoBrightnessScreen.KEY
                 }
             +Category(
                 "category_lock_display",
