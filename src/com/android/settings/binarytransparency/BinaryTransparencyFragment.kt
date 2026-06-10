@@ -52,6 +52,7 @@ class BinaryTransparencyFragment() : DashboardFragment() {
 
     override fun onAttach(context: Context) {
         super.onAttach(context)
+        use(ExpandableOptionsPreferenceController::class.java).init(viewModel)
 
         lifecycleScope.launch { setFooterPreference() }
         lifecycleScope.launch {
@@ -81,7 +82,7 @@ class BinaryTransparencyFragment() : DashboardFragment() {
                 // No-op or placeholder logic if desired
             }
             is BinaryTransparencyUiState.Success -> {
-                displayBuildInformation(state.buildInformation, state.expandableInformation)
+                setDeviceInformationPreference(state.buildInformation)
             }
             is BinaryTransparencyUiState.Error -> {
                 when (state.errorType) {
@@ -121,17 +122,6 @@ class BinaryTransparencyFragment() : DashboardFragment() {
 
             dialog.show()
         }
-    }
-
-    private fun displayBuildInformation(
-        buildInformation: Map<AttestedBuildInformation, String?>,
-        expandableInformation: Map<String, OptionData>,
-    ) {
-        use(ExpandableOptionsPreferenceController::class.java)
-            .setExpandableInformation(expandableInformation)
-
-        use(ExpandableOptionsPreferenceController::class.java).displayPreference(preferenceScreen)
-        setDeviceInformationPreference(buildInformation)
     }
 
     private fun setDeviceInformationPreference(buildInfo: Map<AttestedBuildInformation, String?>) {
