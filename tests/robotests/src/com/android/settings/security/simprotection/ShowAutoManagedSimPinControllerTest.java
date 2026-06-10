@@ -19,6 +19,7 @@ package com.android.settings.security.simprotection;
 import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.DISABLED_DEPENDENT_SETTING;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -76,6 +77,7 @@ public class ShowAutoManagedSimPinControllerTest {
                 .thenReturn(info);
 
         when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
+        when(mTelephonyManager.isIccLockEnabled()).thenReturn(true);
 
         mController = new ShowAutoManagedSimPinController(mContext, "key");
         mController.init(0, null);
@@ -97,5 +99,15 @@ public class ShowAutoManagedSimPinControllerTest {
                 .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void getAvailabilityStatus_mainToggleOff_returnsConditionallyUnavailable() {
+        when(mTelephonyManager.isIccLockEnabled()).thenReturn(false);
+        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
+                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 }
