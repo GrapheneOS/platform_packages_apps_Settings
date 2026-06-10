@@ -157,7 +157,7 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                         summary = context.getString(optionData.explanationResId)
                     }
                 )
-            } else if (expandableOption != ExpandableOptions.CERTIFIED_ANDROID_BUILD) {
+            } else {
                 expandablePreferences.addPreference(preferenceGroup)
                 preferenceGroup.summary =
                     context.getString(R.string.abt_device_no_information_available)
