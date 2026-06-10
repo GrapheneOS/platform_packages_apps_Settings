@@ -27,7 +27,29 @@
   <!-- TODO(b/498739337): Add status card here. -->
   <PreferenceCategory
       android:key="abt_expandable_preference_category"
-      app:controller="com.android.settings.binarytransparency.ExpandableOptionsPreferenceController" />
+      app:controller="com.android.settings.binarytransparency.ExpandableOptionsPreferenceController">
+
+      <com.android.settingslib.widget.ExpandablePreference
+          android:key="abt_official_certified_build_preference_group"
+          android:title="@string/abt_official_certified_android_build_title"
+          android:summary="@string/abt_device_no_information_available" />
+
+      <com.android.settingslib.widget.ExpandablePreference
+          android:key="abt_build_prevalence_preference_group"
+          android:title="@string/abt_build_prevalence_title"
+          android:summary="@string/abt_device_no_information_available" />
+
+      <com.android.settingslib.widget.ExpandablePreference
+          android:key="abt_bootloader_locked_preference_group"
+          android:title="@string/abt_bootloader_locked_title"
+          android:summary="@string/abt_device_no_information_available" />
+
+      <com.android.settingslib.widget.ExpandablePreference
+          android:key="abt_boot_state_preference_group"
+          android:title="@string/abt_boot_state_title"
+          android:summary="@string/abt_device_no_information_available" />
+
+  </PreferenceCategory>
 
   <PreferenceCategory
       android:key="abt_verify_another_device_preference_category"
