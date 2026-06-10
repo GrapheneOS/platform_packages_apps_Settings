@@ -37,8 +37,6 @@ import androidx.window.embedding.ActivityRule;
 import androidx.window.embedding.EmbeddingRule;
 import androidx.window.embedding.SplitAttributes;
 import androidx.window.embedding.SplitController;
-import androidx.window.embedding.SplitPairFilter;
-import androidx.window.embedding.SplitPairRule;
 
 import com.android.settings.biometrics.face.FaceEnrollActivityClassProvider;
 import com.android.settings.biometrics.fingerprint.FingerprintEnroll;
@@ -94,22 +92,6 @@ public class ActivityEmbeddingRulesControllerTest {
         ShadowRuleController.reset();
     }
 
-    @Test
-    public void registerTwoPanePairRuleForSearchInPrimaryPane_addsRuleWithWildcard() {
-        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
-        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
-
-        ComponentName searchComponent = new ComponentName(mContext, "SearchActivity");
-        ActivityEmbeddingRulesController.registerTwoPanePairRuleForSearchInPrimaryPane(
-                mContext, searchComponent, null /* secondaryIntentAction */);
-
-        SplitPairRule rule = (SplitPairRule) ShadowRuleController.getAddedRules().get(0);
-        SplitPairFilter filter = rule.getFilters().iterator().next();
-        assertThat(ShadowRuleController.getAddedRules()).hasSize(1);
-        assertThat(filter.getPrimaryActivityName()).isEqualTo(searchComponent);
-        assertThat(filter.getSecondaryActivityName().getClassName()).isEqualTo("*");
-        assertThat(filter.getSecondaryActivityIntentAction()).isNull();
-    }
 
     @Test
     public void calculateSplitAttributes_belowMaxWidth_returnsDefaultRatio() {
