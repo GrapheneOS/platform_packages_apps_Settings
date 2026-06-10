@@ -17,6 +17,7 @@
 package com.android.settings.safetycenter.ui.applock
 
 import android.app.Application
+import android.app.KeyguardManager
 import android.content.Context
 import android.os.Build
 import android.os.UserHandle
@@ -74,13 +75,18 @@ constructor(
     },
 ) : BasePreferenceController(context, preferenceKey), LifecycleEventObserver {
 
+    private val keyguardManager by lazy { mContext.getSystemService(KeyguardManager::class.java) }
+
+    private val isDeviceSecure: Boolean
+        get() = keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
+
     // Map of preference key ([APP_LOCK_PREFIX] + packageName) to preference. The key is defined by
     // getAppLockPreferenceKey() method.
     private val appPreferences = mutableMapOf<String, SwitchPreferenceCompat>()
     private val supportedAppFilter = AppLockSupportedAppFilter()
     private val enabledAndAlphaComparator = AppLockEnabledAndAlphaComparator()
 
-    internal val packageMonitor: PackageMonitor = AppLockPackageMonitor()
+    internal var packageMonitor: PackageMonitor? = null
     private val sessionCallbacks = AppSessionCallbacks()
     private var session: ApplicationsState.Session? = null
 
@@ -96,55 +102,87 @@ constructor(
         appsCategory = screen.findPreference(KEY_APPS_CATEGORY)
         seeAllPref = screen.findPreference(KEY_SEE_ALL_PREF)
         zeroStatePref = screen.findPreference(KEY_ZERO_STATE_PREF)
-        appsCategory?.isVisible = false
-        seeAllPref?.isVisible = false
-        zeroStatePref?.isVisible = false
+        hideUi()
     }
 
     override fun onStateChanged(source: LifecycleOwner, event: Lifecycle.Event) {
         when (event) {
             Lifecycle.Event.ON_START -> {
-                if (DEBUG) {
-                    Log.d(TAG, "onStateChanged: ON_START")
-                }
-                // TODO(b/509861054): If device is insecure, do not load apps and hide category/zero
-                // state.
-                packageMonitor.register(mContext, mContext.mainLooper, false)
-                if (session == null) {
-                    session = applicationsState.newSession(sessionCallbacks, source.lifecycle)
-                }
+                logDebug("onStateChanged: ON_START")
+                updateSecurityState(source, "onStateChanged: ON_START", shouldRefresh = false)
             }
             Lifecycle.Event.ON_RESUME -> {
-                if (DEBUG) {
-                    Log.d(TAG, "onStateChanged: ON_RESUME")
-                }
+                logDebug("onStateChanged: ON_RESUME")
                 if (hasPaused) {
-                    refreshUi()
+                    updateSecurityState(source, "onStateChanged: ON_RESUME", shouldRefresh = true)
                     hasPaused = false
                 }
             }
             Lifecycle.Event.ON_PAUSE -> {
-                if (DEBUG) {
-                    Log.d(TAG, "onStateChanged: ON_PAUSE")
-                }
+                logDebug("onStateChanged: ON_PAUSE")
                 hasPaused = true
             }
             Lifecycle.Event.ON_STOP -> {
-                if (DEBUG) {
-                    Log.d(TAG, "onStateChanged: ON_STOP")
-                }
-                packageMonitor.unregister()
+                logDebug("onStateChanged: ON_STOP")
+                unregisterPackageMonitor()
             }
             Lifecycle.Event.ON_DESTROY -> {
                 appPreferences.clear()
+                // Note: session is automatically destroyed by its own lifecycle observer.
             }
             else -> {}
         }
     }
 
+    private fun updateSecurityState(
+        lifecycleOwner: LifecycleOwner,
+        logMsg: String,
+        shouldRefresh: Boolean,
+    ) {
+        if (isDeviceSecure) {
+            initializeIfNeeded(lifecycleOwner)
+            if (shouldRefresh) {
+                refreshUi()
+            }
+        } else {
+            logDebug("$logMsg: device is insecure, hiding UI")
+            hideUi()
+            unregisterPackageMonitor()
+            destroySession()
+        }
+    }
+
+    private fun initializeIfNeeded(lifecycleOwner: LifecycleOwner) {
+        logDebug("initializeIfNeeded called")
+        if (packageMonitor == null) {
+            packageMonitor =
+                AppLockPackageMonitor().apply { register(mContext, mContext.mainLooper, false) }
+        }
+        if (session == null) {
+            session = applicationsState.newSession(sessionCallbacks, lifecycleOwner.lifecycle)
+        }
+    }
+
+    private fun unregisterPackageMonitor() {
+        logDebug("unregisterPackageMonitor called")
+        packageMonitor?.unregister()
+        packageMonitor = null
+    }
+
+    private fun destroySession() {
+        logDebug("destroySession called")
+        // Manually destroy the session to remove it from ApplicationsState's active sessions.
+        // This is necessary when we want to stop the session early (e.g. device becomes insecure)
+        // before the lifecycle owner is destroyed.
+        session?.onDestroy()
+        session = null
+    }
+
     private fun refreshUi() {
-        if (DEBUG) {
-            Log.d(TAG, "refreshUi called")
+        logDebug("refreshUi called")
+        if (!isDeviceSecure) {
+            logDebug("refreshUi: device is insecure, skipping rebuild")
+            return
         }
         session?.rebuild(supportedAppFilter, enabledAndAlphaComparator, /* foreground= */ false)
     }
@@ -157,9 +195,7 @@ constructor(
         val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
         recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
         val loadedRecentApps = recentAppStatsMixin.recentApps
-        if (DEBUG) {
-            Log.d(TAG, "loadAndFilterApps: loadedRecentApps count = ${loadedRecentApps.size}")
-        }
+        logDebug("loadAndFilterApps: loadedRecentApps count = ${loadedRecentApps.size}")
 
         val displayAppsList = mutableListOf<ApplicationsState.AppEntry>()
         // Set of package names of apps already added to the display list, used to prevent duplicate
@@ -208,13 +244,22 @@ constructor(
         )
     }
 
+    private fun hideUi() {
+        appsCategory?.isVisible = false
+        zeroStatePref?.isVisible = false
+        seeAllPref?.isVisible = false
+    }
+
     @MainThread
     private fun displayAppsAndShowCategory(
         appsList: List<ApplicationsState.AppEntry>,
         totalAppCount: Int,
     ) {
-        appsCategory?.isVisible = false
-        zeroStatePref?.isVisible = false
+        hideUi()
+        if (!isDeviceSecure) {
+            logDebug("displayAppsAndShowCategory: device is insecure, skipping display")
+            return
+        }
         bindAppPreferences(appsList, totalAppCount)
         val isEmpty = appsList.isEmpty()
         zeroStatePref?.isVisible = isEmpty
@@ -358,8 +403,10 @@ constructor(
      */
     private inner class AppSessionCallbacks : ApplicationsState.Callbacks {
         override fun onRebuildComplete(apps: ArrayList<ApplicationsState.AppEntry>?) {
-            if (DEBUG) {
-                Log.d(TAG, "onRebuildComplete: apps count = ${apps?.size ?: 0}")
+            logDebug("onRebuildComplete: apps count = ${apps?.size ?: 0}")
+            if (!isDeviceSecure) {
+                logDebug("onRebuildComplete: device is insecure, skipping rebuild processing")
+                return
             }
             backgroundExecutor.execute {
                 val displayApps = loadAndFilterApps(apps ?: emptyList())
@@ -371,9 +418,7 @@ constructor(
         }
 
         override fun onLoadEntriesCompleted() {
-            if (DEBUG) {
-                Log.d(TAG, "onLoadEntriesCompleted called")
-            }
+            logDebug("onLoadEntriesCompleted called")
             refreshUi()
         }
 
@@ -392,6 +437,12 @@ constructor(
 
     private fun getAppLockPreferenceKey(packageName: String): String {
         return APP_LOCK_PREFIX + packageName
+    }
+
+    private fun logDebug(msg: String) {
+        if (DEBUG) {
+            Log.d(TAG, msg)
+        }
     }
 
     /**
