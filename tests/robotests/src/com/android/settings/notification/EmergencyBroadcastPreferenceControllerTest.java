@@ -183,4 +183,14 @@ public class EmergencyBroadcastPreferenceControllerTest {
 
         assertThat(mController.getSummary().toString()).isEmpty();
     }
+    @Test
+    public void getSummary_providerThrowsIllegalArgumentException_shouldReturnEmptyString() {
+        when(mContext.getContentResolver().call(
+                eq("cellbroadcasts-app"),
+                eq("get_preference"),
+                eq("enable_alerts_master_toggle"),
+                any())).thenThrow(new IllegalArgumentException());
+
+        assertThat(mController.getSummary().toString()).isEmpty();
+    }
 }
