@@ -10970,6 +10970,11 @@
     <string name="abt_verify_step5_subtitle">Compare the device information below with those on your other device to make sure they match.</string>
     <!-- [CHAR LIMIT=NONE] Warning for step 5. -->
     <string name="abt_verify_step5_warning">If the information on both devices do not match, this device may be using an unsafe version of Android with security risks.</string>
+
+    <!-- [CHAR LIMIT=NONE] Title for scanned fragment. -->
+    <string name="abt_verify_scanned_fragment_title">Send device information?</string>
+    <!-- [CHAR LIMIT=NONE] Primary button text for scanned fragment. -->
+    <string name="abt_verify_scanned_fragment_primary_button_text">Send</string>
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->
