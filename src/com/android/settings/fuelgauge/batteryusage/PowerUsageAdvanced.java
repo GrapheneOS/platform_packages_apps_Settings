@@ -31,10 +31,14 @@ import android.os.UserHandle;
 import android.provider.SearchIndexableResource;
 import android.util.Log;
 import android.util.Pair;
+import android.view.Menu;
+import android.view.MenuInflater;
+import android.view.MenuItem;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+import androidx.core.view.MenuProvider;
 import androidx.loader.app.LoaderManager;
 import androidx.loader.content.Loader;
 import androidx.preference.PreferenceGroup;
@@ -80,6 +84,7 @@ public class PowerUsageAdvanced extends PowerUsageBase {
             new BatteryLevelDataLoaderCallbacks();
 
     private PreferenceGroup mBatteryAdvanceInfoPreferenceGroup;
+    private MenuProvider mMenuProvider;
     private boolean mIsChartDataLoaded = false;
     private long mStartTimestampMs;
 
@@ -180,6 +185,9 @@ public class PowerUsageAdvanced extends PowerUsageBase {
             getContext()
                     .getContentResolver()
                     .registerContentObserver(uri, /*notifyForDescendants*/ true, mBatteryObserver);
+        }
+        if (mBatteryAdvanceInfoController != null) {
+            addMenu();
         }
     }
 
@@ -317,6 +325,30 @@ public class PowerUsageAdvanced extends PowerUsageBase {
 
     @VisibleForTesting boolean isFragmentReady() {
         return isVisible() || isResumed();
+    }
+
+    private void addMenu() {
+        if (mMenuProvider != null) {
+            return;
+        }
+
+        mMenuProvider = new MenuProvider() {
+            @Override
+            public void onCreateMenu(@NonNull Menu menu, @NonNull MenuInflater menuInflater) {
+                menu.add(Menu.NONE, Menu.FIRST, /*order=*/ 0, R.string.battery_advance_info_menu);
+            }
+
+            @Override
+            public boolean onMenuItemSelected(@NonNull MenuItem menuItem) {
+                if (menuItem.getItemId() == Menu.FIRST) {
+                    FeatureFactory.getFeatureFactory().getPowerUsageFeatureProvider()
+                            .launchBatteryAdvanceInfoMenu(getContext());
+                    return true;
+                }
+                return false;
+            }
+        };
+        requireActivity().addMenuProvider(mMenuProvider);
     }
 
     private void showBatterySlotChart() {
