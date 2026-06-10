@@ -101,7 +101,13 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             // 3. use the challenge to generate attestation certificate via Android Keystore
             val buildInfo =
                 withContext(Dispatchers.IO) {
-                    val certs = AttestationUtils.generateAttestationCertificate(challengeBytes)
+                    val certs =
+                        try {
+                            AttestationUtils.generateAttestationCertificate(challengeBytes)
+                        } catch (e: Exception) {
+                            Log.e(TAG, "Failed to generate attestation certificate", e)
+                            emptyList()
+                        }
                     Log.i(TAG, "certs size: ${certs.size}")
                     if (certs.isEmpty()) {
                         Log.e(TAG, "Failed to generate attestation certificate")
