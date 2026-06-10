@@ -467,6 +467,8 @@
     <string name="sound_always_show_vibration_icon_purpose" translatable="false">Controls whether a vibration indicator icon appears in the status bar when the device is set to vibrate.</string>
     <string name="system_sounds_and_vibrations_category_purpose" translatable="false">system_sounds_and_vibrations_category</string>
     <string name="volume_controls_category_purpose" translatable="false">volume_controls_category</string>
+    <string name="sound_work_profile_sounds_screen_purpose" translatable="false">Allows users to manage work profile sound settings, including toggling whether to use personal sounds for the work profile, and selecting work-specific ringtones, notifications, and alarm sounds.</string>
+    <string name="work_use_personal_sounds_purpose" translatable="false">Toggle whether the work profile uses the same sound settings (ringtones, notifications, alarms) as the personal profile.</string>
     <string name="special_access_purpose" translatable="false">Provides a dashboard for managing specialized app access privileges, including device administration, notification access, and the ability to modify system settings or access all files.</string>
     <string name="access_switch_purpose" translatable="false">access_switch</string>
     <string name="app_info_header_purpose" translatable="false">app_info_header</string>
