@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Kalendoriaus įvykiai"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Laiko miegoti veiksmų seka"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Vairuojant"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Kelionės viešuoju transportu metu"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Programos nustatymai"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informacija ir nustatymai programoje „<xliff:g id="APP_NAME">%1$s</xliff:g>“"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Tvarko „<xliff:g id="APP_NAME">%1$s</xliff:g>“"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blokuokite dėmesį blaškančius ar trikdančius elementus įrenginyje, kad sutelktumėte dėmesį"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Pašalinkite visus dėmesį blaškančius elementus, kad užtikrintumėte tylią aplinką"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Suasmeninkite įrenginio funkcijas ir nustatymus skirtingiems naudotojams"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Mėgaukitės patogesnėmis kelionėmis viešuoju transportu naudodami automatinius nustatymų koregavimus"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Sumažinkite trikdžius leisdami tik svarbiems žmonėms ir programoms jus pasiekti"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Nustatykite režimą, atitinkantį įprastą tvarkaraštį"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Sinchronizuokite įrenginį su dienos įvykiais"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Valdykite dėmesį"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Perspėjimas"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Uždaryti"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Siųsti atsiliepimą apie šį įrenginį"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Įveskite administratoriaus PIN kodą"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Įjungta"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Išjungta"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"patvirtinimas, skaidrumas, dvejetainė programa, sauga, versija"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Atliekant „Android“ OS patvirtinimą patikrinama, ar įrenginyje veikia oficiali ir saugi „Android“ versija.\n\nJei norite užtikrinti papildomą saugą, galite naudoti patikimą antrą įrenginį, kad atliktumėte nepriklausomą patvirtinimą."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nėra jokios informacijos."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"„Play Protect“ patvirtinimas"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Patvirtinta"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Nepatvirtinta"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"„Play Protect“ sertifikatas"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikuota"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nesertifikuota"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Šis įrenginys išlaikė „Android“ suderinamumo testavimą ir jame galima saugiai vykdyti programas iš „Google“ ir „Google Play“ parduotuvės."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Šis įrenginys neatitiko „Android“ suderinamumo bandymo ir gali būti nesaugus."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Versijos numeris"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plačiai platinama"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nenaudojama plačiai"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Įrenginyje esančią „Android“ versiją naudoja daug kitų įrenginių. Plačiai platinamos versijos dažniausiai būna saugios."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Jūsų konkrečios versijos „Android“ nebendrina daug įrenginių. Tai gali reikšti, kad programinė įranga yra tinkinta arba pasenusi. Rekomenduojama atnaujinti įrenginį."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Paleidyklė"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Užrakinta"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atrakinta"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Automatiškai pasirašyta"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Automatiškai pasirašyto operacinės sistemos paleidimo būsena nurodo operacinę sistemą, kuri buvo pasirašyta naudojant tinkintą raktą, o ne oficialų gamintojo raktą. Tai būdinga tinkintai programinei įrangai, kurią įdiegėte, bet gali kelti riziką, jei asmeniškai jos nepatvirtinote."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Nepatvirtinta"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Nepatvirtinto operacinės sistemos paleidimo būsena rodo, kad įrenginio paleidyklė yra atrakinta, o tai reiškia, kad saugi aparatinė įranga negali patvirtinti operacinės sistemos vientisumo. Atrakintas paleidyklė leidžia modifikuoti sistemos programinę įrangą ir padidina duomenų riziką dėl saugos grėsmių."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nepavyko"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Nepavykusio operacinės sistemos paleidimo būsena rodo, kad įrenginio programinė įranga buvo pakeista, sugadinta arba su ja buvo manipuliuojama. Įrenginys laikomas pažeistu ir gali būti atsisakyta jį paleisti įprastai, siekiant apsaugoti jūsų duomenis."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Patvirtinimas naudojant kitą įrenginį"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Patvirtinto operacinės sistemos paleidimo maiša"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Galite dar kartą patikrinti, ar „Android“ versija yra autentiška, naudodami patikimą antrą įrenginį."</string>
@@ -6227,10 +6234,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Užblokuota (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Visos programos"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Leisti programą"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Užblokuota"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ši programa dabar užblokuota šiame įrenginyje. Jos negalima matyti ar naudoti."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jei užblokuosite šią programą, „Android“ ir kitos programos gali neveikti, kaip numatyta. Atminkite, kad negalite ištrinti šios programos, nes ji buvo iš anksto įdiegta šiame įrenginyje. Užblokavę išjungsite šią programą ir paslėpsite ją įrenginyje."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokuoti programą"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Atšaukti"</string>
@@ -6274,8 +6279,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Vėliau bandykite dar kartą"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Grįžti"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Pasiekiamos programos ir paslaugos"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Tėvų priežiūros programos"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Patvirtinimo metodo pasirinkimas"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Turite patvirtinti, kad esate vienas iš tėvų"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Tapatybės patikra veikia su daugiau programų"</string>

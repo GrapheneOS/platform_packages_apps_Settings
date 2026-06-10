@@ -49,7 +49,6 @@
     <!-- [CHAR LIMIT=NONE] Toast message when non-admin user attempts to launch developer options. -->
     <string name="dev_settings_available_to_admin_only_warning">Only the admin users can access developer settings.</string>
 
-
     <!-- Category headings in left-pane header menu -->
     <skip />
     <!-- Settings main menu category heading. System (Updates, data, accessibility, about phone). [CHAR LIMIT=40] -->
@@ -148,7 +147,6 @@
     <string name="bluetooth_screen_auto_on_title">Automatically turn on tomorrow</string>
     <!-- Summary for bluetooth auto on toggle [CHAR LIMIT=60] -->
     <string name="bluetooth_screen_auto_on_summary">If you turn off Bluetooth, it turns on again the next day</string>
-
 
     <!-- Button to help user to pair right ear of the hearing aid device. It will show when only one of the hearing aid device set is connected. [CHAR LIMIT=20] -->
     <string name="bluetooth_pair_right_ear_button">Pair right ear</string>
@@ -1821,7 +1819,6 @@
     <!-- Footer preference text in the screen lock type picker to indicate which app is requesting a new screen lock [CHAR LIMIT=NONE] -->
     <string name="unlock_footer_none_complexity_requested"><xliff:g id="app_name" example="Gmail">%1$s</xliff:g> recommends a new screen lock</string>
 
-
     <!-- Message shown on the lock screen when the user incorrectly enters their lock and it counts towards the max attempts before their data on the device is wiped. [CHAR LIMIT=NONE] -->
     <string name="lock_failed_attempts_before_wipe">Try again. Attempt <xliff:g id="current_attempts">%1$d</xliff:g> of <xliff:g id="total_attempts">%2$d</xliff:g>.</string>
 
@@ -3369,7 +3366,6 @@
     <!-- HDR brightness screen, summary of the feature. [CHAR LIMIT=NONE] -->
     <string name="hdr_brigtness_text">Brighten and expand the color range and clarity in High Dynamic Range (HDR) images and videos. HDR content will appear brighter.</string>
 
-
     <!-- Sound & display settings screen, setting option name to change screen timeout -->
     <string name="screen_timeout">Screen timeout</string>
     <!-- Sound & display settings screen, setting option summary to change screen timeout -->
@@ -4061,7 +4057,6 @@
     <!-- APNs screen toast message to inform reset default APN settings is completed -->
     <string name="restore_default_apn_completed">Reset default APN settings completed.</string>
 
-
     <!-- Title for a screen containing all device reset options [CHAR LIMIT=50] -->
     <string name="reset_dashboard_title">Reset options</string>
 
@@ -4481,7 +4476,6 @@
     <string name="lockpassword_choose_your_pattern_header_for_biometrics">Set a pattern to use face or fingerprint</string>
     <!-- Title of a screen that asks the user to set up a PIN as a backup for Face or Fingerprint Unlock. If this string can't be translated in 60 characters, please translate "Set a backup PIN". [CHAR LIMIT=60] -->
     <string name="lockpassword_choose_your_pin_header_for_biometrics">Set a PIN to use face or fingerprint</string>
-
 
     <!-- Text for button that the user should tap when they forgot their work profile password [CHAR LIMIT=40] -->
     <string name="lockpassword_forgot_password">Forgot your password?</string>
@@ -5102,7 +5096,6 @@
     <string name="input_setting_bounce_keys_seekbar_desc">Bounce key threshold time</string>
     <!-- Content description for the slow key threshold dialog for custom value seekbar. [CHAR LIMIT=35] -->
     <string name="input_setting_slow_keys_seekbar_desc">Slow key threshold time</string>
-
 
     <!-- Title for the 'Slow keys' preference switch. [CHAR LIMIT=35] -->
     <string name="slow_keys">Slow keys</string>
@@ -9596,6 +9589,12 @@
 
     <!-- App Info > Notifications: Title for section where notifications AI features can be configured [CHAR LIMIT=80]-->
     <string name="notification_ai_features_title">Manage with AI</string>
+    <!-- Title for Status Bar settings screen [CHAR LIMIT=30] -->
+    <string name="status_bar_settings_title">Status bar</string>
+
+    <!-- Summary for Status Bar entry in Notification settings [CHAR LIMIT=NONE] -->
+    <string name="status_bar_settings_summary">Control system and notification icons on status bar</string>
+
 
     <!-- App Info > Notifications: Title for section where notifications summaries can be configured [CHAR LIMIT=80]-->
     <string name="notification_summarization_title">Notification summaries</string>
@@ -14022,10 +14021,8 @@
     <!-- Summary for the top level Privacy Settings [CHAR LIMIT=NONE]-->
     <string name="privacy_dashboard_summary">Permissions, account activity, personal data</string>
 
-
     <!-- Title for the privacy controls page [CHAR LIMIT=30]-->
     <string name="privacy_controls_title">Controls</string>
-
 
     <!-- Label for button in contextual card for users to remove the card [CHAR LIMIT=30] -->
     <string name="contextual_card_dismiss_remove">Remove</string>
@@ -14642,7 +14639,6 @@
     <string name="network_protection_2g_on_alert_dialog_warning_msg">You might not be able to make emergency calls</string>
     <!-- Alert Dialog button text when enable 2g network [CHAR LIMIT=40]-->
     <string name="network_protection_2g_alert_dialog_turn_on_btn">Turn on</string>
-
 
     <!-- Label for All services preference in App info settings [CHAR LIMIT=40] -->
     <string name="app_info_all_services_label">All services</string>
@@ -15503,7 +15499,6 @@
     <string name="supervision_pin_verification_title">Verify you\u2019re a parent</string>
     <!-- Subtitle for supervision PIN verification screen [CHAR LIMIT=60] -->
     <string name="supervision_pin_verification_subtitle">Enter your parental controls PIN</string>
-
 
     <!-- Title on activity to choose PIN for supervision setup [CHAR LIMIT=NONE] -->
     <string name="supervision_choose_your_pin_header">Set a parental controls PIN</string>

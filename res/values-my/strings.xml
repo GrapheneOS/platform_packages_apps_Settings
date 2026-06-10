@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"ပြက္ခဒိန်အစီအစဉ်"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"အိပ်ရာဝင်ချိန် ပုံမှန်အစီအစဉ်"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ကားမောင်းနေစဉ်"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"ကူးပြောင်းနေစဉ်"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"အက်ပ်ဆက်တင်များ"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ရှိ အချက်အလက်နှင့် ဆက်တင်များ"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> က စီမံခန့်ခွဲခြင်း"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"အာရုံစိုက်နိုင်ရန်အတွက် သင့်စက်မှ အာရုံပျံ့စရာ (သို့) အနှောင့်အယှက်များကို ပိတ်ပါ"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"တိတ်ဆိတ်သောပတ်ဝန်းကျင်အတွက် အာရုံပျံ့စရာအားလုံးကို ဖယ်ရှားပါ"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"မတူညီသော အသုံးပြုသူများအတွက် စက်ပစ္စည်းအသုံးပြုမှုနှင့် ဆက်တင်များကို ပုဂ္ဂိုလ်ရေးသီးသန့်လုပ်ပါ"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"အလိုအလျောက် ဆက်တင်ချိန်ညှိမှုများဖြင့် အများသုံးယာဉ်များကို ပိုအဆင်ပြေစွာ စီးနင်းပါ"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"အရေးကြီး ပုဂ္ဂိုလ်နှင့်အက်ပ်များကိုသာ သင့်ထံဆက်သွယ်ခွင့်ပြုခြင်းဖြင့် အနှောင့်အယှက်များ လျှော့ချပါ"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"ပုံမှန်အချိန်ဇယားအတိုင်း လုပ်ဆောင်သည့်မုဒ် သတ်မှတ်ပါ"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"သင့်စက်ပစ္စည်းကို တစ်နေ့တာအစီအစဉ်များနှင့် စင့်ခ်လုပ်ထားပါ"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"သင့်အာရုံစိုက်မှုကို ထိန်းချုပ်ပါ"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"သတိပေးချက်"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"ပိတ်ရန်"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"ဤကိရိယာအတွက် အကြံပြုချက် ပို့ရန်"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"စီမံခန့်ခွဲသူ၏ ပင်နံပါတ်ကို ထည့်ပါ"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ဖွင့်"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ပိတ်"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"အတည်ပြုခြင်း၊ ပွင့်လင်းမြင်သာမှု၊ ဘိုင်နရီ၊ လုံခြုံရေး၊ တည်ဆောက်ပုံ"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS အတည်ပြုချက်သည် သင့်စက်တွင် တရားဝင်ပြီး လုံခြုံသော Android ဗားရှင်းကို သုံးနေကြောင်း စစ်ဆေးသည်။\n\nအပိုဆောင်းလုံခြုံရေးအတွက် သီးခြားအတည်ပြုချက် လုပ်ဆောင်ရန် စိတ်ချရသော ဒုတိယစက်ကို သုံးနိုင်သည်။"</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"အချက်အလက် မရှိပါ။"</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Google Play Protect အတည်ပြုချက်"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"အတည်ပြုထားသည်"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"အတည်ပြုမထားပါ"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Google Play Protect အသိအမှတ်ပြုလက်မှတ်"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"အသိအမှတ်ပြုပြီးဖြစ်သည်"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"အသိအမှတ်ပြုမထားပါ"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်ထားပြီး Google နှင့် Google Play Store မှ အက်ပ်များကို လုံခြုံစွာ လုပ်ဆောင်နိုင်သည်။"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ဤစက်သည် Android ကိုက်ညီမှု စမ်းသပ်ခြင်းကို အောင်မြင်မထားသဖြင့် မလုံခြုံနိုင်ပါ။"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"တည်ဆောက်ပုံအမှတ်"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသည်"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ကျယ်ကျယ်ပြန့်ပြန့် အသုံးပြုမထားပါ"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"သင့်စက်ရှိ Android ဗားရှင်းကို အခြားစက်များစွာက သုံးသည်။ ကျယ်ကျယ်ပြန့်ပြန့် ဖြန့်ဝေထားသော တည်ဆောက်မှုများသည် ပိုမိုလုံခြုံနိုင်ခြေရှိသည်။"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"သင်၏ သီးခြား Android ဗားရှင်းကို စက်များစွာက မမျှဝေပါ။ ၎င်းသည် စိတ်ကြိုက်လုပ်ထားသော (သို့) ခေတ်မမီတော့သော ဆော့ဖ်ဝဲကို အကြံပြုနိုင်သည်။ စက်အပ်ဒိတ်များ အကြံပြုထားသည်။"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"စနစ်စတင်မှု"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"လော့ခ်ချထားသည်"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"လော့ခ်ဖွင့်ထားသည်"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ကိုယ်တိုင်လက်မှတ်ထိုးထားခြင်း"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ကိုယ်တိုင်လက်မှတ်ထိုးထားသော စနစ်စတင်မှုအခြေအနေသည် တရားဝင်ထုတ်လုပ်သူ၏ ကီးအစား စိတ်ကြိုက်ကီးဖြင့် လက်မှတ်ထိုးထားသော လည်ပတ်သည့်စနစ်ကို ဖော်ပြသည်။ ၎င်းသည် သင်ထည့်သွင်းထားသော စိတ်ကြိုက်ဆော့ဖ်ဝဲအတွက် ပုံမှန်ဖြစ်သော်လည်း သင်ကိုယ်တိုင် ခွင့်ပြုမထားပါက အန္တရာယ်ရှိနိုင်သည်။"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"အတည်မပြုရသေးပါ"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"အတည်ပြုမထားသော စနစ်စတင်မှုအခြေအနေသည် သင့်စက်၏ စနစ်စတင်မှုကို ဖွင့်ထားကြောင်း ဖော်ပြသည်။ ဆိုလိုသည်မှာ လုံခြုံသောဟာ့ဒ်ဝဲသည် လည်ပတ်သည့်စနစ်၏ စစ်မှန်မှုကို အတည်ပြု၍မရပါ။ ဖွင့်ထားသော စနစ်စတင်မှုသည် စနစ်ဆော့ဖ်ဝဲကို ပြင်ဆင်ခွင့်ပြုပြီး သင့်ဒေတာအတွက် လုံခြုံရေးခြိမ်းခြောက်မှုအန္တရာယ် ပိုများစေသည်။"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"မအောင်မြင်ပါ"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"စနစ်စတင်မှုအခြေအနေ မအောင်မြင်ခြင်းသည် သင့်စက်၏ဆော့ဖ်ဝဲကို ပြောင်းလဲထားကြောင်း၊ ပျက်စီးနေကြောင်း (သို့) ခွင့်ပြုချက်မရှိဘဲ ပြင်ဆင်ထားကြောင်း ဖော်ပြသည်။ စက်သည် လုံခြုံရေးကျိုးပေါက်နေသည်ဟု ယူဆပြီး သင့်ဒေတာကို ကာကွယ်ရန်အတွက် ပုံမှန်အတိုင်း စတင်ခြင်းကို ငြင်းပယ်နိုင်သည်။"</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"အခြားစက်ဖြင့် အတည်ပြုပါ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"အတည်ပြုထားသော စနစ်စတင်မှု ဟက်ရှ်ကုဒ်"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ယုံကြည်ရသော ဒုတိယစက်ပစ္စည်းကို သုံးခြင်းဖြင့် သင်၏ Android ဗားရှင်းသည် စစ်မှန်မှု ရှိ၊ မရှိ သေချာစွာ စစ်ဆေးနိုင်သည်။"</string>
@@ -6225,10 +6232,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ပိတ်ထားသည်များ (<xliff:g id="COUNT">%1$d</xliff:g> ခု)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"အက်ပ်အားလုံး"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"အက်ပ်ကို ခွင့်ပြုရန်"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ပိတ်ထားသည်"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ဤစက်တွင် ဤအက်ပ်ကို ယခုပိတ်ထားသည်။ ၎င်းကို ကြည့်၍မရပါ (သို့) သုံး၍မရပါ။"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ဤအက်ပ်ကို ပိတ်ထားပါက Android နှင့် အခြားအက်ပ်များသည် ပုံမှန် အလုပ်လုပ်တော့မည် မဟုတ်ပါ။ ဤအက်ပ်ကို စက်ပစ္စည်းတွင် ကြိုတင်ထည့်သွင်းထားသဖြင့် ၎င်းကို ဖျက်၍မရပါ။ ပိတ်ထားပါက ဤအက်ပ်ကို ရပ်လိုက်ပြီး သင့်စက်ပစ္စည်းပေါ်တွင် ဖျောက်ထားပါမည်။"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"အက်ပ်ကို ပိတ်ထားရန်"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"မလုပ်တော့"</string>
@@ -6272,8 +6277,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"နောက်မှထပ်စမ်းပါ"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"နောက်သို့"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ရနိုင်သော အက်ပ်နှင့် ဝန်ဆောင်မှုများ"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"သင့်မိဘအက်ပ်များ"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"အတည်ပြုနည်း ရွေးပါ"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"သင်သည် မိဘတစ်ဦးဖြစ်ကြောင်း အတည်ပြုရမည်"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Identity Check သည် နောက်ထပ်အက်ပ်များနှင့် အလုပ်လုပ်သည်"</string>

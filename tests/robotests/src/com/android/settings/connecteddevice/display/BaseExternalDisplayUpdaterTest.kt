@@ -40,15 +40,16 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.ArgumentCaptor
-import org.mockito.ArgumentMatchers.anyBoolean
-import org.mockito.ArgumentMatchers.anyInt
-import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
-import org.mockito.Mockito
-import org.mockito.Mockito.doReturn
-import org.mockito.Mockito.mock
-import org.mockito.Mockito.verify
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.doNothing
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
+
 
 @RunWith(AndroidJUnit4::class)
 class BaseExternalDisplayUpdaterTest : ExternalDisplayTestBase() {
@@ -66,19 +67,19 @@ class BaseExternalDisplayUpdaterTest : ExternalDisplayTestBase() {
 
         // Use mContext from ExternalDisplayTestBase which is a spy
         updater.initPreference(mContext, mMockedInjector)
-        Mockito.doNothing().`when`(mContext).startActivity(safeAny(Intent::class.java))
+        doNothing().whenever(mContext).startActivity(any())
     }
 
     @Test
     fun registerCallback_registersListener() {
         updater.registerCallback()
-        verify(mMockedInjector).registerDisplayListener(safeAny(DisplayManager.DisplayListener::class.java), anyBoolean())
+        verify(mMockedInjector).registerDisplayListener(any(), any())
     }
 
     @Test
     fun unregisterCallback_unregistersListener() {
         updater.unregisterCallback()
-        verify(mMockedInjector).unregisterDisplayListener(safeAny(DisplayManager.DisplayListener::class.java))
+        verify(mMockedInjector).unregisterDisplayListener(any())
     }
 
     @Test
@@ -96,10 +97,10 @@ class BaseExternalDisplayUpdaterTest : ExternalDisplayTestBase() {
     fun launchSettings_flagEnabled_launchesTabbedFragment() {
         updater.callLaunchSettings(mContext, null)
 
-        val captor = ArgumentCaptor.forClass(Intent::class.java)
+        val captor = argumentCaptor<Intent>()
         verify(mContext).startActivity(captor.capture())
 
-        val intent = captor.value
+        val intent = captor.firstValue
         val destination = intent.getStringExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT)
         assert(destination == TabbedDisplayPreferenceFragment::class.java.name)
     }
@@ -108,12 +109,18 @@ class BaseExternalDisplayUpdaterTest : ExternalDisplayTestBase() {
     @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     fun applyUsbDataSignalingPolicy_refactorEnabled_setsDisabledByAdminFromDpm() {
         val admin = EnforcingAdmin("pkg", DpcAuthority.DPC_AUTHORITY, UserHandle.of(0), null)
-        val policyInfo = mock(PolicyEnforcementInfo::class.java)
-        doReturn(admin).`when`(policyInfo).mostImportantEnforcingAdmin
-        doReturn(policyInfo).`when`(mDevicePolicyManager).getEnforcingAdminsForPolicy(
-            eq(DevicePolicyIdentifiers.USB_DATA_SIGNALING_POLICY), anyInt()
-        )
-        doReturn(mDevicePolicyManager).`when`(mContext).getSystemService(DevicePolicyManager::class.java)
+        val policyInfo: PolicyEnforcementInfo = mock {
+            on { mostImportantEnforcingAdmin } doReturn admin
+        }
+        whenever(
+            mDevicePolicyManager.getEnforcingAdminsForPolicy(
+                eq(DevicePolicyIdentifiers.USB_DATA_SIGNALING_POLICY),
+                any(),
+            )
+        ) doReturn policyInfo
+        whenever(mDevicePolicyManager.isUsbDataSignalingEnabled) doReturn false
+        whenever(mContext.getSystemService(DevicePolicyManager::class.java)) doReturn
+            mDevicePolicyManager
 
         val preference = RestrictedPreference(mContext)
         updater.callApplyUsbDataSignalingPolicy(preference, mContext)
@@ -122,11 +129,35 @@ class BaseExternalDisplayUpdaterTest : ExternalDisplayTestBase() {
     }
 
     @Test
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    fun applyUsbDataSignalingPolicy_refactorEnabled_enabledByAdmin() {
+        val admin = EnforcingAdmin("pkg", DpcAuthority.DPC_AUTHORITY, UserHandle.of(0), null)
+        val policyInfo: PolicyEnforcementInfo = mock {
+            on { mostImportantEnforcingAdmin } doReturn admin
+        }
+        whenever(
+            mDevicePolicyManager.getEnforcingAdminsForPolicy(
+                eq(DevicePolicyIdentifiers.USB_DATA_SIGNALING_POLICY),
+                any(),
+            )
+        ) doReturn policyInfo
+        whenever(mDevicePolicyManager.isUsbDataSignalingEnabled) doReturn true
+        whenever(mContext.getSystemService(DevicePolicyManager::class.java)) doReturn
+            mDevicePolicyManager
+
+        val preference = RestrictedPreference(mContext)
+        updater.callApplyUsbDataSignalingPolicy(preference, mContext)
+
+        assert(preference.isEnabled)
+        assert(!preference.isDisabledByAdmin)
+    }
+
+    @Test
     @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     fun applyUsbDataSignalingPolicy_refactorDisabled_setsDisabledByAdminFromLockUtils() {
-        doReturn(false).`when`(mDevicePolicyManager).isUsbDataSignalingEnabled
+        whenever(mDevicePolicyManager.isUsbDataSignalingEnabled) doReturn false
         val componentName = ComponentName("pkg", "cls")
-        doReturn(componentName).`when`(mDevicePolicyManager).getProfileOwnerAsUser(anyInt())
+        whenever(mDevicePolicyManager.getProfileOwnerAsUser(any<Int>())) doReturn componentName
 
         val preference = RestrictedPreference(mContext)
         updater.callApplyUsbDataSignalingPolicy(preference, mContext)
@@ -153,11 +184,4 @@ class BaseExternalDisplayUpdaterTest : ExternalDisplayTestBase() {
         }
     }
 
-    private fun <T> safeAny(type: Class<T>): T {
-        Mockito.any(type)
-        return uninitialized()
-    }
-
-    @Suppress("UNCHECKED_CAST")
-    private fun <T> uninitialized(): T = null as T
 }

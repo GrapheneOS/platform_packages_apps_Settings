@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"കലണ്ടർ ഇവന്റുകൾ"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"ഉറക്ക സമയ ദിനചര്യ"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ഡ്രൈവ് ചെയ്യുമ്പോൾ"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"ട്രാൻസിറ്റ് ചെയ്യുമ്പോൾ"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"ആപ്പ് ക്രമീകരണം"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ആപ്പിലെ വിവരങ്ങളും ക്രമീകരണവും"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> മാനേജ് ചെയ്യുന്നത്"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"ശ്രദ്ധ കേന്ദ്രീകരിക്കാൻ നിങ്ങളുടെ ഉപകരണത്തിൽ നിന്നുള്ള ശ്രദ്ധ തിരിക്കലുകളോ തടസ്സങ്ങളോ ബ്ലോക്ക് ചെയ്യുക"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"ശാന്തമായ ഒരു അന്തരീക്ഷത്തിനായി എല്ലാ തടസ്സങ്ങളും ഇല്ലാതാക്കുക"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"വ്യത്യസ്ത ഉപയോക്താക്കൾക്കായി ഉപകരണ അനുഭവങ്ങളും ക്രമീകരണവും വ്യക്തിപരമാക്കുക"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"സ്വയമേവയുള്ള ക്രമീകരണ അഡ്‌ജസ്റ്റ്‌മെന്റുകൾ ഉപയോഗിച്ച് മികച്ച ട്രാൻസിറ്റ് റൈഡ് ആസ്വദിക്കുക"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"പ്രധാനപ്പെട്ട ആളുകളേയും ആപ്പുകളേയും മാത്രം നിങ്ങളുമായി ബന്ധപ്പെടാൻ അനുവദിക്കുന്നതിലൂടെ തടസ്സങ്ങൾ കുറയ്ക്കുക"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"പതിവ് ഷെഡ്യൂൾ പിന്തുടരുന്ന ഒരു മോഡ് സജ്ജീകരിക്കുക"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"നിങ്ങളുടെ ഉപകരണത്തെ നിങ്ങളുടെ ദിവസത്തെ ഇവന്റുകളുമായി സമന്വയിപ്പിച്ച് നിലനിർത്തുക"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"നിങ്ങളുടെ ശ്രദ്ധയുടെ നിയന്ത്രണം ഏറ്റെടുക്കുക"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"മുന്നറിയിപ്പ്"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"അടയ്‌ക്കുക"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"ഇതേക്കുറിച്ചുള്ള ഫീഡ്‌ബാക്ക് അയയ്‌ക്കൂ"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"അഡ്‌മിൻ പിൻ നൽകുക"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ഓണാണ്"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ഓഫാണ്"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"പരിശോധിച്ചുറപ്പിക്കൽ, സുതാര്യത, ബൈനറി, സുരക്ഷ, ബിൽഡ്"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"നിങ്ങളുടെ ഉപകരണം ഔദ്യോഗികവും സുരക്ഷിതവുമായ Android പതിപ്പാണ് റൺ ചെയ്യുന്നതെന്ന് Android OS പരിശോധിച്ചുറപ്പിക്കൽ പരിശോധിക്കുന്നു.\n\nഅധിക സുരക്ഷയ്ക്ക്, സ്വതന്ത്രമായ പരിശോധിച്ചുറപ്പിക്കൽ നടത്താൻ നിങ്ങൾക്ക് വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിക്കാം."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"വിവരങ്ങൾ ഒന്നും ലഭ്യമല്ല."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect അംഗീകാരം"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"അംഗീകരിച്ചു"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"അംഗീകരിച്ചില്ല"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect സർട്ടിഫിക്കേഷൻ"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"സാക്ഷ്യപ്പെടുത്തിയത്"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"അംഗീകൃതമല്ല"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായി, Google-ൽ നിന്നും Play Store-ൽ നിന്നുമുള്ള ആപ്പുകൾ സുരക്ഷിതമായി റൺ ചെയ്യാനാകും."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായിട്ടില്ല, ഇത് സുരക്ഷിതമായിരിക്കില്ല."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ബിൽഡ് നമ്പർ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"വ്യാപകമായി വിതരണം ചെയ്തത്"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"വ്യാപകമായി ഉപയോഗിക്കുന്നില്ല"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"മറ്റ് നിരവധി ഉപകരണങ്ങൾ നിങ്ങളുടെ ഉപകരണത്തിലെ Android പതിപ്പ് ഉപയോഗിക്കുന്നു. വ്യാപകമായി വിതരണം ചെയ്യുന്ന ബിൽഡുകൾ സുരക്ഷിതമാകാനുള്ള സാധ്യത കൂടുതലാണ്."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"നിങ്ങളുടെ നിർദ്ദിഷ്ട Android പതിപ്പ് പല ഉപകരണങ്ങളും പങ്കിടുന്നില്ല. ഇഷ്‌ടാനുസൃതമോ കാലഹരണപ്പെട്ടതോ ആയ സോഫ്‌റ്റ്‌വെയർ ഇത് നിർദ്ദേശിച്ചേക്കാം. ഉപകരണ അപ്ഡേറ്റുകൾ നിർദ്ദേശിക്കുന്നു."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ബൂട്ട് ലോഡർ"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ലോക്ക് ചെയ്തു"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"അൺലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"സ്വയം ഒപ്പിട്ടത്"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ഔദ്യോഗിക നിർമ്മാതാവിന്റെ കീക്ക് പകരം ഒരു ഇഷ്‌ടാനുസൃത കീ ഉപയോഗിച്ച് ഒപ്പിട്ട ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തെയാണ് സ്വയം ഒപ്പിട്ട ബൂട്ട് നില സൂചിപ്പിക്കുന്നത്. നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്ത ഇഷ്‌ടാനുസൃത സോഫ്‌റ്റ്‌വെയറിന് ഇത് സാധാരണമാണ്, എന്നാൽ നിങ്ങൾ വ്യക്തിപരമായി അംഗീകരിച്ചില്ലെങ്കിൽ ഇത് അപകടസാധ്യതകൾ സൃഷ്ടിച്ചേക്കാം."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"സ്ഥിരീകരിക്കാത്തത്"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"പരിശോധിച്ചുറപ്പിക്കാത്ത ബൂട്ട് നില സൂചിപ്പിക്കുന്നത് നിങ്ങളുടെ ഉപകരണത്തിന്റെ ബൂട്ട് ലോഡർ അൺലോക്ക് ചെയ്തിരിക്കുന്നു എന്നാണ്, സുരക്ഷിതമായ ഹാർഡ്‌വെയറിന് ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തിന്റെ സമഗ്രത പരിശോധിച്ചുറപ്പിക്കാനാകുന്നില്ല എന്നാണ് ഇതിനർത്ഥം. അൺലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, സിസ്റ്റം സോഫ്‌റ്റ്‌വെയർ പരിഷ്‌കരിക്കാൻ അനുവദിക്കുകയും സുരക്ഷാ ഭീഷണികളിൽ നിന്ന് നിങ്ങളുടെ ഡാറ്റയെ ഉയർന്ന അപകടസാധ്യതയിലാക്കുകയും ചെയ്യുന്നു."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"പരാജയപ്പെട്ടു"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"ബൂട്ട് ചെയ്യാൻ കഴിയാത്ത അവസ്ഥ, നിങ്ങളുടെ ഉപകരണ സോഫ്‌റ്റ്‌വെയർ മാറ്റിയതോ കേടായതോ ദുരുപയോഗം ചെയ്തതോ ആണെന്ന് സൂചിപ്പിക്കുന്നു. ഉപകരണം അപഹരിക്കപ്പെട്ടതായി കണക്കാക്കുന്നു, നിങ്ങളുടെ ഡാറ്റ സംരക്ഷിക്കുന്നതിനായി സാധാരണ രീതിയിൽ ആരംഭിക്കാൻ വിസമ്മതിച്ചേക്കാം."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച് പരിശോധിച്ചുറപ്പിക്കുക"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ്"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിച്ച് നിങ്ങളുടെ Android പതിപ്പ് ആധികാരികമാണോ എന്ന് നിങ്ങൾക്ക് വീണ്ടും പരിശോധിക്കാം."</string>
@@ -6224,10 +6231,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ബ്ലോക്ക് ചെയ്തവ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"എല്ലാ ആപ്പുകളും"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ആപ്പ് അനുവദിക്കുക"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ഈ ഉപകരണത്തിൽ ഇപ്പോൾ ഈ ആപ്പ് ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു. അത് കാണാനോ ഉപയോഗിക്കാനോ കഴിയില്ല."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"നിങ്ങൾ ഈ ആപ്പ് ബ്ലോക്ക് ചെയ്‌താൽ, പിന്നീട് Android-ഉം മറ്റ് ആപ്പുകളും ഉദ്ദേശിച്ചത് പോലെ പ്രവർത്തിച്ചേക്കില്ല. ശ്രദ്ധിക്കുക, നിങ്ങളുടെ ഉപകരണത്തിൽ മുൻകൂട്ടി ഇൻസ്റ്റാൾ ചെയ്‌തതായതിനാൽ ഈ ആപ്പ് നിങ്ങൾക്ക് ഇല്ലാതാക്കാനാവില്ല. ബ്ലോക്ക് ചെയ്യുന്നത് വഴി, ഈ ആപ്പ് ഓഫാക്കി നിങ്ങൾക്കിത് ഉപകരണത്തിൽ മറച്ചു വയ്ക്കാം."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ആപ്പ് ബ്ലോക്ക് ചെയ്യൂ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"റദ്ദാക്കുക"</string>
@@ -6271,8 +6276,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"പിന്നീട് വീണ്ടും ശ്രമിക്കുക"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"മടങ്ങുക"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"ലഭ്യമായ ആപ്പുകളും സേവനങ്ങളും"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"നിങ്ങളുടെ പേരന്റ് ആപ്പുകൾ"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"ഒരു പരിശോധിച്ചുറപ്പിക്കൽ രീതി തിരഞ്ഞെടുക്കുക"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"നിങ്ങൾ രക്ഷിതാവാണെന്ന് പരിശോധിച്ചുറപ്പിക്കണം"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ഐഡന്റിറ്റി പരിശോധന കൂടുതൽ ആപ്പുകളിൽ പ്രവർത്തിക്കുന്നു"</string>

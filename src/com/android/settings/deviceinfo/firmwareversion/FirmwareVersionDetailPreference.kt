@@ -47,7 +47,7 @@ class FirmwareVersionDetailPreference :
     private val hits = LongArray(ACTIVITY_TRIGGER_COUNT)
 
     override val key: String
-        get() = "os_firmware_version"
+        get() = KEY
 
     override val purpose: Int
         get() = R.string.os_firmware_version_purpose
@@ -119,6 +119,7 @@ class FirmwareVersionDetailPreference :
     companion object {
         const val DELAY_TIMER_MILLIS = 500L
         const val ACTIVITY_TRIGGER_COUNT = 3
+        const val KEY = "os_firmware_version"
     }
 }
 // LINT.ThenChange(FirmwareVersionDetailPreferenceController.java)

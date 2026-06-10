@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"कॅलेंडर इव्हेंट"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"बेडटाइम वेळापत्रक"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ड्राइव्ह करत असताना"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"प्रवासात असताना"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"अ‍ॅप सेटिंग्ज"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ची माहिती आणि त्यातील सेटिंग्ज"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> द्वारे व्यवस्थापित"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"लक्ष केंद्रित करण्यासाठी तुमच्या डिव्हाइसमधील व्यत्यय ब्लॉक करा"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"शांत वातावरणासाठी सर्व व्यत्यय दूर करा"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"वेगवेगळ्या वापरकर्त्यांसाठी डिव्हाइस अनुभव आणि सेटिंग्ज पर्सनलाइझ करा"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"ऑटोमॅटिक सेटिंग्ज अ‍ॅडजस्टमेंटसह आणखी चांगल्या प्रवासातील राइडचा आनंद घ्या"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"फक्त महत्त्वाच्या व्यक्ती आणि ॲप्सना तुमच्याशी संपर्क साधण्याची अनुमती देऊन व्यत्यय कमी करा"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"नियमित शेड्यूल फॉलो करणारा मोड सेट करा"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"तुमचे डिव्हाइस हे तुमच्या दिवसाच्या इव्हेंटसोबत सिंकमध्ये ठेवा"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"तुमचे लक्ष नियंत्रित करा"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"चेतावणी"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"बंद करा"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"या डिव्हाइसबद्दल फीडबॅक पाठवा"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"प्रशासक पिन एंटर करा"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"सुरू"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"बंद"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"पडताळणी, पारदर्शकता, बायनरी, सुरक्षा, बिल्ड"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS पडताळणीद्वारे तुमच्या डिव्हाइसमध्ये अधिकृत आणि सुरक्षित Android आवृत्ती रन होत असल्याची तपासणी केली जाते.\n\nअतिरिक्त सुरक्षेसाठी स्वतंत्र पडताळणी करण्याकरिता, तुम्ही दुसरे विश्वसनीय डिव्हाइस वापरू शकता."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"कोणतीही माहिती उपलब्ध नाही."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Google Play Protect मंजुरी"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"मंजूर केले आहे"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"मंजुरी दिलेली नाही"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect प्रमाणपत्र"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"प्रमाणित"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"प्रमाणित नाही"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"या डिव्हाइसने Android कंपॅटिबिलिटी चाचणी पास केली आहे आणि ते Google व Play Store यांवरील अ‍ॅप्स सुरक्षितपणे रन करू शकते."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"या डिव्हाइसने Android कंपॅटिबिलिटी चाचणी पास केलेली नाही आणि ते असुरक्षित असू शकते."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"बिल्ड नंबर"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"मोठ्या प्रमाणावर वितरित केलेली"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"मोठ्या प्रमाणात वापरली जात नाही"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"तुमच्या डिव्हाइसवरील Android आवृत्ती इतर बऱ्याच डिव्हाइसद्वारे वापरली जाते. मोठ्या प्रमाणात वितरित केलेल्या बिल्ड सुरक्षित असण्याची शक्यता अधिक असते."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"तुमची विशिष्ट Android आवृत्ती बऱ्याच डिव्हाइसद्वारे वापरली जात नाही. यामुळे असे सूचित केले जाऊ शकते, की सॉफ्टवेअर कस्टमाइझ केले आहे किंवा कालबाह्य आहे. डिव्हाइस अपडेट करण्याची शिफारस केली आहे."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बूटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लॉक केलेला"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक केलेला"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"स्वतः स्वाक्षरी केलेली"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"स्वतः स्वाक्षरी केलेली बूट स्थिती ही अधिकृत उत्पादकाच्या कीऐवजी कस्टम की वापरून स्वाक्षरी केलेली ऑपरेटिंग सिस्टीम दर्शवते. तुम्ही इंस्टॉल केलेल्या कस्टम सॉफ्टवेअरसाठी हे सामान्य असले, तरी तुम्ही स्वतः याला परवानगी दिलेली नसल्यास, धोके उद्भवू शकतात."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"पडताळणी न केलेली"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"पडताळणी न केलेली बूट स्थिती सूचित करते, की तुमच्या डिव्हाइसचा बूटलोडर अनलॉक केलेला आहे, याचा अर्थ असा, की सुरक्षित हार्डवेअरद्वारे ऑपरेटिंग सिस्टीमच्या इंटेग्रिटीची पडताळणी केली जाऊ शकत नाही. बूटलोडर अनलॉक केल्यामुळे सिस्टीम सॉफ्टवेअरमध्ये फेरबदल करता येतात आणि यामुळे तुमच्या डेटासाठी सुरक्षेसंबंधित धोक्यांची जोखीम वाढते."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"पूर्ण झाले नाही"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"बूट अयशस्वी झाल्याची स्थिती सूचित करते, की तुमच्या डिव्हाइस सॉफ्टवेअरमध्ये फेरबदल केला गेला आहे, ते करप्ट झाले आहे किंवा त्यामध्ये छेडछाड केली गेली आहे. डिव्हाइस धोक्यात आलेले मानले जाते आणि तुमच्या डेटाचे संरक्षण करण्यासाठी सामान्यपणे सुरू होण्यास नकार देऊ शकते."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"दुसरे डिव्हाइस वापरून पडताळणी करा"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"पडताळणी केलेला बूट हॅश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"तुम्ही दुसरे विश्वसनीय डिव्हाइस वापरून तुमच्या Android आवृत्तीची विश्वासार्हता पुन्हा तपासू शकता."</string>

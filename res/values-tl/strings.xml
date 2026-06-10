@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Mga opsyon sa istilo"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Mga setting ng pag-lock ng SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Pag-lock ng SIM"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Proteksyon sa SIM"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Puwede mong protektahan ang iyong SIM card gamit ang PIN, para hindi ito magamit kung aalisin sa device na ito"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Hindi maaalis ang eSIM sa device na ito"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Kapag pinrotektahan mo ang iyong SIM card gamit ang PIN, awtomatiko itong magla-lock kapag ni-restart o na-factory reset mo ang iyong device, o inalis mo ang card sa iyong device.\n\nMapoprotektahan lang ang eSIM gamit ang manual na pag-unlock.\n\nAvailable ang emergency na pagtawag kahit naka-lock ang iyong SIM."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"I-lock ang SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Palitan ang PIN ng SIM"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Magtakda ng bagong PIN para sa iyong SIM card"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN ng SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"I-lock ang SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"I-unlock ang SIM"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Kanselahin"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Protection mode ng pag-lock ng SIM"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"I-require ang PIN ng SIM"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"I-require ang PIN ng eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Pinapamahalaan ng Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Hindi pinapamahalaan ng Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Na-enroll"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Hindi na-enroll"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Tingnan ang PIN ng SIM"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Tingnan ang PIN na itinakda ng iyong device"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Protektado na ang iyong SIM"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Pinoprotektahan ng PIN na <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ang iyong SIM.\n\nPuwede mong tingnan ang PIN anumang oras sa mga setting ng proteksyon ng SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Hindi nakuha ang PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Mag-require ng PIN para magamit ang telepono"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Pinapamahalaan ng Android ang PIN ng SIM"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Ilagay ang PIN para i-off ang pag-lock ng SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Gamit ang carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Piliin ang protection mode ng SIM"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manual na pag-unlock"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Nagtakda ka ng PIN ng SIM at inilagay mo ito para i-unlock ang iyong SIM card"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Awtomatikong pag-unlock"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Magtatakda ang iyong device ng PIN ng SIM at ia-unlock nito ang SIM card kapag na-unlock mo ang device"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Magtakda ng bagong PIN ng SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Dapat 4 hanggang 8 digit ang PIN ng SIM"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ilagay ulit ang iyong PIN ng SIM"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Mga event sa kalendaryo"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Routine sa oras ng pagtulog"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Habang nagmamaneho"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Habang nasa biyahe"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Mga setting ng app"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Impormasyon at mga setting sa <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Pinapamahalaan ng <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"I-block ang mga abala o istorbo sa iyong device para makapag-focus"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Alisin ang lahat ng istorbo para sa tahimik na kapaligiran"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"I-personalize ang mga karanasan sa device at mga setting para sa iba\'t ibang user"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Masiyahan sa mas maayos na biyahe sa pampublikong sasakyan dahil sa mga awtomatikong adjustment sa mga setting"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Bawasan ang mga istorbo sa pamamagitan ng pagbibigay ng pahintulot sa mahahalagang tao at app lang para makipag-ugnayan sa iyo"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Magtakda ng mode na sumusunod sa regular na iskedyul"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Panatilihing naka-sync ang iyong device sa mga kaganapan sa araw mo"</string>
@@ -4420,7 +4407,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Kontrolin ang iyong atensyon"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Babala"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Isara"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Feedback tungkol sa device"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Ilagay ang PIN ng admin"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Naka-on"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Naka-off"</string>
@@ -4460,16 +4448,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"pag-verify, transparency, binary, seguridad, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Sinusuri ng pag-verify ng Android OS kung opisyal at secure na bersyon ng Android ang ginagamit ng iyong device.\n\nPara sa karagdagang seguridad, puwede kang gumamit ng pinagkakatiwalaang pangalawang device para magsagawa ng hiwalay na pag-verify."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Walang available na impormasyon."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Pag-apruba ng Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Aprubado"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Hindi naaprubahan"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification ng Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Hindi certified"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Pumasa ang device na ito sa pag-test sa compatibility ng Android at ligtas itong makakapagpagana ng mga app mula sa Google at sa Play Store."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Hindi nakapasa ang device na ito sa pag-test sa compatibility ng Android at posibleng hindi ito ligtas."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Numero ng build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Malawakang ipinamahagi"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Hindi malawakang ginagamit"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Ginagamit ng maraming iba pang device ang bersyon ng Android sa iyong device. Mas malamang na secure ang mga build na malawakang naipamahagi."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Hindi ginagamit sa maraming device ang partikular mong bersyon ng Android. Posibleng magmungkahi ito ng software na custom o luma na. Inirerekomenda ang mga update sa device."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Naka-lock"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Naka-unlock"</string>
@@ -4481,9 +4471,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Self-signed"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Ang boot state na self-signed ay tumutukoy sa isang operating system na na-sign gamit ang isang custom na key sa halip na ang opisyal na key ng manufacturer. Karaniwan ito para sa custom na software na na-install mo, pero posibleng magdulot ito ng mga panganib kung hindi mo ito personal na pinahintulutan."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Hindi na-verify"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Kapag hindi na-verify ang boot state, ibig sabihin, naka-unlock ang bootloader ng iyong device, na nangangahulugang hindi mave-verify ng secure na hardware ang integrity ng operating system. Nagbibigay-daan ang naka-unlock na bootloader na mabago ang software ng system at inilalagay nito ang iyong data sa mas mataas na panganib mula sa mga banta sa seguridad."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nabigo"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Iminumungkahi ng hindi nagtagumpay na boot state na binago, nasira, o pinakialaman ang software ng iyong device. Itinuturing na nakompromiso ang device at posibleng tumanggi itong mag-start up nang normal para protektahan ang iyong data."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"I-verify gamit ang ibang device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash ng na-verify na pag-boot"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Puwede mong i-double check kung tunay ang iyong bersyon ng Android sa pamamagitan ng paggamit ng pinagkakatiwalaang pangalawang device."</string>
@@ -6224,10 +6216,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Naka-block (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Lahat ng app"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Payagan ang app"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Naka-block"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Naka-block na ang app na ito sa device na ito. Hindi ito makikita o magagamit."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Kung iba-block mo ang app na ito, posibleng hindi na gumana ang Android at iba pang app gaya ng inaasahan. Tandaan, hindi mo made-delete ang app na ito dahil naka-preinstall ito sa device na ito. Sa pamamagitan ng pag-block, io-off mo ang app na ito at itatago ito sa iyong device."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"I-block ang app"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Kanselahin"</string>
@@ -6271,8 +6261,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Subukan ulit sa ibang pagkakataon"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Bumalik"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Mga available na app at serbisyo"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Iyong mga app ng magulang"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Pumili ng paraan ng pag-verify"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Dapat mong i-verify na isa kang magulang"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Gumagana ang Pag-check sa Identity sa mas maraming app"</string>
@@ -6387,30 +6376,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Payagan ang app na i-access ang (mga) input device mo"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Payagan ang app na ito na baguhin ang gawi ng iyong mga input device. Kung papayagan ito, puwede nitong baguhin ang mga key o button para magsagawa ng mapapanganib na aksyon nang hindi mo nalalaman."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"keyboard, mouse, peripheral, pag-customize"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang PIN mo"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang pattern mo"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang password mo"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Fingerprint o ang PIN mo"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Fingerprint o ang pattern mo"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Fingerprint o ang password mo"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Mukha o ang PIN mo"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Mukha o ang pattern mo"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Mukha o ang password mo"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Fingerprint, Pag-unlock Gamit ang Mukha, o ang PIN mo"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Fingerprint, Pag-unlock Gamit ang Mukha, o ang pattern mo"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang Pag-unlock Gamit ang Fingerprint, Pag-unlock Gamit ang Mukha, o ang password mo"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Para sa iyong seguridad, ikaw lang ang makaka-access sa naka-lock na app gamit ang biometrics o screen lock mo"</string>
 </resources>

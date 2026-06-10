@@ -4392,7 +4392,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Esdeveniments del calendari"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rutina Hora de dormir"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Mentre condueixes"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Durant el trajecte en transport públic"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Configuració de l\'aplicació"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informació i configuració a <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Gestionat per <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4409,7 +4410,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloqueja les distraccions o les interrupcions del dispositiu per no perdre la concentració"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Elimina totes les distraccions per aconseguir un entorn tranquil"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalitza les experiències i la configuració del dispositiu per a diferents usuaris"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Gaudeix d\'un millor trajecte en transport públic amb ajustos automàtics de la configuració"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimitza les interrupcions permetent que només les persones i aplicacions importants es posin en contacte amb tu"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Configura un mode que segueixi una programació regular"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Mantén el dispositiu sincronitzat amb els esdeveniments del dia"</string>
@@ -4422,7 +4424,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Pren el control de la teva atenció"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Advertiment"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Tanca"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Envia suggeriments sobre el dispositiu"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Introdueix el PIN d\'administrador"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Activat"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Desactivat"</string>
@@ -4462,16 +4465,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"verificació, transparència, binari, seguretat, compilació"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"La verificació del SO Android comprova que el dispositiu tingui una versió oficial i segura d\'Android.\n\nPer a més seguretat, pots utilitzar un segon dispositiu de confiança per dur a terme una verificació independent."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"No hi ha informació disponible."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Aprovació de Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Aprovat"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"No està aprovat"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificació de Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"No certificada"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Aquest dispositiu ha superat les proves de compatibilitat d\'Android i pot executar aplicacions de Google i de Play Store de manera segura."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Aquest dispositiu no ha superat les proves de compatibilitat d\'Android i és possible que no sigui segur."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Número de compilació"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribució àmplia"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"No s\'utilitza àmpliament"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"La versió d\'Android del teu dispositiu s\'utilitza en molts dispositius més. Les compilacions amb una distribució àmplia tenen més probabilitats de ser segures."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"La teva versió específica d\'Android no s\'utilitza en gaires dispositius més. Això pot suggerir que el programari és personalitzat o està obsolet. Es recomana actualitzar el dispositiu."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloquejat"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloquejat"</string>
@@ -4483,9 +4488,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Amb firma automàtica"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"L\'estat d\'inici Amb firma automàtica indica que el sistema operatiu s\'ha signat amb una clau personalitzada en lloc de la clau oficial del fabricant. Això sol passar amb el programari personalitzat que has instal·lat, però pot comportar riscos si no ho has autoritzat personalment."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Sense verificar"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"L\'estat d\'inici Sense verificar suggereix que el bootloader del dispositiu està desbloquejat, la qual cosa significa que el maquinari segur no pot verificar la integritat del sistema operatiu. Un bootloader desbloquejat permet que el programari del sistema es modifiqui i suposa un risc més gran que les teves dades pateixin amenaces de seguretat."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Error"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"L\'estat d\'inici Error suggereix que el programari del dispositiu s\'ha alterat, malmès o manipulat. Es considera que el dispositiu està en perill i pot ser que no s\'iniciï amb normalitat per protegir les teves dades."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica amb un altre dispositiu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valor resum d\'inici verificat"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pots comprovar si la versió d\'Android és autèntica utilitzant un segon dispositiu de confiança."</string>

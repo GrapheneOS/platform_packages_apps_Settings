@@ -4390,7 +4390,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"క్యాలెండర్ ఈవెంట్‌లు"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"నిద్రించే సమయ రొటీన్"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"డ్రైవింగ్‌లో ఉన్నప్పుడు"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"ట్రాన్సిట్‌లో ఉన్నప్పుడు"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"యాప్ సెట్టింగ్‌లు"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g>లో సమాచారం, సెట్టింగ్‌లు"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> ద్వారా మేనేజ్ చేయబడుతోంది"</string>
@@ -4407,7 +4408,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"దృష్టి సారించేందుకు మీ డివైజ్ నుండి వచ్చే పరధ్యానాలను లేదా అంతరాయాలను బ్లాక్ చేయండి"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"నిశ్శబ్ద వాతావరణం కోసం అన్ని పరధ్యానాలను తొలగించండి"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"వేర్వేరు యూజర్‌ల కోసం డివైజ్‌ ఎక్స్‌పీరియన్స్‌లను, సెట్టింగ్‌లను వ్యక్తిగతీకరించండి"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"ఆటోమేటిక్ సెట్టింగ్‌ల సర్దుబాట్లతో మెరుగైన పబ్లిక్ ట్రాన్స్‌పోర్ట్ రైడ్‌ను ఆస్వాదించండి"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"అంతరాయాలను సాధ్యమైనంతగా తగ్గించండి. ముఖ్యమైన వ్యక్తులు, యాప్‌లు మాత్రమే మిమ్మల్ని కాంటాక్ట్ చేసేందుకు అనుమతించండి"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"రెగ్యులర్ షెడ్యూల్‌ను ఫాలో అయ్యే మోడ్‌ను సెట్ చేయండి"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"రోజువారీ ఈవెంట్‌లతో మీ డివైజ్‌ను సింక్‌లో ఉంచండి"</string>
@@ -4420,7 +4422,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"మీ దృష్టిని కంట్రోల్ చేయండి"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"హెచ్చరిక"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"మూసివేయండి"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"ఈ డివైజ్‌‌పై ఫీడ్‌బ్యాక్‌ ఇవ్వండి"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"నిర్వాహకుల పిన్‌ని నమోదు చేయండి"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ఆన్‌లో ఉంది"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ఆఫ్‌‌లో ఉంది"</string>
@@ -4460,16 +4463,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"వెరిఫికేషన్, పారదర్శకత, బైనరీ, సెక్యూరిటీ, బిల్డ్"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"మీ డివైజ్ అధికారిక, సురక్షితమైన Android వెర్షన్‌తో నడుస్తుందో లేదో Android OS వెరిఫికేషన్ నిర్ధారిస్తుంది.\n\nమరింత భద్రత కోసం, స్వతంత్రంగా వెరిఫై చేయడానికి మీరు నమ్మకమైన వేరొక డివైజ్‌ను ఉపయోగించవచ్చు."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"సమాచారం అందుబాటులో లేదు."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect ఆమోదం"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"ఆమోదం పొందింది"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"ఆమోదం పొందలేదు"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect సర్టిఫికేషన్"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"సర్టిఫై అయింది"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"సర్టిఫై చేయబడలేదు"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ అయింది, కాబట్టి ఇది, Google, ఇంకా Play Store నుండి యాప్‌లను సురక్షితంగా రన్ చేయగలదు."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ కాలేదు, కాబట్టి ఇది సురక్షితం కాకపోవచ్చు."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"బిల్డ్ నంబర్"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"విస్తృతంగా డిస్ట్రిబ్యూట్ అయింది"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"అంతగా వాడుకలో లేదు"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"మీ డివైజ్‌లోని Android వెర్షన్‌ను చాలా ఇతర డివైజ్‌లు ఉపయోగిస్తున్నాయి. విస్తృతంగా అందుబాటులో ఉన్న బిల్డ్‌లు మరింత సురక్షితంగా ఉండే అవకాశం ఉంది."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"మీరు ఉపయోగిస్తున్న ఈ నిర్దిష్ట Android వెర్షన్ చాలా తక్కువ డివైజ్‌ల్లో మాత్రమే ఉంది. ఇది అనుకూల లేదా గడువు ముగిసిన సాఫ్ట్‌వేర్‌ను సూచించవచ్చు. డివైజ్ అప్‌డేట్‌లను చేసుకోవాలని సూచించడమైనది."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"బూట్‌లోడర్"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"లాక్ అయింది"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"అన్‌లాక్ చేయబడింది"</string>
@@ -4481,9 +4486,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"స్వీయ సంతకం గలది"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"స్వీయ సంతకం గల బూట్ స్టేట్ అనేది అధికారిక తయారీదారు కీకి బదులుగా అనుకూల కీతో సంతకం చేసిన ఆపరేటింగ్ సిస్టమ్‌ను సూచిస్తుంది. మీరు ఇన్‌స్టాల్ చేసిన అనుకూల సాఫ్ట్‌వేర్‌కు ఇది సాధారణం, కానీ మీరు వ్యక్తిగతంగా దాన్ని ప్రామాణీకరించకపోతే ప్రమాదాలు జరిగే అవకాశం ఉంది."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"వెరిఫై చేయనిది"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"వెరిఫై చేయని బూట్ స్టేట్ మీ డివైజ్ బూట్‌లోడర్ అన్‌లాక్ చేయబడిందని సూచిస్తుంది, అంటే సురక్షిత హార్డ్‌వేర్ ఆపరేటింగ్ సిస్టమ్ ఇంటెగ్రిటీని వెరిఫై చేయలేదు. అన్‌లాక్ చేసిన బూట్‌లోడర్ సిస్టమ్ సాఫ్ట్‌వేర్‌ను మార్చడానికి అనుమతినిస్తుంది, మీ డేటా సెక్యూరిటీ ముప్పులకు గురయ్యే ప్రమాదాన్ని మరింత పెంచుతుంది."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"విఫలమైంది"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"బూట్ స్టేట్ విఫలమైతే, మీ డివైజ్ సాఫ్ట్‌వేర్ మారిందని, పాడైందని లేదా ట్యాంపర్ అయిందని సూచిస్తుంది. డివైజ్ హ్యాక్ చేయబడినట్లు పరిగణించబడుతుంది, మీ డేటాను రక్షించడానికి సాధారణంగా ప్రారంభించడాన్ని నిరాకరించవచ్చు."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"వేరొక డివైజ్‌తో వెరిఫై చేయండి"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"వెరిఫై చేయబడిన బూట్ హ్యాష్"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"మీరు నమ్మదగిన మరొక డివైజ్‌ను ఉపయోగించి, మీ Android వెర్షన్ అసలైనదో కాదో డబుల్-చెక్ చేసుకోవచ్చు."</string>
@@ -6225,10 +6232,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"(<xliff:g id="COUNT">%1$d</xliff:g>) బ్లాక్ అయ్యాయి"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"అన్ని యాప్‌లు"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"యాప్‌ను అనుమతించండి"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"బ్లాక్ అయింది"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ఈ యాప్ ఇప్పుడు ఈ డివైజ్‌లో బ్లాక్ అయింది. దాన్ని చూడలేరు లేదా ఉపయోగించలేరు."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"మీరు ఈ యాప్‌ను బ్లాక్ చేస్తే, Android, ఇతర యాప్‌లు ఇకపై ఉద్దేశించిన రీతిలో పని చేయకపోవచ్చు. ఈ యాప్ ఈ డివైజ్‌లో ప్రీ-ఇన్‌స్టాల్ చేసి, అందించినందున మీరు దీనిని తొలగించలేరని గుర్తుంచుకోండి. బ్లాక్ చేయడం ద్వారా, మీరు ఈ యాప్‌ను ఆఫ్ చేసి, మీ డివైజ్‌లో దానిని దాచవచ్చు."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"యాప్ బ్లాక్ చేయండి"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"రద్దు చేయండి"</string>
@@ -6272,8 +6277,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"తర్వాత మళ్లీ ట్రై చేయండి"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"వెనుకకు వెళ్లండి"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"అందుబాటులో ఉన్న యాప్‌లు &amp; సర్వీస్‌లు"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"మీ తల్లిదండ్రుల యాప్‌లు"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"వెరిఫికేషన్ ప్రక్రియను ఎంచుకోండి"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"మీరు తల్లి/తండ్రి అని తప్పనిసరిగా వెరిఫై చేయాలి"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"ఐడెంటిటీ చెక్ మరిన్ని యాప్‌లలో పని చేస్తుంది"</string>

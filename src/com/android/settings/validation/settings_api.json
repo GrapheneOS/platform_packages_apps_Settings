@@ -1190,6 +1190,22 @@
       "preconditions": []
     },
     {
+      "screenKey": "status_bar_settings_notification_screen",
+      "purpose": "Manage status bar settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "status_bar_settings_system_screen",
+      "purpose": "Manage status bar settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "storage_manager_screen",
       "purpose": "Allows the user to enable and configure the Storage manager to automatically free up device space by removing photos and videos that have already been backed up to the cloud.",
       "parameters": [],
@@ -2991,6 +3007,74 @@
       "sensitivity": "DoNotExpose",
       "get": {
         "permissions": [],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "mobile_network_state",
+      "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimDataState",
+      "purpose": "The current connection state of the mobile data network, such as connected, disconnected, connecting, or suspended.",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "network_provider",
+      "type": "AnyString",
+      "purpose": "The name of the cellular network provider or carrier currently in use by the SIM card.",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sim_status",
+      "prefKey": "phone_number",
+      "type": "AnyString",
+      "purpose": "The phone number associated with the SIM card.",
+      "parameters": [
+        {
+          "name": "slot_index",
+          "type": "SimSlotId",
+          "purpose": "The index of the SIM slot to query information for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_NUMBERS",
+          "android.permission.READ_PHONE_STATE",
+          "android.permission.READ_SMS"
+        ],
         "preconditions": []
       },
       "set": null

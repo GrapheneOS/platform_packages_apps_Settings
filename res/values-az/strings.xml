@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Üslub seçimləri"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM kilid ayarları"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM kilidi"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM qoruması"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM kartı PIN ilə qoruya bilərsiniz, beləliklə, bu cihazdan çıxarıldıqda istifadə edilə bilməz"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-i bu cihazdan silmək olmur"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"SIM kart PIN ilə qorunursa, cihazı yenidən işə saldıqda və ya zavod sıfırlaması etdikdə, yaxud kartı cihazdan çıxardıqda avtomatik kilidlənəcək.\n\neSIM yalnız manual kiliddən çıxarma ilə qoruna bilər.\n\nSIM kilidli olsa da, təcili zəng əlçatan olur."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM\'i kilidləyin"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN dəyişin"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM kart üçün yeni PIN təyin edin"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM\'i kilidləyin"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM kilidini açın"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Ləğv edin"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM kilidi ilə qoruma rejimi"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN-i tələb edin"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN-i tələb edin"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android tərəfindən idarə edilir"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android tərəfindən idarə edilmir"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Qeydiyyat uğurlu oldu"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Qeydiyyat alınmadı"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN-inə baxın"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Cihazın təyin etdiyi PIN-ə baxın"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM qorunur"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN-i ilə qorunur.\n\nİstənilən vaxt SIM qoruma ayarlarında PIN-ə baxa bilərsiniz."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN əldə edilmədi"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Telefondan istifadə etmək üçün PIN tələb olunsun"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN-i Android tərəfindən idarə olunur"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM-in kilidini deaktiv etmək üçün PIN daxil edin"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operator defoltundan istifadə edin"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM qoruma rejimini seçin"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manual kiliddən çıxarma"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"SIM PIN-i təyin edir və SIM kartı kiliddən çıxarmaq üçün daxil edirsiniz"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Avtomatik kiliddən çıxarma"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Cihazı kiliddən çıxaranda cihaz SIM PIN-i təyin edir və SIM kartı kiliddən çıxarır"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Yeni SIM PIN-i təyin edin"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN-i 4-8 rəqəmdən ibarət olmalıdır"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN-ini yenidən daxil edin"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Təqvim tədbirləri"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Yuxu vaxtı rejimi"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Avtomobil sürərkən"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Tranzit zamanı"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Tətbiq ayarları"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> tətbiqində məlumat və ayarlar"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> tərəfindən idarə edilir"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Diqqəti cəmləmək üçün cihazda diqqəti yayındıran amilləri və ya fasilələri bloklayın"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Sakit mühit üçün diqqətinizi yayındıran bütün amilləri aradan qaldırın"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Müxtəlif istifadəçilər üçün cihaz təcrübələri və ayarlarını fərdiləşdirin"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Avtomatik ayar tənzimləmələri ilə daha yaxşı tranzit gedişindən yararlanın"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Yalnız vacib insan və tətbiqlərin sizinlə əlaqə saxlamasına icazə verməklə fasilələri minimuma endirin"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Müntəzəm cədvələ uyğun rejim qurun"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Cihazı günün hadisələri ilə sinxron saxlayın"</string>
@@ -4420,7 +4407,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Diqqətinizi cəmləyin"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Xəbərdarlıq"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Bağlayın"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Bu cihaz haqqında fikrinizi bildirin"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Admin PIN kodunu daxil edin"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Aktiv"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Deaktiv"</string>
@@ -4460,16 +4448,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"doğrulama, şəffaflıq, ikilik, təhlükəsizlik, versiya"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS doğrulaması cihazın rəsmi və təhlükəsiz Android versiyası ilə işlədiyini doğrulayır.\n\nƏlavə təhlükəsizlik üçün müstəqil doğrulama həyata keçirmək məqsədilə etibarlı ikinci cihazdan istifadə edə bilərsiniz."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Məlumat yoxdur."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play Protect tərəfindən təsdiq"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Təsdiqlənib"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Təsdiqlənməyib"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikatı"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikatlıdır"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifikatlı deyil"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Bu cihaz Android uyğunluq testindən keçib, Google və Play Market tətbiqlərini təhlükəsiz işlədə bilər."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Bu cihaz Android uyğunluq testindən keçməyib və təhlükəli ola bilər."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Versiya nömrəsi"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Geniş yayılıb"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Geniş yayılmayıb"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Cihazınızdakı Android versiyası bir çox başqa cihaz tərəfindən istifadə olunur. Geniş yayılan versiyaların təhlükəsiz olmaq ehtimalı çoxdur."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Xüsusi Android versiyanız bir çox cihaz tərəfindən paylaşılmır. Bu, fərdi və ya köhnəlmiş proqram təminatını göstərə bilər. Cihaz güncəllənmələri tövsiyə olunur."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Yükləyici"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Kilidli"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Kiliddən çıxarılıb"</string>
@@ -4481,9 +4471,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Öz-özünə imzalanmış"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Öz-özünə imzalanmış yükləmə statusu rəsmi istehsalçının açarı əvəzinə fərdi açarla imzalanmış əməliyyat sistemini göstərir. Bu, quraşdırdığınız fərdi proqram təminatı üçün normal haldır, lakin buna şəxsən icazə verməmisinizsə, risk yarada bilər."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Doğrulanmayıb"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Doğrulanmamış yükləmə vəziyyəti cihazınızın yükləyicisinin kiliddən çıxarıldığını göstərir, bu isə təhlükəsiz avadanlığın əməliyyat sisteminin bütövlüyünü doğrulaya bilməməsi deməkdir. Kiliddən çıxarılmış yükləmə sistem proqram təminatının dəyişdirilməsinə imkan verir və datanızı təhlükəsizlik təhdidlərinə qarşı daha yüksək risk altında qoyur."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Alınmadı"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Yükləmənin uğursuz olması cihazınızın proqram təminatının dəyişdirildiyini, pozulduğunu və ya ona müdaxilə edildiyini göstərir. Cihazın təhlükəsizliyi pozulmuş hesab edilir və məlumatlarınızı qorumaq üçün normal şəkildə işə düşməyə bilər."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Başqa cihazla doğrulayın"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Doğrulanmış yükləmə heşi"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Etibarlı ikinci cihazdan istifadə edərək Android versiyanızın orijinal olub-olmadığını təkrar yoxlaya bilərsiniz."</string>
@@ -6224,10 +6216,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blok edilib (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Bütün tətbiqlər"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tətbiqə icazə verin"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloklanıb"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Bu tətbiq artıq bu cihazda bloklanıb. Onu görmək və ya istifadə etmək olmur."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Bu tətbiqi bloklasanız, Android və digər tətbiqlər düzgün işləməyə bilər. Cihazda əvvəlcədən quraşdırıldığına görə bu tətbiqi silə bilməzsiniz. Bloklamaqla bu tətbiqi deaktiv edir və cihazınızda gizlədirsiniz."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Tətbiqi bloklayın"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Ləğv edin"</string>
@@ -6271,8 +6261,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Sonra cəhd edin"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Geri qayıdın"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Əlçatan tətbiq və xidmətlər"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Valideyn tətbiqləri"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Doğrulama metodu seçin"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Valideyn olduğunuzu doğrulamalısınız"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"Kimlik yoxlanılması bir çox tətbiqlə işləyir"</string>
@@ -6387,30 +6376,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Tətbiqin giriş cihazına daxil olmasına icazə verin"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Bu tətbiqə giriş cihazlarınızın fəaliyyətini dəyişmək icazəsi verin. İcazə verilsə, açıq şəkildə xəbəriniz olmadan təhlükəli əməliyyatlar yerinə yetirmək üçün klaviş və ya düymələri dəyişdirə bilər."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klaviatura, maus, periferiya, fərdiləşdirmə"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Təhlükəsizlik üçün kilidli tətbiqə PIN vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Təhlükəsizlik üçün kilidli tətbiqə model vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Təhlükəsizlik üçün kilidli tətbiqə parol vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma və ya PIN vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma və ya model vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma və ya parol vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Təhlükəsizlik üçün kilidli tətbiqə Üz ilə Kiliddən Açma və ya PIN vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Təhlükəsizlik üçün kilidli tətbiqə Üz ilə Kiliddən Açma və ya model vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Təhlükəsizlik üçün kilidli tətbiqə Üz ilə Kiliddən Açma və ya parol vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma, Üz ilə Kiliddən Açma və ya PIN vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma, Üz ilə Kiliddən Açma və ya model vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma, Üz ilə Kiliddən Açma və ya parol vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Təhlükəsizlik üçün kilidli tətbiqə biometrik məlumatlar və ya ekran kilidi vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
 </resources>

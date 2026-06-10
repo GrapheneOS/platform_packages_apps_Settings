@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"Options de style"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Param. verrouillage carte SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Verrouillage de carte SIM"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Protection de la carte SIM"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Vous pouvez protéger votre carte SIM avec un code PIN pour qu\'elle ne puisse pas être utilisée si elle est retirée de cet appareil"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Impossible de supprimer la carte eSIM de cet appareil"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Lorsque vous protégez votre carte SIM avec un code PIN, elle se verrouille automatiquement lorsque vous redémarrez ou rétablissez la configuration d\'usine de votre appareil, ou lorsque vous retirez la carte de votre appareil.\n\nUne eSIM ne peut être protégée qu\'à l\'aide du déverrouillage manuel.\n\nLes appels d\'urgence sont disponibles même si votre carte SIM est verrouillée."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Verrouiller la carte SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Modifier le code PIN de la carte SIM"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Définir un nouveau code PIN pour votre carte SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"Code PIN de la carte SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Verrouiller la carte SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Déverrouiller la carte SIM"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Annuler"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Protection par verrouillage de carte SIM"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Exiger le code PIN de la carte SIM"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Exiger le code PIN de l\'eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Géré par Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Non géré par Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Enregistrement réussi"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Échec de l\'enregistrement"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Afficher le code PIN de la carte SIM"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Afficher le code PIN défini par votre appareil"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Votre carte SIM est désormais protégée"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Votre carte SIM est protégée par le code PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nVous pouvez consulter le code PIN à tout moment dans les paramètres de protection de la carte SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Échec de l\'obtention du code PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Exiger le code PIN pour utiliser le téléphone"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Code PIN de la carte SIM géré par Android"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Désactiver le verrouillage de la SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Prendre valeur par défaut"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Choisir le mode de protection de la carte SIM"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Déverrouillage manuel"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Vous définissez un code PIN pour la carte SIM et vous le saisissez pour la déverrouiller"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Déverrouillage automatique"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Votre appareil définit un code PIN pour la carte SIM et déverrouille la carte SIM lorsque vous déverrouillez l\'appareil"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Définir le nouveau code PIN de la carte SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Le code PIN de la carte SIM doit comporter 4 à 8 chiffres"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Saisir de nouveau le code PIN de votre carte SIM"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Événements d\'agenda"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Routine Heure du coucher"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Lors de la conduite"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"Dans les transports en commun"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Paramètres des applis"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informations et paramètres dans <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Géré par <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloquez les distractions ou les interruptions sur votre appareil pour vous concentrer"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Éliminez toutes les sources de distraction pour un environnement calme"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personnalisez les expériences et les paramètres de l\'appareil pour différents utilisateurs"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"Profitez de trajets en transports en commun plus agréables grâce aux ajustements automatiques des paramètres"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Limitez les interruptions en autorisant uniquement les applis et personnes importantes à vous déranger"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Définissez un mode qui suit un horaire régulier"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Synchronisez votre appareil avec vos événements de la journée"</string>
@@ -4420,7 +4407,8 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Contrôlez votre attention"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Avertissement"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Fermer"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"Envoyer des commentaires sur l\'appareil"</string>
+    <!-- no translation found for device_feedback (4718363199853918701) -->
+    <skip />
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Saisir le code d\'accès administrateur"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Activé"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Désactivé"</string>
@@ -4460,16 +4448,18 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"validation, transparence, binaire, sécurité, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"La validation de l\'OS Android vérifie que votre appareil exécute une version officielle et sécurisée d\'Android.\n\nPour plus de sécurité, vous pouvez utiliser un deuxième appareil de confiance afin d\'effectuer une validation indépendante."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Aucune information disponible."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Approbation Play Protect"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"Approuvé"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"Non approuvé"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certification Play Protect"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifié"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Non certifié"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Cet appareil a réussi les tests de compatibilité Android et peut exécuter de manière sécurisée les applis de Google et du Play Store."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"Cet appareil n\'a pas réussi les tests de compatibilité Android et peut présenter un risque."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Numéro de version"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Largement distribué"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Peu utilisé"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"La version d\'Android sur votre appareil est utilisée par de nombreux autres appareils. Les builds largement distribués sont plus susceptibles d\'être sécurisés."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"Votre version spécifique d\'Android n\'est pas partagée par de nombreux appareils. Cela peut indiquer un logiciel personnalisé ou obsolète. Mises à jour de l\'appareil recommandées."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Verrouillé"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Déverrouillé"</string>
@@ -4481,9 +4471,11 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autosigné"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Un état de démarrage autosigné indique qu\'un système d\'exploitation a été signé avec une clé personnalisée plutôt qu\'avec la clé officielle du fabricant. C\'est habituel pour des logiciels personnalisés que vous avez installés, mais cela peut présenter des risques si vous ne l\'avez pas autorisé personnellement."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Non validé"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"Un état de démarrage non validé indique que le bootloader de votre appareil est déverrouillé, ce qui signifie que le matériel sécurisé ne peut pas vérifier l\'intégrité du système d\'exploitation. Un bootloader déverrouillé permet de modifier le logiciel système et expose vos données à un risque plus élevé de menaces de sécurité."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Échec"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"Un état indiquant un problème de démarrage suggère que le logiciel de votre appareil a été modifié, corrompu ou falsifié. L\'appareil est considéré comme compromis et peut refuser de démarrer normalement pour protéger vos données."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Valider avec un autre appareil"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hachage de démarrage validé"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Vous pouvez vérifier si votre version d\'Android est authentique à l\'aide d\'un deuxième appareil de confiance."</string>
@@ -6224,10 +6216,8 @@
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloquées (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Toutes les applis"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Autoriser l\'application"</string>
-    <!-- no translation found for supervision_app_limits_blocked_app_summary (5791813045031024569) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_app_blocked_text (6734026228129006357) -->
-    <skip />
+    <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloquée"</string>
+    <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Cette appli est désormais bloquée sur cet appareil. Impossible de la voir ou de l\'utiliser."</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Si vous bloquez cette application, il est possible qu\'Android et d\'autres applications ne fonctionnent plus comme prévu. N\'oubliez pas que vous ne pouvez pas supprimer cette application, car elle est préinstallée sur cet appareil. Si vous la bloquez, elle ne sera plus visible sur votre appareil."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Bloquer une application"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Annuler"</string>
@@ -6271,8 +6261,7 @@
     <string name="supervision_generic_error_page_message" msgid="1532001782155323205">"Réessayez plus tard"</string>
     <string name="supervision_generic_error_page_button_label" msgid="8972577027819946993">"Retour"</string>
     <string name="supervision_available_apps_title" msgid="886352413031517863">"Applis et services disponibles"</string>
-    <!-- no translation found for supervision_parent_apps_title (2627288007257826894) -->
-    <skip />
+    <string name="supervision_parent_apps_title" msgid="2627288007257826894">"Vos applis parentes"</string>
     <string name="supervision_approval_method_chooser_title" msgid="7759309575598126099">"Sélectionner une méthode de validation"</string>
     <string name="supervision_approval_method_chooser_description" msgid="7574494762555726167">"Vous devez confirmer que vous êtes un parent"</string>
     <string name="identity_check_issue_card_title" msgid="1409291461773228899">"La vérification de l\'identité fonctionne avec plus d\'applis"</string>
@@ -6387,30 +6376,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Autoriser l\'appli à accéder à vos périphériques d\'entrée"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Autoriser cette appli à modifier le comportement de vos périphériques d\'entrée. Si cette option est activée, l\'appli pourra modifier des touches ou des boutons pour effectuer des actions dangereuses à votre insu."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"clavier, souris, périphérique, personnalisation"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec votre code PIN"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec votre schéma"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec votre mot de passe"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par empreinte digitale ou votre code PIN"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par empreinte digitale ou votre schéma"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par empreinte digitale ou votre mot de passe"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par reconnaissance faciale ou votre code PIN"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par reconnaissance faciale ou votre schéma"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par reconnaissance faciale ou votre mot de passe"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par empreinte digitale, par reconnaissance faciale ou avec votre code PIN"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par empreinte digitale, par reconnaissance faciale ou avec votre schéma"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec le déverrouillage par empreinte digitale, le déverrouillage par reconnaissance faciale ou votre mot de passe"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Pour votre sécurité, vous seul pouvez accéder à une appli verrouillée avec vos données biométriques ou le verrouillage de l\'écran"</string>
 </resources>

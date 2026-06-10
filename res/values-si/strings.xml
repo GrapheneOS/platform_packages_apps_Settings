@@ -1489,18 +1489,13 @@
     <string name="category_title_text_style" msgid="5905015084935695611">"විලාස විකල්ප"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM අගුළු සැකසීම්"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM අගුල"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM ආරක්ෂාව"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"ඔබට PIN එකකින් ඔබේ SIM පත ආරක්ෂා කළ හැකි ය, එබැවින් එය මෙම උපාංගයෙන් ඉවත් කළහොත් එය භාවිතා කළ නොහැකි ය"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM මෙම උපාංගයෙන් ඉවත් කළ නොහැකි ය"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"ඔබ PIN එකකින් ඔබේ SIM පත ආරක්ෂා කර ඇති අවස්ථාවක දී, ඔබ ඔබේ උපාංගය යළි අරඹන විට හෝ කර්මාන්තශාලා යළි සකසන විට හෝ ඔබේ උපාංගයෙන් කාඩ්පත ඉවත් කරන විට එය ස්වයංක්‍රීයව අගුළු දමනු ඇත.\n\neSIM එකක් ආරක්ෂා කළ හැක්කේ අතින් අගුළු හැරීම භාවිතයෙන් පමණි.\n\nඔබේ SIM අගුළු දමා තිබුණත් හදිසි ඇමතුම් යැවීම ලබා ගත හැකි ය."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM අගුළු දැමීම"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN වෙනස් කරන්න"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"ඔබේ SIM පත සඳහා නව PIN එකක් සකසන්න"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM අගුළු දැමීම"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM අගුළු හරින්න"</string>
@@ -1516,22 +1511,16 @@
     <string name="sim_enter_ok" msgid="3401715290135787531">"හරි"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"අවලංගු කරන්න"</string>
     <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM අගුළු ආරක්ෂණ ප්‍රකාරය"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN අවශ්‍යයි"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN අවශ්‍යයි"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android මඟින් කළමනාකරණය කෙරේ"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android මඟින් කළමනාකරණය නොකෙරේ"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ලියාපදිංචිය සාර්ථක විය"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"ලියාපදිංචි වීම අසාර්ථකයි"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN බලන්න"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"ඔබේ උපාංගය විසින් සකසන ලද PIN බලන්න"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"ඔබේ SIM දැන් ආරක්ෂා කර ඇත"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"ඔබේ SIM <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN මගින් ආරක්ෂා කර ඇත.\n\nඔබට SIM ආරක්ෂණ සැකසීම් තුළ ඕනෑම වේලාවක PIN බැලිය හැකි ය."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN ලබා ගැනීම අසමත් විය"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"දුරකථනය භාවිතා කිරීමට PIN අවශ්‍යයි"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN Android මඟින් කළමනාකරණය කරයි"</string>
@@ -1542,14 +1531,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM අගුල ක්‍රියා විරහිත කිරීමට PIN ඇතුළු කරන්න"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"වාහක පෙරනිමිය භාවිත කරන්න"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ආරක්ෂණ ප්‍රකාරය තෝරා ගන්න"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"හස්තීය අගුළු හැරීම"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"ඔබ SIM PIN එකක් සකසා ඔබේ SIM පත අගුළු ඇරීමට එය ඇතුළත් කරයි"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ස්වයංක්‍රීය අගුළු හැරීම"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"ඔබේ උපාංගය SIM PIN එකක් සකසන අතර ඔබ උපාංගය අගුළු හරින විට SIM කාඩ්පත අගුළු හරියි"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"නව SIM PIN එකක් සකසන්න"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN අංකය සංඛ්‍යා 4 සිට 8 දක්වා විය යුතු යි"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ඔබේ SIM PIN නැවත ඇතුළු කරන්න"</string>
@@ -4390,7 +4375,8 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"දින දර්ශන සිදුවීම්"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"නින්දට යන වේලාවේ දින චර්යාව"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ධාවනය කරන අතරතුර"</string>
-    <string name="zen_mode_trigger_title_transit" msgid="5778914231980939940">"ගමන් කරන අතරේ"</string>
+    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
+    <skip />
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"යෙදුම් සැකසීම්"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> තුළ තතු සහ සැකසීම්"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> මගින් කළමනාකරණය කෙරේ"</string>
@@ -4407,7 +4393,8 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"අවධානය ලබා ගැනීමට ඔබේ උපාංගයෙන් වික්ෂේප වීම් හෝ බාධා කිරීම් අවහිර කරන්න"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"නිහඬ පරිසරයක් සඳහා සියලු බාධා ඉවත් කරන්න"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"විවිධ පරිශීලකයින් සඳහා උපාංග අත්දැකීම් සහ සැකසීම් පුද්ගලීකරණය කරන්න"</string>
-    <string name="zen_mode_blurb_transit" msgid="38808687370288052">"ස්වයංක්‍රීය සැකසීම් ගැළපීම් සමග වඩා හොඳ සංක්‍රමණ ගමනක් භුක්ති විඳින්න"</string>
+    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
+    <skip />
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"වැදගත් පුද්ගලයින්ට සහ යෙදුම්වලට පමණක් ඔබ වෙත ළඟා වීමට ඉඩ දීමෙන් බාධා අවම කරන්න"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"නිතිපතා කාලසටහනක් අනුගමනය කරන ප්‍රකාරයක් සකසන්න"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"ඔබේ උපාංගය ඔබේ දවසේ සිදුවීම් සමග සමමුහුර්තව තබා ගන්න"</string>
@@ -4420,7 +4407,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"ඔබේ අවධානය පාලනය කරගන්න"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"අවවාදයයි"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"වසන්න"</string>
-    <string name="device_feedback" msgid="5351614458411688608">"මෙම උපාංගය පිළිබඳ ප්‍රතිපෝෂණ යවන්න"</string>
+    <string name="device_feedback" msgid="4718363199853918701">"ප්‍රතිපෝෂණය යවන්න"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"පරිපාලක PIN එක ඇතුල් කරන්න"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ක්‍රියාත්මකයි"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"අක්‍රියයි"</string>
@@ -4460,16 +4447,16 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"සත්‍යාපනය, විනිවිදභාවය, ද්විමය, ආරක්ෂාව, ගොඩනැගීම"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android OS සත්‍යාපනය ඔබේ උපාංගය නිල සහ සුරක්ෂිත Android අනුවාදයක් ධාවනය කරන බව පරීක්ෂා කරයි.\n\nඅමතර ආරක්ෂාවක් සඳහා, ස්වාධීන සත්‍යාපනයක් සිදු කිරීමට ඔබට විශ්වාසදායක දෙවන උපාංගයක් භාවිතා කළ හැක."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"තොරතුරු කිසිවක් නොපවතී."</string>
-    <string name="abt_official_certified_android_build_title" msgid="2081574320805714974">"Play ආරක්ෂාව අනුමැතිය"</string>
-    <string name="abt_official_certified_android_build_summary_positive" msgid="5856219524553141337">"අනුමතයි"</string>
-    <string name="abt_official_certified_android_build_summary_negative" msgid="6304994458789209383">"අනුමත නැත"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play ආරක්ෂාව සහතික කිරීම"</string>
+    <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"සහතිකලත්"</string>
+    <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"සහතික කර නැත"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"මෙම උපාංගය Android ගැළපුම් පරීක්ෂණය සමත් වූ අතර Google සහ Play Store වෙතින් යෙදුම් ආරක්ෂිතව ධාවනය කළ හැක."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="2317399243090883708">"මෙම උපාංගය Android ගැළපුම් පරීක්ෂාව සමත් වී නැති අතර අනාරක්ෂිත විය හැක."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"ඔබේ උපාංගය Play ආරක්ෂාව සහතික කර නොමැති අතර ආරක්ෂක තර්ජන සඳහා ආරක්ෂාව නොමැති විය හැකි ය."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"නිමැවුම් අංකය"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"පුළුල් ලෙස බෙදා හරිනු ලැබේ"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"පුළුල්ව භාවිතා නොවේ"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"ඔබේ උපාංගයේ ඇති android අනුවාදය වෙනත් බොහෝ උපාංග මගින් භාවිතා කරයි. පුළුල්ව බෙදා හරින ලද ගොඩනැගීම් සුරක්ෂිත වීමට වැඩි ඉඩක් ඇත."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5251479369282900884">"ඔබේ නිශ්චිත Android අනුවාදය බොහෝ උපාංග මගින් බෙදා නොගනී. මෙය අභිරුචි හෝ යල් පැන ගිය මෘදුකාංගයක් යෝජනා කළ හැක. උපාංග යාවත්කාලීන නිර්දේශ කරනු ලැබේ."</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"ඔබේ නිශ්චිත Android අනුවාදය බොහෝ උපාංග මගින් බෙදා නොගනී. මෙය මෑතකාලීන මෘදුකාංග යාවත්කාලීන, අභිරුචි මෘදුකාංග, හෝ ඔබේ උපාංගයේ පැරණි අනුවාදයක් නිසා සිදු විය හැකි ය. ඔබේ Android අනුවාදය යාවත්කාලීනව තබා ගැනීමට ඔබේ උපාංගය යාවත්කාලීන කරන්න."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ආරම්භකය"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"අගුලු දමා ඇත"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"අගුලු හරින ලද"</string>
@@ -4481,9 +4468,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ස්වයංව-සන් කළ"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ස්වයං අත්සන් කළ ආරම්භක තත්වයක් නිල නිෂ්පාදකයාගේ යතුර වෙනුවට අභිරුචි යතුරකින් අත්සන් කර ඇති මෙහෙයුම් පද්ධතියක් පෙන්නුම් කරයි. මෙය ඔබ ස්ථාපනය කර ඇති අභිරුචි මෘදුකාංග සඳහා සාමාන්‍ය දෙයක් වන නමුත්, ඔබ එයට පුද්ගලිකව අවසර දී නොමැති නම් අවදානම් ඇති විය හැක."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"සත්‍යාපනය නොකළ"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="7829582798698825930">"සත්‍යාපනය නොකළ ආරම්භක තත්වයක් ඔබේ උපාංගයේ ආරම්භකය අගුළු හැර ඇති බව යෝජනා කරයි, එයින් අදහස් කරන්නේ ආරක්ෂිත දෘඪාංගවලට මෙහෙයුම් පද්ධතියේ අඛණ්ඩතාව සත්‍යාපනය කළ නොහැකි බවයි. අගුළු හරින ලද ආරම්භකයක් පද්ධති මෘදුකාංග වෙනස් කිරීමට ඉඩ දෙන අතර ඔබේ දත්ත ආරක්ෂක තර්ජනවලින් ඉහළ අවදානමකට ලක් කරයි."</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"සත්‍යාපනය නොකළ පණ ගැන්වීමේ තත්ත්වයක් මගින් ඔබේ උපාංගයේ ආරම්භකය අගුලු හරින ලද බව යෝජනා කරයි. අගුළු හරින ලද ආරම්භකයක් මගින් පද්ධති මෘදුකාංග වෙනස් කිරීමට ඉඩ දෙන අතර ඔබේ දත්ත ආරක්ෂක තර්ජන සම්බන්ධයෙන් ඉහළ අවදානමකට ලක් කරයි."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"අසමත් විය"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="2502567035068124290">"අසාර්ථක ඇරඹුම් තත්වයක් ඔබේ උපාංග මෘදුකාංගය වෙනස් කර, සදොස් කර හෝ විකෘති කර ඇති බව යෝජනා කරයි. උපාංගය හානියකට පැමිණ ඇති බව සලකනු ලබන අතර ඔබේ දත්ත ආරක්ෂා කිරීමට සාමාන්‍යයෙන් ආරම්භ කිරීම ප්‍රතික්ෂේප කළ හැක."</string>
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"අසාර්ථක පණ ගැන්වීමේ තත්ත්වයක් මගින් ඔබේ උපාංග මෘදුකාංගය වෙනස් කර හෝ අපවේශනය කර ඇති බව යෝජනා කරයි. ඔබේ උපාංගය සාමාන්‍ය පරිදි ආරම්භ නොවීමට හෝ ඔබේ දත්ත සුරක්ෂිතව රැක නොගැනීමට ඉඩ ඇත."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"වෙනත් උපාංගයක් සමග සත්‍යාපනය කරන්න"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"සත්‍යාපිත පණගැන්වීම් හැෂ්"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"විශ්වාසදායක දෙවන උපාංගයක් භාවිත කිරීමෙන් ඔබට ඔබේ Android අනුවාදය සත්‍ය දැයි දෙවරක් පරීක්ෂා කළ හැක."</string>
@@ -6384,30 +6371,17 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ඔබේ ආදාන උපාංග(ය) වෙත ප්‍රවේශ වීමට යෙදුමට ඉඩ දෙන්න"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"ඔබේ ආදාන උපාංගවල හැසිරීම වෙනස් කිරීමට මෙම යෙදුමට ඉඩ දෙන්න. ප්‍රදානය කළහොත්, එය ඔබේ පැහැදිලි දැනුමකින් තොරව භයානක ක්‍රියා සිදු කිරීමට යතුරු හෝ බොත්තම් වෙනස් කළ හැක."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"යතුරු පුවරුව, මූසිකය, පර්යන්ත, අභිරුචිකරණය"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
-    <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
-    <skip />
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"ඔබේ ආරක්ෂාව සඳහා, ඔබේ PIN සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"ඔබේ ආරක්ෂාව සඳහා, ඔබේ රටාව සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"ඔබේ ආරක්ෂාව සඳහා, ඔබේ මුරපදය සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"ඔබේ ආරක්ෂාව සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම හෝ ඔබේ PIN සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"ඔබේ ආරක්ෂාව සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම හෝ ඔබේ රටාව සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"ඔබේ ආරක්ෂාව සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම හෝ ඔබේ මුරපදය සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"ඔබේ ආරක්ෂාව සඳහා, මුහුණෙන් අගුළු හැරීම හෝ ඔබේ PIN සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"ඔබේ ආරක්ෂාව සඳහා, මුහුණෙන් අගුළු හැරීම හෝ ඔබේ රටාව සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"ඔබේ ආරක්ෂාව සඳහා, මුහුණෙන් අගුළු හැරීම හෝ ඔබේ මුරපදය සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"ඔබේ ආරක්ෂාව සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම, මුහුණෙන් අගුළු හැරීම හෝ ඔබේ PIN සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ඔබේ ආරක්ෂාව සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම, මුහුණෙන් අගුළු හැරීම හෝ ඔබේ රටාව සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ඔබේ ආරක්ෂාව සඳහා, ඇඟිලි සලකුණු අගුළු හැරීම, මුහුණෙන් අගුළු හැරීම හෝ ඔබේ මුරපදය සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ඔබේ ආරක්ෂාව සඳහා, ඔබේ ජෛවමිතික හෝ තිර අගුල සමග අගුළු දැමූ යෙදුමකට ප්‍රවේශ විය හැක්කේ ඔබට පමණි"</string>
 </resources>
