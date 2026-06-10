@@ -23,18 +23,26 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.withSettings;
 
+import android.app.Activity;
 import android.app.ActivityManager;
 import android.content.Context;
 import android.content.Intent;
 import android.provider.Settings;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.FragmentTransaction;
+import androidx.preference.Preference;
+import androidx.preference.PreferenceFragmentCompat;
 
 import com.android.settings.core.OnActivityResultListener;
 import com.android.settings.homepage.SettingsHomepageActivity;
@@ -42,8 +50,11 @@ import com.android.settings.homepage.TopLevelSettings;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
 import com.android.settings.testutils.shadow.ShadowUserManager;
+import com.android.settingslib.RestrictedPreferenceHelper;
+import com.android.settingslib.RestrictedPreferenceHelperProvider;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -66,6 +77,9 @@ public class SettingsActivityTest {
     private ActivityManager.TaskDescription mTaskDescription;
     private SettingsActivity mActivity;
     private Context mContext;
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Before
     public void setUp() {
@@ -136,6 +150,70 @@ public class SettingsActivityTest {
         mActivity.onResume();
 
         verify(mainFragment).setHighlightMenuKey("test_key", true);
+    }
+
+    @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void onActivityResult_bypassSupervision_flagEnabled_updatesRestriction() {
+        final PreferenceFragmentCompat mockFragment = mock(PreferenceFragmentCompat.class);
+        final RestrictedPreferenceHelper mockHelper = mock(RestrictedPreferenceHelper.class);
+        final Preference mockPreference = mock(Preference.class,
+                withSettings().extraInterfaces(RestrictedPreferenceHelperProvider.class));
+
+        when(((RestrictedPreferenceHelperProvider) mockPreference).getRestrictedPreferenceHelper())
+                .thenReturn(mockHelper);
+        when(mockFragment.findPreference("test_key")).thenReturn(mockPreference);
+
+        final List<Fragment> fragments = new ArrayList<>();
+        fragments.add(mockFragment);
+
+        final FragmentManager manager = mock(FragmentManager.class);
+        when(mActivity.getSupportFragmentManager()).thenReturn(manager);
+        when(manager.getFragments()).thenReturn(fragments);
+
+        final Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, "test_key");
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, "test_restriction");
+
+        mActivity.onActivityResult(
+                RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION,
+                Activity.RESULT_OK,
+                data);
+
+        verify(mockHelper).setUserRestriction("test_restriction");
+        verify(mockPreference).performClick();
+    }
+
+    @Test
+    @DisableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    public void onActivityResult_bypassSupervision_flagDisabled_doesNotUpdateRestriction() {
+        final PreferenceFragmentCompat mockFragment = mock(PreferenceFragmentCompat.class);
+        final RestrictedPreferenceHelper mockHelper = mock(RestrictedPreferenceHelper.class);
+        final Preference mockPreference = mock(Preference.class,
+                withSettings().extraInterfaces(RestrictedPreferenceHelperProvider.class));
+
+        when(((RestrictedPreferenceHelperProvider) mockPreference).getRestrictedPreferenceHelper())
+                .thenReturn(mockHelper);
+        when(mockFragment.findPreference("test_key")).thenReturn(mockPreference);
+
+        final List<Fragment> fragments = new ArrayList<>();
+        fragments.add(mockFragment);
+
+        final FragmentManager manager = mock(FragmentManager.class);
+        when(mActivity.getSupportFragmentManager()).thenReturn(manager);
+        when(manager.getFragments()).thenReturn(fragments);
+
+        final Intent data = new Intent();
+        data.putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, "test_key");
+        data.putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, "test_restriction");
+
+        mActivity.onActivityResult(
+                RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION,
+                Activity.RESULT_OK,
+                data);
+
+        verify(mockHelper, never()).setUserRestriction(any());
+        verify(mockPreference, never()).performClick();
     }
 
     public static class ListenerFragment extends Fragment implements OnActivityResultListener {
