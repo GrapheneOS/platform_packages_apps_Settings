@@ -40,6 +40,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.action.ViewActions.click
+import androidx.test.espresso.action.ViewActions.scrollTo
 import androidx.test.espresso.assertion.ViewAssertions.doesNotExist
 import androidx.test.espresso.intent.Intents.intended
 import androidx.test.espresso.intent.matcher.IntentMatchers.hasAction
@@ -52,7 +53,9 @@ import com.android.settings.TestUtils
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
+import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settings.testutils.shadow.ShadowUtils
+import com.android.settingslib.applications.ApplicationsState
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
 import com.google.common.truth.Truth.assertThat
@@ -73,6 +76,7 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowKeyguardManager
 import org.robolectric.shadows.ShadowLooper
+import org.robolectric.util.ReflectionHelpers
 
 @RunWith(RobolectricTestParameterInjector::class)
 @Config(
@@ -82,6 +86,7 @@ import org.robolectric.shadows.ShadowLooper
             SettingsShadowResources::class,
             ShadowKeyguardManager::class,
             ShadowAppLockAuthHelper::class,
+            ShadowApplicationPackageManager::class,
         ]
 )
 class AppLockFragmentTest {
@@ -97,6 +102,10 @@ class AppLockFragmentTest {
 
     @Before
     fun setUp() {
+        // Reset ApplicationsState singleton to avoid using a stale instance from previous tests,
+        // similar to RecentAppStatsMixinTest.
+        ReflectionHelpers.setStaticField(ApplicationsState::class.java, "sInstance", null)
+
         ShadowUtils.reset()
         closeable = MockitoAnnotations.openMocks(this)
         application = ApplicationProvider.getApplicationContext()
@@ -259,7 +268,7 @@ class AppLockFragmentTest {
 
         runTest {
             val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
-            onView(withText(learnMoreText)).perform(click())
+            onView(withText(learnMoreText)).perform(scrollTo(), click())
 
             intended(allOf(hasAction(Intent.ACTION_VIEW), hasData("https://test.url".toUri())))
         }
@@ -289,7 +298,7 @@ class AppLockFragmentTest {
 
         runTest {
             val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
-            onView(withText(learnMoreText)).perform(click())
+            onView(withText(learnMoreText)).perform(scrollTo(), click())
 
             intended(allOf(hasAction(Intent.ACTION_VIEW), hasData("http://test.url".toUri())))
         }
