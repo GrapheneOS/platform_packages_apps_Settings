@@ -257,6 +257,7 @@ import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsApiScreen
 import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsDetailApiScreen
 import com.android.settings.spa.app.specialaccess.UsageDataAppDetailApiScreen
 import com.android.settings.spa.app.specialaccess.UsageDataAppListApiScreen
+import com.android.settings.spa.development.UsageStatsScreenApi
 import com.android.settings.spa.notification.AppListNotificationsApiScreen
 import com.android.settings.supervision.SupervisionDashboardScreen
 import com.android.settings.supervision.appstorefilters.SupervisionAppStoreFiltersScreen
@@ -522,6 +523,11 @@ private fun getCatalystScreenConfigs() =
             enabled = true,
             screenKey = AppDataUsageScreenApi.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = UsageStatsScreenApi.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = InstallUnknownAppsAppListScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = InstallUnknownAppsAppDetailScreen.KEY),
