@@ -49,6 +49,7 @@ import com.android.settings.R;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.Utils;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
+import com.android.settingslib.flags.Flags;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -116,8 +117,11 @@ public class ModifierKeysPickerDialogFragment extends DialogFragment {
             mActionKeyDrawable = DrawableCompat.wrap(drawable);
         }
 
+        int layoutId = (Flags.enableFocusRings())
+                ? R.layout.modifier_key_picker_dialog_focus_rings
+                : R.layout.modifier_key_picker_dialog;
         View dialoglayout  =
-                LayoutInflater.from(mActivity).inflate(R.layout.modifier_key_picker_dialog, null);
+                LayoutInflater.from(mActivity).inflate(layoutId, null);
         AlertDialog.Builder dialogBuilder = new AlertDialog.Builder(mActivity);
         dialogBuilder.setView(dialoglayout);
 
@@ -265,8 +269,9 @@ public class ModifierKeysPickerDialogFragment extends DialogFragment {
                 mKeyFocus = mList.get(i);
                 textView.setTextColor(getColorOfMaterialColorPrimary());
                 checkIcon.setImageAlpha(255);
-                view.setBackground(
-                        mActivity.getDrawable(R.drawable.modifier_key_lisetview_background));
+                view.setBackground(Flags.enableFocusRings()
+                        ? mActivity.getDrawable(R.drawable.modifier_key_selected_background)
+                        : mActivity.getDrawable(R.drawable.modifier_key_lisetview_background));
                 if (mActionKeyDrawable != null && i == 2) {
                     setActionKeyIcon(view);
                     setActionKeyColor(getColorOfMaterialColorPrimary());

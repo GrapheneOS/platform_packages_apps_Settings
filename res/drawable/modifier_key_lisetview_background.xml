@@ -14,16 +14,23 @@
      limitations under the License.
 -->
 
-<inset
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
-    <ripple
-        android:color="@color/settingslib_preference_ripple_color">
-        <item>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android"
+    android:color="@color/settingslib_preference_ripple_color">
+    <!-- Add FocusRingDrawable under feature flag -->
+    <item android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
+        <com.google.android.material.focus.FocusRingDrawable>
             <shape android:shape="rectangle">
                 <corners android:radius="24dp"/>
-                <solid android:color="@color/materialColorSurfaceContainerHighest"/>
+                <solid android:color="@android:color/transparent"/>
             </shape>
-        </item>
-    </ripple>
-</inset>
+        </com.google.android.material.focus.FocusRingDrawable>
+    </item>
+    <!-- Original fallback -->
+    <item android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only">
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/materialColorSurfaceContainerHighest"/>
+        </shape>
+    </item>
+</ripple>
