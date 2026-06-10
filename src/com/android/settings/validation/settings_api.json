@@ -1359,6 +1359,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "usage_stats",
+      "purpose": "Allows users to view statistics about app usage, including the total time spent in each app and the last time each app was used.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "usb_details_fragment",
       "purpose": "Allows users to configure USB preferences, such as file transfer, tethering, and MIDI.",
       "parameters": [],
