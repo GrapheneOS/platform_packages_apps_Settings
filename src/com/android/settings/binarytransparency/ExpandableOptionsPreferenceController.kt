@@ -143,8 +143,8 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                 vm.uiState.collect { state ->
                     if (state is BinaryTransparencyUiState.Success) {
                         expandableInformation = state.expandableInformation
-                        preferenceCategory?.let { updateState(it) }
                     }
+                    preferenceCategory?.let { updateState(it) }
                 }
             }
         }
@@ -158,64 +158,48 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
     override fun updateState(preference: Preference) {
         super.updateState(preference)
         val group = preference as? PreferenceCategory ?: return
+        val isUiLoading = viewModel?.uiState?.value is BinaryTransparencyUiState.Loading
 
         for (expandableOption in ExpandableOptions.values()) {
             val data = expandableInformation[expandableOption.preferenceKey]
             val existingGroup =
                 group.findPreference<ExpandablePreference>(expandableOption.preferenceKey)
-
-            if (data != null) {
-                if (existingGroup != null) {
-                    existingGroup.summary = context.getString(data.summaryResId)
-                    existingGroup.icon = context.getDrawable(data.iconResId)
-                    val existingExpl =
-                        existingGroup.findPreference<Preference>("abt_${expandableOption.name}_key")
-                    if (existingExpl != null) {
-                        existingExpl.summary = context.getString(data.explanationResId)
-                    } else {
-                        existingGroup.addPreference(
-                            Preference(context).apply {
-                                key = "abt_${expandableOption.name}_key"
-                                summary = context.getString(data.explanationResId)
-                            }
-                        )
+                    ?: ExpandablePreference(context).apply {
+                        key = expandableOption.preferenceKey
+                        title = context.getString(expandableOption.titleResId)
+                        summary = context.getString(R.string.abt_device_no_information_available)
+                        group.addPreference(this)
                     }
+
+            val explanationKey = "abt_${expandableOption.name}_key"
+            val existingExpl = existingGroup.findPreference<Preference>(explanationKey)
+
+            if (isUiLoading) {
+                existingGroup.summary =
+                    context.getString(R.string.settings_safetylegal_activity_loading)
+                existingGroup.icon = context.getDrawable(R.drawable.ic_abt_null_state)
+                if (existingExpl != null) {
+                    existingGroup.removePreference(existingExpl)
+                }
+            } else if (data != null) {
+                existingGroup.summary = context.getString(data.summaryResId)
+                existingGroup.icon = context.getDrawable(data.iconResId)
+                if (existingExpl != null) {
+                    existingExpl.summary = context.getString(data.explanationResId)
                 } else {
-                    val newGroup =
-                        ExpandablePreference(context).apply {
-                            key = expandableOption.preferenceKey
-                            title = context.getString(expandableOption.titleResId)
-                            summary = context.getString(data.summaryResId)
-                            icon = context.getDrawable(data.iconResId)
-                        }
-                    group.addPreference(newGroup)
-                    newGroup.addPreference(
+                    existingGroup.addPreference(
                         Preference(context).apply {
-                            key = "abt_${expandableOption.name}_key"
+                            key = explanationKey
                             summary = context.getString(data.explanationResId)
                         }
                     )
                 }
             } else {
-                if (existingGroup != null) {
-                    existingGroup.summary =
-                        context.getString(R.string.abt_device_no_information_available)
-                    existingGroup.icon = context.getDrawable(R.drawable.ic_abt_null_state)
-                    val existingExpl =
-                        existingGroup.findPreference<Preference>("abt_${expandableOption.name}_key")
-                    if (existingExpl != null) {
-                        existingGroup.removePreference(existingExpl)
-                    }
-                } else {
-                    val newGroup =
-                        ExpandablePreference(context).apply {
-                            key = expandableOption.preferenceKey
-                            title = context.getString(expandableOption.titleResId)
-                            summary =
-                                context.getString(R.string.abt_device_no_information_available)
-                            icon = context.getDrawable(R.drawable.ic_abt_null_state)
-                        }
-                    group.addPreference(newGroup)
+                existingGroup.summary =
+                    context.getString(R.string.abt_device_no_information_available)
+                existingGroup.icon = context.getDrawable(R.drawable.ic_abt_null_state)
+                if (existingExpl != null) {
+                    existingGroup.removePreference(existingExpl)
                 }
             }
         }

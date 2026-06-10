@@ -42,9 +42,11 @@ class DeviceIdentifierPreferenceController(context: Context, key: String) :
             val entryKey = deviceIdentifier.representation
             val entryTitle = context.getString(deviceIdentifier.titleResId)
             val entrySummary =
-                deviceIdentifiers?.getString(entryKey)?.replaceFirstChar {
-                    it.titlecase(Locale.getDefault())
-                } ?: context.getString(R.string.abt_device_no_information_available)
+                deviceIdentifiers
+                    ?.getString(entryKey)
+                    ?.takeUnless { it.isBlank() }
+                    ?.replaceFirstChar { it.titlecase(Locale.getDefault()) }
+                    ?: context.getString(R.string.abt_device_no_information_available)
 
             val existingPref = preferenceCategory.findPreference<Preference>(entryKey)
             if (existingPref != null) {

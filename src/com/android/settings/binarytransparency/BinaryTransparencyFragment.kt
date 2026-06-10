@@ -21,7 +21,6 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import android.os.Bundle
 import android.util.Log
 import android.widget.TextView
 import androidx.fragment.app.viewModels
@@ -126,35 +125,14 @@ class BinaryTransparencyFragment() : DashboardFragment() {
 
     private fun setDeviceInformationPreference(buildInfo: Map<AttestedBuildInformation, String?>) {
         val preference = preferenceScreen.findPreference(DEVICE_INFO_PREFERENCE_KEY) as Preference?
+        val extra = preference?.extras ?: return
 
-        val extra: Bundle? = preference?.extras
-
-        extra?.putString(
-            DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation,
-            buildInfo[AttestedBuildInformation.MODEL_KEY] ?: "",
-        )
-        extra?.putString(
-            DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation,
-            android.os.Build.ID ?: "",
-        )
-        extra?.putString(
-            DeviceIdentifierFragment.DeviceIdentifier.BOOT_HASH.representation,
-            buildInfo[AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY] ?: "",
-        )
-        extra?.putString(
-            DeviceIdentifierFragment.DeviceIdentifier.IMEI.representation,
-            getImeiInformation(
-                buildInfo[AttestedBuildInformation.IMEI_KEY] ?: "",
-                buildInfo[AttestedBuildInformation.IMEI_2_KEY] ?: "",
-            ),
-        )
-    }
-
-    private fun getImeiInformation(imei: String, imei2: String): String {
-        if (imei2 != "") {
-            return "$imei\n$imei2"
+        for (deviceIdentifier in DeviceIdentifierFragment.DeviceIdentifier.values()) {
+            deviceIdentifier
+                .getValue(buildInfo)
+                ?.takeIf { it.isNotBlank() }
+                ?.let { value -> extra.putString(deviceIdentifier.representation, value) }
         }
-        return imei
     }
 
     companion object {
@@ -162,9 +140,9 @@ class BinaryTransparencyFragment() : DashboardFragment() {
         private const val DEVICE_INFO_PREFERENCE_KEY = "abt_device_information_preference"
         private const val FOOTER_PREFERENCE_KEY = "abt_footer_preference_key"
 
-        public const val CERTIFIED_BUILD_KEY = "abt_official_certified_build_preference_group"
-        public const val BUILD_PREVALENCE_KEY = "abt_build_prevalence_preference_group"
-        public const val BOOTLOADER_LOCKED_KEY = "abt_bootloader_locked_preference_group"
-        public const val BOOT_STATE_KEY = "abt_boot_state_preference_group"
+        const val CERTIFIED_BUILD_KEY = "abt_official_certified_build_preference_group"
+        const val BUILD_PREVALENCE_KEY = "abt_build_prevalence_preference_group"
+        const val BOOTLOADER_LOCKED_KEY = "abt_bootloader_locked_preference_group"
+        const val BOOT_STATE_KEY = "abt_boot_state_preference_group"
     }
 }
