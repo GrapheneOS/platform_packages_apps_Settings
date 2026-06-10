@@ -20,6 +20,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
 
 import android.app.Application;
 import android.os.OutcomeReceiver;
+import android.security.Flags;
 import android.telephony.PinResult;
 import android.telephony.TelephonyManager;
 import android.util.Log;
@@ -288,8 +289,21 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                             @Override
                             public void onError(
                                     @NonNull TelephonyManager.SimAutoPinManagementException error) {
-                                Log.w(TAG, "Error enrolling: " + error.getErrorCode());
-                                failFlow();
+                                int errorCode = error.getErrorCode();
+                                Log.w(TAG, "Error enrolling: " + errorCode);
+
+                                if (Flags.simPinAutoManagementAdditions()
+                                        && errorCode
+                                                == TelephonyManager
+                                                        .SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
+                                        && error.getAttemptsRemaining() > 0) {
+                                    mUiActionRequest.setValue(
+                                            new SimPinViewModelEvent<>(
+                                                    new ActionRequest.ShowIncorrectPinDialog(
+                                                            error.getAttemptsRemaining())));
+                                } else {
+                                    failFlow();
+                                }
                             }
                         });
     }
