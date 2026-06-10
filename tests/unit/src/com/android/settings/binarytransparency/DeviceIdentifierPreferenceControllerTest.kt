@@ -114,4 +114,39 @@ class DeviceIdentifierPreferenceControllerTest {
         assertThat(bootHashPref?.summary)
             .isEqualTo(context.getString(R.string.abt_device_no_information_available))
     }
+
+    @Test
+    fun updateState_twiceWithUpdatedBundle_updatesSummariesCorrectly() {
+        val bundle1 =
+            Bundle().apply {
+                putString(
+                    DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation,
+                    "Pixel Old",
+                )
+            }
+        controller.setDeviceIdentifiersBundle(bundle1)
+        controller.updateState(preferenceCategory)
+
+        val modelPref1 =
+            preferenceCategory.findPreference<Preference>(
+                DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation
+            )
+        assertThat(modelPref1?.summary).isEqualTo("Pixel Old")
+
+        val bundle2 =
+            Bundle().apply {
+                putString(
+                    DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation,
+                    "Pixel New",
+                )
+            }
+        controller.setDeviceIdentifiersBundle(bundle2)
+        controller.updateState(preferenceCategory)
+
+        val modelPref2 =
+            preferenceCategory.findPreference<Preference>(
+                DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation
+            )
+        assertThat(modelPref2?.summary).isEqualTo("Pixel New")
+    }
 }

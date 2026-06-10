@@ -59,6 +59,7 @@ class ExpandableOptionsPreferenceControllerTest {
     fun displayPreference_emptyInformation_addsDefaultPreferences() {
         controller.setExpandableInformation(emptyMap())
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         assertThat(preferenceCategory.preferenceCount).isGreaterThan(1)
 
@@ -91,6 +92,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         assertThat(preferenceCategory.preferenceCount).isEqualTo(4)
 
@@ -142,6 +144,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -162,6 +165,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -181,6 +185,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(
