@@ -22,6 +22,7 @@ import static org.junit.Assume.assumeTrue;
 
 import android.platform.test.annotations.AppModeFull;
 
+import com.android.tradefed.result.TestRunResult;
 import com.android.tradefed.testtype.DeviceJUnit4ClassRunner;
 import com.android.tradefed.testtype.junit4.BaseHostJUnit4Test;
 import com.android.tradefed.testtype.junit4.DeviceTestRunOptions;
@@ -101,7 +102,26 @@ public class Enable16KbTest extends BaseHostJUnit4Test {
 
     private void runTestAndWait(String testMethodName, int timeout) throws Exception {
         prepareDevice();
-        runDeviceTests(APP_PACKAGE, APP_PACKAGE + "." + TEST_NAME, testMethodName);
+        DeviceTestRunOptions options = new DeviceTestRunOptions(APP_PACKAGE);
+        options.setTestClassName(APP_PACKAGE + "." + TEST_NAME);
+        options.setTestMethodName(testMethodName);
+        options.setCheckResults(false);
+        runDeviceTests(options);
+
+        TestRunResult runResult = getLastDeviceRunResults();
+        if (runResult == null) {
+            throw new AssertionError("No run results");
+        }
+
+        if (runResult.isRunFailure()) {
+            String msg = runResult.getRunFailureMessage();
+            if (msg == null || !msg.contains("Test run failed to complete")) {
+                throw new AssertionError("Expected reboot failure, but got: " + msg);
+            }
+        } else if (runResult.hasFailedTests()) {
+            throw new AssertionError("Test failed: " + runResult.getFailedTests());
+        }
+
         // Device is either formatting or applying update. It usually takes 3 minutes to boot.
         RunUtil.getDefault().sleep(timeout);
 
