@@ -18,8 +18,10 @@ package com.android.settings;
 
 import static com.android.settings.activityembedding.EmbeddedDeepLinkUtils.tryStartMultiPaneDeepLink;
 import static com.android.settings.applications.appinfo.AppButtonsPreferenceController.KEY_REMOVE_TASK_WHEN_FINISHING;
+import static android.app.supervision.flags.Flags.enableSupervisionSettingsSessionUpdates;
 
 import android.app.ActionBar;
+import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.settings.SettingsEnums;
 import android.content.BroadcastReceiver;
@@ -67,6 +69,8 @@ import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.PasswordUtils;
 import com.android.settings.wfd.WifiDisplaySettings;
 import com.android.settings.widget.SettingsMainSwitchBar;
+import com.android.settingslib.RestrictedPreferenceHelper;
+import com.android.settingslib.RestrictedPreferenceHelperProvider;
 import com.android.settingslib.core.instrumentation.Instrumentable;
 import com.android.settingslib.core.instrumentation.SharedPreferencesLogger;
 import com.android.settingslib.drawer.DashboardCategory;
@@ -514,6 +518,9 @@ public class SettingsActivity extends SettingsBaseActivity
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, @Nullable Intent data) {
+        if (enableSupervisionSettingsSessionUpdates()) {
+            handleBypassSupervisionResult(requestCode, resultCode, data);
+        }
         super.onActivityResult(requestCode, resultCode, data);
         final List<Fragment> fragments = getSupportFragmentManager().getFragments();
         if (fragments != null) {
@@ -523,6 +530,46 @@ public class SettingsActivity extends SettingsBaseActivity
                 }
             }
         }
+    }
+
+    private void handleBypassSupervisionResult(int requestCode, int resultCode,
+            @Nullable Intent data) {
+        if (requestCode == RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION
+                && resultCode == Activity.RESULT_OK
+                && data != null) {
+            String prefKey = data.getStringExtra(
+                    android.provider.Settings.EXTRA_SUPERVISION_PREFERENCE_KEY);
+            String restriction = data.getStringExtra(
+                    android.provider.Settings.EXTRA_SUPERVISION_RESTRICTION);
+            if (!TextUtils.isEmpty(prefKey) && !TextUtils.isEmpty(restriction)) {
+                Preference preference = findPreference(prefKey);
+                if (preference instanceof RestrictedPreferenceHelperProvider) {
+                    RestrictedPreferenceHelper helper =
+                            ((RestrictedPreferenceHelperProvider) preference)
+                                    .getRestrictedPreferenceHelper();
+                    if (helper != null) {
+                        helper.setUserRestriction(restriction);
+                    }
+                    preference.performClick();
+                }
+            }
+        }
+    }
+
+    @Nullable
+    private Preference findPreference(String key) {
+        final List<Fragment> fragments = getSupportFragmentManager().getFragments();
+        if (fragments != null) {
+            for (Fragment fragment : fragments) {
+                if (fragment instanceof PreferenceFragmentCompat) {
+                    Preference pref = ((PreferenceFragmentCompat) fragment).findPreference(key);
+                    if (pref != null) {
+                        return pref;
+                    }
+                }
+            }
+        }
+        return null;
     }
 
     @VisibleForTesting
