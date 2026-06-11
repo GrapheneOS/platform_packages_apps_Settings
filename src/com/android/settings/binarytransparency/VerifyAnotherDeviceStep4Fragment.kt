@@ -18,8 +18,6 @@ package com.android.settings.binarytransparency
 
 import android.net.Uri
 import android.os.Bundle
-import android.os.Handler
-import android.os.Looper
 import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
@@ -39,21 +37,13 @@ import kotlinx.coroutines.withContext
 /** Fragment for step 4 of verifying the device with another device. */
 class VerifyAnotherDeviceStep4Fragment : Fragment() {
 
-    private val handler = Handler(Looper.getMainLooper())
-    private val navigateToResult = Runnable {
-        if (isAdded) {
-            (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.RESULT)
-        }
-    }
-    private val navigateToDeviceFailure = Runnable {
-        if (isAdded) {
-            (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.DEVICE_FAILURE)
-        }
-    }
-    private val navigateToNetworkFailure = Runnable {
-        if (isAdded) {
-            (activity as? VerifyAnotherDeviceActivity)?.showStep(Step.NETWORK_FAILURE)
-        }
+    private sealed interface AttestationResult {
+        data class Success(val buildInfo: Map<AttestedBuildInformation, String?>) :
+            AttestationResult
+
+        object DeviceError : AttestationResult
+
+        object NetworkError : AttestationResult
     }
 
     override fun onCreateView(
@@ -81,7 +71,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             val scannedInfo = activity.scannedInformation
             if (scannedInfo.isEmpty() || !scannedInfo.startsWith("transparency://")) {
                 Log.e(TAG, "Invalid scanned information")
-                handler.post(navigateToNetworkFailure)
+                activity.showStep(Step.NETWORK_FAILURE)
                 return@launch
             }
 
@@ -91,7 +81,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             val segments = uri.pathSegments
             if (segments.size < 2) {
                 Log.e(TAG, "Invalid scanned information format: $scannedInfo")
-                handler.post(navigateToNetworkFailure)
+                activity.showStep(Step.NETWORK_FAILURE)
                 return@launch
             }
             val parts = segments.takeLast(2)
@@ -100,8 +90,8 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
             Log.i(TAG, "sessionId: $sessionId, challengeString: $challengeString")
             val challengeBytes = challengeString.toByteArray(Charsets.UTF_8)
 
-            // 3. use the challenge to generate attestation certificate via Android Keystore
-            val buildInfo =
+            // 3. Perform attestation operations on Dispatchers.IO
+            val result =
                 withContext(Dispatchers.IO) {
                     val certs =
                         try {
@@ -113,8 +103,7 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
                     Log.i(TAG, "certs size: ${certs.size}")
                     if (certs.isEmpty()) {
                         Log.e(TAG, "Failed to generate attestation certificate")
-                        handler.post(navigateToDeviceFailure)
-                        return@withContext emptyMap<AttestedBuildInformation, String?>()
+                        return@withContext AttestationResult.DeviceError
                     }
 
                     // 4. Post the attestation certificate to the web app with session id
@@ -122,23 +111,28 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
                         NetworkUtils.postAttestationToWebApp(sessionId, certs)
                     } catch (e: Exception) {
                         Log.e(TAG, "Failed to post attestation to web app", e)
-                        handler.post(navigateToNetworkFailure)
-                        return@withContext emptyMap<AttestedBuildInformation, String?>()
+                        return@withContext AttestationResult.NetworkError
                     }
 
-                    // 5. Take the information from the attestation certificate and pass it to the
-                    // next step
-                    AttestationUtils.extractBuildInformation(certs)
+                    // 5. Extract build information from certificate
+                    AttestationResult.Success(AttestationUtils.extractBuildInformation(certs))
                 }
 
-            activity.buildInformation = buildInfo
-            handler.post(navigateToResult)
+            // 6. Handle UI transition safely on Main Thread
+            if (!isAdded) return@launch
+            when (result) {
+                is AttestationResult.Success -> {
+                    activity.buildInformation = result.buildInfo
+                    activity.showStep(Step.RESULT)
+                }
+                AttestationResult.DeviceError -> {
+                    activity.showStep(Step.DEVICE_FAILURE)
+                }
+                AttestationResult.NetworkError -> {
+                    activity.showStep(Step.NETWORK_FAILURE)
+                }
+            }
         }
-    }
-
-    override fun onDestroyView() {
-        handler.removeCallbacks(navigateToResult)
-        super.onDestroyView()
     }
 
     companion object {

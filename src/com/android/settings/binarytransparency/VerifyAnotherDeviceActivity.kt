@@ -120,8 +120,10 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
             Step.SCANNED_QR_CODE -> VerifyAnotherDeviceScannedFragment()
             Step.PROCESSING -> VerifyAnotherDeviceStep4Fragment()
             Step.RESULT -> VerifyAnotherDeviceStep5Fragment()
-            Step.NETWORK_FAILURE -> VerifyAnotherDeviceFailureFragment(FailureReason.NETWORK_ERROR)
-            Step.DEVICE_FAILURE -> VerifyAnotherDeviceFailureFragment(FailureReason.DEVICE_ERROR)
+            Step.NETWORK_FAILURE ->
+                VerifyAnotherDeviceFailureFragment.newInstance(FailureReason.NETWORK_ERROR)
+            Step.DEVICE_FAILURE ->
+                VerifyAnotherDeviceFailureFragment.newInstance(FailureReason.DEVICE_ERROR)
         }
     }
 

@@ -29,7 +29,12 @@ import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
 
 /** Fragment for failure of verifying the device with another device. */
-class VerifyAnotherDeviceFailureFragment(private val failureReason: FailureReason) : Fragment() {
+class VerifyAnotherDeviceFailureFragment : Fragment() {
+
+    private val failureReason: FailureReason by lazy {
+        arguments?.getSerializable(KEY_FAILURE_REASON, FailureReason::class.java)
+            ?: FailureReason.NETWORK_ERROR
+    }
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -69,5 +74,12 @@ class VerifyAnotherDeviceFailureFragment(private val failureReason: FailureReaso
 
     companion object {
         private const val TAG = "VerifyAnotherDeviceFailureFragment"
+        private const val KEY_FAILURE_REASON = "failure_reason"
+
+        fun newInstance(failureReason: FailureReason): VerifyAnotherDeviceFailureFragment {
+            return VerifyAnotherDeviceFailureFragment().apply {
+                arguments = Bundle().apply { putSerializable(KEY_FAILURE_REASON, failureReason) }
+            }
+        }
     }
 }

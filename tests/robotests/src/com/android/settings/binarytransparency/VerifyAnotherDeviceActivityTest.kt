@@ -172,11 +172,6 @@ class VerifyAnotherDeviceActivityTest {
                 fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep3Fragment::class.java)
 
-                activity.showStep(Step.PROCESSING)
-                ShadowLooper.runMainLooperOneTask()
-                fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
-                assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep4Fragment::class.java)
-
                 activity.showStep(Step.DEVICE_FAILURE)
                 ShadowLooper.idleMainLooper()
                 fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
@@ -196,6 +191,26 @@ class VerifyAnotherDeviceActivityTest {
                 ShadowLooper.idleMainLooper()
                 fragment = activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceScannedFragment::class.java)
+            }
+        }
+    }
+
+    @Test
+    fun showStepProcessing_success() {
+        val latch = CountDownLatch(1)
+        ShadowAttestationUtils.generateAttestationCertificateBehavior = {
+            latch.await()
+            listOf(mock(X509Certificate::class.java))
+        }
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                activity.scannedInformation = "transparency://challenge/test_challenge/test_session"
+                activity.showStep(Step.PROCESSING)
+                ShadowLooper.idleMainLooper()
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep4Fragment::class.java)
+                latch.countDown()
             }
         }
     }
@@ -474,6 +489,23 @@ class VerifyAnotherDeviceActivityTest {
                 } finally {
                     latch.countDown()
                 }
+            }
+        }
+    }
+
+    @Test
+    fun failureFragment_activityRecreation_restoresCorrectly() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity -> activity.showStep(Step.NETWORK_FAILURE) }
+            ShadowLooper.idleMainLooper()
+
+            scenario.recreate()
+            ShadowLooper.idleMainLooper()
+
+            scenario.onActivity { activity ->
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                assertThat(fragment).isInstanceOf(VerifyAnotherDeviceFailureFragment::class.java)
             }
         }
     }
