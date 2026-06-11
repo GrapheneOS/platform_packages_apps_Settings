@@ -124,5 +124,6 @@
     <color name="sc_materialColorSurfaceContainer">@android:color/system_surface_container_dark</color>
     <color name="sc_materialColorOutline">@android:color/system_outline_dark</color>
     <color name="sc_materialColorOutlineVariant">@android:color/system_outline_variant_dark</color>
+    <color name="computer_control_double_icon_background_color">@android:color/system_surface_bright_dark</color>
 </resources>
 
