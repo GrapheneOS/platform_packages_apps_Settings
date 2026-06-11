@@ -19,12 +19,15 @@ package com.android.settings.development.bluetooth;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.eq;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.bluetooth.BluetoothA2dp;
 import android.bluetooth.BluetoothAdapter;
+import android.bluetooth.BluetoothCodecConfig;
+import android.bluetooth.BluetoothCodecStatus;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
 import android.content.Context;
@@ -173,6 +176,48 @@ public class HDAudioPreferenceControllerTest {
         verify(mBluetoothA2dp)
                 .setOptionalCodecsEnabled(
                         mActiveDevice, BluetoothA2dp.OPTIONAL_CODECS_PREF_ENABLED);
+        verify(mCallback).onBluetoothHDAudioEnabled(enabled);
+        assertThat(mPreference.isEnabled()).isFalse();
+    }
+
+    @Test
+    public void onPreferenceChange_disableWithMandatoryCodec_remainsEnabled() {
+        when(mBluetoothAdapter.getActiveDevices(eq(BluetoothProfile.A2DP)))
+                .thenReturn(Arrays.asList(mActiveDevice));
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+        mPreference.setEnabled(true);
+
+        BluetoothCodecConfig codecConfig = mock(BluetoothCodecConfig.class);
+        when(codecConfig.isMandatoryCodec()).thenReturn(true);
+        BluetoothCodecStatus codecStatus = mock(BluetoothCodecStatus.class);
+        when(codecStatus.getCodecConfig()).thenReturn(codecConfig);
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(codecStatus);
+
+        final boolean enabled = false;
+        mController.onPreferenceChange(mPreference, enabled);
+
+        verify(mBluetoothA2dp).disableOptionalCodecs(mActiveDevice);
+        verify(mCallback).onBluetoothHDAudioEnabled(enabled);
+        assertThat(mPreference.isEnabled()).isTrue();
+    }
+
+    @Test
+    public void onPreferenceChange_disableWithNonMandatoryCodec_disabled() {
+        when(mBluetoothAdapter.getActiveDevices(eq(BluetoothProfile.A2DP)))
+                .thenReturn(Arrays.asList(mActiveDevice));
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+        mPreference.setEnabled(true);
+
+        BluetoothCodecConfig codecConfig = mock(BluetoothCodecConfig.class);
+        when(codecConfig.isMandatoryCodec()).thenReturn(false);
+        BluetoothCodecStatus codecStatus = mock(BluetoothCodecStatus.class);
+        when(codecStatus.getCodecConfig()).thenReturn(codecConfig);
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(codecStatus);
+
+        final boolean enabled = false;
+        mController.onPreferenceChange(mPreference, enabled);
+
+        verify(mBluetoothA2dp).disableOptionalCodecs(mActiveDevice);
         verify(mCallback).onBluetoothHDAudioEnabled(enabled);
         assertThat(mPreference.isEnabled()).isFalse();
     }

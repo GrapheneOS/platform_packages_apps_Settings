@@ -17,6 +17,7 @@
 package com.android.settings.development.bluetooth;
 
 import android.bluetooth.BluetoothA2dp;
+import android.bluetooth.BluetoothCodecStatus;
 import android.bluetooth.BluetoothDevice;
 import android.content.Context;
 import android.util.Log;
@@ -99,7 +100,17 @@ public class HDAudioPreferenceController extends AbstractBluetoothPreferenceCont
             bluetoothA2dp.disableOptionalCodecs(activeDevice);
         }
         mCallback.onBluetoothHDAudioEnabled(enabled);
-        preference.setEnabled(false);
+        BluetoothCodecStatus codecStatus = bluetoothA2dp.getCodecStatus(activeDevice);
+        boolean isCurrentCodecMandatory =
+                codecStatus != null
+                        && codecStatus.getCodecConfig() != null
+                        && codecStatus.getCodecConfig().isMandatoryCodec();
+        // Disable the preference during codec reconfiguration to prevent double clicks.
+        // The preference will be re-enabled once the codec configuration updates.
+        // If the active codec is already SBC, we keep it enabled since the transition is a no-op.
+        if (enabled || !isCurrentCodecMandatory) {
+            preference.setEnabled(false);
+        }
         return true;
     }
 }
