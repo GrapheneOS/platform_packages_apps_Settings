@@ -21,6 +21,9 @@ import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.DialogInterface
 import android.os.Bundle
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.widget.AdapterView
 import android.widget.ListView
@@ -32,6 +35,7 @@ import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragment
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
+import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityUtil
 import com.android.settings.accessibility.MagnificationCapabilities
@@ -62,6 +66,7 @@ import org.robolectric.shadows.ShadowLooper
 @RunWith(RobolectricTestParameterInjector::class)
 class MagnificationModeChooserTest {
     @get:Rule val mockito = MockitoJUnit.rule()
+    @get:Rule val setFlagsRule: SetFlagsRule = SetFlagsRule()
     private val requestKey = "requestFromTest"
     private val context: Context = ApplicationProvider.getApplicationContext()
     private lateinit var fragmentScenario: FragmentScenario<Fragment>
@@ -258,6 +263,7 @@ class MagnificationModeChooserTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_SKIP_TRIPLE_TAP_ON_IME_AND_PANEL)
     fun tripleTapShortcutEnabled_checkWindowModeAndSave_showWarningDialog() {
         Settings.Secure.putInt(
             context.contentResolver,
@@ -274,6 +280,26 @@ class MagnificationModeChooserTest {
         ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
 
         assertThat(isTripleTapWarningDialogShown()).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_SKIP_TRIPLE_TAP_ON_IME_AND_PANEL)
+    fun tripleTapShortcutEnabled_checkWindowModeAndSave_doNotShowWarningDialog() {
+        Settings.Secure.putInt(
+            context.contentResolver,
+            Settings.Secure.ACCESSIBILITY_DISPLAY_MAGNIFICATION_ENABLED,
+            AccessibilityUtil.State.ON,
+        )
+
+        launchDialogAndChecked(
+            initialMode = MagnificationMode.FULLSCREEN,
+            checkedMode = MagnificationMode.WINDOW,
+        )
+        val alertDialog = ShadowDialog.getLatestDialog() as AlertDialog
+        alertDialog.getButton(DialogInterface.BUTTON_POSITIVE).performClick()
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        assertThat(isTripleTapWarningDialogShown()).isFalse()
     }
 
     @Test
