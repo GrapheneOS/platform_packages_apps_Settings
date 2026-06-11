@@ -30,6 +30,7 @@ import android.os.UserHandle
 import android.provider.Settings
 import android.text.Spannable
 import android.text.SpannableString
+import android.text.Spanned
 import android.text.style.BulletSpan
 import android.util.Log
 import android.view.View
@@ -43,6 +44,7 @@ import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.widget.BannerMessagePreference
+import com.android.settingslib.widget.ButtonPreference
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
 
@@ -59,7 +61,10 @@ class AppLockFragment : DashboardFragment() {
 
     private var introPreference: TopIntroPreference? = null
     private var bannerPreference: BannerMessagePreference? = null
-    private var footerPreference: FooterPreference? = null
+    private var mainFooterPreference: FooterPreference? = null
+    private var privateSpaceFooterPreference: FooterPreference? = null
+    private var privateSpaceButtonPreference: ButtonPreference? = null
+
     private var biometricManager: BiometricManager? = null
     private var lockPatternUtils: LockPatternUtils? = null
     private var keyguardManager: KeyguardManager? = null
@@ -120,16 +125,18 @@ class AppLockFragment : DashboardFragment() {
         super.onCreatePreferences(savedInstanceState, rootKey)
         introPreference = findPreference(KEY_APP_LOCK_INTRO)
         bannerPreference = findPreference(KEY_APP_LOCK_BANNER)
-        footerPreference = findPreference(KEY_APP_LOCK_FOOTER)
+        mainFooterPreference = findPreference(KEY_APP_LOCK_MAIN_FOOTER)
+        privateSpaceFooterPreference = findPreference(KEY_PRIVATE_SPACE_FOOTER)
+        privateSpaceButtonPreference = findPreference(KEY_PRIVATE_SPACE_BUTTON_PREF)
 
         val context = requireContext()
         biometricManager = context.getSystemService(BiometricManager::class.java)
         keyguardManager = context.getSystemService(KeyguardManager::class.java)
-
         lockPatternUtils =
             FeatureFactory.featureFactory.securityFeatureProvider.getLockPatternUtils(context)
 
-        updateFooterPreference()
+        setUpMainFooter()
+        setUpPrivateSpacePromo()
     }
 
     override fun onResume() {
@@ -414,19 +421,22 @@ class AppLockFragment : DashboardFragment() {
         return context.getString(stringRes)
     }
 
-    private fun updateFooterPreference() {
-        val pref = footerPreference ?: return
+    private fun setUpMainFooter() {
+        val pref = mainFooterPreference ?: return
         val context = requireContext()
 
-        pref.summary =
-            replaceBulletPointSpans(
-                SpannableString(
-                    HtmlCompat.fromHtml(
-                        getString(R.string.app_lock_page_footer),
-                        HtmlCompat.FROM_HTML_MODE_COMPACT,
-                    )
-                )
+        pref.order = MAIN_FOOTER_PREFERENCE_ORDER
+
+        // Parse the HTML footer, trim trailing newlines introduced by the parser for block tags
+        // (like </ul>), and format the list item bullet point spacing.
+        val htmlSpanned =
+            HtmlCompat.fromHtml(
+                getString(R.string.app_lock_main_footer),
+                HtmlCompat.FROM_HTML_MODE_COMPACT,
             )
+        pref.summary = replaceBulletPointSpans(SpannableString(htmlSpanned.trimTrailing()))
+
+        // Set up the "Learn More" link if a valid help URL is configured and resolvable.
         val helpUrl = context.getString(com.android.internal.R.string.config_appLockHelpLink)
         if (helpUrl.isNotBlank()) {
             val trimmedUrl = helpUrl.trim()
@@ -448,7 +458,9 @@ class AppLockFragment : DashboardFragment() {
                         Log.e(TAG, "Failed to launch the help link $e")
                     }
                 }
-                pref.setLearnMoreText(context.getString(R.string.app_lock_page_learn_more))
+                pref.setLearnMoreText(
+                    context.getString(R.string.app_lock_page_main_footer_learn_more)
+                )
             }
         }
     }
@@ -470,6 +482,46 @@ class AppLockFragment : DashboardFragment() {
         return spannable
     }
 
+    /**
+     * Trims trailing whitespace characters (including newlines) from a [CharSequence].
+     *
+     * Unlike [String.trimEnd], this extension function uses [subSequence] to ensure that formatting
+     * spans (e.g., [BulletSpan]) attached to a [Spanned] or [Spannable] string are preserved in the
+     * trimmed result.
+     */
+    private fun CharSequence.trimTrailing(): CharSequence {
+        var len = length
+        // HtmlCompat.fromHtml often appends trailing newlines for HTML block elements (e.g.,
+        // </ul>).
+        // We trim them to avoid rendering extra blank vertical space on screen.
+        while (len > 0 && this[len - 1].isWhitespace()) {
+            len--
+        }
+        return subSequence(0, len)
+    }
+
+    /**
+     * Configures the Private Space promo description footer and its action button. Sets their
+     * order, styling, visibility, and action listeners. This should be called once when the
+     * preference screen is initialized.
+     */
+    private fun setUpPrivateSpacePromo() {
+        val privateSpaceSupported = AppLockPrivateSpacePromoFragment.isSupported(requireContext())
+        privateSpaceFooterPreference?.let {
+            it.setIconVisibility(View.GONE)
+            it.order = MAIN_FOOTER_PREFERENCE_ORDER + 1
+            it.isVisible = privateSpaceSupported
+        }
+        privateSpaceButtonPreference?.let {
+            it.order = MAIN_FOOTER_PREFERENCE_ORDER + 2
+            it.isVisible = privateSpaceSupported
+            it.setOnClickListener {
+                AppLockPrivateSpacePromoFragment()
+                    .show(childFragmentManager, AppLockPrivateSpacePromoFragment.DIALOG_TAG)
+            }
+        }
+    }
+
     private fun logDebug(msg: String) {
         if (DEBUG) {
             Log.d(TAG, msg)
@@ -481,8 +533,20 @@ class AppLockFragment : DashboardFragment() {
         private const val BULLET_SPAN_GAP_WIDTH = 40
         private val DEBUG = Build.isDebuggable() && Log.isLoggable(TAG, Log.DEBUG)
 
-        const val KEY_APP_LOCK_INTRO = "app_lock_intro"
-        const val KEY_APP_LOCK_FOOTER = "app_lock_footer"
+        internal const val KEY_APP_LOCK_INTRO = "app_lock_intro"
+        internal const val KEY_APP_LOCK_BANNER = "app_lock_banner"
+        internal const val KEY_APP_LOCK_MAIN_FOOTER = "app_lock_main_footer"
+        internal const val KEY_PRIVATE_SPACE_FOOTER = "app_lock_private_space_footer"
+        internal const val KEY_PRIVATE_SPACE_BUTTON_PREF = "app_lock_private_space_button_pref"
+        /**
+         * The base order for bottom-of-screen preferences. [FooterPreference] defaults its order to
+         * [Integer.MAX_VALUE] - 1. To lay out multiple footers and buttons sequentially at the
+         * bottom, we override their orders in code starting from this base value.
+         * * [mainFooterPreference] is set to [MAIN_FOOTER_PREFERENCE_ORDER] (100)
+         * * [privateSpaceFooterPreference] is set to [MAIN_FOOTER_PREFERENCE_ORDER] + 1 (101)
+         * * [privateSpaceButtonPreference] is set to [MAIN_FOOTER_PREFERENCE_ORDER] + 2 (102)
+         */
+        internal const val MAIN_FOOTER_PREFERENCE_ORDER = 100
         /**
          * Key used to persist the authenticated state in [onSaveInstanceState] across configuration
          * changes (e.g. screen rotation).
@@ -492,9 +556,8 @@ class AppLockFragment : DashboardFragment() {
          * Key used to pass the pre-authenticated state from [AppLockAuthenticationActivity] as a
          * boolean extra in the fragment arguments bundle.
          */
-        const val KEY_PRE_AUTHED = "pre_authed"
+        internal const val KEY_PRE_AUTHED = "pre_authed"
         internal val SHARED_PREFS_NAME = AppLockFragment::class.java.name + "_prefs"
-        internal const val KEY_APP_LOCK_BANNER = "app_lock_banner"
         internal const val KEY_BIOMETRIC_BANNER_DISMISSED = "app_lock_biometric_banner_dismissed"
 
         @JvmField
