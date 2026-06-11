@@ -19,4 +19,10 @@
     xmlns:settings="http://schemas.android.com/apk/res-auto"
     android:title="@string/status_bar_settings_title">
 
+    <SwitchPreferenceCompat
+        android:key="status_bar_agent_icon"
+        android:title="@string/status_bar_agent_icon_title"
+        android:summary="@string/status_bar_agent_icon_summary"
+        settings:controller="com.android.settings.notification.StatusBarAgentIconPreferenceController" />
+
 </PreferenceScreen>

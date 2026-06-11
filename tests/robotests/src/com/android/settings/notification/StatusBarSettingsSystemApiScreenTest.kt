@@ -16,34 +16,49 @@
 
 package com.android.settings.notification
 
+import android.app.Application
 import android.app.Flags
+import android.app.StatusBarManager
 import android.content.Context
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.DisabledByDeviceConfigurationException
+import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.google.common.truth.Truth.assertThat
+import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.robolectric.RobolectricTestRunner
+import org.mockito.Mockito.mock
+import org.mockito.Mockito.`when` as whenever
+import org.robolectric.Shadows.shadowOf
 
-@RunWith(RobolectricTestRunner::class)
+@RunWith(AndroidJUnit4::class)
 class StatusBarSettingsSystemApiScreenTest {
-
-    @get:Rule val setFlagsRule = SetFlagsRule()
-
     private lateinit var context: Context
+    private lateinit var statusBarManager: StatusBarManager
     private lateinit var tester: ApiTester
     private lateinit var screen: StatusBarSettingsSystemApiScreen
 
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     @Before
     fun setUp() {
-        context = ApplicationProvider.getApplicationContext()
+        context = ApplicationProvider.getApplicationContext<Context>()
+        statusBarManager = mock(StatusBarManager::class.java)
+        // Default to supported
+        whenever(statusBarManager.isAgentTaskFeatureSupported()).thenReturn(true)
+
+        shadowOf(context as Application)
+            .setSystemService(Context.STATUS_BAR_SERVICE, statusBarManager)
         screen = StatusBarSettingsSystemApiScreen()
         tester = ApiTester(screen, context)
     }
@@ -57,26 +72,88 @@ class StatusBarSettingsSystemApiScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    fun isFlagEnabled_flagOn_returnsTrue() {
-        assertThat(screen.isFlagEnabled(context)).isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    fun isFlagEnabled_flagOff_returnsFalse() {
-        assertThat(screen.isFlagEnabled(context)).isFalse()
+    @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS, Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getScreen_bothFlagsDisabled_isNull() {
+        assertThat(tester.getScreen()).isNull()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    fun getScreen_flagOn_returnsNonNull() {
+    @DisableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getScreen_settingsFlagEnabled_isNotNull() {
         assertThat(tester.getScreen()).isNotNull()
     }
 
     @Test
     @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    fun getScreen_flagOff_returnsNull() {
-        assertThat(tester.getScreen()).isNull()
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getScreen_agentIconFlagEnabled_isNotNull() {
+        assertThat(tester.getScreen()).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    @DisableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getAgentIconPreference_flagDisabled_throwsFailedFlagCheckException() {
+        assertThrows(FailedFlagCheckException::class.java) {
+            tester.get<Boolean>("status_bar_agent_icon")
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getAgentIconPreference_featureUnsupported_throwsDisabledByDeviceConfigurationException() {
+        whenever(statusBarManager.isAgentTaskFeatureSupported()).thenReturn(false)
+        assertThrows(DisabledByDeviceConfigurationException::class.java) {
+            tester.get<Boolean>("status_bar_agent_icon")
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getAgentIconPreference_default_returnsTrue() {
+        Settings.Secure.putString(
+            context.contentResolver,
+            Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+            null,
+        )
+        assertThat(tester.get<Boolean>("status_bar_agent_icon")).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getAgentIconPreference_disabled_returnsFalse() {
+        Settings.Secure.putInt(
+            context.contentResolver,
+            Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+            0,
+        )
+        assertThat(tester.get<Boolean>("status_bar_agent_icon")).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun setAgentIconPreference_true_secureSettingSetToTrue() {
+        tester.set("status_bar_agent_icon", true)
+        val value =
+            Settings.Secure.getInt(
+                context.contentResolver,
+                Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+                -1,
+            )
+        assertThat(value).isEqualTo(1)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun setAgentIconPreference_false_secureSettingSetToFalse() {
+        tester.set("status_bar_agent_icon", false)
+        val value =
+            Settings.Secure.getInt(
+                context.contentResolver,
+                Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+                -1,
+            )
+        assertThat(value).isEqualTo(0)
     }
 }

@@ -17,10 +17,15 @@
 package com.android.settings.notification
 
 import android.app.Flags
+import android.app.StatusBarManager
+import android.provider.Settings
 import com.android.settings.R
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 /** Screen API for the second entry point of Status Bar Settings from System settings. */
 @ProvidePreferenceScreen(StatusBarSettingsSystemApiScreen.KEY)
@@ -33,7 +38,43 @@ class StatusBarSettingsSystemApiScreen :
     ) {
     init {
         // Feature flag check
-        flag { Flags.statusBarSettings() }
+        flag { Flags.statusBarSettings() || Flags.statusBarAgentIcon() }
+
+        preference(
+            key = "status_bar_agent_icon",
+            type = AnyBoolean,
+            purpose = R.string.status_bar_agent_task_toggle_purpose,
+        ) {
+            flag { Flags.statusBarAgentIcon() }
+
+            precondition(R.string.status_bar_agent_icon_precondition) {
+                val statusBarManager = context.getSystemService(StatusBarManager::class.java)
+                if (statusBarManager != null && statusBarManager.isAgentTaskFeatureSupported()) {
+                    Allowed
+                } else {
+                    DisabledByDeviceConfiguration(R.string.status_bar_agent_icon_unsupported)
+                }
+            }
+
+            get {
+                execute {
+                    Settings.Secure.getInt(
+                        context.contentResolver,
+                        Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+                        1,
+                    ) == 1
+                }
+            }
+            set {
+                execute { value ->
+                    Settings.Secure.putInt(
+                        context.contentResolver,
+                        Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+                        if (value) 1 else 0,
+                    )
+                }
+            }
+        }
     }
 
     companion object {

@@ -4490,6 +4490,26 @@
       }
     },
     {
+      "screenKey": "status_bar_settings_system_screen",
+      "prefKey": "status_bar_agent_icon",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Requires that the Agent Task feature be supported by the device."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requires that the Agent Task feature be supported by the device."
+        ]
+      }
+    },
+    {
       "screenKey": "stylus_usi_details_api_screen",
       "prefKey": "handwriting_switch",
       "type": "AnyBoolean",
