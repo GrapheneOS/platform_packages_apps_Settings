@@ -221,4 +221,36 @@ public class HDAudioPreferenceControllerTest {
         verify(mCallback).onBluetoothHDAudioEnabled(enabled);
         assertThat(mPreference.isEnabled()).isFalse();
     }
+
+    @Test
+    public void updateState_withinDebounceInterval_remainsDisabled() {
+        when(mBluetoothAdapter.getActiveDevices(eq(BluetoothProfile.A2DP)))
+                .thenReturn(Arrays.asList(mActiveDevice));
+        when(mBluetoothA2dp.isOptionalCodecsSupported(mActiveDevice))
+                .thenReturn(mBluetoothA2dp.OPTIONAL_CODECS_SUPPORTED);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        mController.onPreferenceChange(mPreference, true);
+        assertThat(mPreference.isEnabled()).isFalse();
+
+        mController.updateState(mPreference);
+        assertThat(mPreference.isEnabled()).isFalse();
+    }
+
+    @Test
+    public void updateState_afterDebounceInterval_becomesEnabled() {
+        when(mBluetoothAdapter.getActiveDevices(eq(BluetoothProfile.A2DP)))
+                .thenReturn(Arrays.asList(mActiveDevice));
+        when(mBluetoothA2dp.isOptionalCodecsSupported(mActiveDevice))
+                .thenReturn(mBluetoothA2dp.OPTIONAL_CODECS_SUPPORTED);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        mController.onPreferenceChange(mPreference, true);
+        mController.updateState(mPreference);
+
+        org.robolectric.shadows.ShadowSystemClock.advanceBy(java.time.Duration.ofMillis(1000));
+        org.robolectric.shadows.ShadowLooper.getShadowMainLooper().runToEndOfTasks();
+
+        assertThat(mPreference.isEnabled()).isTrue();
+    }
 }
