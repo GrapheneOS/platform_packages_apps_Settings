@@ -34,6 +34,9 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.animation.Interpolator;
 
+import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
+import androidx.viewpager.widget.PagerAdapter;
 import androidx.viewpager.widget.ViewPager;
 
 import com.android.settings.R;
@@ -76,6 +79,11 @@ public class DotsPageIndicator extends View implements ViewPager.OnPageChangeLis
     // ViewPager
     private ViewPager viewPager;
     private ViewPager.OnPageChangeListener pageChangeListener;
+    @Nullable private DataSetObserver mAdapterObserver;
+    @Nullable private PagerAdapter mAdapter;
+
+    private final ViewPager.OnAdapterChangeListener mAdapterChangeListener =
+            (viewPager, oldAdapter, newAdapter) -> setAdapterAndRegisterObserver(newAdapter);
 
     // state
     private int pageCount;
@@ -162,30 +170,59 @@ public class DotsPageIndicator extends View implements ViewPager.OnPageChangeLis
         unselectedDotLeftPath = new Path();
         unselectedDotRightPath = new Path();
         rectF = new RectF();
+    }
 
-        addOnAttachStateChangeListener(new OnAttachStateChangeListener() {
-            @Override
-            public void onViewAttachedToWindow(View v) {
-                attachedState = true;
+    private void setAdapterAndRegisterObserver(@Nullable PagerAdapter newAdapter) {
+        if (mAdapter != null && mAdapterObserver != null) {
+            mAdapter.unregisterDataSetObserver(mAdapterObserver);
+        }
+        mAdapter = newAdapter;
+        if (newAdapter != null) {
+            if (mAdapterObserver == null) {
+                mAdapterObserver = new DataSetObserver() {
+                    @Override
+                    public void onChanged() {
+                        if (mAdapter != null) {
+                            setPageCount(mAdapter.getCount());
+                        }
+                    }
+                };
             }
-            @Override
-            public void onViewDetachedFromWindow(View v) {
-                attachedState = false;
-            }
-        });
+            newAdapter.registerDataSetObserver(mAdapterObserver);
+            setPageCount(newAdapter.getCount());
+        } else {
+            mAdapterObserver = null;
+            setPageCount(0);
+        }
+        setCurrentPageImmediate();
     }
 
     public void setViewPager(ViewPager viewPager) {
+        if (this.viewPager == viewPager) {
+            return;
+        }
+        if (this.viewPager != null && attachedState) {
+            this.viewPager.setOnPageChangeListener(null);
+            this.viewPager.removeOnAdapterChangeListener(mAdapterChangeListener);
+        }
         this.viewPager = viewPager;
-        viewPager.setOnPageChangeListener(this);
-        setPageCount(viewPager.getAdapter().getCount());
-        viewPager.getAdapter().registerDataSetObserver(new DataSetObserver() {
-            @Override
-            public void onChanged() {
-                setPageCount(DotsPageIndicator.this.viewPager.getAdapter().getCount());
+        if (viewPager == null) {
+            setAdapterAndRegisterObserver(null);
+            return;
+        }
+        if (attachedState) {
+            viewPager.setOnPageChangeListener(this);
+            viewPager.addOnAdapterChangeListener(mAdapterChangeListener);
+            setAdapterAndRegisterObserver(viewPager.getAdapter());
+        } else {
+            mAdapter = viewPager.getAdapter();
+            if (mAdapter != null) {
+                setPageCount(mAdapter.getCount());
+            } else {
+                setPageCount(0);
             }
-        });
-        setCurrentPageImmediate();
+            setCurrentPageImmediate();
+        }
     }
 
     /***
@@ -237,6 +274,11 @@ public class DotsPageIndicator extends View implements ViewPager.OnPageChangeLis
         resetState();
     }
 
+    @VisibleForTesting
+    int getPageCount() {
+        return pageCount;
+    }
+
     private void calculateDotPositions() {
         int left = getPaddingLeft();
         int top = getPaddingTop();
@@ -281,18 +323,12 @@ public class DotsPageIndicator extends View implements ViewPager.OnPageChangeLis
     @Override
     protected void onMeasure(int widthMeasureSpec, int heightMeasureSpec) {
         int desiredHeight = getDesiredHeight();
-        int height;
-        switch (MeasureSpec.getMode(heightMeasureSpec)) {
-            case MeasureSpec.EXACTLY:
-                height = MeasureSpec.getSize(heightMeasureSpec);
-                break;
-            case MeasureSpec.AT_MOST:
-                height = Math.min(desiredHeight, MeasureSpec.getSize(heightMeasureSpec));
-                break;
-            default: // MeasureSpec.UNSPECIFIED
-                height = desiredHeight;
-                break;
-        }
+        int height = switch (MeasureSpec.getMode(heightMeasureSpec)) {
+            case MeasureSpec.EXACTLY -> MeasureSpec.getSize(heightMeasureSpec);
+            case MeasureSpec.AT_MOST -> Math.min(desiredHeight,
+                    MeasureSpec.getSize(heightMeasureSpec));
+            default -> desiredHeight; // MeasureSpec.UNSPECIFIED
+        };
         int desiredWidth = getDesiredWidth();
         int width;
         switch (MeasureSpec.getMode(widthMeasureSpec)) {
@@ -334,6 +370,32 @@ public class DotsPageIndicator extends View implements ViewPager.OnPageChangeLis
 
     private int getDesiredWidth() {
         return getPaddingLeft() + getRequiredWidth() + getPaddingRight();
+    }
+
+    @Override
+    protected void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        attachedState = true;
+        if (viewPager != null) {
+            viewPager.setOnPageChangeListener(this);
+            viewPager.addOnAdapterChangeListener(mAdapterChangeListener);
+            setAdapterAndRegisterObserver(viewPager.getAdapter());
+        }
+    }
+
+    @Override
+    protected void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        attachedState = false;
+        if (viewPager != null) {
+            viewPager.setOnPageChangeListener(/* listener= */ null);
+            viewPager.removeOnAdapterChangeListener(mAdapterChangeListener);
+        }
+        if (mAdapter != null && mAdapterObserver != null) {
+            mAdapter.unregisterDataSetObserver(mAdapterObserver);
+            mAdapter = null;
+            mAdapterObserver = null;
+        }
     }
 
     @Override
