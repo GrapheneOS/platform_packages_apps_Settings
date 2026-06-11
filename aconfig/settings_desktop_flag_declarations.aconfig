@@ -121,3 +121,10 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "move_print_settings_to_device_accessories"
+    namespace: "android_settings"
+    description: "Move Printing entry point to Device & accessories on desktop."
+    bug: "516341557"
+}
