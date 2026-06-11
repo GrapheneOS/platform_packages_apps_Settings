@@ -128,3 +128,10 @@ flag {
     description: "Move Printing entry point to Device & accessories on desktop."
     bug: "516341557"
 }
+
+flag {
+    name: "desktop_settings_reorg"
+    namespace: "android_settings"
+    description: "Controls whether to show the reorganized Connected Devices (wireless/BeTo) and Device & accessories (physical/USB) top-level categories on Desktop devices."
+    bug: "522350769"
+}
