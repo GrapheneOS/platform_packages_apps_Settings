@@ -16,6 +16,7 @@
 
 package com.android.settings.binarytransparency
 
+import android.net.Uri
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -78,21 +79,22 @@ class VerifyAnotherDeviceStep4Fragment : Fragment() {
         lifecycleScope.launch {
             val activity = activity as? VerifyAnotherDeviceActivity ?: return@launch
             val scannedInfo = activity.scannedInformation
-            if (scannedInfo.isEmpty()) {
-                Log.e(TAG, "Scanned information is empty")
-                handler.post(navigateToDeviceFailure)
+            if (scannedInfo.isEmpty() || !scannedInfo.startsWith("transparency://")) {
+                Log.e(TAG, "Invalid scanned information")
+                handler.post(navigateToNetworkFailure)
                 return@launch
             }
 
             // 2. Split the information to get challenge and session id
-            // Assuming format is session_id/challenge
-            var parts = scannedInfo.split("/")
-            if (parts.size <= 2) {
+            // Assuming format is transparency://challenge/challenge_string/session_id
+            val uri = Uri.parse(scannedInfo)
+            val segments = uri.pathSegments
+            if (segments.size < 2) {
                 Log.e(TAG, "Invalid scanned information format: $scannedInfo")
                 handler.post(navigateToNetworkFailure)
                 return@launch
             }
-            parts = parts.takeLast(2)
+            val parts = segments.takeLast(2)
             val challengeString = parts.first()
             val sessionId = parts.last()
             Log.i(TAG, "sessionId: $sessionId, challengeString: $challengeString")

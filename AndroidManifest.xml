@@ -6388,7 +6388,13 @@
 
         <activity
             android:name=".binarytransparency.VerifyAnotherDeviceActivity"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter android:priority="1">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="transparency" android:host="challenge"/>
+            </intent-filter>
+        </activity>
 
         <!-- This is the longest AndroidManifest.xml ever. -->
 
