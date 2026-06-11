@@ -21,19 +21,12 @@ java_library {
     srcs: ["src/**/*.logtags"],
 }
 
-genrule {
-    name: "statslog-settings-java-gen",
-    tools: ["stats-log-api-gen"],
-    cmd: "$(location stats-log-api-gen) --java $(out) --module settings" +
-        " --javaPackage com.android.settings.core.instrumentation --javaClass SettingsStatsLog",
-    out: ["com/android/settings/core/instrumentation/SettingsStatsLog.java"],
-}
-
-java_library {
+java_stats_log_library {
     name: "statslog-settings",
-    srcs: [
-        ":statslog-settings-java-gen",
-    ],
+    module_name: "settings",
+    package_name: "com.android.settings.core.instrumentation",
+    class_name: "SettingsStatsLog",
+    sdk_version: "system_current",
 }
 
 java_library {
