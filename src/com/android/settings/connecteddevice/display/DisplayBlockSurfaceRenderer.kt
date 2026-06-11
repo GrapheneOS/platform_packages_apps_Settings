@@ -78,14 +78,29 @@ class DisplayBlockSurfaceRenderer(
     private val oldSurfaces = mutableListOf<SurfaceControl>()
     private var letterboxBackgroundSurface: SurfaceControl? = null
     private var wallpaperSurface: SurfaceControl? = null
+    private var isAttached = false
 
     fun attach() {
+        isAttached = true
         wallpaperView.holder.addCallback(holderCallback)
     }
 
     fun detach() {
+        isAttached = false
         wallpaperView.holder.removeCallback(holderCallback)
         injector.handler.removeCallbacks(updateSurfaceViewRunnable)
+
+        // Remove and cleanup all surfaces
+        val t = injector.createSurfaceTransaction()
+        wallpaperSurface?.let { oldSurfaces.add(it) }
+        letterboxBackgroundSurface?.let { oldSurfaces.add(it) }
+        oldSurfaces.forEach { t.remove(it) }
+        t.apply()
+
+        oldSurfaces.forEach { it.release() }
+        wallpaperSurface = null
+        letterboxBackgroundSurface = null
+        oldSurfaces.clear()
     }
 
     fun reset(
@@ -111,8 +126,8 @@ class DisplayBlockSurfaceRenderer(
         val displayId = displayIdToShowWallpaper ?: return
 
         // Check if the view is attached
-        if (wallpaperView.parent == null) {
-            Log.i(TAG, "View for display $displayId has no parent - cancelling update")
+        if (!isAttached) {
+            Log.i(TAG, "View for display $displayId has been detached")
             return
         }
 
@@ -142,8 +157,9 @@ class DisplayBlockSurfaceRenderer(
         fetchedSurface: SurfaceControl,
     ) {
         // If the view is no longer attached or the target display has changed, ignore the result
-        if (wallpaperView.parent == null || fetchedForDisplayId != displayIdToShowWallpaper) {
+        if (!isAttached || fetchedForDisplayId != displayIdToShowWallpaper) {
             Log.i(TAG, "Wallpaper display changed or view detached, ignoring stale surface.")
+            fetchedSurface.release()
             return
         }
         wallpaperSurface = fetchedSurface
@@ -181,6 +197,7 @@ class DisplayBlockSurfaceRenderer(
                     .setName("Letterbox background display#$logicalDisplayId")
                     .setColorLayer()
                     .build()
+            letterboxBackgroundSurface?.let { oldSurfaces.add(it) }
             letterboxBackgroundSurface = backgroundSurface
 
             t.reparent(backgroundSurface, wallpaperView.surfaceControl)
@@ -193,7 +210,10 @@ class DisplayBlockSurfaceRenderer(
             // Corner radius should only be applied when display is not letterboxed, and has to be
             // set on the original surface size, so apply a inverse scale here.
             t.setCornerRadius(surface, cornerRadiusPx.toFloat() / surfaceScale)
-            letterboxBackgroundSurface = null
+            letterboxBackgroundSurface?.let {
+                oldSurfaces.add(it)
+                letterboxBackgroundSurface = null
+            }
         }
 
         oldSurfaces.forEach { t.remove(it) }
