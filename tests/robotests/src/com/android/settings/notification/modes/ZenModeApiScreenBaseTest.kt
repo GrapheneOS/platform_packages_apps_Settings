@@ -22,6 +22,7 @@ import android.content.Context
 import android.service.notification.ZenPolicy
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
@@ -208,26 +209,42 @@ class TestBaseScreen :
             )
         }
 
-        preference(key = "test_validation_enabled", purpose = 0, type = AnyBoolean) {
+        preference(
+            key = "test_validation_enabled",
+            purpose = R.string.preference_purpose,
+            type = AnyBoolean,
+        ) {
             preconditions(0) { validateMode(setOf(ZenModeApiScreenBase.Validation.IS_ENABLED)) }
             get { execute { true } }
         }
 
-        preference(key = "test_validation_edit_policy", purpose = 0, type = AnyBoolean) {
+        preference(
+            key = "test_validation_edit_policy",
+            purpose = R.string.preference_purpose,
+            type = AnyBoolean,
+        ) {
             preconditions(0) {
                 validateMode(setOf(ZenModeApiScreenBase.Validation.CAN_EDIT_POLICY))
             }
             get { execute { true } }
         }
 
-        preference(key = "test_validation_filter", purpose = 0, type = AnyBoolean) {
+        preference(
+            key = "test_validation_filter",
+            purpose = R.string.preference_purpose,
+            type = AnyBoolean,
+        ) {
             preconditions(0) {
                 validateMode(setOf(ZenModeApiScreenBase.Validation.HAS_INTERRUPTION_FILTER))
             }
             get { execute { true } }
         }
 
-        preference(key = "test_validation_all", purpose = 0, type = AnyBoolean) {
+        preference(
+            key = "test_validation_all",
+            purpose = R.string.preference_purpose,
+            type = AnyBoolean,
+        ) {
             preconditions(0) {
                 validateMode(
                     setOf(
@@ -240,12 +257,20 @@ class TestBaseScreen :
             get { execute { true } }
         }
 
-        preference(key = "test_update_mode", purpose = 0, type = AnyBoolean) {
+        preference(
+            key = "test_update_mode",
+            purpose = R.string.preference_purpose,
+            type = AnyBoolean,
+        ) {
             get { execute { true } }
             set { execute { value -> updateMode { /* do nothing */ } } }
         }
 
-        preference(key = "test_update_policy", purpose = 0, type = AnyBoolean) {
+        preference(
+            key = "test_update_policy",
+            purpose = R.string.preference_purpose,
+            type = AnyBoolean,
+        ) {
             get { execute { true } }
             set {
                 execute { value ->
