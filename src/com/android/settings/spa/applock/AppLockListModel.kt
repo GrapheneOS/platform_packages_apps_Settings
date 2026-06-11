@@ -19,6 +19,8 @@ package com.android.settings.spa.applock
 import android.content.Context
 import android.content.pm.ApplicationInfo
 import androidx.compose.runtime.Composable
+import com.android.internal.app.AppLockActivity
+import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
 import com.android.settings.spa.applock.SpinnerItem.Companion.toSpinnerItem
 import com.android.settings.spa.livedata.observeAsCallback
@@ -44,10 +46,15 @@ data class AppLockRecord(
  * It handles the data flow transformation (loading, filtering supported apps, creating
  * controllers), sorting options (by lock status, recency, or alphabetical), grouping, and the
  * rendering of list items using [AppListSwitchItem].
+ *
+ * @param launchAppPermissionReview Callback invoked to launch the App Lock permission review flow.
+ *   The callback receives the [AppLockRecord] of the app pending App Lock enablement, and the
+ *   `reviewType` identifying the type of review required.
  */
 class AppLockListModel(
     private val context: Context,
     private val repository: AppLockRepository = AppLockRepository(context),
+    private val launchAppPermissionReview: (record: AppLockRecord, reviewType: Int) -> Unit,
 ) : AppListModel<AppLockRecord> {
 
     /**
@@ -114,7 +121,19 @@ class AppLockListModel(
         AppListSwitchItem(
             checked = record.controller.isEnabled.observeAsCallback(),
             changeable = { true },
-            onCheckedChange = record.controller::setEnabled,
+            onCheckedChange = { checked ->
+                if (checked) {
+                    val reviewType =
+                        AppLockActivity.getPermissionReviewType(context, record.app.packageName)
+                    if (reviewType != AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID) {
+                        launchAppPermissionReview(record, reviewType)
+                    } else {
+                        record.controller.setEnabled(true)
+                    }
+                } else {
+                    record.controller.setEnabled(false)
+                }
+            },
         )
     }
 }

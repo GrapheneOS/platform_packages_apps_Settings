@@ -63,6 +63,7 @@ import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.android.settingslib.applications.ApplicationsState
+import com.android.settingslib.core.AbstractPreferenceController
 import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.ButtonPreference
 import com.android.settingslib.widget.FooterPreference
@@ -177,6 +178,14 @@ class AppLockFragmentTest {
         val mockResult = org.mockito.Mockito.mock(BiometricPrompt.AuthenticationResult::class.java)
         ShadowAppLockAuthHelper.lastCallback!!.onAuthenticationSucceeded(mockResult)
         ShadowLooper.idleMainLooper()
+    }
+
+    private fun <T : AbstractPreferenceController> AppLockFragment.use(clazz: Class<T>): T {
+        return ReflectionHelpers.callInstanceMethod<T>(
+            this,
+            "use",
+            ReflectionHelpers.ClassParameter.from(Class::class.java, clazz),
+        )
     }
 
     @Test
@@ -846,6 +855,43 @@ class AppLockFragmentTest {
 
             // Auth should still be true (not overwritten to false by recreated fragment)
             assertThat(AppLockAuthTracker.isAuthed).isTrue()
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun rotation_preservesPendingPackageToEnableAppLock() {
+        val testPackage = "com.test.pending"
+
+        // Launch the fragment in a pre-authenticated state to bypass the initial biometric prompt
+        // and ensure the controller is fully initialized.
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+
+        // Simulate the user toggling an app that requires a permission review, which stores the
+        // target package name in the controller's pending state.
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
+            assertThat(controller).isNotNull()
+            controller.pendingPackageToEnableAppLock = testPackage
+        }
+
+        // Simulate a device configuration change, causing the fragment and its controller to be
+        // destroyed and recreated.
+        scenario.recreate()
+
+        // Verify that the newly recreated fragment successfully restored the pending package from
+        // its saved instance state and attached it to the new controller instance.
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
+            assertThat(controller).isNotNull()
+            assertThat(controller.pendingPackageToEnableAppLock).isEqualTo(testPackage)
         }
         scenario.close()
     }
