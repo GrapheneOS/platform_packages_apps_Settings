@@ -26,6 +26,9 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.shadows.ShadowSubscriptionManager
+import org.mockito.Mockito.never
+import org.mockito.Mockito.spy
+import org.mockito.Mockito.verify
 
 @RunWith(RobolectricTestRunner::class)
 class SatelliteBannerControllerTest {
@@ -41,8 +44,8 @@ class SatelliteBannerControllerTest {
         // Ensure the context has the resources we need (theme) to avoid inflation errors if any
         context.setTheme(R.style.Theme_Settings)
         ShadowSubscriptionManager.setActiveDataSubscriptionId(1)
-        primaryBanner = BannerMessagePreference(context)
-        secondaryBanner = BannerMessagePreference(context)
+        primaryBanner = spy(BannerMessagePreference(context))
+        secondaryBanner = spy(BannerMessagePreference(context))
         controller = SatelliteBannerController(context, primaryBanner, secondaryBanner)
     }
 
@@ -126,5 +129,29 @@ class SatelliteBannerControllerTest {
         assertThat(primaryBanner.summary)
             .isEqualTo(context.getString(R.string.satellite_carrier_enabled_info_summary))
         // Should verify button intent too if possible, but basic content check is good start
+    }
+
+    @Test
+    fun update_userRestrictedAndCarrierEnabled_showsBothButOnlyUserRestrictedHasButton() {
+        val state =
+            SatelliteBannerState(
+                isNetworkConnected = false,
+                isSatelliteEnabledByCarrier = true,
+                isUserRestricted = true,
+            )
+        controller.update(state)
+
+        // Both banners should be visible
+        assertThat(primaryBanner.isVisible).isTrue() // User Restricted
+        assertThat(secondaryBanner.isVisible).isTrue() // Carrier Enabled
+
+        // Primary banner (User Restricted) should have the button
+        verify(primaryBanner).setNegativeButtonText(R.string.satellite_view_carrier_settings_button)
+
+        // Secondary banner (Carrier Enabled) should NOT have the button
+        // (it is reset to null and not set again)
+        verify(secondaryBanner).setNegativeButtonText(null)
+        verify(secondaryBanner, never())
+            .setNegativeButtonText(R.string.satellite_view_carrier_settings_button)
     }
 }
