@@ -10934,6 +10934,15 @@
     <!-- [CHAR LIMIT=NONE] Error dialog message for Android OS verification. -->
     <string name="abt_error_dialog_device_failure">Try again later, or contact your device manufacturer if the problem persists</string>
 
+    <!-- [CHAR LIMIT=NONE] Status pill text when no issues are detected. -->
+    <string name="abt_banner_no_issues_detected">No issues detected</string>
+    <!-- [CHAR LIMIT=NONE] Title for risks detected banner. -->
+    <string name="abt_banner_risks_detected_title">Risks detected</string>
+    <!-- [CHAR LIMIT=NONE] Summary for risks detected banner. -->
+    <string name="abt_banner_risks_detected_summary">There are issues that may reduce your protection against harmful software</string>
+    <!-- [CHAR LIMIT=NONE] Positive button text for risks detected banner. -->
+    <string name="abt_banner_positive_button_text">Review risks</string>
+
     <!-- [CHAR LIMIT=60] Section title for what is needed to verify. -->
     <string name="abt_verify_what_you_need_title">What you\'ll need</string>
     <!-- [CHAR LIMIT=60] Item title for another device. -->
