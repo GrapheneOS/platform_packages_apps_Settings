@@ -17,12 +17,9 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.rules.ActivityScenarioRule
-import com.android.server.accessibility.Flags.FLAG_ENABLE_COLOR_INVERSION_IN_SUW
 import com.android.settings.EmptySetupWizardActivity
 import com.android.settings.R
 import com.google.android.setupdesign.items.Item
@@ -55,7 +52,6 @@ class ColorInversionItemControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_COLOR_INVERSION_IN_SUW)
     fun bindData_showsItem() {
         context.resources.stub { on { getBoolean(configResId) } doReturn true }
         val controller = ColorInversionItemController(context, item)
@@ -66,18 +62,6 @@ class ColorInversionItemControllerTest {
     }
 
     @Test
-    @DisableFlags(FLAG_ENABLE_COLOR_INVERSION_IN_SUW)
-    fun bindData_flagOff_hidesItem() {
-        context.resources.stub { on { getBoolean(configResId) } doReturn true }
-        val controller = ColorInversionItemController(context, item)
-
-        controller.bindData(item)
-
-        assertThat(item.isVisible).isFalse()
-    }
-
-    @Test
-    @EnableFlags(FLAG_ENABLE_COLOR_INVERSION_IN_SUW)
     fun bindData_configOff_hidesItem() {
         context.resources.stub { on { getBoolean(configResId) } doReturn false }
         val controller = ColorInversionItemController(context, item)
