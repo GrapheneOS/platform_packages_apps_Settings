@@ -17,6 +17,7 @@
 package com.android.settings.bluetooth
 
 import android.bluetooth.BluetoothAdapter
+import android.bluetooth.BluetoothClass
 import android.bluetooth.BluetoothDevice
 import android.bluetooth.BluetoothUuid
 import android.bluetooth.le.BluetoothLeScanner
@@ -24,8 +25,12 @@ import android.bluetooth.le.ScanCallback
 import android.bluetooth.le.ScanFilter
 import android.content.Context
 import android.content.res.Resources
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.preference.Preference
 import com.android.settings.R
+import com.android.settings.flags.Flags
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter
 import com.android.settingslib.bluetooth.BluetoothDeviceFilter
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
@@ -47,40 +52,35 @@ import org.mockito.Mockito.never
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
+import org.mockito.Mockito.`when` as whenever
 import org.mockito.Spy
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
-import org.mockito.Mockito.`when` as whenever
 
 @RunWith(RobolectricTestRunner::class)
-@Config(shadows = [
-    ShadowBluetoothAdapter::class,
-    com.android.settings.testutils.shadow.ShadowFragment::class,
-])
+@Config(
+    shadows =
+        [ShadowBluetoothAdapter::class, com.android.settings.testutils.shadow.ShadowFragment::class]
+)
 class DeviceListPreferenceFragmentTest {
-    @get:Rule
-    val mockito: MockitoRule = MockitoJUnit.rule()
+    @get:Rule val mockito: MockitoRule = MockitoJUnit.rule()
 
-    @Mock
-    private lateinit var resource: Resources
+    @get:Rule val setFlagsRule: SetFlagsRule = SetFlagsRule()
 
-    @Mock
-    private lateinit var context: Context
+    @Mock private lateinit var resource: Resources
 
-    @Mock
-    private lateinit var bluetoothLeScanner: BluetoothLeScanner
+    @Mock private lateinit var context: Context
 
-    @Mock
-    private lateinit var cachedDeviceManager: CachedBluetoothDeviceManager
+    @Mock private lateinit var bluetoothLeScanner: BluetoothLeScanner
 
-    @Mock
-    private lateinit var cachedDevice: CachedBluetoothDevice
+    @Mock private lateinit var cachedDeviceManager: CachedBluetoothDeviceManager
 
-    @Spy
-    private var fragment = TestFragment()
+    @Mock private lateinit var cachedDevice: CachedBluetoothDevice
+
+    @Spy private var fragment = OptInTestFragment()
 
     private lateinit var myDevicePreference: Preference
     private lateinit var bluetoothAdapter: BluetoothAdapter
@@ -91,6 +91,7 @@ class DeviceListPreferenceFragmentTest {
         doReturn(resource).`when`(fragment).resources
         doNothing().`when`(fragment).onDeviceAdded(cachedDevice)
         bluetoothAdapter = spy(BluetoothAdapter.getDefaultAdapter())
+        whenever(bluetoothAdapter.state).thenReturn(BluetoothAdapter.STATE_ON)
         fragment.mBluetoothAdapter = bluetoothAdapter
         fragment.mCachedDeviceManager = cachedDeviceManager
 
@@ -99,7 +100,8 @@ class DeviceListPreferenceFragmentTest {
 
     @Test
     fun setUpdateMyDevicePreference_setTitleCorrectly() {
-        doReturn(FOOTAGE_MAC_STRING).`when`(fragment)
+        doReturn(FOOTAGE_MAC_STRING)
+            .`when`(fragment)
             .getString(eq(R.string.bluetooth_footer_mac_message), any())
 
         fragment.updateFooterPreference(myDevicePreference)
@@ -195,9 +197,10 @@ class DeviceListPreferenceFragmentTest {
 
     @Test
     fun startScanning_setLeScanFilter_shouldStartLeScan() {
-        val leScanFilter = ScanFilter.Builder()
-            .setServiceData(BluetoothUuid.HEARING_AID, byteArrayOf(0), byteArrayOf(0))
-            .build()
+        val leScanFilter =
+            ScanFilter.Builder()
+                .setServiceData(BluetoothUuid.HEARING_AID, byteArrayOf(0), byteArrayOf(0))
+                .build()
         doReturn(bluetoothLeScanner).`when`(bluetoothAdapter).bluetoothLeScanner
 
         fragment.setFilter(listOf(leScanFilter))
@@ -246,15 +249,230 @@ class DeviceListPreferenceFragmentTest {
         verify(fragment, never()).onDeviceAdded(cachedDevice)
     }
 
-    /**
-     * Fragment to test since `DeviceListPreferenceFragment` is abstract
-     */
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun addCachedDevices_discoveryRelevanceFilteringEnabled_relevantDevice_onDeviceAddedCalled() =
+        runBlocking {
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.PERIPHERAL)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.PERIPHERAL_KEYBOARD)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+            whenever(cachedDeviceManager.cachedDevicesCopy).thenReturn(listOf(cachedDevice))
+            fragment.lifecycleScope = this
+
+            fragment.addCachedDevices()
+            delay(100)
+
+            verify(fragment).onDeviceAdded(cachedDevice)
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun addCachedDevices_discoveryRelevanceFilteringEnabled_irrelevantDevice_onDeviceAddedNotCalled() =
+        runBlocking {
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.HEALTH)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.HEALTH_THERMOMETER)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+            whenever(cachedDeviceManager.cachedDevicesCopy).thenReturn(listOf(cachedDevice))
+            fragment.lifecycleScope = this
+
+            fragment.addCachedDevices()
+            delay(100)
+
+            verify(fragment, never()).onDeviceAdded(cachedDevice)
+        }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun addCachedDevices_discoveryRelevanceFilteringDisabled_irrelevantDevice_onDeviceAddedCalled() =
+        runBlocking {
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.HEALTH)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.HEALTH_THERMOMETER)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+            whenever(cachedDeviceManager.cachedDevicesCopy).thenReturn(listOf(cachedDevice))
+            fragment.lifecycleScope = this
+
+            fragment.addCachedDevices()
+            delay(100)
+
+            verify(fragment).onDeviceAdded(cachedDevice)
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun addCachedDevices_flagEnabledButFragmentNotOptedIn_irrelevantDevice_onDeviceAddedCalled() =
+        runBlocking {
+            val localFragment = spy(OptOutTestFragment())
+            doReturn(context).`when`(localFragment).context
+            doReturn(resource).`when`(localFragment).resources
+            doNothing().`when`(localFragment).onDeviceAdded(cachedDevice)
+            localFragment.mBluetoothAdapter = bluetoothAdapter
+            localFragment.mCachedDeviceManager = cachedDeviceManager
+            localFragment.lifecycleScope = this
+
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.HEALTH)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.HEALTH_THERMOMETER)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+            whenever(cachedDeviceManager.cachedDevicesCopy).thenReturn(listOf(cachedDevice))
+
+            localFragment.addCachedDevices()
+            delay(100)
+
+            verify(localFragment).onDeviceAdded(cachedDevice)
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun onDeviceAdded_discoveryRelevanceFilteringEnabled_relevantDevice_createDevicePreferenceCalled() =
+        runBlocking {
+            val localFragment = OptInTestFragment()
+            localFragment.mBluetoothAdapter = bluetoothAdapter
+            localFragment.mCachedDeviceManager = cachedDeviceManager
+            localFragment.lifecycleScope = this
+
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.PERIPHERAL)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.PERIPHERAL_KEYBOARD)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+
+            localFragment.onDeviceAdded(cachedDevice)
+            delay(100)
+
+            assertThat(localFragment.createDevicePreferenceCalled).isTrue()
+            assertThat(localFragment.lastCreatedDevice).isEqualTo(cachedDevice)
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun onDeviceAdded_discoveryRelevanceFilteringEnabled_irrelevantDevice_createDevicePreferenceNotCalled() =
+        runBlocking {
+            val localFragment = OptInTestFragment()
+            localFragment.mBluetoothAdapter = bluetoothAdapter
+            localFragment.mCachedDeviceManager = cachedDeviceManager
+            localFragment.lifecycleScope = this
+
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.HEALTH)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.HEALTH_THERMOMETER)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+
+            localFragment.onDeviceAdded(cachedDevice)
+            delay(100)
+
+            assertThat(localFragment.createDevicePreferenceCalled).isFalse()
+        }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun onDeviceAdded_discoveryRelevanceFilteringDisabled_irrelevantDevice_createDevicePreferenceCalled() =
+        runBlocking {
+            val localFragment = OptInTestFragment()
+            localFragment.mBluetoothAdapter = bluetoothAdapter
+            localFragment.mCachedDeviceManager = cachedDeviceManager
+            localFragment.lifecycleScope = this
+
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.HEALTH)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.HEALTH_THERMOMETER)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+
+            localFragment.onDeviceAdded(cachedDevice)
+            delay(100)
+
+            assertThat(localFragment.createDevicePreferenceCalled).isTrue()
+            assertThat(localFragment.lastCreatedDevice).isEqualTo(cachedDevice)
+        }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_BLUETOOTH_DEVICE_FILTERING)
+    fun onDeviceAdded_flagEnabledButFragmentNotOptedIn_irrelevantDevice_createDevicePreferenceCalled() =
+        runBlocking {
+            val localFragment = OptOutTestFragment()
+            localFragment.mBluetoothAdapter = bluetoothAdapter
+            localFragment.mCachedDeviceManager = cachedDeviceManager
+            localFragment.lifecycleScope = this
+
+            val mockBluetoothDevice = mock(BluetoothDevice::class.java)
+            val mockBluetoothClass = mock(BluetoothClass::class.java)
+            whenever(mockBluetoothDevice.bluetoothClass).thenReturn(mockBluetoothClass)
+            whenever(mockBluetoothClass.majorDeviceClass)
+                .thenReturn(BluetoothClass.Device.Major.HEALTH)
+            whenever(mockBluetoothClass.deviceClass)
+                .thenReturn(BluetoothClass.Device.HEALTH_THERMOMETER)
+            whenever(cachedDevice.device).thenReturn(mockBluetoothDevice)
+
+            localFragment.onDeviceAdded(cachedDevice)
+            delay(100)
+
+            assertThat(localFragment.createDevicePreferenceCalled).isTrue()
+            assertThat(localFragment.lastCreatedDevice).isEqualTo(cachedDevice)
+        }
+
+    /** Fragment to test since `DeviceListPreferenceFragment` is abstract */
     open class TestFragment : DeviceListPreferenceFragment(null) {
+        var createDevicePreferenceCalled = false
+        var lastCreatedDevice: CachedBluetoothDevice? = null
+
         override fun getMetricsCategory() = 0
+
         override fun initPreferencesFromPreferenceScreen() {}
+
         override val deviceListKey = "device_list"
+
         override fun getLogTag() = null
+
         override fun getPreferenceScreenResId() = 0
+
+        override suspend fun createDevicePreference(cachedDevice: CachedBluetoothDevice) {
+            createDevicePreferenceCalled = true
+            lastCreatedDevice = cachedDevice
+        }
+
+        fun resetTestStates() {
+            createDevicePreferenceCalled = false
+            lastCreatedDevice = null
+        }
+    }
+
+    open class OptInTestFragment : TestFragment() {
+        override val isDiscoveryRelevanceFilteringEnabled: Boolean
+            get() = Flags.enableBluetoothDeviceFiltering()
+    }
+
+    open class OptOutTestFragment : TestFragment() {
+        override val isDiscoveryRelevanceFilteringEnabled: Boolean
+            get() = false
     }
 
     private companion object {
