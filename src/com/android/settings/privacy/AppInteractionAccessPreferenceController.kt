@@ -21,14 +21,14 @@ import android.content.Context
 import android.content.Intent
 import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
-import com.android.settings.appfunctions.AppFunctionAccessUtil
+import com.android.settings.appinteraction.AppInteractionAccessUtil
 import com.android.settings.core.BasePreferenceController
 
-/** PreferenceController which hides the App Function access if app functions aren't enabled */
-class AppFunctionAccessPreferenceController(context: Context, preferenceKey: String) :
+/** PreferenceController which hides the App Interaction access if app functions aren't enabled */
+class AppInteractionAccessPreferenceController(context: Context, preferenceKey: String) :
     BasePreferenceController(context, preferenceKey) {
     override fun getAvailabilityStatus(): Int {
-        return if (AppFunctionAccessUtil.isAppFunctionAccessEnabled(mContext)) {
+        return if (AppInteractionAccessUtil.isAppInteractionAccessEnabled(mContext)) {
             AVAILABLE
         } else {
             UNSUPPORTED_ON_DEVICE

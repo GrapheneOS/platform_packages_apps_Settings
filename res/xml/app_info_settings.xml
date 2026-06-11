@@ -60,16 +60,16 @@
         settings:controller="com.android.settings.applications.appinfo.AppPermissionPreferenceController" />
 
     <Preference
-        android:key="manage_target_app_function_access_settings"
-        android:title="@string/manage_target_app_function_access_settings_title"
-        android:summary="@string/manage_target_app_function_access_settings_summary"
-        settings:controller="com.android.settings.applications.appinfo.ManageTargetAppFunctionAccessPreferenceController" />
+        android:key="manage_target_app_interaction_access_settings"
+        android:title="@string/manage_target_app_interaction_access_settings_title"
+        android:summary="@string/manage_target_app_interaction_access_settings_summary"
+        settings:controller="com.android.settings.applications.appinfo.ManageTargetAppInteractionAccessPreferenceController" />
 
     <Preference
-        android:key="manage_agent_app_function_access_settings"
-        android:title="@string/manage_agent_app_function_access_settings_title"
-        android:summary="@string/manage_agent_app_function_access_settings_summary"
-        settings:controller="com.android.settings.applications.appinfo.ManageAgentAppFunctionAccessPreferenceController" />
+        android:key="manage_agent_app_interaction_access_settings"
+        android:title="@string/manage_agent_app_interaction_access_settings_title"
+        android:summary="@string/manage_agent_app_interaction_access_settings_summary"
+        settings:controller="com.android.settings.applications.appinfo.ManageAgentAppInteractionAccessPreferenceController" />
 
     <Preference
         android:key="storage_settings"

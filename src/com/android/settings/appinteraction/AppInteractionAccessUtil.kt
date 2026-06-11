@@ -13,16 +13,16 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package com.android.settings.appfunctions
+package com.android.settings.appinteraction
 
 import android.content.Context
 import android.content.pm.PackageManager
 import android.os.UserManager
 import android.permission.flags.Flags
 
-/** AppFunctionsAccess specific utility functions */
-object AppFunctionAccessUtil {
-    fun isAppFunctionAccessEnabled(context: Context): Boolean {
+/** AppInteractionAccess specific utility functions */
+object AppInteractionAccessUtil {
+    fun isAppInteractionAccessEnabled(context: Context): Boolean {
         val packageManager = context.getPackageManager()
         val userManager = context.getSystemService(Context.USER_SERVICE) as UserManager
         return Flags.appFunctionAccessApiEnabled() &&
