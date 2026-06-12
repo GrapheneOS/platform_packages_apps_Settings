@@ -33,6 +33,11 @@
         android:title="@string/screen_reader_category_title"/>
 
     <PreferenceCategory
+        android:key="camera_category"
+        android:persistent="false"
+        android:title="@string/camera_category_title"/>
+
+    <PreferenceCategory
         android:key="display_category"
         android:persistent="false"
         android:title="@string/display_category_title">
@@ -73,11 +78,6 @@
             settings:controller="com.android.settings.accessibility.MagnificationPreferenceController"/>
 
     </PreferenceCategory>
-
-    <PreferenceCategory
-        android:key="camera_category"
-        android:persistent="false"
-        android:title="@string/camera_category_title"/>
 
     <PreferenceCategory
         android:key="interaction_control_category"
