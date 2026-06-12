@@ -39,6 +39,7 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.settings.R;
+import com.android.settingslib.flags.Flags;
 import com.android.settingslib.utils.ColorUtil;
 
 import java.util.Collections;
@@ -125,6 +126,14 @@ public class DreamAdapter<DreamItemT extends IDreamItem>
                     notifyItemChanged(position);
                 }
             });
+
+            // When cleaning up this feature flag, we can just apply
+            // android:foreground="@drawable/dream_card_foreground" directly in
+            // dream_preference_layout.xml.
+            if (Flags.enableFocusRings()) {
+                itemView.setForeground(
+                        mContext.getDrawable(R.drawable.dream_card_foreground));
+            }
 
             final boolean isActive = item.isActive();
             itemView.setSelected(isActive);
@@ -217,6 +226,14 @@ public class DreamAdapter<DreamItemT extends IDreamItem>
             }
 
             if (dreamsV2()) {
+                // When cleaning up this feature flag, we can just apply
+                // android:background="@drawable/dream_customize_button_background"
+                // and remove app:backgroundTint from dream_preference_layout.xml.
+                if (Flags.enableFocusRings()) {
+                    customizeButton.setBackground(
+                            mContext.getDrawable(R.drawable.dream_customize_button_background));
+                    customizeButton.setBackgroundTintList(/* tint= */ null);
+                }
                 customizeButton.setEllipsize(TextUtils.TruncateAt.MARQUEE);
                 customizeButton.setSingleLine();
                 customizeButton.setSelected(true);
