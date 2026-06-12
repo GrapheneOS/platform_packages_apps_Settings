@@ -26,6 +26,7 @@ import android.graphics.Rect
 import android.graphics.drawable.Drawable
 import androidx.annotation.ColorRes
 import com.android.settings.R
+import java.text.NumberFormat
 import kotlin.math.min
 
 /** A drawable that displays a number inside a circle. */
@@ -33,7 +34,7 @@ class NumberedIconDrawable(context: Context, number: Int, @ColorRes textColorRes
     Drawable() {
 
     private val numberText: String =
-        String.format(context.resources.configuration.locales[0], "%d", number)
+        NumberFormat.getInstance(context.resources.configuration.locales[0]).format(number)
     private val textBounds = Rect()
 
     private val defaultColor = context.getColor(com.android.internal.R.color.materialColorOnSurface)
