@@ -10986,6 +10986,11 @@
     <string name="abt_verify_scanned_fragment_title">Send device information?</string>
     <!-- [CHAR LIMIT=NONE] Primary button text for scanned fragment. -->
     <string name="abt_verify_scanned_fragment_primary_button_text">Send</string>
+
+    <!-- [CHAR LIMIT=NONE] And Conjunction for bridging IMEI 1 and IMEI 2 in talkback. -->
+    <string name="and_conjunction">and</string>
+    <!-- [CHAR LIMIT=NONE] Camera preview content description. -->
+    <string name="abt_camera_preview">Camera preview</string>
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->
