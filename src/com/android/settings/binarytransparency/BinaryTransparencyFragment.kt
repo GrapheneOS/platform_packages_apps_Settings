@@ -52,6 +52,8 @@ class BinaryTransparencyFragment() : DashboardFragment() {
     override fun onAttach(context: Context) {
         super.onAttach(context)
         use(ExpandableOptionsPreferenceController::class.java).init(viewModel)
+        use(BannerPreferenceController::class.java).init(viewModel)
+        use(BannerPreferenceController::class.java).setFragment(this)
 
         lifecycleScope.launch { setFooterPreference() }
         lifecycleScope.launch {

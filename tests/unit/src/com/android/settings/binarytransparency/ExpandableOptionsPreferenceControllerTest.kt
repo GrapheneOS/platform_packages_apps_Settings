@@ -108,7 +108,9 @@ class ExpandableOptionsPreferenceControllerTest {
 
         // Check that a nested explanation preference was added
         val nestedPref =
-            certifiedBuildPreference?.findPreference<Preference>("abt_CERTIFIED_ANDROID_BUILD_key")
+            certifiedBuildPreference?.findPreference<Preference>(
+                "${BinaryTransparencyFragment.CERTIFIED_BUILD_KEY}_explanation"
+            )
         assertThat(nestedPref).isNotNull()
         assertThat(nestedPref?.summary)
             .isEqualTo(
