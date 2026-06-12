@@ -64,6 +64,7 @@ import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.android.settingslib.applications.ApplicationsState
 import com.android.settingslib.widget.BannerMessagePreference
+import com.android.settingslib.widget.ButtonPreference
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.TopIntroPreference
 import com.google.common.truth.Truth.assertThat
@@ -132,9 +133,9 @@ class AppLockFragmentTest {
         whenever(featureFactory.securityFeatureProvider.getLockPatternUtils(any()))
             .thenReturn(lockPatternUtils)
 
-        // Default active credential type
         whenever(lockPatternUtils.getCredentialTypeForUser(anyInt()))
             .thenReturn(LockPatternUtils.CREDENTIAL_TYPE_PIN)
+        AppLockTestHelper.setPrivateSpaceSupported(application, true)
     }
 
     @After
@@ -271,7 +272,7 @@ class AppLockFragmentTest {
         )
 
         runTest {
-            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            val learnMoreText = application.getString(R.string.app_lock_page_main_footer_learn_more)
             onView(withText(learnMoreText)).check(doesNotExist())
         }
     }
@@ -284,7 +285,7 @@ class AppLockFragmentTest {
         )
 
         runTest {
-            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            val learnMoreText = application.getString(R.string.app_lock_page_main_footer_learn_more)
             onView(withText(learnMoreText)).check(doesNotExist())
         }
     }
@@ -298,7 +299,7 @@ class AppLockFragmentTest {
         registerHelpLinkMockResolution("https://test.url")
 
         runTest {
-            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            val learnMoreText = application.getString(R.string.app_lock_page_main_footer_learn_more)
             onView(withText(learnMoreText)).perform(scrollTo(), click())
 
             intended(allOf(hasAction(Intent.ACTION_VIEW), hasData("https://test.url".toUri())))
@@ -314,7 +315,7 @@ class AppLockFragmentTest {
         // Do not register resolve info
 
         runTest {
-            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            val learnMoreText = application.getString(R.string.app_lock_page_main_footer_learn_more)
             onView(withText(learnMoreText)).check(doesNotExist())
         }
     }
@@ -328,7 +329,7 @@ class AppLockFragmentTest {
         registerHelpLinkMockResolution("http://test.url")
 
         runTest {
-            val learnMoreText = application.getString(R.string.app_lock_page_learn_more)
+            val learnMoreText = application.getString(R.string.app_lock_page_main_footer_learn_more)
             onView(withText(learnMoreText)).perform(scrollTo(), click())
 
             intended(allOf(hasAction(Intent.ACTION_VIEW), hasData("http://test.url".toUri())))
@@ -338,7 +339,8 @@ class AppLockFragmentTest {
     @Test
     fun onCreatePreferences_footerHasFormattedBulletPoints() {
         runTest { fragment ->
-            val footerPreference = fragment.findFooter()
+            val footerPreference =
+                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_APP_LOCK_MAIN_FOOTER)
             val summary = footerPreference?.summary
             assertThat(summary).isInstanceOf(Spannable::class.java)
             val spannable = summary as Spannable
@@ -858,6 +860,81 @@ class AppLockFragmentTest {
     }
 
     @Test
+    fun launch_privateSpaceSupported_promoPreferencesVisible() {
+        AppLockTestHelper.setPrivateSpaceSupported(application, true)
+        runTest { fragment ->
+            val descPref =
+                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_PRIVATE_SPACE_FOOTER)
+            val buttonPref =
+                fragment.findPreference<ButtonPreference>(
+                    AppLockFragment.KEY_PRIVATE_SPACE_BUTTON_PREF
+                )
+
+            assertThat(descPref).isNotNull()
+            assertThat(descPref?.isVisible).isTrue()
+            assertThat(descPref?.summary.toString())
+                .isEqualTo(application.getString(R.string.app_lock_private_space_footer))
+
+            assertThat(buttonPref).isNotNull()
+            assertThat(buttonPref?.isVisible).isTrue()
+
+            // Verify order
+            val footerPref =
+                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_APP_LOCK_MAIN_FOOTER)
+            assertThat(footerPref?.order).isEqualTo(AppLockFragment.MAIN_FOOTER_PREFERENCE_ORDER)
+            assertThat(descPref?.order).isEqualTo(AppLockFragment.MAIN_FOOTER_PREFERENCE_ORDER + 1)
+            assertThat(buttonPref?.order)
+                .isEqualTo(AppLockFragment.MAIN_FOOTER_PREFERENCE_ORDER + 2)
+        }
+    }
+
+    @Test
+    fun launch_privateSpaceNotSupported_promoPreferencesInvisible() {
+        AppLockTestHelper.setPrivateSpaceSupported(application, false)
+        runTest { fragment ->
+            val descPref =
+                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_PRIVATE_SPACE_FOOTER)
+            val buttonPref =
+                fragment.findPreference<ButtonPreference>(
+                    AppLockFragment.KEY_PRIVATE_SPACE_BUTTON_PREF
+                )
+
+            assertThat(descPref?.isVisible).isFalse()
+            assertThat(buttonPref?.isVisible).isFalse()
+        }
+    }
+
+    @Test
+    fun clickPrivateSpaceButton_launchesPromoDialog() {
+        AppLockTestHelper.setPrivateSpaceSupported(application, true)
+        runTest { fragment ->
+            fragment.scrollToPreference(AppLockFragment.KEY_PRIVATE_SPACE_BUTTON_PREF)
+            ShadowLooper.idleMainLooper()
+
+            onView(withText(R.string.app_lock_private_space_promo_title)).perform(click())
+            ShadowLooper.idleMainLooper()
+
+            val promoFragment =
+                fragment.childFragmentManager.findFragmentByTag(
+                    AppLockPrivateSpacePromoFragment.DIALOG_TAG
+                )
+            assertThat(promoFragment).isNotNull()
+            assertThat(promoFragment).isInstanceOf(AppLockPrivateSpacePromoFragment::class.java)
+        }
+    }
+
+    @Test
+    fun setUpMainFooter_trimsTrailingNewlines() {
+        runTest { fragment ->
+            val footerPreference =
+                fragment.findPreference<FooterPreference>(AppLockFragment.KEY_APP_LOCK_MAIN_FOOTER)
+            val summary = footerPreference?.summary.toString()
+            assertThat(summary.endsWith("\n")).isFalse()
+            assertThat(summary.trim()).isEqualTo(summary)
+        }
+    }
+
+    @Test
     fun onAuthError_finishesActivity() {
         shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
         ShadowAppLockAuthHelper.reset()
@@ -883,10 +960,6 @@ class AppLockFragmentTest {
 
     private fun AppLockFragment.findBanner(): BannerMessagePreference? {
         return preferenceScreen.findPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
-    }
-
-    private fun AppLockFragment.findFooter(): FooterPreference? {
-        return preferenceScreen.findPreference(AppLockFragment.KEY_APP_LOCK_FOOTER)
     }
 
     /** Asserts the state of the Missing LSKF (Screen Lock) warning banner. */
