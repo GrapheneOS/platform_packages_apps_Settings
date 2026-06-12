@@ -9597,6 +9597,13 @@
     <!-- Summary for Status Bar entry in Notification settings [CHAR LIMIT=NONE] -->
     <string name="status_bar_settings_summary">Control system and notification icons on status bar</string>
 
+    <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] -->
+    <string name="status_bar_agent_icon_title">Show assistant agent in status bar</string>
+    <!-- Summary for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
+    <string name="status_bar_agent_icon_summary">Allow assistant agent to display task progress and updates in the status bar</string>
+
+    <string name="status_bar_agent_icon_precondition" translatable="false">Requires that the Agent Task feature be supported by the device.</string>
+    <string name="status_bar_agent_icon_unsupported" translatable="false">The Agent Task feature is not supported on this device.</string>
 
     <!-- App Info > Notifications: Title for section where notifications summaries can be configured [CHAR LIMIT=80]-->
     <string name="notification_summarization_title">Notification summaries</string>

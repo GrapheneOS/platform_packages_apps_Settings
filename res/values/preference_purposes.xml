@@ -1016,5 +1016,6 @@
 
     <!-- Status Bar settings begin -->
     <string name="status_bar_settings_screen_purpose" translatable="false">Manage status bar settings</string>
+    <string name="status_bar_agent_task_toggle_purpose" translatable="false">Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.</string>
     <!-- Status Bar settings end -->
 </resources>

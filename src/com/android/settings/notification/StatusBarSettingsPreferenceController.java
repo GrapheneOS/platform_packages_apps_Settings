@@ -29,6 +29,7 @@ public class StatusBarSettingsPreferenceController extends BasePreferenceControl
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.statusBarSettings() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        return Flags.statusBarSettings() || Flags.statusBarAgentIcon()
+                ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
     }
 }

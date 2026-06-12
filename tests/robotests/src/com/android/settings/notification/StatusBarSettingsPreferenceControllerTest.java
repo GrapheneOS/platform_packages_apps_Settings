@@ -52,14 +52,28 @@ public class StatusBarSettingsPreferenceControllerTest {
     }
 
     @Test
+    @EnableFlags({Flags.FLAG_STATUS_BAR_SETTINGS, Flags.FLAG_STATUS_BAR_AGENT_ICON})
+    public void getAvailabilityStatus_bothFlagsOn_available() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    public void getAvailabilityStatus_flagOn_available() {
+    @DisableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    public void getAvailabilityStatus_settingsFlagOnAgentFlagOff_available() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 
     @Test
     @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    public void getAvailabilityStatus_flagOff_conditionallyUnavailable() {
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    public void getAvailabilityStatus_settingsFlagOffAgentFlagOn_available() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    @DisableFlags({Flags.FLAG_STATUS_BAR_SETTINGS, Flags.FLAG_STATUS_BAR_AGENT_ICON})
+    public void getAvailabilityStatus_bothFlagsOff_conditionallyUnavailable() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 }
