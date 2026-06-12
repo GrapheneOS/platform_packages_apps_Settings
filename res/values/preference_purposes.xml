@@ -1018,4 +1018,9 @@
     <string name="status_bar_settings_screen_purpose" translatable="false">Manage status bar settings</string>
     <string name="status_bar_agent_task_toggle_purpose" translatable="false">Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.</string>
     <!-- Status Bar settings end -->
+
+    <!-- App Pinning Screen API -->
+    <string name="screen_pinning_settings_screen_purpose" translatable="false">Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.</string>
+    <string name="screen_pinning_use_app_pinning_purpose" translatable="false">Whether app pinning is enabled. When enabled, you can pin apps to keep them in view.</string>
+    <string name="screen_pinning_use_screen_lock_purpose" translatable="false">Whether to require unlocking the device (PIN, pattern, or password) before unpinning an app.</string>
 </resources>
