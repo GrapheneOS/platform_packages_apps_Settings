@@ -138,7 +138,7 @@ class SatelliteSettingMainSwitchControllerTest {
 
     @Test
     @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
-    fun getAvailabilityStatus_notEntitled_isUnavailable() {
+    fun getAvailabilityStatus_entitlementNotSupported_isAvailable() {
         `when`(mockSatelliteSettingsRepository.isSatelliteAttachSupported(SUB_ID)).thenReturn(true)
         `when`(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(SUB_ID)).thenReturn(false)
         `when`(mockSatelliteSettingsRepository.getSatelliteNtnConnectType(SUB_ID))
@@ -146,7 +146,7 @@ class SatelliteSettingMainSwitchControllerTest {
         controller.init(SUB_ID, null)
 
         assertThat(controller.getAvailabilityStatus(SUB_ID))
-            .isEqualTo(BasePreferenceController.CONDITIONALLY_UNAVAILABLE)
+            .isEqualTo(BasePreferenceController.AVAILABLE)
     }
 
     @Test
