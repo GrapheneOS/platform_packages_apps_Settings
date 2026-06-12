@@ -30,6 +30,7 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -79,6 +80,22 @@ class SupervisionRestrictionBypassActivityTest {
 
         // Clear any previous invocations on mocks between tests
         clearInvocations(mockDevicePolicyManager, mockSupervisionManager)
+    }
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        val intent =
+            Intent(context, SupervisionRestrictionBypassActivity::class.java).apply {
+                action = Settings.ACTION_BYPASS_SUPERVISION_RESTRICTION
+                putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, TEST_RESTRICTION)
+            }
+        ActivityScenario.launch<SupervisionRestrictionBypassActivity>(intent).use { scenario ->
+            scenario.onActivity { activity ->
+                val windowFlags = activity.window.attributes.privateFlags
+                assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+                    .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            }
+        }
     }
 
     @Test

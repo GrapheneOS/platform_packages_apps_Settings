@@ -22,6 +22,7 @@ import android.app.supervision.SupervisionManager
 import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
+import android.content.Intent
 import android.content.pm.UserInfo
 import android.os.UserManager
 import android.os.UserManager.USER_TYPE_FULL_SECONDARY
@@ -30,6 +31,7 @@ import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.google.common.truth.Truth.assertThat
@@ -115,6 +117,35 @@ class DisableSupervisionActivityTest {
     }
 
     @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        mockRoleManager.stub {
+            on { getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION) } doReturn
+                listOf(CALLING_PACKAGE)
+        }
+
+        mActivityController.setup()
+
+        val windowFlags = mActivity.window.attributes.privateFlags
+        assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+    }
+
+    @Test
+    fun onCreate_startedInNewTask_finishesWithCanceled() {
+        val intent = Intent().apply { flags = Intent.FLAG_ACTIVITY_NEW_TASK }
+        mActivityController =
+            Robolectric.buildActivity(DisableSupervisionActivity::class.java, intent)
+        mActivity = mActivityController.get()
+        shadowActivity = shadowOf(mActivity)
+        shadowActivity.setCallingPackage(CALLING_PACKAGE)
+
+        mActivityController.create()
+
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+        assertThat(mActivity.isFinishing).isTrue()
+    }
+
+    @Test
     fun onCreate_callerWithoutValidRole_doesNotDisableSupervision() {
         mockRoleManager.stub {
             on { getRoleHolders(RoleManager.ROLE_SUPERVISION) } doReturn listOf("com.other.package")
@@ -136,8 +167,7 @@ class DisableSupervisionActivityTest {
     fun onCreate_callerNull_doesNotDisableSupervision() {
         shadowActivity.setCallingPackage(null)
         mockRoleManager.stub {
-            on { getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION) } doReturn
-                emptyList()
+            on { getRoleHolders(RoleManager.ROLE_SYSTEM_SUPERVISION) } doReturn emptyList()
         }
 
         mActivityController.create()

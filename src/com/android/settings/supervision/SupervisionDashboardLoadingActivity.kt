@@ -37,6 +37,7 @@ import com.android.settings.supervision.shared.getSupervisionAppInstallActivityI
 import com.android.settings.supervision.shared.getSupervisionAppInstallIntent
 import com.android.settings.supervision.shared.hasNecessarySupervisionComponent
 import com.android.settingslib.collapsingtoolbar.R.drawable.settingslib_expressive_icon_back as EXPRESSIVE_BACK_ICON
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.drawer.CategoryKey.CATEGORY_SUPERVISION
 import com.android.settingslib.supervision.SupervisionLog.TAG
 import com.android.settingslib.widget.SettingsThemeHelper
@@ -73,6 +74,7 @@ class SupervisionDashboardLoadingActivity : FragmentActivity(), CategoryMixin.Ca
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
         // Get the supervision package name from the system config
         supervisionPackage =

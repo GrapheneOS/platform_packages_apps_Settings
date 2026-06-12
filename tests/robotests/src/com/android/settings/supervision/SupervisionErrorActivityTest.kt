@@ -16,6 +16,7 @@
 
 package com.android.settings.supervision
 
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -28,6 +29,17 @@ import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class SupervisionErrorActivityTest {
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        ActivityScenario.launch(SupervisionErrorActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                val windowFlags = activity.window.attributes.privateFlags
+                assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+                    .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            }
+        }
+    }
 
     @Test
     fun primaryButton_isConfiguredAndFinishesActivityOnClick() {

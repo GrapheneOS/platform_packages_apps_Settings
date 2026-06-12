@@ -36,6 +36,7 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.view.View
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import androidx.appcompat.app.AlertDialog
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
@@ -115,6 +116,17 @@ class SetupSupervisionActivityTest {
     fun tearDown() {
         Dispatchers.resetMain()
         SetupSupervisionActivity.ioDispatcher = Dispatchers.IO
+    }
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        ActivityScenario.launch(SetupSupervisionActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                val windowFlags = activity.window.attributes.privateFlags
+                assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+                    .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            }
+        }
     }
 
     @Test

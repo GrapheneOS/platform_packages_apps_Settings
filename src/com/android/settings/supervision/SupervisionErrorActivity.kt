@@ -21,6 +21,7 @@ import android.os.Bundle
 import com.android.settings.R
 import com.android.settings.core.InstrumentedActivity
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
@@ -29,6 +30,7 @@ import com.google.android.setupdesign.util.ThemeHelper
 class SupervisionErrorActivity : InstrumentedActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
         val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
 

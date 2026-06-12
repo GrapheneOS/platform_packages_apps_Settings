@@ -29,6 +29,7 @@ import androidx.fragment.app.FragmentActivity
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.password.ChooseLockGeneric
 import com.android.settings.supervision.shared.supervisingUserHandle
+import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionLog.TAG
 
 /**
@@ -46,6 +47,7 @@ class SupervisionCredentialProxyActivity : FragmentActivity() {
     @RequiresPermission(anyOf = [INTERACT_ACROSS_USERS_FULL, MANAGE_USERS])
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
         // Post the heavy logic to run after the current drawing pass.
         // This allows the activity transition animation to run smoothly first.

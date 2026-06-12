@@ -67,7 +67,7 @@ class EnableSupervisionDialogFragmentTest {
         shadowPackageManager.installPackage(packageInfo)
         controller.setup()
 
-        val fragment = EnableSupervisionDialogFragment.newInstance(null, null)
+        val fragment = EnableSupervisionDialogFragment.newInstance()
         fragment.show(activity.supportFragmentManager, "tag")
         shadowOf(Looper.getMainLooper()).idle()
 
