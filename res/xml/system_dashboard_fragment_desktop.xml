@@ -57,6 +57,7 @@
             android:summary="@string/languages_setting_summary"
             android:icon="@drawable/ic_settings_languages"
             android:fragment="com.android.settings.language.LanguageAndRegionSettings"
+            settings:keywords="@string/keywords_language_and_region"
             settings:controller="com.android.settings.language.LanguageAndRegionPreferenceController"/>
 
     </PreferenceCategory>
