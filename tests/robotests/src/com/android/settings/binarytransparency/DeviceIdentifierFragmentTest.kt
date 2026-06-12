@@ -55,10 +55,6 @@ class DeviceIdentifierFragmentTest {
         assertThat(context.getString(DeviceIdentifier.MODEL.titleResId))
             .isEqualTo(context.getString(R.string.model_info))
 
-        assertThat(DeviceIdentifier.BUILD_NUMBER.representation).isEqualTo("build_number")
-        assertThat(context.getString(DeviceIdentifier.BUILD_NUMBER.titleResId))
-            .isEqualTo(context.getString(R.string.build_number))
-
         assertThat(DeviceIdentifier.BOOT_HASH.representation).isEqualTo("verified_boot_hash")
         assertThat(context.getString(DeviceIdentifier.BOOT_HASH.titleResId))
             .isEqualTo(context.getString(R.string.abt_device_information_verified_boot_hash))
@@ -73,7 +69,6 @@ class DeviceIdentifierFragmentTest {
         val bundle =
             Bundle().apply {
                 putString(DeviceIdentifier.MODEL.representation, "Pixel 9")
-                putString(DeviceIdentifier.BUILD_NUMBER.representation, "AP123")
                 putString(DeviceIdentifier.BOOT_HASH.representation, "abcdef")
                 putString(DeviceIdentifier.IMEI.representation, "0123456")
             }
@@ -107,16 +102,12 @@ class DeviceIdentifierFragmentTest {
         assertThat(modelPref).isNotNull()
         assertThat(modelPref?.summary).isEqualTo("Pixel 9")
 
-        val buildPref = category.findPreference<Preference>("build_number")
-        assertThat(buildPref).isNotNull()
-        assertThat(buildPref?.summary).isEqualTo("AP123")
-
         val hashPref = category.findPreference<Preference>("verified_boot_hash")
         assertThat(hashPref).isNotNull()
         assertThat(hashPref?.summary).isEqualTo("Abcdef")
 
         val imeiPref = category.findPreference<Preference>("imei")
         assertThat(imeiPref).isNotNull()
-        assertThat(imeiPref?.summary).isEqualTo("0123456")
+        assertThat(imeiPref?.summary.toString()).isEqualTo("0123456")
     }
 }

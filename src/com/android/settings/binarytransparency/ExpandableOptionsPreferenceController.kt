@@ -196,6 +196,7 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                         Preference(context).apply {
                             key = explanationKey
                             summary = context.getString(data.explanationResId)
+                            isSelectable = false
                         }
                     )
                 }

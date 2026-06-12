@@ -63,14 +63,6 @@
                 android:title="@string/model_info"
                 android:summary="@string/abt_device_no_information_available" />
 
-            <!-- Android build number -->
-            <com.google.android.setupdesign.view.BulletPointView
-                android:id="@+id/android_build_number_value"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:title="@string/build_number"
-                android:summary="@string/abt_device_no_information_available" />
-
             <!-- Boot hash -->
             <com.google.android.setupdesign.view.BulletPointView
                 android:id="@+id/boot_hash_value"
