@@ -55,9 +55,9 @@ import androidx.test.annotation.UiThreadTest;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.telephony.OperatorInfo;
-import com.android.settings.R;
 import com.android.settings.network.telephony.scan.NetworkScanRepository;
 import com.android.settings.network.telephony.scan.NetworkScanRepository.NetworkScanResult;
+import com.android.settings.testutils.ResourcesUtils;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 
 import com.google.common.collect.ImmutableList;
@@ -108,6 +108,8 @@ public class NetworkSelectSettingsTest {
     public PreferenceCategory mPreferenceCategory;
 
     private TargetClass mNetworkSelectSettings;
+    private int mConnectedResId;
+    private int mCouldNotConnectResId;
 
     @Before
     @UiThreadTest
@@ -118,7 +120,12 @@ public class NetworkSelectSettingsTest {
         mLifecycleRegistry.setCurrentState(Lifecycle.State.RESUMED);
         when(mLifecycleOwner.getLifecycle()).thenReturn(mLifecycleRegistry);
 
-        mContext = spy(ApplicationProvider.getApplicationContext());
+        Context realContext = ApplicationProvider.getApplicationContext();
+        mConnectedResId = ResourcesUtils.getResourcesId(realContext, "string", "network_connected");
+        mCouldNotConnectResId = ResourcesUtils.getResourcesId(realContext, "string",
+                "network_could_not_connect");
+
+        mContext = spy(realContext);
         doReturn(mResources).when(mContext).getResources();
         doReturn(mContext).when(mPreferenceManager).getContext();
 
@@ -139,6 +146,8 @@ public class NetworkSelectSettingsTest {
                 CarrierConfigManager.KEY_REMOVE_SATELLITE_PLMN_IN_MANUAL_NETWORK_SCAN_BOOL);
 
         doReturn(TelephonyManager.DATA_CONNECTED).when(mTelephonyManager).getDataState();
+        doReturn(true).when(mTelephonyManager)
+                .setNetworkSelectionModeManual(any(OperatorInfo.class), eq(true));
     }
 
     public static class TargetClass extends NetworkSelectSettings {
@@ -471,7 +480,7 @@ public class NetworkSelectSettingsTest {
         handler.handleMessage(reportMsg);
 
         // ASSERT: UI is NOT updated to success yet, as RIL command has not completed!
-        verify(mockPref, never()).setSummary(R.string.network_connected);
+        verify(mockPref, never()).setSummary(mConnectedResId);
         assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isTrue();
         assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isFalse();
 
@@ -481,7 +490,7 @@ public class NetworkSelectSettingsTest {
         handler.handleMessage(msg);
 
         // Verify UI states reset to success
-        verify(mockPref).setSummary(R.string.network_connected);
+        verify(mockPref).setSummary(mConnectedResId);
         assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
         assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
 
@@ -536,15 +545,15 @@ public class NetworkSelectSettingsTest {
         handler.handleMessage(msg);
 
         // Verify summary is Connected
-        verify(mockPref).setSummary(R.string.network_connected);
+        verify(mockPref).setSummary(mConnectedResId);
 
         // 4. Force post late timeout EVENT_WAIT_FOR_REGISTRATION_TIMEOUT = 2
         Message timeoutMsg = handler.obtainMessage(2);
         handler.handleMessage(timeoutMsg);
 
         // EXPECTATION: Gated timeout MUST NOT overwrite UI connected state to failed
-        verify(mockPref, never()).setSummary(R.string.network_could_not_connect);
-        verify(mockPref).setSummary(R.string.network_connected);
+        verify(mockPref, never()).setSummary(mCouldNotConnectResId);
+        verify(mockPref).setSummary(mConnectedResId);
     }
 
     @Test
@@ -589,7 +598,7 @@ public class NetworkSelectSettingsTest {
 
         // EXPECTATION: Gated timeout cancels job and resets UI to could_not_connect
         verify(mockJob).cancel(null);
-        verify(mockPref).setSummary(R.string.network_could_not_connect);
+        verify(mockPref).setSummary(mCouldNotConnectResId);
         assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
         assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
     }
@@ -641,7 +650,7 @@ public class NetworkSelectSettingsTest {
         handler.handleMessage(reportMsg);
 
         // EXPECTATION: UI updates to Connected, progress stops, screen enabled
-        verify(mockPref).setSummary(R.string.network_connected);
+        verify(mockPref).setSummary(mConnectedResId);
         assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
         assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
 
@@ -650,7 +659,49 @@ public class NetworkSelectSettingsTest {
         handler.handleMessage(timeoutMsg);
 
         // ASSERT: Late timeout does not overwrite success
-        verify(mockPref, never()).setSummary(R.string.network_could_not_connect);
+        verify(mockPref, never()).setSummary(mCouldNotConnectResId);
+    }
+
+    @Test
+    @UiThreadTest
+    public void testManualSelectionFailure_failsImmediately() throws Exception {
+        // 1. Stub RIL to return false
+        doReturn(false).when(mTelephonyManager)
+                .setNetworkSelectionModeManual(any(OperatorInfo.class), eq(true));
+
+        // Mock the registration job
+        Job mockJob = mock(Job.class);
+        when(mNetworkSelectRepository.launchWaitForRegistrationChange(
+                any(), eq("12345"), any())).thenReturn(mockJob);
+
+        NetworkOperatorPreference mockPref = mock(NetworkOperatorPreference.class);
+        OperatorInfo mockOperator = mock(OperatorInfo.class);
+        when(mockOperator.getOperatorNumeric()).thenReturn("12345");
+        when(mockPref.getOperatorInfo()).thenReturn(mockOperator);
+
+        mNetworkSelectSettings.onCreateInitialization();
+        mNetworkSelectSettings.enablePreferenceScreen(true);
+
+        // 2. Click preference
+        mNetworkSelectSettings.onPreferenceTreeClick(mockPref);
+
+        // Fetch private handler
+        java.lang.reflect.Field handlerField =
+                NetworkSelectSettings.class.getDeclaredField("mHandler");
+        handlerField.setAccessible(true);
+        Handler handler = (Handler) handlerField.get(mNetworkSelectSettings);
+
+        // 3. Post EVENT_MANUAL_NETWORK_SELECT_DONE = 1 failure (RIL returns failure)
+        Message msg = handler.obtainMessage(1);
+        msg.obj = false;
+        handler.handleMessage(msg);
+
+        // EXPECTATION: RIL failure cancels job and resets UI to could_not_connect immediately
+        verify(mNetworkSelectRepository).launchWaitForRegistrationChange(any(), eq("12345"), any());
+        verify(mockPref).setSummary(mCouldNotConnectResId);
+        verify(mockJob).cancel(null);
+        assertThat(mNetworkSelectSettings.mIsProgressBarVisible).isFalse();
+        assertThat(mNetworkSelectSettings.mIsPreferenceScreenEnabled).isTrue();
     }
 
     @Test
