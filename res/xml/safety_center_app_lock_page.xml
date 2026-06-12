@@ -25,6 +25,11 @@
         android:key="app_lock_intro"
         settings:searchable="false" />
 
+    <com.android.settingslib.widget.BannerMessagePreference
+        android:key="app_lock_banner"
+        android:visible="false"
+        settings:searchable="false" />
+
     <com.android.settingslib.widget.UntitledPreferenceCategory
         android:key="app_lock_apps_category"
         android:visible="false"

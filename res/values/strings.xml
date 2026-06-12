@@ -15944,6 +15944,20 @@
     <string name="app_lock_page_learn_more">Learn more about app lock</string>
     <!-- Title for the preference shown when no apps support App Lock. [CHAR LIMIT=NONE] -->
     <string name="app_lock_zero_state_title">No apps support app lock</string>
+    <!-- Title of the warning banner displayed when the device is insecure (missing screen lock). [CHAR LIMIT=NONE] -->
+    <string name="app_lock_missing_lskf_banner_title">Screen lock needed</string>
+    <!-- Message on the warning banner explaining that a screen lock is required to enable App Lock on app. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_missing_lskf_banner_summary">Before setting up app lock, first add a PIN, pattern, or password to your device</string>
+    <!-- Label for the positive button on the warning banner to set up a screen lock. [CHAR LIMIT=30] -->
+    <string name="app_lock_missing_lskf_banner_positive_button">Add screen lock</string>
+    <!-- Title of the promotion banner displayed to enroll biometrics for App Lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_title">Add Fingerprint or Face Unlock</string>
+    <!-- Message on the promotion banner explaining the benefits of enrolling biometrics. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_summary">Access your locked apps safely and quickly</string>
+    <!-- Label for the positive action button on the promotion banner to enroll biometrics. [CHAR LIMIT=30] -->
+    <string name="app_lock_promote_biometrics_banner_positive_button">Add</string>
+    <!-- Label for the negative action button on the promotion banner to decline biometrics enrollment. [CHAR LIMIT=30] -->
+    <string name="app_lock_promote_biometrics_banner_negative_button">No thanks</string>
     <!-- App Lock settings end -->
 
     <!-- Gesture Navigation Mode screen begin -->
