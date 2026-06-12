@@ -189,7 +189,7 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         }
 
         if (result.resultCode() == SimPinToggleViewModel.ResultCode.CANCELLED) {
-            setPreferenceState(isChecked(), getSummary());
+            setPreferenceState(isChecked());
             return;
         }
 
@@ -197,26 +197,20 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         switch (result.flow()) {
             case TURNING_ON_MANUAL -> {
                 if (success) {
-                    setPreferenceState(
-                            true,
-                            mContext.getResources()
-                                    .getString(R.string.sim_protection_mode_manually_managed));
+                    setPreferenceState(true);
                 } else {
                     setPreferenceState(
                             false,
-                            mContext.getResources().getString(R.string.sim_pin_enable_failed));
+                            mContext.getString(R.string.sim_pin_enable_failed));
                 }
             }
             case TURNING_OFF_MANUAL -> {
                 if (success) {
-                    setPreferenceState(
-                            false,
-                            mContext.getResources()
-                                    .getString(R.string.sim_choose_protection_mode_title));
+                    setPreferenceState(false);
                 } else {
                     setPreferenceState(
                             true,
-                            mContext.getResources().getString(R.string.sim_pin_disable_failed));
+                            mContext.getString(R.string.sim_pin_disable_failed));
                 }
             }
             case TURNING_ON_AUTOMATIC -> {
@@ -230,7 +224,7 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
                 if (success) {
                     setPreferenceState(false);
                 } else {
-                    setPreferenceState(true, getSummary());
+                    setPreferenceState(true, mContext.getString(R.string.sim_pin_disable_failed));
                 }
             }
             default -> Log.e(TAG, "Unknown flow specified in flow result");
@@ -360,6 +354,12 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     }
 
     @Override
+    public void updateState(Preference preference) {
+        super.updateState(preference);
+        refreshSummary(preference);
+    }
+
+    @Override
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
 
@@ -406,17 +406,22 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         setPreferenceState(isChecked, null);
     }
 
-    private void setPreferenceState(boolean isChecked, @Nullable CharSequence summary) {
+    private void setPreferenceState(boolean isChecked, @Nullable CharSequence tempSummary) {
         if (mPrimarySwitchPreference != null) {
             mPrimarySwitchPreference.setChecked(isChecked);
-            mPrimarySwitchPreference.setSummary(summary);
         } else if (mSwitchPreference != null) {
             mSwitchPreference.setChecked(isChecked);
-            mSwitchPreference.setSummary(summary);
         }
         // Required to ensure that the checked state of the preference is updated.
         if (mFragment != null) {
             mFragment.forceUpdatePreferences();
+        }
+        if (tempSummary != null) {
+            if (mPrimarySwitchPreference != null) {
+                mPrimarySwitchPreference.setSummary(tempSummary);
+            } else if (mSwitchPreference != null) {
+                mSwitchPreference.setSummary(tempSummary);
+            }
         }
     }
 

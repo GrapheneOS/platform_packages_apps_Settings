@@ -3533,11 +3533,11 @@
     <!-- SIM card lock settings screen, SIM PIN dialog message when PINs don't match  [CHAR LIMIT=40] -->
     <string name="sim_pins_dont_match">PINs don\u2019t match</string>
     <!-- SIM card lock settings screen, SIM PIN dialog message when the entered PIN is correct [CHAR LIMIT=40] -->
-    <string name="sim_change_succeeded">SIM PIN changed successfully</string>
+    <string name="sim_change_succeeded">SIM PIN changed</string>
     <!-- SIM card lock settings screen, toast after disabling PIN failed from modem -->
-    <string name="sim_pin_disable_failed">Can\'t disable PIN.</string>
+    <string name="sim_pin_disable_failed">Can\'t turn off SIM lock</string>
     <!-- SIM card lock settings screen, toast after enabling PIN failed from modem -->
-    <string name="sim_pin_enable_failed">Can\'t enable PIN.</string>
+    <string name="sim_pin_enable_failed">Can\'t turn on SIM lock</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_ok">OK</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
