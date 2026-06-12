@@ -27,6 +27,7 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.doThrow;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.when;
 
@@ -35,6 +36,7 @@ import android.content.Intent;
 import android.os.Build;
 import android.safetycenter.SafetyCenterManager;
 import android.telephony.RadioAccessFamily;
+import android.telephony.SubscriptionInfo;
 import android.telephony.TelephonyManager;
 
 import androidx.preference.Preference;
@@ -44,12 +46,15 @@ import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
 
+import org.junit.After;
 import org.junit.Assume;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
+
+import java.util.Collections;
 
 @RunWith(AndroidJUnit4.class)
 public final class CellularSecurityPreferenceControllerTest {
@@ -80,6 +85,14 @@ public final class CellularSecurityPreferenceControllerTest {
         doNothing().when(mContext).startActivity(any(Intent.class));
 
         initControllerAndPreference();
+
+        SubscriptionInfo subInfo = mock(SubscriptionInfo.class);
+        SubscriptionUtil.setAvailableSubscriptionsForTesting(Collections.singletonList(subInfo));
+    }
+
+    @After
+    public void tearDown() {
+        SubscriptionUtil.setAvailableSubscriptionsForTesting(null);
     }
 
     @Test
