@@ -123,3 +123,10 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "enable_bluetooth_device_filtering"
+    namespace: "lse_desktop_experience"
+    description: "Enable Bluetooth device filtering to show only relevant devices for manual pairing."
+    bug: "517596349"
+}
