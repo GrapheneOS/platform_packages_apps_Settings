@@ -50,4 +50,14 @@ public class ShadowServiceManagerExtend extends ShadowServiceManager {
         ShadowServiceManager.addService(name, service);
         EXTRA_SERVICES.put(name, service);
     }
+
+    /**
+     * Adds as an IBinder service to the ShadowServiceManager.
+     * @param name The name of the service.
+     * @param service The IBinder to be added.
+     */
+    public static void addService(String name, IBinder service) {
+        ShadowServiceManager.addService(name, service);
+        EXTRA_SERVICES.put(name, service);
+    }
 }
