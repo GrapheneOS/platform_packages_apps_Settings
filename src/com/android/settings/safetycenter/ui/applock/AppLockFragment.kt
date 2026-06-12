@@ -40,6 +40,7 @@ import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.overlay.FeatureFactory
 import com.android.settings.search.BaseSearchIndexProvider
+import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.FooterPreference
@@ -63,7 +64,6 @@ class AppLockFragment : DashboardFragment() {
     private var lockPatternUtils: LockPatternUtils? = null
     private var keyguardManager: KeyguardManager? = null
     private var cancellationSignal: CancellationSignal? = null
-    private var isAuthed = false
     private var isContentVisible: Boolean? = null
 
     private val isDeviceSecure: Boolean
@@ -104,11 +104,15 @@ class AppLockFragment : DashboardFragment() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (savedInstanceState != null) {
-            isAuthed = savedInstanceState.getBoolean(KEY_IS_AUTHED, false)
-            if (DEBUG) Log.d(TAG, "onCreate (recreated): restored isAuthed=$isAuthed")
+            if (savedInstanceState.getBoolean(KEY_IS_AUTHED, false)) {
+                AppLockAuthTracker.isAuthed = true
+            }
+            logDebug("onCreate (recreated): restored isAuthed=${AppLockAuthTracker.isAuthed}")
         } else {
-            isAuthed = arguments?.getBoolean(KEY_PRE_AUTHED, false) ?: false
-            if (DEBUG) Log.d(TAG, "onCreate (new): arguments isAuthed=$isAuthed")
+            if (arguments?.getBoolean(KEY_PRE_AUTHED, false) == true) {
+                AppLockAuthTracker.isAuthed = true
+            }
+            logDebug("onCreate (new): arguments isAuthed=${AppLockAuthTracker.isAuthed}")
         }
     }
 
@@ -136,7 +140,7 @@ class AppLockFragment : DashboardFragment() {
 
     override fun onSaveInstanceState(outState: Bundle) {
         super.onSaveInstanceState(outState)
-        if (isChangingConfig && isAuthed) {
+        if (isChangingConfig && AppLockAuthTracker.isAuthed) {
             outState.putBoolean(KEY_IS_AUTHED, true)
         }
     }
@@ -146,11 +150,11 @@ class AppLockFragment : DashboardFragment() {
         // Secure the host activity against screenshot capture in the Recents screen while this
         // sensitive fragment is active and visible. This is restored in onStop.
         activity?.setRecentsScreenshotEnabled(false)
-        if (DEBUG) Log.d(TAG, "onStart: isSecure=$isDeviceSecure, isAuthed=$isAuthed")
+        logDebug("onStart: isSecure=$isDeviceSecure, isAuthed=${AppLockAuthTracker.isAuthed}")
 
         if (isDeviceSecure) {
-            if (!isAuthed) {
-                if (DEBUG) Log.d(TAG, "onStart: secure & not authed, showing biometric prompt")
+            if (!AppLockAuthTracker.isAuthed) {
+                logDebug("onStart: secure & not authed, showing biometric prompt")
                 setContentVisible(false)
                 cancellationSignal = CancellationSignal()
                 val context = requireContext()
@@ -161,7 +165,7 @@ class AppLockFragment : DashboardFragment() {
                     authenticationCallback,
                 )
             } else {
-                if (DEBUG) Log.d(TAG, "onStart: secure & authed, showing content")
+                logDebug("onStart: secure & authed, showing content")
                 setContentVisible(true)
             }
         } else {
@@ -171,14 +175,17 @@ class AppLockFragment : DashboardFragment() {
 
     override fun onStop() {
         super.onStop()
-        if (DEBUG) Log.d(TAG, "onStop: isChangingConfig=$isChangingConfig")
+        logDebug("onStop: isChangingConfig=$isChangingConfig")
 
         cancellationSignal?.cancel()
         cancellationSignal = null
 
         if (!isChangingConfig) {
-            if (DEBUG) Log.d(TAG, "onStop: resetting auth")
-            isAuthed = false
+            logDebug("onStop: resetting auth")
+            if (!AppLockAuthTracker.isTransitioningToSpa) {
+                AppLockAuthTracker.isAuthed = false
+            }
+            AppLockAuthTracker.isTransitioningToSpa = false
             // Hide the content and reset auth onStop rather than onPause. This ensures that in
             // multi-window mode, the content remains visible when the app loses focus (paused) but
             // is still visible. Recents preview protection is handled separately via
@@ -205,15 +212,15 @@ class AppLockFragment : DashboardFragment() {
         object : BiometricPrompt.AuthenticationCallback() {
             override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
                 super.onAuthenticationSucceeded(result)
-                if (DEBUG) Log.d(TAG, "Authentication succeeded, showing app preferences")
-                isAuthed = true
+                logDebug("Authentication succeeded, showing app preferences")
+                AppLockAuthTracker.isAuthed = true
                 updateBanner()
                 setContentVisible(true)
             }
 
             override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
                 super.onAuthenticationError(errorCode, errString)
-                if (DEBUG) Log.d(TAG, "Authentication error: $errorCode ($errString), finishing")
+                logDebug("Authentication error: $errorCode ($errString), finishing")
                 activity?.finish()
             }
         }
@@ -255,7 +262,7 @@ class AppLockFragment : DashboardFragment() {
      * This displays a warning banner directing the user to add a PIN, pattern, or password.
      */
     private fun showMissingLskfBanner() {
-        if (DEBUG) Log.d(TAG, "showMissingLskfBanner: showing warning about missing lock screen")
+        logDebug("showMissingLskfBanner: showing warning about missing lock screen")
         val banner = bannerPreference ?: return
         banner.setTitle(R.string.app_lock_missing_lskf_banner_title)
         banner.setSummary(R.string.app_lock_missing_lskf_banner_summary)
@@ -287,9 +294,7 @@ class AppLockFragment : DashboardFragment() {
      * This displays a promotion banner directing the user to add face or fingerprint unlock.
      */
     private fun showBiometricPromoBanner() {
-        if (DEBUG) {
-            Log.d(TAG, "showBiometricPromoBanner: showing promotion about missing biometrics")
-        }
+        logDebug("showBiometricPromoBanner: showing promotion about missing biometrics")
         val banner = bannerPreference ?: return
         banner.setTitle(R.string.app_lock_promote_biometrics_banner_title)
         banner.setSummary(R.string.app_lock_promote_biometrics_banner_summary)
@@ -329,7 +334,7 @@ class AppLockFragment : DashboardFragment() {
      */
     private fun setContentVisible(visible: Boolean) {
         if (isContentVisible == visible) {
-            if (DEBUG) Log.d(TAG, "setContentVisible: already $visible, skipping")
+            logDebug("setContentVisible: already $visible, skipping")
             return
         }
         isContentVisible = visible
@@ -463,6 +468,12 @@ class AppLockFragment : DashboardFragment() {
             spannable.removeSpan(bulletSpan)
         }
         return spannable
+    }
+
+    private fun logDebug(msg: String) {
+        if (DEBUG) {
+            Log.d(TAG, msg)
+        }
     }
 
     companion object {

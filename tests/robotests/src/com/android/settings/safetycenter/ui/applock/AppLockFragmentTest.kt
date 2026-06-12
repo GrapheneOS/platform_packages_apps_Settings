@@ -39,6 +39,7 @@ import androidx.core.net.toUri
 import androidx.fragment.app.testing.FragmentScenario
 import androidx.fragment.app.testing.launchFragmentInContainer
 import androidx.lifecycle.Lifecycle
+import androidx.preference.Preference
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.Espresso.onView
 import androidx.test.espresso.action.ViewActions.click
@@ -55,6 +56,7 @@ import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
 import com.android.settings.TestUtils
+import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
@@ -124,6 +126,7 @@ class AppLockFragmentTest {
         val keyguardManager = application.getSystemService(KeyguardManager::class.java)!!
         shadowKeyguardManager = shadowOf(keyguardManager)
         ShadowAppLockAuthHelper.reset()
+        AppLockAuthTracker.resetForTesting()
 
         val featureFactory = FakeFeatureFactory.setupForTest()
         whenever(featureFactory.securityFeatureProvider.getLockPatternUtils(any()))
@@ -138,6 +141,7 @@ class AppLockFragmentTest {
     fun tearDown() {
         ShadowUtils.reset()
         ShadowAppLockAuthHelper.reset()
+        AppLockAuthTracker.resetForTesting()
         closeable.close()
     }
 
@@ -409,6 +413,23 @@ class AppLockFragmentTest {
     }
 
     @Test
+    fun launch_notPreAuthenticated_whenAlreadyAuthed_preservesAuth() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        AppLockAuthTracker.isAuthed = true
+        ShadowAppLockAuthHelper.reset()
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(AppLockAuthTracker.isAuthed).isTrue()
+            assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
+            assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+        scenario.close()
+    }
+
+    @Test
     fun launch_deviceInsecure_showsContentWithoutPromptAndMissingLskfBanner() {
         shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
         ShadowAppLockAuthHelper.reset()
@@ -418,6 +439,30 @@ class AppLockFragmentTest {
             assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
 
             fragment.assertMissingLskfBanner(/* shown= */ true)
+        }
+    }
+
+    @Test
+    fun launch_deviceInsecure_hidesCategoryAndPreferences() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+
+        runTest { fragment ->
+            val category =
+                fragment.findPreference<Preference>(
+                    AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY
+                )
+            val seeAllPref =
+                fragment.findPreference<Preference>(
+                    AppLockMainAppListPreferenceController.KEY_SEE_ALL_PREF
+                )
+            val zeroStatePref =
+                fragment.findPreference<Preference>(
+                    AppLockMainAppListPreferenceController.KEY_ZERO_STATE_PREF
+                )
+
+            assertThat(category?.isVisible).isFalse()
+            assertThat(seeAllPref?.isVisible).isFalse()
+            assertThat(zeroStatePref?.isVisible).isFalse()
         }
     }
 
@@ -704,6 +749,25 @@ class AppLockFragmentTest {
     }
 
     @Test
+    fun onStop_resetsTransitioningFlag() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        AppLockAuthTracker.isTransitioningToSpa = true
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(AppLockAuthTracker.isTransitioningToSpa).isTrue()
+
+            scenario.moveToState(Lifecycle.State.CREATED)
+            ShadowLooper.idleMainLooper()
+
+            assertThat(AppLockAuthTracker.isTransitioningToSpa).isFalse()
+        }
+        scenario.close()
+    }
+
+    @Test
     fun rotation_preservesAuthAndViewVisible() {
         shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
         ShadowAppLockAuthHelper.reset()
@@ -721,6 +785,74 @@ class AppLockFragmentTest {
             ShadowLooper.idleMainLooper()
             assertThat(ShadowAppLockAuthHelper.showPromptCalled).isFalse()
             assertThat(fragment.view?.visibility).isEqualTo(View.VISIBLE)
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun rotationWhileStopped_preservesAuth() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            assertThat(AppLockAuthTracker.isAuthed).isTrue()
+
+            // Simulate transition to SPA
+            AppLockAuthTracker.isTransitioningToSpa = true
+            scenario.moveToState(Lifecycle.State.CREATED) // Stop the fragment
+            ShadowLooper.idleMainLooper()
+
+            // Auth should be preserved on stop because transitioning to SPA
+            assertThat(AppLockAuthTracker.isAuthed).isTrue()
+
+            // Now recreate (rotate) while stopped
+            scenario.recreate()
+            ShadowLooper.idleMainLooper()
+
+            // Auth should still be true (not overwritten to false by recreated fragment)
+            assertThat(AppLockAuthTracker.isAuthed).isTrue()
+        }
+        scenario.close()
+    }
+
+    @Test
+    fun securityStateChange_hidesCategoryAndPreferences() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, true) }
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            val category1 =
+                fragment.findPreference<Preference>(
+                    AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY
+                )
+            assertThat(category1).isNotNull()
+
+            // Stop, change security to insecure, and restart
+            scenario.moveToState(Lifecycle.State.CREATED)
+            shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+            ShadowLooper.idleMainLooper()
+
+            scenario.moveToState(Lifecycle.State.RESUMED)
+            ShadowLooper.idleMainLooper()
+
+            val category2 =
+                fragment.findPreference<Preference>(
+                    AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY
+                )
+            assertThat(category2).isSameInstanceAs(category1)
+            assertThat(category2?.isVisible).isFalse()
         }
         scenario.close()
     }
