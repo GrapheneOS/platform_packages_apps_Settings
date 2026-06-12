@@ -1,0 +1,130 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.spa.applock
+
+import android.content.Context
+import android.content.pm.ApplicationInfo
+import androidx.compose.runtime.Composable
+import com.android.settings.R
+import com.android.settings.spa.applock.SpinnerItem.Companion.toSpinnerItem
+import com.android.settings.spa.livedata.observeAsCallback
+import com.android.settingslib.spa.widget.ui.SpinnerOption
+import com.android.settingslib.spaprivileged.model.app.AppEntry
+import com.android.settingslib.spaprivileged.model.app.AppListModel
+import com.android.settingslib.spaprivileged.model.app.AppRecord
+import com.android.settingslib.spaprivileged.template.app.AppListItemModel
+import com.android.settingslib.spaprivileged.template.app.AppListSwitchItem
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+
+/** Model representing an application record in the App Lock settings page. */
+data class AppLockRecord(
+    override val app: ApplicationInfo,
+    val controller: AppLockController,
+    val lastTimeUsed: Long,
+) : AppRecord
+
+/**
+ * Implementation of [AppListModel] for the App Lock settings page.
+ *
+ * It handles the data flow transformation (loading, filtering supported apps, creating
+ * controllers), sorting options (by lock status, recency, or alphabetical), grouping, and the
+ * rendering of list items using [AppListSwitchItem].
+ */
+class AppLockListModel(
+    private val context: Context,
+    private val repository: AppLockRepository = AppLockRepository(context),
+) : AppListModel<AppLockRecord> {
+
+    /**
+     * Transforms the input flows of userId and application list into a flow of [AppLockRecord]s.
+     * Filters out applications that do not support App Lock.
+     *
+     * We combine the recent apps flow with [appListFlow] to ensure the list is reloaded when the
+     * framework triggers a reload (e.g. on package change events).
+     *
+     * Note: We do not combine App Lock state change events here to keep the list stable and avoid
+     * immediate re-sorting when switches are toggled. Individual item updates are handled by the
+     * controller updating the LiveData directly and modifying the ApplicationInfo state in-place.
+     */
+    override fun transform(
+        userIdFlow: Flow<Int>,
+        appListFlow: Flow<List<ApplicationInfo>>,
+    ): Flow<List<AppLockRecord>> =
+        repository.getRecentAppsFlow(userIdFlow).combine(appListFlow) { recentApps, appList ->
+            appList.mapNotNull { app ->
+                if (app.isAppLockSupported) {
+                    AppLockRecord(
+                        app = app,
+                        controller = AppLockController(repository, app),
+                        lastTimeUsed = recentApps[app.packageName] ?: 0L,
+                    )
+                } else {
+                    null
+                }
+            }
+        }
+
+    override fun getSpinnerOptions(recordList: List<AppLockRecord>): List<SpinnerOption> {
+        return SpinnerItem.entries.map { item ->
+            SpinnerOption(id = item.ordinal, text = context.getString(item.stringResId))
+        }
+    }
+
+    override fun getComparator(option: Int) =
+        when (option.toSpinnerItem()) {
+            SpinnerItem.LockedAtTop -> compareByDescending { it.record.app.isAppLockEnabled }
+
+            SpinnerItem.Recent -> compareByDescending { it.record.lastTimeUsed }
+
+            SpinnerItem.All -> compareBy<AppEntry<AppLockRecord>> { 0 }
+        }.then(super.getComparator(option))
+
+    override fun getGroupTitle(option: Int, record: AppLockRecord): String? {
+        if (option.toSpinnerItem() == SpinnerItem.LockedAtTop) {
+            return if (record.app.isAppLockEnabled) {
+                context.getString(R.string.app_lock_locked_header)
+            } else {
+                context.getString(R.string.app_lock_not_locked_header)
+            }
+        }
+        return null
+    }
+
+    /**
+     * Composable function that defines how an individual App Lock item is rendered in the list.
+     * Renders a switch that enables or disables App Lock for the app.
+     */
+    @Composable
+    override fun AppListItemModel<AppLockRecord>.AppItem() {
+        AppListSwitchItem(
+            checked = record.controller.isEnabled.observeAsCallback(),
+            changeable = { true },
+            onCheckedChange = record.controller::setEnabled,
+        )
+    }
+}
+
+enum class SpinnerItem(val stringResId: Int) {
+    LockedAtTop(R.string.app_lock_sort_locked_at_top),
+    Recent(R.string.app_lock_sort_recent),
+    All(R.string.app_lock_sort_all);
+
+    companion object {
+        fun Int.toSpinnerItem(): SpinnerItem = entries[this]
+    }
+}
