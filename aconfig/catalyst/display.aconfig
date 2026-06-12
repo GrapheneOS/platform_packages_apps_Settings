@@ -29,12 +29,6 @@ flag {
   bug: "352179685"
 }
 
-flag {
-  name: "catalyst_screen_brightness_mode"
-  namespace: "android_settings"
-  description: "Flag for Adaptive brightness"
-  bug: "323791114"
-}
 
 flag {
   name: "catalyst_color_mode"

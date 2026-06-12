@@ -101,6 +101,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(false);
+        when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 
@@ -111,7 +113,9 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(false);
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);
+        when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
+                .thenReturn(false);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
@@ -120,6 +124,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(true);
+        when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
                 .thenReturn(true);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_DEPENDENT_SETTING);

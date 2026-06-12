@@ -97,6 +97,10 @@
     <string name="discharging_related_value_unsupported" translatable="false">The device is not discharging.</string>
     <string name="sound_vibration_precondition" translatable="false">This device must have a vibration motor.</string>
     <string name="sound_vibration_hardware_unsupported" translatable="false">This device does not have a vibration motor.</string>
+    <string name="sound_work_profiles_use_personal_sounds_precondition" translatable="false">This device must use multiple volume streams (for ringtones, notifications, alarms).</string>
+    <string name="sound_work_profiles_use_personal_sounds_hardware_unsupported" translatable="false">This device uses a single volume stream.</string>
+    <string name="sound_work_profiles_use_personal_sounds_warning_value_precondition" translatable="false">Show warning only when turning on personal profile sounds usage.</string>
+    <string name="sound_work_profiles_use_personal_sounds_warning_not_showing" translatable="false">Turning off personal profile sounds usage does not trigger this warning.</string>
     <string name="notification_badging_precondition" translatable="false">This device must support notification badging.</string>
     <string name="notification_badging_unsupported" translatable="false">Notification badging is not supported on this device.</string>
     <string name="notification_assistant_precondition" translatable="false">A default notification assistant must be configured.</string>

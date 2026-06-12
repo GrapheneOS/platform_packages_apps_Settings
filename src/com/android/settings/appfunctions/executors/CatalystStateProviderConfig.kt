@@ -74,9 +74,7 @@ import com.android.settings.applications.specialaccess.ManageWriteSettingsAppDet
 import com.android.settings.applications.specialaccess.ManageWriteSettingsAppListScreen
 import com.android.settings.applications.specialaccess.SpecialAccessSettingsScreen
 import com.android.settings.applications.specialaccess.WifiControlAppDetailApiFirstScreen
-import com.android.settings.applications.specialaccess.WifiControlAppDetailScreen
 import com.android.settings.applications.specialaccess.WifiControlAppListApiScreen
-import com.android.settings.applications.specialaccess.WifiControlAppListScreen
 import com.android.settings.applications.specialaccess.WriteSystemPreferencesAppDetailScreen
 import com.android.settings.applications.specialaccess.WriteSystemPreferencesAppListScreen
 import com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminApiScreen
@@ -202,6 +200,7 @@ import com.android.settings.notification.LockScreenNotificationsApiScreen
 import com.android.settings.notification.PoliteNotificationsApiScreen
 import com.android.settings.notification.SoundApiScreen
 import com.android.settings.notification.SoundScreen
+import com.android.settings.notification.SoundWorkProfileSoundsApiScreen
 import com.android.settings.notification.SpatialAudioApiScreen
 import com.android.settings.notification.app.AppBubbleNotificationSettingsApiScreen
 import com.android.settings.notification.app.AppNotificationSettingsApiScreen
@@ -257,6 +256,7 @@ import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsApiScreen
 import com.android.settings.spa.app.specialaccess.TurnScreenOnAppsDetailApiScreen
 import com.android.settings.spa.app.specialaccess.UsageDataAppDetailApiScreen
 import com.android.settings.spa.app.specialaccess.UsageDataAppListApiScreen
+import com.android.settings.spa.development.UsageStatsScreenApi
 import com.android.settings.spa.notification.AppListNotificationsApiScreen
 import com.android.settings.supervision.SupervisionDashboardScreen
 import com.android.settings.supervision.appstorefilters.SupervisionAppStoreFiltersScreen
@@ -448,6 +448,11 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(
             enabled = true,
+            screenKey = SoundWorkProfileSoundsApiScreen.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
             screenKey = SpatialAudioApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_NOTIFICATIONS),
         ),
@@ -465,7 +470,6 @@ private fun getCatalystScreenConfigs() =
             enabled = true,
             screenKey = WriteSystemPreferencesAppDetailScreen.KEY,
         ),
-        PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppDetailScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PictureInPictureAppDetailScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = ManageWriteSettingsAppDetailScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = InstallUnknownAppsAppDetailScreen.KEY),
@@ -522,6 +526,11 @@ private fun getCatalystScreenConfigs() =
             enabled = true,
             screenKey = AppDataUsageScreenApi.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = UsageStatsScreenApi.KEY,
+            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = InstallUnknownAppsAppListScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = InstallUnknownAppsAppDetailScreen.KEY),
@@ -648,8 +657,6 @@ private fun getCatalystScreenConfigs() =
             screenKey = WifiControlAppDetailApiFirstScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-        PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppListScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = WifiControlAppDetailScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = WriteSystemPreferencesAppListScreen.KEY,
@@ -954,6 +961,9 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = KeyboardRepeatKeysApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
-        PerScreenCatalystConfig(enabled = true, screenKey = BinaryTransparencyFragmentApiScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = BinaryTransparencyFragmentApiScreen.KEY,
+        ),
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsApiScreen.KEY),
     )

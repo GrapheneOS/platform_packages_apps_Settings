@@ -42,7 +42,6 @@ public class SettingsSliderPreferenceControllerTest {
         mSliderController = new FakeSliderPreferenceController(
                 ApplicationProvider.getApplicationContext(), "key");
 
-        mPreference.setContinuousUpdates(true);
         mPreference.setMin(mSliderController.getMin());
         mPreference.setMax(mSliderController.getMax());
     }

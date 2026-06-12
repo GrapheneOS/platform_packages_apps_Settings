@@ -59,6 +59,7 @@ class ExpandableOptionsPreferenceControllerTest {
     fun displayPreference_emptyInformation_addsDefaultPreferences() {
         controller.setExpandableInformation(emptyMap())
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         assertThat(preferenceCategory.preferenceCount).isGreaterThan(1)
 
@@ -91,6 +92,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         assertThat(preferenceCategory.preferenceCount).isEqualTo(4)
 
@@ -142,6 +144,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -162,6 +165,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -181,6 +185,7 @@ class ExpandableOptionsPreferenceControllerTest {
             )
         controller.setExpandableInformation(infoMap)
         controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
 
         val bootStatePreference =
             preferenceCategory.findPreference<ExpandablePreference>(
@@ -190,5 +195,23 @@ class ExpandableOptionsPreferenceControllerTest {
         assertThat(bootStatePreference?.summary)
             .isEqualTo(context.getString(R.string.abt_boot_state_failed_summary))
         assertThat(bootStatePreference?.icon).isNotNull()
+    }
+
+    @Test
+    fun updateState_loadingState_setsSummaryToLoading() {
+        val repository = BinaryTransparencyRepository()
+        val viewModel = BinaryTransparencyViewModel(repository)
+        controller.init(viewModel)
+        controller.displayPreference(preferenceScreen)
+        controller.updateState(preferenceCategory)
+
+        assertThat(preferenceCategory.preferenceCount).isGreaterThan(1)
+
+        for (expandableOption in ExpandableOptionsPreferenceController.ExpandableOptions.values()) {
+            val pref = preferenceCategory.findPreference<Preference>(expandableOption.preferenceKey)
+            assertThat(pref).isNotNull()
+            assertThat(pref?.summary)
+                .isEqualTo(context.getString(R.string.settings_safetylegal_activity_loading))
+        }
     }
 }

@@ -6913,6 +6913,8 @@
     <string name="battery_advance_info_for_slot"></string>
     <!-- Text for battery advance info learn more link [CHAR LIMIT=NONE] -->
     <string name="battery_advance_info_learn_more"></string>
+    <!-- Text for battery advance info menu [CHAR LIMIT=NONE] -->
+    <string name="battery_advance_info_menu"></string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
     <string name="battery_usage_screen_advance_footer">Battery usage and screen time are not measured while the phone is charging</string>
@@ -10970,6 +10972,11 @@
     <string name="abt_verify_step5_subtitle">Compare the device information below with those on your other device to make sure they match.</string>
     <!-- [CHAR LIMIT=NONE] Warning for step 5. -->
     <string name="abt_verify_step5_warning">If the information on both devices do not match, this device may be using an unsafe version of Android with security risks.</string>
+
+    <!-- [CHAR LIMIT=NONE] Title for scanned fragment. -->
+    <string name="abt_verify_scanned_fragment_title">Send device information?</string>
+    <!-- [CHAR LIMIT=NONE] Primary button text for scanned fragment. -->
+    <string name="abt_verify_scanned_fragment_primary_button_text">Send</string>
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->
@@ -11136,23 +11143,23 @@
     <!-- Summary for the entrypoint that navigates to the App Data Sharing Updates page. [CHAR LIMIT=130]-->
     <string name="app_data_sharing_updates_summary">Review apps that changed the way they may share your location data</string>
 
-    <!-- Title for the entrypoint that navigates to the App Function Access Settings page. [CHAR LIMIT=70]-->
-    <string name="app_function_access_settings_title">Agents</string>
+    <!-- Title for the entrypoint that navigates to the App Interaction Access Settings page. [CHAR LIMIT=70]-->
+    <string name="app_interaction_access_settings_title">Agents</string>
 
-    <!-- Summary for the entrypoint that navigates to the App Function Access Settings page. [CHAR LIMIT=130]-->
-    <string name="app_function_access_settings_summary">Agents that can access info or take actions in apps</string>
+    <!-- Summary for the entrypoint that navigates to the App Interaction Access Settings page. [CHAR LIMIT=130]-->
+    <string name="app_interaction_access_settings_summary">Agents that can access info or take actions in apps</string>
 
-    <!-- Title for the entrypoint that navigates to the Manage App Function Access for specific Agent Settings page. [CHAR LIMIT=70]-->
-    <string name="manage_agent_app_function_access_settings_title">App access</string>
+    <!-- Title for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=70]-->
+    <string name="manage_agent_app_interaction_access_settings_title">App access</string>
 
-    <!-- Summary for the entrypoint that navigates to the Manage App Function Access for specific Agent Settings page. [CHAR LIMIT=130]-->
-    <string name="manage_agent_app_function_access_settings_summary">Allow this agent to access info or take actions in apps</string>
+    <!-- Summary for the entrypoint that navigates to the Manage App Interaction Access for specific Agent Settings page. [CHAR LIMIT=130]-->
+    <string name="manage_agent_app_interaction_access_settings_summary">Allow this agent to access info or take actions in apps</string>
 
-    <!-- Title for the entrypoint that navigates to the App Function Access of this Target app Settings page. [CHAR LIMIT=70]-->
-    <string name="manage_target_app_function_access_settings_title">Agent access</string>
+    <!-- Title for the entrypoint that navigates to the App Interaction Access of this Target app Settings page. [CHAR LIMIT=70]-->
+    <string name="manage_target_app_interaction_access_settings_title">Agent access</string>
 
-    <!-- Summary for the entrypoint that navigates to the App Function Access  of this Target app Settings page. [CHAR LIMIT=130]-->
-    <string name="manage_target_app_function_access_settings_summary">Agents that can access info or take actions in this app</string>
+    <!-- Summary for the entrypoint that navigates to the App Interaction Access  of this Target app Settings page. [CHAR LIMIT=130]-->
+    <string name="manage_target_app_interaction_access_settings_summary">Agents that can access info or take actions in this app</string>
 
     <!-- Label for tap to wake setting [CHAR LIMIT=30] -->
     <string name="tap_to_wake">Tap to wake</string>
@@ -15886,11 +15893,11 @@
     <!-- App Lock settings start -->
     <!-- TODO(b/512919528): Finalize App Lock settings strings and remove translatable="false" tags -->
     <!-- Title for the App Lock entry point in Privacy settings and subpage header. [CHAR LIMIT=40] -->
-    <string name="app_lock_page_title" translatable="false">App lock</string>
+    <string name="app_lock_page_title">App lock</string>
     <!-- Summary for the App Lock entry point in Privacy settings. [CHAR LIMIT=80] -->
-    <string name="app_lock_page_summary" translatable="false">Quickly lock apps to prevent unauthorized access</string>
+    <string name="app_lock_page_summary">Quickly lock apps to prevent unauthorized access</string>
     <!-- Search keywords for the App Lock settings feature. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_search_terms" translatable="false">App lock, Lock apps, Secure apps</string>
+    <string name="app_lock_search_terms">App lock, Lock apps, Secure apps</string>
     <!-- Intro text on the App Lock settings page explaining how to unlock apps with PIN. [CHAR LIMIT=NONE] -->
     <string name="app_lock_intro_auth_pin">For your security, only you can access a locked app with your PIN</string>
     <!-- Intro text on the App Lock settings page explaining how to unlock apps with pattern. [CHAR LIMIT=NONE] -->
@@ -15918,8 +15925,10 @@
     <!-- Intro text on the App Lock settings page explaining how to unlock apps when missing a screen lock. [CHAR LIMIT=NONE] -->
     <string name="app_lock_intro_auth_missing_lock">For your security, only you can access a locked app with your biometrics or screen lock</string>
     <!-- Footer text explaining the privacy behaviors and consequences of locking apps. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_page_footer" translatable="false">&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you\'ve allowed to access locked apps will still be able to access its data&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="app_lock_page_footer">&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you\'ve allowed to access locked apps will still be able to access its data&lt;/li&gt;&lt;/ul&gt;</string>
     <!-- Text for the help link about App Lock. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_page_learn_more" translatable="false">Learn more about app lock</string>
+    <string name="app_lock_page_learn_more">Learn more about app lock</string>
+    <!-- Title for the preference shown when no apps support App Lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_zero_state_title">No apps support app lock</string>
     <!-- App Lock settings end -->
 </resources>

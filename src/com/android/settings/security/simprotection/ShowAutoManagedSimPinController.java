@@ -66,6 +66,12 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
             return CONDITIONALLY_UNAVAILABLE;
         }
 
+        boolean isMainToggleOn = mAutoManagedSimPinHelper.isAnySimProtectionEnabled(mSubId);
+
+        if (!isMainToggleOn) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+
         if (!mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(mSubId)) {
             return DISABLED_DEPENDENT_SETTING;
         }

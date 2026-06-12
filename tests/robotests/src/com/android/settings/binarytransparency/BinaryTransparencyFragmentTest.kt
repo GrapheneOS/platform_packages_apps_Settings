@@ -30,6 +30,11 @@ import androidx.test.espresso.matcher.ViewMatchers.withId
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.test.UnconfinedTestDispatcher
+import kotlinx.coroutines.test.resetMain
+import kotlinx.coroutines.test.setMain
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -40,21 +45,27 @@ import org.robolectric.shadows.ShadowAlertDialog
 import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.androidx.fragment.FragmentController
 
+@OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [ShadowAttestationUtils::class, ShadowNetworkUtils::class])
 class BinaryTransparencyFragmentTest {
 
     private lateinit var context: Context
+    private val testDispatcher = UnconfinedTestDispatcher()
 
     @Before
     fun setUp() {
         context = ApplicationProvider.getApplicationContext()
+        Dispatchers.setMain(testDispatcher)
+        BinaryTransparencyRepository.ioDispatcher = testDispatcher
     }
 
     @After
     fun tearDown() {
         ShadowAttestationUtils.reset()
         ShadowNetworkUtils.reset()
+        Dispatchers.resetMain()
+        BinaryTransparencyRepository.ioDispatcher = Dispatchers.IO
     }
 
     @Test

@@ -15,6 +15,7 @@
 -->
 
 <resources
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
 
     <style name="Transparent">
@@ -145,6 +146,13 @@
         <item name="android:windowTitleStyle">@*android:style/DialogWindowTitle.DeviceDefault</item>
         <item name="android:textAppearanceMedium">@style/TextAppearance.DialogMessage</item>
         <item name="buttonBarButtonStyle">@*android:style/Widget.DeviceDefault.Button.ButtonBar.AlertDialog</item>
+
+        <item name="android:listChoiceBackgroundIndicator" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_list_selector_background</item>
+        <item name="listChoiceBackgroundIndicator" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_list_selector_background</item>
+        <item name="android:selectableItemBackground" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background</item>
+        <item name="selectableItemBackground" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background</item>
+        <item name="android:selectableItemBackgroundBorderless" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background_borderless</item>
+        <item name="selectableItemBackgroundBorderless" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background_borderless</item>
     </style>
 
 

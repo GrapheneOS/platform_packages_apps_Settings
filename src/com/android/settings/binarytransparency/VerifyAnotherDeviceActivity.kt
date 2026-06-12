@@ -16,12 +16,15 @@
 
 package com.android.settings.binarytransparency
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.SetupWizardUtils
 import com.google.android.setupdesign.util.ThemeHelper
+import java.util.HashMap
 
 /** Activity for verifying the device with another device. */
 class VerifyAnotherDeviceActivity : FragmentActivity() {
@@ -41,6 +44,7 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         PRE_REQS,
         SHOW_WEB_ADDRESS,
         SCAN_QR_CODE,
+        SCANNED_QR_CODE, // When launched from Camera.
         PROCESSING,
         RESULT,
         NETWORK_FAILURE,
@@ -59,13 +63,45 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         ThemeHelper.trySetDynamicColor(this)
         super.onCreate(savedInstanceState)
 
+        val action: String? = intent?.action
+        val uri: Uri? = intent?.data
+
+        if (action == Intent.ACTION_VIEW && uri != null) {
+            scannedInformation = uri.toString()
+        }
+
         if (savedInstanceState == null) {
-            val fragment = createFragment(Step.PRE_REQS)
+            val fragment =
+                if (scannedInformation.isNotEmpty()) {
+                    // Go to processing step if the activity was started with a QR code scan.
+                    createFragment(Step.SCANNED_QR_CODE)
+                } else {
+                    // Otherwise, go to the first step.
+                    createFragment(Step.PRE_REQS)
+                }
             supportFragmentManager
                 .beginTransaction()
                 .replace(android.R.id.content, fragment)
                 .commit()
+        } else {
+            scannedInformation = savedInstanceState.getString(SCANNED_INFORMATION_KEY, "")
+            val hashMap =
+                savedInstanceState.getSerializable(BUILD_INFORMATION_KEY, HashMap::class.java)
+                    ?: hashMapOf<AttestationUtils.AttestedBuildInformation, String>()
+            buildInformation =
+                hashMap.entries.associate {
+                    it.key as AttestationUtils.AttestedBuildInformation to it.value as String?
+                }
         }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        outState.putString(SCANNED_INFORMATION_KEY, scannedInformation)
+        outState.putSerializable(
+            BUILD_INFORMATION_KEY,
+            HashMap<AttestationUtils.AttestedBuildInformation, String>(buildInformation),
+        )
     }
 
     fun showStep(step: Step) {
@@ -81,15 +117,20 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
             Step.PRE_REQS -> VerifyAnotherDeviceStep1Fragment()
             Step.SHOW_WEB_ADDRESS -> VerifyAnotherDeviceStep2Fragment()
             Step.SCAN_QR_CODE -> VerifyAnotherDeviceStep3Fragment()
+            Step.SCANNED_QR_CODE -> VerifyAnotherDeviceScannedFragment()
             Step.PROCESSING -> VerifyAnotherDeviceStep4Fragment()
             Step.RESULT -> VerifyAnotherDeviceStep5Fragment()
-            Step.NETWORK_FAILURE -> VerifyAnotherDeviceFailureFragment(FailureReason.NETWORK_ERROR)
-            Step.DEVICE_FAILURE -> VerifyAnotherDeviceFailureFragment(FailureReason.DEVICE_ERROR)
+            Step.NETWORK_FAILURE ->
+                VerifyAnotherDeviceFailureFragment.newInstance(FailureReason.NETWORK_ERROR)
+            Step.DEVICE_FAILURE ->
+                VerifyAnotherDeviceFailureFragment.newInstance(FailureReason.DEVICE_ERROR)
         }
     }
 
     companion object {
         private const val TAG = "VerifyAnotherDeviceActivity"
+        private const val SCANNED_INFORMATION_KEY = "scanned_information"
+        private const val BUILD_INFORMATION_KEY = "build_information"
 
         const val WEB_APP_URL = "https://verify.android"
     }

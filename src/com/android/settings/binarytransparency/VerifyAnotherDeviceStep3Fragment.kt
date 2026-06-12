@@ -129,8 +129,7 @@ class VerifyAnotherDeviceStep3Fragment :
     }
 
     override fun isValid(qrCode: String): Boolean {
-        // TODO(b/498739337) - Check whether the encoded QR code has the correct format.
-        return qrCode.isNotEmpty()
+        return qrCode.startsWith("transparency://challenge")
     }
 
     override fun getViewSize(): Size {

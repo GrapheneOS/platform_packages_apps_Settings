@@ -94,6 +94,7 @@ public abstract class BaseSimProtectionControllerTest {
         when(mSubscriptionManager.setDisplayName(any(), anyInt(), anyInt())).thenReturn(0);
         when(mSubscriptionManager.getEnabledSubscriptionId(eq(1))).thenReturn(mSubscriptionId);
         when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
+        when(mTelephonyManager.isIccLockEnabled()).thenReturn(true);
         when(mKeyguardManager.isDeviceSecure()).thenReturn(true);
     }
 }

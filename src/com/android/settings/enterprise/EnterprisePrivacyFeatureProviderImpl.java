@@ -282,9 +282,6 @@ public class EnterprisePrivacyFeatureProviderImpl implements EnterprisePrivacyFe
     }
 
     private ComponentName getDeviceOwnerComponent() {
-        if (!mPm.hasSystemFeature(PackageManager.FEATURE_DEVICE_ADMIN)) {
-            return null;
-        }
         return mDpm.getDeviceOwnerComponentOnAnyUser();
     }
 

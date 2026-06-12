@@ -1172,6 +1172,17 @@
       "preconditions": []
     },
     {
+      "screenKey": "sound_work_screen",
+      "purpose": "Allows users to manage work profile sound settings, including toggling whether to use personal sounds for the work profile, and selecting work-specific ringtones, notifications, and alarm sounds.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must have a work profile.",
+        "This device must use multiple volume streams (for ringtones, notifications, alarms)."
+      ]
+    },
+    {
       "screenKey": "spatial_audio_screen",
       "purpose": "Allows users to configure Spatial Audio settings for an immersive sound experience with speakers and headphones.",
       "parameters": [],
@@ -1342,6 +1353,14 @@
     {
       "screenKey": "usage_data_app_list",
       "purpose": "Allows users to manage which apps have the ability to track general device usage habits, including which other apps you use, how frequently you open them, and the duration of their use.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "usage_stats",
+      "purpose": "Allows users to view statistics about app usage, including the total time spent in each app and the last time each app was used.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "permissions": [],
@@ -4442,6 +4461,28 @@
         ],
         "preconditions": [
           "The device must support screen resolution configuration."
+        ]
+      }
+    },
+    {
+      "screenKey": "sound_work_screen",
+      "prefKey": "work_use_personal_sounds",
+      "type": "AnyBoolean",
+      "purpose": "Toggle whether the work profile uses the same sound settings (ringtones, notifications, alarms) as the personal profile.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile.",
+          "This device must use multiple volume streams (for ringtones, notifications, alarms)."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile.",
+          "This device must use multiple volume streams (for ringtones, notifications, alarms)."
         ]
       }
     },

@@ -69,7 +69,7 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
     private final PackageManager mPm;
     private final UserManager mUserManager;
     private final PowerManager mPowerManager;
-    private final ApplicationsState mApplicationsState;
+    protected final ApplicationsState mApplicationsState;
     private final List<RecentAppStatsListener> mAppStatsListeners;
     private final boolean mExcludeProfiles;
     private Calendar mCalendar;
@@ -160,9 +160,16 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
         }
 
         // Sort apps by latest timestamp.
-        usageStatsAllUsers.sort(
-                Comparator.comparingLong(a -> -1 * a.mUsageStats.getLastTimeUsed()));
+        usageStatsAllUsers.sort(getComparator());
         mRecentApps.addAll(usageStatsAllUsers.stream().limit(limit).collect(Collectors.toList()));
+    }
+
+    /**
+     * Returns a {@link Comparator} used to sort the recent apps list. By default, it sorts apps by
+     * their last usage timestamp in descending order (most recently used apps first).
+     */
+    protected Comparator<UsageStatsWrapper> getComparator() {
+        return Comparator.comparingLong(a -> -1 * a.mUsageStats.getLastTimeUsed());
     }
 
     private List<UsageStats> getRecentAppsStats(UsageStatsManager usageStatsManager, int userId) {
@@ -193,7 +200,7 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
     /**
      * Whether or not the app should be included in recent list.
      */
-    private boolean shouldIncludePkgInRecents(UsageStats stat, int userId) {
+    protected boolean shouldIncludePkgInRecents(UsageStats stat, int userId) {
         final String pkgName = stat.getPackageName();
         if (stat.getLastTimeUsed() < mCalendar.getTimeInMillis()) {
             Log.d(TAG, "Invalid timestamp (usage time is more than 24 hours ago), skipping "

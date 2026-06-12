@@ -15,6 +15,7 @@
 -->
 
 <resources
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
 
     <style name="Transparent.Expressive">
@@ -115,5 +116,12 @@
         <item name="android:buttonBarPositiveButtonStyle">@style/Widget.SettingsLib.DialogButton</item>
         <item name="android:buttonBarNegativeButtonStyle">@style/Widget.SettingsLib.DialogButton</item>
         <item name="android:buttonBarNeutralButtonStyle">@style/Widget.SettingsLib.DialogButton</item>
+
+        <item name="android:listChoiceBackgroundIndicator" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/settingslib_expressive_list_selector_background</item>
+        <item name="listChoiceBackgroundIndicator" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/settingslib_expressive_list_selector_background</item>
+        <item name="android:selectableItemBackground" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background</item>
+        <item name="selectableItemBackground" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background</item>
+        <item name="android:selectableItemBackgroundBorderless" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background_borderless</item>
+        <item name="selectableItemBackgroundBorderless" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background_borderless</item>
     </style>
 </resources>

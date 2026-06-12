@@ -19,7 +19,6 @@ package com.android.settings.accessibility.setupwizard
 import android.app.settings.SettingsEnums
 import android.content.Context
 import androidx.fragment.app.FragmentActivity
-import com.android.server.accessibility.Flags
 import com.android.settings.R
 import com.google.android.setupdesign.items.Item
 
@@ -43,8 +42,7 @@ class ColorInversionItemController(private val context: Context, item: Item) :
     }
 
     private fun isAvailable() =
-        Flags.enableColorInversionInSuw() &&
-            context.resources.getBoolean(
-                com.android.internal.R.bool.config_enableColorInversionInSetupWizard
-            )
+        context.resources.getBoolean(
+            com.android.internal.R.bool.config_enableColorInversionInSetupWizard
+        )
 }

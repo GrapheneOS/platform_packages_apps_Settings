@@ -44,12 +44,12 @@ public class BatterySaverScheduleRadioButtonsController {
     public static final int TRIGGER_LEVEL_MIN = 20;
 
     private Context mContext;
-    private BatterySaverScheduleSeekBarController mSeekBarController;
+    private BatterySaverScheduleSliderController mSliderController;
 
     public BatterySaverScheduleRadioButtonsController(
-            Context context, BatterySaverScheduleSeekBarController seekbar) {
+            Context context, BatterySaverScheduleSliderController sliderController) {
         mContext = context;
-        mSeekBarController = seekbar;
+        mSliderController = sliderController;
     }
 
     public boolean setDefaultKey(String key) {
@@ -95,8 +95,8 @@ public class BatterySaverScheduleRadioButtonsController {
         if (mode == PowerManager.POWER_SAVE_MODE_TRIGGER_DYNAMIC || triggerLevel != 0) {
             BatterySaverUtils.suppressAutoBatterySaver(mContext);
         }
-        if (mSeekBarController != null) {
-            mSeekBarController.updateSeekBar();
+        if (mSliderController != null) {
+            mSliderController.updateSliderPreference();
         }
         return true;
     }

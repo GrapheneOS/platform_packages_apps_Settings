@@ -16,6 +16,7 @@
 
 package com.android.settings.binarytransparency
 
+import android.net.Uri
 import android.util.Log
 import com.android.settings.binarytransparency.AttestationUtils.toPemString
 import java.io.IOException
@@ -57,7 +58,13 @@ object NetworkUtils {
      */
     fun postAttestationToWebApp(sessionId: String, certs: List<X509Certificate>) {
         val certsBase64 = certs.map { toPemString(it) }.joinToString("\n")
-        val url = URL("${VerifyAnotherDeviceActivity.WEB_APP_URL}/session/$sessionId")
+        val uri =
+            Uri.parse(VerifyAnotherDeviceActivity.WEB_APP_URL)
+                .buildUpon()
+                .appendPath("session")
+                .appendPath(sessionId)
+                .build()
+        val url = URL(uri.toString())
         val connection = url.openConnection() as HttpURLConnection
         connection.requestMethod = "POST"
         connection.doOutput = true

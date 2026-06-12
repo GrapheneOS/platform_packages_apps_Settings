@@ -138,6 +138,9 @@ public interface PowerUsageFeatureProvider {
             InstrumentedPreferenceFragment fragment,
             BatteryAdvanceInfoController.BatteryAdvanceInfoCallback callback);
 
+    /** Launch battery advance info menu */
+    void launchBatteryAdvanceInfoMenu(Context context);
+
     /** Checks whether the battery advance info version is eligible */
     boolean isBatteryAdvanceInfoVersionEligible(Context context);
 

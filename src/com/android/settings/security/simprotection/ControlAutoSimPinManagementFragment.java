@@ -29,6 +29,9 @@ import androidx.preference.PreferenceCategory;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.widget.PreferenceCategoryController;
+
+import java.util.Arrays;
 
 /**
  * Fragment for SIM PIN management features (starting with automatic SIM PIN management, manual SIM
@@ -65,15 +68,24 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
             mSlotIndex = args.getInt("slot_index", 0);
         }
 
+        ManualSimProtectionModePreferenceController manualController =
+                use(ManualSimProtectionModePreferenceController.class);
+        AutomaticSimProtectionModePreferenceController automaticController =
+                use(AutomaticSimProtectionModePreferenceController.class);
+
+        use(SimPinProtectionToggleController.class).init(mSlotIndex, this);
         use(ShowAutoManagedSimPinController.class).init(mSlotIndex, this);
-        use(ManualSimProtectionModePreferenceController.class).init(mSlotIndex, this);
-        use(AutomaticSimProtectionModePreferenceController.class).init(mSlotIndex, this);
+        manualController.init(mSlotIndex, this);
+        automaticController.init(mSlotIndex, this);
         use(ChangeSimPinPreferenceController.class).init(mSlotIndex, this);
+        use(PreferenceCategoryController.class)
+                .setChildren(Arrays.asList(automaticController, manualController));
     }
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        use(SimPinProtectionToggleController.class).obtainViewModel();
         use(ManualSimProtectionModePreferenceController.class).obtainViewModel();
         use(AutomaticSimProtectionModePreferenceController.class).obtainViewModel();
         use(ChangeSimPinPreferenceController.class).obtainViewModel();
@@ -85,6 +97,7 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
+        use(SimPinProtectionToggleController.class).setupObservers(getViewLifecycleOwner());
         use(ChangeSimPinPreferenceController.class).setupObservers(getViewLifecycleOwner());
         use(ManualSimProtectionModePreferenceController.class)
                 .setupObservers(getViewLifecycleOwner());

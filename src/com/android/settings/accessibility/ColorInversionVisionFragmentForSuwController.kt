@@ -18,7 +18,6 @@ package com.android.settings.accessibility
 
 import android.content.Context
 import com.android.settings.core.BasePreferenceController
-import com.android.server.accessibility.Flags
 
 /**
  * A preference controller for showing the color inversion preference in the vision settings of
@@ -28,9 +27,11 @@ class ColorInversionVisionFragmentForSuwController(context: Context, prefKey: St
     BasePreferenceController(context, prefKey) {
 
     override fun getAvailabilityStatus(): Int {
-        if (Flags.enableColorInversionInSuw() &&
-             mContext.resources.getBoolean(
-                com.android.internal.R.bool.config_enableColorInversionInSetupWizard)) {
+        if (
+            mContext.resources.getBoolean(
+                com.android.internal.R.bool.config_enableColorInversionInSetupWizard
+            )
+        ) {
             return AVAILABLE
         }
         return UNSUPPORTED_ON_DEVICE

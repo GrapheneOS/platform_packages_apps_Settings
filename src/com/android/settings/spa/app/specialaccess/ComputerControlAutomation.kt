@@ -27,13 +27,16 @@ import android.os.UserManager
 import android.provider.Settings
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
@@ -48,8 +51,11 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.LinkAnnotation
@@ -57,6 +63,7 @@ import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Dp
 import com.android.settings.R
 import com.android.settingslib.spa.framework.compose.rememberDrawablePainter
 import com.android.settingslib.spa.framework.theme.SettingsDimension
@@ -68,6 +75,7 @@ import com.android.settingslib.spaprivileged.framework.common.appOpsManager
 import com.android.settingslib.spaprivileged.framework.common.asUser
 import com.android.settingslib.spaprivileged.model.app.AppOps
 import com.android.settingslib.spaprivileged.model.app.AppRecord
+import com.android.settingslib.spaprivileged.model.app.AppRepository
 import com.android.settingslib.spaprivileged.model.app.PackageManagers
 import com.android.settingslib.spaprivileged.model.app.PackageManagers.hasRequestPermission
 import com.android.settingslib.spaprivileged.model.app.getOpMode
@@ -366,5 +374,73 @@ fun getAppItemShape(index: Int, total: Int): Shape {
                 bottomEnd = large,
             )
         else -> RoundedCornerShape(small)
+    }
+}
+
+@Composable
+fun DoubleAppIcon(
+    agentApp: ApplicationInfo,
+    targetApp: ApplicationInfo,
+    appRepository: AppRepository,
+    modifier: Modifier = Modifier,
+) {
+    val borderColor = colorResource(id = R.color.computer_control_double_icon_background_color)
+    val iconShadowElevation = SettingsSpace.extraSmall2
+
+    // Use a Row with negative spacing to overlap the icons
+    Row(
+        modifier = modifier,
+        horizontalArrangement = Arrangement.spacedBy(-SettingsSpace.extraSmall5),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        // Agent Icon (Left)
+        SingleIcon(
+            app = agentApp,
+            appRepository = appRepository,
+            iconSize = SettingsDimension.itemIconContainerSize,
+            borderWidth = SettingsSpace.extraSmall5,
+            borderColor = borderColor,
+            shadowElevation = iconShadowElevation,
+        )
+
+        // Target Icon (Right)
+        SingleIcon(
+            app = targetApp,
+            appRepository = appRepository,
+            iconSize = SettingsDimension.itemIconContainerSizeSmall,
+            borderWidth = SettingsSpace.extraSmall4,
+            borderColor = borderColor,
+            shadowElevation = iconShadowElevation,
+        )
+    }
+}
+
+@Composable
+private fun SingleIcon(
+    app: ApplicationInfo,
+    appRepository: AppRepository,
+    iconSize: Dp,
+    borderWidth: Dp,
+    borderColor: Color,
+    shadowElevation: Dp,
+    modifier: Modifier = Modifier,
+) {
+    val containerSize = iconSize + (borderWidth * 2)
+    val iconPainter = rememberDrawablePainter(appRepository.produceIcon(app).value)
+    val contentDesc = appRepository.produceIconContentDescription(app).value
+
+    Box(
+        modifier =
+            modifier.size(containerSize).background(color = borderColor, shape = CircleShape),
+        contentAlignment = Alignment.Center,
+    ) {
+        Image(
+            painter = iconPainter,
+            contentDescription = contentDesc,
+            modifier =
+                Modifier.size(iconSize)
+                    .shadow(elevation = shadowElevation, shape = CircleShape)
+                    .clip(CircleShape),
+        )
     }
 }

@@ -56,7 +56,7 @@ import org.mockito.kotlin.whenever
 import org.mockito.quality.Strictness
 
 @RunWith(AndroidJUnit4::class)
-class ManageTargetAppFunctionAccessPreferenceTest {
+class ManageAgentAppInteractionAccessPreferenceTest {
     @get:Rule val composeTestRule = createComposeRule()
     @get:Rule val checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
@@ -80,7 +80,7 @@ class ManageTargetAppFunctionAccessPreferenceTest {
                 .startMocking()
         whenever(context.getSystemService(Context.APP_FUNCTION_SERVICE))
             .thenReturn(appFunctionManager)
-        doReturn(listOf(PACKAGE_NAME)).whenever(appFunctionManager).validTargets
+        doReturn(listOf(PACKAGE_NAME)).whenever(appFunctionManager).validAgents
         whenever(context.packageManager).thenReturn(packageManager)
         doReturn(false).whenever(packageManager).hasSystemFeature(any())
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
@@ -99,12 +99,12 @@ class ManageTargetAppFunctionAccessPreferenceTest {
 
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_title)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_title)
             )
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_summary)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
             )
             .assertDoesNotExist()
     }
@@ -119,12 +119,12 @@ class ManageTargetAppFunctionAccessPreferenceTest {
 
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_title)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_title)
             )
             .assertIsDisplayed()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_summary)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
             )
             .assertIsDisplayed()
     }
@@ -134,19 +134,19 @@ class ManageTargetAppFunctionAccessPreferenceTest {
         Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
         Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
     )
-    fun content_display_invalidTarget_flagEnabled() {
-        doReturn(emptyList<String>()).whenever(appFunctionManager).validTargets
+    fun content_display_invalidAgent_flagEnabled() {
+        doReturn(emptyList<String>()).whenever(appFunctionManager).validAgents
 
         setContent()
 
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_title)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_title)
             )
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_summary)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
             )
             .assertDoesNotExist()
     }
@@ -163,12 +163,12 @@ class ManageTargetAppFunctionAccessPreferenceTest {
 
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_title)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_title)
             )
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_summary)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
             )
             .assertDoesNotExist()
     }
@@ -189,12 +189,12 @@ class ManageTargetAppFunctionAccessPreferenceTest {
 
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_title)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_title)
             )
             .assertDoesNotExist()
         composeTestRule
             .onNodeWithText(
-                context.getString(R.string.manage_target_app_function_access_settings_summary)
+                context.getString(R.string.manage_agent_app_interaction_access_settings_summary)
             )
             .assertDoesNotExist()
     }
@@ -212,14 +212,14 @@ class ManageTargetAppFunctionAccessPreferenceTest {
         val intent =
             argumentCaptor { verify(context).startActivityAsUser(capture(), any()) }.firstValue
         assertThat(intent.action)
-            .isEqualTo(AppFunctionManager.ACTION_MANAGE_TARGET_APP_FUNCTION_ACCESS)
+            .isEqualTo(AppFunctionManager.ACTION_MANAGE_AGENT_APP_FUNCTION_ACCESS)
         assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
     }
 
     private fun setContent() {
         composeTestRule.setContent {
             CompositionLocalProvider(LocalContext provides context) {
-                ManageTargetAppFunctionAccessPreference(APP)
+                ManageAgentAppInteractionAccessPreference(APP)
             }
         }
         composeTestRule.delay()
