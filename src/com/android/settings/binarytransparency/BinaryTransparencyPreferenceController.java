@@ -43,6 +43,10 @@ public class BinaryTransparencyPreferenceController extends BasePreferenceContro
 
         final boolean transparencySupported =
             SystemProperties.getBoolean("android.transparency.enabled", false);
-        return transparencySupported ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        final String prevalenceUrl = SystemProperties.get("android.transparency.prevalence_url");
+        if (!transparencySupported || prevalenceUrl.isEmpty()) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+        return AVAILABLE;
     }
 }
