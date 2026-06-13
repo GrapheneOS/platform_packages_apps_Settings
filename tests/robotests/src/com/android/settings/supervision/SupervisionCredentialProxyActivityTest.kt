@@ -25,6 +25,7 @@ import android.os.UserHandle
 import android.os.UserManager
 import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
 import android.os.UserManager.USER_TYPE_PROFILE_TEST
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.password.ChooseLockGeneric
@@ -70,6 +71,18 @@ class SupervisionCredentialProxyActivityTest {
             setSystemService(Context.ACTIVITY_SERVICE, mockActivityManager)
             setSystemService(Context.USER_SERVICE, mockUserManager)
         }
+    }
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        mockUserManager.stub { on { users } doReturn listOf(SUPERVISING_USER_INFO) }
+        mockActivityManager.stub { on { startProfile(any()) } doReturn true }
+
+        mActivityController.setup()
+
+        val windowFlags = mActivity.window.attributes.privateFlags
+        assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
     }
 
     @Test

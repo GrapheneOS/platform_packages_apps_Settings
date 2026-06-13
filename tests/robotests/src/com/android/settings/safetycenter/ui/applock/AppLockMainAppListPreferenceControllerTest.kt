@@ -21,6 +21,7 @@ import android.app.usage.UsageStats
 import android.app.usage.UsageStatsManager
 import android.content.ComponentName
 import android.content.Context
+import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
@@ -36,8 +37,12 @@ import androidx.preference.PreferenceScreen
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.spa.SpaActivity
+import com.android.settings.spa.applock.AppLockAuthTracker
+import com.android.settings.spa.applock.AppLockPageProvider
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settingslib.applications.ApplicationsState
+import com.android.settingslib.spa.framework.util.KEY_DESTINATION
 import com.android.settingslib.widget.ZeroStatePreference
 import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.Executor
@@ -60,6 +65,7 @@ import org.mockito.Mockito.never
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
@@ -96,6 +102,7 @@ class AppLockMainAppListPreferenceControllerTest {
     @Before
     fun setUp() {
         mCloseable = MockitoAnnotations.openMocks(this)
+        AppLockAuthTracker.resetForTesting()
 
         val appContext = ApplicationProvider.getApplicationContext<Context>()
         mShadowPackageManager = shadowOf(appContext.packageManager)
@@ -188,6 +195,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @After
     fun tearDown() {
+        AppLockAuthTracker.resetForTesting()
         if (::mScenario.isInitialized) {
             mScenario.close()
         }
@@ -930,15 +938,15 @@ class AppLockMainAppListPreferenceControllerTest {
             .whenever(workContext)
             .getSystemService(UsageStatsManager::class.java)
 
-        // Setup 3 apps: pkg.primary (recent), pkg.fallback (fallback), pkg.work (work recent ->
+        // Setup 3 apps: pkg.full (recent), pkg.fallback (fallback), pkg.work (work recent ->
         // should be fallback)
-        setupMockApp("pkg.primary", isSupported = true, isEnabled = false)
+        setupMockApp("pkg.full", isSupported = true, isEnabled = false)
         setupMockApp("pkg.fallback", isSupported = true, isEnabled = false)
         setupMockApp("pkg.work", isSupported = true, isEnabled = false)
 
-        // Primary recents: primary
+        // Full recents: full
         val now = System.currentTimeMillis()
-        addUsageStats("pkg.primary", now)
+        addUsageStats("pkg.full", now)
 
         // Work recents: work
         val workStats = mutableListOf<UsageStats>()
@@ -959,15 +967,40 @@ class AppLockMainAppListPreferenceControllerTest {
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
 
-        // Expected order: pkg.primary (recent), pkg.fallback (fallback, alpha), pkg.work (fallback,
+        // Expected order: pkg.full (recent), pkg.fallback (fallback, alpha), pkg.work (fallback,
         // alpha)
         // If pkg.work was NOT excluded, it would be treated as recent and sorted before
         // pkg.fallback:
-        // (primary, work, fallback)
+        // (full, work, fallback)
         assertThat(capturedPrefs.size).isEqualTo(3)
-        assertThat(capturedPrefs[0].title).isEqualTo("pkg.primary")
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.full")
         assertThat(capturedPrefs[1].title).isEqualTo("pkg.fallback")
         assertThat(capturedPrefs[2].title).isEqualTo("pkg.work")
+    }
+
+    @Test
+    fun seeAllPreferenceClicked_startsSpaActivity() {
+        mController.displayPreference(mPreferenceScreen)
+
+        val captor = argumentCaptor<Preference.OnPreferenceClickListener>()
+        verify(mSeeAllPref).setOnPreferenceClickListener(captor.capture())
+
+        val clickListener = captor.firstValue
+        assertThat(clickListener).isNotNull()
+
+        assertThat(AppLockAuthTracker.isTransitioningToSpa).isFalse()
+
+        clickListener.onPreferenceClick(mSeeAllPref)
+
+        assertThat(AppLockAuthTracker.isTransitioningToSpa).isTrue()
+
+        val intentCaptor = argumentCaptor<Intent>()
+        verify(mContext).startActivity(intentCaptor.capture())
+
+        val intent = intentCaptor.firstValue
+        assertThat(intent.component?.className).isEqualTo(SpaActivity::class.java.name)
+        val destination = intent.getStringExtra(KEY_DESTINATION)
+        assertThat(destination).isEqualTo(AppLockPageProvider.name)
     }
 
     private fun setupMockApp(

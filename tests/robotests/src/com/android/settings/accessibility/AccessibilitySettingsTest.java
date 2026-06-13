@@ -47,6 +47,7 @@ import android.view.accessibility.AccessibilityManager;
 
 import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
+import androidx.preference.PreferenceCategory;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.internal.accessibility.util.AccessibilityUtils;
@@ -477,6 +478,50 @@ public class AccessibilitySettingsTest {
     }
 
     @Test
+    public void updatePreferenceCategoryVisibility_childVisible_categoryVisible() {
+        setupFragment();
+        PreferenceCategory category = mFragment.getPreferenceScreen().findPreference(
+                AccessibilitySettings.CATEGORY_CAMERA);
+        category.removeAll();
+
+        Preference pref = new Preference(mContext);
+        pref.setVisible(true);
+        category.addPreference(pref);
+
+        mFragment.updatePreferenceCategoryVisibility(AccessibilitySettings.CATEGORY_CAMERA);
+
+        assertThat(category.isVisible()).isTrue();
+    }
+
+    @Test
+    public void updatePreferenceCategoryVisibility_childInvisible_categoryHidden() {
+        setupFragment();
+        PreferenceCategory category = mFragment.getPreferenceScreen().findPreference(
+                AccessibilitySettings.CATEGORY_CAMERA);
+        category.removeAll();
+
+        Preference pref = new Preference(mContext);
+        pref.setVisible(false);
+        category.addPreference(pref);
+
+        mFragment.updatePreferenceCategoryVisibility(AccessibilitySettings.CATEGORY_CAMERA);
+
+        assertThat(category.isVisible()).isFalse();
+    }
+
+    @Test
+    public void updatePreferenceCategoryVisibility_emptyCategory_categoryHidden() {
+        setupFragment();
+        PreferenceCategory category = mFragment.getPreferenceScreen().findPreference(
+                AccessibilitySettings.CATEGORY_CAMERA);
+        category.removeAll();
+
+        mFragment.updatePreferenceCategoryVisibility(AccessibilitySettings.CATEGORY_CAMERA);
+
+        assertThat(category.isVisible()).isFalse();
+    }
+
+    @Test
     public void testSameNamedServiceAndActivity_bothPreferencesExist() {
         final PackageManager pm = mContext.getPackageManager();
         AccessibilityServiceInfo a11yServiceInfo = mServiceInfo;
@@ -505,7 +550,6 @@ public class AccessibilitySettingsTest {
         assertThat(servicePref).isNotNull();
         assertThat(activityPref).isNotNull();
     }
-
     private String getPreferenceCategory(ComponentName componentName) {
         return mFragment.getPreferenceScreen().findPreference(
                 componentName.flattenToString()).getParent().getKey();

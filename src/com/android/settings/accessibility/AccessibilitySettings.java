@@ -534,9 +534,19 @@ public class AccessibilitySettings extends DashboardFragment implements
      *
      * @param categoryKey The key of the category which needs to check
      */
-    private void updatePreferenceCategoryVisibility(String categoryKey) {
+    @VisibleForTesting
+    void updatePreferenceCategoryVisibility(String categoryKey) {
         final PreferenceCategory category = mCategoryToPrefCategoryMap.get(categoryKey);
-        category.setVisible(category.getPreferenceCount() != 0);
+        final int preferenceCount = category.getPreferenceCount();
+
+        // Check if at least one child preference is visible
+        for (int i = 0; i < preferenceCount; i++) {
+            if (category.getPreference(i).isVisible()) {
+                category.setVisible(true);
+                return;
+            }
+        }
+        category.setVisible(false);
     }
 
     /**

@@ -78,7 +78,11 @@ class ApiTesterTest {
             flag { Flags.catalystMigration26q2() }
             tags("a", "b")
 
-            preference(key = "preference_with_tags", purpose = 0, type = AnyString) {
+            preference(
+                key = "preference_with_tags",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+            ) {
                 tags("a", "b", "c")
                 get { execute { "Hello" } }
             }
@@ -86,7 +90,7 @@ class ApiTesterTest {
             preference(
                 key =
                     "preference_which_requires_interact_across_users_and_interact_across_profiles",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 permissions(INTERACT_ACROSS_PROFILES and INTERACT_ACROSS_USERS)
@@ -95,7 +99,7 @@ class ApiTesterTest {
 
             preference(
                 key = "preference_which_requires_interact_across_users_or_interact_across_profiles",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 permissions(INTERACT_ACROSS_PROFILES or INTERACT_ACROSS_USERS)
@@ -105,7 +109,7 @@ class ApiTesterTest {
             preference(
                 key =
                     "preference_which_requires_interact_across_users_and_interact_across_profiles_or_manage_users",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 permissions((INTERACT_ACROSS_PROFILES and INTERACT_ACROSS_USERS) or MANAGE_USERS)
@@ -114,14 +118,14 @@ class ApiTesterTest {
 
             preference(
                 key = "preference_which_has_value_hello_and_no_setter",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get { execute { "Hello" } }
             }
             preference(
                 key = "preference_which_fails_permissions_in_get",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get {
@@ -131,7 +135,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_which_fails_permissions_in_set",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get { execute { "Hey" } }
@@ -142,7 +146,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_which_requires_interact_across_profiles",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 permissions(INTERACT_ACROSS_PROFILES)
@@ -151,7 +155,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_with_fails_precondition_with_hardware",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
@@ -160,33 +164,29 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_with_fails_precondition_with_hardware_in_get",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get {
-                    precondition(0) {
-                        HardwareUnsupported(R.string.hardware_unsupported_exception)
-                    }
+                    precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
                     execute { "Hello" }
                 }
                 set { execute {} }
             }
             preference(
                 key = "preference_with_fails_precondition_with_hardware_in_set",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get { execute { "Hello" } }
                 set {
-                    precondition(0) {
-                        HardwareUnsupported(R.string.hardware_unsupported_exception)
-                    }
+                    precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
                     execute {}
                 }
             }
             preference(
                 key = "preference_with_fails_precondition_with_regional_restriction",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 precondition(0) { RegionalRestriction(R.string.hardware_unsupported_exception) }
@@ -195,7 +195,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_with_fails_precondition_with_disabled_for_user",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 precondition(0) { DisabledForUser("Disabled for user") }
@@ -204,7 +204,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_with_fails_precondition_with_disabled_by_device_configuration",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 precondition(0) {
@@ -213,14 +213,18 @@ class ApiTesterTest {
                 get { execute { "Hello" } }
                 set { execute {} }
             }
-            preference(key = "preference_with_flag", purpose = 0, type = AnyString) {
+            preference(
+                key = "preference_with_flag",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+            ) {
                 flag { Flags.catalystMigration26q3() }
                 get { execute { "Hello" } }
                 set { execute {} }
             }
             preference(
                 key = "preference_with_setter_and_getter_cant_set_a",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 var theValue = "Hello"
@@ -239,7 +243,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_with_generated_type",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type =
                     GeneratedType<String>(R.string.generated_type_description) {
                         listOf(
@@ -255,7 +259,7 @@ class ApiTesterTest {
 
             preference(
                 key = "preference_with_generated_type_gets_and_sets_invalid_value",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type =
                     GeneratedType<String>(R.string.generated_type_description) {
                         listOf(
@@ -281,7 +285,7 @@ class ApiTesterTest {
         init {
             flag { Flags.catalystMigration26q2() }
             permissions(INTERACT_ACROSS_PROFILES)
-            preference(key = "main_pref", purpose = 0, type = AnyString) {
+            preference(key = "main_pref", purpose = R.string.preference_purpose, type = AnyString) {
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -298,7 +302,7 @@ class ApiTesterTest {
         init {
             flag { Flags.catalystMigration26q2() }
             precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
-            preference(key = "main_pref", purpose = 0, type = AnyString) {
+            preference(key = "main_pref", purpose = R.string.preference_purpose, type = AnyString) {
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -336,7 +340,7 @@ class ApiTesterTest {
             }
             preference(
                 key = "preference_with_parameter_precondition",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 precondition(R.string.parameterized_precondition) {
@@ -350,7 +354,11 @@ class ApiTesterTest {
                 }
                 get { execute { "hello" } }
             }
-            preference(key = "preference_of_parameterized_screen", purpose = 0, type = AnyString) {
+            preference(
+                key = "preference_of_parameterized_screen",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+            ) {
                 var storageForParameter1 = ""
                 var storageForParameter2 = ""
                 get {
@@ -370,7 +378,7 @@ class ApiTesterTest {
 
             preference(
                 key = "preference_of_parameterized_screen_with_missing_permission",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get {
@@ -385,7 +393,7 @@ class ApiTesterTest {
 
             preference(
                 key = "get_preference_of_parameterized_screen",
-                purpose = 0,
+                purpose = R.string.preference_purpose,
                 type = AnyString,
             ) {
                 get {
@@ -432,7 +440,11 @@ class ApiTesterTest {
                 if (parameters["package"] == "parameter1") Allowed
                 else HardwareUnsupported(R.string.hardware_unsupported_exception)
             }
-            preference(key = "main_preference", purpose = 0, type = AnyString) {
+            preference(
+                key = "main_preference",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+            ) {
                 get { execute { "Hello" } }
             }
         }
@@ -448,7 +460,11 @@ class ApiTesterTest {
         init {
             flag { Flags.catalystMigration26q2() }
             tags(PreferencesApiScreen.APP_FUNCTION_STORAGE)
-            preference(key = "preference_with_device_state_tag", purpose = 0, type = AnyString) {
+            preference(
+                key = "preference_with_device_state_tag",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+            ) {
                 tags(PreferencesApiScreen.APP_FUNCTION_BATTERY)
                 get { execute { "Hello" } }
             }

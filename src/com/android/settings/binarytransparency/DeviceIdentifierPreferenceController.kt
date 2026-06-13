@@ -50,13 +50,24 @@ class DeviceIdentifierPreferenceController(context: Context, key: String) :
 
             val existingPref = preferenceCategory.findPreference<Preference>(entryKey)
             if (existingPref != null) {
-                existingPref.summary = entrySummary
+                existingPref.summary =
+                    if (entryKey == "imei") {
+                        AccessibilityUtils.getAccessibleImeiSummary(context, entrySummary)
+                    } else {
+                        entrySummary
+                    }
             } else {
                 preferenceCategory.addPreference(
                     Preference(context).apply {
                         key = entryKey
                         title = entryTitle
-                        summary = entrySummary
+                        summary =
+                            if (entryKey == "imei") {
+                                AccessibilityUtils.getAccessibleImeiSummary(context, entrySummary)
+                            } else {
+                                entrySummary
+                            }
+                        isSelectable = false
                     }
                 )
             }

@@ -3533,11 +3533,11 @@
     <!-- SIM card lock settings screen, SIM PIN dialog message when PINs don't match  [CHAR LIMIT=40] -->
     <string name="sim_pins_dont_match">PINs don\u2019t match</string>
     <!-- SIM card lock settings screen, SIM PIN dialog message when the entered PIN is correct [CHAR LIMIT=40] -->
-    <string name="sim_change_succeeded">SIM PIN changed successfully</string>
+    <string name="sim_change_succeeded">SIM PIN changed</string>
     <!-- SIM card lock settings screen, toast after disabling PIN failed from modem -->
-    <string name="sim_pin_disable_failed">Can\'t disable PIN.</string>
+    <string name="sim_pin_disable_failed">Can\'t turn off SIM lock</string>
     <!-- SIM card lock settings screen, toast after enabling PIN failed from modem -->
-    <string name="sim_pin_enable_failed">Can\'t enable PIN.</string>
+    <string name="sim_pin_enable_failed">Can\'t turn on SIM lock</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_ok">OK</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
@@ -5463,8 +5463,8 @@
     <!-- Summary text for the 'Speech' preference. [CHAR LIMIT=45] -->
     <string name="speech_preference_summary">Control speech recognition and output</string>
 
-    <!-- Title for the 'Camera' preference category. [CHAR LIMIT=45] -->
-    <string name="camera_category_title" translatable="false">Camera</string>
+    <!-- Title for the 'Vision assistance' preference category in the Accessibility Settings. [CHAR LIMIT=45] [SCREENSHOT=screen/8y4KmkE53yRfYKS] -->
+    <string name="camera_category_title">Vision assistance</string>
 
     <!-- On Languages & input settings screen, setting summary.  Setting for mouse cursor speed. [CHAR LIMIT=35] -->
     <string name="pointer_speed">Cursor speed</string>
@@ -9597,6 +9597,13 @@
     <!-- Summary for Status Bar entry in Notification settings [CHAR LIMIT=NONE] -->
     <string name="status_bar_settings_summary">Control system and notification icons on status bar</string>
 
+    <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] -->
+    <string name="status_bar_agent_icon_title">Show assistant agent in status bar</string>
+    <!-- Summary for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
+    <string name="status_bar_agent_icon_summary">Allow assistant agent to display task progress and updates in the status bar</string>
+
+    <string name="status_bar_agent_icon_precondition" translatable="false">Requires that the Agent Task feature be supported by the device.</string>
+    <string name="status_bar_agent_icon_unsupported" translatable="false">The Agent Task feature is not supported on this device.</string>
 
     <!-- App Info > Notifications: Title for section where notifications summaries can be configured [CHAR LIMIT=80]-->
     <string name="notification_summarization_title">Notification summaries</string>
@@ -10934,6 +10941,15 @@
     <!-- [CHAR LIMIT=NONE] Error dialog message for Android OS verification. -->
     <string name="abt_error_dialog_device_failure">Try again later, or contact your device manufacturer if the problem persists</string>
 
+    <!-- [CHAR LIMIT=NONE] Status pill text when no issues are detected. -->
+    <string name="abt_banner_no_issues_detected">No issues detected</string>
+    <!-- [CHAR LIMIT=NONE] Title for risks detected banner. -->
+    <string name="abt_banner_risks_detected_title">Risks detected</string>
+    <!-- [CHAR LIMIT=NONE] Summary for risks detected banner. -->
+    <string name="abt_banner_risks_detected_summary">There are issues that may reduce your protection against harmful software</string>
+    <!-- [CHAR LIMIT=NONE] Positive button text for risks detected banner. -->
+    <string name="abt_banner_positive_button_text">Review risks</string>
+
     <!-- [CHAR LIMIT=60] Section title for what is needed to verify. -->
     <string name="abt_verify_what_you_need_title">What you\'ll need</string>
     <!-- [CHAR LIMIT=60] Item title for another device. -->
@@ -10977,6 +10993,11 @@
     <string name="abt_verify_scanned_fragment_title">Send device information?</string>
     <!-- [CHAR LIMIT=NONE] Primary button text for scanned fragment. -->
     <string name="abt_verify_scanned_fragment_primary_button_text">Send</string>
+
+    <!-- [CHAR LIMIT=NONE] And Conjunction for bridging IMEI 1 and IMEI 2 in talkback. -->
+    <string name="and_conjunction">and</string>
+    <!-- [CHAR LIMIT=NONE] Camera preview content description. -->
+    <string name="abt_camera_preview">Camera preview</string>
     <!-- Android Binary Transparency end -->
 
     <!-- Opening string on the dialog that prompts the user to confirm that they really want to delete their existing work profile. The administration app icon and name appear after the final colon. [CHAR LIMIT=NONE] -->
@@ -15925,10 +15946,52 @@
     <!-- Intro text on the App Lock settings page explaining how to unlock apps when missing a screen lock. [CHAR LIMIT=NONE] -->
     <string name="app_lock_intro_auth_missing_lock">For your security, only you can access a locked app with your biometrics or screen lock</string>
     <!-- Footer text explaining the privacy behaviors and consequences of locking apps. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_page_footer">&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you\'ve allowed to access locked apps will still be able to access its data&lt;/li&gt;&lt;/ul&gt;</string>
-    <!-- Text for the help link about App Lock. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_page_learn_more">Learn more about app lock</string>
+    <string name="app_lock_main_footer">&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you\'ve allowed to access locked apps will still be able to access its data&lt;/li&gt;&lt;/ul&gt;</string>
+    <!-- Text for the help link about App Lock in the footer of the settings page. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_page_main_footer_learn_more">Learn more about app lock</string>
+    <!-- Footer text explaining why the user might want to use private space. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_private_space_footer">If you’re sharing a device, you may also want to hide your sensitive apps from view with a separate lock</string>
+    <!-- Title for the Private Space promotion, used as button title and dialog title [CHAR LIMIT=80] -->
+    <string name="app_lock_private_space_promo_title">How to hide sensitive apps</string>
+    <!-- Title of the card in the private space educational dialog. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_private_space_dialog_card_title">Use private space to hide apps even when sharing a device</string>
+    <!-- Detailed description body text inside the card in the private space educational dialog. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_private_space_dialog_card_body">Create a hidden space on your device with a separate lock for sensitive apps only you can view and access</string>
+    <!-- Text for the link that takes the user to Private Space settings [CHAR LIMIT=40] -->
+    <string name="app_lock_private_space_dialog_settings_text_button">Go to Settings</string>
+    <!-- Text for the button to dismiss the private space educational dialog [CHAR LIMIT=40] -->
+    <string name="app_lock_private_space_dialog_dismiss_button">Got it</string>
     <!-- Title for the preference shown when no apps support App Lock. [CHAR LIMIT=NONE] -->
     <string name="app_lock_zero_state_title">No apps support app lock</string>
+    <!-- Title of the warning banner displayed when the device is insecure (missing screen lock). [CHAR LIMIT=NONE] -->
+    <string name="app_lock_missing_lskf_banner_title">Screen lock needed</string>
+    <!-- Message on the warning banner explaining that a screen lock is required to enable App Lock on app. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_missing_lskf_banner_summary">Before setting up app lock, first add a PIN, pattern, or password to your device</string>
+    <!-- Label for the positive button on the warning banner to set up a screen lock. [CHAR LIMIT=30] -->
+    <string name="app_lock_missing_lskf_banner_positive_button">Add screen lock</string>
+    <!-- Title of the promotion banner displayed to enroll biometrics for App Lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_title">Add Fingerprint or Face Unlock</string>
+    <!-- Message on the promotion banner explaining the benefits of enrolling biometrics. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_promote_biometrics_banner_summary">Access your locked apps safely and quickly</string>
+    <!-- Label for the positive action button on the promotion banner to enroll biometrics. [CHAR LIMIT=30] -->
+    <string name="app_lock_promote_biometrics_banner_positive_button">Add</string>
+    <!-- Label for the negative action button on the promotion banner to decline biometrics enrollment. [CHAR LIMIT=30] -->
+    <string name="app_lock_promote_biometrics_banner_negative_button">No thanks</string>
+    <!-- Title for App Lock settings sort criterion, sorting App Lock enabled apps first [CHAR LIMIT=50] -->
+    <string name="app_lock_sort_locked_at_top">Locked at top</string>
+    <!-- Title for App Lock settings sort criterion, sorting recently used apps first [CHAR LIMIT=50] -->
+    <string name="app_lock_sort_recent">Recent</string>
+    <!-- Title for App Lock settings sort criterion, showing all apps alphabetically [CHAR LIMIT=50] -->
+    <string name="app_lock_sort_all">All</string>
+    <!-- Section header for App Lock enabled apps in App Lock settings page [CHAR LIMIT=50] -->
+    <string name="app_lock_locked_header">Locked</string>
+    <!-- Section header for App Lock disabled apps in App Lock settings page [CHAR LIMIT=50] -->
+    <string name="app_lock_not_locked_header">Not locked</string>
     <!-- App Lock settings end -->
+
+    <!-- Gesture Navigation Mode screen begin -->
+    <string name="navigation_mode_option_3button" translatable="false">Navigation option that has a navigation bar with 3 buttons. This navigation mode is only available if com.android.internal.systemui.navbar.threebutton package is available.</string>
+    <string name="navigation_mode_option_2button" translatable="false">Navigation option that has a navigation bar with 2 buttons.This navigation mode is only available if com.android.internal.systemui.navbar.twobutton package is available.</string>
+    <string name="navigation_mode_option_gestural" translatable="false">Navigation option that uses gesture-based navigation rather than a dedication navigation bar.This navigation mode is only available if com.android.internal.systemui.navbar.gestural package is available.</string>
+    <!-- Gesture Navigation Mode screen end -->
 </resources>

@@ -1146,6 +1146,16 @@
       ]
     },
     {
+      "screenKey": "screen_pinning_settings",
+      "purpose": "Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Screen pinning must be supported by the device configuration."
+      ]
+    },
+    {
       "screenKey": "screen_resolution",
       "purpose": "Allows users to change the screen resolution.",
       "parameters": [],
@@ -4443,6 +4453,37 @@
       }
     },
     {
+      "screenKey": "screen_pinning_settings",
+      "prefKey": "use_app_pinning",
+      "type": "AnyBoolean",
+      "purpose": "Whether app pinning is enabled. When enabled, you can pin apps to keep them in view.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Screen pinning must be supported by the device configuration."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "screen_pinning_settings",
+      "prefKey": "use_screen_lock",
+      "type": "AnyBoolean",
+      "purpose": "Whether to require unlocking the device (PIN, pattern, or password) before unpinning an app.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "App pinning must be enabled.",
+          "Screen pinning must be supported by the device configuration."
+        ]
+      },
+      "set": null
+    },
+    {
       "screenKey": "screen_resolution",
       "prefKey": "screen_resolution_preference",
       "type": "CustomEnum:com.android.settings.display.ScreenResolutionOption",
@@ -4531,6 +4572,26 @@
       }
     },
     {
+      "screenKey": "status_bar_settings_system_screen",
+      "prefKey": "status_bar_agent_icon",
+      "type": "AnyBoolean",
+      "purpose": "Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Requires that the Agent Task feature be supported by the device."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requires that the Agent Task feature be supported by the device."
+        ]
+      }
+    },
+    {
       "screenKey": "stylus_usi_details_api_screen",
       "prefKey": "handwriting_switch",
       "type": "AnyBoolean",
@@ -4571,6 +4632,22 @@
         }
       ],
       "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "system_navigation_gesture_settings_page",
+      "prefKey": "system_navigation_mode_pref",
+      "type": "CustomEnum:com.android.settings.gestures.NavigationModeOption",
+      "purpose": "Picker between available navigation modes.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": []

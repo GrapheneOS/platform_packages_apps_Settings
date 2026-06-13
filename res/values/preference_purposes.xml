@@ -997,6 +997,7 @@
     <!-- Gesture Navigation Settings screen end -->
     <!-- Gesture Navigation Mode screen begin -->
     <string name="gesture_navigation_mode_screen_purpose" translatable="false">Allows users to manage the device\'s navigation mode. This includes choosing between Gesture Navigation and 3-Button Navigation.</string>
+    <string name="use_navigation_mode_purpose" translatable="false">Picker between available navigation modes.</string>
     <!-- Gesture Navigation Mode screen end -->
     <string name="keyboard_repeat_keys_screen_purpose" translatable="false">Allows users to manage physical keyboard repeat key settings, including enabling or disabling repeat keys, adjusting the delay before a key starts repeating, and setting the rate at which a key repeats.</string>
     <string name="keyboard_repeat_keys_toggle_purpose" translatable="false">Controls whether pressing and holding a key on a physical keyboard will repeatedly input that key.</string>
@@ -1015,5 +1016,11 @@
 
     <!-- Status Bar settings begin -->
     <string name="status_bar_settings_screen_purpose" translatable="false">Manage status bar settings</string>
+    <string name="status_bar_agent_task_toggle_purpose" translatable="false">Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.</string>
     <!-- Status Bar settings end -->
+
+    <!-- App Pinning Screen API -->
+    <string name="screen_pinning_settings_screen_purpose" translatable="false">Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.</string>
+    <string name="screen_pinning_use_app_pinning_purpose" translatable="false">Whether app pinning is enabled. When enabled, you can pin apps to keep them in view.</string>
+    <string name="screen_pinning_use_screen_lock_purpose" translatable="false">Whether to require unlocking the device (PIN, pattern, or password) before unpinning an app.</string>
 </resources>

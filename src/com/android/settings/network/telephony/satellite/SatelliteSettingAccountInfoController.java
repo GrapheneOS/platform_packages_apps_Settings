@@ -219,10 +219,6 @@ public class SatelliteSettingAccountInfoController extends TelephonyBasePreferen
             }
         }
 
-        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
-            return false;
-        }
-
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId);
     }
 }

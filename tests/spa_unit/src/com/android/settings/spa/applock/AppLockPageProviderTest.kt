@@ -1,0 +1,153 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.spa.applock
+
+import android.app.KeyguardManager
+import android.content.Context
+import android.os.UserManager
+import androidx.activity.ComponentActivity
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithText
+import androidx.lifecycle.Lifecycle
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
+import com.google.common.truth.Truth.assertThat
+import org.junit.After
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.spy
+import org.mockito.kotlin.whenever
+
+@RunWith(AndroidJUnit4::class)
+class AppLockPageProviderTest {
+
+    @get:Rule val composeTestRule = createAndroidComposeRule<ComponentActivity>()
+
+    private val mockKeyguardManager = mock<KeyguardManager>()
+    private val mockUserManager = mock<UserManager>()
+
+    private lateinit var realActivity: ComponentActivity
+    private lateinit var context: Context
+
+    @Before
+    fun setUp() {
+        realActivity = composeTestRule.activity
+        val spyActivity = spy(realActivity)
+        doReturn(mockKeyguardManager)
+            .whenever(spyActivity)
+            .getSystemService(KeyguardManager::class.java)
+        doReturn(mockUserManager).whenever(spyActivity).getSystemService(UserManager::class.java)
+        context = spyActivity
+        AppLockAuthTracker.resetForTesting()
+        // Default mock behaviors to prevent crashes during list model initialization
+        whenever(mockUserManager.userProfiles).thenReturn(emptyList())
+    }
+
+    @After
+    fun tearDown() {
+        AppLockAuthTracker.resetForTesting()
+    }
+
+    @Test
+    fun name_isCorrect() {
+        assertThat(AppLockPageProvider.name).isEqualTo("AppLockList")
+    }
+
+    @Test
+    fun whenDeviceInsecure_finishesActivity() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(false)
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+        composeTestRule.waitForIdle()
+
+        // Verify that the activity is finished or finishing
+        assertThat(realActivity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun whenDeviceSecureAndNotAuthed_showsAuthScreen() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+        AppLockAuthTracker.isAuthed = false
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+
+        // The auth screen is shown (list title "App Lock" does not exist because semantics are
+        // cleared)
+        composeTestRule
+            .onNodeWithText(context.getString(R.string.app_lock_page_title))
+            .assertDoesNotExist()
+    }
+
+    @Test
+    fun whenDeviceSecureAndAuthed_showsContent() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+        AppLockAuthTracker.isAuthed = true
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+
+        // Content is shown (title "App Lock" is visible)
+        composeTestRule
+            .onNodeWithText(context.getString(R.string.app_lock_page_title))
+            .assertIsDisplayed()
+    }
+
+    @Test
+    fun onStop_whenNotFinishing_resetsIsAuthed() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+        AppLockAuthTracker.isAuthed = true
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+
+        // Simulate Home press by moving activity to CREATED (stopped) state
+        composeTestRule.activityRule.scenario.moveToState(Lifecycle.State.CREATED)
+        composeTestRule.waitForIdle()
+
+        assertThat(AppLockAuthTracker.isAuthed).isFalse()
+    }
+
+    @Test
+    fun onStop_whenFinishing_doesNotResetIsAuthed() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+        AppLockAuthTracker.isAuthed = true
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+
+        // Simulate Back press by finishing the activity on main thread
+        composeTestRule.activityRule.scenario.onActivity { it.finish() }
+        composeTestRule.waitForIdle()
+
+        assertThat(AppLockAuthTracker.isAuthed).isTrue()
+    }
+}

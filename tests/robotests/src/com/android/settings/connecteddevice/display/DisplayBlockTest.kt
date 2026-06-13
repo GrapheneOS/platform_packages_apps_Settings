@@ -61,6 +61,7 @@ class DisplayBlockTest {
         parentView = FrameLayout(context)
 
         parentView.addView(block)
+        block.surfaceRenderer.attach()
 
         // Stub the chained methods to return the mock itself.
         `when`(mockTransaction.reparent(any(), any())).thenReturn(mockTransaction)

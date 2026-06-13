@@ -42,6 +42,7 @@ import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.lifecycle.Lifecycle
@@ -143,6 +144,21 @@ class SupervisionPinRecoveryActivityTest {
                 )
             } doReturn SUPERVISING_USER_INFO
             on { removeUserEvenWhenDisallowed(SUPERVISING_USER_ID) } doReturn true
+        }
+    }
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        val intent =
+            Intent(context, SupervisionPinRecoveryActivity::class.java).apply {
+                action = SupervisionPinRecoveryActivity.ACTION_SETUP
+            }
+        ActivityScenario.launch<SupervisionPinRecoveryActivity>(intent).use { scenario ->
+            scenario.onActivity { activity ->
+                val windowFlags = activity.window.attributes.privateFlags
+                assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+                    .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            }
         }
     }
 

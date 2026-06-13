@@ -25,6 +25,11 @@
         android:key="app_lock_intro"
         settings:searchable="false" />
 
+    <com.android.settingslib.widget.BannerMessagePreference
+        android:key="app_lock_banner"
+        android:visible="false"
+        settings:searchable="false" />
+
     <com.android.settingslib.widget.UntitledPreferenceCategory
         android:key="app_lock_apps_category"
         android:visible="false"
@@ -47,7 +52,21 @@
         settings:searchable="false" />
 
     <com.android.settingslib.widget.FooterPreference
-        android:key="app_lock_footer"
+        android:key="app_lock_main_footer"
+        settings:searchable="false" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="app_lock_private_space_footer"
+        android:title="@string/app_lock_private_space_footer"
+        android:visible="false"
+        settings:searchable="false" />
+
+    <com.android.settingslib.widget.ButtonPreference
+        android:key="app_lock_private_space_button_pref"
+        android:title="@string/app_lock_private_space_promo_title"
+        android:icon="@drawable/ic_safety_center_shield"
+        settings:buttonPreferenceType="tonal"
+        android:visible="false"
         settings:searchable="false" />
 
 </PreferenceScreen>

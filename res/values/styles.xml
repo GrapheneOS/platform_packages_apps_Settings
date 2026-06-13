@@ -1199,6 +1199,11 @@
         <item name="bottomSheetStyle">@style/Widget.App.BottomSheet.Modal</item>
     </style>
 
+    <style name="AppLockPrivateSpacePromoCardDialogStyle" parent="Theme.Design.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="bottomSheetStyle">@style/Widget.App.BottomSheet.Modal</item>
+    </style>
+
     <style name="SupervisionChooserDialogStyle" parent="Theme.Design.BottomSheetDialog">
         <item name="android:windowIsFloating">false</item>
         <item name="bottomSheetStyle">@style/Supervision.ChooserDialog.Style</item>

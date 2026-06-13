@@ -132,7 +132,6 @@ constructor(
         val isSwitchVisible =
             Flags.enableSatelliteToggle() &&
                 repository.isSatelliteConnectivityUiEnabled() &&
-                isEntitled &&
                 isSupported &&
                 isEligible &&
                 (carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC ||
@@ -175,7 +174,6 @@ constructor(
         val isSwitchVisible =
             Flags.enableSatelliteToggle() &&
                 repository.isSatelliteConnectivityUiEnabled() &&
-                isEntitled &&
                 isSupported &&
                 isEligible &&
                 (carrierRoamingNtnConnectedType == CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC ||
@@ -314,11 +312,10 @@ constructor(
 
                     CARRIER_ROAMING_NTN_CONNECT_HYBRID -> {
                         if (
-                            repository.isSatelliteEntitlementSupported(subId) &&
-                                SatelliteCarrierSettingUtils.isSatelliteAccountEligible(
-                                    context,
-                                    subId,
-                                )
+                            SatelliteCarrierSettingUtils.isSatelliteAccountEligible(
+                                context,
+                                subId,
+                            )
                         ) {
                             available = true
                         } else {

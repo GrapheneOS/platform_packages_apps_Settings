@@ -33,6 +33,7 @@ sealed class OptionData {
     abstract val summaryResId: Int
     abstract val iconResId: Int
     abstract val explanationResId: Int
+    abstract val isRisk: Boolean
 
     data class PlayProtectData(val isApproved: Boolean) : OptionData() {
         override val summaryResId =
@@ -44,6 +45,7 @@ sealed class OptionData {
             if (isApproved)
                 R.string.abt_official_certified_android_build_summary_explanation_positive
             else R.string.abt_official_certified_android_build_summary_explanation_negative
+        override val isRisk = !isApproved
     }
 
     data class PrevalenceData(val isWidelyDistributed: Boolean) : OptionData() {
@@ -56,6 +58,7 @@ sealed class OptionData {
         override val explanationResId =
             if (isWidelyDistributed) R.string.abt_build_prevalence_summary_explanation_positive
             else R.string.abt_build_prevalence_summary_explanation_negative
+        override val isRisk = !isWidelyDistributed
     }
 
     data class BootloaderData(val isLocked: Boolean) : OptionData() {
@@ -67,6 +70,7 @@ sealed class OptionData {
         override val explanationResId =
             if (isLocked) R.string.abt_bootloader_locked_summary_explanation_positive
             else R.string.abt_bootloader_locked_summary_explanation_negative
+        override val isRisk = !isLocked
     }
 
     data class BootData(val status: BootStatus) : OptionData() {
@@ -91,6 +95,7 @@ sealed class OptionData {
                 BootStatus.UNVERIFIED -> R.string.abt_boot_state_unverified_explanation
                 BootStatus.FAILED -> R.string.abt_boot_state_failed_explanation
             }
+        override val isRisk = status != BootStatus.VERIFIED
     }
 }
 
@@ -171,7 +176,7 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                         group.addPreference(this)
                     }
 
-            val explanationKey = "abt_${expandableOption.name}_key"
+            val explanationKey = "${expandableOption.preferenceKey}_explanation"
             val existingExpl = existingGroup.findPreference<Preference>(explanationKey)
 
             if (isUiLoading) {
@@ -191,6 +196,7 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                         Preference(context).apply {
                             key = explanationKey
                             summary = context.getString(data.explanationResId)
+                            isSelectable = false
                         }
                     )
                 }

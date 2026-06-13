@@ -142,6 +142,7 @@ class DataSaverControllerTest {
                 userId: Int,
                 loadInstantApps: Boolean,
                 matchAnyUserForAdmin: Boolean,
+                customAppInfoFlags: Long,
             ) = emptyList<ApplicationInfo>()
 
             override fun showSystemPredicate(

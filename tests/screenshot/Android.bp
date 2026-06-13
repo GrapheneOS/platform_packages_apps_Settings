@@ -41,6 +41,7 @@ android_app {
         "kotlinx-coroutines-android",
         "androidx.lifecycle_lifecycle-runtime-testing",
         "kotlinx_coroutines_test",
+        "flag-junit",
     ],
     uses_libs: ["org.apache.http.legacy"],
     aaptflags: ["--extra-packages com.android.settings"],

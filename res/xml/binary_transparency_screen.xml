@@ -19,12 +19,27 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:title="@string/binary_transparency_title">
 
-  <com.android.settingslib.widget.IllustrationPreference
-      android:key="abt_illustration_preference_key"
-      android:selectable="false"
-      app:lottie_rawRes="@drawable/binary_transparency_illustration" />
+  <PreferenceCategory
+      android:key="abt_banner_preference_category"
+      app:controller="com.android.settings.binarytransparency.BannerPreferenceController">
 
-  <!-- TODO(b/498739337): Add status card here. -->
+    <com.android.settingslib.widget.IllustrationPreference
+        android:key="abt_illustration_preference_key"
+        android:selectable="false"
+        app:lottie_rawRes="@drawable/binary_transparency_illustration" />
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="abt_status_pill_preference"
+        android:selectable="false"
+        android:layout="@layout/abt_status_pill" />
+
+    <com.android.settingslib.widget.BannerMessagePreference
+        android:key="abt_risks_banner_preference"
+        android:title="@string/abt_banner_risks_detected_title"
+        android:summary="@string/abt_banner_risks_detected_summary" />
+
+  </PreferenceCategory>
+
   <PreferenceCategory
       android:key="abt_expandable_preference_category"
       app:controller="com.android.settings.binarytransparency.ExpandableOptionsPreferenceController">

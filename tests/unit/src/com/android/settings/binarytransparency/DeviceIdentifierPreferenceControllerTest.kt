@@ -68,7 +68,7 @@ class DeviceIdentifierPreferenceControllerTest {
             val pref =
                 preferenceCategory.findPreference<Preference>(deviceIdentifier.representation)
             assertThat(pref).isNotNull()
-            assertThat(pref?.summary)
+            assertThat(pref?.summary.toString())
                 .isEqualTo(context.getString(R.string.abt_device_no_information_available))
         }
     }
@@ -80,10 +80,6 @@ class DeviceIdentifierPreferenceControllerTest {
                 putString(
                     DeviceIdentifierFragment.DeviceIdentifier.MODEL.representation,
                     "Pixel Test",
-                )
-                putString(
-                    DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation,
-                    "Build 123",
                 )
             }
         controller.setDeviceIdentifiersBundle(bundle)
@@ -98,13 +94,6 @@ class DeviceIdentifierPreferenceControllerTest {
             )
         assertThat(modelPref).isNotNull()
         assertThat(modelPref?.summary).isEqualTo("Pixel Test")
-
-        val buildPref =
-            preferenceCategory.findPreference<Preference>(
-                DeviceIdentifierFragment.DeviceIdentifier.BUILD_NUMBER.representation
-            )
-        assertThat(buildPref).isNotNull()
-        assertThat(buildPref?.summary).isEqualTo("Build 123")
 
         val bootHashPref =
             preferenceCategory.findPreference<Preference>(

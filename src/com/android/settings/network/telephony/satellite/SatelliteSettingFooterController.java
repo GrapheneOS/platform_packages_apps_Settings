@@ -197,17 +197,11 @@ public class SatelliteSettingFooterController extends TelephonyBasePreferenceCon
         if (Flags.vzwAstSkyloFallback()
                 && repository.getSatelliteNtnConnectType(mSubId)
                 == CARRIER_ROAMING_NTN_CONNECT_HYBRID) {
-            if (repository.isSatelliteEntitlementSupported(mSubId)) {
-                if (SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)) {
-                    return true;
-                } else {
-                    return mIsSmsAvailable;
-                }
+            if (SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId)) {
+                return true;
+            } else {
+                return mIsSmsAvailable;
             }
-        }
-
-        if (!repository.isSatelliteEntitlementSupported(mSubId)) {
-            return false;
         }
 
         return SatelliteCarrierSettingUtils.isSatelliteAccountEligible(mContext, mSubId);

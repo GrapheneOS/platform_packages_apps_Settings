@@ -18,6 +18,8 @@ package com.android.settings.binarytransparency
 
 import android.content.Intent
 import android.net.Uri
+import android.text.Spanned
+import android.text.style.TtsSpan
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.Espresso.onView
@@ -28,6 +30,7 @@ import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
 import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
+import com.google.android.setupdesign.view.BulletPointView
 import com.google.common.truth.Truth.assertThat
 import java.security.cert.X509Certificate
 import java.time.Duration
@@ -506,6 +509,36 @@ class VerifyAnotherDeviceActivityTest {
                 val fragment =
                     activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceFailureFragment::class.java)
+            }
+        }
+    }
+
+    @Test
+    fun step5_displaysAccessibleImeiSummary() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                val buildInfo = HashMap<AttestationUtils.AttestedBuildInformation, String?>()
+                buildInfo[AttestationUtils.AttestedBuildInformation.MODEL_KEY] = "Pixel Test"
+                buildInfo[AttestationUtils.AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY] =
+                    "boot_hash"
+                buildInfo[AttestationUtils.AttestedBuildInformation.IMEI_KEY] = "123456789012345"
+                buildInfo[AttestationUtils.AttestedBuildInformation.IMEI_2_KEY] = "987654321098765"
+                activity.buildInformation = buildInfo
+
+                activity.showStep(Step.RESULT)
+                ShadowLooper.idleMainLooper()
+
+                val imeiValueView = activity.findViewById<BulletPointView>(R.id.imei_value)
+                assertThat(imeiValueView).isNotNull()
+                val summary = imeiValueView?.summary
+                assertThat(summary).isNotNull()
+                assertThat(summary.toString()).isEqualTo("123456789012345\n987654321098765")
+
+                // Assert that the summary has accessibility spans (TtsSpans)
+                assertThat(summary).isInstanceOf(Spanned::class.java)
+                val spanned = summary as Spanned
+                val spans = spanned.getSpans(0, spanned.length, TtsSpan::class.java)
+                assertThat(spans).hasLength(3)
             }
         }
     }

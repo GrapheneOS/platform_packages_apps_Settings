@@ -38,14 +38,12 @@ class DeviceIdentifierFragment() : DashboardFragment() {
     // Enum class representing the device information keys in the device information category.
     enum class DeviceIdentifier(val representation: String, val titleResId: Int) {
         MODEL("model", R.string.model_info),
-        BUILD_NUMBER("build_number", R.string.build_number),
         BOOT_HASH("verified_boot_hash", R.string.abt_device_information_verified_boot_hash),
         IMEI("imei", R.string.status_imei);
 
         fun getValue(buildInfo: Map<AttestationUtils.AttestedBuildInformation, String?>): String? {
             return when (this) {
                 MODEL -> buildInfo[AttestationUtils.AttestedBuildInformation.MODEL_KEY]
-                BUILD_NUMBER -> android.os.Build.ID
                 BOOT_HASH ->
                     buildInfo[AttestationUtils.AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
                 IMEI -> {

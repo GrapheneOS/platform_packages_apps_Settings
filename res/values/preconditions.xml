@@ -203,4 +203,8 @@
     <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
     <string name="android_os_verification_precondition" translatable="false">Requires OEM support for Android OS verification.</string>
     <string name="android_os_verification_unsupported" translatable="false">This device does not support Android OS verification.</string>
+    <string name="screen_pinning_screen_preconditions" translatable="false">Screen pinning must be supported by the device configuration.</string>
+    <string name="screen_pinning_unsupported" translatable="false">Screen pinning is not supported on this device.</string>
+    <string name="screen_pinning_use_screen_lock_preconditions" translatable="false">App pinning must be enabled.</string>
+    <string name="screen_pinning_required_for_lock_exit" translatable="false">App pinning must be enabled to configure lock on exit.</string>
 </resources>

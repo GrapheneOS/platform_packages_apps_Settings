@@ -62,16 +62,17 @@ class VerifyAnotherDeviceStep5Fragment : Fragment() {
         if (buildInfo != null && buildInfo.isNotEmpty()) {
             view.findViewById<BulletPointView>(R.id.device_model_value)?.summary =
                 buildInfo[AttestationUtils.AttestedBuildInformation.MODEL_KEY]
-            view.findViewById<BulletPointView>(R.id.android_build_number_value)?.summary = Build.ID
             view.findViewById<BulletPointView>(R.id.boot_hash_value)?.summary =
                 buildInfo[AttestationUtils.AttestedBuildInformation.VERIFIED_BOOT_HASH_KEY]
             view.findViewById<BulletPointView>(R.id.imei_value)?.summary =
-                buildInfo[AttestationUtils.AttestedBuildInformation.IMEI_KEY] +
-                    "\n" +
-                    buildInfo[AttestationUtils.AttestedBuildInformation.IMEI_2_KEY]
+                AccessibilityUtils.getAccessibleImeiSummary(
+                    requireContext(),
+                    buildInfo[AttestationUtils.AttestedBuildInformation.IMEI_KEY] +
+                        "\n" +
+                        buildInfo[AttestationUtils.AttestedBuildInformation.IMEI_2_KEY],
+                )
         } else {
             view.findViewById<BulletPointView>(R.id.device_model_value)?.summary = Build.MODEL
-            view.findViewById<BulletPointView>(R.id.android_build_number_value)?.summary = Build.ID
         }
     }
 

@@ -99,9 +99,7 @@ public class SatelliteAppListCategoryController extends TelephonyBasePreferenceC
         SatelliteSettingsRepository repository =
                 FeatureFactory.getFeatureFactory().getTelephonyFeatureProvider()
                         .getSatelliteSettingsRepository();
-        // Only when carrier support entitlement check, it shall check account eligible or not.
-        if (repository.isSatelliteEntitlementSupported(mSubId)
-                && !mIsSatelliteEligible) {
+        if (!mIsSatelliteEligible) {
             return CONDITIONALLY_UNAVAILABLE;
         }
         List<String> packageNameList = getSatelliteDataOptimizedApps();

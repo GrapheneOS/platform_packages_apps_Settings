@@ -35,6 +35,7 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings.Secure.USER_SETUP_COMPLETE
 import android.provider.Settings.Secure.putInt
+import android.view.WindowManager.LayoutParams.SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS
 import android.widget.TextView
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
@@ -104,6 +105,30 @@ class EnableSupervisionActivityTest {
     @After
     fun teardown() {
         mActivityController.pause().stop().destroy()
+    }
+
+    @Test
+    fun onCreate_addsHideNonSystemOverlayMixin() {
+        mActivityController.setup()
+
+        val windowFlags = mActivity.window.attributes.privateFlags
+        assertThat(windowFlags and SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+            .isEqualTo(SYSTEM_FLAG_HIDE_NON_SYSTEM_OVERLAY_WINDOWS)
+    }
+
+    @Test
+    fun onCreate_startedInNewTask_finishesWithCanceled() {
+        val intent = Intent().apply { flags = Intent.FLAG_ACTIVITY_NEW_TASK }
+        mActivityController =
+            Robolectric.buildActivity(EnableSupervisionActivity::class.java, intent)
+        mActivity = mActivityController.get()
+        shadowActivity = shadowOf(mActivity)
+        shadowActivity.setCallingPackage(callingPackage)
+
+        mActivityController.create()
+
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_CANCELED)
+        assertThat(mActivity.isFinishing).isTrue()
     }
 
     @Test

@@ -34,6 +34,9 @@ import androidx.preference.SwitchPreferenceCompat
 import com.android.internal.content.PackageMonitor
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
+import com.android.settings.spa.SpaActivity.Companion.startSpaActivity
+import com.android.settings.spa.applock.AppLockAuthTracker
+import com.android.settings.spa.applock.AppLockPageProvider
 import com.android.settingslib.Utils
 import com.android.settingslib.applications.ApplicationsState
 import com.android.settingslib.utils.StringUtil
@@ -101,6 +104,11 @@ constructor(
         super.displayPreference(screen)
         appsCategory = screen.findPreference(KEY_APPS_CATEGORY)
         seeAllPref = screen.findPreference(KEY_SEE_ALL_PREF)
+        seeAllPref?.setOnPreferenceClickListener {
+            AppLockAuthTracker.isTransitioningToSpa = true
+            mContext.startSpaActivity(AppLockPageProvider.name)
+            true
+        }
         zeroStatePref = screen.findPreference(KEY_ZERO_STATE_PREF)
         hideUi()
     }
