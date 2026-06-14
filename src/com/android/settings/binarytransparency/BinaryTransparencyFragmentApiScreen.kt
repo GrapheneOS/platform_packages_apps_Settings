@@ -37,7 +37,10 @@ class BinaryTransparencyFragmentApiScreen :
     init {
         flag { Flags.enableBinaryTransparencyInSafetyCenter() && Flags.catalystMigration26q3() }
         precondition(R.string.android_os_verification_precondition) {
-            if (SystemProperties.getBoolean("android.transparency.enabled", false)) {
+            if (
+                SystemProperties.getBoolean("android.transparency.enabled", false) &&
+                    !SystemProperties.get("android.transparency.prevalence_url").isNullOrEmpty()
+            ) {
                 Allowed
             } else {
                 HardwareUnsupported(R.string.android_os_verification_unsupported)
@@ -49,4 +52,4 @@ class BinaryTransparencyFragmentApiScreen :
         const val KEY = "binary_transparency_screen"
     }
 }
-// LINT.ThenChange(BinaryTransparencyFragment.kt, BinaryTransparencyPreferenceController.java)
+// LINT.ThenChange(BinaryTransparencyPreferenceController.java)

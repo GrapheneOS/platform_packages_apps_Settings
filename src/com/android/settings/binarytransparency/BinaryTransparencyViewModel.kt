@@ -17,6 +17,7 @@
 package com.android.settings.binarytransparency
 
 import android.net.Uri
+import android.os.SystemProperties
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
@@ -163,6 +164,8 @@ class BinaryTransparencyViewModel(
 }
 
 class BinaryTransparencyRepository {
+    private val binaryTransparencyApiUrl =
+        SystemProperties.get("android.transparency.prevalence_url")
 
     suspend fun getBuildInformation(challenge: ByteArray): Map<AttestedBuildInformation, String?> =
         withContext(ioDispatcher) {
@@ -188,7 +191,7 @@ class BinaryTransparencyRepository {
         withContext(ioDispatcher) {
             try {
                 val url =
-                    Uri.parse(BINARY_TRANSPARENCY_API_URL)
+                    Uri.parse(binaryTransparencyApiUrl)
                         .buildUpon()
                         .appendEncodedPath(BINARY_TRANSPARENCY_API_PATH)
                         .appendPath(vbmetaDigest)
@@ -200,8 +203,6 @@ class BinaryTransparencyRepository {
         }
 
     companion object {
-        private const val BINARY_TRANSPARENCY_API_URL =
-            "https://androidbinarytransparency.googleapis.com"
         private const val BINARY_TRANSPARENCY_API_PATH = "v1:fetchBuildInformation/vbmeta"
 
         var ioDispatcher: CoroutineDispatcher = Dispatchers.IO

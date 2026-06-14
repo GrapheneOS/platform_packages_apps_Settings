@@ -28,6 +28,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowSystemProperties
 
 @OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
@@ -39,6 +40,10 @@ class BinaryTransparencyViewModelTest {
 
     @Before
     fun setUp() {
+        ShadowSystemProperties.override(
+            "android.transparency.prevalence_url",
+            "https://www.example.com",
+        )
         Dispatchers.setMain(testDispatcher)
         BinaryTransparencyRepository.ioDispatcher = testDispatcher
         viewModel = BinaryTransparencyViewModel()
@@ -48,6 +53,7 @@ class BinaryTransparencyViewModelTest {
     fun tearDown() {
         ShadowAttestationUtils.reset()
         ShadowNetworkUtils.reset()
+        ShadowSystemProperties.reset()
         Dispatchers.resetMain()
         BinaryTransparencyRepository.ioDispatcher = Dispatchers.IO
     }

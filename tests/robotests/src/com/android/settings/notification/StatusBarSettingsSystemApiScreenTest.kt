@@ -19,7 +19,10 @@ package com.android.settings.notification
 import android.app.Application
 import android.app.Flags
 import android.app.StatusBarManager
+import android.app.admin.DevicePolicyManager
+import android.content.ComponentName
 import android.content.Context
+import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -27,11 +30,14 @@ import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.DisabledByDeviceConfigurationException
+import com.android.settings.testutils2.EnterpriseRestrictionException
 import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
@@ -40,25 +46,34 @@ import org.junit.runner.RunWith
 import org.mockito.Mockito.mock
 import org.mockito.Mockito.`when` as whenever
 import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
+@Config(shadows = [ShadowDevicePolicyManager::class])
 class StatusBarSettingsSystemApiScreenTest {
     private lateinit var context: Context
     private lateinit var statusBarManager: StatusBarManager
     private lateinit var tester: ApiTester
     private lateinit var screen: StatusBarSettingsSystemApiScreen
+    private lateinit var dpm: DevicePolicyManager
+    private lateinit var shadowDpm: ShadowDevicePolicyManager
 
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Before
     fun setUp() {
         context = ApplicationProvider.getApplicationContext<Context>()
-        statusBarManager = mock(StatusBarManager::class.java)
-        // Default to supported
-        whenever(statusBarManager.isAgentTaskFeatureSupported()).thenReturn(true)
 
+        // Agent Icon setup
+        statusBarManager = mock(StatusBarManager::class.java)
+        whenever(statusBarManager.isAgentTaskFeatureSupported()).thenReturn(true)
         shadowOf(context as Application)
             .setSystemService(Context.STATUS_BAR_SERVICE, statusBarManager)
+
+        // Battery Percentage (DPM) setup
+        dpm = context.getSystemService(DevicePolicyManager::class.java)!!
+        shadowDpm = ShadowDevicePolicyManager.getShadow()
+
         screen = StatusBarSettingsSystemApiScreen()
         tester = ApiTester(screen, context)
     }
@@ -155,5 +170,33 @@ class StatusBarSettingsSystemApiScreenTest {
                 -1,
             )
         assertThat(value).isEqualTo(0)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun get_batteryPercentage_returnsDefault() {
+        val value = tester.get("battery_percentage") as Boolean
+        assertThat(value).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun set_batteryPercentage_updatesSetting() {
+        tester.set("battery_percentage", true)
+        val setting =
+            Settings.System.getInt(context.contentResolver, Settings.System.SHOW_BATTERY_PERCENT, 0)
+        assertThat(setting).isEqualTo(1)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun get_batteryPercentage_restricted_throwsException() {
+        val admin = ComponentName("com.android.settings", "FakeAdmin")
+        shadowDpm.setDeviceOwner(admin)
+        shadowDpm.setDeviceOwnerComponentOnAnyUser(admin)
+        shadowDpm.setDeviceOwnerUserId(UserHandle.myUserId())
+        dpm.setLockTaskFeatures(admin, 0) // Disable system info
+
+        assertFailsWith<EnterpriseRestrictionException> { tester.get("battery_percentage") }
     }
 }

@@ -67,11 +67,13 @@ class BinaryTransparencyFragment() : DashboardFragment() {
     private suspend fun setFooterPreference() {
         withStarted {
             val learnMoreIntent = Intent(Intent.ACTION_VIEW)
-            learnMoreIntent.data = Uri.parse("https://www.android.com/safety/security/")
+            learnMoreIntent.data = Uri.parse("https://verify.android/about")
             val footerPreference =
                 preferenceScreen.findPreference(FOOTER_PREFERENCE_KEY) as FooterPreference?
             if (footerPreference != null) {
-                footerPreference.setLearnMoreText(requireActivity().getString(R.string.learn_more))
+                footerPreference.setLearnMoreText(
+                    requireActivity().getString(R.string.abt_learn_more)
+                )
                 footerPreference.setLearnMoreAction { startActivity(learnMoreIntent) }
             }
         }
