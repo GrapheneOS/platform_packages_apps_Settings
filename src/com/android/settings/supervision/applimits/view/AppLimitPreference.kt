@@ -22,6 +22,7 @@ import androidx.preference.Preference
 import com.android.settings.R
 import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel
+import com.android.settingslib.utils.StringUtil
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
@@ -39,12 +40,30 @@ class AppLimitPreference(context: Context) : Preference(context) {
         title = appItemData.appName
         icon = appItemData.icon
         summary =
-            if (sortOption == ManageAllAppsViewModel.SortOption.RECENTLY_INSTALLED) {
-                DATE_FORMATTER.format(appItemData.installationTime)
-            } else if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
+            if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
                 context.getString(R.string.supervision_app_limits_blocked_app_summary)
+            } else if (sortOption == ManageAllAppsViewModel.SortOption.RECENTLY_INSTALLED) {
+                DATE_FORMATTER.format(appItemData.installationTime)
             } else {
-                null
+                val duration = appItemData.usageDuration
+                val hours = duration.toHours().toInt()
+                val minutes = (duration.toMinutes() % 60).toInt()
+                val hoursString = StringUtil.getIcuPluralsString(
+                    context, hours, R.string.supervision_app_limit_usage_summary_hours
+                )
+                val minutesString = StringUtil.getIcuPluralsString(
+                    context, minutes, R.string.supervision_app_limit_usage_summary_minutes
+                )
+                when {
+                    hours > 0 && minutes > 0 ->
+                        context.getString(
+                            R.string.supervision_app_limit_usage_summary_hours_minutes,
+                            hoursString,
+                            minutesString,
+                        )
+                    hours > 0 -> hoursString
+                    else -> minutesString
+                }
             }
         widgetLayoutResource =
             if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {

@@ -43,6 +43,7 @@ import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewMod
 import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewModel.SortOption
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
+import java.time.Duration
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
@@ -79,27 +80,29 @@ class SupervisionManageAllAppsScreenTest {
             appName = "App A",
             icon = ColorDrawable(Color.RED),
             packageName = "com.app.a",
-            installationTime = Instant.ofEpochMilli(3000L),
+            installationTime = Instant.parse("2026-01-03T00:00:00Z"),
             policy =
                 PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_ALLOWED).build(),
             isSystemApp = false,
+            usageDuration = Duration.ofMinutes(90),
         )
     private val appB =
         AppItemData(
             appName = "App B",
             icon = ColorDrawable(Color.BLUE),
             packageName = "com.app.b",
-            installationTime = Instant.ofEpochMilli(1000L),
+            installationTime = Instant.parse("2026-01-01T00:00:00Z"),
             policy =
                 PackageUsagePolicy.Builder("com.app.b", PackageUsagePolicy.TYPE_ALLOWED).build(),
             isSystemApp = false,
+            usageDuration = Duration.ofHours(2),
         )
     private val appC =
         AppItemData(
             appName = "App C",
             icon = ColorDrawable(Color.GREEN),
             packageName = "com.app.c",
-            installationTime = Instant.ofEpochMilli(2000L),
+            installationTime = Instant.parse("2026-01-02T00:00:00Z"),
             policy =
                 PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_BLOCKED).build(),
             isSystemApp = false,
@@ -196,8 +199,12 @@ class SupervisionManageAllAppsScreenTest {
 
         assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
         assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App A")
+        assertThat(preferenceGroup.getPreference(0).summary).isEqualTo("1 hr 30 min")
         assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App B")
+        assertThat(preferenceGroup.getPreference(1).summary).isEqualTo("2 hr")
         assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App C")
+        assertThat(preferenceGroup.getPreference(2).summary)
+            .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
     }
 
     @Test
@@ -261,15 +268,32 @@ class SupervisionManageAllAppsScreenTest {
         shadowOf(getMainLooper()).idle()
 
         assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
-        // App B (1000L) is index 2 because its installation time is the oldest
-        val preference = preferenceGroup.getPreference(2)
 
-        val expectedDate =
+        // Retrieve all preferences by key instead of index because Robolectric PreferenceGroup does
+        // not dynamically re - order children indices when their 'order' changes (it retains the
+        // original Name-sorted insertion order: A, B, C).
+        val preferenceA = preferenceGroup.findPreference<Preference>(appA.packageName)!!
+        val preferenceB = preferenceGroup.findPreference<Preference>(appB.packageName)!!
+        val preferenceC = preferenceGroup.findPreference<Preference>(appC.packageName)!!
+
+        // App A is newest. It has usage duration, but sorted by recently installed, so date summary
+        // should take precedence.
+        val expectedDateA =
             DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
                 .withZone(ZoneId.systemDefault())
-                .format(Instant.ofEpochMilli(1000L))
+                .format(appA.installationTime)
+        assertThat(preferenceA.summary).isEqualTo(expectedDateA)
 
-        assertThat(preference.summary).isEqualTo(expectedDate)
+        // App C is blocked. Blocked summary should take precedence over date.
+        assertThat(preferenceC.summary)
+            .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
+
+        // App B is oldest. Standard date summary.
+        val expectedDateB =
+            DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+                .withZone(ZoneId.systemDefault())
+                .format(appB.installationTime)
+        assertThat(preferenceB.summary).isEqualTo(expectedDateB)
     }
 
     @Test
