@@ -105,6 +105,7 @@
         app:constraint_referenced_ids="accessibility_autoclick_custom_value,
                                         accessibility_autoclick_custom_value_decrease,
                                         accessibility_autoclick_custom_slider,
+                                        accessibility_autoclick_custom_slider_material,
                                         accessibility_autoclick_custom_value_increase" />
 
     <TextView
@@ -136,9 +137,31 @@
     <!-- LINT.IfChange -->
     <SeekBar
         android:id="@+id/accessibility_autoclick_custom_slider"
+        android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only"
         style="@android:style/Widget.Material.SeekBar"
         android:min="1"
         android:max="50"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constrainedHeight="true"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintBottom_toBottomOf="@id/sliderBottomBarrier"
+        app:layout_constraintTop_toBottomOf="@id/accessibility_autoclick_custom_value"
+        app:layout_constraintStart_toEndOf="@id/accessibility_autoclick_custom_value_decrease"
+        app:layout_constraintEnd_toStartOf="@id/accessibility_autoclick_custom_value_increase" />
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/accessibility_autoclick_custom_slider_material"
+        android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only"
+        android:theme="@style/Theme.Material3.DynamicColors.DayNight.FocusRings"
+        android:valueFrom="1"
+        android:valueTo="50"
+        android:stepSize="1"
+        app:tickVisible="false"
+        app:labelBehavior="gone"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_gravity="center_vertical"
@@ -173,5 +196,6 @@
         app:barrierDirection="bottom"
         app:constraint_referenced_ids="accessibility_autoclick_custom_value_decrease,
                                        accessibility_autoclick_custom_slider,
+                                       accessibility_autoclick_custom_slider_material,
                                        accessibility_autoclick_custom_value_increase" />
 </androidx.constraintlayout.widget.ConstraintLayout>

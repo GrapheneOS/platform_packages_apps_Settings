@@ -23,6 +23,9 @@ import static com.android.settings.accessibility.AutoclickUtils.AUTOCLICK_DELAY_
 import static com.google.common.truth.Truth.assertThat;
 
 import android.os.Bundle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 import android.view.View;
 import android.widget.ImageView;
@@ -36,8 +39,12 @@ import androidx.lifecycle.Lifecycle;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
+import com.android.settingslib.flags.Flags;
+
+import com.google.android.material.slider.Slider;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -45,6 +52,9 @@ import org.robolectric.shadows.ShadowLooper;
 
 @RunWith(RobolectricTestRunner.class)
 public class AutoclickDelayDialogFragmentTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private static final int TEST_SEEK_BAR_PROGRESS = 5;
     private AutoclickDelayDialogFragment mFragment;
@@ -76,6 +86,7 @@ public class AutoclickDelayDialogFragmentTest {
     }
 
     @Test
+    @DisableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
     public void performClickOnDismiss_dialogCancels() {
         assertThat(mDialog.isShowing()).isTrue();
         RadioGroup radioGroup = mDialog.findViewById(R.id.autoclick_delay_before_click_value_group);
@@ -88,6 +99,20 @@ public class AutoclickDelayDialogFragmentTest {
     }
 
     @Test
+    @EnableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
+    public void performClickOnDismiss_dialogCancels_withFlagEnabled() {
+        assertThat(mDialog.isShowing()).isTrue();
+        RadioGroup radioGroup = mDialog.findViewById(R.id.autoclick_delay_before_click_value_group);
+        radioGroup.check(R.id.accessibility_autoclick_dialog_800ms);
+
+        mDialog.getButton(AlertDialog.BUTTON_NEGATIVE).performClick();
+        ShadowLooper.idleMainLooper();
+
+        assertThat(mDialog.isShowing()).isFalse();
+    }
+
+    @Test
+    @DisableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
     public void performClickOn800ms_updatesAutoclickDelay() {
         assertThat(mDialog.isShowing()).isTrue();
         RadioGroup radioGroup = mDialog.findViewById(R.id.autoclick_delay_before_click_value_group);
@@ -100,6 +125,20 @@ public class AutoclickDelayDialogFragmentTest {
     }
 
     @Test
+    @EnableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
+    public void performClickOn800ms_updatesAutoclickDelay_withFlagEnabled() {
+        assertThat(mDialog.isShowing()).isTrue();
+        RadioGroup radioGroup = mDialog.findViewById(R.id.autoclick_delay_before_click_value_group);
+        radioGroup.check(R.id.accessibility_autoclick_dialog_800ms);
+
+        mDialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
+        ShadowLooper.idleMainLooper();
+
+        assertDelayUpdatedInSettings(800);
+    }
+
+    @Test
+    @DisableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
     public void performClickOnNonCustomRadioButton_sliderGroupIsGone() {
         assertThat(mDialog.isShowing()).isTrue();
         Group sliderContainer = mDialog.findViewById(R.id.sliderContainer);
@@ -116,6 +155,24 @@ public class AutoclickDelayDialogFragmentTest {
     }
 
     @Test
+    @EnableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
+    public void performClickOnNonCustomRadioButton_sliderGroupIsGone_withFlagEnabled() {
+        assertThat(mDialog.isShowing()).isTrue();
+        Group sliderContainer = mDialog.findViewById(R.id.sliderContainer);
+        assertThat(sliderContainer.getVisibility()).isEqualTo(View.GONE);
+
+        RadioGroup radioGroup = mDialog.findViewById(
+                R.id.autoclick_delay_before_click_value_group);
+        radioGroup.check(R.id.accessibility_autoclick_dialog_custom);
+
+        assertThat(sliderContainer.getVisibility()).isEqualTo(View.VISIBLE);
+
+        radioGroup.check(R.id.accessibility_autoclick_dialog_800ms);
+        assertThat(sliderContainer.getVisibility()).isEqualTo(View.GONE);
+    }
+
+    @Test
+    @DisableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
     public void performUpdateOnSeekBar_updatesAutoclickDelay() {
         assertThat(mDialog.isShowing()).isTrue();
         RadioGroup radioGroup = mDialog.findViewById(
@@ -133,7 +190,28 @@ public class AutoclickDelayDialogFragmentTest {
         assertDelayUpdatedInSettings(TEST_SEEK_BAR_PROGRESS * AUTOCLICK_DELAY_STEP);
     }
 
+
     @Test
+    @EnableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
+    public void performUpdateOnSlider_updatesAutoclickDelay_withFlagEnabled() {
+        assertThat(mDialog.isShowing()).isTrue();
+        RadioGroup radioGroup = mDialog.findViewById(
+                R.id.autoclick_delay_before_click_value_group);
+        radioGroup.check(R.id.accessibility_autoclick_dialog_custom);
+
+        Slider customProgressBar = mDialog.findViewById(
+                R.id.accessibility_autoclick_custom_slider_material);
+        assertThat(customProgressBar.getVisibility()).isEqualTo(View.VISIBLE);
+        customProgressBar.setValue(TEST_SEEK_BAR_PROGRESS);
+        ShadowLooper.idleMainLooper();
+
+        mDialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
+        ShadowLooper.idleMainLooper();
+        assertDelayUpdatedInSettings(TEST_SEEK_BAR_PROGRESS * AUTOCLICK_DELAY_STEP);
+    }
+
+    @Test
+    @DisableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
     public void clickIncreaseAndDecreaseImageView_updatesAutoclickDelay() {
         assertThat(mDialog.isShowing()).isTrue();
         RadioGroup radioGroup = mDialog.findViewById(
@@ -160,10 +238,37 @@ public class AutoclickDelayDialogFragmentTest {
         mDialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
         ShadowLooper.idleMainLooper();
 
-        final int autoclickDelay = Settings.Secure.getInt(
-                ApplicationProvider.getApplicationContext().getContentResolver(),
-                Settings.Secure.ACCESSIBILITY_AUTOCLICK_DELAY,
-                AUTOCLICK_DELAY_WITH_INDICATOR_DEFAULT);
+        assertDelayUpdatedInSettings((TEST_SEEK_BAR_PROGRESS - 1) * AUTOCLICK_DELAY_STEP);
+    }
+
+
+    @Test
+    @EnableFlags({Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY})
+    public void clickIncreaseAndDecreaseImageView_updatesAutoclickDelay_withFlagEnabled() {
+        assertThat(mDialog.isShowing()).isTrue();
+        RadioGroup radioGroup = mDialog.findViewById(
+                R.id.autoclick_delay_before_click_value_group);
+        radioGroup.check(R.id.accessibility_autoclick_dialog_custom);
+
+        Slider customProgressBar = mDialog.findViewById(
+                R.id.accessibility_autoclick_custom_slider_material);
+        assertThat(customProgressBar.getVisibility()).isEqualTo(View.VISIBLE);
+        customProgressBar.setValue(TEST_SEEK_BAR_PROGRESS);
+        ShadowLooper.idleMainLooper();
+
+        ImageView decreaseButton = mDialog.findViewById(
+                R.id.accessibility_autoclick_custom_value_decrease);
+        decreaseButton.callOnClick();
+        decreaseButton.callOnClick();
+        assertThat((int) customProgressBar.getValue()).isEqualTo(TEST_SEEK_BAR_PROGRESS - 2);
+
+        ImageView increaseButton = mDialog.findViewById(
+                R.id.accessibility_autoclick_custom_value_increase);
+        increaseButton.callOnClick();
+        assertThat((int) customProgressBar.getValue()).isEqualTo(TEST_SEEK_BAR_PROGRESS - 1);
+
+        mDialog.getButton(AlertDialog.BUTTON_POSITIVE).performClick();
+        ShadowLooper.idleMainLooper();
 
         assertDelayUpdatedInSettings((TEST_SEEK_BAR_PROGRESS - 1) * AUTOCLICK_DELAY_STEP);
     }
