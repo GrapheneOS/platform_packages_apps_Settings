@@ -99,11 +99,15 @@ class SupervisionManageAllAppsSortSpinnerPreferenceTest {
         val adapter = spinner.adapter as? SettingsSpinnerAdapter<String>
 
         assertThat(adapter).isNotNull()
-        assertThat(adapter?.count).isEqualTo(2)
+        assertThat(adapter?.count).isEqualTo(3)
 
         assertThat(adapter?.getItem(0))
-            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_sort_by_name))
+            .isEqualTo(
+                context.getString(R.string.supervision_manage_all_apps_sort_by_time_spent_today)
+            )
         assertThat(adapter?.getItem(1))
+            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_sort_by_name))
+        assertThat(adapter?.getItem(2))
             .isEqualTo(
                 context.getString(R.string.supervision_manage_all_apps_sort_by_recently_installed)
             )

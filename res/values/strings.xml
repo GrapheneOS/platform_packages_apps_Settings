@@ -15482,6 +15482,8 @@
     <string name="supervision_manage_all_apps_sort_by_name">Name</string>
     <!-- Title for supervision app sorting option to sort apps by recently installed. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_sort_by_recently_installed">Recently installed</string>
+    <!-- Title for supervision app sorting option to sort apps by time spent today. [CHAR LIMIT=30] -->
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today">Time spent today</string>
     <!-- Title for supervision app filter option to filter apps by blocked. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_filter_by_blocked">Blocked (<xliff:g id="count" example="3">%1$d</xliff:g>)</string>
     <!-- Title for supervision app filter option to display all apps. [CHAR LIMIT=30] -->

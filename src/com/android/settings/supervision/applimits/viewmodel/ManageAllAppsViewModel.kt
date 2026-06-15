@@ -26,6 +26,7 @@ import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import kotlin.comparisons.compareBy
 import kotlin.comparisons.compareByDescending
+import kotlin.comparisons.thenByDescending
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -44,9 +45,16 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
         val labelResId: Int,
         val comparator: Comparator<AppItemData>,
     ) {
-        NAME(0, R.string.supervision_manage_all_apps_sort_by_name, compareBy { it.appName }),
+        TIME_SPENT_TODAY(
+            0,
+            R.string.supervision_manage_all_apps_sort_by_time_spent_today,
+            compareBy<AppItemData> { it.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED }
+                .thenByDescending { it.usageDuration }
+                .thenBy { it.appName },
+        ),
+        NAME(1, R.string.supervision_manage_all_apps_sort_by_name, compareBy { it.appName }),
         RECENTLY_INSTALLED(
-            1,
+            2,
             R.string.supervision_manage_all_apps_sort_by_recently_installed,
             compareByDescending { it.installationTime },
         ),
@@ -74,14 +82,13 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
         };
 
         abstract fun getLabel(context: Context, count: Int): String
-
     }
 
     /** List of installed apps on the device. */
     private val _installedApps = MutableStateFlow<List<AppItemData>>(emptyList())
     val installedApps: StateFlow<List<AppItemData>> = _installedApps.asStateFlow()
 
-    private val _sortOption = MutableStateFlow(SortOption.NAME)
+    private val _sortOption = MutableStateFlow(SortOption.TIME_SPENT_TODAY)
     val sortOption: StateFlow<SortOption> = _sortOption.asStateFlow()
 
     private val _filterOption = MutableStateFlow(FilterOption.ALL)
