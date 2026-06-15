@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Dlulisa ifayela"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Idatha yeselula engakhawulelwe"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Idatha yeselula engakhawulelwe ne-Wi-Fi enomkhawulo"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Ngemuva kokuvula, iya ngokuqondile eskrinini sokugcina esisetshenzisiwe. Izaziso ngeke zivele esikrinini esikhiywe. Swayiphela phansi kusukela phezulu ukuze uzibone."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Ngemuva kokuvula, iya ngokuqondile eskrinini sokugcina esisetshenzisiwe. Izaziso ngeke zivele esikrinini esikhiyiwe."</string>
 </resources>

@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ဖိုင်လွှဲပြောင်းခြင်း"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"ကန့်သတ်မဲ့ မိုဘိုင်းဒေတာ"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"ကန့်သတ်မဲ့ မိုဘိုင်းနှင့် အခပေး Wi-Fi ဒေတာ"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ဖုန်းဖွင့်ပြီးလျှင် နောက်ဆုံးသုံးခဲ့သောစခရင်သို့ သွားပါ။ လော့ခ်မျက်နှာပြင်တွင် အကြောင်းကြားချက် မပြပါ။ ၎င်းတို့ကို မြင်ရရန် အောက်သို့ပွတ်ဆွဲပါ။"</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"လော့ခ်ဖွင့်ပြီးနောက် နောက်ဆုံးသုံးခဲ့သော စခရင်သို့ တိုက်ရိုက်သွားမည်။ လော့ခ်စခရင်တွင် အကြောင်းကြားချက်များ ပြမည်မဟုတ်ပါ။"</string>
 </resources>

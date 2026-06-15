@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferimi i skedarëve"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Të dhënat celulare të pakufizuara"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Të dhënat celulare dhe të dhënat Wi-Fi me matje të pakufizuara"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Pas shkyçjes, shko drejtpërdrejt tek ekrani i fundit i përdorur. Njoftimet nuk do të shfaqen në ekranin e kyçjes. Rrëshqit poshtë për t\'i parë."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Pas shkyçjes, shko direkt tek ekrani i fundit i përdorur. Njoftimet nuk do të shfaqen në ekranin e kyçjes."</string>
 </resources>
