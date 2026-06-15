@@ -284,6 +284,7 @@ open class SatelliteTileStateReceiver(
                     PackageManager.COMPONENT_ENABLED_STATE_DISABLED
                 }
 
+            if (oldState != newState) {
                 // This enables or disables the service, making the tile appear or disappear.
                 packageManager.setComponentEnabledSetting(
                     componentName,
@@ -291,9 +292,8 @@ open class SatelliteTileStateReceiver(
                     PackageManager.DONT_KILL_APP,
                 )
 
-		if (oldState != newState) {
-                    Log.i(TAG, "Setting SatelliteTileService enabled state to: $isAnyNtnSupported")
-                if(newState == PackageManager.COMPONENT_ENABLED_STATE_ENABLED) {
+                Log.i(TAG, "Setting SatelliteTileService enabled state to: $isAnyNtnSupported")
+                if (newState == PackageManager.COMPONENT_ENABLED_STATE_ENABLED) {
                     Log.i(TAG, "cc Scheduling eligibility job")
                     scheduleEligibilityJob(context)
                 }
