@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"पासवर्ड (ज़रूरी नहीं)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"पासवर्ड गलत है"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"पासवर्ड दिखाएं"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"पासवर्ड छिपाएं"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 गीगाहर्ट्ज़ बैंड"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0 गीगाहर्ट्ज़ बैंड का इस्तेमाल करना बेहतर होगा"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"आईपी सेटिंग"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"डिसप्ले और फ़ॉन्ट साइज़ के विकल्प"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"फ़ॉन्ट स्टाइल के विकल्प"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"सिम लॉक करने की सेटिंग"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"सिम की सुरक्षा"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"सिम लॉक"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"सिम की सुरक्षा"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"अपने सिम कार्ड को पिन की मदद से सुरक्षित किया जा सकता है. इससे, इस डिवाइस से सिम कार्ड निकालने पर, सिम का इस्तेमाल नहीं किया जा सकेगा"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"इस डिवाइस से ई-सिम नहीं हटाया जा सकता"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"सिम कार्ड को पिन की मदद से सुरक्षित करने पर, डिवाइस को रीस्टार्ट करने, फ़ैक्ट्री रीसेट करने या डिवाइस से सिम कार्ड निकालने पर, यह अपने-आप लॉक हो जाएगा.\n\nई-सिम को सिर्फ़ मैन्युअल तरीके से अनलॉक करने की सुविधा का इस्तेमाल करके सुरक्षित किया जा सकता है.\n\nसिम लॉक होने पर भी, इमरजेंसी कॉल की सुविधा उपलब्ध रहती है."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"सिम लॉक करें"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"सिम का पिन बदलें"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"अपने सिम कार्ड के लिए नया पिन सेट करें"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"सिम का पिन"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"सिम लॉक करें"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"सिम अनलॉक करें"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"सिम का पिन"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"चार से आठ अंकों वाला पिन डालें"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"पिन मेल नहीं खा रहे"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"सिम का पिन सफलतापूर्वक बदला गया"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"पिन को बंद नहीं किया जा सकता."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"पिन को चालू नहीं किया जा सकता."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"ठीक है"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"रद्द करें"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"सिम को लॉक करके सुरक्षित रखने का मोड"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"सिम की सुरक्षा से जुड़ी सेटिंग"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"सिम के लिए पिन ज़रूरी है"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ई-सिम के लिए पिन ज़रूरी है"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android मैनेज कर रहा है"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android से मैनेज नहीं किया जा रहा है"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"रजिस्टर हो गया"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"रजिस्टर नहीं किया जा सका"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"सिम का पिन देखें"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"आपके डिवाइस की ओर से सेट किया गया पिन देखें"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"आपका सिम अब सुरक्षित है"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"आपका सिम, पिन <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> की मदद से सुरक्षित है.\n\nसिम को सुरक्षित करने की सेटिंग में जाकर, पिन को किसी भी समय देखा जा सकता है."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"पिन नहीं मिल सका"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"फ़ोन का इस्तेमाल करने के लिए पिन ज़रूरी है"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"सिम के पिन को Android से मैनेज किया जा रहा है"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"सिम लॉक बंद करने के लिए पिन डालें"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"डिफ़ॉल्ट कैरियर यूज़ करें"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"सिम को सुरक्षित रखने का मोड चुनें"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"मैन्युअल तरीके से अनलॉक करने की सुविधा"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"इस मोड में, आपकी ओर से सिम के लिए एक पिन सेट किया जाता है और सिम कार्ड को अनलॉक करने के लिए इसका इस्तेमाल किया जाता है"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"अपने-आप अनलॉक होने की सुविधा"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"डिवाइस अनलॉक करने पर, आपका डिवाइस अपने-आप सिम के लिए एक पिन सेट करता है और सिम कार्ड को भी अनलॉक कर देता है"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"सिम के लिए नया पिन सेट करें"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम के पिन में 4 से 8 अंक होने चाहिए"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"अपने सिम का पिन फिर से डालें"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"बोली"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"बोली"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"बोली पहचानने की सुविधा और आउटपुट कंट्रोल करें"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"कर्सर की स्पीड"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"कर्सर का साइज़"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"कर्सर का साइज़ कम करें"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"फ़ोन चार्ज होने के दौरान, बैटरी खर्च और स्क्रीन टाइम का आकलन नहीं किया जाता"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"ऐप्लिकेशन का बैटरी खर्च"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"विवरणों का उपयोग करें"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"कस्टम मोड"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"अभी चालू करें"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"बंद करें"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> मोड की अनुमति दें"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"मोड नहीं मिला"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"रुकावटों को कम करें"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"रुकावट डालने और ध्यान भटकाने वाली चीज़ों को ब्लॉक करें"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"बदलाव करें"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"शेड्यूल"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"शेड्यूल"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"मोड की सेटिंग"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"इवेंट का शेड्यूल"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"इवेंट के दौरान मोड चालू करें"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"जब न्योते का यह जवाब आए"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"न्यूज़लेटर, सुझाया गया मीडिया वगैरह"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"फ़िलहाल, सभी ऐप्लिकेशन सूचनाओं को व्यवस्थित करने की सेटिंग इस्तेमाल कर रहे हैं"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"एआई की मदद से मैनेज करें"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"स्टेटस बार"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"स्टेटस बार पर सिस्टम और सूचनाओं के आइकॉन कंट्रोल करें"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"सूचनाओं की खास जानकारी"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"लंबे मैसेज के रीकैप तुरंत पाएं"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"सूचनाओं की खास जानकारी वाली सुविधा का इस्तेमाल करें"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"ब्लिंक लाइट"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"निजता सेटिंग"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"पिछली खुली स्क्रीन दिखे"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"डिवाइस अनलॉक होने पर, वही स्क्रीन दिखेगी जो पहले खुली थी. लॉक स्क्रीन पर सूचनाएं नहीं दिखेंगी. उन्हें देखने के लिए, ऊपर से नीचे की ओर स्वाइप करें."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"लॉक स्क्रीन, लॉकस्क्रीन, छोड़ें, बायपास"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"वर्क प्रोफ़ाइल लॉक होने पर"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"लॉक स्क्रीन पर कम सूचनाएं दिखाने का विकल्प"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"कैलेंडर इवेंट"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"बेडटाइम रूटीन"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"गाड़ी चलाते समय"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"यात्रा के दौरान"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"ऐप्लिकेशन की सेटिंग"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> में जानकारी और सेटिंग दिखेंगी"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"इन्हें <xliff:g id="APP_NAME">%1$s</xliff:g> मैनेज कर रहा है"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"फ़ोकस बढ़ाने के लिए, ऐसी सूचनाओं वगैरह को ब्लॉक करें जिनसे आपका ध्यान भटकता है या आपके काम में रुकावटें आती हैं"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"शांत माहौल पाने के लिए, ध्यान भटकाने वाली सभी सूचनाओं वगैरह को बंद करें"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"अलग-अलग उपयोगकर्ताओं के हिसाब से, डिवाइस का अनुभव और सेटिंग तय करें"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"मेट्रो, बस वगैरह में यात्रा के दौरान, आवाज़ को कम-ज़्यादा करने, ब्लूटूथ वगैरह जैसी अन्य ऑटोमैटिक सुविधाओं का आनंद लें"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"रुकावटें कम करने के लिए, सिर्फ़ अहम लोगों और ऐप्लिकेशन को सूचना वगैरह भेजने की अनुमति दें"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"रेगुलर शेड्यूल के हिसाब से काम करने वाला कोई मोड सेट करें"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"अपने डिवाइस को, दिन भर के इवेंट के साथ सिंक करके रखें"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"अपना ध्यान बनाए रखें"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"चेतावनी"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"बंद करें"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"सुझाव/राय भेजें या शिकायत करें"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"व्यवस्थापक पिन डालें"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"चालू है"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"बंद"</string>
@@ -4458,7 +4453,7 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"रीस्टार्ट करें"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"अभी नहीं"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"बेहतर मेमोरी सुरक्षा की सुविधा के बारे में ज़्यादा जानें"</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Android ओएस की पुष्टि"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS की पुष्टि"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"अपने डिवाइस के बिल्ड नंबर और बिल्ड की स्थिति की सुरक्षा की जांच करें"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"पुष्टि, पारदर्शिता, बाइनरी, सुरक्षा, बिल्ड"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Android ओएस की पुष्टि करने की सुविधा से, यह जांच की जाती है कि आपका डिवाइस, Android के आधिकारिक और सुरक्षित वर्शन पर चल रहा है.\n\nज़्यादा सुरक्षा के लिए, किसी भरोसेमंद दूसरे डिवाइस का इस्तेमाल करके, स्वतंत्र रूप से पुष्टि की जा सकती है."</string>
@@ -4466,15 +4461,13 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect सर्टिफ़िकेशन"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"सर्टिफ़ाइड है"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"सर्टिफ़ाइड नहीं है"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास कर लिया है. इस पर Google और Play Store के ऐप्लिकेशन सुरक्षित तरीके से चलाए जा सकते हैं."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास कर लिया है. इस पर Google और Play Store के ऐप्लिकेशन इस्तेमाल करना सुरक्षित है."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"आपका डिवाइस, Play Protect से सर्टिफ़ाइड नहीं है. इसलिए, ऐसा हो सकता है कि इसमें सुरक्षा से जुड़े खतरे हों."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"बिल्ड नंबर"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ज़्यादा लोगों के साथ शेयर किए गए बिल्ड"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ज़्यादातर लोग इस्तेमाल नहीं करते"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"आपके डिवाइस पर मौजूद Android वर्शन का इस्तेमाल कई अन्य डिवाइसों पर किया जा रहा है. ज़्यादा डिवाइसों पर इस्तेमाल होने वाले बिल्ड के सुरक्षित होने की संभावना ज़्यादा होती है."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"आपका यह Android वर्शन बहुत कम डिवाइसों में इस्तेमाल किया जा रहा है. ऐसा हाल ही में हुए सॉफ़्टवेयर अपडेट, कस्टम सॉफ़्टवेयर या आपके डिवाइस पर मौजूद पुराने वर्शन की वजह से हो सकता है. अपने Android वर्शन को अप-टू-डेट रखने के लिए, अपने डिवाइस को अपडेट करें."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बूटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लॉक है"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक है"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"खुद साइन किया हुआ"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"बूट की स्थिति \'खुद साइन होना\' का मतलब है कि ऑपरेटिंग सिस्टम को मैन्युफ़ैक्चरर की आधिकारिक कुंजी की बजाय, किसी कस्टम कुंजी से साइन किया गया है. इंस्टॉल किए गए आपके कस्टम सॉफ़्टवेयर के लिए यह सामान्य बात है, लेकिन अगर आपने खुद इसकी अनुमति नहीं दी है, तो इससे आपके डिवाइस को खतरा हो सकता है."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"पुष्टि नहीं हुई"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"बूट की स्थिति \'पुष्टि न होना\' का मतलब है कि आपके डिवाइस का बूटलोडर अनलॉक है. बूटलोडर अनलॉक होने पर, सिस्टम सॉफ़्टवेयर में बदलाव किया जा सकता है. इससे आपके डेटा के साथ छेड़छाड़ होने का खतरा बढ़ जाता है."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"फ़ेल हो गया"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"बूट की स्थिति \'फ़ेल होना\' का मतलब है कि आपके डिवाइस के सॉफ़्टवेयर में बदलाव किया गया है या उसके साथ छेड़छाड़ की गई है. ऐसा हो सकता है कि आपका डिवाइस सामान्य तरीके से चालू न हो या आपके डेटा को सुरक्षित न रख पाए."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"किसी दूसरे डिवाइस से पुष्टि करें"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"वेरिफ़ाइड बूट हैश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"किसी दूसरे भरोसेमंद डिवाइस का इस्तेमाल करके, इस बात की दोबारा जांच की जा सकती है कि आपके Android डिवाइस का वर्शन असली है या नहीं."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"वाई-फ़ाई या मोबाइल नेटवर्क की जांच करें और फिर से कोशिश करें"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"आपके डिवाइस की पुष्टि नहीं की जा सकी"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"कुछ देर बाद कोशिश करें या समस्या बनी रहने पर डिवाइस मैन्युफ़ैक्चरर से संपर्क करें"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"आपको इनकी ज़रूरत होगी"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ब्राउज़र वाला कोई दूसरा डिवाइस"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"किसी भरोसेमंद कंप्यूटर, टैबलेट या फ़ोन का इस्तेमाल करें"</string>
@@ -4515,6 +4514,14 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"पुष्टि की प्रोसेस पूरी हो गई"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"यहां दिए गए डिवाइस की जानकारी की तुलना अपने दूसरे डिवाइस पर मौजूद जानकारी से करें, ताकि यह पक्का किया जा सके कि दोनों पर मौजूद जानकारी मेल खाती है."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"अगर दोनों डिवाइसों पर दी गई जानकारी मेल नहीं खाती है, तो हो सकता है कि इस डिवाइस पर Android का कोई असुरक्षित वर्शन इस्तेमाल किया जा रहा हो, जिससे सुरक्षा से जुड़े जोखिम पैदा हो सकते हैं."</string>
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"क्या डिवाइस की जानकारी भेजनी है?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"भेजें"</string>
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"इस वर्क प्रोफ़ाइल को यह ऐप्लिकेशन मैनेज करता है:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> मैनेज करता है"</string>
     <string name="launch_by_default" msgid="892824422067985734">"डिफ़ॉल्ट रूप से खुले"</string>
@@ -4556,10 +4563,10 @@
     <string name="permissions_usage_summary" msgid="6784310472062516454">"इससे पता चलता है कि किन ऐप्लिकेशन ने हाल ही में अनुमतियों का इस्तेमाल किया है"</string>
     <string name="unused_apps" msgid="4566272194756830656">"इस्तेमाल नहीं किए जा रहे ऐप्लिकेशन"</string>
     <string name="unused_apps_summary" msgid="4236371818881973021">"{count,plural, =1{# ऐप्लिकेशन इस्तेमाल नहीं किया जा रहा}one{# ऐप्लिकेशन इस्तेमाल नहीं किया जा रहा}other{# ऐप्लिकेशन इस्तेमाल नहीं किए जा रहे}}"</string>
-    <string name="unused_apps_category" msgid="8954930958175500851">"इस्तेमाल नहीं हो रहे ऐप के लिए सेटिंग"</string>
+    <string name="unused_apps_category" msgid="8954930958175500851">"इस्तेमाल न किए जा रहे ऐप के लिए सेटिंग"</string>
     <string name="unused_apps_switch" msgid="7595419855882245772">"इस्तेमाल न होने पर, ऐप की गतिविधि रोकें"</string>
     <string name="unused_apps_switch_summary" msgid="2171098908014596802">"ऐप्लिकेशन की अनुमतियां हटाएं, डिवाइस में कुछ समय के लिए रहने वाली फ़ाइलें मिटाएं, और सूचनाएं रोकें"</string>
-    <string name="unused_apps_switch_v2" msgid="7464060328451454469">"इस्तेमाल नहीं हो रहा ऐप मैनेज करें"</string>
+    <string name="unused_apps_switch_v2" msgid="7464060328451454469">"इस्तेमाल न किया जा रहा ऐप मैनेज करें"</string>
     <string name="unused_apps_switch_summary_v2" msgid="3182898279622036805">"ऐप्लिकेशन की अनुमतियां हटाएं, डिवाइस में कुछ समय के लिए रहने वाली फ़ाइलें मिटाएं, सूचनाएं रोकें, और ऐप्लिकेशन संग्रहित करें"</string>
     <string name="task_continuity_category" msgid="3736049711007817178">"टास्क जारी रखने की सुविधा"</string>
     <string name="continue_across_devices_switch" msgid="3276869201367526007">"ऐप्लिकेशन के टास्क"</string>
@@ -4572,12 +4579,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"अनुमतियों को मैनेज करें"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"जगह की जानकारी का डेटा शेयर करने के तरीके के बारे में अपडेट"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ऐसे ऐप्लिकेशन देखें जिनमें आपकी जगह की जानकारी के डेटा को शेयर करने का तरीका बदल दिया है"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"एजेंट"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"ऐसे एजेंट जो ऐप्लिकेशन में जानकारी ऐक्सेस कर सकते हैं या कार्रवाइयां कर सकते हैं"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"ऐप्लिकेशन को दिया गया ऐक्सेस"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"इस एजेंट को ऐप्लिकेशन में जानकारी ऐक्सेस करने या कार्रवाइयां करने की अनुमति दें"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"एजेंट को दिया गया ऐक्सेस"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"ऐसे एजेंट जो इस ऐप्लिकेशन में जानकारी ऐक्सेस कर सकते हैं या कार्रवाइयां कर सकते हैं"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"वेक करने के लिए टैप करें"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"डिवाइस की स्क्रीन को चालू करने के लिए, स्क्रीन पर कहीं भी दो बार छूएं"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"लिंक खुलने से जुड़ी सेटिंग"</string>
@@ -4721,19 +4734,19 @@
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सभी फ़ाइलें ऐक्सेस कर सकते हैं"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"स्क्रीन ऑटोमेशन"</string>
     <string name="computer_control_automation_page_summary" msgid="262882368989620318">"डिजिटल असिस्टेंट को स्क्रीन पर मौजूद कॉन्टेंट देखने और उससे इंटरैक्ट करने की अनुमति दें. इससे वे काम पूरे करने में आपकी मदद कर सकेंगे"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"जब किसी ऐप्लिकेशन को अपने डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरे करने में मदद के लिए अनुमति दी है."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"जब किसी ऐप्लिकेशन को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह आपके टास्क पूरे करने के लिए, उन ऐप्लिकेशन के यूज़र इंटरफ़ेस को ऐक्सेस और उससे इंटरैक्ट कर सकता है जिनके लिए आपने अनुमति दी हो."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"डिफ़ॉल्ट डिजिटल असिस्टेंट"</string>
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"अन्य डिजिटल असिस्टेंट"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"डिजिटल असिस्टेंट"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"आपके पास ऐसा कोई ऐप्लिकेशन नहीं है जो स्क्रीन ऑटोमेशन का इस्तेमाल कर सके"</string>
-    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरे करने के लिए मदद की अनुमति दी है."</string>
-    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"जब <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह उन ऐप्लिकेशन की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है जिन्हें आपने काम पूरे करने के लिए मदद की अनुमति दी है."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> आपकी अनुमति मिलने पर किसी ऐप्लिकेशन के यूज़र इंटरफ़ेस को देख और उससे इंटरैक्ट कर सकता है, ताकि आपके टास्क पूरे कर सके."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"जब <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह आपकी अनुमति मिलने पर किसी ऐप्लिकेशन के यूज़र इंटरफ़ेस को देख और उससे इंटरैक्ट कर सकता है, ताकि आपके टास्क पूरे कर सके."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"जिन ऐप्लिकेशन के लिए आपने अनुमतियों में &lt;strong&gt;हमेशा के लिए अनुमति दें&lt;/strong&gt; को चुना है वे यहां दिखते हैं. जिन ऐप्लिकेशन के लिए आपने &lt;strong&gt;सिर्फ़ इस बार अनुमति दें&lt;/strong&gt; को चुना है या अनुमति नहीं दी है वे नहीं दिखते."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"यहां से किसी ऐप्लिकेशन को हटाने पर, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> अब भी उन ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है जो <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट किए गए हैं."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"भले ही, आपने किसी ऐप्लिकेशन के लिए &lt;strong&gt;हर बार पूछें&lt;/strong&gt; या &lt;strong&gt;अनुमति न दें&lt;/strong&gt; को चुना हो, फिर भी <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> उस ऐप्लिकेशन के साथ इंटरैक्ट कर सकता है. ऐसा तब हो सकता है, जब वह ऐप्लिकेशन <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> से अन्य तरीकों से कनेक्ट हो."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"ऐसे ऐप्लिकेशन जिन्हें अनुमति दी गई है"</string>
     <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"आपने अब तक <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> को किसी भी ऐप्लिकेशन के साथ स्क्रीन ऑटोमेशन का इस्तेमाल करने की अनुमति नहीं दी है"</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"सिर्फ़ वह ऐप्लिकेशन स्क्रीन ऑटोमेशन का इस्तेमाल कर सकता है जिसे आपने डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया है."</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"सिर्फ़ वह ऐप्लिकेशन स्क्रीन ऑटोमेशन का इस्तेमाल कर सकता है जो डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया गया हो."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"ऐप्लिकेशन को हटाया गया"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"ऐप्लिकेशन हटाए गए"</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"ज़्यादा विकल्प"</string>
@@ -4753,8 +4766,8 @@
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 ऐप्लिकेशन को अनुमति दी गई है}one{# ऐप्लिकेशन को अनुमति दी गई है}other{# ऐप्लिकेशन को अनुमति दी गई है}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 डिजिटल असिस्टेंट}one{# डिजिटल असिस्टेंट}other{# डिजिटल असिस्टेंट}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"किसी भी ऐप्लिकेशन के लिए हमेशा इस्तेमाल करने की अनुमति नहीं है"</string>
-    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"कोई डिजिटल असिस्टेंट नहीं है"</string>
-    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"जब किसी ऐप्लिकेशन को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> की स्क्रीन पर मौजूद कॉन्टेंट को देख और उससे इंटरैक्ट कर सकता है. इससे आपको अपने काम पूरे करने में मदद मिलेगी."</string>
+    <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"डिजिटल असिस्टेंट के तौर पर कोई ऐप सेट नहीं है"</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"जब किसी ऐप्लिकेशन को डिफ़ॉल्ट डिजिटल असिस्टेंट के तौर पर सेट किया जाता है, तब वह <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> के यूज़र इंटरफ़ेस को देख और उससे इंटरैक्ट कर सकता है. इससे आपको अपने काम पूरे करने में मदद मिलेगी."</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"आपके पास ऐसा कोई ऐप्लिकेशन नहीं है जो <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> के साथ स्क्रीन ऑटोमेशन का इस्तेमाल कर सके"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"पूरी स्क्रीन पर सूचनाएं दिखाने की अनुमति"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"इस ऐप्लिकेशन को पूरी स्क्रीन पर सूचनाएं दिखाने की अनुमति दें"</string>
@@ -6221,10 +6234,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ऐप्लिकेशन को उनके कॉन्टेंट के मैच्योरिटी लेवल के हिसाब से फ़िल्टर करें"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"हर स्टोर, कॉन्टेंट को अलग-अलग तरीके से रेट करता है. किसी ऐप्लिकेशन की रेटिंग, सभी स्टोर पर अलग-अलग हो सकती है."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"कॉन्टेंट रेटिंग के हिसाब से ऐप्लिकेशन फ़िल्टर करें"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"कोई भी ऐप स्टोर चालू नहीं है"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"कॉन्टेंट के लिए ऐप्लिकेशन स्टोर फ़िल्टर उपलब्ध नहीं हैं, क्योंकि इस डिवाइस पर कोई भी ऐप स्टोर चालू नहीं है. कॉन्टेंट फ़िल्टर सेट करने के लिए, सेटिंग &gt; ऐप्लिकेशन में जाकर ऐप स्टोर फिर से चालू करें"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ऐप्लिकेशन इस्तेमाल करने की सीमाएं"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाम"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हाल ही में इंस्टॉल किए गए"</string>
@@ -6236,8 +6247,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"अगर आपने इस ऐप्लिकेशन को ब्लॉक किया, तो हो सकता है कि Android और अन्य ऐप्लिकेशन ठीक से काम न करें. ध्यान रखें कि इस ऐप्लिकेशन को मिटाया नहीं जा सकता, क्योंकि यह आपके डिवाइस पर पहले से इंस्टॉल किया गया है. इसे ब्लॉक करने पर ऐप्लिकेशन बंद हो जाएगा और आपके डिवाइस पर नहीं दिखेगा."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ऐप्लिकेशन ब्लॉक करें"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"अभी नहीं"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ऐप्लिकेशन के बारे में जानकारी"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कॉन्टेंट के लिए फ़िल्टर"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइट फ़िल्टर, साइटें ब्लॉक करना, ब्राउज़र फ़िल्टर, अश्लील साइटें ब्लॉक करना, साइटें फ़िल्टर करना, खोज के नतीजे ब्लॉक करना, अश्लील कॉन्टेंट वाले खोज नतीजे फ़िल्टर करना, कॉन्टेंट से जुड़ी पाबंदियां"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटें"</string>
@@ -6391,30 +6401,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ऐप्लिकेशन को आपके इनपुट डिवाइस ऐक्सेस करने की अनुमति दें"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"इस ऐप्लिकेशन को आपके इनपुट डिवाइसों के काम करने के तरीके में बदलाव करने की अनुमति दें. ऐसा करने पर हो सकता है कि यह ऐप्लिकेशन आपकी जानकारी के बिना ही, बटनों में कुछ बदलाव कर दे और इनका इस्तेमाल करने पर खतरनाक कार्रवाइयां होने लगें."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"कीबोर्ड, माउस, सहायक डिवाइस, पसंद के मुताबिक बनाना"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"ऐप्लिकेशन लॉक"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"बिना अनुमति के ऐक्सेस को रोकने के लिए, आसानी से ऐप्लिकेशन लॉक करें"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"ऐप्लिकेशन लॉक, ऐप्लिकेशन लॉक करें, ऐप्लिकेशन सुरक्षित करें"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ आपके पिन की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ आपके पैटर्न की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ आपके पासवर्ड की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़िंगरप्रिंट अनलॉक या आपके पिन की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़िंगरप्रिंट अनलॉक या आपके पैटर्न की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़िंगरप्रिंट अनलॉक या आपके पासवर्ड की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़ेस अनलॉक या आपके पिन की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़ेस अनलॉक या आपके पैटर्न की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़ेस अनलॉक या आपके पासवर्ड की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़िंगरप्रिंट अनलॉक, फ़ेस अनलॉक या आपके पिन की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़िंगरप्रिंट अनलॉक, फ़ेस अनलॉक या आपके पैटर्न की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ फ़िंगरप्रिंट अनलॉक, फ़ेस अनलॉक या आपके पासवर्ड की मदद से ऐक्सेस किया जा सकता है"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"आपकी सुरक्षा के लिए, लॉक किए गए ऐप्लिकेशन को सिर्फ़ आपके बायोमेट्रिक डेटा या स्क्रीन लॉक की मदद से ऐक्सेस किया जा सकता है"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"किसी भी ऐप्लिकेशन के लिए, ऐप्लिकेशन लॉक की सुविधा काम नहीं करती है"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

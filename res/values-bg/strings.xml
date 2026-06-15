@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Парола (по избор)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Паролата е невалидна"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Показване на паролата"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Скриване на паролата"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Честота при 2,4 ГХц"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Предпочита се честота от 5 ГХц"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Настройки за IP"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Опции за размер"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Опции за стил"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Настройки за заключване на SIM картата"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Защита на SIM картата"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Заключване на SIM картата"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Защита на SIM картата"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Можете да защитите SIM картата си с ПИН код, така че да не може да се използва, ако бъде извадена от това устройство"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Електронната SIM карта не може да бъде премахната от това устройство"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Когато защитите SIM картата си с ПИН код, тя автоматично ще се заключва при рестартиране или възстановяване на фабричните настройки на устройството ви, както и при изваждане на картата от него.\n\nЕлектронната SIM карта може да бъде защитена само чрез ръчно отключване.\n\nФункцията за спешни обаждания е налице дори ако SIM картата ви е заключена."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Заключване на SIM картата"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Промяна на ПИН кода за SIM картата"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Задаване на нов ПИН код за SIM картата ви"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"ПИН код за SIM карта"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Заключване на SIM картата"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Отключване на SIM картата"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"ПИН код за SIM карта"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Въведете ПИН с дължина от 4 до 8 цифри"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"ПИН кодовете не са идентични"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"Успешна промяна на PIN за SIM карта"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"ПИН кодът не може да бъде деактивиран."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"ПИН кодът не може да бъде активиран."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Отказ"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Режим на защита чрез закл. на SIM карт."</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Настройки за защита на SIM картата"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Изискване на ПИН код за SIM картата"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Изискване на ПИН код за ел. SIM карта"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Управлява се от Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Не се управлява от Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Регистрацията бе успешна"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Регистрацията не бе успешна"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Преглед на ПИН кода за SIM картата"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Преглед на ПИН кода, зададен от устройството ви"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM картата ви вече е защитена"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM картата ви е защитена с ПИН кода <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nМожете да прегледате ПИН кода по всяко време от настройките за защита на SIM картата."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Извличането на ПИН кода не бе успешно"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Изискване на ПИН код за използване на телефона"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"ПИН кодът за SIM картата се управлява от Android"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Въведете ПИН кода, за да изключите заключването на SIM картата"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Ползване на осн. настройка на оператора"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Изберете режим на защита на SIM картата"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Ръчно отключване"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Задавате ПИН код за SIM картата и го въвеждате, за да я отключите"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Автоматично отключване"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Устройството ви задава ПИН код за SIM картата и я отключва, когато отключите устройството"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Задаване на нов ПИН код за SIM картата"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"ПИН кодът на SIM картата трябва да съдържа от 4 до 8 цифри"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Въведете отново ПИН кода за SIM картата си"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Говор"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Говор"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Контрол на разпознаването и синтеза на говор"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Скорост на курсора"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Размер на курсора"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Намаляване на мащаба на курсора"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Използването на батерията и времето на ползване не се измерват, докато телефонът се зарежда"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Използване на батерията от приложението"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Подробности"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Персонализиран"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Включване сега"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Изключване"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Разрешаване на режима „<xliff:g id="MODE">%1$s</xliff:g>“"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Режимът не е намерен"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Ограничаване на прекъсванията"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Блокиране на прекъсванията и разсейванията"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Редактиране"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Графици"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"График"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Настройки за режима"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"График за събития"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Включване при събития за"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Когато отговорът на поканата е"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Бюлетини, препоръчани медии и др."</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Всички приложения в момента използват инструмента за организиране на известията"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Управление с AI"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Лента на състоянието"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Контролиране на системните икони и иконите за известията в лентата на състоянието"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Обобщения на известията"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Получавайте кратка обзорна информация за по-дългите съобщения"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Използване на обобщения на известията"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Премигваща светлина"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Поверителност"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Пропускане на заключения екран"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"След отключване да се отваря последно ползваният екран. Известията няма да се показват на закл. екран. Вижте ги с плъзгане надолу от горната част."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"заключен екран, пропускане, заобикаляне"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"При закл. служ. потреб. профил"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Свеждане на известията на заключения екран до минимум"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Събития от календара"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Час на лягане и ставане"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"По време на шофиране"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"При пътуване с обществен транспорт"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Настройки за приложения"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Информация и настройки в(ъв) <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Управлява се от <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Блокирайте разсейващите елементи или прекъсванията на устройството си, за да се съсредоточите"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Спрете всички разсейващи елементи за тиха среда"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Персонализирайте практическата работа и настройките на устройството за различни потребители"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Наслаждавайте се на пътуването си с обществения транспорт с автоматични функции, като например корекция на силата на звука, Bluetooth и др."</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Намалете прекъсванията, като разрешите само на важни хора и приложения да се свързват с вас"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Изберете режим, който следва редовен график"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Синхронизирайте устройството си със събитията за деня"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Насочете вниманието си към важните неща"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Предупреждение"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Затваряне"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Изпращане на отзиви"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Въведете администраторския ПИН код"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Вкл."</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Изкл."</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифицирано"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не е сертифицирано"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Това устройство е преминало тестването за съвместимост с Android и може да изпълнява безопасно приложения от Google и Google Play Магазин."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Устройството ви не е сертифицирано от Play Protect и може да не е защитено от заплахи за сигурността."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Номер на компилацията"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко разпространена"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Не се използва широко"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Версията на Android на устройството ви се използва от много други устройства. Има по-голяма вероятност широко разпространените компилации да са сигурни."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Конкретната ви версия на Android не е инсталирана на много устройства. Това може да се дължи на скорошни актуализации на софтуера, персонализиран софтуер или по-стара версия на устройството ви. Актуализирайте устройството си, за да поддържате версията на Android актуална."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Програма за първоначално зареждане"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заключена"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Отключена"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самоподписано"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Състоянието на стартиране „Самоподписано“ сочи за операционна система, която е подписана с персонализиран ключ, а не с официалния ключ на производителя. Това е обичайно за персонализиран софтуер, който сте инсталирали, но може да представлява риск, ако не сте го упълномощили лично."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Непотвърдено"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Състоянието на стартиране „Непотвърдено“ предполага, че програмата за първоначално зареждане на устройството ви е отключена. Отключената програма за първоначално зареждане позволява промяна на системния софтуер и излага данните ви на по-висок риск от заплахи за сигурността."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Неуспешно"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Състоянието на стартиране „Неуспешно“ предполага, че софтуерът на устройството ви е променен или манипулиран. Възможно е устройството ви да не стартира нормално или да не защитава безопасно данните ви."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Потвърждаване чрез друго устройство"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш на потвърдено стартиране"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Можете да проверите дали версията ви на Android е автентична, като използвате надеждно второ устройство."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Проверете връзката си с Wi-Fi или мобилната мрежа и опитайте отново"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Устройството ви не може да бъде потвърдено"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Опитайте отново по-късно или се свържете с производителя на устройството си, ако проблемът продължи"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Какво ще ви е нужно"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Друго устройство с браузър"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Използвайте компютър, таблет или телефон, на които имате доверие."</string>
@@ -4515,6 +4514,14 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Потвърждаването завърши"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Сравнете информацията за устройството по-долу с тази на другото си устройство, за да се уверите, че е идентична."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ако информацията на двете устройства не е идентична, възможно е това устройство да използва опасна версия на Android, която крие рискове за сигурността."</string>
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Да се изпрати ли информацията за устройството?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Изпращане"</string>
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Този служебен потребителски профил се управлява от:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управлява се от <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Отваряне по подразбиране"</string>
@@ -4572,12 +4579,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Мениджър на разрешенията"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Актуализации за споделянето на данни за местоположението"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Прегледайте приложенията, променили начина, по който могат да споделят данни за местоположението ви"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Агенти"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Агенти, които имат достъп до информация или могат да предприемат действия в приложенията"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Достъп до приложения"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Разрешаване на този агент да осъществява достъп до информация или да предприема действия в приложенията"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Достъп на агенти"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Агенти, които имат достъп до информация или могат да предприемат действия в това приложение"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Докоснете за „събуждане“"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Докоснете два пъти произволно място на екрана, за да „събудите“ устройството"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Отваряне на връзки"</string>
@@ -6221,10 +6234,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Филтриране на приложенията въз основа на нивото на зрелост на съдържанието им"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Всеки магазин класифицира съдържанието по различен начин. Класификацията на дадено приложение може да варира в отделните магазини."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Филтриране на приложенията по класификация на съдържанието"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Няма активирани магазини за приложения"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Филтрите за съдържанието в магазините за приложения не са налице, тъй като на това устройство няма активирани магазини за приложения. За да зададете филтри за съдържанието, активирайте отново магазините за приложения в „Настройки &gt; Приложения“"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Лимити за приложения"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Име"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Наскоро инсталирани"</string>
@@ -6236,8 +6247,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ако блокирате това приложение, Android и други приложения може да спрат да работят както трябва. Имайте предвид, че не можете да изтриете това приложение, тъй като е предварително инсталирано на устройството. Като блокирате приложението, го изключвате и скривате на устройството си."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Блокир. на прилож."</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Отказ"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Подробности за приложението"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтри за уеб съдържанието"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"филтри за уебсайтове, блокиране на сайтове, филтри на браузъра, блокиране на сайтове с нецензурно съдържание, филтриране на сайтове, блокиране на резултатите от търсенето, филтриране на резултатите от търсенето с нецензурно съдържание, ограничения за съдържанието"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Уебсайтове"</string>
@@ -6391,30 +6401,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Разрешаване на приложението да осъществява достъп до входните ви устройства"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Разрешаване на това приложение да променя поведението на входните ви устройства. Ако то получи разрешението, може да променя клавишите или бутоните, така че да извършват опасни действия без изричното ви знание."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавиатура, мишка, периферно устройство, персонализиране"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Заключване на приложения"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Бързо заключване на приложенията с цел предотвратяване на неупълномощен достъп"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Заключване на приложения, защитени приложения"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез ПИН кода си"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез фигурата си"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез паролата си"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с отпечатък“ или ПИН кода си"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с отпечатък“ или фигурата си"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с отпечатък“ или паролата си"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с лице“ или ПИН кода си"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с лице“ или фигурата си"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с лице“ или паролата си"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с отпечатък“, „Отключване с лице“ или ПИН кода си"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с отпечатък“, „Отключване с лице“ или фигурата си"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез „Отключване с отпечатък“, „Отключване с лице“ или паролата си"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"От съображения за сигурност само вие можете да осъществявате достъп до заключено приложение чрез биометричните си данни или опцията си за заключване на екрана"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Нито едно приложение не поддържа функцията за заключване на приложения"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

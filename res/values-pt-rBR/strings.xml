@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Senha (opcional)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"A senha é inválida"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Mostrar senha"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Ocultar senha"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Banda de 2,4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Banda de 5 GHz preferencial"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Configuração do IP"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Opções de tamanho"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Opções de estilo"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Config. de bloqueio do chip"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Proteção do chip"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Bloqueio do chip"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Proteção do chip"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Proteja seu chip com um PIN para que ele não possa ser usado se for removido deste dispositivo"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Não é possível remover o eSIM deste dispositivo"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Quando você protege o chip com um PIN, ele é bloqueado automaticamente ao reiniciar ou fazer a redefinição de fábrica do dispositivo ou remover o chip dele.\n\nUm eSIM só pode ser protegido usando o desbloqueio manual.\n\nAs chamadas de emergência ficam disponíveis mesmo com o chip bloqueado."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear chip"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Alterar PIN do chip"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Defina um novo PIN para seu chip"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN do chip"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Bloquear chip"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Desbloquear chip"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"PIN do chip"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Digite um PIN com 4 a 8 números"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN diferente do anterior"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"PIN do chip alterado"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"Não é possível desativar o PIN."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Não é possível ativar o PIN."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancelar"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Modo de proteção do bloqueio do chip"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Configurações da proteção do chip"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Exigir PIN do chip"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Exigir PIN do eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Gerenciado pelo Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Não gerenciado pelo Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registro concluído"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Falha no registro"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Ver o PIN do chip"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Ver o PIN definido pelo dispositivo"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Seu chip está protegido"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Seu chip está protegido com o PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nVocê pode ver o PIN a qualquer momento nas configurações de proteção do chip."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Falha ao receber o PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Exigir PIN para usar o telefone"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN do chip gerenciado pelo Android"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Digite o PIN e desative bloqueio do chip"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar padrão da operadora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escolha o modo de proteção do chip"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueio manual"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Você definiu um PIN para o chip e o inseriu para o desbloqueio"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Desbloqueio automático"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"O dispositivo define um PIN para o chip e faz o desbloqueio quando você acessa o aparelho"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Definir um novo PIN do chip"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"O PIN do chip precisa ter de 4 a 8 dígitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Digite o PIN do chip de novo"</string>
@@ -2228,7 +2216,7 @@
     <string name="game_controller_settings_title" msgid="7088469312082579978">"Controle de jogo"</string>
     <string name="game_controller_remapping_settings_intro" msgid="1173670925035985170">"Personalize as ações realizadas pelos botões do seu controle"</string>
     <string name="game_controller_key_remapping_category" msgid="8787322674373090790">"Botões"</string>
-    <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Instruções"</string>
+    <string name="game_controller_stick_remapping_category" msgid="2566684534140451352">"Direções"</string>
     <string name="game_controller_button_a" msgid="5071545867597871251">"Botão A"</string>
     <string name="game_controller_button_b" msgid="1748230935407462227">"Botão B"</string>
     <string name="game_controller_button_x" msgid="5150893082866627799">"Botão X"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Fala"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Voz"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Controle o reconhecimento e a saída de voz"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Velocidade do cursor"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Tamanho do cursor"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Diminuir tamanho do cursor"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"O uso da bateria e o tempo de tela não são medidos enquanto o telefone está carregando"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Uso da bateria pelo app"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Detalhes de uso"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Personalizado"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Ativar agora"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Desativar"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Ativar o modo <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Modo não encontrado"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Limitar interrupções"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Bloquear interrupções e distrações"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Editar"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Programações"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Programação"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Configurações do modo"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Programação de eventos"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Ativar durante eventos para"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Em que a resposta do convite seja"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Newsletters, mídia recomendada e muito mais"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Todos os apps estão usando o organizador de notificações"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gerenciar com IA"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra de status"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlar ícones do sistema e de notificações na barra de status"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Resumos de notificações"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Receba resumos rápidos de mensagens mais longas"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Usar resumos de notificações"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Piscar a luz"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Privacidade"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Pular tela de bloqueio"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Após o desbloqueio, a última tela usada será mostrada. Deslize de cima para baixo para conferir as notificações, que não vão aparecer na tela de bloqueio."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Bloquear tela, tela de bloqueio, pular, ignorar"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Quando o perfil está bloqueado"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Notificações minimalistas na tela de bloqueio"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Eventos da agenda"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rotina de hora de dormir"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Ao dirigir"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Durante o trajeto no trânsito"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Configurações do app"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informações e configurações em <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Gerenciado por <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Bloqueie distrações ou interrupções de seu dispositivo para manter o foco"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Elimine todas as distrações para ter um ambiente silencioso"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalize as experiências e configurações do dispositivo para diferentes usuários"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Relaxe e curta sua viagem no transporte público com recursos automáticos, como ajuste de volume, Bluetooth e muito mais"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimize interrupções permitindo que apenas pessoas e apps importantes entrem em contato com você"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Defina um modo que siga uma programação regular"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Mantenha seu dispositivo sincronizado com os eventos do dia"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Controle sua atenção"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Alerta"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Fechar"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Enviar feedback"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Inserir PIN do administrador"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Ativado"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Desativado"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Não certificado"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Este dispositivo passou no teste de compatibilidade do Android e pode executar apps do Google e da Play Store com segurança."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Seu dispositivo não é certificado pelo Play Protect e pode não estar protegido contra ameaças de segurança."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Número da versão"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Amplamente distribuído"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Não é muito usada"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"A versão do Android no seu dispositivo é usada por muitos outros dispositivos. As versões amplamente distribuídas têm mais chances de serem seguras."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"A versão específica do seu Android não está sendo usada por muitos dispositivos. As causas podem ser atualizações recentes de software, software personalizado ou uma versão mais antiga no dispositivo. Atualize o dispositivo para manter a versão mais recente no Android."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Carregador de inicialização"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloqueado"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloqueado"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autoassinatura"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Um estado de inicialização \"Autoassinatura\" indica um sistema operacional que foi assinado com uma chave personalizada em vez da oficial do fabricante. Isso é comum em softwares personalizados que você instalou, mas pode representar riscos se você não tiver autorizado a instalação pessoalmente."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Sem verificação"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"A indicação de inicialização sem verificação sugere que o carregador de inicialização do dispositivo está desbloqueado. Um carregador de inicialização desbloqueado permite que o software do sistema seja modificado e expõe os dados a um risco maior de ameaças à segurança."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Falha"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"A indicação de falha na inicialização sugere que o software do dispositivo foi modificado ou adulterado. Seu dispositivo pode não iniciar de forma normal ou não garantir a segurança dos dados."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificar com outro dispositivo"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash da Inicialização Verificada"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Você pode verificar se a versão do Android é autêntica usando outro dispositivo confiável."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Verifique o Wi-Fi ou a rede móvel e tente de novo"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Não foi possível verificar seu dispositivo"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Tente de novo mais tarde ou entre em contato com o fabricante do dispositivo se o problema persistir"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"O que é necessário"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Outro dispositivo com navegador"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Use um computador, tablet ou smartphone de confiança."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificação concluída"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Verifique se as informações do dispositivo abaixo correspondem às do outro dispositivo."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Se as informações nos dois dispositivos não forem iguais, este dispositivo pode estar usando uma versão não segura do Android, com riscos."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"O perfil de trabalho é gerenciado por:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Gerenciado por <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Abrir por padrão"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Gestão de permissões"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Atualizações no compartilhamento de dados de local"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Revise os apps que mudaram a forma como podem compartilhar seus dados de local"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Agentes"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Agentes que podem acessar informações ou realizar ações em apps"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Acesso do app"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Permitir que este agente acesse informações ou realize ações em apps"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Acesso do agente"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Agentes que podem acessar informações ou realizar ações neste app"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Tocar para ativar"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Toque duas vezes em qualquer parte da tela para ativar o dispositivo"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Abrir links"</string>
@@ -4726,7 +4741,7 @@
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Outros assistentes digitais"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Assistentes digitais"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Você não tem apps que podem usar a automação de tela"</string>
-    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"O <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pode acessar e interagir com o conteúdo da tela dos apps que você permitiu para te ajudar a realizar ações."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"O <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pode acessar e interagir com o conteúdo da tela dos apps que você autorizou a te ajudar a realizar ações."</string>
     <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Quando <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> é definido como seu assistente digital padrão, ele pode acessar e interagir com o conteúdo da tela de apps que você permitiu para te ajudar a realizar ações."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Os apps com a opção &lt;strong&gt;Sempre permitir&lt;/strong&gt; escolhida nas permissões aparecem aqui. Os apps que você permitiu &lt;strong&gt;Apenas esta vez&lt;/strong&gt; ou não permitiu não são exibidos."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Quando você remove um app nesta tela, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com apps conectados a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras maneiras."</string>
@@ -4748,13 +4763,13 @@
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Não permitir"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Usando a automação de tela no <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Permita que o <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> veja e interaja com o conteúdo da tela do <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> para ajudar você a realizar ações."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Mesmo que você escolha &lt;strong&gt;Perguntar sempre&lt;/strong&gt; ou &lt;strong&gt;Não permitir&lt;/strong&gt; o <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com esse app se ele estiver conectado ao <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Mesmo que você escolha &lt;strong&gt;Perguntar sempre&lt;/strong&gt; ou &lt;strong&gt;Não permitir&lt;/strong&gt;, o <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda poderá interagir com esse app se ele estiver conectado ao <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 app sempre permitido}one{# app sempre permitido}other{# apps sempre permitidos}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 app permitido}one{# app permitido}other{# apps permitidos}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 assistente digital}one{# assistente digital}other{# assistentes digitais}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Nenhum app sempre permitido"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Nenhum assistente digital"</string>
-    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Quando um app é definido como seu assistente digital padrão, ele pode acessar e interagir com o <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> para ajudar você a realizar ações."</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Quando um app é definido como seu assistente digital padrão, ele pode acessar e interagir com o <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> para te ajudar a realizar ações."</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Você não tem apps que podem usar a automação de tela com o <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Notificações em tela cheia"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Permitir que esse app mostre notificações em tela cheia"</string>
@@ -6183,7 +6198,7 @@
     <string name="contacts_storage_first_time_add_account_message" msgid="5161093169928132323">"Adicionar uma conta para começar"</string>
     <string name="contacts_storage_account_category_title" msgid="6427149157377815586">"Onde salvar contatos"</string>
     <string name="search_gesture_feature_title" msgid="7037117019612710960">"Circule para Pesquisar"</string>
-    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Toque e segure o botão home ou a barra de navegação para usar o conteúdo da tela para fazer pesquisas."</string>
+    <string name="search_gesture_feature_summary" msgid="1793056495030564014">"Toque e segure o botão home ou a barra de navegação para usar o conteúdo da tela em pesquisas."</string>
     <string name="device_detail_icon_content_description" msgid="6699151424374841937">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g>. Configure os detalhes do dispositivo."</string>
     <string name="supervision_settings_title" msgid="8507163323870367711">"Controles da família"</string>
     <string name="supervision_settings_summary" msgid="6304257872307136073">"Regras digitais e limites de tempo de tela"</string>
@@ -6221,10 +6236,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrar apps com base na classificação etária do conteúdo"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Cada loja categoriza o conteúdo de maneira diferente. A classificação de um app pode variar."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrar apps por classificação do conteúdo"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Não há app stores ativados"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Os filtros de conteúdo do app store estão indisponíveis porque não há apps stores ativados neste dispositivo. Para definir filtros de conteúdo, ative novamente os app stores em Configurações &gt; Apps"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites para apps"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nome"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instalados recentemente"</string>
@@ -6236,8 +6249,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Se você bloquear esse app, o Android e outros apps poderão deixar de funcionar como deveriam. Não é possível excluir esse app porque ele veio pré-instalado neste dispositivo. Ao optar pelo bloqueio, você desativa esse app e o oculta no dispositivo."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Bloquear app"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancelar"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalhes do app"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtros de conteúdo da Web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtros de sites, Bloquear sites, Filtros do navegador, Bloquear sites explícitos, Filtrar sites, Bloquear resultados de pesquisa, Filtrar resultados de pesquisa com linguagem explícita, restrições de conteúdo"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Sites"</string>
@@ -6391,30 +6403,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Permita que o app acesse seus dispositivos de entrada"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Permitir que este app mude o comportamento dos seus dispositivos de entrada. Com a permissão, o app poderá modificar teclas ou botões para realizar ações perigosas sem seu conhecimento explícito."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"teclado, mouse, periférico, personalização"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Bloqueio de apps"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Bloqueie apps rapidamente para impedir acessos não autorizados"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Bloqueio de apps, Bloquear apps, Proteger apps"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Para sua segurança, só você pode acessar um app bloqueado com seu PIN"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Para sua segurança, só você pode acessar um app bloqueado com seu padrão"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Para sua segurança, só você pode acessar um app bloqueado com sua senha"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio por impressão digital ou seu PIN"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio por impressão digital ou seu padrão"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio por impressão digital ou sua senha"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio facial ou seu PIN"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio facial ou seu padrão"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio facial ou sua senha"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio por impressão digital, desbloqueio facial ou seu PIN"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio por impressão digital, desbloqueio facial ou seu padrão"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Para sua segurança, só você pode acessar um app bloqueado com o desbloqueio por impressão digital, desbloqueio facial ou sua senha"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Para sua segurança, só você pode acessar um app bloqueado com sua biometria ou seu bloqueio de tela"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Nenhum app aceita bloqueio de apps"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>
