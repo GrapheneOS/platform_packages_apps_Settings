@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"檔案傳輸"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"無限流動數據"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"無限流動數據和按用量收費 Wi-Fi 數據"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"解鎖後直接前往上次使用的畫面。通知不會在上鎖畫面上顯示。從頂部向下滑動，即可查看通知。"</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"解鎖後直接前往上次使用的畫面。通知不會在上鎖畫面上顯示。"</string>
 </resources>

@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ફાઇલનું સ્થાનાંતરણ"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"અસીમિત મોબાઇલ ડેટા"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"અસીમિત મોબાઇલ અને મીટર્ડ વાઇ-ફાઇ ડેટા"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"અનલૉક કરી લીધા પછી, સીધા છેલ્લે ઉપયોગમાં લીધેલી સ્ક્રીન પર જાઓ. લૉક સ્ક્રીન પર નોટિફિકેશન દેખાશે નહીં. તે જોવા માટે સૌથી ઉપરથી નીચે તરફ સ્વાઇપ કરો."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"અનલૉક કરી લીધા પછી, સીધા છેલ્લે ઉપયોગમાં લીધેલી સ્ક્રીન પર જાઓ. લૉક સ્ક્રીન પર નોટિફિકેશન દેખાશે નહીં."</string>
 </resources>

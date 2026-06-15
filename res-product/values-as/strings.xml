@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ফাইল স্থানান্তৰণ"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"বাধা-নিষেধহীন ম’বাইল ডেটা"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"বাধা-নিষেধহীন ম’বাইল আৰু নিৰিখ-নিৰ্দিষ্ট ৱাই-ফাই ডেটা"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"আনলক কৰাৰ পাছত পোনপটীয়াকৈ অন্তিমবাৰ ব্যৱহাৰ কৰা স্ক্ৰীনখনলৈ যাওক। জাননীসমূহ লক স্ক্ৰীনত দেখুওৱা নহ’ব। সেইসমূহ চাবলৈ তললৈ ছোৱাইপ কৰক।"</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"আনলক কৰাৰ পাছত পোনপটীয়াকৈ অন্তিমবাৰ ব্যৱহাৰ কৰা স্ক্ৰীনখনলৈ যাওক। জাননীসমূহ লক স্ক্ৰীনত দেখুওৱা নহ’ব।"</string>
 </resources>

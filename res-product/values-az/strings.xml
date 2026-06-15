@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Fayl transferi"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Məhdudlaşdırılmayan mobil data"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Məhdudlaşdırılmayan mobil və sayğaclı Wi-Fi datası"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Kiliddən çıxarıb, son istifadə edilən ekrana keçin. Kilid ekranında bildiriş görünməyəcək. Görmək üçün yuxarıdan aşağı sürüşdürün."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Kiliddən çıxardıqdan sonra birbaşa sonuncu istifadə edilmiş ekrana keçin. Bildirişlər kilid ekranında görünməyəcək."</string>
 </resources>

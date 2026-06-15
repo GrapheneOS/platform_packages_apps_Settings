@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Файл өткөрүү"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Чексиз мобилдик Интернет"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Чексиз мобилдик Интернет жана чектелген Wi‑Fi тармактары"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Кулпусу ачылгандан кийин акыркы көргөн экранга өтөсүз. Билдирмелер кулпуланган экранда көрүнбөйт. Аларды көрүү үчүн экранды ылдый сүрүңүз."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Кулпусу ачылгандан кийин акыркы ачылган экранга өтөсүз. Билдирмелер кулпуланган экранда көрсөтүлбөйт."</string>
 </resources>

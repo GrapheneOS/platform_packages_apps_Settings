@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Pemindahan fail"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Data mudah alih tanpa had"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Data mudah alih tanpa had dan data Wi-Fi bermeter"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Selepas buka kunci, skrin terakhir digunakan akan dipaparkan. Skrin kunci tidak paparkan pemberitahuan. Leret dari atas ke bawah untuk melihat pemberitahuan."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Selepas buka kunci, terus ke skrin terakhir digunakan. Pemberitahuan tidak akan dipaparkan."</string>
 </resources>

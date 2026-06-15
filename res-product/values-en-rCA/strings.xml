@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"File transfer"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Unrestricted mobile data"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Unrestricted mobile and metered Wi-Fi data"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"After unlocking, go directly to last used screen. Notifications won’t show on lock screen. Swipe down from top to see them."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"After unlocking, go directly to last used screen. Notifications won’t show on lock screen."</string>
 </resources>

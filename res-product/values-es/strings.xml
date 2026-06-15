@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferencia de archivos"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Datos móviles ilimitados"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Datos móviles y Wi-Fi de uso medido ilimitados"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Al desbloquear, vuelve a la última pantalla que usaste. No verás notificaciones en la pantalla de bloqueo. Desliza desde arriba para verlas."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Al desbloquear, vuelve a la última pantalla que usaste. No verás notificaciones en la pantalla de bloqueo."</string>
 </resources>
