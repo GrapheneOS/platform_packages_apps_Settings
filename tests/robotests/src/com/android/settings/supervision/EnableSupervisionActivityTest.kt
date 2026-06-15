@@ -27,6 +27,7 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.ResolveInfo
 import android.content.pm.UserInfo
+import android.os.Bundle
 import android.os.Looper
 import android.os.UserManager
 import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
@@ -40,8 +41,12 @@ import android.widget.TextView
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper
 import com.google.android.setupcompat.template.FooterBarMixin
+import com.google.android.setupcompat.util.WizardManagerHelper
 import com.google.android.setupdesign.GlifLayout
+import com.google.android.setupdesign.R as SetupR
+import com.google.android.setupdesign.util.ThemeHelper
 import com.google.common.truth.Truth.assertThat
 import java.util.function.Consumer
 import kotlinx.coroutines.runBlocking
@@ -63,6 +68,7 @@ import org.robolectric.annotation.Config
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowActivity
 import org.robolectric.shadows.ShadowContextImpl
+import org.robolectric.shadows.ShadowContextThemeWrapper
 import org.robolectric.shadows.ShadowDialog
 
 @Config(shadows = [SettingsShadowResources::class])
@@ -105,6 +111,9 @@ class EnableSupervisionActivityTest {
     @After
     fun teardown() {
         mActivityController.pause().stop().destroy()
+        PartnerConfigHelper.applyGlifExpressiveBundle = null
+        PartnerConfigHelper.suwDayNightEnabledBundle = null
+        PartnerConfigHelper.resetInstance()
     }
 
     @Test
@@ -411,6 +420,68 @@ class EnableSupervisionActivityTest {
         mActivityController.setup()
 
         assertThat(mActivity.isAllowedPackage(callingPackage)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
+    fun onCreate_expressiveThemeEnabled_appliesExpressiveTheme() {
+        setTestConfigs(expressiveEnabled = true, dayNightEnabled = false)
+
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = false,
+            hasCustomApprovalMethod = false,
+        ) {
+            verifyThemeName(SetupR.style.SudThemeGlifExpressive_Light)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_FULL_SCREEN_CONSENT)
+    fun onCreate_expressiveThemeDisabled_appliesDefaultTheme() {
+        setTestConfigs(expressiveEnabled = false, dayNightEnabled = false)
+
+        val intent =
+            Intent()
+                .putExtra(WizardManagerHelper.EXTRA_THEME, ThemeHelper.THEME_GLIF_V4_LIGHT)
+                .putExtra(WizardManagerHelper.EXTRA_IS_SETUP_FLOW, true)
+        mActivity.intent = intent
+
+        withSystemSupervisionRole(
+            isProfileOwner = false,
+            userSetupComplete = 0,
+            hasSupervisionCredentials = false,
+            hasCustomApprovalMethod = false,
+        ) {
+            verifyThemeName(R.style.GlifV4Theme_Light)
+        }
+    }
+
+    private fun verifyThemeName(expectedResId: Int) {
+        val shadowContextThemeWrapper = Shadow.extract(mActivity) as ShadowContextThemeWrapper
+        val themeResId = shadowContextThemeWrapper.callGetThemeResId()
+        val actualName = mActivity.resources.getResourceName(themeResId)
+        val expectedName = mActivity.resources.getResourceName(expectedResId)
+        assertThat(actualName).isEqualTo(expectedName)
+    }
+
+    private fun setTestConfigs(expressiveEnabled: Boolean, dayNightEnabled: Boolean) {
+        PartnerConfigHelper.resetInstance()
+
+        val expressiveBundle = Bundle()
+        expressiveBundle.putBoolean(
+            PartnerConfigHelper.IS_GLIF_EXPRESSIVE_ENABLED,
+            expressiveEnabled,
+        )
+        PartnerConfigHelper.applyGlifExpressiveBundle = expressiveBundle
+
+        val dayNightBundle = Bundle()
+        dayNightBundle.putBoolean(
+            PartnerConfigHelper.IS_SUW_DAY_NIGHT_ENABLED_METHOD,
+            dayNightEnabled,
+        )
+        PartnerConfigHelper.suwDayNightEnabledBundle = dayNightBundle
     }
 
     // TODO: b/393418334 - Add show dialog tests when full versions are supported and

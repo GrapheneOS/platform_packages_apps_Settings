@@ -47,6 +47,7 @@ import com.android.settingslib.supervision.SupervisionLog.TAG
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
+import com.google.android.setupdesign.util.ThemeHelper
 import kotlin.coroutines.suspendCoroutine
 import kotlinx.coroutines.launch
 
@@ -245,6 +246,11 @@ class EnableSupervisionActivity : FragmentActivity() {
         if (Flags.enableSupervisionFullScreenConsent() && !hasUserSetupCompleted()) {
             val packageName = callingPackage!!
             setTheme(SetupWizardUtils.getTheme(this, intent))
+            if (ThemeHelper.shouldApplyGlifExpressiveStyle(applicationContext)) {
+                ThemeHelper.trySetSuwTheme(this)
+            } else {
+                ThemeHelper.trySetDynamicColor(this)
+            }
             setContentView(R.layout.enable_supervision_screen)
             val layout = findViewById<GlifLayout>(R.id.setup_wizard_layout)
 
