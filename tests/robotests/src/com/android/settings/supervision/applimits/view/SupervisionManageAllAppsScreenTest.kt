@@ -198,10 +198,10 @@ class SupervisionManageAllAppsScreenTest {
         shadowOf(getMainLooper()).idle()
 
         assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
-        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App A")
-        assertThat(preferenceGroup.getPreference(0).summary).isEqualTo("1 hr 30 min")
-        assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App B")
-        assertThat(preferenceGroup.getPreference(1).summary).isEqualTo("2 hr")
+        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App B")
+        assertThat(preferenceGroup.getPreference(0).summary).isEqualTo("2 hr")
+        assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App A")
+        assertThat(preferenceGroup.getPreference(1).summary).isEqualTo("1 hr 30 min")
         assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App C")
         assertThat(preferenceGroup.getPreference(2).summary)
             .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
@@ -224,9 +224,9 @@ class SupervisionManageAllAppsScreenTest {
         shadowOf(getMainLooper()).idle()
 
         assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
-        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App A")
-        assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App B")
-        assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App C")
+        assertThat(preferenceGroup.findPreference<Preference>(appA.packageName)?.order).isEqualTo(0)
+        assertThat(preferenceGroup.findPreference<Preference>(appB.packageName)?.order).isEqualTo(1)
+        assertThat(preferenceGroup.findPreference<Preference>(appC.packageName)?.order).isEqualTo(2)
     }
 
     @Test
@@ -294,6 +294,117 @@ class SupervisionManageAllAppsScreenTest {
                 .withZone(ZoneId.systemDefault())
                 .format(appB.installationTime)
         assertThat(preferenceB.summary).isEqualTo(expectedDateB)
+    }
+
+    @Test
+    fun onCreate_sortOptionTimeSpentToday_sortsByTimeSpentToday() {
+        val appD =
+            AppItemData(
+                appName = "App D",
+                icon = ColorDrawable(Color.YELLOW),
+                packageName = "com.app.d",
+                installationTime = Instant.parse("2026-01-04T00:00:00Z"),
+                policy =
+                    PackageUsagePolicy.Builder("com.app.d", PackageUsagePolicy.TYPE_BLOCKED)
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofHours(3), // High usage but blocked
+            )
+        val appE =
+            AppItemData(
+                appName = "App E",
+                icon = ColorDrawable(Color.CYAN),
+                packageName = "com.app.e",
+                installationTime = Instant.parse("2026-01-05T00:00:00Z"),
+                policy =
+                    PackageUsagePolicy.Builder("com.app.e", PackageUsagePolicy.TYPE_ALLOWED)
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofMinutes(90), // Same as App A (1.5h)
+            )
+        val appF =
+            AppItemData(
+                appName = "App F",
+                icon = ColorDrawable(Color.MAGENTA),
+                packageName = "com.app.f",
+                installationTime = Instant.parse("2026-01-06T00:00:00Z"),
+                policy =
+                    PackageUsagePolicy.Builder("com.app.f", PackageUsagePolicy.TYPE_BLOCKED)
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofHours(3), // Same as App D (3h)
+            )
+        // Insert in scrambled order to verify sorting works and is stable
+        val testApps = listOf(appB, appE, appA, appF, appD, appC)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(testApps) }
+        // Clear the ViewModelStore to force recreation of the ViewModel with the new stub
+        testFragment.viewModelStore.clear()
+
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        // Retrieve the new ViewModel instance created by onCreate
+        fragmentViewModel = ViewModelProvider(testFragment).get(ManageAllAppsViewModel::class.java)
+
+        fragmentViewModel.setSortOption(SortOption.TIME_SPENT_TODAY)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(6)
+        // Allowed apps first:
+        // 1. B (2h)
+        // 2. A (1.5h, "App A") - same time spent as E, but alphabetically first
+        // 3. E (1.5h, "App E")
+        assertThat(preferenceGroup.findPreference<Preference>(appB.packageName)?.order).isEqualTo(0)
+        assertThat(preferenceGroup.findPreference<Preference>(appA.packageName)?.order).isEqualTo(1)
+        assertThat(preferenceGroup.findPreference<Preference>(appE.packageName)?.order).isEqualTo(2)
+        // Blocked apps next:
+        // 4. D (3h, "App D") - same time spent as F, but alphabetically first
+        // 5. F (3h, "App F")
+        // 6. C (0h, "App C")
+        assertThat(preferenceGroup.findPreference<Preference>(appD.packageName)?.order).isEqualTo(3)
+        assertThat(preferenceGroup.findPreference<Preference>(appF.packageName)?.order).isEqualTo(4)
+        assertThat(preferenceGroup.findPreference<Preference>(appC.packageName)?.order).isEqualTo(5)
+    }
+
+    @Test
+    fun onCreate_sortOptionTimeSpentToday_showsTimeSummary() {
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        fragmentViewModel.setSortOption(SortOption.TIME_SPENT_TODAY)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+
+        val preferenceA = preferenceGroup.findPreference<Preference>(appA.packageName)!!
+        val preferenceB = preferenceGroup.findPreference<Preference>(appB.packageName)!!
+        val preferenceC = preferenceGroup.findPreference<Preference>(appC.packageName)!!
+
+        // App A: 1 hr 30 min
+        assertThat(preferenceA.summary).isEqualTo("1 hr 30 min")
+
+        // App B: 2 hr
+        assertThat(preferenceB.summary).isEqualTo("2 hr")
+
+        // App C: Blocked (Blocked summary should take precedence over usage duration)
+        assertThat(preferenceC.summary)
+            .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
     }
 
     @Test
