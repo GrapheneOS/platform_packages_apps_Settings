@@ -34,6 +34,7 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
@@ -156,6 +157,7 @@ public class BiometricNavigationUtilsTest {
     }
 
     @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getBiometricSettingsIntent_quietMode_returnsQuiteModeDialogIntent() {
         when(mUserManager.isQuietModeEnabled(any())).thenReturn(true);
 
@@ -166,6 +168,7 @@ public class BiometricNavigationUtilsTest {
     }
 
     @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getBiometricSettingsIntent_noQuietMode_emptyExtras_returnsSettingsIntent() {
         when(mUserManager.isQuietModeEnabled(any())).thenReturn(false);
 
@@ -176,6 +179,7 @@ public class BiometricNavigationUtilsTest {
     }
 
     @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getBiometricSettingsIntent_noQuietMode_withExtras_returnsSettingsIntent() {
         when(mUserManager.isQuietModeEnabled(any())).thenReturn(false);
 
@@ -186,6 +190,7 @@ public class BiometricNavigationUtilsTest {
     }
 
     @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getBiometricSettingsIntent_whenDisabledByAdmin_quietMode_returnsBlockedIntent() {
         when(mUserManager.isQuietModeEnabled(any())).thenReturn(true);
         final EnforcedAdmin enforcedAdmin = new EnforcedAdmin(
@@ -198,6 +203,7 @@ public class BiometricNavigationUtilsTest {
     }
 
     @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getBiometricSettingsIntent_whenDisabledByAdmin_emptyExtras_returnsBlockedIntent() {
         when(mUserManager.isQuietModeEnabled(any())).thenReturn(false);
         final EnforcedAdmin enforcedAdmin = new EnforcedAdmin(
@@ -210,6 +216,7 @@ public class BiometricNavigationUtilsTest {
     }
 
     @Test
+    @DisableFlags(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void getBiometricSettingsIntent_whenDisabledByAdmin_withExtras_returnsBlockedIntent() {
         when(mUserManager.isQuietModeEnabled(any())).thenReturn(false);
         final EnforcedAdmin enforcedAdmin = new EnforcedAdmin(
