@@ -41,6 +41,7 @@ import android.content.res.Resources;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.storage.StorageManager;
+import android.platform.test.annotations.RequiresFlagsDisabled;
 import android.platform.test.annotations.RequiresFlagsEnabled;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
@@ -266,6 +267,7 @@ public class ScreenLockPreferenceDetailsUtilsTest {
     }
 
     @Test
+    @RequiresFlagsDisabled(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void isPasswordQualityManaged_withoutAdmin_shouldReturnFalse() {
         final RestrictedLockUtils.EnforcedAdmin admin = null;
 
@@ -274,6 +276,7 @@ public class ScreenLockPreferenceDetailsUtilsTest {
     }
 
     @Test
+    @RequiresFlagsDisabled(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void isPasswordQualityManaged_passwordQualityIsManaged_shouldReturnTrue() {
         final RestrictedLockUtils.EnforcedAdmin admin = new RestrictedLockUtils.EnforcedAdmin();
 
@@ -285,6 +288,7 @@ public class ScreenLockPreferenceDetailsUtilsTest {
     }
 
     @Test
+    @RequiresFlagsDisabled(android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     public void isPasswordQualityManaged_passwordQualityIsNotManaged_shouldReturnFalse() {
         final RestrictedLockUtils.EnforcedAdmin admin = new RestrictedLockUtils.EnforcedAdmin();
 
