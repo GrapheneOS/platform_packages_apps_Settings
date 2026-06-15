@@ -78,7 +78,6 @@ public class WifiCallingSettingsTest {
 
     @Before
     public void setUp() {
-        mSetFlagsRule.enableFlags(android.telecom.flags.Flags.FLAG_TELECOM_MAINLINE_API);
         MockitoAnnotations.initMocks(this);
 
         mContext = spy(RuntimeEnvironment.application);
