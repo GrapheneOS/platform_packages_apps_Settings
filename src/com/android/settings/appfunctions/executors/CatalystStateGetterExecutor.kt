@@ -91,7 +91,7 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
                                 settingsPreferenceValueToString(details.settingsPreferenceValue)
                             DeviceStateItem(
                                 key = fullKey,
-                                purpose = fullKey,
+                                purpose = details.purpose ?: fullKey,
                                 jsonValue = "$errorPrefix$jsonValueString",
                             )
                         } else null
@@ -204,7 +204,7 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
             val item =
                 DeviceStateItem(
                     key = fullKey,
-                    purpose = fullKey,
+                    purpose = value.purpose ?: fullKey,
                     jsonValue = "$errorPrefix$jsonValueString",
                 )
             val itemResponse = DeviceStateItemResponse(deviceStateItem = item)
