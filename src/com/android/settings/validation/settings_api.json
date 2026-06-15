@@ -707,6 +707,33 @@
       "preconditions": []
     },
     {
+      "screenKey": "game_controller_list",
+      "purpose": "Allows users to view a list of connected game controllers and select one to configure its settings.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Game controller must be connected."
+      ]
+    },
+    {
+      "screenKey": "game_controller_settings",
+      "purpose": "Allows users to customize button and axis remapping for connected game controllers.",
+      "parameters": [
+        {
+          "name": "gameControllerDescriptor",
+          "type": "GameControllerDescriptor",
+          "purpose": "Which game controller to manage settings for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Game controller must be connected."
+      ]
+    },
+    {
       "screenKey": "gesture_navigation_settings_page",
       "purpose": "Allows users to configuring Gesture Navigation settings and access the Gesture Navigation Demo.",
       "parameters": [],

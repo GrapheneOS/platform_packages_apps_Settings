@@ -32,6 +32,7 @@ import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settingslib.search.SearchIndexable
 
 /** Fragment showing all currently connected game controllers. */
+// LINT.IfChange
 @SearchIndexable
 class GameControllerListFragment : DashboardFragment() {
 
@@ -143,3 +144,4 @@ class GameControllerListFragment : DashboardFragment() {
             }
     }
 }
+// LINT.ThenChange(GameControllerListApiScreen.kt)
