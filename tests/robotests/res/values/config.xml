@@ -21,4 +21,6 @@
     <bool name="config_show_connectivity_monitor">true</bool>
     <bool name="config_show_smooth_display">true</bool>
     <bool name="config_show_location_services">true</bool>
+    <bool name="config_show_top_level_device_category">true</bool>
+    <bool name="config_show_desktop_settings_reorg">true</bool>
 </resources>

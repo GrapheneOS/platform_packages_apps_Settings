@@ -1140,4 +1140,7 @@
     <!-- Whether to show the satellite connectivity toggle. This is false by default. -->
     <bool name="config_show_satellite_connectivity_toggle">false</bool>
 
+    <!-- Whether to show the reorganized Connected Devices and Device & accessories categories. -->
+    <bool name="config_show_desktop_settings_reorg">false</bool>
+
 </resources>
