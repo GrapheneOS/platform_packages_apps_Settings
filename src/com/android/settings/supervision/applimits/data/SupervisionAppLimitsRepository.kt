@@ -20,6 +20,8 @@ import android.app.ActivityManager
 import android.app.admin.DevicePolicyManager
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.SupervisionManager
+import android.app.usage.AppUsageDurationQuery
+import android.app.usage.UsageStatsManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -31,7 +33,10 @@ import android.util.Log
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.Utils as SettingsLibUtils
 import com.android.settingslib.supervision.SupervisionLog.TAG
+import java.time.Duration
 import java.time.Instant
+import java.time.LocalDate
+import java.time.ZoneId
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
@@ -48,11 +53,18 @@ interface SupervisionAppLimitsRepository {
     /** Sets a package usage policy on the device. */
     suspend fun setPolicy(policy: PackageUsagePolicy)
 
-    /** Returns app data for a specific package name and policy. */
-    suspend fun getAppData(packageName: String, policy: PackageUsagePolicy?): AppItemData?
-
     /** Returns true if the package can be disabled/blocked by parental controls. */
     suspend fun canBeDisabled(packageName: String): Boolean
+
+    /** Returns app data for a specific package name, policy, and usage duration. */
+    suspend fun getAppData(
+        packageName: String,
+        policy: PackageUsagePolicy?,
+        usageDuration: Duration = Duration.ZERO,
+    ): AppItemData?
+
+    /** Returns a map of package name to usage duration for the given time range. */
+    suspend fun getAppUsageDurations(startTime: Long, endTime: Long): Map<String, Duration>
 }
 
 class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
@@ -61,6 +73,11 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
 
     override suspend fun loadInstalledApps(): List<AppItemData> =
         withContext(Dispatchers.IO) {
+            val todayStart =
+                LocalDate.now().atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
+            val now = Instant.now().toEpochMilli()
+            val usageDurations = getAppUsageDurations(todayStart, now)
+
             val policies = getPolicies()
             val policiesMap = policies.associateBy { it.getPackageName() }
 
@@ -80,7 +97,15 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                 }
             }
             packageNames
-                .map { packageName -> async { getAppData(packageName, policiesMap[packageName]) } }
+                .map { packageName ->
+                    async {
+                        getAppData(
+                            packageName,
+                            policiesMap[packageName],
+                            usageDurations[packageName] ?: Duration.ZERO,
+                        )
+                    }
+                }
                 .awaitAll()
                 .filterNotNull()
         }
@@ -97,6 +122,7 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
     override suspend fun getAppData(
         packageName: String,
         policy: PackageUsagePolicy?,
+        usageDuration: Duration,
     ): AppItemData? =
         withContext(Dispatchers.IO) {
             val packageManager = context.packageManager
@@ -113,6 +139,7 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                     installationTime = Instant.ofEpochMilli(packageInfo.firstInstallTime),
                     policy = policy,
                     isSystemApp = packageInfo.applicationInfo?.isSystemApp ?: false,
+                    usageDuration = usageDuration,
                 )
             } catch (e: Exception) {
                 Log.e(TAG, "Error getting app info for package: $packageName", e)
@@ -198,6 +225,35 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                         UserManager.DISALLOW_APPS_CONTROL,
                         UserHandle.getUserHandleForUid(app.uid),
                     ) == true
+        }
+
+    override suspend fun getAppUsageDurations(
+        startTime: Long,
+        endTime: Long,
+    ): Map<String, Duration> =
+        withContext(Dispatchers.IO) {
+            if (!android.app.supervision.flags.Flags.enableSupervisionPackageUsageApis()) {
+                return@withContext emptyMap()
+            }
+            val usageStatsManager =
+                context.getSystemService(UsageStatsManager::class.java)
+                    ?: return@withContext emptyMap()
+            try {
+                val query =
+                    AppUsageDurationQuery.Builder(
+                            startTime,
+                            endTime,
+                            UsageStatsManager.INTERVAL_DAILY,
+                        )
+                        .build()
+                val durations = usageStatsManager.queryAppUsageDuration(query)
+                durations.associate {
+                    it.packageName to Duration.ofMillis(it.totalUsageDurationMillis)
+                }
+            } catch (e: Exception) {
+                Log.e(TAG, "Error querying app usage duration", e)
+                emptyMap()
+            }
         }
 
     companion object {

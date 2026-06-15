@@ -565,7 +565,7 @@ class SupervisionAppLimitEditorScreenTest {
                 isSystemApp = isSystemApp,
             )
         mockRepository.stub {
-            onBlocking { getAppData(eq(testPackageName), anyOrNull()) } doReturn app
+            onBlocking { getAppData(eq(testPackageName), anyOrNull(), any()) } doReturn app
             onBlocking { canBeDisabled(eq(testPackageName)) } doReturn canBeDisabled
         }
     }
