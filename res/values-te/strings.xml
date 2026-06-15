@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"పాస్‌వర్డ్ (ఆప్షనల్)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"పాస్‌వర్డ్ చెల్లదు"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"పాస్‌వర్డ్‌ను చూపండి"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"పాస్‌వర్డ్‌ను చూపవద్దు"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 GHz బ్యాండ్"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0 GHz బ్యాండ్‌కి ప్రాధాన్యత"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP సెట్టింగ్‌లు"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"సైజ్ ఆప్షన్‌లు"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"స్టయిల్ ఆప్షన్‌లు"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM లాక్ సెట్టింగ్‌లు"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM ప్రొటెక్షన్"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM లాక్"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM ప్రొటెక్షన్"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"మీరు మీ SIM కార్డ్‌ను PINతో ప్రొటెక్ట్ చేసుకోవచ్చు, దీనివల్ల ఈ డివైజ్ నుండి తీసివేసినప్పుడు దాన్ని ఎవరూ ఉపయోగించలేరు"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"ఈ డివైజ్ నుండి eSIMను తీసివేయడం సాధ్యపడదు"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"మీరు PINతో మీ SIM కార్డ్‌ను ప్రొటెక్ట్ చేసినప్పుడు, మీరు మీ డివైజ్‌ను రీస్టార్ట్ చేసినా, ఫ్యాక్టరీ రీసెట్ చేసినా లేదా డివైజ్ నుండి కార్డ్‌ను తీసివేసినా అది ఆటోమేటిక్‌గా లాక్ అవుతుంది.\n\neSIMను కేవలం మాన్యువల్ అన్‌లాక్ ద్వారా మాత్రమే సురక్షితం చేయవచ్చు.\n\nమీ SIM లాక్ అయి ఉన్నప్పటికీ ఎమర్జెన్సీ కాల్స్ చేసుకోవచ్చు."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIMను లాక్ చేయండి"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PINను మార్చండి"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"మీ SIM కార్డ్ కోసం కొత్త PINను సెట్ చేయండి"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM కార్డ్‌ PIN"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIMను లాక్ చేయండి"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIMను అన్‌లాక్ చేయండి"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"సిమ్ పిన్"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4 నుండి 8 నంబర్‌లు ఉండే PIN టైప్ చేయండి"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PINలు మ్యాచ్ కాలేదు"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"SIM కార్డ్‌ PIN విజయవంతంగా మార్చబడింది"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"PINని నిలిపివేయడం సాధ్యం కాదు."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PINను ఆరంభించడం సాధ్యం కాదు."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"సరే"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"రద్దు చేయండి"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM లాక్ ప్రొటెక్షన్ మోడ్"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM ప్రొటెక్షన్ సెట్టింగ్‌లు"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN అవసరం"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN అవసరం"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android ద్వారా మేనేజ్ అవుతోంది"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android ద్వారా మేనేజ్ కావడం లేదు"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ఎన్‌రోల్‌మెంట్ విజయవంతమైంది"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"ఎన్‌రోల్‌మెంట్ విఫలమైంది"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PINను చూడండి"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"మీ డివైజ్ ద్వారా సెట్ చేసిన PINను చూడండి"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"మీ SIM ఇప్పుడు సురక్షితంగా ఉంది"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"మీ SIM, PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>తో సురక్షితంగా ఉంది.\n\nమీరు SIM ప్రొటెక్షన్ సెట్టింగ్‌లలో ఎప్పుడైనా ఈ PINను చూడవచ్చు."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PINను పొందడంలో విఫలమైంది"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ద్వారా మేనేజ్ అయ్యే SIM PIN"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM లాక్ ఆఫ్ చేయడానికి PIN ఎంటర్ చేయండి"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"క్యారియర్ డిఫాల్ట్ వాడండి"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM రక్షణ మోడ్‌ను ఎంచుకోండి"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"మాన్యువల్ అన్‌లాక్"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"మీరు ఒక SIM PINను సెట్ చేసి, మీ SIM కార్డ్‌ను అన్‌లాక్ చేయడానికి దాన్ని ఎంటర్ చేయండి"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ఆటోమేటిక్ అన్‌లాక్"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"మీరు డివైజ్‌ను అన్‌లాక్ చేసినప్పుడు, మీ డివైజ్ ఒక SIM PINను సెట్ చేసి, SIM కార్డ్‌ను అన్‌లాక్ చేస్తుంది"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"కొత్త SIM PINను సెట్ చేయండి"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN తప్పనిసరిగా 4 నుండి 8 అంకెలను కలిగి ఉండాలి"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"మీ SIM PINను మళ్లీ ఎంటర్ చేయండి"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"స్పీచ్"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"స్పీచ్"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"స్పీచ్ రికగ్నిషన్‌ &amp; అవుట్‌పుట్‌ కంట్రోల్స్"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"కర్సర్ స్పీడ్"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"కర్సర్ సైజ్"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"కర్సర్ స్కేల్‌ను తగ్గించండి"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"ఫోన్ ఛార్జ్ అవుతున్నప్పుడు బ్యాటరీ వినియోగాన్ని, స్క్రీన్ టైమ్‌ను కొలవడం జరగదు"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"యాప్ బ్యాటరీ వినియోగం"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"వినియోగ వివరాలు"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"అనుకూల"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"ఇప్పుడే ఆన్ చేయండి"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"ఆఫ్ చేయండి"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> మోడ్‌ను అనుమతించండి"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"మోడ్ కనుగొనబడలేదు"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"అంతరాయాలను పరిమితం చేయండి"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"అంతరాయాలను, పరధ్యానాలను బ్లాక్ చేయండి"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ఎడిట్"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"షెడ్యూళ్లు"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"షెడ్యూల్"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"మోడ్ సెట్టింగ్‌లు"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"ఈవెంట్ షెడ్యూల్"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"ఈ ఈవెంట్‌ల సమయంలో ఆన్ చేయండి"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"ఆహ్వానానికి రిప్లయి ఏమిటి"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"న్యూస్ లెటర్‌లు, సిఫార్సు చేసిన మీడియా, మరెన్నో"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"ప్రస్తుతం అన్ని యాప్స్, నోటిఫికేషన్ ఆర్గనైజర్‌ను ఉపయోగిస్తున్నాయి"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AIతో మేనేజ్ చేయండి"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"స్టేటస్ బార్"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"స్టేటస్ బార్‌లో సిస్టమ్, నోటిఫికేషన్ చిహ్నాలను కంట్రోల్ చేయండి"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"నోటిఫికేషన్ సారాంశాలు"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"పొడవైన మెసేజ్‌లకు క్విక్ రీక్యాప్‌లను పొందండి"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"నోటిఫికేషన్ సారాంశాలను ఉపయోగించండి"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"కాంతి మిణుకుమిణుకు అనేలా ఉంచు"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"గోప్యత"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"లాక్ స్క్రీన్‌ను స్కిప్ చేయండి"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"అన్‌లాక్ చేశాక, చివరిగా ఉపయోగించిన స్క్రీన్‌కు వెళ్లండి. లాక్ స్క్రీన్‌లో నోటిఫికేషన్‌లు కనిపించవు. వాటిని చూడటానికి పై నుండి కిందికి స్వైప్ చేయండి."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"లాక్ స్క్రీన్, లాక్ స్క్రీన్, దాటవేయి, బైపాస్"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"వర్క్ ప్రొఫైల్ లాక్ అయినప్పుడు"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"లాక్ స్క్రీన్ నోటిఫికేషన్ మినిమలిజం"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"క్యాలెండర్ ఈవెంట్‌లు"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"నిద్రించే సమయ రొటీన్"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"డ్రైవింగ్‌లో ఉన్నప్పుడు"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"ట్రాన్సిట్‌లో ఉన్నప్పుడు"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"యాప్ సెట్టింగ్‌లు"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g>లో సమాచారం, సెట్టింగ్‌లు"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> ద్వారా మేనేజ్ చేయబడుతోంది"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"దృష్టి సారించేందుకు మీ డివైజ్ నుండి వచ్చే పరధ్యానాలను లేదా అంతరాయాలను బ్లాక్ చేయండి"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"నిశ్శబ్ద వాతావరణం కోసం అన్ని పరధ్యానాలను తొలగించండి"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"వేర్వేరు యూజర్‌ల కోసం డివైజ్‌ ఎక్స్‌పీరియన్స్‌లను, సెట్టింగ్‌లను వ్యక్తిగతీకరించండి"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"వాల్యూమ్ సర్దుబాటు, బ్లూటూత్, మరిన్నింటి వంటి ఆటోమేటిక్ ఫీచర్‌లతో మీ పబ్లిక్ ట్రాన్స్‌పోర్ట్ రైడ్‌ను ఆస్వాదించండి"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"అంతరాయాలను సాధ్యమైనంతగా తగ్గించండి. ముఖ్యమైన వ్యక్తులు, యాప్‌లు మాత్రమే మిమ్మల్ని కాంటాక్ట్ చేసేందుకు అనుమతించండి"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"రెగ్యులర్ షెడ్యూల్‌ను ఫాలో అయ్యే మోడ్‌ను సెట్ చేయండి"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"రోజువారీ ఈవెంట్‌లతో మీ డివైజ్‌ను సింక్‌లో ఉంచండి"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"మీ దృష్టిని కంట్రోల్ చేయండి"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"హెచ్చరిక"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"మూసివేయండి"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"ఫీడ్‌బ్యాక్‌ను పంపండి"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"నిర్వాహకుల పిన్‌ని నమోదు చేయండి"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ఆన్‌లో ఉంది"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ఆఫ్‌‌లో ఉంది"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"సర్టిఫై అయింది"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"సర్టిఫై చేయబడలేదు"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ అయింది, కాబట్టి ఇది, Google, ఇంకా Play Store నుండి యాప్‌లను సురక్షితంగా రన్ చేయగలదు."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"మీ డివైజ్ Play Protect సర్టిఫైడ్ కాదు, దీనివల్ల సెక్యూరిటీ ముప్పుల నుండి రక్షణ ఉండకపోవచ్చు."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"బిల్డ్ నంబర్"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"విస్తృతంగా డిస్ట్రిబ్యూట్ అయింది"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"అంతగా వాడుకలో లేదు"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"మీ డివైజ్‌లోని Android వెర్షన్‌ను చాలా ఇతర డివైజ్‌లు ఉపయోగిస్తున్నాయి. విస్తృతంగా అందుబాటులో ఉన్న బిల్డ్‌లు మరింత సురక్షితంగా ఉండే అవకాశం ఉంది."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"మీరు ఉపయోగిస్తున్న ఈ నిర్దిష్ట Android వెర్షన్ చాలా తక్కువ డివైజ్‌ల్లో మాత్రమే ఉంది. ఇటీవలి సాఫ్ట్‌వేర్ అప్‌డేట్‌లు, అనుకూల సాఫ్ట్‌వేర్ లేదా మీ డివైజ్‌లో ఉన్న పాత వెర్షన్ కారణంగా ఇలా జరిగి ఉండవచ్చు. మీ Android వెర్షన్‌ అప్‌డేట్ అయ్యి ఉండేలా చూసుకోవడానికి మీ డివైజ్‌ను అప్‌డేట్ చేయండి."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"బూట్‌లోడర్"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"లాక్ అయింది"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"అన్‌లాక్ చేయబడింది"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"స్వీయ సంతకం గలది"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"స్వీయ సంతకం గల బూట్ స్టేట్ అనేది అధికారిక తయారీదారు కీకి బదులుగా అనుకూల కీతో సంతకం చేసిన ఆపరేటింగ్ సిస్టమ్‌ను సూచిస్తుంది. మీరు ఇన్‌స్టాల్ చేసిన అనుకూల సాఫ్ట్‌వేర్‌కు ఇది సాధారణం, కానీ మీరు వ్యక్తిగతంగా దాన్ని ప్రామాణీకరించకపోతే ప్రమాదాలు జరిగే అవకాశం ఉంది."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"వెరిఫై చేయనిది"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"వెరిఫై చేయని బూట్ స్టేట్ అంటే మీ డివైజ్ బూట్‌లోడర్ అన్‌లాక్ చేశారని అర్థం. అన్‌లాక్ చేసిన బూట్‌లోడర్ వల్ల సిస్టమ్ సాఫ్ట్‌వేర్‌లో మార్పులు చేసే వీలుంటుంది, దీనివల్ల మీ డేటాకు సెక్యూరిటీ ముప్పులు ఎదురయ్యే ప్రమాదం మరింత పెరుగుతుంది."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"విఫలమైంది"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"బూట్ స్టేట్ విఫలమైతే, మీ డివైజ్ సాఫ్ట్‌వేర్ మారిందని లేదా ట్యాంపర్ అయిందని అర్థం. దీనివల్ల మీ డివైజ్ సాధారణంగా స్టార్ట్ కాకపోవచ్చు లేదా మీ డేటాకు సరైన రక్షణ ఉండకపోవచ్చు."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"వేరొక డివైజ్‌తో వెరిఫై చేయండి"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"వెరిఫై చేయబడిన బూట్ హ్యాష్"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"మీరు నమ్మదగిన మరొక డివైజ్‌ను ఉపయోగించి, మీ Android వెర్షన్ అసలైనదో కాదో డబుల్-చెక్ చేసుకోవచ్చు."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"మీ Wi-Fiని లేదా మొబైల్ నెట్‌వర్క్‌ను చెక్ చేసి, మళ్లీ ట్రై చేయండి"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"మీ డివైజ్‌ను వెరిఫై చేయడం సాధ్యపడదు"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"తర్వాత మళ్లీ ట్రై చేయండి, లేదా సమస్య కొనసాగితే మీ డివైజ్ తయారీదారుని సంప్రదించండి"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"మీకు అవసరమైనవి"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"బ్రౌజర్ ఉన్న మరొక డివైజ్"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"మీరు విశ్వసించే కంప్యూటర్, టాబ్లెట్ లేదా ఫోన్‌ను ఉపయోగించండి."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"వెరిఫికేషన్ పూర్తయింది"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"దిగువున ఉన్న డివైజ్ సమాచారాన్ని మీ ఇతర డివైజ్‌లోని సమాచారంతో పోల్చి, అవి రెండూ మ్యాచ్ అయ్యేటట్లు చూసుకోండి."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"రెండు డివైజ్‌లలోని సమాచారం మ్యాచ్ అవ్వకపోతే, ఈ డివైజ్ భద్రతాపరమైన రిస్క్‌లు ఉన్న సురక్షితం కాని Android వెర్షన్‌ను ఉపయోగిస్తుండవచ్చు."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ఈ వర్క్ ప్రొఫైల్‌ను మేనేజ్ చేస్తున్నది:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"మేనేజ్ చేస్తున్నది: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ఆటోమేటిక్‌గా తెరవండి"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"అనుమతి (పర్మిషన్) మేనేజర్"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"లొకేషన్ కోసం డేటా షేరింగ్ అప్‌డేట్‌లు"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"మీ లొకేషన్ డేటాను షేర్ చేసే విధానాన్ని మార్చిన యాప్‌లను రివ్యూ చేయండి"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"ఏజెంట్‌లు"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"యాప్‌లలో సమాచారాన్ని యాక్సెస్ చేయగల లేదా చర్యలు తీసుకోగల ఏజెంట్‌లు"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"యాప్ యాక్సెస్"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"యాప్‌లలోని సమాచారాన్ని యాక్సెస్ చేయడానికి లేదా వాటిలో చర్యలు తీసుకోవడానికి ఈ ఏజెంట్‌ను అనుమతించండి"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"ఏజెంట్ యాక్సెస్"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"ఈ యాప్‌లోని సమాచారాన్ని యాక్సెస్ చేయగల లేదా దానిలో చర్యలు తీసుకోగల ఏజెంట్‌లు"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"సక్రియం చేయడానికి నొక్కండి"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"డివైజ్‌ను మేల్కొల్పడానికి స్క్రీన్‌పై ఎక్కడైనా డబుల్ ట్యాప్ చేయండి"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"లింక్‌లను తెరవడం"</string>
@@ -4721,7 +4736,7 @@
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"అన్ని ఫైళ్లను యాక్సెస్ చేయగలవు"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"స్క్రీన్ ఆటోమేషన్"</string>
     <string name="computer_control_automation_page_summary" msgid="262882368989620318">"టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి స్క్రీన్ కంటెంట్‌ను చూడటానికి, ఇంటరాక్ట్ అవ్వడానికి డిజిటల్ అసిస్టెంట్‌లను అనుమతించండి"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"యాప్‌ను మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా సెట్ చేసినప్పుడు, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి మీరు అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను అది చూడగలదు, దానితో ఇంటరాక్ట్ అవ్వగలదు."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"ఒక యాప్‌ను మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా సెట్ చేసినప్పుడు, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి మీరు అనుమతించిన యాప్‌ల స్క్రీన్ కంటెంట్‌ను అది చూడగలదు, దానితో ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్"</string>
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"ఇతర డిజిటల్ అసిస్టెంట్‌లు"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"డిజిటల్ అసిస్టెంట్‌లు"</string>
@@ -6222,10 +6237,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"యాప్‌లను వాటి కంటెంట్‌కు సంబంధించి మెచ్యూరిటీ ఆధారంగా ఫిల్టర్ చేయండి"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ప్రతి స్టోర్ కంటెంట్‌ను వేర్వేరుగా రేట్ చేస్తుంది. స్టోర్‌లను బట్టి యాప్ రేటింగ్ మారవచ్చు."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"కంటెంట్ రేటింగ్‌ల ఆధారంగా యాప్‌లను ఫిల్టర్ చేయండి"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"యాప్ స్టోర్‌లు ఏవీ ఎనేబుల్ చేసి లేవు"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"ఈ డివైజ్‌లో యాప్ స్టోర్‌లు ఏవీ ఎనేబుల్ చేసి లేవు, కాబట్టి కంటెంట్ కోసం యాప్ స్టోర్ ఫిల్టర్‌లు అందుబాటులో లేవు. కంటెంట్ ఫిల్టర్‌లను సెట్ చేయడానికి, సెట్టింగ్‌లు &gt; యాప్‌లలో యాప్ స్టోర్‌లను మళ్లీ ఎనేబుల్ చేయండి"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"యాప్‌లపై పరిమితులు"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"పేరు"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ఇటీవల ఇన్‌స్టాల్ చేసినవి"</string>
@@ -6237,8 +6250,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"మీరు ఈ యాప్‌ను బ్లాక్ చేస్తే, Android, ఇతర యాప్‌లు ఇకపై ఉద్దేశించిన రీతిలో పని చేయకపోవచ్చు. ఈ యాప్ ఈ డివైజ్‌లో ప్రీ-ఇన్‌స్టాల్ చేసి, అందించినందున మీరు దీనిని తొలగించలేరని గుర్తుంచుకోండి. బ్లాక్ చేయడం ద్వారా, మీరు ఈ యాప్‌ను ఆఫ్ చేసి, మీ డివైజ్‌లో దానిని దాచవచ్చు."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"యాప్ బ్లాక్ చేయండి"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"రద్దు చేయండి"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"యాప్ వివరాలు"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"వెబ్ కంటెంట్ ఫిల్టర్‌లు"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"వెబ్‌సైట్ ఫిల్టర్‌లు, సైట్‌లను బ్లాక్ చేయండి, బ్రౌజర్ ఫిల్టర్‌లు, అందరికీ తగని సైట్‌లను బ్లాక్ చేయండి, సైట్‌లను ఫిల్టర్ చేయండి, సెర్చ్ ఫలితాలను బ్లాక్ చేయండి, అందరికీ తగని సెర్చ్ ఫలితాలను ఫిల్టర్ చేయండి, కంటెంట్ పరిమితులు"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"వెబ్‌సైట్‌లు"</string>
@@ -6392,30 +6404,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"మీ ఇన్‌పుట్ డివైజ్(ల)ను యాక్సెస్ చేయడానికి యాప్‌ను అనుమతించండి"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"మీ ఇన్‌పుట్ డివైజ్‌ల ప్రవర్తనను మార్చడానికి ఈ యాప్‌ను అనుమతించండి. అనుమతి ఇచ్చినట్లయితే, మీకు తెలియకుండానే ప్రమాదకరమైన చర్యలను నిర్వహించేందుకు ఇది కీలను లేదా బటన్‌లను మార్చవచ్చు."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"కీబోర్డ్, మౌస్, పెరిఫెరల్, అనుకూలంగా మార్చడం"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"యాప్ లాక్"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"అనధికారిక యాక్సెస్‌ను నివారించడానికి యాప్‌లను వేగంగా లాక్ చేయండి"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"యాప్ లాక్, యాప్‌లను లాక్ చేయడం, సురక్షితమైన యాప్‌లు"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను మీ PINతో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను మీ ప్యాటర్న్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను మీ పాస్‌వర్డ్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను వేలిముద్ర అన్‌లాక్ లేదా మీ PINతో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను వేలిముద్ర అన్‌లాక్ లేదా మీ ప్యాటర్న్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను వేలిముద్ర అన్‌లాక్ లేదా మీ పాస్‌వర్డ్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను ఫేస్ అన్‌లాక్ లేదా మీ PINతో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను ఫేస్ అన్‌లాక్ లేదా మీ ప్యాటర్న్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను ఫేస్ అన్‌లాక్ లేదా మీ పాస్‌వర్డ్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను వేలిముద్ర అన్‌లాక్, ఫేస్ అన్‌లాక్ లేదా మీ PINతో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను వేలిముద్ర అన్‌లాక్, ఫేస్ అన్‌లాక్ లేదా మీ ప్యాటర్న్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను వేలిముద్ర అన్‌లాక్, ఫేస్ అన్‌లాక్ లేదా మీ పాస్‌వర్డ్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"మీ సెక్యూరిటీ కోసం, లాక్ చేసిన యాప్‌ను మీ బయోమెట్రిక్ డేటా లేదా స్క్రీన్ లాక్‌తో మీరు మాత్రమే యాక్సెస్ చేయగలరు"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"యాప్ లాక్‌కు యాప్‌లు ఏవీ సపోర్ట్ చేయడం లేదు"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"ລະຫັດຜ່ານ (ບໍ່ບັງຄັບ)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"ສະແດງລະຫັດຜ່ານ"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"ເຊື່ອງລະຫັດຜ່ານ"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"ຄື້ນ 2.4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"ເລືອກຄື້ນຄວາມຖີ່ 5.0 GHz ກ່ອນ"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"ຕັ້ງຄ່າ IP"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"ຕົວເລືອກຂະໜາດ"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"ຕົວເລືອກຮູບແບບ"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"ການຕັ້ງຄ່າການລັອກຊິມ"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"ການປົກປ້ອງຊິມ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"ການລັອກຊິມ"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"ການປົກປ້ອງຊິມ"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"ທ່ານສາມາດປົກປ້ອງຊິມກາດຂອງທ່ານໄດ້ດ້ວຍ PIN, ເພື່ອບໍ່ໃຫ້ຜູ້ອື່ນນຳໄປໃຊ້ໄດ້ຫາກເອົາຊິມກາດອອກຈາກອຸປະກອນເຄື່ອງນີ້"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"ບໍ່ສາມາດລຶບ eSIM ອອກຈາກອຸປະກອນເຄື່ອງນີ້ໄດ້"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"ເມື່ອທ່ານປົກປ້ອງຊິມກາດຂອງທ່ານດ້ວຍ PIN, ລະບົບຈະລັອກໂດຍອັດຕະໂນມັດເມື່ອທ່ານຣີສະຕາດ ຫຼື ຣີເຊັດອຸປະກອນຂອງທ່ານເປັນຄ່າຈາກໂຮງງານ ຫຼື ເອົາຊິມກາດອອກຈາກອຸປະກອນຂອງທ່ານ.\n\neSIM ສາມາດໄດ້ຮັບການປົກປ້ອງໂດຍໃຊ້ການປົດລັອກດ້ວຍຕົນເອງເທົ່ານັ້ນ.\n\nການໂທສຸກເສີນຈະນຳໃຊ້ໄດ້ເຖິງແມ່ນວ່າຊິມຂອງທ່ານຈະລັອກຢູ່."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ລັອກຊິມ"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"ປ່ຽນລະຫັດ PIN ຂອງ SIM"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"ຕັ້ງຄ່າ PIN ໃໝ່ສຳລັບຊິມກາດຂອງທ່ານ"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"ລະຫັດ PIN ຂອງ SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"ລັອກຊິມ"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"ປົດລັອກຊິມ"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM PIN"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"ພິມລະຫັດ PIN ທີ່ມີ 4 ຫາ 8 ຕົວເລກ"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"ລະຫັດ PIN ບໍ່ກົງກັນ"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"ລະຫັດ PIN ຂອງ SIM ຖືກປ່ຽນສຳເລັດແລ້ວ"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"ບໍ່ສາມາດປິດການນຳໃຊ້ PIN ໄດ້."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"ບໍ່ສາມາດເປີດການນຳໃຊ້ PIN ໄດ້."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"ຕົກລົງ"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ຍົກເລີກ"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"ໂໝດການປ້ອງກັນການລັອກຊິມ"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"ການຕັ້ງຄ່າການປົກປ້ອງຊິມ"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"ຕ້ອງໃຊ້ PIN ຂອງຊິມ"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ຕ້ອງໃຊ້ PIN ຂອງ eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"ຈັດການໂດຍ Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"ບໍ່ໄດ້ຈັດການໂດຍ Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ລົງທະບຽນສຳເລັດ"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"ລົງທະບຽນບໍ່ສຳເລັດ"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"ເບິ່ງ PIN ຂອງຊິມ"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"ເບິ່ງ PIN ທີ່ອຸປະກອນຂອງທ່ານຕັ້ງໄວ້"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"ຕອນນີ້ຊິມຂອງທ່ານໄດ້ຮັບການປົກປ້ອງແລ້ວ"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"ຊິມຂອງທ່ານໄດ້ຮັບການປົກປ້ອງດ້ວຍ PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nທ່ານສາມາດເບິ່ງ PIN ໄດ້ທຸກເວລາໃນການຕັ້ງຄ່າການປົກປ້ອງຊິມ."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ຮັບ PIN ບໍ່ສຳເລັດ"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ຕ້ອງມີ PIN ເພື່ອໃຊ້ໂທລະສັບ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN ຂອງຊິມທີ່ຈັດການໂດຍ Android"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"ລະບຸ PIN ເພື່ອປິດການລັອກຊິມ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ໃຊ້ຄ່າເລີ່ມຕົ້ນຂອງຜູ້ໃຫ້ບໍລິການ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"ເລືອກໂໝດການປົກປ້ອງຊິມ"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ປົດລັອກດ້ວຍຕົນເອງ"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"ທ່ານຕັ້ງຄ່າ PIN ຂອງຊິມ ແລະ ລະບຸເພື່ອປົດລັອກຊິມກາດຂອງທ່ານ"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ປົດລັອກອັດຕະໂນມັດ"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"ອຸປະກອນຂອງທ່ານຈະຕັ້ງຄ່າ PIN ຂອງຊິມ ແລະ ປົດລັອກຊິມກາດເມື່ອທ່ານປົດລັອກອຸປະກອນ"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ຕັ້ງຄ່າ PIN ໃໝ່ຂອງຊິມ"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN ຂອງຊິມຕ້ອງເປັນ 4 ຫາ 8 ຕົວເລກ"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ລະບຸ PIN ຂອງຊິມຂອງທ່ານອີກຄັ້ງ"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"ສຽງເວົ້າ"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"ສຽງເວົ້າ"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"ຄວບຄຸມການຈຳແນກສຽງເວົ້າ ແລະ ເອົ້າພຸດ"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"ຄວາມໄວຂອງເຄີເຊີ"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"ຂະໜາດຂອງເຄີເຊີ"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"ຫຼຸດຂະໜາດຂອງເຄີເຊີ"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"ລະບົບຈະບໍ່ວັດແທກການໃຊ້ແບັດເຕີຣີ ແລະ ເວລາໜ້າຈໍໃນລະຫວ່າງທີ່ກຳລັງສາກໂທລະສັບ"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"ການໃຊ້ແບັດເຕີຣີຂອງແອັບ"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"ໃຊ້ລາຍລະອຽດ"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"ກຳນົດເອງ"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"ເປີດຕອນນີ້ເລີຍ"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"ປິດ"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"ອະນຸຍາດໂໝດ <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"ບໍ່ພົບໂໝດ"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"ຈຳກັດການລົບກວນ"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"ບລັອກສິ່ງລົບກວນ ແລະ ສິ່ງທີ່ເຮັດໃຫ້ເສຍສະມາທິ"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ແກ້ໄຂ"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ການກຳນົດເວລາ"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ກຳນົດເວລາ"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"ການຕັ້ງຄ່າໂໝດ"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"ກຳນົດການຂອງນັດໝາຍ"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"ເປີດໃນລະຫວ່າງນັດໝາຍສຳລັບ"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"ເມື່ອການຕອບກັບຄຳເຊີນເປັນ"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"ຈົດໝາຍຂ່າວ, ສື່ທີ່ແນະນຳ ແລະ ອື່ນໆ"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"ແອັບທັງໝົດກຳລັງໃຊ້ຕົວຈັດການແຈ້ງເຕືອນຢູ່"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"ຈັດການດ້ວຍ AI"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"ແຖບສະຖານະ"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"ຄວບຄຸມໄອຄອນລະບົບ ແລະ ການແຈ້ງເຕືອນຢູ່ແຖບສະຖານະ"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"ສະຫຼຸບການແຈ້ງເຕືອນ"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"ຮັບສະຫຼຸບຂໍ້ຄວາມຍາວໆຢ່າງວ່ອງໄວ"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"ໃຊ້ສະຫຼຸບການແຈ້ງເຕືອນ"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"ກະພິບໄຟ"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"ຄວາມເປັນສ່ວນຕົວ"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"ຂ້າມໜ້າຈໍລັອກ"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"ຫຼັງຈາກປົດລັອກແລ້ວ, ໃຫ້ເຂົ້າໄປໜ້າຈໍທີ່ໃຊ້ຫຼ້າສຸດໂດຍກົງ. ການແຈ້ງເຕືອນຈະບໍ່ສະແດງຢູ່ໜ້າຈໍລັອກ. ປັດລົງຈາກເທິງສຸດເພື່ອເບິ່ງການແຈ້ງເຕືອນ."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"ໜ້າຈໍລັອກ, ຂ້າມ, ອ້ອມ"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"ເມື່ອລັອກໂປຣໄຟລ໌ບ່ອນເຮັດວຽກ"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"ການແຈ້ງເຕືອນແບບຮຽບງ່າຍຢູ່ໜ້າຈໍລັອກ"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"ນັດໝາຍປະຕິທິນ"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"ສິ່ງທີ່ເຮັດປະຈຳໃນເວລານອນ"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ໃນຂະນະຂັບລົດ"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"ໃນລະຫວ່າງການໂດຍສານ"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"ການຕັ້ງຄ່າແອັບ"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"ຂໍ້ມູນ ແລະ ການຕັ້ງຄ່າໃນ <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"ຈັດການໂດຍ <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"ບລັອກສິ່ງລົບກວນ ຫຼື ສິ່ງຂັດຈັງຫວະຈາກອຸປະກອນຂອງທ່ານເພື່ອໃຫ້ມີສະມາທິຫຼາຍຂຶ້ນ"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"ກຳຈັດສິ່ງລົບກວນທັງໝົດເພື່ອສະພາບແວດລ້ອມທີ່ງຽບສະຫງົບ"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"ປັບແຕ່ງປະສົບການໃນການໃຊ້ອຸປະກອນ ແລະ ການຕັ້ງຄ່າສຳລັບຜູ້ໃຊ້ທີ່ແຕກຕ່າງກັນໃຫ້ເປັນແບບສ່ວນຕົວ"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"ນັ່ງລົດໂດຍສານໄດ້ຢ່າງເພີດເພີນດ້ວຍຄຸນສົມບັດອັດຕະໂນມັດ ເຊັ່ນ: ການປັບລະດັບສຽງ, Bluetooth ແລະ ອື່ນໆ"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"ຫຼຸດການລົບກວນໂດຍການອະນຸຍາດສະເພາະບຸກຄົນ ແລະ ແອັບທີ່ສຳຄັນເທົ່ານັ້ນໃນການຕິດຕໍ່ຫາທ່ານ"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"ຕັ້ງຄ່າໂໝດທີ່ເປັນໄປຕາມກຳນົດເວລາປົກກະຕິ"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"ຊິ້ງອຸປະກອນຂອງທ່ານກັບນັດໝາຍປະຈຳວັນຂອງທ່ານ"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"ຄວບຄຸມຄວາມສົນໃຈຂອງທ່ານ"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"ຄໍາເຕືອນ"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"ປິດ"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"ສົ່ງຄຳຕິຊົມ"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"ໃສ່ລະຫັດ PIN ຜູ້ເບິ່ງແຍງລະບົບ"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ເປີດ"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ປິດ"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ຜ່ານການຮັບຮອງ"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ບໍ່ຜ່ານການຮັບຮອງ"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ອຸປະກອນນີ້ຜ່ານການທົດສອບຄວາມເຂົ້າກັນໄດ້ກັບ Android ແລະ ສາມາດໃຊ້ແອັບຈາກ Google ແລະ Play Store ໄດ້ຢ່າງປອດໄພ."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"ອຸປະກອນຂອງທ່ານບໍ່ໄດ້ຮັບການຮັບຮອງ Play Protect ແລະ ອາດບໍ່ມີການປ້ອງກັນໄພຄຸກຄາມດ້ານຄວາມປອດໄພ."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ໝາຍເລກຮຸ່ນ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງ"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ບໍ່ຄ່ອຍມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງ"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"ອຸປະກອນອື່ນໆອີກຫຼາກຫຼາຍໃຊ້ Android ເວີຊັນໃນອຸປະກອນຂອງທ່ານ. ຮຸ່ນທີ່ມີການນຳໃຊ້ຢ່າງກວ້າງຂວາງມີແນວໂນ້ມທີ່ຈະປອດໄພຫຼາຍກວ່າ."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"ອຸປະກອນຫຼາຍເຄື່ອງບໍ່ໄດ້ໃຊ້ Android ເວີຊັນທີ່ສະເພາະຂອງທ່ານ. ເຊິ່ງອາດເກີດຈາກການອັບເດດຊອບແວຫຼ້າສຸດ, ຊອບແວທີ່ກຳນົດເອງ ຫຼື ເວີຊັນເກົ່າໃນອຸປະກອນຂອງທ່ານ. ອັບເດດອຸປະກອນຂອງທ່ານເພື່ອໃຫ້ Android ຂອງທ່ານເປັນເວີຊັນຫຼ້າສຸດຢູ່ສະເໝີ."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ລັອກຢູ່"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ປົດລັອກຢູ່"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ເຊັນດ້ວຍຕົນເອງ"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ສະຖານະການເປີດເຄື່ອງແບບເຊັນດ້ວຍຕົນເອງຈະລະບຸລະບົບປະຕິບັດການທີ່ເຊັນດ້ວຍກະແຈທີ່ກຳນົດເອງແທນທີ່ຈະເປັນກະແຈຂອງຜູ້ຜະລິດຢ່າງເປັນທາງການ. ເຊິ່ງເປັນເລື່ອງປົກກະຕິສຳລັບຊອບແວທີ່ກຳນົດເອງທີ່ທ່ານຕິດຕັ້ງ, ແຕ່ອາດກໍ່ໃຫ້ເກີດຄວາມສ່ຽງໄດ້ຫາກທ່ານບໍ່ໄດ້ມອບສິດດ້ວຍຕົນເອງ."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ບໍ່ໄດ້ຮັບການຢັ້ງຢືນ"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"ສະຖານະການເປີດເຄື່ອງທີ່ບໍ່ໄດ້ຮັບການຢັ້ງຢືນສະແດງວ່າ bootloader ຂອງອຸປະກອນຂອງທ່ານປົດລັອກແລ້ວ. bootloader ທີ່ປົດລັອກແລ້ວຈະອະນຸຍາດໃຫ້ແກ້ໄຂຊອບແວລະບົບ ແລະ ເຮັດໃຫ້ຂໍ້ມູນຂອງທ່ານມີຄວາມສ່ຽງຕໍ່ໄພຄຸກຄາມດ້ານຄວາມປອດໄພຫຼາຍຂຶ້ນ."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ບໍ່ສຳເລັດ"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"ສະຖານະການເປີດເຄື່ອງບໍ່ສຳເລັດສະແດງວ່າຊອບແວຂອງອຸປະກອນຂອງທ່ານມີການແກ້ໄຂ ຫຼື ຖືກດັດແປງ. ອຸປະກອນຂອງທ່ານອາດບໍ່ເລີ່ມຕົ້ນຕາມປົກກະຕິ ຫຼື ປົກປ້ອງຂໍ້ມູນຂອງທ່ານໄດ້ຢ່າງປອດໄພ."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ຢັ້ງຢືນດ້ວຍອຸປະກອນເຄື່ອງອື່ນ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ແຮຊການເປີດທີ່ຢັ້ງຢືນແລ້ວ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ທ່ານສາມາດກວດສອບຊ້ຳວ່າ Android ເວີຊັນຂອງທ່ານເປັນຂອງແທ້ຫຼືບໍ່ໂດຍໃຊ້ອຸປະກອນທີ່ເຊື່ອຖືໄດ້ອີກເຄື່ອງໜຶ່ງ."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"ກະລຸນາກວດສອບ Wi-Fi ຫຼື ເຄືອຂ່າຍມືຖືຂອງທ່ານແລ້ວລອງໃໝ່"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"ບໍ່ສາມາດຢັ້ງຢືນອຸປະກອນຂອງທ່ານໄດ້"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"ກະລຸນາລອງໃໝ່ໃນພາຍຫຼັງ ຫຼື ຕິດຕໍ່ຜູ້ຜະລິດອຸປະກອນຂອງທ່ານຫາກຍັງພົບບັນຫາຢູ່"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ສິ່ງທີ່ທ່ານຕ້ອງມີ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ອຸປະກອນເຄື່ອງອື່ນທີ່ມີໂປຣແກຣມທ່ອງເວັບ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ໃຊ້ຄອມພິວເຕີ, ແທັບເລັດ ຫຼື ໂທລະສັບທີ່ທ່ານເຊື່ອຖື."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ການຢັ້ງຢືນສຳເລັດ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ປຽບທຽບຂໍ້ມູນອຸປະກອນທາງລຸ່ມກັບຂໍ້ມູນໃນອຸປະກອນເຄື່ອງອື່ນຂອງທ່ານເພື່ອໃຫ້ໝັ້ນໃຈວ່າກົງກັນ."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ຫາກຂໍ້ມູນໃນອຸປະກອນທັງ 2 ເຄື່ອງບໍ່ກົງກັນ, ສະແດງວ່າອຸປະກອນນີ້ອາດກຳລັງໃຊ້ Android ເວີຊັນທີ່ບໍ່ປອດໄພເຊິ່ງມີຄວາມສ່ຽງດ້ານຄວາມປອດໄພ."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ໂປຣໄຟລ໌ບ່ອນເຮັດວຽກນີ້ຖືກຈັດການໂດຍ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"ຈັດ​ການ​ໂດຍ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ເປີດ​ຕາມ​ມາດ​ຕະ​ຖານ"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"ຕົວຈັດການສິດອະນຸຍາດ"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ອັບເດດການແບ່ງປັນຂໍ້ມູນສຳລັບສະຖານທີ່"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ກວດສອບແອັບທີ່ປ່ຽນແປງວິທີການແບ່ງປັນຂໍ້ມູນສະຖານທີ່ຂອງທ່ານ"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"ຕົວແທນ"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"ຕົວແທນທີ່ສາມາດເຂົ້າເຖິງຂໍ້ມູນ ຫຼື ດຳເນີນການໃນແອັບໄດ້"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"ສິດເຂົ້າເຖິງແອັບ"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"ອະນຸຍາດໃຫ້ຕົວແທນນີ້ເຂົ້າເຖິງຂໍ້ມູນ ຫຼື ດຳເນີນການໃນແອັບໄດ້"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"ສິດເຂົ້າເຖິງຂອງຕົວແທນ"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"ຕົວແທນທີ່ສາມາດເຂົ້າເຖິງຂໍ້ມູນ ຫຼື ດຳເນີນການໃນແອັບນີ້ໄດ້"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"ແຕະ​ເພື່ອ​ປຸກ"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ແຕະ​ໜ້າ​ຈໍ​ຕຳແໜ່ງ​ໃດ​ກໍ​ໄດ້​ສອງ​ເທື່ອ ເພື່ອ​ປຸກ​ອຸ​ປະ​ກອນ"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ການເປີດລິ້ງ"</string>
@@ -6221,10 +6236,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ກັ່ນຕອງແອັບຕາມລະດັບຄວາມເໝາະສົມຂອງເນື້ອຫາ"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ຮ້ານຄ້າແຕ່ລະແຫ່ງໃຫ້ຄະແນນເນື້ອຫາແຕກຕ່າງກັນ. ການຈັດປະເພດຂອງແອັບຈຶ່ງອາດແຕກຕ່າງກັນໄປໃນແຕ່ລະຮ້ານຄ້າ."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ກັ່ນຕອງແອັບຕາມການຈັດປະເພດເນື້ອຫາ"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ບໍ່ໄດ້ເປີດການນຳໃຊ້ App Store"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"ຕົວກັ່ນຕອງ App Store ສຳລັບເນື້ອຫາບໍ່ພ້ອມນຳໃຊ້ເນື່ອງຈາກບໍ່ມີ App Store ທີ່ເປີດໃຊ້ຢູ່ໃນອຸປະກອນນີ້. ເພື່ອຕັ້ງຄ່າຕົວກັ່ນຕອງເນື້ອຫາ, ໃຫ້ເປີດການນຳໃຊ້ App Store ຄືນໃໝ່ໃນການຕັ້ງຄ່າ &gt; ແອັບ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ຂີດຈຳກັດແອັບ"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ຊື່"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ຕິດຕັ້ງຫຼ້າສຸດ"</string>
@@ -6236,8 +6249,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ຫາກທ່ານບລັອກແອັບນີ້, Android ແລະ ແອັບອື່ນໆອາດບໍ່ເຮັດວຽກຕາມທີ່ຄວນຈະເປັນອີກຕໍ່ໄປ. ກະລຸນາຮັບຊາບວ່າ, ທ່ານບໍ່ສາມາດລຶບແອັບນີ້ໄດ້ເນື່ອງຈາກເປັນແອັບທີ່ຕິດຕັ້ງຕິດຕັ້ງລ່ວງໜ້າໃນອຸປະກອນນີ້. ໂດຍການບລັອກ, ແມ່ນຖືວ່າທ່ານຈະປິດແອັບນີ້ ແລະ ເຊື່ອງໃນອຸປະກອນຂອງທ່ານ."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ບລັອກແອັບ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ຍົກເລີກ"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ລາຍລະອຽດແອັບ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ຕົວກັ່ນຕອງເນື້ອຫາເວັບ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ຕົວກັ່ນຕອງເວັບໄຊ, ບລັອກເວັບໄຊ, ຕົວກັ່ນຕອງໂປຣແກຣມທ່ອງເວັບ, ບລັອກເວັບໄຊທີ່ອາດບໍ່ເໝາະສົມ, ກັ່ນຕອງເວັບໄຊ, ບລັອກຜົນການຊອກຫາ, ກັ່ນຕອງຜົນການຊອກຫາທີ່ອາດບໍ່ເໝາະສົມ, ການຈຳກັດເນື້ອຫາ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ເວັບໄຊ"</string>
@@ -6391,30 +6403,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ອະນຸຍາດໃຫ້ແອັບເຂົ້າເຖິງອຸປະກອນປ້ອນຂໍ້ມູນເຂົ້າຂອງທ່ານ"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"ອະນຸຍາດໃຫ້ແອັບນີ້ປ່ຽນລັກສະນະການເຮັດວຽກຂອງອຸປະກອນປ້ອນຂໍ້ມູນເຂົ້າຂອງທ່ານ. ຫາກໄດ້ຮັບອະນຸຍາດ, ແອັບອາດແກ້ໄຂກະແຈ ຫຼື ປຸ່ມເພື່ອດຳເນີນການທີ່ເປັນອັນຕະລາຍໂດຍທີ່ທ່ານບໍ່ຮູ້ຢ່າງຈະແຈ້ງ."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ແປ້ນພິມ, ເມົ້າ, ອຸປະກອນຕໍ່ພ່ວງ, ການປັບແຕ່ງ"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"ການລັອກແອັບ"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"ລັອກແອັບຢ່າງວ່ອງໄວເພື່ອປ້ອງກັນການເຂົ້າເຖິງທີ່ບໍ່ໄດ້ຮັບອະນຸຍາດ"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"ການລັອກແອັບ, ລັອກແອັບ, ຮັກສາຄວາມປອດໄພແອັບ"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍ PIN ຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍຮູບແບບຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍລະຫັດຜ່ານຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື ຫຼື PIN ຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື ຫຼື ຮູບແບບຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື ຫຼື ລະຫັດຜ່ານຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍໜ້າ ຫຼື PIN ຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍໜ້າ ຫຼື ຮູບແບບຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍໜ້າ ຫຼື ລະຫັດຜ່ານຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື, ປົດລັອກດ້ວຍໜ້າ ຫຼື PIN ຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື, ການປົດລັອກດ້ວຍໜ້າ ຫຼື ຮູບແບບຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍການປົດລັອກດ້ວຍລາຍນິ້ວມື, ການປົດລັອກດ້ວຍໜ້າ ຫຼື ລະຫັດຜ່ານຂອງທ່ານ"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ເພື່ອຄວາມປອດໄພຂອງທ່ານ, ມີພຽງທ່ານເທົ່ານັ້ນທີ່ສາມາດເຂົ້າເຖິງແອັບທີ່ລັອກໄດ້ດ້ວຍລະບົບຊີວະມິຕິ ຫຼື ການລັອກໜ້າຈໍຂອງທ່ານ"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"ບໍ່ມີແອັບທີ່ຮອງຮັບການລັອກແອັບ"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

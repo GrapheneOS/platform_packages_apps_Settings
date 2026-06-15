@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Пароль (необязательно)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Неверный пароль."</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Показать пароль"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Скрыть пароль"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2,4 ГГц"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5,0 ГГц (рекомендуется)"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Настройки IP-протокола"</string>
@@ -1488,6 +1487,7 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Параметры размера"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Параметры стилей"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Настройки блокировки SIM-карты"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Защита SIM-карты"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Блокировка SIM-карты"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"Защита SIM-карты"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Защитите SIM-карту PIN-кодом, чтобы ее нельзя было использовать при извлечении из устройства"</string>
@@ -1505,12 +1505,15 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"PIN-код SIM-карты"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Введите PIN-код из 4–8 цифр."</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-коды не совпадают"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"PIN-код SIM-карты успешно изменен"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"Не удалось отключить PIN-код"</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Не удалось включить PIN-код"</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"ОК"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Отмена"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Режим защиты SIM-карты"</string>
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Настройки защиты SIM-карты"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Запрашивать PIN-код для SIM-карты"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Запрашивать PIN-код для eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Управляется Android"</string>
@@ -2334,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Речь"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Речь"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Управление распознаванием и синтезом речи"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Скорость движения указателя"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Размер указателя"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Уменьшить масштаб указателя"</string>
@@ -2951,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Расход заряда батареи и экранное время не измеряются во время зарядки телефона."</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Расход заряда приложением"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Расход батареи"</string>
@@ -3863,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Свой вариант"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Включить"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Отключить"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Разрешить режим \"<xliff:g id="MODE">%1$s</xliff:g>\""</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Режим не найден"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Отключение уведомлений"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Заблокировать отвлекающие факторы"</string>
@@ -3880,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Изменить"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Расписания"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Расписание"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Настройки режима"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Расписание на основе календаря"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Включать во время мероприятий"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Когда ответ на приглашение"</string>
@@ -3982,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Новости, рекомендуемые медиа и не только"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Менеджер уведомлений сейчас используется во всех приложениях"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Управление с помощью ИИ"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Строка состояния"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Управление значками системы и уведомлений в строке состояния"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Краткие пересказы уведомлений"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Получайте краткие пересказы длинных сообщений"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Краткие пересказы уведомлений"</string>
@@ -4034,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Световая индикация"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Конфиденциаль­ность"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Пропускать заблокированный экран"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"После разблокировки переходить к последнему открытому экрану. На заблокированном экране уведомления не показываются. Для их просмотра проведите вниз от верхнего края."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Заблокированный экран, пропустить, перейти"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Когда рабочий профиль заблокирован"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Меньше уведомлений на заблокированном экране"</string>
@@ -4375,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Мероприятия из календаря"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Режим сна"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Во время вождения"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Во время поездки"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Настройки приложения"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Посмотреть и изменить в приложении \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Под управлением приложения \"<xliff:g id="APP_NAME">%1$s</xliff:g>\""</string>
@@ -4393,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Заблокируйте то, что отвлекает, чтобы сфокусироваться на важном"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Добейтесь тишины, заблокировав все отвлекающие факторы"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Персонализируйте устройство и его настройки для разных пользователей"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Пользуйтесь автоматическими функциями, например регулировкой громкости, Bluetooth и другими, в общественном транспорте."</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Выберите важные контакты и приложения, чтобы не отвлекаться на остальное."</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Настройте режим, который работает по расписанию"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Настройте работу устройства с учетом мероприятий в календаре"</string>
@@ -4407,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Управляйте своим вниманием"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Уведомление"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Закрыть"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Отправить отзыв"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Введите PIN-код администратора"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Включено"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Отключено"</string>
@@ -4452,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифицировано"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не сертифицировано"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Это устройство прошло проверку на совместимость с Android. На нем можно безопасно запускать приложения от Google и из Google Play."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Устройство не сертифицировано Play Защитой и может быть уязвимо для угроз безопасности."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Номер сборки"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко распространенная"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Не используется широко"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Ваша версия Android используется на многих других устройствах. Широко распространенные сборки с большей вероятностью безопасны."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Ваша версия Android используется на небольшом количестве устройств. Это может быть связано с нестандартной или более старой версией ПО на устройстве, а также недавними обновлениями. Установите последнюю версию Android."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Загрузчик операционной системы"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заблокирован"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблокирован"</string>
@@ -4471,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самоподписана"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Это означает, что операционная система подписана пользовательским ключом, а не официальным ключом производителя. Пользовательское ПО может представлять угрозу, если вы не одобряли его установку."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Не проверена"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Это означает, что загрузчик операционной системы разблокирован. Разблокированный загрузчик позволяет изменять системное ПО и может подвергнуть ваши данные повышенному риску."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Не удалась"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Это означает, что ПО на устройстве изменено или взломано. Устройство может подвергать ваши данные риску или не запускаться в обычном режиме."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Подтверждение на другом устройстве"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш проверки при запуске"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Чтобы проверить, является ли ваша версия Android подлинной, используйте второе устройство."</string>
@@ -4483,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Проверьте подключение к Wi-Fi или мобильной сети и повторите попытку."</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Не удалось проверить устройство"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Повторите попытку позже или, если проблема не исчезнет, обратитесь к производителю устройства."</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Что вам понадобится"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Другое устройство с браузером"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Используйте компьютер, планшет или телефон, которому вы доверяете."</string>
@@ -4500,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Проверка завершена"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Сравните сведения ниже с информацией на другом устройстве."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Если данные на устройствах не совпадают, возможно используется небезопасная версия Android."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Профилем управляет:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Управляется приложением \"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>\""</string>
     <string name="launch_by_default" msgid="892824422067985734">"Открывать по умолчанию"</string>
@@ -4557,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Разрешения"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Изменения в передаче геоданных"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Проверить приложения, в которых изменились разрешения на передачу геоданных"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Агенты"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Агенты, которые могут получать доступ к данным или выполнять действия в приложениях"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Доступ к приложениям"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Разрешить этому агенту получать доступ к информации и выполнять действия в приложениях"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Доступ для агентов"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Агенты, которые могут получать доступ к данным или выполнять действия в этом приложении"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Включение нажатием"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Дважды нажмите в любом месте экрана, чтобы включить устройство"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Открытие ссылок"</string>
@@ -4718,7 +4748,7 @@
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Даже если вы выберете вариант &lt;strong&gt;Спрашивать каждый раз&lt;/strong&gt; или &lt;strong&gt;Запретить&lt;/strong&gt;, сервис \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" все равно сможет взаимодействовать с приложением, если оно подключено с сервисом \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" другими способами."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Разрешенные приложения"</string>
     <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Вы ещё не разрешили сервису \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" использовать автоматические действия ни в одном приложении."</string>
-    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Автоматические действия поддерживает только приложение, выбранное в качестве цифрового помощника по умолчанию."</string>
+    <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Автоматические действия может использовать только приложение, выбранное в качестве цифрового помощника по умолчанию."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"Приложение удалено."</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Приложения удалены."</string>
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"Дополнительные параметры"</string>
@@ -4733,7 +4763,7 @@
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Запретить"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Использование автоматических действий в приложении \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\"."</string>
     <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Разрешить сервису \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" просматривать содержимое экрана и взаимодействовать с ним в приложении \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\", чтобы помогать вам выполнять задачи."</string>
-    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Даже если вы выберете &lt;strong&gt;Спрашивать каждый раз&lt;/strong&gt; или &lt;strong&gt;Запретить&lt;/strong&gt;, сервис \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" все равно сможет взаимодействовать с этим приложением, если оно связано с сервисом \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" другими способами."</string>
+    <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Даже если вы выберете &lt;strong&gt;Спрашивать каждый раз&lt;/strong&gt; или &lt;strong&gt;Запретить&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> все равно сможет взаимодействовать с этим приложением, если оно и <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> связаны другими способами."</string>
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 приложение разрешено всегда}one{# приложение разрешено всегда}few{# приложения разрешено всегда}many{# приложений разрешено всегда}other{# приложения разрешено всегда}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Разрешено в 1 приложении}one{Разрешено в # приложении}few{Разрешено в # приложениях}many{Разрешено в # приложениях}other{Разрешено в # приложения}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 цифровой помощник}one{# цифровой помощник}few{# цифровых помощника}many{# цифровых помощников}other{# цифровых помощника}}"</string>
@@ -6208,10 +6238,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Фильтруйте приложения по возрастному ограничению для контента."</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Рейтинг приложения может различаться в зависимости от магазина"</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Фильтруйте приложения по возрастным ограничениям."</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Магазины приложений отключены"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Фильтры контента для магазинов приложений недоступны, так как на этом устройстве отключены магазины. Чтобы настроить фильтры, снова включите магазины в разделе \"Приложения\" в настройках."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничения для приложений"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Название"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Недавно установленные"</string>
@@ -6223,8 +6251,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Это может привести к некорректной работе системы Android и других приложений. Приложение установлено производителем, поэтому его нельзя удалить. После блокировки оно перестанет работать и будет скрыто."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Заблокировать"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Отмена"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"О приложении"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фильтры веб-контента"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фильтры сайтов, заблокировать сайты, фильтры браузера, заблокировать сайты для взрослых, отфильтровать сайты, заблокировать результаты поиска, отфильтровать результаты поиска для взрослых, ограничения на контент"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Сайты"</string>
@@ -6378,6 +6405,9 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Разрешить приложению доступ к устройствам ввода"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Если вы разрешите этому приложению изменять работу устройств ввода, оно сможет назначать клавишам и кнопкам опасные действия без вашего ведома."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"клавиатура, мышь, периферийное устройство, настройка"</string>
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Блокировка приложений"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Быстро блокируйте приложения, чтобы предотвратить несанкционированный доступ"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Блокировка приложений, заблокировать приложения, защитить приложения"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"В целях безопасности это приложение доступно только вам по PIN-коду"</string>
     <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"В целях безопасности это приложение доступно только вам по графическому ключу"</string>
     <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"В целях безопасности это приложение доступно только вам по паролю"</string>
@@ -6391,4 +6421,45 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"В целях безопасности это приложение доступно только вам по отпечатку пальца, фейсконтролю или графическому ключу"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"В целях безопасности это приложение доступно только вам по отпечатку пальца, фейсконтролю или паролю"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"В целях безопасности доступ к этому приложению можете получить только вы, используя биометрические данные или другой способ разблокировки экрана"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
+    <skip />
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
+    <skip />
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Ни одно приложение нельзя заблокировать"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <skip />
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <skip />
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <skip />
 </resources>
