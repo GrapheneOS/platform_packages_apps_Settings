@@ -509,6 +509,11 @@ public class BluetoothPairingController implements OnCheckedChangeListener,
      */
     public void onCancel() {
         Log.d(TAG, "Pairing dialog canceled");
+        final CachedBluetoothDevice cachedDevice =
+                mBluetoothManager.getCachedDeviceManager().findDevice(mDevice);
+        if (cachedDevice != null) {
+            cachedDevice.setLocalCancelPairing(true);
+        }
         mDevice.cancelBondProcess();
     }
 
