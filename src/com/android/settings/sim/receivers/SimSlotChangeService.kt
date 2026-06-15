@@ -23,30 +23,47 @@ import android.content.ComponentName
 import android.content.Context
 import android.util.Log
 import com.android.settings.R
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.launch
+import com.android.settingslib.utils.ThreadUtils
+import com.google.common.util.concurrent.AsyncCallable
+import com.google.common.util.concurrent.FutureCallback
+import com.google.common.util.concurrent.Futures
+import com.google.common.util.concurrent.ListenableFuture
+import java.util.concurrent.CancellationException
 
-/** A JobService work on SIM slot change.  */
+/** A JobService that handles SIM slot changes. */
 class SimSlotChangeService : JobService() {
-    private var job: Job? = null
+    private var future: ListenableFuture<*>? = null
 
     override fun onStartJob(params: JobParameters): Boolean {
-        job = CoroutineScope(Dispatchers.Default + SupervisorJob()).launch {
-            try {
-                SimSlotChangeReceiver.runOnBackgroundThread(this@SimSlotChangeService)
-            } catch (exception: Throwable) {
-                Log.e(TAG, "Exception running job", exception)
-            }
-            jobFinished(params, false)
-        }
+        val chainedFuture =
+            Futures.submitAsync(
+                AsyncCallable {
+                    SimSlotChangeReceiver.runOnBackgroundThread(this@SimSlotChangeService)
+                },
+                ThreadUtils.getBackgroundExecutor(),
+            )
+        future = chainedFuture
+        Futures.addCallback(
+            chainedFuture,
+            object : FutureCallback<Void?> {
+                override fun onSuccess(result: Void?) {
+                    jobFinished(params, false)
+                }
+
+                override fun onFailure(t: Throwable) {
+                    if (t !is CancellationException) {
+                        Log.e(TAG, "Failed to handle SIM slot change", t)
+                    }
+                    jobFinished(params, false)
+                }
+            },
+            ThreadUtils.getBackgroundExecutor(),
+        )
         return true
     }
 
     override fun onStopJob(params: JobParameters): Boolean {
-        job?.cancel()
+        future?.cancel(true)
         return false
     }
 
