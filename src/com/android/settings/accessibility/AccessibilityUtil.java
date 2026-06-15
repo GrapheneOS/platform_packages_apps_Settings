@@ -56,6 +56,7 @@ import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutT
 import com.android.internal.accessibility.util.ShortcutUtils;
 import com.android.server.accessibility.Flags;
 import com.android.settings.R;
+import com.android.settings.inputmethod.InputPeripheralsSettingsUtils;
 import com.android.settings.utils.LocaleUtils;
 
 import java.lang.annotation.Retention;
@@ -204,24 +205,33 @@ public final class AccessibilityUtil {
     }
 
     /**
-     * Gets the corresponding fragment type of a given accessibility service.
+     * Returns the fragment type of the given AccessibilityServiceInfo.
      *
-     * @param accessibilityServiceInfo The accessibilityService's info
-     * @return int from {@link AccessibilityServiceFragmentType}
+     * @param info The AccessibilityServiceInfo.
+     * @return Fragment type if the service doesn't have the main switch (e.g., it has
+     * {@link AccessibilityServiceInfo#FLAG_REQUEST_ACCESSIBILITY_BUTTON} or
+     * {@link AccessibilityServiceInfo#FLAG_REQUIRE_SHORTCUT}), so it needs to be
+     * INVISIBLE_TOGGLE.
      */
     static @AccessibilityServiceFragmentType int getAccessibilityServiceFragmentType(
-            AccessibilityServiceInfo accessibilityServiceInfo) {
-        final int targetSdk = accessibilityServiceInfo.getResolveInfo()
+            AccessibilityServiceInfo info) {
+        final int targetSdk = info.getResolveInfo()
                 .serviceInfo.applicationInfo.targetSdkVersion;
-        final boolean requestA11yButton = (accessibilityServiceInfo.flags
-                & AccessibilityServiceInfo.FLAG_REQUEST_ACCESSIBILITY_BUTTON) != 0;
 
         if (targetSdk <= Build.VERSION_CODES.Q) {
             return AccessibilityServiceFragmentType.VOLUME_SHORTCUT_TOGGLE;
         }
-        return requestA11yButton
-                ? AccessibilityServiceFragmentType.INVISIBLE_TOGGLE
-                : AccessibilityServiceFragmentType.TOGGLE;
+
+        final boolean hasA11yButton = (info.flags
+                & AccessibilityServiceInfo.FLAG_REQUEST_ACCESSIBILITY_BUTTON) != 0;
+        final boolean hasRequireShortcut = android.view.accessibility.Flags.newShortcutLifecycle()
+                && (info.flags & AccessibilityServiceInfo.FLAG_REQUIRE_SHORTCUT) != 0;
+
+        if (hasA11yButton || hasRequireShortcut) {
+            return AccessibilityServiceFragmentType.INVISIBLE_TOGGLE;
+        }
+
+        return AccessibilityServiceFragmentType.TOGGLE;
     }
 
     /**
@@ -354,6 +364,14 @@ public final class AccessibilityUtil {
         list.sort(CharSequence::compare);
         return CaseMap.toTitle().wholeString().noLowercase().apply(Locale.getDefault(), /* iter= */
                 null, LocaleUtils.getConcatenatedString(list));
+    }
+
+    /**
+     * @return true if the keyboard shortcut setting is available for use, false otherwise.
+     */
+    public static boolean isKeyboardShortcutSettingAvailable() {
+        return com.android.server.accessibility.Flags.enableKeyGestureShortcutSettings()
+                && InputPeripheralsSettingsUtils.isHardKeyboard();
     }
 
     /**

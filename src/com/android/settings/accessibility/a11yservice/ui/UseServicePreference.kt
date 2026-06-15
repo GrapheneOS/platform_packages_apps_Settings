@@ -33,12 +33,12 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.BooleanValuePreference
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.MainSwitchPreferenceBinding
 
 class UseServicePreference(
@@ -96,8 +96,15 @@ class UseServicePreference(
 
     override fun isAvailable(context: Context): Boolean {
         return serviceInfo.run {
-            !targetSdkIsAtLeast(Build.VERSION_CODES.R) ||
-                flags and AccessibilityServiceInfo.FLAG_REQUEST_ACCESSIBILITY_BUTTON == 0
+            if (!targetSdkIsAtLeast(Build.VERSION_CODES.R)) {
+                return true
+            }
+            val hasA11yButton =
+                (flags and AccessibilityServiceInfo.FLAG_REQUEST_ACCESSIBILITY_BUTTON) != 0
+            val hasRequireShortcut =
+                android.view.accessibility.Flags.newShortcutLifecycle() &&
+                    (flags and AccessibilityServiceInfo.FLAG_REQUIRE_SHORTCUT) != 0
+            !hasA11yButton && !hasRequireShortcut
         }
     }
 
