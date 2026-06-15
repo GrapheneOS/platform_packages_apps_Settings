@@ -193,6 +193,7 @@ class BinaryTransparencyRepository {
                 val url =
                     Uri.parse(binaryTransparencyApiUrl)
                         .buildUpon()
+                        .scheme("https")
                         .appendEncodedPath(BINARY_TRANSPARENCY_API_PATH)
                         .appendPath(vbmetaDigest)
                         .build()
