@@ -542,7 +542,9 @@ public class UserSettings extends SettingsPreferenceFragment
                     DevicePolicyIdentifiers.getIdentifierForUserRestriction(
                             UserManager.DISALLOW_REMOVE_USER), UserHandle.myUserId());
             EnforcingAdmin enforcingAdmin =
-                    info.isOnlyEnforcedBySystem() ? null : info.getMostImportantEnforcingAdmin();
+                    info.shouldShowEnforcingAdminDetails()
+                            ? info.getMostImportantEnforcingAdmin()
+                            : null;
             RestrictedLockUtilsInternal.setMenuItemAsDisabledByAdmin(
                     getContext(), removeThisUser,
                     enforcingAdmin, UserManager.DISALLOW_REMOVE_USER);
@@ -1665,7 +1667,8 @@ public class UserSettings extends SettingsPreferenceFragment
                 return;
             }
             // A restriction can be enforced by the system or an admin.
-            if (mUserCaps.mDisallowAddUserRestrictionEnforcementInfo.isOnlyEnforcedBySystem()) {
+            if (!mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
+                    .shouldShowEnforcingAdminDetails()) {
                 configureRestrictedPreference(mAddGuest, UserManager.DISALLOW_ADD_USER,
                         mUserCaps.mDisallowAddUserRestrictionEnforcementInfo
                                 .getMostImportantEnforcingAdmin());

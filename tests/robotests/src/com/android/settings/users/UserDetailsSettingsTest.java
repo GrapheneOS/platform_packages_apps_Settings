@@ -26,6 +26,7 @@ import static com.android.settings.flags.Flags.FLAG_SHOW_USER_DETAILS_SETTINGS_F
 import static com.android.settings.flags.Flags.FLAG_SHOW_SELECTED_USER_INFO_USER_DETAILS_SETTINGS;
 import static com.android.settings.testutils.DevicePolicyUtils.DPC_ADMIN;
 import static com.android.settings.testutils.DevicePolicyUtils.SYSTEM_ADMIN;
+import static com.android.settings.testutils.DevicePolicyUtils.SUPERVISION_SYSTEM_ADMIN;
 import static com.android.settings.users.UserDetailsSettings.REQUEST_CONFIRM_REMOVE;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -70,6 +71,7 @@ import android.telephony.TelephonyManager;
 import androidx.fragment.app.FragmentActivity;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
+import androidx.preference.PreferenceManager;
 import androidx.preference.SwitchPreference;
 
 import com.android.settings.R;
@@ -140,7 +142,7 @@ public class UserDetailsSettingsTest {
     @Mock
     private SwitchPreference mGrantAdminPref;
     @Mock
-    private Preference mRemoveUserPref;
+    private RestrictedPreference mRemoveUserPref;
     @Mock
     private Preference mAppAndContentAccessPref;
     @Mock
@@ -498,6 +500,19 @@ public class UserDetailsSettingsTest {
         verify(mFragment).removePreference(KEY_REMOVE_USER);
     }
 
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @Test
+    public void initialize_disallowRemoveUserRestriction_SupervisionAdmin_refactoringEnabled_shouldShowRemovePreference() {
+        setupSelectedUser();
+        mUserManager.setIsAdminUser(true);
+        ShadowDevicePolicyManager.getShadow().setPolicyEnforcementInfoForUserRestriction(
+                DISALLOW_REMOVE_USER, new PolicyEnforcementInfo(List.of(SUPERVISION_SYSTEM_ADMIN)));
+
+        mFragment.initialize(mActivity, mArguments);
+
+        verify(mFragment, never()).removePreference(KEY_REMOVE_USER);
+    }
+
     @DisableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     @Test
     public void initialize_disallowRemoveUserRestriction_refactoringDisabled_shouldNotShowRemovePreference() {
@@ -836,12 +851,26 @@ public class UserDetailsSettingsTest {
 
     @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
     @Test
-    public void canDeleteUser_adminSelectsUser_hasRemoveRestriction_refactoringEnabled_shouldReturnFalse() {
+    public void canDeleteUser_adminSelectsUser_hasRemoveRestriction_refactoringEnabled_DpcAdmin_shouldReturnFalse() {
         setupSelectedUser();
         mUserManager.setIsAdminUser(true);
         mFragment.mUserInfo = mUserInfo;
         ShadowDevicePolicyManager.getShadow().setPolicyEnforcementInfoForUserRestriction(
                 DISALLOW_REMOVE_USER, new PolicyEnforcementInfo(List.of(DPC_ADMIN)));
+
+        boolean result = mFragment.canDeleteUser();
+
+        assertThat(result).isFalse();
+    }
+
+    @EnableFlags(FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED)
+    @Test
+    public void canDeleteUser_adminSelectsUser_hasRemoveRestriction_refactoringEnabled_SupervisionAdmin_shouldReturnFalse() {
+        setupSelectedUser();
+        mUserManager.setIsAdminUser(true);
+        mFragment.mUserInfo = mUserInfo;
+        ShadowDevicePolicyManager.getShadow().setPolicyEnforcementInfoForUserRestriction(
+                DISALLOW_REMOVE_USER, new PolicyEnforcementInfo(List.of(SUPERVISION_SYSTEM_ADMIN)));
 
         boolean result = mFragment.canDeleteUser();
 
@@ -1156,6 +1185,62 @@ public class UserDetailsSettingsTest {
 
         verify(mSelectedUserPref, never()).setSummary(anyString());
         verify(mSelectedUserPref, never()).setSummary(null);
+    }
+
+    @Test
+    public void onCreate_shouldRegisterUserRestrictionsObserver() {
+        setupSelectedUser();
+        mFragment.setArguments(mArguments);
+
+        // 1. Bypass XML layout inflation
+        doNothing().when(mFragment).addPreferencesFromResource(anyInt());
+
+        // 2. Inject mock PreferenceManager via reflection to bypass protected access
+        // of getPrefContext()
+        PreferenceManager preferenceManager = mock(PreferenceManager.class);
+        doReturn(mContext).when(preferenceManager).getContext();
+        ReflectionHelpers.setField(mFragment, "mPreferenceManager", preferenceManager);
+
+        // Trigger onCreate, which initializes and registers KeyedObserver
+        mFragment.onCreate(null);
+
+        // Simulate system sending user restriction changed broadcast
+        Intent intent = new Intent(UserManager.ACTION_USER_RESTRICTIONS_CHANGED);
+        mContext.sendBroadcast(intent);
+        ShadowLooper.idleMainLooper();
+
+        // Verify mRemoveUserPref triggered checkRestrictionAndSetDisabled
+        verify(mRemoveUserPref).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_REMOVE_USER);
+    }
+
+    @Test
+    public void onDestroy_shouldUnregisterUserRestrictionsObserver() {
+        setupSelectedUser();
+        mFragment.setArguments(mArguments);
+
+        // 1. Bypass XML layout inflation
+        doNothing().when(mFragment).addPreferencesFromResource(anyInt());
+
+        // 2. Inject mock PreferenceManager via reflection to bypass protected access
+        // of getPrefContext()
+        PreferenceManager preferenceManager = mock(PreferenceManager.class);
+        doReturn(mContext).when(preferenceManager).getContext();
+        ReflectionHelpers.setField(mFragment, "mPreferenceManager", preferenceManager);
+
+        mFragment.onCreate(null);
+
+        // Trigger onDestroy, which should unregister KeyedObserver
+        mFragment.onDestroy();
+
+        // Simulate system sending broadcast again
+        Intent intent = new Intent(UserManager.ACTION_USER_RESTRICTIONS_CHANGED);
+        mContext.sendBroadcast(intent);
+        ShadowLooper.idleMainLooper();
+
+        // Verify checkRestrictionAndSetDisabled is not triggered again
+        verify(mRemoveUserPref, never()).checkRestrictionAndSetDisabled(
+                UserManager.DISALLOW_REMOVE_USER);
     }
 
     private void setupSelectedUser() {

@@ -50,21 +50,24 @@ import android.widget.Toast;
 import androidx.activity.result.ActivityResult;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
 import androidx.preference.TwoStatePreference;
 
+import com.android.internal.util.UserIcons;
 import com.android.settings.R;
 import com.android.settings.SettingsPreferenceFragment;
 import com.android.settings.Utils;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.password.ChooseLockSettingsHelper;
+import com.android.settings.restriction.UserRestrictions;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.RestrictedPreference;
+import com.android.settingslib.datastore.HandlerExecutor;
+import com.android.settingslib.datastore.KeyedObserver;
 import com.android.settingslib.utils.CustomDialogHelper;
-import com.android.internal.util.UserIcons;
-
 
 import java.util.Collections;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -136,6 +139,9 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
     /** The user being studied (not the user doing the studying). */
     UserInfo mUserInfo;
 
+    @Nullable
+    private KeyedObserver<String> mUserRestrictionsObserver;
+
     @Override
     public int getMetricsCategory() {
         return SettingsEnums.USER_DETAILS;
@@ -157,6 +163,34 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         mUserRemovalCredentialConfirmationActivityResultLauncher = registerForActivityResult(
                 new ActivityResultContracts.StartActivityForResult(),
                 result -> onRemoveUserConfirmationActivityLauncherResult(result));
+
+        mUserRestrictionsObserver = (key, reason) -> {
+            if (mRemoveUserPref instanceof RestrictedPreference) {
+                ((RestrictedPreference) mRemoveUserPref).checkRestrictionAndSetDisabled(
+                        UserManager.DISALLOW_REMOVE_USER);
+            }
+        };
+
+        UserRestrictions.Companion.get(context).addObserver(
+                UserManager.DISALLOW_REMOVE_USER,
+                mUserRestrictionsObserver,
+                HandlerExecutor.Companion.getMain()
+        );
+    }
+
+    @Override
+    public void onDestroy() {
+        super.onDestroy();
+        if (mUserRestrictionsObserver != null) {
+            Context context = getContext();
+            if (context != null) {
+                UserRestrictions.Companion.get(context).removeObserver(
+                        UserManager.DISALLOW_REMOVE_USER,
+                        mUserRestrictionsObserver
+                );
+            }
+            mUserRestrictionsObserver = null;
+        }
     }
 
     @Override
@@ -648,14 +682,13 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         if (Flags.policyTransparencyRefactorEnabled()) {
             PolicyEnforcementInfo info = getEnforcingAdminInfoForRestriction(context,
                     UserManager.DISALLOW_REMOVE_USER);
-            if (info.getAllAdmins().isEmpty() || info.isOnlyEnforcedBySystem()) {
-                return false;
+            if (info.shouldShowEnforcingAdminDetails()) {
+                RestrictedLockUtils.sendShowAdminSupportDetailsIntent(
+                        context,
+                        info.getMostImportantEnforcingAdmin(),
+                        UserManager.DISALLOW_REMOVE_USER);
             }
-            RestrictedLockUtils.sendShowAdminSupportDetailsIntent(
-                    context,
-                    info.getMostImportantEnforcingAdmin(),
-                    UserManager.DISALLOW_REMOVE_USER);
-            return true;
+            return info.isEnforced();
         } else {
             final RestrictedLockUtils.EnforcedAdmin removeDisallowedAdmin =
                     RestrictedLockUtilsInternal.checkIfRestrictionEnforced(context,
@@ -869,7 +902,7 @@ public class UserDetailsSettings extends SettingsPreferenceFragment
         if (Flags.policyTransparencyRefactorEnabled()) {
             PolicyEnforcementInfo info = getEnforcingAdminInfoForRestriction(context,
                     UserManager.DISALLOW_REMOVE_USER);
-            return !info.getAllAdmins().isEmpty();
+            return info.isEnforced() && !info.shouldShowEnforcingAdminDetails();
         } else {
             return RestrictedLockUtilsInternal.hasBaseUserRestriction(context,
                     UserManager.DISALLOW_REMOVE_USER, UserHandle.myUserId());
