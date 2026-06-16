@@ -81,6 +81,48 @@ class StatusBarSettingsSystemApiScreen :
             }
         }
 
+        // Mute (Silent) Icon Toggle
+        preference(
+            key = "mute_icon",
+            type = AnyBoolean,
+            purpose = R.string.mute_icon_visibility_toggle_purpose,
+        ) {
+            flag { Flags.statusBarSettings() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            precondition(R.string.enterprise_lock_task_system_info_precondition) {
+                val admin =
+                    Utils.checkIfLockTaskFeatureDisabled(
+                        context,
+                        DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO,
+                        userId,
+                    )
+                if (admin != null) {
+                    EnterpriseRestriction(R.string.disabled_by_admin_summary_text)
+                } else {
+                    Allowed
+                }
+            }
+
+            get {
+                execute {
+                    Settings.Secure.getInt(
+                        context.contentResolver,
+                        Settings.Secure.STATUS_BAR_SHOW_MUTE_ICON,
+                        1, // Default show
+                    ) != 0
+                }
+            }
+            set {
+                execute { value ->
+                    Settings.Secure.putInt(
+                        context.contentResolver,
+                        Settings.Secure.STATUS_BAR_SHOW_MUTE_ICON,
+                        if (value) 1 else 0,
+                    )
+                }
+            }
+        }
+
         // Battery Percentage Toggle
         preference(
             key = "battery_percentage",
