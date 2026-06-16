@@ -45,7 +45,6 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
 import com.android.settings.R;
-import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 
 import java.util.List;
@@ -302,7 +301,7 @@ public class WifiHotspotRepository {
 
         // Check configured bands in order of compatibility.
         if (specifies6ghz && is6gAvailable()) {
-            if (isDualBand() && Flags.enable2And6GhzHotspotSpeed()) return SPEED_2GHZ_6GHZ;
+            if (isDualBand()) return SPEED_2GHZ_6GHZ;
             return SPEED_6GHZ;
         }
 

@@ -208,4 +208,6 @@
     <string name="screen_pinning_use_screen_lock_preconditions" translatable="false">App pinning must be enabled.</string>
     <string name="screen_pinning_required_for_lock_exit" translatable="false">App pinning must be enabled to configure lock on exit.</string>
     <string name="enterprise_lock_task_system_info_precondition" translatable="false">The IT admin\'s Lock Task Mode policy must allow showing system information in the status bar.</string>
+    <string name="game_controller_precondition" translatable="false">Game controller must be connected.</string>
+    <string name="game_controller_unsupported" translatable="false">Game controller settings are not supported without a connected game controller.</string>
 </resources>

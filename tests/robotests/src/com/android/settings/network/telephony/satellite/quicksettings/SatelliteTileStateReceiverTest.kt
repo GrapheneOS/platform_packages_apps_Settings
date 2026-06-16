@@ -386,8 +386,8 @@ class SatelliteTileStateReceiverTest {
             advanceUntilIdle()
 
             // The tile should remain enabled because LTE NTN is supported
-            // In the current implementation, setComponentEnabledSetting is called always.
-            verifyTileEnabledState(PackageManager.COMPONENT_ENABLED_STATE_ENABLED)
+            // verify setComponentEnabledSetting is not called as the state is unchanged.
+            verify(packageManager, never()).setComponentEnabledSetting(any(), anyInt(), anyInt())
         }
 
     @Test
@@ -463,8 +463,8 @@ class SatelliteTileStateReceiverTest {
 
         SatelliteTileStateReceiver.updateTileServiceEnabledState(context, true)
 
-        // In the current implementation, setComponentEnabledSetting is called always.
-        verifyTileEnabledState(PackageManager.COMPONENT_ENABLED_STATE_ENABLED)
+        // verify setComponentEnabledSetting is not called as the state is unchanged.
+        verify(packageManager, never()).setComponentEnabledSetting(any(), anyInt(), anyInt())
         // Job is NOT scheduled inside updateTileServiceEnabledState because state didn't change
         verify(mockJobScheduler, never()).schedule(any())
     }
@@ -485,8 +485,8 @@ class SatelliteTileStateReceiverTest {
 
         SatelliteTileStateReceiver.updateTileServiceEnabledState(context, false)
 
-        // In the current implementation, setComponentEnabledSetting is called always.
-        verifyTileEnabledState(PackageManager.COMPONENT_ENABLED_STATE_DISABLED)
+        // verify setComponentEnabledSetting is not called as the state is unchanged.
+        verify(packageManager, never()).setComponentEnabledSetting(any(), anyInt(), anyInt())
         verify(mockJobScheduler, never()).schedule(any())
     }
 

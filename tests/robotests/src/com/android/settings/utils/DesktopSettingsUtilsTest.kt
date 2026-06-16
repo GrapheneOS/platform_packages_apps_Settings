@@ -75,4 +75,36 @@ class DesktopSettingsUtilsTest {
 
         assertThat(DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(mContext)).isFalse()
     }
+
+    @Test
+    fun shouldShowDesktopSettingsReorg_flagOnAndConfigTrue_returnsTrue() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+        SettingsShadowResources.overrideResource(R.bool.config_show_desktop_settings_reorg, true)
+
+        assertThat(DesktopSettingsUtils.shouldShowDesktopSettingsReorg(mContext)).isTrue()
+    }
+
+    @Test
+    fun shouldShowDesktopSettingsReorg_flagOffAndConfigTrue_returnsFalse() {
+        mSetFlagsRule.disableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+        SettingsShadowResources.overrideResource(R.bool.config_show_desktop_settings_reorg, true)
+
+        assertThat(DesktopSettingsUtils.shouldShowDesktopSettingsReorg(mContext)).isFalse()
+    }
+
+    @Test
+    fun shouldShowDesktopSettingsReorg_flagOnAndConfigFalse_returnsFalse() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+        SettingsShadowResources.overrideResource(R.bool.config_show_desktop_settings_reorg, false)
+
+        assertThat(DesktopSettingsUtils.shouldShowDesktopSettingsReorg(mContext)).isFalse()
+    }
+
+    @Test
+    fun shouldShowDesktopSettingsReorg_flagOffAndConfigFalse_returnsFalse() {
+        mSetFlagsRule.disableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+        SettingsShadowResources.overrideResource(R.bool.config_show_desktop_settings_reorg, false)
+
+        assertThat(DesktopSettingsUtils.shouldShowDesktopSettingsReorg(mContext)).isFalse()
+    }
 }

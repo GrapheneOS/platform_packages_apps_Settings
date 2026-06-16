@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2025 The Android Open Source Project
+ * Copyright (C) 2026 The Android Open Source Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -17,18 +17,27 @@
 package com.android.settings.utils
 
 import android.content.Context
+import android.util.Log
 import com.android.settings.R
 import com.android.settings.flags.Flags
 
 class DesktopSettingsUtils {
     companion object {
-        /**
-         * Returns true if the top-level device category should be shown.
-         */
+        /** Returns true if the top-level device category should be shown. */
         @JvmStatic
         fun shouldShowTopLevelDeviceCategory(context: Context): Boolean {
             return Flags.showTopLevelDeviceCategory() &&
                 context.resources.getBoolean(R.bool.config_show_top_level_device_category)
+        }
+
+        /**
+         * Returns true if the reorganized Connected Devices and Device & accessories categories
+         * should be shown.
+         */
+        @JvmStatic
+        fun shouldShowDesktopSettingsReorg(context: Context): Boolean {
+            return Flags.desktopSettingsReorg() &&
+                context.resources.getBoolean(R.bool.config_show_desktop_settings_reorg)
         }
     }
 }

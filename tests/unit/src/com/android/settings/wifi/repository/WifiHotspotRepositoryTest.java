@@ -29,7 +29,6 @@ import static android.net.wifi.WifiAvailableChannel.OP_MODE_SAP;
 import static android.net.wifi.WifiManager.WIFI_AP_STATE_DISABLED;
 import static android.net.wifi.WifiManager.WIFI_AP_STATE_ENABLED;
 
-import static com.android.settings.flags.Flags.FLAG_ENABLE_2_AND_6_GHZ_HOTSPOT_SPEED;
 import static com.android.settings.wifi.repository.WifiHotspotRepository.BAND_2GHZ_5GHZ;
 import static com.android.settings.wifi.repository.WifiHotspotRepository.BAND_2GHZ_5GHZ_6GHZ;
 import static com.android.settings.wifi.repository.WifiHotspotRepository.SPEED_2GHZ;
@@ -60,7 +59,6 @@ import android.net.wifi.WifiScanner;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.util.SparseIntArray;
 
@@ -469,8 +467,7 @@ public class WifiHotspotRepositoryTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_2_AND_6_GHZ_HOTSPOT_SPEED)
-    public void updateSpeedType_single6gConfig_upgradedTo2g6gDbsWhenFlagEnabled() {
+    public void updateSpeedType_single6gConfig_upgradedTo2g6gDbs() {
         mRepository.mIsDualBand = true;
         SoftApConfiguration config = new SoftApConfiguration.Builder()
                 .setBand(WIFI_6GHZ_BAND_PREFERRED).build();
@@ -482,8 +479,7 @@ public class WifiHotspotRepositoryTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_2_AND_6_GHZ_HOTSPOT_SPEED)
-    public void updateSpeedType_2g6gDbsConfig_gets2g6gSpeedTypeWhenFlagEnabled() {
+    public void updateSpeedType_2g6gDbsConfig_gets2g6gSpeedType() {
         mRepository.mIsDualBand = true;
         int[] bands = {BAND_2GHZ, BAND_2GHZ_5GHZ_6GHZ};
         SoftApConfiguration config = new SoftApConfiguration.Builder()
@@ -496,7 +492,6 @@ public class WifiHotspotRepositoryTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_2_AND_6_GHZ_HOTSPOT_SPEED)
     public void setSpeedType_2g6g_wpa3TransitionAllowed_setsTransitionSecurity() {
         // isWpa3TransitionAllowedFor2g6gDbs is set by the result of validateSoftApConfiguration
         when(mWifiManager.validateSoftApConfiguration(any())).thenReturn(true);
@@ -510,7 +505,6 @@ public class WifiHotspotRepositoryTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_2_AND_6_GHZ_HOTSPOT_SPEED)
     public void setSpeedType_2g6g_wpa3TransitionNotAllowed_setsSaeSecurity() {
         // isWpa3TransitionAllowedFor2g6gDbs is set by the result of validateSoftApConfiguration
         when(mWifiManager.validateSoftApConfiguration(any())).thenReturn(false);
@@ -524,7 +518,6 @@ public class WifiHotspotRepositoryTest {
     }
 
     @Test
-    @EnableFlags(FLAG_ENABLE_2_AND_6_GHZ_HOTSPOT_SPEED)
     public void setSpeedType_from2g6gTo2g5g_setsTransitionSecurity() {
         mockConfigSpeedType(SPEED_2GHZ_6GHZ);
         mRepository.mIsDualBand = true;

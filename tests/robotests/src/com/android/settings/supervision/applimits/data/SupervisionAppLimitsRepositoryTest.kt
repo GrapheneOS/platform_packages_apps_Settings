@@ -17,9 +17,10 @@
 package com.android.settings.supervision.applimits.data
 
 import android.app.admin.DevicePolicyManager
-import android.content.res.Resources
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.SupervisionManager
+import android.app.usage.AppUsageDuration
+import android.app.usage.UsageStatsManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
@@ -27,12 +28,18 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
+import android.content.res.Resources
 import android.os.UserManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.testutils.FakeFeatureFactory
 import com.google.common.truth.Truth.assertThat
+import java.time.Duration
 import kotlinx.coroutines.runBlocking
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
@@ -44,12 +51,15 @@ import org.mockito.kotlin.whenever
 @RunWith(AndroidJUnit4::class)
 class SupervisionAppLimitsRepositoryTest {
 
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     private val mockContext = mock<Context>()
     private val mockPackageManager = mock<PackageManager>()
     private val mockSupervisionManager = mock<SupervisionManager>()
     private val mockResources = mock<Resources>()
     private val mockUserManager = mock<UserManager>()
     private val mockDevicePolicyManager = mock<DevicePolicyManager>()
+    private val mockUsageStatsManager = mock<UsageStatsManager>()
 
     private lateinit var repository: SupervisionAppLimitsRepositoryImpl
     private lateinit var featureFactory: FakeFeatureFactory
@@ -61,10 +71,11 @@ class SupervisionAppLimitsRepositoryTest {
         whenever(mockContext.resources).thenReturn(mockResources)
         whenever(mockContext.getSystemService(SupervisionManager::class.java))
             .thenReturn(mockSupervisionManager)
-        whenever(mockContext.getSystemService(UserManager::class.java))
-            .thenReturn(mockUserManager)
+        whenever(mockContext.getSystemService(UserManager::class.java)).thenReturn(mockUserManager)
         whenever(mockContext.getSystemService(DevicePolicyManager::class.java))
             .thenReturn(mockDevicePolicyManager)
+        whenever(mockContext.getSystemService(UsageStatsManager::class.java))
+            .thenReturn(mockUsageStatsManager)
 
         repository = SupervisionAppLimitsRepositoryImpl(mockContext)
     }
@@ -412,5 +423,118 @@ class SupervisionAppLimitsRepositoryTest {
         whenever(mockApplicationInfo.loadLabel(mockPackageManager)).thenReturn(appLabel)
         whenever(mockApplicationInfo.isSystemApp).thenReturn(isSystemApp)
         packageInfo.applicationInfo = mockApplicationInfo
+    }
+
+    @Test
+    @DisableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun getAppUsageDurations_flagDisabled_returnsEmptyMap() {
+        runBlocking {
+            val packageName = "com.example.app"
+            val duration = 60000L
+
+            val appUsageDuration = AppUsageDuration(packageName, duration, 0L, 1000L)
+            whenever(mockUsageStatsManager.queryAppUsageDuration(any()))
+                .thenReturn(listOf(appUsageDuration))
+
+            val durations = repository.getAppUsageDurations(0L, 1000L)
+
+            assertThat(durations).isEmpty()
+        }
+    }
+
+    @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun getAppUsageDurations_flagEnabled_returnsCorrectMap() {
+        runBlocking {
+            val packageName1 = "com.example.app1"
+            val packageName2 = "com.example.app2"
+            val duration1 = 60000L // 1 min
+            val duration2 = 120000L // 2 mins
+
+            val appUsageDuration1 = AppUsageDuration(packageName1, duration1, 0L, 1000L)
+            val appUsageDuration2 = AppUsageDuration(packageName2, duration2, 0L, 1000L)
+
+            whenever(mockUsageStatsManager.queryAppUsageDuration(any()))
+                .thenReturn(listOf(appUsageDuration1, appUsageDuration2))
+
+            val durations = repository.getAppUsageDurations(0L, 1000L)
+
+            assertThat(durations).hasSize(2)
+            assertThat(durations[packageName1]).isEqualTo(Duration.ofMillis(duration1))
+            assertThat(durations[packageName2]).isEqualTo(Duration.ofMillis(duration2))
+        }
+    }
+
+    @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun getAppUsageDurations_queryThrowsException_returnsEmptyMap() {
+        runBlocking {
+            whenever(mockUsageStatsManager.queryAppUsageDuration(any()))
+                .thenThrow(RuntimeException("Query failed"))
+
+            val durations = repository.getAppUsageDurations(0L, 1000L)
+
+            assertThat(durations).isEmpty()
+        }
+    }
+
+    @Test
+    fun getAppData_returnsCorrectDataWithUsageDuration() {
+        runBlocking {
+            val packageName = "com.example.app"
+            val appLabel = "Test App"
+            val installTime = 1000L
+            val usageDuration = Duration.ofMinutes(30)
+            mockPackageInfo(packageName, appLabel, installTime, isSystemApp = true)
+
+            val mockPolicy = mock<PackageUsagePolicy>()
+
+            val appData = repository.getAppData(packageName, mockPolicy, usageDuration)
+
+            assertThat(appData).isNotNull()
+            assertThat(appData?.packageName).isEqualTo(packageName)
+            assertThat(appData?.appName).isEqualTo(appLabel)
+            assertThat(appData?.policy).isEqualTo(mockPolicy)
+            assertThat(appData?.isSystemApp).isTrue()
+            assertThat(appData?.usageDuration).isEqualTo(usageDuration)
+        }
+    }
+
+    @Test
+    @EnableFlags(android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun loadInstalledApps_flagEnabled_populatesUsageDurations() {
+        runBlocking {
+            val packageName = "com.example.app"
+            val duration = 60000L // 1 min
+
+            val resolveInfos = listOf(createResolveInfo(packageName))
+            whenever(
+                    mockPackageManager.queryIntentActivities(
+                        any(),
+                        any<PackageManager.ResolveInfoFlags>(),
+                    )
+                )
+                .thenAnswer { invocation ->
+                    val intent = invocation.arguments[0] as Intent
+                    if (intent.categories?.contains(Intent.CATEGORY_LAUNCHER) == true) {
+                        resolveInfos
+                    } else {
+                        emptyList()
+                    }
+                }
+
+            mockPackageInfo(packageName, "Test App", 1000L)
+            whenever(mockSupervisionManager.getPolicies()).thenReturn(emptyList())
+
+            val appUsageDuration = AppUsageDuration(packageName, duration, 0L, 1000L)
+            whenever(mockUsageStatsManager.queryAppUsageDuration(any()))
+                .thenReturn(listOf(appUsageDuration))
+
+            val apps = repository.loadInstalledApps()
+
+            assertThat(apps).hasSize(1)
+            assertThat(apps[0].packageName).isEqualTo(packageName)
+            assertThat(apps[0].usageDuration).isEqualTo(Duration.ofMillis(duration))
+        }
     }
 }
