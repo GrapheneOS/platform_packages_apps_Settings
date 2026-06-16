@@ -828,6 +828,23 @@
       "preconditions": []
     },
     {
+      "screenKey": "keyboard_layout_picker_list",
+      "purpose": "Allows users to select and configure the keyboard layout (such as QWERTY, Dvorak) for a connected physical keyboard.",
+      "parameters": [
+        {
+          "name": "keyboardDescriptor",
+          "type": "InputDeviceDescriptor",
+          "purpose": "Which physical keyboard to select the layout for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Physical keyboard must be attached."
+      ]
+    },
+    {
       "screenKey": "keyboard_settings_screen",
       "purpose": "Allows users to manage keyboard settings, including virtual and physical keyboards, and other input assistance options.",
       "parameters": [],
