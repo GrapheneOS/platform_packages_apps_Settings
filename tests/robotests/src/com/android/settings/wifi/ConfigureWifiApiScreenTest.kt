@@ -36,6 +36,7 @@ import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.android.settings.testutils2.InvalidPreferenceException
 import com.android.settings.testutils2.MissingPermissionException
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.wifitrackerlib.WifiEntry
 import com.google.common.truth.Truth.assertThat
@@ -307,5 +308,12 @@ class ConfigureWifiApiScreenTest {
         assertThat(e)
             .hasMessageThat()
             .contains(context.getString(R.string.wifi_allow_wep_networks_set_invalid_preference))
+    }
+
+    @Test
+    fun allowWepNetworksPreference_hasCorrectSensitivityLevel() {
+        val screen = ConfigureWifiApiScreen()
+        val preference = screen.preferences.first { it.key == "wifi_allow_wep_networks" }
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.DEEP_LINK_ONLY)
     }
 }

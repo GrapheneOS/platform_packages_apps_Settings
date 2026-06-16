@@ -32,6 +32,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.language.LanguageAndRegionApiFirstScreen.Companion.KEY_PREFERENCE
 import com.android.settings.testutils.shadow.ShadowActivityManager
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
 import java.util.Locale
 import kotlinx.coroutines.runBlocking
@@ -175,5 +176,12 @@ class LanguageAndRegionApiFirstScreenTest {
         const val LOCALE_NAME_ES_US = "Español (Estados Unidos)"
         const val LOCALE_CODE_FR_FR = "fr-FR"
         const val LOCALE_NAME_FR_FR = "Français (France)"
+    }
+
+    @Test
+    fun systemLocalePreference_hasCorrectSensitivityLevel() {
+        val screen = LanguageAndRegionApiFirstScreen()
+        val preference = screen.preferences.first { it.key == KEY_PREFERENCE }
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.REQUIRES_CONFIRMATION)
     }
 }

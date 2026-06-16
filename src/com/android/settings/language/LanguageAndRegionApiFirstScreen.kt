@@ -29,6 +29,7 @@ import com.android.settings.regionalpreferences.RegionalPreferencesDataUtils.app
 import com.android.settings.regionalpreferences.RegionalPreferencesDataUtils.sameLanguageAndScript
 import com.android.settings.regionalpreferences.RegionalPreferencesDataUtils.updateSelectedLocale
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedParameterType
@@ -71,8 +72,7 @@ class LanguageAndRegionApiFirstScreen :
                     }
                 },
         ) {
-            //TODO b/515703123 add sensitivity after review
-            //System > Language & region> Preferred Language
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             get { execute { Locale.getDefault().toLanguageTag() } }
             set {
                 execute { value ->
