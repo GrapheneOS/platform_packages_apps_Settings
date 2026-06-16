@@ -51,6 +51,7 @@ import com.google.android.setupdesign.util.ThemeHelper;
  * user to set a device lock if not set with an alert dialog. This can be launched using the intent
  * com.android.settings.action.OPEN_PRIVATE_SPACE_SETTINGS.
  */
+// LINT.IfChange
 public class PrivateSpaceAuthenticationActivity extends FragmentActivity {
     private static final String TAG = "PrivateSpaceAuthCheck";
     public static final String EXTRA_SHOW_PRIVATE_SPACE_UNLOCKED =
@@ -212,3 +213,4 @@ public class PrivateSpaceAuthenticationActivity extends FragmentActivity {
         }
     }
 }
+// LINT.ThenChange(PrivateSpaceAuthenticationApiScreen.kt)

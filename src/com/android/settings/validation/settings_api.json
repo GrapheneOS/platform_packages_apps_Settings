@@ -1112,6 +1112,16 @@
       ]
     },
     {
+      "screenKey": "private_space_authentication",
+      "purpose": "Authenticates to open and manage an existing private Space or initiates the setup of a new private space",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Private Space creation must be allowed by the administrator and profile creation limit must not be exhausted"
+      ]
+    },
+    {
       "screenKey": "regional_preference_first_day_of_week",
       "purpose": "Allows users to choose which day is considered the first day of the week for apps and system features.",
       "parameters": [],
