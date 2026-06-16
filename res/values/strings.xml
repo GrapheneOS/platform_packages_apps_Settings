@@ -5017,22 +5017,8 @@
     <string name="input_assistance">Tools</string>
     <!-- On Languages settings screen, setting option name. title of the setting to take the user to a screen to select the locale. -->
     <string name="system_language">System Languages</string>
-    <!-- On Text & language settings screen, setting option name. title of the setting to take the user to a screen to select the locale. -->
-    <string name="phone_language">Languages</string>
-    <!-- On Text & language settings screen, setting option name. summary of the setting to take the user to a screen to select the locale. -->
-    <string name="phone_language_summary">""</string>
-    <!-- On Text & language settings screen, setting option name. title of the setting to enable autoreplace of entered text. auto replace is a feature that will automatically correct mistyped words. -->
-    <string name="auto_replace">Auto-replace</string>
-    <!-- On Text & language settings screen, setting summary.  This is the summary for the "Auto-replace" setting. -->
-    <string name="auto_replace_summary">Correct mistyped words</string>
-    <!-- On Text & language settings screen, setting option name.  title of the setting to enable autocapitalization of entered text.  For example, after the users finish a sentence, the next letter they type will automatically be capitalized. [CHAR LIMIT=25] -->
-    <string name="auto_caps">Auto-capitalization</string>
-    <!-- On Text & language settings screen, setting summary. Summary for the Auto-cap setting. [CHAR LIMIT=100]-->
-    <string name="auto_caps_summary">Capitalize first letter in sentences</string>
-    <!-- On Text & language settings screen, setting option name. title of the setting to enable automatic punctuation of entered text.  for example, it will change an entered "youre" to "you're". -->
-    <string name="auto_punctuate">Auto-punctuate</string>
-    <!-- On Text & language settings screen, setting summary for the Auto-punctuate setting. -->
-    <string name="auto_punctuate_summary">Press Space key twice to insert \u0022.\u0022</string>
+    <!-- On Spell checker settings screen, setting option name. title of the setting to take the user to a screen to select the single locale (without multiple choices). -->
+    <string name="phone_language">Language</string>
     <!-- On Security & location settings screen, setting check box name. Title of the checkbox to set whether password edit fields will show the most recent character typed and then hide it, or just hide it right away.  By hide, I mean mask it out. -->
     <string name="show_password">Show passwords</string>
     <!-- On Security & location settings screen. This is a short summary text describing what "Show passwords" setting does -->
