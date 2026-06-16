@@ -77,7 +77,7 @@ import java.util.List;
  */
 public class FaceEnrollIntroduction extends BiometricEnrollIntroduction {
     private static final String TAG = "FaceEnrollIntroduction";
-    private static final int CHALLENGE_GENERATION_TIMEOUT = 5000; // ms
+    private static final int CHALLENGE_GENERATION_TIMEOUT = 10000; // ms
 
     private FaceManager mFaceManager;
     @Nullable private FooterButton mPrimaryFooterButton;
