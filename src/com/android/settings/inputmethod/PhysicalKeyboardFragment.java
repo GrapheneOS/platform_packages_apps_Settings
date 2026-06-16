@@ -58,6 +58,7 @@ import java.util.Objects;
 
 // TODO(b/327638540): Update implementation of preference here and reuse key preferences and
 //  controllers between here and A11y Setting page.
+// LINT.IfChange
 @SearchIndexable
 public final class PhysicalKeyboardFragment extends DashboardFragment
         implements InputManager.InputDeviceListener {
@@ -528,3 +529,4 @@ public final class PhysicalKeyboardFragment extends DashboardFragment
                 }
             };
 }
+// LINT.ThenChange(PhysicalKeyboardApiScreen.kt)
