@@ -27,6 +27,7 @@ import android.app.settings.SettingsEnums.ACTION_SUPERVISION_SKIP_PIN_RECOVERY
 import android.app.supervision.SupervisionManager
 import android.app.supervision.flags.Flags
 import android.content.Intent
+import android.content.res.ColorStateList
 import android.os.Bundle
 import android.os.UserHandle
 import android.os.UserManager
@@ -55,6 +56,8 @@ import com.android.settingslib.collapsingtoolbar.R.drawable.settingslib_expressi
 import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.supervision.SupervisionLog
 import com.android.settingslib.widget.SettingsThemeHelper
+import com.android.settingslib.widget.theme.R.color as ThemeColor
+import com.google.android.material.button.MaterialButton
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
@@ -165,6 +168,23 @@ class SetupSupervisionActivity : FragmentActivity() {
         iconDrawable.setTintList(layout?.getPrimaryColor())
         layout?.setIcon(iconDrawable)
 
+        if (Flags.fixSupervisionSetupBackButtonStyle()) {
+            layout
+                ?.findViewById<MaterialButton>(
+                    com.google.android.setupdesign.R.id.sud_floating_back_button
+                )
+                ?.apply {
+                    backgroundTintList =
+                        ColorStateList.valueOf(
+                            getColor(ThemeColor.settingslib_materialColorSurfaceContainerHighest)
+                        )
+                    iconTint =
+                        ColorStateList.valueOf(
+                            getColor(ThemeColor.settingslib_materialColorOnSurfaceVariant)
+                        )
+                }
+        }
+
         val footer = layout?.getMixin(FooterBarMixin::class.java)
         footer?.setPrimaryButton(
             FooterButton.Builder(this)
@@ -208,11 +228,13 @@ class SetupSupervisionActivity : FragmentActivity() {
     public override fun onResume() {
         super.onResume()
 
-        getActionBar()?.let {
-            it.elevation = 0f
-            it.setDisplayHomeAsUpEnabled(true)
-            if (SettingsThemeHelper.isExpressiveTheme(this)) {
-                it.setHomeAsUpIndicator(EXPRESSIVE_BACK_ICON)
+        if (!Flags.fixSupervisionSetupBackButtonStyle()) {
+            getActionBar()?.let {
+                it.elevation = 0f
+                it.setDisplayHomeAsUpEnabled(true)
+                if (SettingsThemeHelper.isExpressiveTheme(this)) {
+                    it.setHomeAsUpIndicator(EXPRESSIVE_BACK_ICON)
+                }
             }
         }
 
