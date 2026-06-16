@@ -30,8 +30,7 @@ import android.provider.Settings.Secure.USER_SETUP_COMPLETE
 import android.provider.Settings.Secure.getInt
 import android.provider.Settings.SettingNotFoundException
 import android.util.Log
-import android.widget.TextView
-import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
 import androidx.annotation.VisibleForTesting
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.FragmentActivity
@@ -68,7 +67,7 @@ class EnableSupervisionActivity : FragmentActivity() {
     }
 
     private val setupPinLauncher =
-        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        registerForActivityResult(StartActivityForResult()) { result ->
             if (result.resultCode == RESULT_OK) {
                 enableSupervisionAndFinish()
             } else {
@@ -261,9 +260,9 @@ class EnableSupervisionActivity : FragmentActivity() {
                 layout.headerText =
                     getString(R.string.supervision_confirmation_title, supervisionAppName)
 
-                val description = findViewById<TextView>(R.id.supervision_description)
-                description.text =
+                layout.setDescriptionText(
                     getString(R.string.supervision_role_holder_warning, supervisionAppName)
+                )
             } catch (e: PackageManager.NameNotFoundException) {
                 Log.w(TAG, "Could not find package info for $packageName", e)
                 setResult(RESULT_CANCELED)

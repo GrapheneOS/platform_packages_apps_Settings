@@ -573,7 +573,7 @@ class EnableSupervisionActivityTest {
         val layout = mActivity.findViewById<GlifLayout>(R.id.setup_wizard_layout)
         assertThat(layout).isNotNull()
 
-        val description = mActivity.findViewById<TextView>(R.id.supervision_description)
+        val description = layout.descriptionTextView
         assertThat(description).isNotNull()
         // verify application label is in the description
         assertThat(description.text.toString()).contains("TestApp")
