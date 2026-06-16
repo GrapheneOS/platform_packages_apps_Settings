@@ -440,7 +440,10 @@ class CatalystStateMetadataProviderExecutor(
                     if (isParameterized) {
                         // Add the literal '$itemization' string as the value for the itemization
                         // extra
-                        putExtra(PreferenceScreenMetadata.EXTRA_ITEMIZATION, $$"$itemization")
+                        putExtra(
+                            PreferenceScreenMetadata.EXTRA_ITEMIZATION,
+                            CatalystStateGetterExecutor.ITEMIZATION_PLACEHOLDER,
+                        )
                     }
                 }
                 .toUri(Intent.URI_INTENT_SCHEME)

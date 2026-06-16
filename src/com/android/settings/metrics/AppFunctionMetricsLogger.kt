@@ -83,5 +83,7 @@ fun DeviceStateAppFunctionType.toMetricsId(): Int {
         DeviceStateAppFunctionType.OFFSET_DEVICE_STATE_BY_VALUE ->
             SettingsEnums.APP_FUNCTION_OFFSET_DEVICE_STATE_BY_VALUE
         DeviceStateAppFunctionType.GET_UNCATEGORIZED -> SettingsEnums.APP_FUNCTION_GET_UNCATEGORIZED
+        // TODO: Update the enum value.
+        DeviceStateAppFunctionType.GET_DEVICE_STATE_SCREENS -> SettingsEnums.UNKNOWN_APP_FUNCTION
     }
 }
