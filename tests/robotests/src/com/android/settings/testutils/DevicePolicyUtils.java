@@ -19,6 +19,7 @@ package com.android.settings.testutils;
 import android.app.admin.DpcAuthority;
 import android.app.admin.EnforcingAdmin;
 import android.app.admin.SystemAuthority;
+import android.app.supervision.SupervisionManager;
 import android.content.ComponentName;
 import android.os.UserHandle;
 
@@ -28,5 +29,8 @@ public class DevicePolicyUtils {
             new ComponentName("dpc.test.package", "dpc.test.package.class"));
 
     public static final EnforcingAdmin SYSTEM_ADMIN = new EnforcingAdmin("",
-            new SystemAuthority("system"), UserHandle.CURRENT);
+            new SystemAuthority("android"), UserHandle.CURRENT);
+
+    public static final EnforcingAdmin SUPERVISION_SYSTEM_ADMIN = new EnforcingAdmin("",
+            new SystemAuthority(SupervisionManager.SUPERVISION_SYSTEM_ENTITY), UserHandle.CURRENT);
 }
