@@ -305,7 +305,13 @@ class DisplayBlock(uiContext: Context, val injector: ConnectedDisplayInjector) :
         val paddedWidth = bounds.width + 2 * highlightPx + 2 * horizontalArrowMargin
         val paddedHeight = bounds.height + 2 * highlightPx + 2 * verticalArrowMargin
 
-        if (width == paddedWidth && height == paddedHeight) {
+        val wallpaperLayoutParams = wallpaperView.layoutParams as? MarginLayoutParams
+        if (width == paddedWidth && height == paddedHeight &&
+            wallpaperLayoutParams != null &&
+            wallpaperLayoutParams.width == bounds.width &&
+            wallpaperLayoutParams.height == bounds.height &&
+            wallpaperLayoutParams.leftMargin == highlightPx + horizontalArrowMargin &&
+            wallpaperLayoutParams.topMargin == highlightPx + verticalArrowMargin) {
             // Will not receive a surfaceChanged callback, so in case the wallpaper is different,
             // apply it.
             surfaceRenderer.updateSurfaceView()
