@@ -215,7 +215,6 @@ public class SetupChooseLockPatternTest {
     }
 
     @Test
-    @EnableFlags(com.android.settings.flags.Flags.FLAG_HIDE_LSKF_SKIP_DURING_SUW)
     public void skipButton_shouldBeGoneFeature() {
         SettingsShadowResources.overrideResource(R.bool.config_hide_skip_security_options_in_suw,
                 true);

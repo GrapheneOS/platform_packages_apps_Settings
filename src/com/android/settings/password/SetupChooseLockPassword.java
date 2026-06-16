@@ -34,7 +34,6 @@ import androidx.fragment.app.Fragment;
 
 import com.android.settings.R;
 import com.android.settings.SetupRedactionInterstitial;
-import com.android.settings.flags.Flags;
 import com.android.settings.password.ChooseLockTypeDialogFragment.OnLockTypeSelectedListener;
 import com.android.settings.password.LockSettingsOnboardingProto.OnboardingAction;
 import com.android.settingslib.widget.theme.R.style;
@@ -257,8 +256,7 @@ public class SetupChooseLockPassword extends ChooseLockPassword {
         }
 
         private boolean shouldHideSkipButton() {
-            return Flags.hideLskfSkipDuringSuw()
-                    && getResources().getBoolean(R.bool.config_hide_skip_security_options_in_suw);
+            return getResources().getBoolean(R.bool.config_hide_skip_security_options_in_suw);
         }
     }
 }
