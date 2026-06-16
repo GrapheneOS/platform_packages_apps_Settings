@@ -322,6 +322,7 @@ class CatalystStateGetterExecutorTest {
         assertThat(screen.description).contains("Unparameterized Screen Title")
         assertThat(screen.description).contains("Copy")
         assertThat(screen.intentUri).contains("unparameterized_screen")
+        assertThat(screen.screenKey).isEqualTo("unparameterized_screen")
     }
 
     @Test
@@ -404,7 +405,9 @@ class CatalystStateGetterExecutorTest {
 
         assertThat(result.screens).hasSize(2)
         assertThat(result.screens[0].description).contains("Title 1")
+        assertThat(result.screens[0].screenKey).isEqualTo("screen1")
         assertThat(result.screens[1].description).contains("Title 2")
+        assertThat(result.screens[1].screenKey).isEqualTo("screen2")
 
         // Test in reverse order to ensure it matches the input order
         val paramsReverse =
@@ -418,6 +421,8 @@ class CatalystStateGetterExecutorTest {
 
         assertThat(resultReverse.screens).hasSize(2)
         assertThat(resultReverse.screens[0].description).contains("Title 2")
+        assertThat(resultReverse.screens[0].screenKey).isEqualTo("screen2")
         assertThat(resultReverse.screens[1].description).contains("Title 1")
+        assertThat(resultReverse.screens[1].screenKey).isEqualTo("screen1")
     }
 }

@@ -156,6 +156,7 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
                             DeviceStateScreen(
                                 description = description,
                                 intentUri = launchingIntent,
+                                screenKey = screenKey,
                             )
                         } else {
                             throw IllegalArgumentException("Screen key not found: $screenKey")

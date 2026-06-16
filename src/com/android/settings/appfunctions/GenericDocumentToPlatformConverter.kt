@@ -22,17 +22,40 @@ import androidx.appsearch.app.Features
 import androidx.appsearch.app.GenericDocument
 import java.util.Objects
 
-
 object GenericDocumentToPlatformConverter {
-    /** Translates a jetpack [androidx.appsearch.app.GenericDocument] into a platform [ ]. */
+    /**
+     * Translates an object annotated with @Document into a platform
+     * [android.app.appsearch.GenericDocument].
+     */
+    fun fromDocumentClass(obj: Any): android.app.appsearch.GenericDocument {
+        Objects.requireNonNull(obj)
+        val jetpackDoc = GenericDocument.fromDocumentClass(obj)
+        return toPlatformGenericDocument(jetpackDoc)
+    }
+
+    /**
+     * Translates a list of objects annotated with @Document into an array of platform
+     * [android.app.appsearch.GenericDocument].
+     */
+    fun fromDocumentClassList(list: List<*>): Array<android.app.appsearch.GenericDocument> {
+        Objects.requireNonNull(list)
+        return list
+            .map { item ->
+                requireNotNull(item) { "List contains null item" }
+                fromDocumentClass(item)
+            }
+            .toTypedArray()
+    }
+
+    /** Translates a jetpack [android.appsearch.app.GenericDocument] into a platform [ ]. */
     fun toPlatformGenericDocument(
         jetpackDocument: GenericDocument
     ): android.app.appsearch.GenericDocument {
         Objects.requireNonNull(jetpackDocument)
         val platformBuilder =
             android.app.appsearch.GenericDocument.Builder<
-                    android.app.appsearch.GenericDocument.Builder<*>
-                    >(
+                android.app.appsearch.GenericDocument.Builder<*>
+            >(
                 jetpackDocument.namespace,
                 jetpackDocument.id,
                 jetpackDocument.schemaType,
@@ -57,7 +80,7 @@ object GenericDocumentToPlatformConverter {
                 // crash if the user put a document with empty byte[][] or document[].
                 if (
                     (Build.VERSION.SDK_INT == Build.VERSION_CODES.S ||
-                            Build.VERSION.SDK_INT == Build.VERSION_CODES.S_V2) && byteValues.size == 0
+                        Build.VERSION.SDK_INT == Build.VERSION_CODES.S_V2) && byteValues.size == 0
                 ) {
                     continue
                 }
@@ -68,7 +91,8 @@ object GenericDocumentToPlatformConverter {
                 // crash if the user put a document with empty byte[][] or document[].
                 if (
                     (Build.VERSION.SDK_INT == Build.VERSION_CODES.S ||
-                            Build.VERSION.SDK_INT == Build.VERSION_CODES.S_V2) && documentValues.size == 0
+                        Build.VERSION.SDK_INT == Build.VERSION_CODES.S_V2) &&
+                        documentValues.size == 0
                 ) {
                     continue
                 }
@@ -85,7 +109,7 @@ object GenericDocumentToPlatformConverter {
                 // TODO(b/326656531): Remove this once embedding search APIs are available.
                 throw UnsupportedOperationException(
                     Features.SCHEMA_EMBEDDING_PROPERTY_CONFIG +
-                            " is not available on this AppSearch implementation."
+                        " is not available on this AppSearch implementation."
                 )
             } else {
                 throw IllegalStateException(

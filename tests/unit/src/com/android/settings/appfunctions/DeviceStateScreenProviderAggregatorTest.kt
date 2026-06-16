@@ -41,8 +41,22 @@ class DeviceStateScreenProviderAggregatorTest {
 
     @Test
     fun aggregate_batchGet_combinesResultsFromAllExecutors() = runTest {
-        val screen1 = DeviceStateScreen(description = "desc1", intentUri = "uri1")
-        val screen2 = DeviceStateScreen(description = "desc2", intentUri = "uri2")
+        val screen1 =
+            DeviceStateScreen(
+                namespace = "ns1",
+                id = "id1",
+                description = "desc1",
+                intentUri = "uri1",
+                screenKey = "key1",
+            )
+        val screen2 =
+            DeviceStateScreen(
+                namespace = "ns2",
+                id = "id2",
+                description = "desc2",
+                intentUri = "uri2",
+                screenKey = "key2",
+            )
         val batchResponse1 = DeviceStateScreensProviderExecutorResult(listOf(screen1))
         val batchResponse2 = DeviceStateScreensProviderExecutorResult(listOf(screen2))
 
