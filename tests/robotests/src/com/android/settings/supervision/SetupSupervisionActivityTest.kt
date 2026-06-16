@@ -27,6 +27,7 @@ import android.app.supervision.SupervisionManager
 import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.pm.UserInfo
+import android.content.res.ColorStateList
 import android.os.UserHandle
 import android.os.UserManager
 import android.os.UserManager.USER_TYPE_FULL_SYSTEM
@@ -47,6 +48,9 @@ import com.android.settings.password.ChooseLockGeneric
 import com.android.settings.supervision.credentialmanagement.SupervisionPinRecoveryActivity
 import com.android.settings.testutils.MetricsRule
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat
+import com.android.settingslib.widget.theme.R.color as ThemeColor
+import com.google.android.material.button.MaterialButton
+import com.google.android.setupcompat.partnerconfig.PartnerConfigHelper
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupdesign.GlifLayout
 import com.google.common.truth.Truth.assertThat
@@ -664,6 +668,47 @@ class SetupSupervisionActivityTest {
                 assertThat(layout.isProgressBarShown).isTrue()
                 assertThat(footer.buttonContainer.visibility).isEqualTo(View.GONE)
             }
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_FIX_SUPERVISION_SETUP_BACK_BUTTON_STYLE)
+    fun onCreate_fixBackButtonFlagEnabled_stylesBackButton() {
+        mockUserManager.stub { on { users } doReturn emptyList() }
+        // Forces Glif expressive theming in Robolectric so the back button view is inflated.
+        val bundle =
+            android.os.Bundle().apply {
+                putBoolean(PartnerConfigHelper.IS_GLIF_EXPRESSIVE_ENABLED, true)
+            }
+        PartnerConfigHelper.applyGlifExpressiveBundle = bundle
+        try {
+            ActivityScenario.launch(SetupSupervisionActivity::class.java).use { scenario ->
+                scenario.onActivity { activity ->
+                    val button =
+                        activity.findViewById<MaterialButton>(
+                            com.google.android.setupdesign.R.id.sud_floating_back_button
+                        )
+                    assertThat(button).isNotNull()
+                    assertThat(button.backgroundTintList)
+                        .isEqualTo(
+                            ColorStateList.valueOf(
+                                activity.getColor(
+                                    ThemeColor.settingslib_materialColorSurfaceContainerHighest
+                                )
+                            )
+                        )
+                    assertThat(button.iconTint)
+                        .isEqualTo(
+                            ColorStateList.valueOf(
+                                activity.getColor(
+                                    ThemeColor.settingslib_materialColorOnSurfaceVariant
+                                )
+                            )
+                        )
+                }
+            }
+        } finally {
+            PartnerConfigHelper.applyGlifExpressiveBundle = null
         }
     }
 
