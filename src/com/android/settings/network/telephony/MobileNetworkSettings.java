@@ -61,7 +61,9 @@ import com.android.settings.network.telephony.satellite.SatelliteSettingPreferen
 import com.android.settings.network.telephony.satellite.SatelliteSettingsPreferenceCategoryController;
 import com.android.settings.network.telephony.wificalling.CrossSimCallingViewModel;
 import com.android.settings.search.BaseSearchIndexProvider;
+import com.android.settings.security.simprotection.MobileNetworkProtectSimPreferenceController;
 import com.android.settings.utils.SubIdBundleUtils;
+import com.android.settings.widget.PreferenceCategoryController;
 import com.android.settings.wifi.WifiPickerTrackerHelper;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.drawer.Tile;
@@ -341,6 +343,12 @@ public class MobileNetworkSettings extends AbstractMobileNetworkSettings impleme
                         .addListener(openNetworkSelectPagePreferenceController);
         use(NetworkPreferenceCategoryController.class).init(mSubId)
                 .setChildren(Arrays.asList(autoSelectPreferenceController));
+        final MobileNetworkProtectSimPreferenceController protectSimPreferenceController =
+                use(MobileNetworkProtectSimPreferenceController.class);
+        if (protectSimPreferenceController != null) {
+            use(PreferenceCategoryController.class).setChildren(
+                    Arrays.asList(protectSimPreferenceController));
+        }
         mCdmaSystemSelectPreferenceController = use(CdmaSystemSelectPreferenceController.class);
         mCdmaSystemSelectPreferenceController.init(getPreferenceManager(), mSubId);
         mCdmaSubscriptionPreferenceController = use(CdmaSubscriptionPreferenceController.class);

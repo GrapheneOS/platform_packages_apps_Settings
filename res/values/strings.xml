@@ -15965,4 +15965,10 @@
     <string name="navigation_mode_option_2button" translatable="false">Navigation option that has a navigation bar with 2 buttons.This navigation mode is only available if com.android.internal.systemui.navbar.twobutton package is available.</string>
     <string name="navigation_mode_option_gestural" translatable="false">Navigation option that uses gesture-based navigation rather than a dedication navigation bar.This navigation mode is only available if com.android.internal.systemui.navbar.gestural package is available.</string>
     <!-- Gesture Navigation Mode screen end -->
+
+    <!-- SIM lock / protection settings in Network dashboard -->
+    <!-- Title for SIM security category [CHAR LIMIT=30] -->
+    <string name="sim_security_category_title">SIM security</string>
+    <!-- Summary for SIM protection preference under SIM security category [CHAR LIMIT=NONE] -->
+    <string name="sim_protection_preference_summary">You can require a PIN to unlock your SIM when it\u2019s removed from this device</string>
 </resources>
