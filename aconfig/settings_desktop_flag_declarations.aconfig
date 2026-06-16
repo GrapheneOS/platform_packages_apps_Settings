@@ -135,3 +135,10 @@ flag {
     description: "Controls whether to show the reorganized Connected Devices (wireless/BeTo) and Device & accessories (physical/USB) top-level categories on Desktop devices."
     bug: "522350769"
 }
+
+flag {
+    name: "enable_updated_format_confirm"
+    namespace: "documentsui"
+    description: "Enables warning the user that formatting removable storage will erase all partitions."
+    bug: "518937455"
+}

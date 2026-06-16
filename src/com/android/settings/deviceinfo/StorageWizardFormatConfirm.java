@@ -20,6 +20,7 @@ import static android.os.storage.DiskInfo.EXTRA_DISK_ID;
 
 import static com.android.settings.deviceinfo.StorageWizardBase.EXTRA_FORMAT_FORGET_UUID;
 import static com.android.settings.deviceinfo.StorageWizardBase.EXTRA_FORMAT_PRIVATE;
+import static com.android.settings.flags.Flags.enableUpdatedFormatConfirm;
 
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
@@ -91,11 +92,17 @@ public class StorageWizardFormatConfirm extends InstrumentedDialogFragment {
                     disk.getShortDescription(),
                     disk.getShortDescription()));
         } else {
-            builder.setMessage(TextUtils.expandTemplate(
-                getText(R.string.storage_wizard_format_confirm_v2_body_external),
-                disk.getDescription(),
-                disk.getShortDescription(),
-                disk.getShortDescription()));
+            if (enableUpdatedFormatConfirm()) {
+                builder.setMessage(TextUtils.expandTemplate(
+                    getText(R.string.storage_wizard_format_confirm_v3_body_external),
+                    disk.getDescription()));
+            } else {
+                builder.setMessage(TextUtils.expandTemplate(
+                    getText(R.string.storage_wizard_format_confirm_v2_body_external),
+                    disk.getDescription(),
+                    disk.getShortDescription(),
+                    disk.getShortDescription()));
+            }
         }
 
         builder.setNegativeButton(android.R.string.cancel, null);
