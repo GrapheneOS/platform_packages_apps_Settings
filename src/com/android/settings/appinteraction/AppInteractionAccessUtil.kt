@@ -25,8 +25,7 @@ object AppInteractionAccessUtil {
     fun isAppInteractionAccessEnabled(context: Context): Boolean {
         val packageManager = context.getPackageManager()
         val userManager = context.getSystemService(Context.USER_SERVICE) as UserManager
-        return Flags.appFunctionAccessApiEnabled() &&
-            Flags.appFunctionAccessUiEnabled() &&
+        return Flags.appInteractionAccessControlEnabled() &&
             !userManager.isProfile &&
             !packageManager.hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE) &&
             !packageManager.hasSystemFeature(PackageManager.FEATURE_LEANBACK) &&

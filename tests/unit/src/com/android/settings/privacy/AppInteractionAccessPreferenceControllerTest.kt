@@ -28,6 +28,7 @@ import com.android.settings.core.BasePreferenceController
 import com.google.common.truth.Truth
 import org.junit.After
 import org.junit.Before
+import org.junit.Ignore
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -75,17 +76,14 @@ class AppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsDisabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
+    @RequiresFlagsDisabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionDisabled_thenPreferenceUnavailable() {
         Truth.assertThat(controller!!.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_isProfile_thenPreferenceUnavailable() {
         Mockito.doReturn(true).`when`(userManager).isProfile
         Truth.assertThat(controller!!.availabilityStatus)
@@ -93,20 +91,15 @@ class AppInteractionAccessPreferenceControllerTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_andSupportedFormFactor_thenPreferenceAvailable() {
         Truth.assertThat(controller!!.availabilityStatus)
             .isEqualTo(BasePreferenceController.AVAILABLE)
     }
 
+    @Ignore("b/524678511: Fix unsupported form factor settings mocking tests")
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenAppInteractionEnabled_andUnsupportedFormFactor_thenPreferenceUnavailable() {
         for (formFactor in unsupportedFormFactors) {
             Mockito.doReturn(true)
