@@ -9597,6 +9597,26 @@
     <string name="status_bar_agent_icon_precondition" translatable="false">Requires that the Agent Task feature be supported by the device.</string>
     <string name="status_bar_agent_icon_unsupported" translatable="false">The Agent Task feature is not supported on this device.</string>
 
+    <!-- Label for 'Show all' option in notification icons radio buttons -->
+    <string name="status_bar_notification_icons_show_all">All</string>
+
+    <!-- Label for 'Hide silent' option in notification icons radio buttons -->
+    <string name="status_bar_notification_icons_hide_silent">Priority only</string>
+
+    <!-- Label for 'Show none' option in notification icons radio buttons -->
+    <string name="status_bar_notification_icons_show_none">None</string>
+
+    <!-- Summary for 'Show all' option in notification icons radio buttons -->
+    <string name="status_bar_notification_icons_show_all_summary">Show all notification icons</string>
+
+    <!-- Summary for 'Hide silent' option in notification icons radio buttons -->
+    <string name="status_bar_notification_icons_hide_silent_summary">Show priority notifications only</string>
+
+    <!-- Summary for 'Show none' option in notification icons radio buttons -->
+    <string name="status_bar_notification_icons_show_none_summary">Show no notification icons</string>
+
+    <!-- Header for notification icons section in Status Bar settings [CHAR LIMIT=30] -->
+    <string name="notification_icons_category">Notification icons</string>
     <!-- Header for system icons section in Status Bar settings [CHAR LIMIT=30] -->
     <string name="system_icons_category">System icons</string>
 
@@ -9607,6 +9627,7 @@
     <string name="mute_icon_title_status_bar">Mute</string>
     <!-- Summary for mute icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
     <string name="mute_icon_summary_status_bar">Show when device is muted</string>
+
     <!-- Title for vibrate icon toggle in Status Bar settings [CHAR LIMIT=30] -->
     <string name="vibrate_icon_title_status_bar">Vibrate</string>
     <!-- Summary for vibrate icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
