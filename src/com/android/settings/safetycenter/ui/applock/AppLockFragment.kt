@@ -60,6 +60,7 @@ import com.android.settingslib.widget.TopIntroPreference
  * state. If other fragments need to manage this capability, coordination should be moved to the
  * Activity level.
  */
+// LINT.IfChange
 @SearchIndexable
 class AppLockFragment : DashboardFragment() {
 
@@ -686,3 +687,4 @@ class AppLockFragment : DashboardFragment() {
             }
     }
 }
+// LINT.ThenChange(AppLockApiScreen.kt)
