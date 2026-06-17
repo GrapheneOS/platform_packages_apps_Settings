@@ -1,12 +1,7 @@
 package: "com.android.settings.flags"
 container: "system_ext"
 
-flag {
-    name: "hide_lskf_skip_during_suw"
-    namespace: "android_settings"
-    description: "Feature flag for hiding skip buttons on lskf screens during SetupWizard."
-    bug: "396519167"
-}
+
 
 flag {
     name: "pattern_input_click_support"
