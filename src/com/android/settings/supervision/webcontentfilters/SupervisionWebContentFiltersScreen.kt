@@ -109,6 +109,7 @@ open class SupervisionWebContentFiltersScreen : PreferenceScreenMixin, Preferenc
     override fun onDestroy(context: PreferenceLifecycleContext) {
         if (isContainer(context)) {
             supervisionClient?.close()
+            supervisionClient = null
         }
     }
 
