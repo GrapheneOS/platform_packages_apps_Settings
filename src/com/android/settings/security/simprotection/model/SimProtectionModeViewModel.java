@@ -24,6 +24,7 @@ import android.security.Flags;
 import android.telephony.PinResult;
 import android.telephony.TelephonyManager;
 import android.util.Log;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -31,6 +32,7 @@ import androidx.lifecycle.AndroidViewModel;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
+import com.android.settings.R;
 import com.android.settings.security.simprotection.AutoManagedSimPinHelper;
 
 import com.google.common.util.concurrent.FutureCallback;
@@ -267,6 +269,9 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                                             new ActionRequest.ShowIncorrectPinDialog(
                                                     attemptsRemaining)));
                         } else if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
+                            Toast.makeText(getApplication(),
+                                    R.string.sim_change_succeeded,
+                                    Toast.LENGTH_LONG).show();
                             finishFlow();
                         } else {
                             failFlow();
