@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Failo perkėlimas"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Neriboti mobiliojo ryšio duomenys"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Neriboti mobiliojo ryšio ir matuojamo „Wi-Fi“ duomenys"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Atrakinę tiesiogiai eikite į paskutinį naudotą ekraną. Pranešimai nebus rodomi užrakinimo ekrane. Peržiūrėkite perbraukę žemyn iš viršaus."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Atrakinę tiesiogiai eikite į paskutinį naudotą ekraną. Pranešimai nebus rodomi užrakinimo ekrane."</string>
 </resources>

@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Fjalëkalimi (opsional)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Fjalëkalimi është i pavlefshëm"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Shfaq fjalëkalimin"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Fshih fjalëkalimin"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Bandë 2,4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Preferohet banda 5,0 GHz"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Cilësimet e IP-së"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Opsionet e madhësisë"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Opsionet e stilit"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Cilësimet e kyçjes së kartës SIM"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Mbrojtja e kartës SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Kyçja e kartës SIM"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Mbrojtja e kartës SIM"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Mund ta mbrosh kartën SIM me një kod PIN, në mënyrë që të mos mund të përdoret nëse hiqet nga kjo pajisje"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Karta eSIM nuk mund të hiqet nga kjo pajisje"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Kur e mbron kartën SIM me një kod PIN, ajo do të kyçet automatikisht kur ta rinisësh apo ta rivendosësh pajisjen në gjendje fabrike ose kur ta heqësh kartën nga pajisja.\n\nNjë kartë eSIM mund të mbrohet vetëm duke përdorur shkyçjen manuale.\n\nTelefonata e urgjencës ofrohet edhe nëse karta SIM është e kyçur."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Kyç kartën SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Ndrysho PIN-in e kartës SIM"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Cakto një kod të ri PIN për kartën SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN-i i kartës SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Kyç kartën SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Shkyç kartën SIM"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"Kodi PIN i kartës SIM"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Shkruaj një kod PIN me 4 deri në 8 numra"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"Kodet PIN nuk përputhen"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"PIN-i i kartës SIM u ndryshua me sukses."</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"Kodi PIN nuk mund të çaktivizohet."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Kodi PIN nuk mund të aktivizohet."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"Në rregull"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Anulo"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Mod. i mbrojtjes së kartës SIM me kyçje"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Cilësimet e mbrojtjes së kartës SIM"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Kërko kodin PIN të kartës SIM"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Kërko kodin PIN të kartës eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Menaxhohet nga Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Nuk menaxhohet nga Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Regjistrimi u krye me sukses"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Regjistrimi i dështoi"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Shiko kodin PIN të kartës SIM"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Shiko kodin PIN të caktuar nga pajisja jote"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Karta jote SIM tani është e mbrojtur"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Karta SIM është e mbrojtur me kodin PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nMund ta shikosh kodin PIN në çdo kohë te cilësimet e mbrojtjes së kartës SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Marrja e kodit PIN dështoi"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Kërko kod PIN për të përdorur telefonin"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-i i kartës SIM menaxhohet nga Android"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Fut kodin PIN dhe çaktivizo kyçjen e SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Përdor parazgjedhjen e operatorit celular"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Zgjidh modalitetin e mbrojtjes së kartës SIM"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Shkyçja manuale"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Ti cakton një kod PIN të kartës SIM dhe e fut atë për të shkyçur kartën SIM"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Shkyçja automatike"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Pajisja jote cakton një kod PIN të kartës SIM dhe e shkyç kartën SIM kur ti shkyç pajisjen"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Cakto një kod të ri PIN të kartës SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Kodi PIN i kartës SIM duhet të ketë 4 deri në 8 shifra"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Fut përsëri kodin PIN të kartës SIM"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Ligjërimi"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Ligjërimi"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Kontrollo njohjen dhe daljen e ligjërimit"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Shpejtësia e kursorit"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Madhësia e kursorit"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Zvogëlo shkallën e kursorit"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Përdorimi i baterisë dhe koha para ekranit nuk maten ndërsa telefoni është në karikim"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Përdorimi i baterisë për aplikacionet"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Përdor detajet"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"I personalizuar"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Aktivizo tani"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Çaktivizo"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Lejo modalitetin \"<xliff:g id="MODE">%1$s</xliff:g>\""</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Modaliteti nuk u gjet"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Kufizo ndërprerjet"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Blloko ndërprerjet dhe shpërqendrimet"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Redakto"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Oraret"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Orari"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Cilësimet e modalitetit"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Programi i ngjarjes"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Aktivizo gjatë ngjarjeve për"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Kur përgjigjja për ftesën është"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Buletine, media të rekomanduara e të tjera"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Të gjitha aplikacionet aktualisht po përdorin organizuesin e njoftimeve"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Menaxho me IA-në"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Shiriti i statusit"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kontrollo ikonat e sistemit dhe të njoftimeve në shiritin e statusit"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Përmbledhjet e njoftimeve"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Merr përmbledhje të shpejta të mesazheve të gjata"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Përdor përmbledhjet e njoftimeve"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Drita me pulsim"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Privatësia"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Anashkalo ekranin e kyçjes"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Pas shkyçjes, shko drejtpërdrejt tek ekrani i fundit i përdorur. Njoftimet nuk do të shfaqen në ekranin e kyçjes. Rrëshqit poshtë për t\'i parë."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Ekrani i kyçjes, ekrani i bllokimit, kapërce, anashkalo"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Kur profili i punës është i kyçur"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Minimalizmi i njoftimeve të ekranit të kyçjes"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Ngjarjet e kalendarit"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rutina e orarit të gjumit"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Kur lëviz me makinë"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Kur përdor transportin publik"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Cilësimet e aplikacionit"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informacione dhe cilësime në <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Menaxhohet nga <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blloko shpërqendrimet ose ndërprerjet nga pajisja jote për t\'u fokusuar"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Elimino të gjitha shpërqendrimet për një mjedis të heshtur"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalizo përvojat e pajisjes dhe cilësimet për përdorues të ndryshëm"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Shijo udhëtimin me transportin publik me veçoritë automatike si rregullimi i volumit, Bluetooth-i e të tjera"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimizo ndërprerjet duke lejuar që të të arrijnë vetëm personat dhe aplikacionet e rëndësishme"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Cakto një modalitet që ndjek një program të rregullt"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Mbaje pajisjen tënde të sinkronizuar me ngjarjet e ditës sate"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Merr kontrollin e vëmendjes sate"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Paralajmërim"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Mbyll"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Dërgo komente"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Fut kodin PIN të administratorit"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Aktivizuar"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Joaktiv"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certifikuar"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nuk është certifikuar"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Kjo pajisje e ka kaluar testimin e përputhshmërisë me Android dhe mund të ekzekutojë në mënyrë të sigurt aplikacione nga Google dhe \"Dyqani i Play\"."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Pajisja jote nuk është e certifikuar për Play Protect dhe mund të mos ketë mbrojtje nga kërcënimet e sigurisë."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Numri i ndërtimit"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"I shpërndarë gjerësisht"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nuk përdoret gjerësisht"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Versioni i Android në pajisjen tënde përdoret nga shumë pajisje të tjera. Ndërtimet e shpërndara gjerësisht kanë më shumë gjasa që të jenë të sigurta."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Versioni yt specifik i Android nuk ndahet nga shumë pajisje. Kjo mund të jetë për shkak të përditësimeve të fundit të softuerit, softuerit të personalizuar ose një versioni më të vjetër në pajisjen tënde. Përditëso pajisjen tënde për ta mbajtur të përditësuar versionin tënd të Android."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Ngarkuesi i fillimit"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"I kyçur"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"I shkyçur"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Vetënënshkruar"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Një gjendje e nisjes me vetënënshkrim tregon një sistem operativ që është nënshkruar me një çelës të personalizuar dhe jo me çelësin zyrtar të prodhuesit. Kjo është e zakonshme për softuerët e personalizuar që ke instaluar, por mund të paraqesë rreziqe nëse nuk e ke autorizuar personalisht."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"E paverifikuar"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Një gjendje e paverifikuar e nisjes sugjeron që ngarkuesi i fillimit i pajisjes sate është i shkyçur. Një ngarkues fillimi i shkyçur lejon që softueri i sistemit të modifikohet dhe i vendos të dhënat e tua në një rrezik më të lartë nga kërcënimet e sigurisë."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Dështoi"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Një gjendje e dështuar e nisjes sugjeron që softueri i pajisjes sate është modifikuar ose manipuluar. Pajisja jote mund të mos niset normalisht ose mund të mos i mbrojë të dhënat e tua në mënyrë të sigurt."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifiko me një pajisje tjetër"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash-i i ndezjes së verifikuar"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Mund të kontrollosh përsëri nëse versioni yt i Android është autentik duke përdorur një pajisje të dytë të besuar."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Kontrollo rrjetin Wi-Fi ose celular dhe provo përsëri"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Pajisja jote nuk mund të verifikohet"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Provo përsëri më vonë ose kontakto me prodhuesin e pajisjes sate nëse problemi vazhdon"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Çfarë do të të nevojitet"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Një pajisje tjetër me një shfletues"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Përdor një kompjuter, tablet ose telefon të cilit i beson."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifikimi përfundoi"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Krahaso informacionet e pajisjes më poshtë me ato në pajisjen tjetër për t\'u siguruar që përputhen."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Nëse informacionet në të dyja pajisjet nuk përputhen, kjo pajisje mund të jetë duke përdorur një version të pasigurt të Android me rreziqe sigurie."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ky profil pune menaxhohet nga:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"I menaxhuar nga <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Hap me parazgjedhje"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Menaxheri i lejeve"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Përditësime të të dhënave të ndara për vendndodhjen"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Shqyrto aplikacionet që ndryshuan mënyrën se si mund të ndajnë të dhënat e vendndodhjes sate"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Agjentët"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Agjentët që mund të kenë qasje në informacione dhe të ndërmarrin veprime në aplikacione"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Qasja te aplikacioni"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Lejo që ky agjent të ketë qasje në informacione dhe të ndërmarrë veprime në aplikacione"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Qasja e agjentit"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Agjentët që mund të kenë qasje në informacione ose të ndërmarrin veprime në këtë aplikacion"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Trokit për ta zgjuar"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Trokit dy herë diku në ekran për ta zgjuar pajisjen."</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Hapja e lidhjeve"</string>
@@ -6221,10 +6236,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtro aplikacionet në bazë të nivelit të moshës së lejuar të përmbajtjeve të tyre"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Çdo dyqan i vlerëson ndryshe përmbajtjet. Vlerësimi i një aplikacioni mund të ndryshojë në dyqane të ndryshme."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtro aplikacionet sipas vlerësimeve të përmbajtjeve"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Nuk është aktivizuar asnjë dyqan aplikacionesh"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Filtrat e dyqanit të aplikacioneve për përmbajtjet nuk ofrohen sepse nuk ka dyqane aplikacionesh të aktivizuara në këtë pajisje. Për të caktuar filtrat e përmbajtjeve, riaktivizo dyqanet e aplikacioneve te Cilësimet &gt; Aplikacionet"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Kufijtë e aplikacioneve"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Emri"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instaluar së fundi"</string>
@@ -6236,8 +6249,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Nëse e bllokon këtë aplikacion, Android dhe aplikacionet e tjera mund të mos funksionojnë më siç pritet. Ki parasysh se nuk mund ta fshish këtë aplikacion, pasi ai ka ardhur i instaluar paraprakisht në këtë pajisje. Duke e bllokuar, mund ta çaktivizosh këtë aplikacion dhe ta fshehësh në pajisjen tënde."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blloko aplikacionin"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Anulo"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detajet e aplikacionit"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtrat e përmbajtjeve të uebit"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtrat e uebsajteve, blloko sajtet, filtrat e shfletuesit, blloko sajtet e papërshtatshme, filtro sajtet, blloko rezultatet e kërkimit, filtro rezultatet e papërshtatshme të kërkimit, kufizimet e përmbajtjes"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Uebsajtet"</string>
@@ -6391,30 +6403,65 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Lejo që aplikacioni të ketë qasje te pajisjet e tua të hyrjes"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Lejo që ky aplikacion të ndryshojë sjelljen e pajisjeve të hyrjes. Nëse e lejon, ai mund të modifikojë tastet ose butonat për të kryer veprime të rrezikshme pa dijeninë tënde të qartë."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastierë, mi, pajisje periferike, personalizim"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <!-- no translation found for app_lock_page_title (5740278745481856170) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_summary (783594747523700805) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_search_terms (3290640182320591839) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me kodin PIN"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me motivin tënd"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me fjalëkalimin tënd"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me gjurmën e gishtit\" ose me kodin PIN"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me gjurmën e gishtit\" ose me motivin tënd"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me gjurmën e gishtit\" ose me fjalëkalimin tënd"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me fytyrë\" ose me kodin PIN"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me fytyrë\" ose me motivin tënd"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me fytyrë\" ose me fjalëkalimin tënd"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me gjurmën e gishtit\", me \"Shkyçjen me fytyrë\" ose me kodin PIN"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me gjurmën e gishtit\", me \"Shkyçjen me fytyrë\" ose me motivin tënd"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me \"Shkyçjen me gjurmën e gishtit\", me \"Shkyçjen me fytyrë\" ose me fjalëkalimin tënd"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Për sigurinë tënde, vetëm ti mund të qasesh në një aplikacion të kyçur me të dhënat biometrike ose kyçjen e ekranit"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_zero_state_title (6443211242354177892) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <skip />
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <skip />
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

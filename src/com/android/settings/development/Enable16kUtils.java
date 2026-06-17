@@ -57,7 +57,8 @@ public class Enable16kUtils {
         }
 
         // If either of device or carrier is not allowed to unlock, return false
-        if (!oemLockManager.isDeviceOemUnlocked()) {
+        if (SystemProperties.getBoolean("ro.config.16k.require_oem_unlock", true)
+                && !oemLockManager.isDeviceOemUnlocked()) {
             Log.e(TAG, "Device is not OEM unlocked");
             return false;
         }

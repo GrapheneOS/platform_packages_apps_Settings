@@ -109,8 +109,8 @@ public class GuestTelephonyPreferenceController extends TogglePreferenceControll
             final PolicyEnforcementInfo policyEnforcementInfo = dpm.getEnforcingAdminsForPolicy(
                     DevicePolicyIdentifiers.getIdentifierForUserRestriction(
                             UserManager.DISALLOW_REMOVE_USER), UserHandle.myUserId());
-            boolean disallowRemoveUser = !policyEnforcementInfo.getAllAdmins().isEmpty()
-                    && !policyEnforcementInfo.isOnlyEnforcedBySystem();
+            boolean disallowRemoveUser = policyEnforcementInfo.isEnforced()
+                    && policyEnforcementInfo.shouldShowEnforcingAdminDetails();
             if (disallowRemoveUser) {
                 if (Flags.enableSupervisionSettingsSessionUpdates()) {
                     preference.setUserRestriction(UserManager.DISALLOW_REMOVE_USER);

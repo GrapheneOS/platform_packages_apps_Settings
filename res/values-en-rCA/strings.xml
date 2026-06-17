@@ -1487,6 +1487,7 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Size options"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Style options"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM lock settings"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM protection"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM lock"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM protection"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"You can protect your SIM card with a PIN, so it can’t be used if removed from this device"</string>
@@ -1504,12 +1505,12 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM PIN"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Type a PIN that is 4 to 8 numbers"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PINs don’t match"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"SIM PIN changed successfully"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"Can\'t disable PIN."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Can\'t enable PIN."</string>
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"SIM PIN changed"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Can\'t turn off SIM lock"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Can\'t turn on SIM lock"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancel"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM lock protection mode"</string>
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM protection settings"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Require SIM PIN"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Require eSIM PIN"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Managed by Android"</string>
@@ -2333,6 +2334,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Speech"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Speech"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Control speech recognition and output"</string>
+    <string name="camera_category_title" msgid="2627078443681884210">"Vision assistance"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Cursor speed"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Cursor size"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Decrease cursor scale"</string>
@@ -2950,6 +2952,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Battery usage and screen time are not measured while the phone is charging"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"App battery usage"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Use details"</string>
@@ -3979,6 +3982,14 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Newsletters, recommended media, and more"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"All apps are currently using notification organizer"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Manage with AI"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Status bar"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Control system and notification icons on status bar"</string>
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Show assistant agent in status bar"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Allow assistant agent to display task progress and updates in the status bar"</string>
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Notification summaries"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Get quick recaps of longer messages"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Use notification summaries"</string>
@@ -4031,7 +4042,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Blink light"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Privacy"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Skip lock screen"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"After unlocking, go directly to last used screen. Notifications won’t show on lock screen. Swipe down from top to see them."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Lock screen, Lockscreen, Skip, Bypass"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"When work profile is locked"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Lock screen notification minimalism"</string>
@@ -4372,8 +4382,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Calendar events"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Bedtime routine"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"While driving"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"While in transit"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"App settings"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Info and settings in <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Managed by <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4390,8 +4399,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Block distractions or interruptions from your device to gain focus"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Eliminate all distractions for a quiet environment"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalize device experiences and settings for different users"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Enjoy your transit ride with automatic features like volume adjustment, Bluetooth, and more"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimize interruptions by only allowing important people and apps to reach you"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Set a mode that follows a regular schedule"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Keep your device in sync with your day’s events"</string>
@@ -4475,6 +4483,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Check your Wi-Fi or mobile network, and try again"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Can\'t verify your device"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Try again later, or contact your device manufacturer if the problem persists"</string>
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"No issues detected"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"Risks detected"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"There are issues that may reduce your protection against harmful software"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"Review risks"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"What you\'ll need"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Another device with a browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Use a computer, tablet, or phone you trust."</string>
@@ -4492,6 +4504,12 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verification complete"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Compare the device information below with those on your other device to make sure they match."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"If the information on both devices do not match, this device may be using an unsafe version of Android with security risks."</string>
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Send device information?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Send"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"and"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"Camera preview"</string>
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>
@@ -4549,12 +4567,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"Permission manager"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Data sharing updates for location"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Review apps that changed the way they may share your location data"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Agents"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Agents that can access info or take actions in apps"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"App access"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Allow this agent to access info or take actions in apps"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Agent access"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Agents that can access info or take actions in this app"</string>
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents that can access info or take actions in apps"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"App access"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Allow this agent to access info or take actions in apps"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agent access"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents that can access info or take actions in this app"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tap to wake"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Double-tap anywhere on the screen to wake device"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Opening links"</string>
@@ -6365,6 +6383,9 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Allow app to access your input device(s)"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Allow this app to change the behavior of your input devices. If granted, it could modify keys or buttons to perform dangerous actions without your explicit knowledge."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"keyboard, mouse, peripheral, customization"</string>
+    <string name="app_lock_page_title" msgid="5740278745481856170">"App lock"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Quickly lock apps to prevent unauthorized access"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"App lock, Lock apps, Secure apps"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"For your security, only you can access a locked app with your PIN"</string>
     <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"For your security, only you can access a locked app with your pattern"</string>
     <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"For your security, only you can access a locked app with your password"</string>
@@ -6378,4 +6399,38 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"For your security, only you can access a locked app with Fingerprint Unlock, Face Unlock, or your pattern"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"For your security, only you can access a locked app with Fingerprint Unlock, Face Unlock, or your password"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"For your security, only you can access a locked app with your biometrics or screen lock"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
+    <skip />
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
+    <skip />
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"No apps support app lock"</string>
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Screen lock needed"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Before setting up app lock, first add a PIN, pattern, or password to your device"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Add screen lock"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Add Fingerprint or Face Unlock"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Access your locked apps safely and quickly"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Add"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"No thanks"</string>
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <skip />
 </resources>

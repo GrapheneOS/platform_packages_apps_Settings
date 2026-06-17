@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Lozinka (nije obavezno)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Lozinka nije važeća"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Prikaži lozinku"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Sakrij lozinku"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Opseg od 2,4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Preferira se opseg od 5,0 GHz"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP postavke"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Opcije veličine"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Opcije stila"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Postavke zaključavanja SIM-a"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Zaštita SIM-a"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Zaključavanje SIM-a"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Zaštita za SIM"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Možete zaštititi SIM karticu PIN-om da se ne može koristiti ako se ukloni iz uređaja"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM se ne može ukloniti s uređaja"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Kada zaštitite SIM karticu PIN-om, ona će se automatski zaključati kada ponovo pokrenete uređaj, vratite ga na fabričke postavke ili uklonite karticu iz uređaja.\n\neSIM se može zaštititi samo pomoću ručnog otključavanja.\n\nHitni pozivi su dostupni čak i ako je SIM zaključan."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zaključavanje SIM-a"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Promjena PIN-a za SIM"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Postavite novi PIN za SIM karticu"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"PIN za SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Zaključavanje SIM-a"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Otključaj SIM"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"PIN za SIM"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Unesite PIN koji sadržava od 4 do 8 brojeva"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-ovi se ne podudaraju"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"PIN za SIM je uspješno promijenjen"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"Onemogućavanje PIN-a nije uspelo."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Omogućavanje PIN-a nije uspelo."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"Uredu"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Otkaži"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Način rada za zaštitu zaključavanjem SIM-a"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Postavke zaštite SIM-a"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Zatražite PIN za SIM"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Zatražite PIN za eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Upravlja Android"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Ne upravlja Android"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Registracija je uspjela"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Registracija nije uspjela"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Pregledajte PIN za SIM"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Pregledajte PIN koji je postavio uređaj"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM je sada zaštićen"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM je zaštićen PIN-om <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPIN možete pregledati bilo kada u postavkama za zaštitu SIM-a."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Preuzimanje PIN-a nije uspjelo"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Traženje PIN-a radi korištenja telefona"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-om za SIM upravlja Android"</string>
@@ -1542,20 +1534,16 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Unesite PIN da isključite zaključavanje SIM-a"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Koristi zadano operatera"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Odaberite način rada za zaštitu SIM-a"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Ručno otključavanje"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Postavite PIN za SIM i unesite ga da otključate SIM karticu"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Automatsko otključavanje"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Uređaj postavlja PIN za SIM i otključava SIM karticu kada otključate uređaj"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Postavite novi PIN za SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN za SIM mora imati od 4 do 8 cifri"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Ponovo unesite PIN za SIM"</string>
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PIN-ovi se ne podudaraju. Potvrdite novi PIN za SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Pogrešan PIN. Imate još # pokušaj.}one{Pogrešan PIN. Imate još # pokušaj.}few{Pogrešan PIN. Imate još # pokušaja.}other{Pogrešan PIN. Imate još # pokušaja.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Unos PIN-a za SIM"</string>
+    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Unesite PIN za SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Prvi utor za SIM karticu"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Drugi utor za SIM karticu"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Koristiti <xliff:g id="CARRIER">%1$s</xliff:g> za mobilne podatke?"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Govor"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Govor"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Upravljajte prepoznavanjem govora i rezultatom"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Brzina kursora"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Veličina kursora"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Smanjivanje veličine kursora"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Potrošnja baterije i vrijeme korištenja uređaja se ne mjere dok se telefon puni"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Potrošnja baterije za aplikaciju"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Detalji o upotrebi"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Prilagođeno"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Uključi sada"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Isključi"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Dozvoli način rada <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Način rada nije pronađen"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Ograničite ometanja"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Blokirajte prekide i ometanja"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Uredi"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Rasporedi"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Raspored"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Postavke načina rada"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Raspored događaja"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Uključite tokom događaja za"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Kada je odgovor na poziv"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Bilteni, preporučeni mediji i drugo"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Sve aplikacije trenutno koriste organizator obavještenja"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Upravljajte putem AI-ja"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusna traka"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Upravljajte ikonama sistema i obavještenja na statusnoj traci"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Sažeci o obavještenjima"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Dobijajte brze sažetke dugih poruka"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Koristi sažetke obavještenja"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Trepćuće svjetlo"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Privatnost"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Preskakanje zaključanog ekrana"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Nakon otključavanja idite direktno na posljednji korišteni ekran. Obavještenja se ne prikazuju na zaključanom ekranu. Prevucite nadolje da ih vidite."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"zaključani ekran, preskoči, zaobiđi"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Kada je radni profil zaključan"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Minimalizam obavještenja na zaključanom ekranu"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Događaji u kalendaru"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rutina prije spavanja"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"U toku vožnje"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Tokom javnog prevoza"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Postavke aplikacije"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Informacije i postavke u aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Upravlja aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Blokirajte ometanja ili prekide s uređaja radi fokusiranja"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Eliminirajte sva ometanja radi tihog okruženja"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Personalizirajte iskustva i postavke uređaja za razne korisnike"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Uživajte u vožnji javnim prevozom uz automatske funkcije kao što su podešavanje jačine zvuka, Bluetooth i druge"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Minimizirajte prekide dozvoljavanjem samo važnim osobama i aplikacijama da vas kontaktiraju"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Postavite način rada koji je u skladu s redovnim rasporedom"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Sinhronizirajte uređaj s dnevnim događajima"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Preuzmite kontrolu nad svojom pažnjom"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Upozorenje"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Zatvori"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Pošaljite povratne informacije"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Upišite PIN administratora"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Uključeno"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Isključeno"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificirano"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nije certificirano"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Ovaj uređaj je prošao testiranje kompatibilnosti s Androidom i može sigurno pokretati aplikacije s Googlea i iz Google Play trgovine."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Uređaj nije certificiran za Play zaštitu i možda nema zaštitu od sigurnosnih prijetnji."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Broj verzije"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Široko distribuirano"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nije široko rasprostranjeno"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Verziju Androida na vašem uređaju koristi mnogo drugih uređaja. Široko distribuirane verzije su vjerovatno sigurnije."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Vašu verziju Androida ne dijeli mnogo uređaja. To može biti zbog nedavnih ažuriranja softvera, prilagođenog softvera ili starije verzije na uređaju. Ažurirajte uređaj da verzija Androida bude aktuelna."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Program za učitavanje operativnog sistema"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Zaključano"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Otključano"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Samopotpisano"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Samopotpisano stanje pokretanja ukazuje na operativni sistem koji je potpisan prilagođenim ključem, a ne ključem zvaničnog proizvođača. Ovo je tipično za prilagođeni softver koji ste instalirali, ali može predstavljati rizike ako ga niste lično odobrili."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Nepotvrđeno"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Nepotvrđeno stanje pokretanja sugerira da je program za učitavanje operativnog sistema otključan. Otključani program za učitavanje operativnog sistema omogućava izmjenu sistemskog softvera i izlaže vaše podatke većem riziku od sigurnosnih prijetnji."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nije uspjelo"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Stanje neuspjelog pokretanja ukazuje na to da je softver uređaja izmijenjen ili da je s njim neovlašteno postupano. Uređaj se možda neće normalno pokrenuti niti sigurno zaštititi vaše podatke."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Potvrdite putem drugog uređaja"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hash potvrđenog pokretanja"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Možete provjeriti je li vaša verzija Androida autentična pomoću drugog pouzdanog uređaja."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Provjerite WiFi ili mobilnu mrežu i pokušajte ponovo"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Nije moguće potvrditi vaš uređaj"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Pokušajte ponovo kasnije ili kontaktirajte proizvođača uređaja ako se problem nastavi"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Šta će vam trebati"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Drugi uređaj s preglednikom"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Koristite računar, tablet ili telefon kojem vjerujete."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Potvrda je završena"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Uporedite informacije o uređaju u nastavku s informacijama na drugom uređaju da provjerite podudaraju li se."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ako se informacije na oba uređaja ne podudaraju, ovaj uređaj možda koristi nesigurnu verziju Androida koja nosi sigurnosne rizike."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Ovim radnim profilom upravlja:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Profilom upravlja <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Zadano otvaranje"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Upravitelj odobrenja"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Promjene u dijeljenju podataka za lokaciju"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Pregledajte aplikacije koje su promijenile način na koji mogu dijeliti podatke o vašoj lokaciji"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Agenti"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Agenti koji mogu pristupati informacijama ili poduzimati radnje u aplikacijama"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Pristup aplikacije"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Dozvolite ovom agentu da pristupa informacijama ili poduzima radnje u aplikacijama"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Pristup agenta"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Agenti koji mogu pristupati informacijama ili poduzimati radnje u ovoj aplikaciji"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Dodirnite za buđenje"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dva puta dodirnite bilo gdje na zaslonu da probudite uređaj"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Otvaranje linkova"</string>
@@ -6222,10 +6237,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Filtrirajte aplikacije na osnovu primjerenosti sadržaja za određeni uzrast"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Svaka trgovina drugačije ocjenjuje sadržaj. Ocjene iste aplikacije se mogu razlikovati u različitim trgovinama."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Filtrirajte aplikacije prema kategorizaciji sadržaja"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Nije omogućena nijedna trgovina aplikacija"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Filteri sadržaja za trgovine aplikacija nisu dostupni jer na uređaju nema omogućenih trgovina aplikacija. Da postavite filtere sadržaja, ponovo omogućite trgovine aplikacija odlaskom u Postavke &gt; Aplikacije"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ograničenja aplikacija"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Naziv"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno instalirano"</string>
@@ -6237,8 +6250,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ako blokirate ovu aplikaciju, Android i druge aplikacije možda više neće funkcionirati ispravno. Vodite računa da ovu aplikaciju ne možete izbrisati jer je predinstalirana na uređaju. Ako je blokirate, isključit ćete ovu aplikaciju i sakriti je na uređaju."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokiraj aplikaciju"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Otkaži"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalji o aplikaciji"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filteri web sadržaja"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filteri web lokacija, blokiranje web lokacija, filteri preglednika, blokiranje eksplicitnih web lokacija, filteri web lokacija, blokiranje rezultata pretraživanja, filteri eksplicitnih rezultata pretraživanja, ograničenja sadržaja"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Web lokacije"</string>
@@ -6392,30 +6404,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Dozvolite aplikaciji da pristupa ulaznim uređajima"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Dozvolite ovoj aplikaciji da promijeni ponašanje ulaznih uređaja. Ako joj odobrite, može mijenjati tipke ili dugmad da izvršava opasne radnje bez vašeg znanja."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"tastatura, miš, periferni uređaj, prilagođavanje"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Zaključavanje aplikacija"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Brzo zaključajte aplikacije da spriječite neovlašteni pristup"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Zaključavanje aplikacija, zaključati aplikacije, zaštita aplikacija"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji PIN-om"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji uzorkom"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji lozinkom"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja otiskom prsta ili PIN-om"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja otiskom prsta ili uzorkom"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja otiskom prsta ili lozinkom"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja licem ili PIN-om"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja licem ili uzorkom"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja licem ili lozinkom"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja otiskom prsta, otključavanja licem ili PIN-om"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja otiskom prsta, otključavanja licem ili uzorkom"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem otključavanja otiskom prsta, otključavanja licem ili lozinkom"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Radi vaše sigurnosti samo vi možete pristupati zaključanoj aplikaciji putem biometrijskih podataka ili otključavanja ekrana"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Nijedna aplikacija ne podržava zaključavanje aplikacija"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"ಪಾಸ್‌ವರ್ಡ್ (ಐಚ್ಛಿಕ)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"ಪಾಸ್‌ವರ್ಡ್ ಅಮಾನ್ಯವಾಗಿದೆ"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"ಪಾಸ್‌ವರ್ಡ್‌ ತೋರಿಸಿ"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"ಪಾಸ್‌ವರ್ಡ್ ಮರೆಮಾಡಿ"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 GHz ಬ್ಯಾಂಡ್"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0 GHz ಬ್ಯಾಂಡ್‌ಗೆ ಆದ್ಯತೆ ನೀಡಿ"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"ಗಾತ್ರದ ಆಯ್ಕೆಗಳು"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"ಶೈಲಿ ಆಯ್ಕೆಗಳು"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM ಲಾಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM ರಕ್ಷಣೆ"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM ಲಾಕ್"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM ರಕ್ಷಣೆ"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"ನಿಮ್ಮ SIM ಕಾರ್ಡ್ ಅನ್ನು ಪಿನ್‌ ಮೂಲಕ ಸುರಕ್ಷಿತಗೊಳಿಸಬಹುದು. ಇದರಿಂದ ಅದನ್ನು ಈ ಸಾಧನದಿಂದ ತೆಗೆದರೆ ಬಳಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ."</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"ಈ ಸಾಧನದಿಂದ eSIM ಅನ್ನು ತೆಗೆದುಹಾಕಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"ನಿಮ್ಮ SIM ಕಾರ್ಡ್ ಅನ್ನು ನೀವು ಪಿನ್‌ ಮೂಲಕ ಸುರಕ್ಷಿತಗೊಳಿಸಿದಾಗ, ನಿಮ್ಮ ಸಾಧನವನ್ನು ನೀವು ಮರುಪ್ರಾರಂಭಿಸಿದಾಗ ಅಥವಾ ಫ್ಯಾಕ್ಟರಿ ರೀಸೆಟ್ ಮಾಡಿದಾಗ ಅಥವಾ ನಿಮ್ಮ ಸಾಧನದಿಂದ ಕಾರ್ಡ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿದಾಗ ಅದು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಲಾಕ್ ಆಗುತ್ತದೆ.\n\neSIM ಅನ್ನು ಹಸ್ತಚಾಲಿತ ಅನ್‌ಲಾಕ್ ಬಳಸಿ ಮಾತ್ರ ಸುರಕ್ಷಿತಗೊಳಿಸಬಹುದು.\n\nನಿಮ್ಮ SIM ಲಾಕ್ ಆಗಿದ್ದರೂ ಸಹ ತುರ್ತು ಕರೆ ಲಭ್ಯವಿರುತ್ತದೆ."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM ಅನ್ನು ಲಾಕ್ ಮಾಡಿ"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM ಪಿನ್‌ ಬದಲಾಯಿಸಿ"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"ನಿಮ್ಮ SIM ಕಾರ್ಡ್‌ಗೆ ಹೊಸ ಪಿನ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM ಪಿನ್‌"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM ಅನ್ನು ಲಾಕ್ ಮಾಡಿ"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM ಅನ್‌ಲಾಕ್ ಮಾಡಿ"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM ಪಿನ್‌"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4 ರಿಂದ 8 ಅಂಕಿಗಳಿರುವ ಪಿನ್‌ ಟೈಪ್ ಮಾಡಿ"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"ಪಿನ್‌ಗಳು ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತಿಲ್ಲ"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"SIM ಪಿನ್‌ ಅನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಬದಲಿಸಲಾಗಿದೆ"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"ಪಿನ್‌ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"ಪಿನ್‌ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"ಸರಿ"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ರದ್ದುಮಾಡಿ"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM ಲಾಕ್‌ ರಕ್ಷಣೆ ಮೋಡ್‌"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM ರಕ್ಷಣೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM ಪಿನ್ ಅಗತ್ಯವಿದೆ"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM ಪಿನ್ ಅಗತ್ಯವಿದೆ"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android ನಿಂದ ನಿರ್ವಹಿಸಲಾಗಿದೆ"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android ನಿಂದ ನಿರ್ವಹಿಸಲಾಗುತ್ತಿಲ್ಲ"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"ನೋಂದಣಿ ಯಶಸ್ವಿಯಾಗಿದೆ"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"ನೋಂದಣಿ ವಿಫಲವಾಗಿದೆ"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM ಪಿನ್ ಅನ್ನು ವೀಕ್ಷಿಸಿ"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"ನಿಮ್ಮ ಸಾಧನದಿಂದ ಸೆಟ್ ಮಾಡಲಾದ ಪಿನ್ ಅನ್ನು ವೀಕ್ಷಿಸಿ"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"ನಿಮ್ಮ SIM ಈಗ ಸುರಕ್ಷಿತವಾಗಿದೆ"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"ನಿಮ್ಮ SIM ಪಿನ್ <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> ಮೂಲಕ ಸುರಕ್ಷಿತವಾಗಿದೆ.\n\nನೀವು SIM ರಕ್ಷಣೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಯಾವಾಗ ಬೇಕಾದರೂ ಪಿನ್ ಅನ್ನು ವೀಕ್ಷಿಸಬಹುದು."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ಪಿನ್ ಪಡೆಯಲು ವಿಫಲವಾಗಿದೆ"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ಫೋನ್ ಬಳಸಲು ಪಿನ್‌ ಅಗತ್ಯವಿದೆ"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM ಪಿನ್ ಅನ್ನು Android ನಿರ್ವಹಿಸುತ್ತದೆ"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM ಲಾಕ್ ಆಫ್ ಮಾಡಲು ಪಿನ್ ಅನ್ನು ನಮೂದಿಸಿ"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ವಾಹಕದ ಡೀಫಾಲ್ಟ್ ಅನ್ನು ಬಳಸಿ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ರಕ್ಷಣೆಯ ಮೋಡ್‌ ಅನ್ನು ಆಯ್ಕೆಮಾಡಿ"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ಹಸ್ತಚಾಲಿತ ಅನ್‌ಲಾಕ್"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"ನೀವು SIM ಪಿನ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿದ್ದೀರಿ ಮತ್ತು ನಿಮ್ಮ SIM ಕಾರ್ಡ್ ಅನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಅದನ್ನು ನಮೂದಿಸಿ"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ಸ್ವಯಂಚಾಲಿತ ಅನ್‌ಲಾಕ್"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"ನೀವು ಸಾಧನವನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಿದಾಗ, ನಿಮ್ಮ ಸಾಧನವು SIM ಪಿನ್ ಅನ್ನು ಸೆಟ್ ಮಾಡುತ್ತದೆ ಮತ್ತು SIM ಕಾರ್ಡ್ ಅನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತದೆ"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ಹೊಸ SIM ಪಿನ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM ಪಿನ್ 4 ರಿಂದ 8 ಅಂಕಿಗಳನ್ನು ಹೊಂದಿರಬೇಕು"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ನಿಮ್ಮ SIM ಪಿನ್ ಅನ್ನು ಮರು-ನಮೂದಿಸಿ"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"ಧ್ವನಿ"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"ಧ್ವನಿ"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"ಧ್ವನಿ ಗುರುತಿಸುವಿಕೆ ಹಾಗೂ ಔಟ್‌ಪುಟ್ ನಿಯಂತ್ರಿಸಿ"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"ಕರ್ಸರ್ ವೇಗ"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"ಕರ್ಸರ್ ಗಾತ್ರ"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"ಕರ್ಸರ್ ಸ್ಕೇಲ್ ಅನ್ನು ಕಡಿಮೆ ಮಾಡಿ"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"ಫೋನ್‌ ಚಾರ್ಜ್‌ ಆಗುತ್ತಿರುವಾಗ ಬ್ಯಾಟರಿ ಬಳಕೆ ಮತ್ತು ವೀಕ್ಷಣಾ ಅವಧಿಯನ್ನು ಮಾಪನ ಮಾಡಲಾಗುವುದಿಲ್ಲ"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"ಆ್ಯಪ್‌ನ ಬ್ಯಾಟರಿ ಬಳಕೆ"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"ಬಳಕೆಯ ವಿವರಗಳು"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"ಕಸ್ಟಮ್"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"ಈಗ ಆನ್ ಮಾಡಿ"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"ಆಫ್ ಮಾಡಿ"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> ಮೋಡ್ ಅನ್ನು ಅನುಮತಿಸಿ"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"ಮೋಡ್ ಕಂಡುಬಂದಿಲ್ಲ"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"ಅಡಚಣೆಗಳನ್ನು ಮಿತಿಗೊಳಿಸಿ"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"ಅಡಚಣೆಗಳು ಮತ್ತು ಗೊಂದಲಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"ಎಡಿಟ್"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"ವೇಳಾಪಟ್ಟಿಗಳು"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"ವೇಳಾಪಟ್ಟಿ"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"ಮೋಡ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"ಈವೆಂಟ್ ವೇಳಾಪಟ್ಟಿ"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"ಇದರ ಈವೆಂಟ್‌ ಸಮಯದಲ್ಲಿ ಆನ್ ಮಾಡಿ"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"ಆಹ್ವಾನ ಪ್ರತ್ಯುತ್ತರ ಇರುವಲ್ಲಿ"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"ಸುದ್ದಿ ಪತ್ರಗಳು, ಶಿಫಾರಸು ಮಾಡಿರುವ ಮೀಡಿಯಾ ಹಾಗೂ ಇನ್ನಷ್ಟು"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳು ಪ್ರಸ್ತುತ ನೋಟಿಫಿಕೇಶನ್ ಆರ್ಗನೈಜರ್ ಅನ್ನು ಬಳಸುತ್ತಿವೆ"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI ಮೂಲಕ ನಿರ್ವಹಿಸಿ"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"ಸ್ಟೇಟಸ್ ಬಾರ್‌"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"ಸ್ಟೇಟಸ್ ಬಾರ್‌ನಲ್ಲಿ ಸಿಸ್ಟಂ ಮತ್ತು ನೋಟಿಫಿಕೇಶನ್ ಐಕಾನ್‌ಗಳನ್ನು ನಿಯಂತ್ರಿಸಿ"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"ನೋಟಿಫಿಕೇಶನ್ ಸಾರಾಂಶಗಳು"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"ದೀರ್ಘ ಸಂದೇಶಗಳ ತ್ವರಿತ ರೀಕ್ಯಾಪ್ ಪಡೆಯಿರಿ"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"ನೋಟಿಫಿಕೇಶನ್ ಸಾರಾಂಶಗಳನ್ನು ಬಳಸಿ"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"ಮಿನುಗುವ ಲೈಟ್‌"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"ಗೌಪ್ಯತೆ"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"ಲಾಕ್ ಸ್ಕ್ರೀನ್‌ ಸ್ಕಿಪ್ ಮಾಡಿ"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"ಅನ್‌ಲಾಕ್‌ನ ಬಳಿಕ, ನೇರವಾಗಿ ಕೊನೆಯದಾಗಿ ಬಳಸಿದ ಸ್ಕ್ರೀನ್‌ಗೆ ಹೋಗಿ. ಲಾಕ್‌ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಕಾಣುವುದಿಲ್ಲ. ಅವನ್ನು ನೋಡಲು ಮೇಲಿನಿಂದ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"ಲಾಕ್ ಸ್ಕ್ರೀನ್, ಲಾಕ್‌ಸ್ಕ್ರೀನ್, ಸ್ಕಿಪ್ ಮಾಡಿ, ಬೈಪಾಸ್"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"ಉದ್ಯೋಗ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಲಾಕ್ ಮಾಡಿದಾಗ"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"ಲಾಕ್ ಸ್ಕ್ರೀನ್ ನೋಟಿಫಿಕೇಶನ್ ಮಿನಿಮಲಿಸಂ"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"ಕ್ಯಾಲೆಂಡರ್ ಈವೆಂಟ್‌ಗಳು"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"ಬೆಡ್‌ಟೈಮ್ ದಿನಚರಿ"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"ಡ್ರೈವಿಂಗ್ ಮಾಡುವಾಗ"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"ಪ್ರಯಾಣದಲ್ಲಿರುವಾಗ"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"ಆ್ಯಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g>ದಲ್ಲಿನ ಮಾಹಿತಿ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗಿದೆ"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"ಗಮನವನ್ನು ಹೆಚ್ಚಿಸಲು ನಿಮ್ಮ ಸಾಧನದಿಂದ ಅಡಚಣೆಗಳನ್ನು ಮತ್ತು ಗೊಂದಲವನ್ನು ನಿರ್ಬಂಧಿಸಿ"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"ಶಾಂತ ವಾತಾವರಣಕ್ಕಾಗಿ ಎಲ್ಲಾ ಗೊಂದಲಗಳನ್ನು ನಿವಾರಿಸಿ"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"ವಿಭಿನ್ನ ಬಳಕೆದಾರರಿಗೆ ಅನುಗುಣವಾಗಿ ಸಾಧನದ ಅನುಭವ ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ವೈಯಕ್ತಿಕಗೊಳಿಸಿ"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"ವಾಲ್ಯೂಮ್ ಅಡ್ಜಸ್ಟ್‌ಮೆಂಟ್, ಬ್ಲೂಟೂತ್ ಮತ್ತು ಇತ್ಯಾದಿಗಳಂತಹ ಸ್ವಯಂಚಾಲಿತ ಫೀಚರ್‌ಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಸಾರಿಗೆ ಪ್ರಯಾಣವನ್ನು ಆನಂದಿಸಿ"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"ನಿಮಗೆ ಮುಖ್ಯವಾದ ಜನರು ಮತ್ತು ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಅನುಮತಿಸುವ ಮೂಲಕ ಗೊಂದಲವನ್ನು ಕಡಿಮೆ ಮಾಡಿ"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"ನಿಯಮಿತ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಅನುಸರಿಸುವ ಮೋಡ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"ನಿಮ್ಮ ಸಾಧನವನ್ನು ನಿಮ್ಮ ದಿನದ ಈವೆಂಟ್‌ಗಳೊಂದಿಗೆ ಸಿಂಕ್ ಆಗಿರಿಸಿ"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"ನಿಮ್ಮ ಮನಸ್ಸನ್ನು ಹಿಡಿತದಲ್ಲಿಟ್ಟುಕೊಳ್ಳಿ"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"ಎಚ್ಚರಿಕೆ"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"ಮುಚ್ಚಿರಿ"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"ಫೀಡ್‌ಬ್ಯಾಕ್ ಕಳುಹಿಸಿ"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"ನಿರ್ವಾಹಕರ ಪಿನ್ ನಮೂದಿಸಿ"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ಆನ್"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ಆಫ್"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿದೆ"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿಲ್ಲ"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ಈ ಸಾಧನವು Android ಹೊಂದಾಣಿಕೆ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿದೆ ಮತ್ತು Google ಮತ್ತು Play Store ನಿಂದ ಆ್ಯಪ್‌ಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರನ್ ಮಾಡಬಹುದು."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"ನಿಮ್ಮ ಸಾಧನವು Play Protect ನಿಂದ ಪ್ರಮಾಣೀಕೃತವಾಗಿಲ್ಲ ಮತ್ತು ಭದ್ರತಾ ಬೆದರಿಕೆಗಳಿಂದ ರಕ್ಷಣೆಯ ಕೊರತೆಯನ್ನು ಹೊಂದಿರಬಹುದು."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ಬಿಲ್ಡ್ ಸಂಖ್ಯೆ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ವ್ಯಾಪಕವಾಗಿ ವಿತರಿಸಲಾಗಿದೆ"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ವ್ಯಾಪಕವಾಗಿ ಬಳಸಲಾಗುತ್ತಿಲ್ಲ"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿರುವ Android ಆವೃತ್ತಿಯನ್ನು ಅನೇಕ ಇತರ ಸಾಧನಗಳು ಬಳಸುತ್ತವೆ. ವ್ಯಾಪಕವಾಗಿ ವಿತರಿಸಲಾದ ಬಿಲ್ಡ್‌ಗಳು ಸುರಕ್ಷಿತವಾಗಿರುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚಿರುತ್ತದೆ."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"ನಿಮ್ಮ ನಿರ್ದಿಷ್ಟ Android ಆವೃತ್ತಿಯನ್ನು ಅನೇಕ ಸಾಧನಗಳು ಹಂಚಿಕೊಳ್ಳುವುದಿಲ್ಲ. ಇತ್ತೀಚಿನ ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್‌ಡೇಟ್‌ಗಳು, ಕಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅಥವಾ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಹಳೆಯ ಆವೃತ್ತಿಯ ಕಾರಣದಿಂದಾಗಿ ಇದು ಸಂಭವಿಸಿರಬಹುದು. ನಿಮ್ಮ Android ಆವೃತ್ತಿಯನ್ನು ಅಪ್‌ ಟು ಡೇಟ್‌‌ ಆಗಿರಿಸಲು ನಿಮ್ಮ ಸಾಧನವನ್ನು ಅಪ್‌ಡೇಟ್‌ ಮಾಡಿ."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ಬೂಟ್‌ಲೋಡರ್"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ಲಾಕ್ ಮಾಡಲಾಗಿದೆ"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"ಸ್ವತಃ ಸಹಿ ಮಾಡಿರುವುದು"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ಸ್ವತಃ ಸಹಿ ಮಾಡಲಾಗಿದೆ ಎಂಬ ಬೂಟ್ ಸ್ಥಿತಿಯು ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಅನ್ನು ಅಧಿಕೃತ ತಯಾರಕರ ಕೀ ಬದಲಿಗೆ ಕಸ್ಟಮ್ ಕೀ ಬಳಸಿಕೊಂಡು ದೃಢೀಕರಿಸಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ನೀವು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವ ಕಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳಲ್ಲಿ ಇದು ಸಾಮಾನ್ಯವಾಗಿ ಕಂಡುಬರುತ್ತದೆ, ಆದರೆ ನಿಮ್ಮ ಅನುಮತಿಯಿಲ್ಲದೆ ಇದು ನಡೆದಿದ್ದರೆ ಸುರಕ್ಷತೆಯ ಅಪಾಯವಿರಬಹುದು."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ ಎಂಬ ಬೂಟ್ ಸ್ಥಿತಿಯು ನಿಮ್ಮ ಸಾಧನದ ಬೂಟ್‌ಲೋಡರ್ ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಅನ್‌ಲಾಕ್ ಮಾಡಲಾದ ಬೂಟ್‌ಲೋಡರ್, ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಮಾರ್ಪಡಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ, ಇದರಿಂದ ನಿಮ್ಮ ಡೇಟಾ ಭದ್ರತಾ ಅಪಾಯಗಳಿಗೆ ಹೆಚ್ಚು ಸುಲಭವಾಗಿ ತುತ್ತಾಗಬಹುದು."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ವಿಫಲವಾಗಿದೆ"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"ವಿಫಲವಾದ ಬೂಟ್ ಸ್ಥಿತಿಯು ನಿಮ್ಮ ಸಾಧನದ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ಮಾರ್ಪಡಿಸಲಾಗಿದೆ ಅಥವಾ ಟ್ಯಾಂಪರ್ ಮಾಡಲಾಗಿದೆ ಎಂಬುದನ್ನು ಸೂಚಿಸುತ್ತದೆ. ನಿಮ್ಮ ಸಾಧನವು ಸಾಮಾನ್ಯವಾಗಿ ಪ್ರಾರಂಭವಾಗದಿರಬಹುದು ಅಥವಾ ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರಕ್ಷಿಸದಿರಬಹುದು."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ಇನ್ನೊಂದು ಸಾಧನದೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"ಪರಿಶೀಲಿಸಿದ ಬೂಟ್ ಹ್ಯಾಶ್"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"ವಿಶ್ವಾಸಾರ್ಹ ಎರಡನೇ ಸಾಧನವನ್ನು ಬಳಸಿಕೊಂಡು ನಿಮ್ಮ Android ಆವೃತ್ತಿಯು ಅಧಿಕೃತವಾಗಿದೆಯೇ ಎಂದು ನೀವು ಡಬಲ್ ಚೆಕ್ ಮಾಡಬಹುದು."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"ನಿಮ್ಮ ವೈ-ಫೈ ಅಥವಾ ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"ನಿಮ್ಮ ಸಾಧನವನ್ನು ದೃಢೀಕರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ಸಮಸ್ಯೆ ಮುಂದುವರಿದರೆ ನಿಮ್ಮ ಸಾಧನ ತಯಾರಕರನ್ನು ಸಂಪರ್ಕಿಸಿ"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ನಿಮಗೆ ಏನೆಲ್ಲಾ ಅವಶ್ಯಕತೆ ಇದೆ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ಬ್ರೌಸರ್ ಹೊಂದಿರುವ ಮತ್ತೊಂದು ಸಾಧನ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ನೀವು ನಂಬುವ ಕಂಪ್ಯೂಟರ್, ಟ್ಯಾಬ್ಲೆಟ್ ಅಥವಾ ಫೋನ್ ಅನ್ನು ಬಳಸಿ."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ದೃಢೀಕರಣವು ಪೂರ್ಣಗೊಂಡಿದೆ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ಸಾಧನದ ಮಾಹಿತಿಯು ಹೊಂದಾಣಿಕೆಯಾಗುತ್ತದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಕೆಳಗಿನ ಸಾಧನದ ಮಾಹಿತಿಯನ್ನು ನಿಮ್ಮ ಇತರ ಸಾಧನದಲ್ಲಿರುವ ಮಾಹಿತಿಯೊಂದಿಗೆ ಹೋಲಿಕೆ ಮಾಡಿ."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ಎರಡೂ ಸಾಧನಗಳಲ್ಲಿನ ಮಾಹಿತಿಯು ಹೊಂದಾಣಿಕೆಯಾಗದಿದ್ದರೆ, ಈ ಸಾಧನವು ಭದ್ರತಾ ಅಪಾಯಗಳೊಂದಿಗೆ Android ನ ಅಸುರಕ್ಷಿತ ಆವೃತ್ತಿಯನ್ನು ಬಳಸುತ್ತಿರಬಹುದು."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ಈ ಉದ್ಯೋಗ ಪ್ರೊಫೈಲ್ ಅನ್ನು ಇವರು ನಿರ್ವಹಿಸುತ್ತಿದ್ದಾರೆ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗಿದೆ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ಡೀಫಾಲ್ಟ್ ಪ್ರಕಾರ ತೆರೆಯಿರಿ"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"ಅನುಮತಿ ನಿರ್ವಾಹಕ"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ಸ್ಥಳದ ಡೇಟಾ ಹಂಚಿಕೊಳ್ಳುವಿಕೆ ಕುರಿತ ಅಪ್‌ಡೇಟ್‌ಗಳು"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ನಿಮ್ಮ ಸ್ಥಳ ಡೇಟಾವನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ವಿಧಾನವನ್ನು ಬದಲಾಯಿಸಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"ಏಜೆಂಟ್‌ಗಳು"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದಾದ ಅಥವಾ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದ ಏಜೆಂಟ್‌ಗಳು"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"ಆ್ಯಪ್ ಆ್ಯಕ್ಸೆಸ್"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಅಥವಾ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲು ಈ ಏಜೆಂಟ್‌ಗೆ ಅನುಮತಿಸಿ"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"ಏಜೆಂಟ್ ಆ್ಯಕ್ಸೆಸ್"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"ಈ ಆ್ಯಪ್‌ನಲ್ಲಿ ಮಾಹಿತಿಯನ್ನು ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದಾದ ಅಥವಾ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದ ಏಜೆಂಟ್‌ಗಳು"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"ಎಚ್ಚರಗೊಳಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ಸಾಧನವನ್ನು ಎಚ್ಚರಗೊಳಿಸಲು ಪರದೆಯ ಯಾವುದೇ ಭಾಗದಲ್ಲಿ ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ಲಿಂಕ್‍‍ಗಳನ್ನು ತೆರೆಯುವುದು"</string>
@@ -6222,10 +6237,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ಆ್ಯಪ್‌ಗಳನ್ನು ಅವುಗಳ ಕಂಟೆಂಟ್‌ನ ಪ್ರಬುದ್ಧತೆಯ ಆಧಾರದ ಮೇಲೆ ಫಿಲ್ಟರ್ ಮಾಡಿ"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ಪ್ರತಿಯೊಂದು ಸ್ಟೋರ್, ಕಂಟೆಂಟ್ ಅನ್ನು ವಿಭಿನ್ನವಾಗಿ ರೇಟ್ ಮಾಡುತ್ತದೆ. ಆ್ಯಪ್‌ನ ರೇಟಿಂಗ್ ಸ್ಟೋರ್‌ಗಳಲ್ಲಿ ಬೇರೆ ಬೇರೆ ಇರಬಹುದು."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"ಕಂಟೆಂಟ್ ರೇಟಿಂಗ್‌ಗಳ ಪ್ರಕಾರ ಆ್ಯಪ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ಯಾವುದೇ ಆ್ಯಪ್ ಸ್ಟೋರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"ಕಂಟೆಂಟ್‌ಗಾಗಿ ಆ್ಯಪ್ ಸ್ಟೋರ್ ಫಿಲ್ಟರ್‌ಗಳು ಲಭ್ಯವಿಲ್ಲ, ಏಕೆಂದರೆ ಈ ಸಾಧನದಲ್ಲಿ ಯಾವುದೇ ಆ್ಯಪ್ ಸ್ಟೋರ್‌ಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ. ಕಂಟೆಂಟ್ ಫಿಲ್ಟರ್‌ಗಳನ್ನು ಸೆಟ್ ಮಾಡಲು, ಸೆಟ್ಟಿಂಗ್‌ಗಳು &gt; ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಆ್ಯಪ್ ಸ್ಟೋರ್‌ಗಳನ್ನು ಮರು-ಸಕ್ರಿಯಗೊಳಿಸಿ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ಆ್ಯಪ್ ಮಿತಿಗಳು"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ಹೆಸರು"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ಈಚೆಗೆ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವುದು"</string>
@@ -6237,8 +6250,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ನೀವು ಈ ಆ್ಯಪ್‌ ಅನ್ನು ನಿರ್ಬಂಧಿಸಿದರೆ, ಇನ್ನು ಮುಂದೆ Android ಮತ್ತು ಇತರ ಆ್ಯಪ್‌ಗಳು ಉದ್ದೇಶಿಸಿದಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸದಿರಬಹುದು. ಈ ಆ್ಯಪ್ ಅನ್ನು ಈ ಸಾಧನದಲ್ಲಿ ಪೂರ್ವ-ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವುದರಿಂದ, ನೀವು ಅದನ್ನು ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂಬುದನ್ನು ನೆನಪಿನಲ್ಲಿಡಿ. ನಿರ್ಬಂಧಿಸುವ ಮೂಲಕ, ಈ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಆಫ್ ಮಾಡಬಹುದು ಮತ್ತು ಅದನ್ನು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಮರೆ ಮಾಡಬಹುದು."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ಆ್ಯಪ್ ನಿರ್ಬಂಧಿಸಿ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ರದ್ದುಮಾಡಿ"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ಆ್ಯಪ್‌ ವಿವರಗಳು"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ವೆಬ್ ಕಂಟೆಂಟ್ ಫಿಲ್ಟರ್‌ಗಳು"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ವೆಬ್‌ಸೈಟ್ ಫಿಲ್ಟರ್‌ಗಳು, ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಬ್ರೌಸರ್ ಫಿಲ್ಟರ್‌ಗಳು, ಅಶ್ಲೀಲ ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಸೈಟ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಅಶ್ಲೀಲ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಕಂಟೆಂಟ್ ನಿರ್ಬಂಧಗಳು"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ವೆಬ್‌ಸೈಟ್‌ಗಳು"</string>
@@ -6392,30 +6404,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"ನಿಮ್ಮ ಇನ್‌ಪುಟ್ ಸಾಧನವನ್ನು(ಗಳನ್ನು) ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"ನಿಮ್ಮ ಇನ್‌ಪುಟ್ ಸಾಧನಗಳ ನಡವಳಿಕೆಯನ್ನು ಬದಲಾಯಿಸಲು ಈ ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿಸಿ. ಅನುಮತಿಸಿದರೆ, ನಿಮ್ಮ ಸ್ಪಷ್ಟವಾದ ತಿಳುವಳಿಕೆಯಿಲ್ಲದೆ ಅಪಾಯಕಾರಿ ಕ್ರಿಯೆಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಅದು ಕೀಗಳು ಅಥವಾ ಬಟನ್‌ಗಳನ್ನು ಮಾರ್ಪಡಿಸಬಹುದು."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"ಕೀಬೋರ್ಡ್, ಮೌಸ್, ಪೆರಿಫೆರಲ್, ಕಸ್ಟಮೈಸೇಶನ್"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"ಆ್ಯಪ್ ಲಾಕ್"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"ಅನಧಿಕೃತ ಆ್ಯಕ್ಸೆಸ್ ಅನ್ನು ತಡೆಯಲು ಆ್ಯಪ್‌ಗಳನ್ನು ತ್ವರಿತವಾಗಿ ಲಾಕ್ ಮಾಡಿ"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"ಆ್ಯಪ್ ಲಾಕ್, ಆ್ಯಪ್‌ಗಳನ್ನು ಲಾಕ್ ಮಾಡಿ, ಸುರಕ್ಷಿತ ಆ್ಯಪ್‌ಗಳು"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ನಿಮ್ಮ ಪಿನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ನಿಮ್ಮ ಪ್ಯಾಟರ್ನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪಿನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪ್ಯಾಟರ್ನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪಿನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪ್ಯಾಟರ್ನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್, ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪಿನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್, ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪ್ಯಾಟರ್ನ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಅನ್‌ಲಾಕ್, ಫೇಸ್ ಅನ್‌ಲಾಕ್ ಅಥವಾ ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್‌ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ನಿಮ್ಮ ಭದ್ರತೆಗಾಗಿ, ನಿಮ್ಮ ಬಯೋಮೆಟ್ರಿಕ್ಸ್ ಅಥವಾ ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಮೂಲಕ ಲಾಕ್ ಮಾಡಲಾದ ಆ್ಯಪ್ ಅನ್ನು ನೀವು ಮಾತ್ರ ಆ್ಯಕ್ಸೆಸ್ ಮಾಡಬಹುದು"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"ಯಾವುದೇ ಆ್ಯಪ್‌ಗಳು ಆ್ಯಪ್ ಲಾಕ್ ಅನ್ನು ಬೆಂಬಲಿಸುವುದಿಲ್ಲ"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"கடவுச்சொல் (விரும்பத்திற்குரியது)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"கடவுச்சொல் தவறானது"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"கடவுச்சொல்லைக் காட்டு"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"கடவுச்சொல்லை மறை"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2.4 GHz அலைவரிசை"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5.0 GHz அலைவரிசைக்கு முன்னுரிமை"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP அமைப்பு"</string>
@@ -1418,7 +1417,7 @@
     <string name="dark_ui_summary_off_auto_mode_custom" msgid="1345906088326708376">"<xliff:g id="ID_1">%1$s</xliff:g>க்குத் தானாக இயக்கப்படும்"</string>
     <string name="dark_ui_summary_off_auto_mode_custom_bedtime" msgid="7759826673214624622">"உறக்கநேரத்தின்போது தானாக இயக்கப்படும்"</string>
     <string name="dark_ui_summary_off_auto_mode_modes" msgid="2672694802103388896">"<xliff:g id="ID_1">%1$s</xliff:g> தொடங்கும்போது இயக்கப்படும்"</string>
-    <string name="dark_ui_summary_on_auto_mode_never" msgid="2468597062391435521">"ஒரு போதும் தானாக ஆஃப் செய்யப்படாது"</string>
+    <string name="dark_ui_summary_on_auto_mode_never" msgid="2468597062391435521">"தானாக ஆஃப் செய்யப்படாது"</string>
     <string name="dark_ui_summary_on_auto_mode_auto" msgid="5553376115092648636">"சூரிய உதயத்தின் போது தானாக முடக்கப்படும்"</string>
     <string name="dark_ui_summary_on_auto_mode_custom" msgid="2526935680241734784">"<xliff:g id="ID_1">%1$s</xliff:g>க்குத் தானாக முடக்கப்படும்"</string>
     <string name="dark_ui_summary_on_auto_mode_custom_bedtime" msgid="1976993025762551246">"உறக்கநேரம் முடிந்தவுடன் தானாக முடக்கப்படும்"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"அளவு விருப்பங்கள்"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"ஸ்டைல் விருப்பங்கள்"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"சிம் பூட்டு அமைப்புகள்"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"சிம் பாதுகாப்பு"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"சிம் பூட்டு"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"சிம் பாதுகாப்பு"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"உங்கள் சிம் கார்டைப் பின் மூலம் பாதுகாக்கலாம். இதனால் இந்தச் சாதனத்தில் இருந்து அகற்றப்பட்டாலும் அதைப் பயன்படுத்த முடியாது"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"இந்தச் சாதனத்தில் இருந்து eSIMமை அகற்ற முடியாது"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"உங்கள் சிம் கார்டைப் பின் மூலம் பாதுகாக்கும்போது, உங்கள் சாதனத்தை மீண்டும் தொடங்கினாலோ ஆரம்ப நிலைக்கு மீட்டமைத்தாலோ சாதனத்தில் இருந்து கார்டை அகற்றினாலோ அது தானாகவே பூட்டப்படும்.\n\nநேரடியாக அன்லாக் செய்தல் மோட் மூலம் மட்டுமே eSIMமைப் பாதுகாக்க முடியும்.\n\nஉங்கள் சிம் லாக் செய்யப்பட்டிருந்தாலும் அவசரகால அழைப்பைச் செய்யலாம்."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"சிம்மைப் பூட்டு"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"சிம் பின்னை மாற்று"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"உங்கள் சிம் கார்டுக்குப் புதிய பின்னை அமைக்கலாம்"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"சிம் பின்"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"சிம்மைப் பூட்டுதல்"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"சிம்மை அன்லாக் செய்தல்"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"சிம் பின்"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4 முதல் 8 இலக்கப் பின்னை உள்ளிடவும்"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"பின்கள் பொருந்தவில்லை"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"சிம் பின் வெற்றிகரமாக மாற்றப்பட்டது"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"பின்னை முடக்க இயலவில்லை."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"பின்னை இயக்க இயலவில்லை."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"சரி"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ரத்துசெய்"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"சிம் பூட்டுப் பாதுகாப்பு மோட்"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"சிம் பாதுகாப்பு அமைப்புகள்"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"சிம் பின் தேவை"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM பின் தேவை"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android நிர்வகிக்கிறது"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android நிர்வகிக்கவில்லை"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"பதிவுசெய்யப்பட்டது"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"பதிவுசெய்ய முடியவில்லை"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"சிம் பின்னைப் பார்த்தல்"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"உங்கள் சாதனம் அமைத்த பின்னைப் பார்க்கலாம்"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"உங்கள் சிம் இப்போது பாதுகாப்பாக உள்ளது"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"உங்கள் சிம் <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> பின் மூலம் பாதுகாக்கப்படுகிறது.\n\nசிம் பாதுகாப்பு அமைப்புகளில் எப்போது வேண்டுமானாலும் பின்னைப் பார்க்கலாம்."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"பின்னைப் பெற முடியவில்லை"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android மூலம் சிம் பின் நிர்வகிக்கப்படுகிறது"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"சிம் பூட்டை ஆஃப் செய்ய பின்னை டைப் செய்க"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"கேரியர் பின்னை உபயோகி"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"சிம் பாதுகாப்பு மோடைத் தேர்வுசெய்யுங்கள்"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"நேரடியாக அன்லாக் செய்தல்"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"நீங்களே சிம் பின்னை அமைத்து, உங்கள் சிம் கார்டை அன்லாக் செய்ய அதை டைப் செய்யுங்கள்"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"தானாக அன்லாக் செய்தல்"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"உங்கள் சாதனம் சிம் பின்னை அமைக்கும், மேலும் சாதனத்தை அன்லாக் செய்யும்போது சிம் கார்டை அன்லாக் செய்யும்"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"புதிய சிம் பின்னை அமையுங்கள்"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"சிம் பின் 4 முதல் 8 இலக்கங்கள் வரை இருக்க வேண்டும்"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"உங்கள் சிம் பின்னை மீண்டும் டைப் செய்யுங்கள்"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"பேச்சு"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"பேச்சு"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"பேச்சு அறிதலையும் அவுட்புட்டையும் கட்டுப்படுத்தலாம்"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"கர்சர் வேகம்"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"கர்சர் அளவு"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"கர்சர் அளவைக் குறைக்கும்"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"மொபைல் சார்ஜாகும்போது பேட்டரி உபயோகமும் திரை நேரமும் அளவிடப்படாது"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"ஆப்ஸின் பேட்டரி உபயோகம்"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"விவரங்களைப் பயன்படுத்து"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"பிரத்தியேகம்"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"இப்போது இயக்கு"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"ஆஃப் செய்"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> மோடை அனுமதித்தல்"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"பயன்முறையைக் கண்டறிய முடியவில்லை"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"குறுக்கீடுகளைக் குறைத்தல்"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"இடையூறுகளையும் கவனச்சிதறல்களையும் தடைசெய்யலாம்"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"மாற்று"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"திட்டமிடல்"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"திட்ட அட்டவணை"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"மோட் அமைப்புகள்"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"நிகழ்வு அட்டவணை"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"இந்த நிகழ்வுகளின் போது இயங்கு"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"அழைப்பு பதில் இப்படியெனில்"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"செய்திமடல்கள், பரிந்துரைக்கப்படும் மீடியா மற்றும் பல"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"அனைத்து ஆப்ஸும் இப்போது அறிவிப்பு ஒருங்கிணைப்பானைப் பயன்படுத்துகின்றன"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI மூலம் நிர்வகித்தல்"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"நிலைப் பட்டி"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"நிலைப் பட்டியில் சிஸ்டம் மற்றும் அறிவிப்பு ஐகான்களைக் கட்டுப்படுத்தலாம்"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"அறிவிப்பின் சுருக்கம்"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"பெரிய மெசேஜ்களுக்கான சுருக்க விவரங்களைப் பெறலாம்"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"அறிவிப்புச் சுருக்கத்தைப் பயன்படுத்துதல்"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"ஒளியைச் சிமிட்டு"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"தனியுரிமை"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"லாக் ஸ்கிரீனைத் தவிர்த்தல்"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"அன்லாக் செய்ததும், கடைசியாகப் பயன்படுத்திய திரைக்குச் செல்லும். பூட்டுத்திரையில் அறிவிப்புகள் தோன்றாது. அவற்றைப் பார்க்க மேலிருந்து கீழே ஸ்வைப் செய்க."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"லாக் ஸ்கிரீன், லாக்ஸ்கிரீன், தவிர், தவிர்த்துச் செல்"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"பணிக் கணக்கு பூட்டியிருந்தால்"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"பூட்டுத் திரையில் அறிவிப்பைக் குறைத்தல்"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"கேலெண்டர் நிகழ்வுகள்"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"உறக்கநேர வழக்கம்"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"வாகனம் ஓட்டும்போது"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"டிரான்ஸிட்டில் இருக்கும்போது"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"ஆப்ஸ் அமைப்புகள்"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸில் உள்ள தகவல்களும் அமைப்புகளும்"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"நிர்வகிப்பது: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"கவனம் செலுத்த, உங்கள் சாதனத்தில் இருந்து ஏற்படும் கவனச்சிதறல்களையோ இடையூறுகளையோ தடைசெய்தல்"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"அமைதியான சூழலைப் பெற, கவனச்சிதறல்கள் அனைத்தையும் தவிர்த்தல்"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"வெவ்வேறு பயனர்களுக்கான சாதன அனுபவத்தையும் அமைப்புகளையும் பிரத்தியேகப்படுத்துதல்"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"ஒலியளவைச் சரிசெய்தல், புளூடூத் மற்றும் பல தானியங்கு அம்சங்களுடன் டிரான்ஸிட்டில் பயணம் செய்து மகிழுங்கள்"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"முக்கியமான நபர்களும் ஆப்ஸும் மட்டுமே உங்களைத் தொடர்புகொள்ள அனுமதிப்பதன் மூலம் இடையூறுகளைக் குறைக்கலாம்"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"வழக்கமான திட்ட அட்டவணையைப் பின்பற்றும் பயன்முறையை அமையுங்கள்"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"உங்கள் அன்றாட நிகழ்வுகளுடன் சாதனத்தை ஒத்திசைத்து வைத்திருங்கள்"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"கவனத்தைக் கட்டுப்பாட்டில் வைத்திருங்கள்"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"எச்சரிக்கும்"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"மூடுக"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"கருத்தை அனுப்பு"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"நிர்வாகிப் பின்னை உள்ளிடவும்"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"ஆன்"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"ஆஃப்"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"சான்றளிக்கப்பட்டது"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"சான்றளிக்கப்படவில்லை"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"இந்தச் சாதனம் Android இணக்கத்தன்மைப் பரிசோதனையில் தேர்ச்சிபெற்றுள்ளது, இதனால் Google மற்றும் Play Storeரில் இருந்து ஆப்ஸைப் பாதுகாப்பாக இயக்க முடியும்."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"உங்கள் சாதனம் Play Protect சான்றளிக்கப்படவில்லை. இதனால் பாதுகாப்பு அச்சுறுத்தல்களில் இருந்து இது பாதுகாக்கப்படாமல் போகலாம்."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"பதிப்பு எண்"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"அதிகம் விநியோகிக்கப்பட்டது"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"அதிகம் பயன்படுத்தப்படாதது"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"உங்கள் சாதனத்தில் உள்ள Android பதிப்பை ஏராளமான சாதனங்கள் பயன்படுத்துகின்றன. ஏராளமானோர் பயன்படுத்தும் பதிப்புகள் பாதுகாப்பானவையாக இருக்க அதிக வாய்ப்புள்ளது."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"உங்கள் குறிப்பிட்ட Android பதிப்பை சில சாதனங்களே பயன்படுத்துகின்றன. சமீபத்திய மென்பொருள் புதுப்பிப்புகள், பிரத்தியேக மென்பொருள் அல்லது உங்கள் சாதனத்தில் உள்ள பழைய பதிப்பு காரணமாக இது ஏற்பட்டிருக்கக்கூடும். உங்கள் Android பதிப்பைச் சமீபத்தியதாக வைத்திருக்க உங்கள் சாதனத்தைப் புதுப்பியுங்கள்."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"பூட்லோடர்"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"லாக் செய்யப்பட்டுள்ளது"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"அன்லாக் செய்யப்பட்டுள்ளது"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"சுய கையொப்பம்"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"சுய கையொப்பத் தொடக்க நிலை என்பது அதிகாரப்பூர்வ உற்பத்தியாளரின் குறியீட்டிற்குப் பதிலாகப் பிரத்தியேகக் குறியீடு மூலம் கையொப்பமிடப்பட்ட ஆப்ரேட்டிங் சிஸ்டத்தைக் குறிக்கிறது. நீங்கள் நிறுவிய பிரத்தியேக மென்பொருளுக்கு இது வழக்கமானதாக இருந்தாலும், தனிப்பட்ட முறையில் இதை அங்கீகரிக்கவில்லை என்றால் ஆபத்தை ஏற்படுத்தலாம்."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"சரிபார்க்கப்படாதது"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"சரிபார்க்கப்படாத தொடக்க நிலை என்பது உங்கள் சாதனத்தின் பூட்லோடர் அன்லாக் செய்யப்பட்டுள்ளதைக் குறிக்கிறது. அன்லாக் செய்யப்பட்ட பூட்லோடர் சிஸ்டம் சாஃப்ட்வேரை மாற்ற அனுமதிக்கிறது. இது பாதுகாப்பு அச்சுறுத்தல்களால் உங்கள் தரவை அதிக ஆபத்திற்கு உள்ளாக்கும்."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"தோல்வியடைந்தது"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"தோல்வியடைந்த தொடக்க நிலை என்பது உங்கள் சாதன மென்பொருள் மாற்றியமைக்கப்பட்டுள்ளது அல்லது சேதப்படுத்தப்பட்டுள்ளது என்பதைக் குறிக்கிறது. உங்கள் சாதனம் வழக்கம்போல் தொடங்காமல் போகக்கூடும் அல்லது உங்கள் தரவைப் பாதுகாப்பாக வைத்திருக்காமல் போகக்கூடும்."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"வேறொரு சாதனம் மூலம் சரிபாருங்கள்"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"சரிபார்க்கப்பட்ட தொடக்கத்தின் ஹேஷ்"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"நம்பகமான இரண்டாவது சாதனத்தைப் பயன்படுத்தி உங்கள் Android பதிப்பின் உண்மைத்தன்மையைச் சரிபார்க்கலாம்."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"உங்கள் வைஃபை அல்லது மொபைல் நெட்வொர்க்கைச் சரிபார்த்துவிட்டு முயற்சிக்கவும்"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"உங்கள் சாதனத்தைச் சரிபார்க்க முடியவில்லை"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"பிறகு முயற்சிக்கவும் அல்லது சிக்கல் தொடர்ந்தால் சாதன உற்பத்தியாளரைத் தொடர்புகொள்ளவும்"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"உங்களுக்குத் தேவையானவை"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"பிரவுசருடன் கூடிய மற்றொரு சாதனம்"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"நம்பகமான கம்ப்யூட்டர், டேப்லெட் அல்லது மொபைலைப் பயன்படுத்தலாம்."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"சரிபார்ப்பை நிறைவுசெய்யுங்கள்"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"கீழுள்ள சாதனத் தகவல்கள் உங்கள் மற்றொரு சாதனத்தில் காட்டப்படும் தகவல்களுடன் பொருந்துவதை ஒப்பிட்டுப் பார்த்து உறுதிசெய்துகொள்ளுங்கள்."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"இரண்டு சாதனங்களிலும் உள்ள தகவல்கள் பொருந்தவில்லை என்றால், இந்தச் சாதனம் பாதுகாப்பு அபாயங்கள் உள்ள பாதுகாப்பற்ற Android பதிப்பைப் பயன்படுத்திக் கொண்டிருக்கக்கூடும்."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"இந்தப் பணிக் கணக்கை நிர்வகிப்பது:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"நிர்வகிப்பது: <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"இயல்பாகத் திறத்தல்"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"அனுமதி நிர்வாகம்"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"இருப்பிடத்திற்கான தரவுப் பகிர்வு குறித்த அறிவிப்புகள்"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"உங்கள் இருப்பிடத் தரவைப் பகிரும் விதத்தை மாற்றிய ஆப்ஸ் எவை எனப் பார்க்கலாம்"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"ஏஜெண்ட்டுகள்"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"ஆப்ஸில் தகவல்களை அணுகக்கூடிய அல்லது நடவடிக்கைகளை எடுக்கக்கூடிய ஏஜெண்ட்டுகள்"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"ஆப்ஸ் அணுகல்"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"ஆப்ஸில் தகவல்களை அணுக அல்லது செயல்களைச் செய்ய இந்த ஏஜெண்ட்டை அனுமதியுங்கள்"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"ஏஜெண்ட் அணுகல்"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"இந்த ஆப்ஸில் தகவல்களை அணுக அல்லது செயல்களைச் செய்யக்கூடிய ஏஜெண்ட்டுகள்"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"இயக்க, தட்டவும்"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"சாதனத்தை இயக்க, திரையின் எந்த இடத்திலும் இருமுறை தட்டவும்"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"இணைப்புகளைத் திறத்தல்"</string>
@@ -6221,10 +6236,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"ஆப்ஸின் உள்ளடக்க முதிர்ச்சியின் அடிப்படையில் அவற்றை ஃபில்டர் செய்யுங்கள்"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"ஒவ்வொரு ஸ்டோரும் உள்ளடக்கத்திற்கு வெவ்வேறு விதமாக மதிப்பீடு வழங்கும். ஆப்ஸின் மதிப்பீடு ஸ்டோர்களுக்கு ஏற்ப மாறுபடலாம்."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"உள்ளடக்கத்திற்கான தகுந்த வயதின்படி ஆப்ஸை ஃபில்டர் செய்யலாம்"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ஆப்ஸ்டோர்கள் ஆன் செய்யப்படவில்லை"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"இந்தச் சாதனத்தில் ஆப்ஸ்டோர்கள் ஆன் செய்யப்படாததால் உள்ளடக்கத்திற்கான ஆப்ஸ்டோர் ஃபில்டர்கள் கிடைக்கவில்லை. உள்ளடக்க ஃபில்டர்களை அமைக்க, அமைப்புகள் &gt; ஆப்ஸ் என்பதற்குச் சென்று ஆப்ஸ்டோர்களை மீண்டும் ஆன் செய்யுங்கள்"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"பெயர்"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"சமீபத்தில் நிறுவப்பட்டவை"</string>
@@ -6236,8 +6249,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"இந்த ஆப்ஸைத் தடுத்தால், Android மற்றும் பிற ஆப்ஸ் சரியாகச் செயல்படாமல் போகக்கூடும். இந்தச் சாதனத்தில் முன் நிறுவப்பட்டிருப்பதால் இந்த ஆப்ஸை நீக்க முடியாது என்பதை நினைவில் கொள்ளவும். தடுப்பதன் மூலம் இந்த ஆப்ஸ் ஆஃப் செய்யப்பட்டு சாதனத்தில் மறைக்கப்படும்."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ஆப்ஸைத் தடு"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ரத்துசெய்"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ஆப்ஸ் விவரங்கள்"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"இணையதள ஃபில்டர்கள், தளங்களைத் தடுத்தல், பிரவுசர் ஃபில்டர்கள், வெளிப்படையான தளங்களைத் தடுத்தல், தளங்களை ஃபில்டர் செய்தல், தேடல் முடிவுகளைத் தடுத்தல், வெளிப்படையான தேடல் முடிவுகளை ஃபில்டர் செய்தல், உள்ளடக்கக் கட்டுப்பாடுகள்"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"இணையதளங்கள்"</string>
@@ -6391,30 +6403,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"உங்கள் இன்புட் சாதனங்களை அணுக ஆப்ஸை அனுமதித்தல்"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"உங்கள் இன்புட் சாதனங்களின் செயல்பாட்டை மாற்ற இந்த ஆப்ஸை அனுமதிக்கலாம். அனுமதித்தால், உங்களுக்குத் தெரியாமலேயே ஆபத்தான செயல்களைச் செய்யும் வகையில் பட்டன்களையோ கீகளையோ இது மாற்றியமைக்கலாம்."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"கீபோர்டு, மவுஸ், துணைச் சாதனம், பிரத்தியேகமாக்கம்"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"ஆப்ஸ் பூட்டு"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"அங்கீகரிக்கப்படாத அணுகலைத் தடுக்க ஆப்ஸை விரைவாகப் பூட்டும்"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"ஆப்ஸ் பூட்டு, ஆப்ஸைப் பூட்டுதல், ஆப்ஸைப் பாதுகாத்தல்"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"உங்கள் பாதுகாப்பிற்காக, பின் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"உங்கள் பாதுகாப்பிற்காக, பேட்டர்ன் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"உங்கள் பாதுகாப்பிற்காக, கடவுச்சொல் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"உங்கள் பாதுகாப்பிற்காக, கைரேகை அன்லாக் அல்லது பின் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"உங்கள் பாதுகாப்பிற்காக, கைரேகை அன்லாக் அல்லது பேட்டர்ன் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"உங்கள் பாதுகாப்பிற்காக, கைரேகை அன்லாக் அல்லது கடவுச்சொல் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"உங்கள் பாதுகாப்பிற்காக, முகம் காட்டித் திறத்தல் அல்லது பின் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"உங்கள் பாதுகாப்பிற்காக, முகம் காட்டித் திறத்தல் அல்லது பேட்டர்ன் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"உங்கள் பாதுகாப்பிற்காக, முகம் காட்டித் திறத்தல் அல்லது கடவுச்சொல் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"உங்கள் பாதுகாப்பிற்காக, கைரேகை அன்லாக், முகம் காட்டித் திறத்தல் அல்லது பின் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"உங்கள் பாதுகாப்பிற்காக, கைரேகை அன்லாக், முகம் காட்டித் திறத்தல் அல்லது பேட்டர்ன் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"உங்கள் பாதுகாப்பிற்காக, கைரேகை அன்லாக், முகம் காட்டித் திறத்தல் அல்லது கடவுச்சொல் மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"உங்கள் பாதுகாப்பிற்காக, உங்கள் பயோமெட்ரிக்ஸ் அல்லது திரைப் பூட்டு மூலம் நீங்கள் மட்டுமே பூட்டப்பட்ட ஆப்ஸை அணுக முடியும்"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"ஆப்ஸ் பூட்டை எந்த ஆப்ஸும் ஆதரிக்கவில்லை"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

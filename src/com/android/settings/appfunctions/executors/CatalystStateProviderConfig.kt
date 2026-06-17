@@ -165,6 +165,8 @@ import com.android.settings.inputmethod.AvailableVirtualKeyboardApiScreen
 import com.android.settings.inputmethod.KeyboardRepeatKeysApiScreen
 import com.android.settings.inputmethod.KeyboardSettingsApiScreen
 import com.android.settings.inputmethod.MouseKeysApiScreen
+import com.android.settings.inputmethod.NewKeyboardLayoutPickerApiScreen
+import com.android.settings.inputmethod.PhysicalKeyboardApiScreen
 import com.android.settings.inputmethod.SpellCheckerApiScreen
 import com.android.settings.inputmethod.UserDictionaryListApiScreen
 import com.android.settings.language.LanguageAndRegionApiFirstScreen
@@ -221,6 +223,7 @@ import com.android.settings.notification.modes.ZenModesListScreen
 import com.android.settings.print.PrintJobScreenApi
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
+import com.android.settings.privatespace.PrivateSpaceAuthenticationApiScreen
 import com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen
 import com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen
 import com.android.settings.regionalpreferences.NumberingSystemLocaleListApiFirstScreen
@@ -967,9 +970,15 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = SystemDashboardApiScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
+            screenKey = PrivateSpaceAuthenticationApiScreen.KEY,
+        ),
+        PerScreenCatalystConfig(
+            enabled = true,
             screenKey = BinaryTransparencyFragmentApiScreen.KEY,
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = GameControllerApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = GameControllerListApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = PhysicalKeyboardApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = NewKeyboardLayoutPickerApiScreen.KEY),
     )

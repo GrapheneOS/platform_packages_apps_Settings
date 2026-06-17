@@ -496,6 +496,9 @@ public class DashboardFeatureProviderImpl implements DashboardFeatureProvider {
                 final Icon icon;
                 if (iconInfo != null) {
                     icon = Icon.createWithResource(iconInfo.first, iconInfo.second);
+                    if (tile.isIconTintable(preference.getContext())) {
+                        icon.setTintList(Tile.getIconTintColorStateList(preference.getContext()));
+                    }
                 } else {
                     icon = TileUtils.getRawIconFromUri(mContext, uri, providerMap);
                 }

@@ -194,6 +194,7 @@ public class AudioStreamMediaServiceTest {
         doReturn(mHandler).when(mAudioStreamMediaService).getHandler();
         doReturn(mCaptionController).when(mAudioStreamMediaService).createCaptionController();
         ReflectionHelpers.setField(mAudioStreamMediaService, "mBase", mContext);
+        when(mContext.getPackageName()).thenReturn("com.android.settings");
         doReturn(mMediaSessionManager).when(mAudioStreamMediaService).getSystemService(anyString());
         when(mMediaSessionManager.createSession(any(), anyString(), any(), any()))
                 .thenReturn(mISession);

@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Mật khẩu (không bắt buộc)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Mật khẩu không hợp lệ"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Hiện mật khẩu"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Ẩn mật khẩu"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"Băng tần 2,4 GHz"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"Ưu tiên băng tần 5 GHz"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"Cài đặt IP"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Tuỳ chọn kích thước"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Tuỳ chọn kiểu"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"Cài đặt khoá SIM"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"Bảo vệ SIM"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"Khoá SIM"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"Bảo vệ SIM"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"Bạn có thể bảo vệ thẻ SIM bằng mã PIN để người khác không thể sử dụng thẻ SIM nếu tháo khỏi thiết bị này"</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"Không thể xoá eSIM khỏi thiết bị này"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Khi bạn bảo vệ thẻ SIM bằng mã PIN, thẻ SIM sẽ tự động khoá khi bạn khởi động lại hoặc đặt lại thiết bị về trạng thái ban đầu, hoặc tháo thẻ SIM khỏi thiết bị.\n\neSIM chỉ được bảo vệ bằng cách mở khoá thủ công.\n\nBạn vẫn có thể gọi đến số khẩn cấp ngay cả khi thẻ SIM bị khoá."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Khoá SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Thay đổi mã PIN của SIM"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"Đặt mã PIN mới cho thẻ SIM"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"Mã PIN của SIM"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"Khoá SIM"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"Mở khoá SIM"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"Mã PIN của SIM"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Nhập mã PIN gồm 4 đến 8 chữ số"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"Các mã PIN không khớp"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"Mã PIN của SIM đã được thay đổi thành công"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"Không thể tắt mã PIN."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"Không thể bật mã PIN."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Hủy"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"Chế độ bảo vệ bằng tính năng khoá SIM"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Cài đặt tính năng bảo vệ SIM"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Yêu cầu mã PIN của SIM"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Yêu cầu mã PIN của eSIM"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Do Android quản lý"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Không do Android quản lý"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Đăng ký thành công"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Không đăng ký được"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"Xem mã PIN của SIM"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Xem mã PIN do thiết bị của bạn đặt"</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM của bạn hiện đã được bảo vệ"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM của bạn được bảo vệ bằng mã PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nBạn có thể xem mã PIN bất cứ lúc nào trong phần cài đặt bảo vệ SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Không lấy được mã PIN"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Cần có mã PIN để dùng điện thoại"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Mã PIN của SIM do Android quản lý"</string>
@@ -1542,18 +1534,14 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Nhập mã PIN để tắt tính năng khoá SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Dùng PIN mặc định của nhà mạng"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Chọn chế độ bảo vệ SIM"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Mở khoá thủ công"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Bạn đã đặt mã PIN cho SIM và nhập mã đó để mở khoá thẻ SIM"</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Tự động mở khoá"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Thiết bị của bạn sẽ đặt mã PIN cho SIM và mở khoá thẻ SIM khi bạn mở khoá thiết bị"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Đặt mã PIN mới cho SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Mã PIN của SIM phải có từ 4 đến 8 chữ số"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Nhập lại mã PIN của SIM"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Mã PIN không khớp. Xác nhận mã PIN mới của SIM."</string>
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Mã PIN không khớp. Hãy xác nhận mã PIN mới của SIM."</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Mã PIN không đúng. Bạn còn # lần thử.}other{Mã PIN không đúng. Bạn còn # lần thử.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Nhập mã PIN của SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Khe cắm thẻ SIM thứ nhất"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Lời nói"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Lời nói"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Kiểm soát nhận dạng lời nói và đầu ra"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Tốc độ con trỏ"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Kích thước con trỏ"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Giảm kích thước con trỏ"</string>
@@ -2966,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Mức sử dụng pin và thời gian sử dụng thiết bị không được đo lường trong khi sạc điện thoại"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Mức sử dụng pin của ứng dụng"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Chi tiết sử dụng"</string>
@@ -3878,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Tuỳ chỉnh"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Bật ngay"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Tắt"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"Cho phép dùng chế độ <xliff:g id="MODE">%1$s</xliff:g>"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Không tìm thấy chế độ nào"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Hạn chế bị gián đoạn"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Chặn các yếu tố gây gián đoạn và mất tập trung"</string>
@@ -3895,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Chỉnh sửa"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Lịch biểu"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Lịch biểu"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Cài đặt Chế độ"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Lịch trình sự kiện"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Bật trong các sự kiện của"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Khi thư trả lời cho thư mời là"</string>
@@ -3997,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Bản tin, nội dung nghe nhìn được đề xuất và nhiều thông tin khác"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Tất cả ứng dụng đều đang dùng trình sắp xếp thông báo"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Quản lý bằng AI"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Thanh trạng thái"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kiểm soát các biểu tượng hệ thống và thông báo trên thanh trạng thái"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Bản tóm tắt thông báo"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Nhận bản tóm tắt nhanh của các tin nhắn dài"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Sử dụng bản tóm tắt thông báo"</string>
@@ -4049,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Nhấp nháy đèn"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Quyền riêng tư"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Bỏ qua màn hình khóa"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Mở khoá xong sẽ chuyển thẳng đến màn hình bạn dùng gần đây nhất. Thông báo sẽ không hiện trên màn hình khoá. Vuốt từ trên xuống để xem thông báo."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Khóa màn hình, Màn hình khóa, Bỏ qua"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Khi hồ sơ công việc bị khóa"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Giảm thiểu thông báo trên màn hình khoá"</string>
@@ -4390,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Sự kiện trên lịch"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Quy trình đi ngủ"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Trong khi lái xe"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Khi di chuyển trên phương tiện"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Cài đặt ứng dụng"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Thông tin và chế độ cài đặt trong <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Do <xliff:g id="APP_NAME">%1$s</xliff:g> quản lý"</string>
@@ -4408,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Chặn các yếu tố gây sao lãng hoặc gián đoạn trên thiết bị để giúp bạn tập trung"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Loại bỏ mọi yếu tố gây sao lãng để có một môi trường yên tĩnh"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Cá nhân hoá trải nghiệm và chế độ cài đặt thiết bị cho từng người dùng"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Tận hưởng chuyến đi bằng phương tiện công cộng với các tính năng tự động như điều chỉnh âm lượng, Bluetooth và nhiều tính năng khác"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Chỉ hiện thông báo của những người và ứng dụng quan trọng để giảm thiểu yếu tố gây gián đoạn"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Đặt một chế độ theo lịch trình đều đặn"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Luôn đồng bộ hoá các sự kiện trong ngày với thiết bị"</string>
@@ -4422,8 +4418,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Kiểm soát sự chú ý"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Cảnh báo"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Đóng"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Gửi phản hồi"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Nhập mã PIN quản trị"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Đang bật"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Đang tắt"</string>
@@ -4467,14 +4462,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Đã được chứng nhận"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Chưa được chứng nhận"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Thiết bị này đã vượt qua bài kiểm tra khả năng tương thích với Android, đồng thời có thể chạy các ứng dụng của Google và Cửa hàng Play một cách an toàn."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Thiết bị của bạn chưa được Play Protect chứng nhận và có thể không được bảo vệ khỏi các mối đe doạ về bảo mật."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Số bản dựng"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Được phân phối rộng rãi"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Không được sử dụng rộng rãi"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Phiên bản Android trên thiết bị của bạn đang được nhiều thiết bị khác sử dụng. Các bản dựng được phân phối rộng rãi có nhiều khả năng an toàn hơn."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Phiên bản Android cụ thể của bạn không được nhiều thiết bị sử dụng. Nguyên nhân có thể là do các bản cập nhật phần mềm gần đây, phần mềm tuỳ chỉnh hoặc phiên bản cũ trên thiết bị của bạn. Hãy cập nhật thiết bị để đảm bảo phiên bản Android bạn dùng là mới nhất."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Trình tải khởi động"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Đã khoá"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Đã mở khoá"</string>
@@ -4486,11 +4479,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Tự ký"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Trạng thái khởi động tự ký cho thấy một hệ điều hành đã được ký bằng khoá tuỳ chỉnh thay vì khoá của nhà sản xuất chính thức. Đây là điều bình thường đối với phần mềm tuỳ chỉnh mà bạn đã cài đặt, nhưng có thể gây ra rủi ro nếu bạn không tự mình uỷ quyền."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Chưa xác minh"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Trạng thái khởi động chưa xác minh cho thấy trình tải khởi động của thiết bị đã được mở khoá. Trình tải khởi động đã mở khoá cho phép sửa đổi phần mềm hệ thống và khiến dữ liệu của bạn gặp nguy cơ cao hơn trước những mối đe doạ về bảo mật."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Không thành công"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Trạng thái khởi động không thành công cho thấy phần mềm trên thiết bị của bạn đã bị sửa đổi hoặc bị can thiệp. Thiết bị có thể không khởi động như bình thường hoặc không bảo vệ được dữ liệu của bạn một cách an toàn."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Xác minh bằng một thiết bị khác"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hàm băm của tính năng Xác minh quy trình khởi động"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Bạn có thể sử dụng một thiết bị thứ hai đáng tin cậy để kiểm tra xem phiên bản Android bạn đang dùng có phải là phiên bản chính hãng hay không."</string>
@@ -4498,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Hãy kiểm tra Wi-Fi hoặc mạng di động rồi thử lại"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Không xác minh được thiết bị của bạn"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Hãy thử lại sau hoặc liên hệ với nhà sản xuất thiết bị nếu vấn đề vẫn tiếp diễn"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Bạn cần có"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Một thiết bị khác có trình duyệt"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Dùng máy tính, máy tính bảng hoặc điện thoại mà bạn tin tưởng."</string>
@@ -4515,6 +4514,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Hoàn tất việc xác minh"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"So sánh thông tin thiết bị bên dưới với thông tin trên thiết bị kia của bạn để đảm bảo chúng khớp nhau."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Nếu thông tin trên cả hai thiết bị không khớp, thì có thể thiết bị này đang sử dụng một phiên bản Android không an toàn và có rủi ro về bảo mật."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Hồ sơ công việc này được quản lý bằng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Quản lý bởi <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Mở theo mặc định"</string>
@@ -4572,12 +4581,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Trình quản lý quyền"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Cập nhật đối với tính năng chia sẻ dữ liệu vị trí"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Xem xét những ứng dụng đã thay đổi cách mà chúng có thể chia sẻ dữ liệu vị trí của bạn"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Tác nhân"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Tác nhân có thể truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Quyền truy cập vào ứng dụng"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Cho phép tác nhân này truy cập vào thông tin hoặc thao tác trong ứng dụng"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Quyền truy cập của tác nhân"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Tác nhân có thể truy cập vào thông tin hoặc thao tác trong ứng dụng này"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Nhấn để đánh thức"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Nhấn đúp vào vị trí bất kỳ trên màn hình để đánh thức thiết bị"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Mở đường liên kết"</string>
@@ -6221,10 +6236,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Lọc ứng dụng dựa trên nội dung theo độ tuổi"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Mỗi cửa hàng sẽ đánh giá nội dung theo cách khác nhau. Điểm xếp hạng của một ứng dụng có thể khác nhau giữa các cửa hàng."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Lọc ứng dụng theo mức phân loại nội dung"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Chưa bật cửa hàng ứng dụng nào"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Không dùng được bộ lọc nội dung cho cửa hàng ứng dụng vì không có cửa hàng ứng dụng nào được bật trên thiết bị này. Để đặt bộ lọc nội dung, hãy bật lại cửa hàng ứng dụng trong phần Cài đặt &gt; Ứng dụng"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Giới hạn sử dụng ứng dụng"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Tên"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Mới cài đặt gần đây"</string>
@@ -6236,8 +6249,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Nếu bạn chặn ứng dụng này, Android và các ứng dụng khác có thể không còn hoạt động như dự kiến. Lưu ý rằng bạn không thể xoá vì ứng dụng này được cài đặt trước trên thiết bị này. Khi chặn, bạn sẽ tắt và ẩn ứng dụng này trên thiết bị của mình."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Chặn ứng dụng"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Huỷ"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Chi tiết ứng dụng"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Bộ lọc nội dung trên web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Bộ lọc trang web, Chặn trang web, Bộ lọc trình duyệt, Chặn trang web có nội dung phản cảm, Lọc trang web, Chặn kết quả tìm kiếm, Lọc kết quả tìm kiếm có nội dung phản cảm, giới hạn nội dung"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Trang web"</string>
@@ -6391,30 +6403,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Cho phép ứng dụng truy cập vào (các) thiết bị đầu vào của bạn"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Cho phép ứng dụng này thay đổi hành vi của thiết bị đầu vào. Nếu được cấp quyền, ứng dụng này có thể sửa đổi các phím hoặc nút để thực hiện các hành động nguy hiểm mà bạn không hề hay biết."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"bàn phím, chuột, thiết bị ngoại vi, tuỳ chỉnh"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Khoá ứng dụng"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Khoá nhanh các ứng dụng để ngăn chặn hành vi truy cập trái phép"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Khoá ứng dụng, Khoá các ứng dụng, Bảo mật ứng dụng"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng mã PIN của bạn"</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng hình mở khoá của bạn"</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng mật khẩu của bạn"</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay hoặc mã PIN của bạn"</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay hoặc hình mở khoá của bạn"</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay hoặc mật khẩu của bạn"</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng khuôn mặt hoặc mã PIN của bạn"</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng khuôn mặt hoặc hình mở khoá của bạn"</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng khuôn mặt hoặc mật khẩu của bạn"</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay, Mở khoá bằng khuôn mặt hoặc mã PIN của bạn"</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay, Mở khoá bằng khuôn mặt hoặc hình mở khoá của bạn"</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay, Mở khoá bằng khuôn mặt hoặc mật khẩu của bạn"</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng dữ liệu sinh trắc học hoặc phương thức khoá màn hình"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Không có ứng dụng nào hỗ trợ tính năng khoá ứng dụng"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Prijenos datoteke"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Neograničeni mobilni podaci"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Neograničeni mobilni podaci i podaci putem Wi-Fi mreže s ograničenim prometom"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Nakon otključavanja otvara se posljednji korišteni zaslon. Obavijesti se neće prikazivati na zaključanom zaslonu. Prijeđite prstom prema dolje za prikaz."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Nakon otključavanja otvorite posljednji korišteni zaslon. Obavijesti se neće prikazivati na zaključanom zaslonu."</string>
 </resources>

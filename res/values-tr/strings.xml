@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Şifre (isteğe bağlı)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Şifre geçersiz"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Şifreyi göster"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Şifreyi gizle"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2,4 GHz Bandı"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5,0 GHz Bandı tercih edilir"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP ayarları"</string>
@@ -1488,19 +1487,15 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Boyut seçenekleri"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Stil seçenekleri"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM kilidi ayarları"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM koruması"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM kilidi"</string>
-    <!-- no translation found for sim_protection_title (5847083181754796539) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_header (8091279884517092228) -->
-    <skip />
-    <!-- no translation found for convert_to_esim_summary (179303374667673353) -->
-    <skip />
-    <!-- no translation found for sim_protection_page_footer (6453512051595162963) -->
-    <skip />
+    <string name="sim_protection_title" msgid="5847083181754796539">"SIM koruması"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM kartınızı PIN ile koruyarak kartın bu cihazdan çıkarılması durumunda kullanılmasını engelleyebilirsiniz."</string>
+    <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM bu cihazdan kaldırılamaz"</string>
+    <string name="sim_protection_page_footer" msgid="6453512051595162963">"SIM kartınızı PIN ile koruduğunuzda cihazınızı yeniden başlatmanız, fabrika ayarlarına sıfırlamanız veya kartı cihazınızdan çıkarmanız durumunda kart otomatik olarak kilitlenir.\n\neSIM yalnızca manuel kilit açma yöntemiyle korunabilir.\n\nSIM\'iniz kilitli olsa bile acil durum araması yapabilirsiniz."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM\'i kilitle"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN\'ini değiştirin"</string>
-    <!-- no translation found for sim_pin_change_summary (4624598440261610277) -->
-    <skip />
+    <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM kartınız için yeni bir PIN oluşturun."</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"SIM PIN kodu"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"SIM\'i kilitle"</string>
     <string name="sim_disable_sim_lock" msgid="6939439812841857306">"SIM kilidini aç"</string>
@@ -1510,28 +1505,25 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM PIN kodu"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4 - 8 haneli bir PIN yazın"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN\'ler eşleşmiyor"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"SIM PIN kodu başarıyla değiştirildi"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"PIN devre dışı bırakılamıyor."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PIN etkinleştirilemiyor."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"Tamam"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"İptal"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM kilidi koruma modu"</string>
-    <!-- no translation found for sim_auto_pin_management_toggle (3261657509765367150) -->
-    <skip />
-    <!-- no translation found for esim_pin_management_toggle (2694134456650623225) -->
-    <skip />
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM koruma ayarları"</string>
+    <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN\'i gerektir"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN\'i gerektir"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android tarafından yönetiliyor"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"Android tarafından yönetilmiyor"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"Kayıt başarılı"</string>
     <string name="sim_enrollment_failed" msgid="342422651961251317">"Kayıt başarısız oldu"</string>
-    <!-- no translation found for sim_display_platform_managed_pin_title (7779428083737053472) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin_summary (5797302140975601809) -->
-    <skip />
-    <!-- no translation found for sim_display_platform_managed_pin (8176053771370772514) -->
-    <skip />
-    <!-- no translation found for sim_platform_managed_pin_value (1778406080199121771) -->
-    <skip />
+    <string name="sim_display_platform_managed_pin_title" msgid="7779428083737053472">"SIM PIN\'ini göster"</string>
+    <string name="sim_display_platform_managed_pin_summary" msgid="5797302140975601809">"Cihazınız tarafından oluşturulan PIN\'i görüntüleyin."</string>
+    <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM\'iniz artık korunuyor"</string>
+    <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM\'iniz <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> PIN\'i ile korunuyor.\n\nPIN\'i dilediğiniz zaman SIM koruma ayarlarında görüntüleyebilirsiniz."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN alınamadı"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Telefonu kullanmak için PIN iste"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN\'i, Android tarafından yönetiliyor"</string>
@@ -1542,14 +1534,10 @@
     <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM kilidini devre dışı bırakmak için PIN girin"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Operatör varsayılanını kullan"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM koruma modunu seçin"</string>
-    <!-- no translation found for sim_pin_protection_mode_manual (4570003085864893214) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_manual_summary (3649852100225979927) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic (3039513140724086896) -->
-    <skip />
-    <!-- no translation found for sim_pin_protection_mode_automatic_summary (1158540826128012134) -->
-    <skip />
+    <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Kilit manuel olarak açma"</string>
+    <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Bir SIM PIN\'i oluşturursunuz ve SIM kartınızın kilidini açmak için bu PIN\'i girersiniz."</string>
+    <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Kilidi otomatik açma"</string>
+    <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Cihazınız, cihazın kilidini açtığınızda bir SIM PIN\'i oluşturur ve SIM kart kilidini açar."</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Yeni bir SIM PIN\'i ayarlayın"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN\'i 4 ila 8 haneli olmalıdır"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN\'inizi tekrar girin"</string>
@@ -2349,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Konuşma"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Konuşma"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Konuşma tanımayı ve konuşma çıkış biçimini kontrol edin"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"İmleç hızı"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"İmleç boyutu"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"İmleç boyutunu küçültün"</string>
@@ -2638,7 +2628,7 @@
     <string name="accessibility_expanded_dark_theme_exceptions_title" msgid="6670371265342260529">"Genişletilmiş koyu tema"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_content_description" msgid="4279819951044961382">"Genişletilmiş koyu tema ayarları"</string>
     <string name="accessibility_expanded_dark_theme_exceptions_gear_hint" msgid="5416622231409406588">"Genişletilmiş koyu tema ayarlarını açın"</string>
-    <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Genişletilmiş koyu tema daha fazla uygulamayı, daha iyi okunabilmeniz için otomatik olarak koyulaştırır.\n\nGenişletilmiş koyu temayı kullanmak istediğiniz uygulamanın açma/kapatma düğmesini açık tutun. Uygulama düzgün görünmüyorsa kendi temasını kullanmak için uygulamanın açma/kapatma düğmesini kapatın."</string>
+    <string name="accessibility_expanded_dark_theme_exceptions_header_description" msgid="7803346084270796410">"Genişletilmiş koyu tema daha fazla uygulamayı, daha kolay okunabilmesi için otomatik olarak koyulaştırır.\n\nGenişletilmiş koyu temayı kullanmak istediğiniz uygulamanın açma/kapatma düğmesini açık tutun. Uygulama düzgün görünmüyorsa kendi temasını kullanmak için uygulamanın açma/kapatma düğmesini kapatın."</string>
     <string name="accessibility_disable_animations" msgid="2993529829457179058">"Animasyonları kaldır"</string>
     <string name="accessibility_disable_animations_summary" msgid="5828228669556554565">"Ekrandaki hareketliliği azaltır"</string>
     <string name="accessibility_text_cursor_blink_rate_title" msgid="2560387611012958520">"Metin imlecinin yanıp sönmesi"</string>
@@ -2967,6 +2957,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Telefon şarj olurken pil kullanımı ve ekran süresi ölçülmez"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Uygulamaların pil kullanımı"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Kullanım ayrıntıları"</string>
@@ -3879,8 +3870,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Özel"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Şimdi aç"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Kapat"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> moduna izin ver"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Mod bulunamadı"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Kesintileri sınırlayın"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Kesintileri ve dikkat dağıtan unsurları engelleyin"</string>
@@ -3896,8 +3886,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Düzenle"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Programlar"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Programla"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Mod ayarları"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Etkinlik programı"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Şu takvimdeki etkinlikler sırasında aç:"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Davet yanıtı şu olduğunda:"</string>
@@ -3998,6 +3987,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Bültenler, önerilen medya ve daha fazlası"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Şu anda tüm uygulamalar bildirim düzenleyiciyi kullanıyor"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Yapay zeka ile yönetin"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Durum çubuğu"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Durum çubuğundaki sistem ve bildirim simgelerini kontrol edin"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Bildirim özetleri"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Uzun mesajların özetlerini hızlıca alın"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Bildirim özetlerini kullan"</string>
@@ -4050,7 +4049,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Işığı yakıp söndür"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Gizlilik"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Kilit ekranını atla"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Kilit açıldıktan sonra, doğrudan son kullanılan ekrana gider. Bildirimler kilit ekranında gösterilmez. Bildirimleri görmek için üstten aşağıya kaydırın."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Kilit ekranı, Kilitekranı, Atla, Geç"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"İş profili kilitli olduğunda"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Kilit ekranında gösterilecek bildirim sayısını azaltma"</string>
@@ -4391,8 +4389,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Takvim etkinlikleri"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Uyku Vakti Rutini"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Araç kullanırken"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Toplu taşımadayken"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Uygulama ayarları"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ayarları ve bilgileri"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> tarafından yönetiliyor"</string>
@@ -4409,8 +4406,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Odaklanmak için cihazınızdaki dikkat dağıtan veya araya girebilecek unsurları engelleyin"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Sessiz bir ortam için dikkat dağıtan tüm unsurları ortadan kaldırın"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Cihaz deneyimlerini ve ayarlarını farklı kullanıcılara göre kişiselleştirin"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Ses seviyesi ayarı, Bluetooth ve diğer otomatik özellikler sayesinde toplu taşımada keyifle yolculuk yapın"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Yalnızca önemli kişilerin ve uygulamaların size erişmesine izin vererek araya girmeleri en aza indirin"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Düzenli olarak belirli zamanlarda etkinleşen bir mod ayarlayın"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Cihazınızı günlük etkinliklerinizle senkronize tutun"</string>
@@ -4423,8 +4419,7 @@
     <string name="zen_mode_inspiration_generic" msgid="9072064817144550243">"Dikkatinizi kontrol altına alın"</string>
     <string name="warning_button_text" msgid="1274234338874005639">"Uyarı"</string>
     <string name="suggestion_button_close" msgid="6865170855573283759">"Kapat"</string>
-    <!-- no translation found for device_feedback (4718363199853918701) -->
-    <skip />
+    <string name="device_feedback" msgid="4718363199853918701">"Geri bildirim gönder"</string>
     <string name="restr_pin_enter_admin_pin" msgid="4435410646541671918">"Yönetici PIN\'ini girin"</string>
     <string name="switch_on_text" msgid="5664542327776075105">"Açık"</string>
     <string name="switch_off_text" msgid="1315547447393646667">"Kapalı"</string>
@@ -4468,14 +4463,12 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikalı"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Sertifika yok"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Bu cihaz, Android uyumluluk testini geçti ve Google ile Google Play Store\'daki uygulamaları güvenli bir şekilde çalıştırabilir."</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (3893418335259776362) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Cihazınız Google Play Protect sertifikalı olmadığı için güvenlik tehditlerine karşı korumayabilir."</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Derleme numarası"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Yaygın"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Yaygın olarak kullanılmıyor"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Cihazınızdaki Android sürümü birçok başka cihazda kullanılıyor. Yaygın olarak dağıtılan derlemelerin güvenli olma ihtimali daha yüksektir."</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (5458801176138942445) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Android sürümünüz birçok cihazda kullanılmıyor. Bunun nedeni son yazılım güncellemeleri, özel yazılım veya cihazınızdaki eski bir sürüm olabilir. Android sürümünüzü güncel tutmak için cihazınızı güncelleyin."</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Kilitli"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Kilitli değil"</string>
@@ -4487,11 +4480,9 @@
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Kendinden imzalı"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Kendinden imzalı bir başlatma durumu, işletme sisteminin resmi üretici anahtarı yerine özel bir anahtarla imzalandığını gösterir. Bu durum, yüklediğiniz özel yazılımlar için normaldir ancak yazılımı kendiniz yetkilendirmediyseniz risk oluşturabilir."</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Doğrulanmadı"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (1768691101379041194) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Doğrulanmamış bir başlatma durumu, cihazınızın bootloader\'ının kilidinin açık olduğunu gösterir. Kilidi açılmış bir bootloader, sistem yazılımının değiştirilmesine izin verir ve verilerinizi güvenlik tehditlerine karşı daha büyük bir riske atar."</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Başarısız"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (5740834294206869756) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Başlatma durumunun başarısız olması, cihaz yazılımınızın değiştirildiğini veya kurcalandığını gösterir. Cihazınız normal şekilde başlatılamayabilir veya verilerinizi koruyamayabilir."</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Başka bir cihazla doğrulayın"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Doğrulanmış başlatma karması"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Güvenilir ikinci bir cihaz kullanarak Android sürümünüzün orijinal olup olmadığını doğrulayabilirsiniz."</string>
@@ -4499,6 +4490,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Kablosuz bağlantınızı veya mobil ağınızı kontrol edip tekrar deneyin"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Cihazınız doğrulanamıyor"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Daha sonra tekrar deneyin veya sorun devam ederse cihaz üreticinizle iletişime geçin"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"İhtiyacınız olanlar"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Tarayıcısı olan başka bir cihaz"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Güvendiğiniz bir bilgisayar, tablet veya telefon kullanın."</string>
@@ -4516,6 +4515,16 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Doğrulama tamamlandı"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Aşağıdaki cihaz bilgilerini diğer cihazınızdaki bilgilerle karşılaştırarak eşleştiğinden emin olun."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Her iki cihazdaki bilgiler eşleşmiyorsa bu cihaz, güvenlik riskleri içeren güvenli olmayan bir Android sürümü kullanıyor olabilir."</string>
+    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
+    <skip />
+    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
+    <skip />
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu iş profili şunun tarafından yönetiliyor:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tarafından yönetiliyor"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Varsayılan olarak aç"</string>
@@ -4573,12 +4582,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"İzin yöneticisi"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Konum için veri paylaşımı güncellemeleri"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Konum verilerinizi paylaşma şekillerini değiştiren uygulamaları inceleyin"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Temsilciler"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Uygulamalarda bilgilere erişebilen veya işlem yapabilen temsilciler"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Uygulama erişimi"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Bu temsilcinin uygulamalarda bilgilere erişmesine veya işlem yapmasına izin verin"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Temsilci erişimi"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Bu uygulamada bilgilere erişebilen veya işlem yapabilen temsilciler"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Dokunarak uyandır"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Cihazı uyandırmak için ekranda herhangi bir yere iki kez dokunun"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Bağlantıları açma"</string>
@@ -4713,7 +4728,7 @@
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Diğer uygulamaların üzerinde göster"</string>
     <string name="permit_draw_overlay" msgid="4468994037192804075">"Diğer uygulamalar üzerinde gösterime izin ver"</string>
     <string name="allow_overlay_description" msgid="1607235723669496298">"Bu uygulamaya, kullandığınız diğer uygulamaların üzerinde gösterim izni verir. Bu uygulama, ekranda nereye dokunduğunuzu görebilecek veya ekranda görüntülenenleri değiştirebilecek."</string>
-    <string name="media_routing_control_title" msgid="6402800638960066807">"Medya çıkışını değiştirme"</string>
+    <string name="media_routing_control_title" msgid="6402800638960066807">"Medya çıkışını değiştir"</string>
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Uygulamanın, medya çıkışını değiştirmesine izin verin"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Bu uygulamanın, diğer uygulamalardan ses veya video oynatabilecek bağlı cihazı seçmesine izin verin. İzin verildiği takdirde bu uygulama, kulaklık ve hoparlör gibi kullanılabilir cihazların listesine erişip ses veya video akışı ya da yayını için kullanılacak çıkış cihazını seçebilir."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Tüm dosyalara erişim"</string>
@@ -4741,13 +4756,13 @@
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"Tüm uygulamaları kaldır"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"Her zaman izin veriliyor"</string>
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"İzin verilmiyor"</string>
-    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ekran otomasyonunu kullanmak için <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> uygulamasını asistanınız olarak ayarlayın."</string>
+    <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Ekran otomasyonunu kullanmak için <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> uygulamasını asistanınız olarak ayarlayın"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>, varsayılan dijital asistanınız olduğunda bu ayarlar uygulanır."</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Asistan ayarları"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Her zaman sor"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Her zaman izin ver"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"İzin verme"</string>
-    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> uygulamasında ekran otomasyonu kullanma"</string>
+    <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> uygulamasında ekran otomasyonu kullanımı"</string>
     <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> uygulamasının, görevleri tamamlamanıza yardımcı olmak için <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g> uygulamasının ekran içeriklerini görmesine ve bunlarla etkileşim kurmasına izin verin."</string>
     <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;Her zaman sor&lt;/strong&gt; veya &lt;strong&gt;İzin verme&lt;/strong&gt; seçeneğini belirleseniz bile <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>, <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> uygulamasına başka şekillerde bağlıysa bu uygulamayla etkileşim kurmaya devam edebilir."</string>
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 uygulamaya her zaman izin veriliyor}other{# uygulamaya her zaman izin veriliyor}}"</string>
@@ -4773,7 +4788,7 @@
     <string name="app_permission_summary_allowed" msgid="1155115629167757278">"İzin veriliyor"</string>
     <string name="app_permission_summary_not_allowed" msgid="2673793662439097900">"İzin verilmiyor"</string>
     <string name="keywords_install_other_apps" msgid="563895867658775580">"uygulamalar yükleme bilinmeyen kaynaklar"</string>
-    <string name="write_settings" msgid="6864794401614425894">"Sistem ayarlarını değiştirme"</string>
+    <string name="write_settings" msgid="6864794401614425894">"Sistem ayarlarını değiştir"</string>
     <string name="keywords_write_settings" msgid="6908708078855507813">"yazma değiştirme sistem ayarları"</string>
     <string name="filter_install_sources_apps" msgid="6930762738519588431">"Diğer uygulamaları yükleyebilir"</string>
     <string name="filter_write_settings_apps" msgid="4754994984909024093">"Sistem ayarlarını değiştirebilir"</string>
@@ -6222,10 +6237,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Uygulamaları, içeriklerinin yetişkinlik derecesine göre filtreleyin"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Her mağazanın içerik derecelendirme sistemi farklıdır. Bir uygulamanın derecesi, mağazalar arasında değişiklik gösterebilir."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Uygulamaları içerik derecelendirmelerine göre filtreleyin"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Uygulama mağazaları etkin değil"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Bu cihazda uygulama mağazası etkin olmadığı için uygulama mağazası içerik filtreleri kullanılamıyor. İçerik filtrelerini ayarlamak için Ayarlar &gt; Uygulamalar\'dan uygulama mağazalarını yeniden etkinleştirin"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Uygulama sınırlamaları"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Ad"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Son yüklenen"</string>
@@ -6237,8 +6250,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Bu uygulamayı engellerseniz Android ve diğer uygulamalar artık beklendiği gibi çalışmayabilir. Bu cihazda önceden yüklü olarak geldiğinden bu uygulamayı silemeyeceğinizi unutmayın. Engellediğinizde bu uygulamayı kapatır ve cihazınızda gizlersiniz."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Uygulamayı engelle"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"İptal"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Uygulama ayrıntıları"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web içeriği filtreleri"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Web sitesi filtreleri, siteleri engelle, tarayıcı filtreleri, uygunsuz siteleri engelle, siteleri filtrele, arama sonuçlarını engelle, uygunsuz arama sonuçlarını filtrele, içerik kısıtlamaları"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Web siteleri"</string>
@@ -6392,30 +6404,61 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Uygulamanın giriş cihazlarınıza erişmesine izin verin"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Bu uygulamanın, giriş cihazlarınızın davranışını değiştirmesine izin verin. İzin verilirse sizin açıkça bilginiz olmadan tuşları veya düğmeleri değiştirerek tehlikeli işlemler gerçekleştirebilir."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klavye, fare, çevre birimi, özelleştirme"</string>
-    <!-- no translation found for app_lock_intro_auth_pin (8886566146357368266) -->
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Uygulama kilidi"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Yetkisiz erişimi önlemek için uygulamaları hızlıca kilitleyin"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Uygulama kilidi, uygulamaları kilitle, güvenli uygulamalar"</string>
+    <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Güvenliğiniz için kilitli bir uygulamaya PIN\'inizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Güvenliğiniz için kilitli bir uygulamaya deseninizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Güvenliğiniz için kilitli bir uygulamaya şifrenizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_fp_pin" msgid="4910340564555577402">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi veya PIN\'inizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_fp_pattern" msgid="963068479951041390">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi veya deseninizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_fp_password" msgid="120783176014029768">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi veya şifrenizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_face_pin" msgid="4227676502120960873">"Güvenliğiniz için kilitli bir uygulamaya Yüz Tanıma Kilidi veya PIN\'inizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_face_pattern" msgid="7865430998284166580">"Güvenliğiniz için kilitli bir uygulamaya Yüz Tanıma Kilidi veya deseninizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_face_password" msgid="6074826336629124368">"Güvenliğiniz için kilitli bir uygulamaya Yüz Tanıma Kilidi veya şifrenizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_fp_face_pin" msgid="6685485119030248920">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi, Yüz Tanıma Kilidi veya PIN\'inizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi, Yüz Tanıma Kilidi veya deseninizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Güvenliğiniz için kilitli bir uygulamaya Parmak İzi Kilidi, Yüz Tanıma Kilidi veya şifrenizle yalnızca siz erişebilirsiniz."</string>
+    <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Güvenliğiniz için kilitli bir uygulamaya biyometrik verileriniz veya ekran kilidiyle yalnızca siz erişebilirsiniz."</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_pattern (5907952127652187424) -->
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_password (7352593945193107308) -->
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pin (4910340564555577402) -->
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_pattern (963068479951041390) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_password (120783176014029768) -->
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pin (4227676502120960873) -->
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_pattern (7865430998284166580) -->
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_face_password (6074826336629124368) -->
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Uygulama kilidini destekleyen uygulama yok"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pin (6685485119030248920) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_pattern (6249259147174955611) -->
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_fp_face_password (7405964652769794490) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
     <skip />
-    <!-- no translation found for app_lock_intro_auth_missing_lock (6275538259030950699) -->
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
     <skip />
 </resources>

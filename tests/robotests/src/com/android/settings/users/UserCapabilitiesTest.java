@@ -24,7 +24,10 @@ import static com.android.settings.testutils.DevicePolicyUtils.SYSTEM_ADMIN;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import android.app.admin.EnforcingAdmin;
 import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.SystemAuthority;
+import android.app.supervision.SupervisionManager;
 import android.app.admin.flags.Flags;
 import android.content.ComponentName;
 import android.content.Context;
@@ -267,6 +270,25 @@ public class UserCapabilitiesTest {
 
         assertThat(userCapabilities.mDisallowSwitchUser).isTrue();
         assertThat(userCapabilities.mDisallowSwitchUserRestrictionEnforcementInfo).isEqualTo(
+                policyEnforcementInfo);
+    }
+
+    @Test
+    @EnableFlags({Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED})
+    public void addUserDisallowed_policyTransparencyRefactorEnabled_disallowedBySupervision() {
+        EnforcingAdmin supervisionAdmin = new EnforcingAdmin("package.test",
+                new SystemAuthority(SupervisionManager.SUPERVISION_SYSTEM_ENTITY),
+                UserHandle.of(UserHandle.myUserId()), new ComponentName("admin", "adminclass"));
+        PolicyEnforcementInfo policyEnforcementInfo = new PolicyEnforcementInfo(
+                List.of(supervisionAdmin));
+        mDpm.setPolicyEnforcementInfoForUserRestriction(DISALLOW_ADD_USER, policyEnforcementInfo);
+
+        UserCapabilities userCapabilities = UserCapabilities.create(mContext);
+        userCapabilities.updateAddUserCapabilities(mContext);
+
+        assertThat(userCapabilities.mDisallowAddUser).isTrue();
+        assertThat(userCapabilities.mDisallowAddUserSetByAdmin).isTrue();
+        assertThat(userCapabilities.mDisallowAddUserRestrictionEnforcementInfo).isEqualTo(
                 policyEnforcementInfo);
     }
 }

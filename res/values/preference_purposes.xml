@@ -1007,6 +1007,7 @@
     <string name="system_settings_screen_purpose" translatable="false">Allows users to modify settings that are directly available within the System Settings page. This includes modifying the circle to search toggle.</string>
     <string name="search_gesture_press_hold_purpose" translatable="false">Whether touch and hold of the home button or the navigation handle will enter circle to search mode.</string>
     <!-- System Settings screen end -->
+    <string name="private_space_auth_purpose" translatable="false">Authenticates to open and manage an existing private Space or initiates the setup of a new private space</string>
     <!-- Binary Transparency screen begin -->
     <string name="binary_transparency_screen_purpose" translatable="false">Allows users to verify the integrity of their device by validating its software information locally or via a trusted device.</string>
     <!-- Binary Transparency screen end -->
@@ -1017,6 +1018,7 @@
     <string name="status_bar_settings_screen_purpose" translatable="false">Manage status bar settings</string>
     <string name="status_bar_agent_task_toggle_purpose" translatable="false">Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.</string>
     <string name="battery_percentage_visibility_toggle_purpose" translatable="false">Control whether the battery percentage text is shown next to the battery icon in the status bar.</string>
+    <string name="mute_icon_visibility_toggle_purpose" translatable="false">Control visibility of the mute icon, which indicates if the phone is set to silent or mute.</string>
     <!-- Status Bar settings end -->
     <!-- App Pinning Screen API -->
     <string name="screen_pinning_settings_screen_purpose" translatable="false">Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.</string>
@@ -1026,4 +1028,8 @@
     <string name="game_controller_device_descriptor_param_description" translatable="false">The unique descriptor string identifying the game controller device.</string>
     <string name="game_controller_screen_purpose" translatable="false">Allows users to customize button and axis remapping for connected game controllers.</string>
     <string name="game_controller_list_screen_purpose" translatable="false">Allows users to view a list of connected game controllers and select one to configure its settings.</string>
+    <string name="physical_keyboard_screen_purpose" translatable="false">Allows users to manage settings specific to connected physical hardware keyboards, such as keyboard layouts and shortcuts.</string>
+    <string name="keyboard_layout_picker_device_descriptor_param_purpose" translatable="false">Which physical keyboard to select the layout for.</string>
+    <string name="keyboard_layout_picker_device_descriptor_param_description" translatable="false">The unique descriptor string identifying the physical keyboard device.</string>
+    <string name="keyboard_layout_picker_screen_purpose" translatable="false">Allows users to select and configure the keyboard layout (such as QWERTY, Dvorak) for a connected physical keyboard.</string>
 </resources>

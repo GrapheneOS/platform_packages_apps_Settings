@@ -29,6 +29,12 @@
             settings:controller="com.android.settings.notification.StatusBarAgentIconPreferenceController" />
 
         <com.android.settingslib.RestrictedSwitchPreference
+            android:key="mute_icon"
+            android:title="@string/mute_icon_title_status_bar"
+            android:summary="@string/mute_icon_summary_status_bar"
+            settings:controller="com.android.settings.notification.MuteIconPreferenceController" />
+
+        <com.android.settingslib.RestrictedSwitchPreference
             android:key="battery_percentage"
             android:title="@string/battery_percentage"
             android:summary="@string/battery_percentage_summary_status_bar"

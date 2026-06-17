@@ -199,7 +199,7 @@
     <string name="app_unavailable" translatable="false">The specified application could not be found on the device.</string>
     <string name="app_archived_invalid_state" translatable="false">The app is archived.</string>
     <string name="has_account_precondition" translatable="false">The device must have a valid account.</string>
-    <string name="keyboard_repeat_keys_precondition" translatable="false">Physical keyboard must be attached.</string>
+    <string name="physical_keyboard_precondition" translatable="false">Physical keyboard must be attached.</string>
     <string name="keyboard_repeat_keys_unsupported" translatable="false">Keyboard repeat keys are not supported without a physical keyboard.</string>
     <string name="android_os_verification_precondition" translatable="false">Requires OEM support for Android OS verification.</string>
     <string name="android_os_verification_unsupported" translatable="false">This device does not support Android OS verification.</string>
@@ -210,4 +210,6 @@
     <string name="enterprise_lock_task_system_info_precondition" translatable="false">The IT admin\'s Lock Task Mode policy must allow showing system information in the status bar.</string>
     <string name="game_controller_precondition" translatable="false">Game controller must be connected.</string>
     <string name="game_controller_unsupported" translatable="false">Game controller settings are not supported without a connected game controller.</string>
+    <string name="physical_keyboard_settings_unsupported" translatable="false">Physical keyboard settings are not supported without a physical keyboard.</string>
+    <string name="physical_keyboard_layout_picker_unsupported" translatable="false">Physical keyboard layout picker is not supported without a physical keyboard.</string>
 </resources>

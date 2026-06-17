@@ -828,6 +828,23 @@
       "preconditions": []
     },
     {
+      "screenKey": "keyboard_layout_picker_list",
+      "purpose": "Allows users to select and configure the keyboard layout (such as QWERTY, Dvorak) for a connected physical keyboard.",
+      "parameters": [
+        {
+          "name": "keyboardDescriptor",
+          "type": "InputDeviceDescriptor",
+          "purpose": "Which physical keyboard to select the layout for.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Physical keyboard must be attached."
+      ]
+    },
+    {
       "screenKey": "keyboard_settings_screen",
       "purpose": "Allows users to manage keyboard settings, including virtual and physical keyboards, and other input assistance options.",
       "parameters": [],
@@ -1037,6 +1054,16 @@
       ]
     },
     {
+      "screenKey": "physical_keyboard_settings",
+      "purpose": "Allows users to manage settings specific to connected physical hardware keyboards, such as keyboard layouts and shortcuts.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Physical keyboard must be attached."
+      ]
+    },
+    {
       "screenKey": "pickup_gesture_screen",
       "purpose": "Allows the user to toggle the feature that automatically wakes the screen or activates the ambient display when the device is physically lifted",
       "parameters": [],
@@ -1109,6 +1136,16 @@
       "permissions": [],
       "preconditions": [
         "There must be safety information made available for this screen from on-device safety sources."
+      ]
+    },
+    {
+      "screenKey": "private_space_authentication",
+      "purpose": "Authenticates to open and manage an existing private Space or initiates the setup of a new private space",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "Private Space creation must be allowed by the administrator and profile creation limit must not be exhausted"
       ]
     },
     {
@@ -4603,6 +4640,26 @@
       "prefKey": "battery_percentage",
       "type": "AnyBoolean",
       "purpose": "Control whether the battery percentage text is shown next to the battery icon in the status bar.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The IT admin's Lock Task Mode policy must allow showing system information in the status bar."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The IT admin's Lock Task Mode policy must allow showing system information in the status bar."
+        ]
+      }
+    },
+    {
+      "screenKey": "status_bar_settings_system_screen",
+      "prefKey": "mute_icon",
+      "type": "AnyBoolean",
+      "purpose": "Control visibility of the mute icon, which indicates if the phone is set to silent or mute.",
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "get": {

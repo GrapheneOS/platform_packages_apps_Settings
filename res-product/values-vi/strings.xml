@@ -606,7 +606,7 @@
     <string name="lockscreen_trivial_controls_summary" product="default" msgid="42562533085885152">"Không cần mở khoá điện thoại của bạn"</string>
     <string name="lockscreen_trivial_controls_summary" product="tablet" msgid="9052068482124729345">"Không cần mở khoá máy tính bảng của bạn"</string>
     <string name="lockscreen_trivial_controls_summary" product="desktop" msgid="8183513643394359332">"Không cần mở khoá thiết bị"</string>
-    <string name="device_supervision_features_title" product="default" msgid="8612616791672564436">"Chế độ điều khiển trên điện thoại này"</string>
+    <string name="device_supervision_features_title" product="default" msgid="8612616791672564436">"Chế độ kiểm soát trên điện thoại này"</string>
     <string name="device_supervision_features_title" product="tablet" msgid="8301949957844501200">"Chế độ điều khiển trên máy tính bảng này"</string>
     <string name="device_supervision_features_title" product="desktop" msgid="5041758196166273467">"Chế độ điều khiển cho thiết bị này"</string>
     <string name="supervision_apps_managing_this_device_title" product="default" msgid="8369485156586947413">"Quản lý điện thoại này"</string>
@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Chuyển tệp"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Dữ liệu di động không bị hạn chế"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Dữ liệu di động không bị hạn chế và dữ liệu Wi-Fi có đo lượng dữ liệu"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Mở khoá xong sẽ chuyển thẳng đến màn hình bạn dùng gần đây nhất. Thông báo sẽ không hiện trên màn hình khoá. Vuốt từ trên xuống để xem thông báo."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Mở khoá xong sẽ chuyển thẳng đến màn hình bạn dùng gần đây nhất. Thông báo sẽ không hiện trên màn hình khoá."</string>
 </resources>

@@ -176,7 +176,7 @@ public class UserCapabilities {
             // admin restrictions.
             mDisallowAddUser = !policyEnforcementInfo.getAllAdmins().isEmpty();
             mDisallowAddUserSetByAdmin =
-                    mDisallowAddUser && !policyEnforcementInfo.isOnlyEnforcedBySystem();
+                    mDisallowAddUser && policyEnforcementInfo.shouldShowEnforcingAdminDetails();
             mDisallowAddUserRestrictionEnforcementInfo = policyEnforcementInfo;
         } else {
             mEnforcedAdmin = RestrictedLockUtilsInternal.checkIfRestrictionEnforced(context,

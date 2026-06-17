@@ -172,7 +172,7 @@ class SatelliteSettingPreferenceControllerTest {
 
         assertThat(preference.isVisible).isTrue()
         assertThat(getSwitchVisibility(preference)).isTrue()
-        assertThat(preference.summary.toString().lowercase()).contains("operator")
+        assertThat(preference.summary.toString().lowercase()).contains("carrier")
     }
 
     @Test

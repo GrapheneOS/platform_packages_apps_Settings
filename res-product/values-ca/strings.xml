@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transferència de fitxers"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Dades mòbils sense restriccions"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Dades mòbils i de la Wi‑Fi d\'ús mesurat sense restriccions"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"En desbloquejar, aniràs a la darrera pantalla utilitzada. Les notificacions no es mostraran a la pantalla de bloqueig. Llisca des de dalt per veure-les."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Després de desbloquejar, ves a la darrera pantalla utilitzada. Les notificacions no es mostraran a la pantalla de bloqueig."</string>
 </resources>

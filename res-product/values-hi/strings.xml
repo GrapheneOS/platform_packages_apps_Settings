@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"फ़ाइल ट्रांसफ़र करें"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"बिना पाबंदी वाला मोबाइल डेटा प्लान"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"बिना पाबंदी वाला मोबाइल डेटा प्लान और सीमित डेटा वाला वाई-फ़ाई"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"डिवाइस अनलॉक होने पर, वही स्क्रीन दिखेगी जो पहले खुली थी. लॉक स्क्रीन पर सूचनाएं नहीं दिखेंगी. उन्हें देखने के लिए, ऊपर से नीचे की ओर स्वाइप करें."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"डिवाइस अनलॉक होने पर, वही स्क्रीन दिखेगी जो पहले खुली थी. लॉक स्क्रीन पर सूचनाएं नहीं दिखेंगी."</string>
 </resources>

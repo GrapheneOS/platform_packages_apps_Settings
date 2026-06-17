@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Transfert de fichiers"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Données mobiles illimitées"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Données mobiles et données Wi-Fi facturées à l\'usage illimitées"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Après le déverrouillage, accédez directement au dernier écran utilisé. Pour voir les notifications, balayez vers le bas."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Après le déverrouillage, vous accéderez directement au dernier écran utilisé. Aucune notification sur l\'écran de verrouillage."</string>
 </resources>

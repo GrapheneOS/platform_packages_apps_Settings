@@ -1445,6 +1445,12 @@
     <string name="private_space_summary">Keep private apps locked and hidden</string>
     <!-- Description for the Private Space page. [CHAR LIMIT=NONE] -->
     <string name="private_space_description">Keep private apps in a separate space that you can hide or lock</string>
+    <!-- Title for the precondition to check if Private Space authentication is allowed. [CHAR LIMIT=NONE] -->
+    <string name="private_space_authentication_precondition">Private Space creation must be allowed by the administrator and profile creation limit must not be exhausted</string>
+    <!-- Message shown when Private Space creation is disabled by the IT administrator. [CHAR LIMIT=NONE] -->
+    <string name="private_space_creation_disabled_by_admin">Private Space creation is disabled by administrator</string>
+    <!-- Message shown when Private Space creation limit is reached. [CHAR LIMIT=NONE] -->
+    <string name="private_space_creation_limit_reached">Private Space creation limit is exhausted</string>
     <!-- Title for the Private Space one lock preference. [CHAR LIMIT=60] -->
     <string name="private_space_lock_title">Private space lock</string>
     <!-- Description for the Private Space one lock preference page. [CHAR LIMIT=NONE] -->
@@ -5011,22 +5017,8 @@
     <string name="input_assistance">Tools</string>
     <!-- On Languages settings screen, setting option name. title of the setting to take the user to a screen to select the locale. -->
     <string name="system_language">System Languages</string>
-    <!-- On Text & language settings screen, setting option name. title of the setting to take the user to a screen to select the locale. -->
-    <string name="phone_language">Languages</string>
-    <!-- On Text & language settings screen, setting option name. summary of the setting to take the user to a screen to select the locale. -->
-    <string name="phone_language_summary">""</string>
-    <!-- On Text & language settings screen, setting option name. title of the setting to enable autoreplace of entered text. auto replace is a feature that will automatically correct mistyped words. -->
-    <string name="auto_replace">Auto-replace</string>
-    <!-- On Text & language settings screen, setting summary.  This is the summary for the "Auto-replace" setting. -->
-    <string name="auto_replace_summary">Correct mistyped words</string>
-    <!-- On Text & language settings screen, setting option name.  title of the setting to enable autocapitalization of entered text.  For example, after the users finish a sentence, the next letter they type will automatically be capitalized. [CHAR LIMIT=25] -->
-    <string name="auto_caps">Auto-capitalization</string>
-    <!-- On Text & language settings screen, setting summary. Summary for the Auto-cap setting. [CHAR LIMIT=100]-->
-    <string name="auto_caps_summary">Capitalize first letter in sentences</string>
-    <!-- On Text & language settings screen, setting option name. title of the setting to enable automatic punctuation of entered text.  for example, it will change an entered "youre" to "you're". -->
-    <string name="auto_punctuate">Auto-punctuate</string>
-    <!-- On Text & language settings screen, setting summary for the Auto-punctuate setting. -->
-    <string name="auto_punctuate_summary">Press Space key twice to insert \u0022.\u0022</string>
+    <!-- On Spell checker settings screen, setting option name. title of the setting to take the user to a screen to select the single locale (without multiple choices). -->
+    <string name="phone_language">Language</string>
     <!-- On Security & location settings screen, setting check box name. Title of the checkbox to set whether password edit fields will show the most recent character typed and then hide it, or just hide it right away.  By hide, I mean mask it out. -->
     <string name="show_password">Show passwords</string>
     <!-- On Security & location settings screen. This is a short summary text describing what "Show passwords" setting does -->
@@ -9611,6 +9603,10 @@
     <!-- Summary for battery percentage toggle in Status Bar settings [CHAR LIMIT=NONE] -->
     <string name="battery_percentage_summary_status_bar">Show battery level</string>
 
+    <!-- Title for mute icon toggle in Status Bar settings [CHAR LIMIT=30] -->
+    <string name="mute_icon_title_status_bar">Mute</string>
+    <!-- Summary for mute icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
+    <string name="mute_icon_summary_status_bar">Show when device is muted</string>
     <!-- App Info > Notifications: Title for section where notifications summaries can be configured [CHAR LIMIT=80]-->
     <string name="notification_summarization_title">Notification summaries</string>
     <string name="notification_summarization_summary">Get quick recaps of longer messages</string>

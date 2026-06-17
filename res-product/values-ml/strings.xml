@@ -818,4 +818,6 @@
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"ഫയൽ ട്രാൻസ്ഫർ"</string>
     <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"പരിധിയില്ലാത്ത മൊബൈൽ ഡാറ്റ"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"പരിധിയില്ലാത്ത മൊബൈൽ ഡാറ്റയും മീറ്റർ ചെയ്ത വൈഫൈ ഡാറ്റയും"</string>
+    <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"അൺലോക്ക് ചെയ്‌ത്, അവസാനം ഉപയോഗിച്ച സ്‌ക്രീനിലേക്ക് നേരിട്ട് പോകുക. ലോക്ക് സ്‌ക്രീനിൽ അറിയിപ്പ് കാണിക്കില്ല. അവ കാണാൻ മുകളിൽ നിന്ന് താഴോട്ട് സ്വെെപ്പ് ചെയ്യൂ."</string>
+    <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"അൺലോക്ക് ചെയ്‌ത ശേഷം, അവസാനം ഉപയോഗിച്ച സ്‌ക്രീനിലേക്ക് നേരിട്ട് പോകുക. ലോക്ക് സ്‌ക്രീനിൽ അറിയിപ്പുകൾ കാണിക്കില്ല."</string>
 </resources>

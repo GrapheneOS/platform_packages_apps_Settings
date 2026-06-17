@@ -1086,8 +1086,7 @@
     <string name="wifi_password_optional" msgid="6770706664834070705">"Parol (ixtiyoriy)"</string>
     <string name="wifi_password_invalid" msgid="8884500804472828356">"Parol yaroqsiz"</string>
     <string name="wifi_show_password" msgid="6865993988238157923">"Parol berkitilmasin"</string>
-    <!-- no translation found for wifi_hide_password (6703474158633326291) -->
-    <skip />
+    <string name="wifi_hide_password" msgid="6703474158633326291">"Parolni berkitish"</string>
     <string name="wifi_ap_choose_2G" msgid="1436802195991542016">"2,4 GGs"</string>
     <string name="wifi_ap_prefer_5G" msgid="2520628479818369902">"5,0 GGs (tavsiya etiladi)"</string>
     <string name="wifi_ip_settings" msgid="6420498748726599133">"IP sozlamalari"</string>
@@ -1488,6 +1487,7 @@
     <string name="category_title_display_text_size" msgid="4234285020731751694">"Hajm variantlari"</string>
     <string name="category_title_text_style" msgid="5905015084935695611">"Uslub variantlari"</string>
     <string name="sim_lock_settings" msgid="7331982427303002613">"SIM qulfi sozlamalari"</string>
+    <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM kartani himoyalash"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM karta qulfi"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM kartani himoyalash"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM kartani PIN kod bilan himoyalash mumkin, ammo u bu qurilmadan olib tashlansa, qayta foydalanish imkoni boʻlmaydi"</string>
@@ -1505,12 +1505,15 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM karta PIN kodi"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4 – 8 ta raqamli PIN kodni kiriting"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-kodlar bir-biriga mos kelmadi"</string>
-    <string name="sim_change_succeeded" msgid="3516905528149069739">"SIM karta PIN kodi o‘zgartirildi"</string>
-    <string name="sim_pin_disable_failed" msgid="8719890393181032837">"PIN kod faolsizlantirilmadi."</string>
-    <string name="sim_pin_enable_failed" msgid="5156513975085380284">"PIN kod yoqilmadi."</string>
+    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
+    <skip />
+    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
+    <skip />
+    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
+    <skip />
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Bekor qilish"</string>
-    <string name="automatic_sim_lock_protection" msgid="455534553760066231">"SIM karta himoyasi rejimi"</string>
+    <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM kartani himoyalash sozlamalari"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM karta PIN kodini talab qilish"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM karta PIN kodini talab qilish"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"Android tomonidan boshqariladi"</string>
@@ -2334,6 +2337,8 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Nutq"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Nutq"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Nutqni aniqlash va chiqishni boshqarish"</string>
+    <!-- no translation found for camera_category_title (2627078443681884210) -->
+    <skip />
     <string name="pointer_speed" msgid="5284291781349402396">"Kursor tezligi"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Kursor hajmi"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Kursor hajmini kichraytirish"</string>
@@ -2951,6 +2956,7 @@
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
+    <string name="battery_advance_info_menu" msgid="6173903535851330645"></string>
     <string name="battery_usage_screen_advance_footer" msgid="5883766314661065580">"Telefon quvvat olayotganda batareya sarfi va foydalanish vaqti hisoblanmaydi"</string>
     <string name="battery_details_title" msgid="3289680399291090588">"Ilovalar batareya sarfi"</string>
     <string name="details_subtitle" msgid="2550872569652785527">"Batareya sarfi"</string>
@@ -3863,8 +3869,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"Maxsus"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"Yoqish"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"Faolsizlantirish"</string>
-    <!-- no translation found for zen_mode_enable_switch (5294656516190730364) -->
-    <skip />
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"<xliff:g id="MODE">%1$s</xliff:g> rejimiga ruxsat berish"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"Rejim topilmadi"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"Bildirishnomalarni kamaytirish"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"Uzilish va xalaqitlarni bloklang"</string>
@@ -3880,8 +3885,7 @@
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"Tahrirlash"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"Jadvallar"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"Jadval"</string>
-    <!-- no translation found for zen_mode_automatic_trigger_title (6788871987493546451) -->
-    <skip />
+    <string name="zen_mode_automatic_trigger_title" msgid="6788871987493546451">"Rejim sozlamalari"</string>
     <string name="zen_mode_set_calendar_title" msgid="609741570346510347">"Tadbir jadvali"</string>
     <string name="zen_mode_set_calendar_which_calendar" msgid="7520289688350942687">"Mazkur tadbirda yoqish"</string>
     <string name="zen_mode_set_calendar_which_reply" msgid="3136872740890390233">"Mazkur tadbirga javob berish"</string>
@@ -3982,6 +3986,16 @@
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"Axborotnomalar, tavsiya etilgan media va boshqalar"</string>
     <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"Hozirda barcha ilovalar bildirishnomalar organayzeridan foydalanmoqda"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI yordamida boshqarish"</string>
+    <string name="status_bar_settings_title" msgid="9023988059868782195">"Holat paneli"</string>
+    <string name="status_bar_settings_summary" msgid="5693530217675072667">"Holat panelidagi tizim va bildirishnoma belgilarini boshqarish"</string>
+    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <skip />
+    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <skip />
+    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <skip />
+    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Bildirishnoma xulosalari"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Uzunroq xabarlar uchun tezkor izohlar olish"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Bildirishnomalarni xulosalash"</string>
@@ -4034,7 +4048,6 @@
     <string name="notification_pulse_title" msgid="8013178454646671529">"Indikator"</string>
     <string name="lock_screen_notifications_title" msgid="2876323153692406203">"Maxfiylik"</string>
     <string name="lockscreen_bypass_title" msgid="6519964196744088573">"Ekran qulfini tashlab ketish"</string>
-    <string name="lockscreen_bypass_summary" msgid="4578154430436224161">"Ochilganidan keyin eng oxirgi ishlatilgan ekranga kiring. Bildirishnomalar ekran qulfida chiqmaydi. Ularni koʻrish uchun yuqoridan pastga suring."</string>
     <string name="keywords_lockscreen_bypass" msgid="41035425468915498">"Ekran qulfi, qulflash, tashlab ketish, aylanib oʻtish"</string>
     <string name="locked_work_profile_notification_title" msgid="279367321791301499">"Ish profili qulfligida"</string>
     <string name="lock_screen_notif_minimalism" msgid="5556871004042668149">"Ekran qulfidagi bildirishnoma minimalizmi"</string>
@@ -4375,8 +4388,7 @@
     <string name="zen_mode_trigger_title_schedule_calendar" msgid="9206609438617550331">"Taqvimdagi tadbirlar"</string>
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Uyqu rejimi"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Avtomobilda"</string>
-    <!-- no translation found for zen_mode_trigger_title_transit (8057977953808989285) -->
-    <skip />
+    <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"Jamoat transportida"</string>
     <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Ilova sozlamalari"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"<xliff:g id="APP_NAME">%1$s</xliff:g> ilovasida axborot va sozlamalar"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"<xliff:g id="APP_NAME">%1$s</xliff:g> tomonidan boshqariladi"</string>
@@ -4393,8 +4405,7 @@
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"Diqqatni jamlash uchun qurilmadagi chalgʻituvchi omillar yoki xalaqitlarni bloklang"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"Tinch muhit uchun barcha chalgʻitadiganlarni yoʻq qiling"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"Turli foydalanuvchilar uchun qurilma ishlashi va sozlamalarini moslang"</string>
-    <!-- no translation found for zen_mode_blurb_transit (2386017200578600792) -->
-    <skip />
+    <string name="zen_mode_blurb_transit" msgid="2386017200578600792">"Tovush balandligini sozlash, Bluetooth va boshqalar kabi avtomatik funksiyalar bilan jamoat transportida sayohat qiling"</string>
     <string name="zen_mode_blurb_generic" msgid="3041601339807075625">"Faqat muhim odamlar va ilovalarga ruxsat berish orqali xalaqitlarni minimallashtiring"</string>
     <string name="zen_mode_inspiration_schedule_time" msgid="5596540503159096153">"Muntazam jadvalga amal qiladigan rejimni oʻrnating"</string>
     <string name="zen_mode_inspiration_schedule_calendar" msgid="3678727180860212700">"Qurilmangizni kunlik tadbirlaringiz bilan sinxronlab boring"</string>
@@ -4478,6 +4489,14 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Wi-Fi yoki mobil tarmoqni tekshirib, qayta urining"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Qurilmangiz tasdiqlanmadi"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Keyinroq qayta urining yoki muammo davom etsa, qurilma ishlab chiqaruvchisiga murojaat qiling"</string>
+    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
+    <skip />
+    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
+    <skip />
+    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
+    <skip />
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Sizga kerakli narsalar"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Brauzerli boshqa qurilma"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Ishonchli kompyuter, planshet yoki telefondan foydalaning."</string>
@@ -4495,6 +4514,14 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Tasdiqlash yakunlandi"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Quyidagi qurilma maʼlumotlarini boshqa qurilmangizdagisi bilan solishtiring va ular bir xilligiga ishonch hosil qiling."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Agar ikkala qurilmadagi maʼlumotlar bir-biriga mos kelmasa, ushbu qurilmada xavfsizlikka tahdid soluvchi ishonchsiz Android versiyasi oʻrnatilgan boʻlishi mumkin."</string>
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Qurilma axboroti yuborilsinmi?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Yuborish"</string>
+    <!-- no translation found for and_conjunction (2599775505762006503) -->
+    <skip />
+    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
+    <skip />
+    <!-- no translation found for abt_learn_more (3463406142588235247) -->
+    <skip />
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu ish profili quyidagi tomonidan boshqariladi:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tomonidan boshqariladi"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Birlamchi sifatida ochish"</string>
@@ -4552,12 +4579,18 @@
     <string name="app_permissions" msgid="8666537659217653626">"Ruxsatlar boshqaruvi"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Joylashuv axboroti ulashuvidagi oʻzgarishlar"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Joylashuv axboroti ulashuviga oʻzgartirish kiritgan ilovalarni tekshiring"</string>
-    <string name="app_function_access_settings_title" msgid="1837117989202166166">"Agentlar"</string>
-    <string name="app_function_access_settings_summary" msgid="3654291845453799170">"Ilovalarda maʼlumotlarga kira oladigan yoki amallar bajara oladigan agentlar"</string>
-    <string name="manage_agent_app_function_access_settings_title" msgid="2407736540086293094">"Ilovaga ruxsat"</string>
-    <string name="manage_agent_app_function_access_settings_summary" msgid="5513761879561499076">"Bu agentga ilovalarda maʼlumotlarga kirish yoki amallar bajarish ruxsatini berish"</string>
-    <string name="manage_target_app_function_access_settings_title" msgid="6517416582918633839">"Agent ruxsati"</string>
-    <string name="manage_target_app_function_access_settings_summary" msgid="3578937757835411954">"Bu ilovada maʼlumotlarga kira oladigan yoki amallar bajara oladigan agentlar"</string>
+    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
+    <skip />
+    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
+    <skip />
+    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
+    <skip />
+    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
+    <skip />
     <string name="tap_to_wake" msgid="3313433536261440068">"Teginib yoqish"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Qurilmani yoqish uchun ekranning istalgan joyiga ikki marta bosing"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Havolalarni ochish"</string>
@@ -6201,10 +6234,8 @@
     <string name="supervision_app_store_filters_top_intro" msgid="6578154226139006984">"Ilovalarni kontentidagi yosh cheklovlari asosida filtrlash"</string>
     <string name="supervision_app_store_filters_footer_content" msgid="8782299039136703625">"Doʻkonlar asosida kontent reytingi farq qilishi mumkin. Ilova reytingi doʻkonlar asosida farq qilishi mumkin."</string>
     <string name="supervision_app_store_filters_summary" msgid="7953506045105313815">"Ilovalarni kontent reytingi asosida filtrlash"</string>
-    <!-- no translation found for supervision_app_store_filters_zero_state_title (8486755231321410689) -->
-    <skip />
-    <!-- no translation found for supervision_app_store_filters_zero_state_summary (7001021541178539839) -->
-    <skip />
+    <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Ilovalar doʻkoni yoqilmagan"</string>
+    <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Bu qurilmada birorta ham ilovalar doʻkoni yoqilmagani sababli kontentni filtrlash imkoniyati mavjud emas. Kontent filtrlarini sozlash uchun Sozlamalar &gt; Ilovalar rukni orqali ilovalar doʻkonlarini qayta yoqing"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ilova limitlari"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nomi"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Yaqinda oʻrnatilgan"</string>
@@ -6216,8 +6247,7 @@
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Bu ilova bloklansa, Android va boshqa ilovalar bundan buyon kutilganidek ishlamasligi mumkin. Yodda tuting, bu ilova qurilmada oldindan oʻrnatilgan boʻlsa, uni oʻchirib tashlash imkonsiz. Qurilmadagi bu ilovani bloklash orqali faolsizlantirish va berkitish mumkin."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Ilovani bloklash"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Bekor qilish"</string>
-    <!-- no translation found for supervision_app_limit_editor_app_details_title (3770336848127325170) -->
-    <skip />
+    <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Ilova haqida"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Veb-kontent filtrlari"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Veb-sayt filtrlari, Saytlarni bloklash, Brauzer filtrlari, Behayo saytlarni bloklash, Saytlarni filtrlash, Qidiruv natijalarini bloklash, Behayo qidiruv natijalarini filtrlash, kontent uchun cheklovlar"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Veb-saytlar"</string>
@@ -6371,6 +6401,9 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Ilova kiritish qurilmasidan foydalanishiga ruxsat bering"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Bu ilova kiritish qurilmalari ishini oʻzgartirishiga ruxsat bering. Ruxsat berilsa, u tugmalar yoki kalitlarni oʻzgartirishi va xavfli amallarni sizga xabar qilmasdan bajarishi mumkin."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klaviatura, sichqoncha, tashqi qurilma, moslash"</string>
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Ilova qulfi"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"Ruxsatsiz kirishning oldini olish uchun ilovalarni tezkor qulflang"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Ilova qulfi, Ilovalarni qulflash, Ilovalarni himoyalash"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Xavfsizlik maqsadida qulflangan ilovaga faqat PIN kod orqali ruxsat olish mumkin"</string>
     <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Xavfsizlik maqsadida qulflangan ilovaga faqat grafik kalit orqali ruxsat olish mumkin"</string>
     <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Xavfsizlik maqsadida qulflangan ilovaga faqat parol orqali ruxsat olish mumkin"</string>
@@ -6384,4 +6417,45 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Xavfsizlik maqsadida qulflangan ilovaga faqat barmoq izi, yuz bilan ochish yoki grafik kalit orqali ruxsat olish mumkin"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Xavfsizlik maqsadida qulflangan ilovaga faqat barmoq izi, yuz bilan ochish yoki parol orqali ruxsat olish mumkin"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Xavfsizlik maqsadida qulflangan ilovaga faqat biometriya yoki ekran qulfi orqali ruxsat olish mumkin"</string>
+    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
+    <skip />
+    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
+    <skip />
+    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
+    <skip />
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Hech qanday ilova ilova qulfini dastaklamaydi"</string>
+    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <skip />
+    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <skip />
+    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
+    <skip />
+    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
+    <skip />
+    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
+    <skip />
+    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
+    <skip />
+    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <skip />
 </resources>
