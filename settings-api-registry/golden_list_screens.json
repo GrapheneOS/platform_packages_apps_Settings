@@ -1,5 +1,10 @@
 [
   {
+    "file_name": "ApnEditScreenApi.kt",
+    "item_name": "Apn_edit_screen",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=Apn_edit_screen, :settings:fragment_args_key=Apn_edit_screen}"
+  },
+  {
     "file_name": "A11yActivityScreen.kt",
     "item_name": "a11y_activity_detail_screen",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=a11y_activity_detail_screen, :settings:fragment_args_key=a11y_activity_detail_screen, screen_args=Bundle[{component_name=com.google.audio.hearing.visualization.accessibility.scribe/com.google.audio.hearing.visualization.accessibility.dolphin.ui.visualizer.TimelineActivity}]}"
@@ -115,6 +120,16 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_bluetooth_switchbar_screen, :settings:fragment_args_key=api_bluetooth_switchbar_screen}"
   },
   {
+    "file_name": "BubbleNotificationSettingsApiScreen.kt",
+    "item_name": "api_bubble_notification_settings_screen",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_bubble_notification_settings_screen, :settings:fragment_args_key=api_bubble_notification_settings_screen}"
+  },
+  {
+    "file_name": "ButtonNavigationSettingsApiScreen.kt",
+    "item_name": "api_button_navigation_settings_page",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_button_navigation_settings_page, :settings:fragment_args_key=api_button_navigation_settings_page}"
+  },
+  {
     "file_name": "ColorModeApiScreen.kt",
     "item_name": "api_color_mode_settings",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_color_mode_settings, :settings:fragment_args_key=api_color_mode_settings}"
@@ -220,6 +235,11 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_screensaver, :settings:fragment_args_key=api_screensaver}"
   },
   {
+    "file_name": "SimStatusApiScreen.kt",
+    "item_name": "api_sim_status",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_sim_status, :settings:fragment_args_key=api_sim_status}"
+  },
+  {
     "file_name": "SoundApiScreen.kt",
     "item_name": "api_sound_screen",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_sound_screen, :settings:fragment_args_key=api_sound_screen}"
@@ -233,6 +253,11 @@
     "file_name": "ZenModesListApiScreen.kt",
     "item_name": "api_top_level_priority_modes",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_top_level_priority_modes, :settings:fragment_args_key=api_top_level_priority_modes}"
+  },
+  {
+    "file_name": "SystemDashboardApiScreen.kt",
+    "item_name": "api_top_level_system",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=api_top_level_system, :settings:fragment_args_key=api_top_level_system}"
   },
   {
     "file_name": "VibrationIntensityScreenApi.kt",
@@ -250,9 +275,14 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=app_battery_usage_list, :settings:fragment_args_key=app_battery_usage_list}"
   },
   {
+    "file_name": "AppBubbleNotificationSettingsApiScreen.kt",
+    "item_name": "app_bubble_notification_settings",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=app_bubble_notification_settings, :settings:fragment_args_key=app_bubble_notification_settings}"
+  },
+  {
     "file_name": "DataUsageAppDetailScreen.kt",
     "item_name": "app_data_usage_screen",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=app_data_usage_screen, :settings:fragment_args_key=app_data_usage_screen, screen_args=Bundle[{app=com.google.android.apps.restore}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=app_data_usage_screen, :settings:fragment_args_key=app_data_usage_screen}"
   },
   {
     "file_name": "AppNotificationSettingsApiScreen.kt",
@@ -317,7 +347,12 @@
   {
     "file_name": "BillingCycleScreen.kt",
     "item_name": "billing_preference_catalyst",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=billing_preference_catalyst, :settings:fragment_args_key=billing_preference_catalyst, screen_args=Bundle[{android.provider.extra.SUB_ID=1}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=billing_preference_catalyst, :settings:fragment_args_key=billing_preference_catalyst}"
+  },
+  {
+    "file_name": "BinaryTransparencyFragmentApiScreen.kt",
+    "item_name": "binary_transparency_screen",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=binary_transparency_screen, :settings:fragment_args_key=binary_transparency_screen}"
   },
   {
     "file_name": "BluetoothScanningApiScreen.kt",
@@ -417,7 +452,7 @@
   {
     "file_name": "DataUsageListScreen.kt",
     "item_name": "data_usage_summary",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=data_usage_summary, :settings:fragment_args_key=data_usage_summary, screen_args=Bundle[{android.provider.extra.SUB_ID=1}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=data_usage_summary, :settings:fragment_args_key=data_usage_summary}"
   },
   {
     "file_name": "DateTimeSettingsScreen.kt",
@@ -447,7 +482,7 @@
   {
     "file_name": "AppInfoStorageScreen.kt",
     "item_name": "device_state_app_info_storage",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=device_state_app_info_storage, :settings:fragment_args_key=device_state_app_info_storage, screen_args=Bundle[{app=com.google.android.apps.restore}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=device_state_app_info_storage, :settings:fragment_args_key=device_state_app_info_storage}"
   },
   {
     "file_name": "AppStorageAppListScreen.kt",
@@ -697,7 +732,7 @@
   {
     "file_name": "MobileNetworkScreen.kt",
     "item_name": "mobile_network_pref_screen",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=mobile_network_pref_screen, :settings:fragment_args_key=mobile_network_pref_screen, screen_args=Bundle[{android.provider.extra.SUB_ID=1}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=mobile_network_pref_screen, :settings:fragment_args_key=mobile_network_pref_screen}"
   },
   {
     "file_name": "ZenModeNewCustomApiScreen.kt",
@@ -802,7 +837,7 @@
   {
     "file_name": "PowerBackgroundUsageDetailScreen.kt",
     "item_name": "power_background_usage_detail",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=power_background_usage_detail, :settings:fragment_args_key=power_background_usage_detail, screen_args=Bundle[{extra_package_name=com.google.android.inputmethod.latin}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=power_background_usage_detail, :settings:fragment_args_key=power_background_usage_detail}"
   },
   {
     "file_name": "PowerUsageSummaryScreen.kt",
@@ -858,6 +893,11 @@
     "file_name": "TemperatureUnitApiFirstScreen.kt",
     "item_name": "regional_preference_temperature",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=regional_preference_temperature, :settings:fragment_args_key=regional_preference_temperature}"
+  },
+  {
+    "file_name": "KeyboardRepeatKeysApiScreen.kt",
+    "item_name": "repeat_keys_main_page",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=repeat_keys_main_page, :settings:fragment_args_key=repeat_keys_main_page}"
   },
   {
     "file_name": "ResetDashboardScreen.kt",
@@ -937,7 +977,7 @@
   {
     "file_name": "AllFilesAccessAppDetailScreen.kt",
     "item_name": "special_access_all_files_access_app_detail",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=special_access_all_files_access_app_detail, :settings:fragment_args_key=special_access_all_files_access_app_detail, screen_args=Bundle[{pkg=com.google.ambient.streaming}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=special_access_all_files_access_app_detail, :settings:fragment_args_key=special_access_all_files_access_app_detail, screen_args=Bundle[{pkg=com.google.android.apps.nbu.files}]}"
   },
   {
     "file_name": "AllFilesAccessAppListScreen.kt",
@@ -987,7 +1027,7 @@
   {
     "file_name": "ManageWriteSettingsAppDetailScreen.kt",
     "item_name": "special_access_manage_write_settings_app_detail",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=special_access_manage_write_settings_app_detail, :settings:fragment_args_key=special_access_manage_write_settings_app_detail, screen_args=Bundle[{pkg=com.google.android.dialer}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=special_access_manage_write_settings_app_detail, :settings:fragment_args_key=special_access_manage_write_settings_app_detail, screen_args=Bundle[{pkg=com.google.android.apps.photos}]}"
   },
   {
     "file_name": "ManageWriteSettingsAppListScreen.kt",
@@ -1107,7 +1147,7 @@
   {
     "file_name": "ApnSettingsScreen.kt",
     "item_name": "telephony_apn_key",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=telephony_apn_key, :settings:fragment_args_key=telephony_apn_key, screen_args=Bundle[{sub_id=1}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=telephony_apn_key, :settings:fragment_args_key=telephony_apn_key}"
   },
   {
     "file_name": "TermsOfAddressApiFirstScreen.kt",
@@ -1230,6 +1270,11 @@
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=unrestricted_data_screen, :settings:fragment_args_key=unrestricted_data_screen}"
   },
   {
+    "file_name": "UsageDataAppDetailApiScreen.kt",
+    "item_name": "usage_data_app_detail",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=usage_data_app_detail, :settings:fragment_args_key=usage_data_app_detail}"
+  },
+  {
     "file_name": "UsageDataAppListApiScreen.kt",
     "item_name": "usage_data_app_list",
     "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=usage_data_app_list, :settings:fragment_args_key=usage_data_app_list}"
@@ -1287,7 +1332,12 @@
   {
     "file_name": "WifiCallingScreen.kt",
     "item_name": "wifi_calling",
-    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=wifi_calling, :settings:fragment_args_key=wifi_calling, screen_args=Bundle[{}]}"
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=wifi_calling, :settings:fragment_args_key=wifi_calling}"
+  },
+  {
+    "file_name": "WifiControlAppDetailApiFirstScreen.kt",
+    "item_name": "wifi_control_app_detail",
+    "intent": "Intent { act=com.android.settings.action.LAUNCH_SETTINGS_PAGES pkg=com.android.settings (has extras) } extras={screen_key=wifi_control_app_detail, :settings:fragment_args_key=wifi_control_app_detail}"
   },
   {
     "file_name": "WifiControlAppListApiScreen.kt",
