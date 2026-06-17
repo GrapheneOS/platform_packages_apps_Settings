@@ -67,13 +67,17 @@ open class SatelliteToggleClientImpl(private val context: Context, private val s
                 return@suspendCancellableCoroutine
             }
 
-            val requestAttributes =
-                EnableRequestAttributes.Builder(isEnabled)
-                    .setSatelliteEnablementRequestReason(
-                        SatelliteManager.SATELLITE_ENABLEMENT_REQUEST_REASON_USER
-                    )
-                    .setConnectType(connectType)
-                    .build()
+            val requestAttributes = try {
+                createEnableRequestAttributes(isEnabled, connectType)
+            } catch (e: IllegalStateException) {
+                Log.e(TAG, "Failed to build EnableRequestAttributes", e)
+                continuation.resume(false)
+                return@suspendCancellableCoroutine
+            } catch (e: IllegalArgumentException) {
+                Log.e(TAG, "Failed to build EnableRequestAttributes", e)
+                continuation.resume(false)
+                return@suspendCancellableCoroutine
+            }
 
             satelliteManager.requestEnabled(subId, requestAttributes, appContext.mainExecutor) {
                 result ->
@@ -85,6 +89,18 @@ open class SatelliteToggleClientImpl(private val context: Context, private val s
                 }
             }
         }
+
+    open fun createEnableRequestAttributes(
+        isEnabled: Boolean,
+        connectType: Int
+    ): EnableRequestAttributes {
+        return EnableRequestAttributes.Builder(isEnabled)
+            .setSatelliteEnablementRequestReason(
+                SatelliteManager.SATELLITE_ENABLEMENT_REQUEST_REASON_USER
+            )
+            .setConnectType(connectType)
+            .build()
+    }
 
     companion object {
         private const val TAG = "SatelliteToggleClient"
