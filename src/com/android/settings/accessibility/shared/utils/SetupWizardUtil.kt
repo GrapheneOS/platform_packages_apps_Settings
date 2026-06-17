@@ -119,14 +119,6 @@ enum class ButtonStyle {
  * @param dialog The [AlertDialog] to modify.
  */
 fun configureFocusRingsForDialog(dialog: AlertDialog) {
-    // Apply focus rings to standard dialog buttons if they exist.
-    dialog.getButton(DialogInterface.BUTTON_POSITIVE)?.let {
-        applyFocusRingToButton(it, ButtonStyle.FILLED)
-    }
-    dialog.getButton(DialogInterface.BUTTON_NEGATIVE)?.let {
-        applyFocusRingToButton(it, ButtonStyle.BORDERLESS)
-    }
-
     // Make the button panel not focusable. This is to avoid having the container of the
     // buttons be focusable, which is not an interactive element.
     dialog.findViewById<View>(androidx.appcompat.R.id.buttonPanel)?.let {
@@ -149,23 +141,4 @@ fun configureFocusRingsForDialog(dialog: AlertDialog) {
             it.isFocusableInTouchMode = false
         }
     }
-}
-
-private fun applyFocusRingToButton(button: Button, style: ButtonStyle) {
-    button.isSingleLine = false
-    val colorRes =
-        when (style) {
-            ButtonStyle.FILLED -> com.android.internal.R.color.materialColorOnPrimary
-            ButtonStyle.BORDERLESS -> com.android.internal.R.color.materialColorPrimary
-        }
-    button.foreground =
-        FocusIndicatorDrawable.Builder(button.context)
-            .withHorizontalPaddingAdjustment(FOCUS_INDICATOR_HORIZONTAL_PADDING_ADJUSTMENT_DP)
-            .withVerticalPaddingAdjustments(
-                FOCUS_INDICATOR_TOP_PADDING_ADJUSTMENT_DP,
-                FOCUS_INDICATOR_BOTTOM_PADDING_ADJUSTMENT_DP,
-            )
-            .withCornerRadius(FOCUS_INDICATOR_CORNER_RADIUS_DP)
-            .withColorRes(colorRes)
-            .build()
 }
