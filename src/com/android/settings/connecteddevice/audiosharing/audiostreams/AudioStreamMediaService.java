@@ -87,8 +87,10 @@ public class AudioStreamMediaService extends Service {
     private static final String LEAVE_BROADCAST_TEXT = "Leave Broadcast";
     private static final String CHANNEL_ID = "bluetooth_notification_channel";
     private static final String DEFAULT_DEVICE_NAME = "";
+
     @VisibleForTesting
     static final String EXTRA_BROADCAST_NAME = "com.android.bluetooth.extra.BROADCAST_NAME";
+
     private static final int STATIC_PLAYBACK_DURATION = 100;
     private static final int STATIC_PLAYBACK_POSITION = 30;
     private static final int ZERO_PLAYBACK_SPEED = 0;
@@ -97,12 +99,13 @@ public class AudioStreamMediaService extends Service {
 
     @VisibleForTesting
     static final String TOGGLE_LIVE_CAPTION_ACTION = "toggle_live_caption_action";
+
     private static final String LIVE_CAPTION_TEXT = "Live Caption";
 
     private final MetricsFeatureProvider mMetricsFeatureProvider =
             FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
-    private final HandlerThread mHandlerThread = new HandlerThread(TAG,
-            Process.THREAD_PRIORITY_BACKGROUND);
+    private final HandlerThread mHandlerThread =
+            new HandlerThread(TAG, Process.THREAD_PRIORITY_BACKGROUND);
     @VisibleForTesting boolean mIsMuted = false;
     // Set 25 as default as the volume range from `VolumeControlProfile` is from 0 to 255.
     // If the initial volume from `onDeviceVolumeChanged` is larger than zero (not muted), we will
@@ -112,11 +115,13 @@ public class AudioStreamMediaService extends Service {
     private int mBroadcastId;
     private int mSourceId;
     private String mCurrentProgramInfo = "";
-    @VisibleForTesting
-    @Nullable
+
+    @VisibleForTesting @Nullable
     Map<BluetoothDevice, LocalBluetoothLeBroadcastSourceState> mStateByDevice;
+
     @VisibleForTesting
     Map<BluetoothDevice, Set<Integer>> mSelectedChannelCacheByDevice = new HashMap<>();
+
     @Nullable private LocalBluetoothManager mLocalBtManager;
     @Nullable private AudioStreamsHelper mAudioStreamsHelper;
     @Nullable private LocalBluetoothLeBroadcastAssistant mLeBroadcastAssistant;
@@ -158,46 +163,49 @@ public class AudioStreamMediaService extends Service {
         }
 
         mHandlerThread.start();
-        getHandler().post(
-                () -> {
-                    if (mLocalBtManager == null
-                            || mLeBroadcastAssistant == null
-                            || mNotificationManager == null) {
-                        return;
-                    }
-                    if (mNotificationManager.getNotificationChannel(CHANNEL_ID) == null) {
-                        NotificationChannel notificationChannel =
-                                new NotificationChannel(
-                                        CHANNEL_ID,
-                                        getString(com.android.settings.R.string.bluetooth),
-                                        NotificationManager.IMPORTANCE_HIGH);
-                        mNotificationManager.createNotificationChannel(notificationChannel);
-                    }
+        getHandler()
+                .post(
+                        () -> {
+                            if (mLocalBtManager == null
+                                    || mLeBroadcastAssistant == null
+                                    || mNotificationManager == null) {
+                                return;
+                            }
+                            if (mNotificationManager.getNotificationChannel(CHANNEL_ID) == null) {
+                                NotificationChannel notificationChannel =
+                                        new NotificationChannel(
+                                                CHANNEL_ID,
+                                                getString(com.android.settings.R.string.bluetooth),
+                                                NotificationManager.IMPORTANCE_HIGH);
+                                mNotificationManager.createNotificationChannel(notificationChannel);
+                            }
 
-                    mBluetoothCallback = new BtCallback();
-                    mLocalBtManager.getEventManager().registerCallback(mBluetoothCallback);
+                            mBluetoothCallback = new BtCallback();
+                            mLocalBtManager.getEventManager().registerCallback(mBluetoothCallback);
 
-                    mVolumeControl = mLocalBtManager.getProfileManager().getVolumeControlProfile();
-                    if (mVolumeControl != null) {
-                        mVolumeControlCallback = new VolumeControlCallback();
-                        mVolumeControl.registerCallback(getHandler()::post, mVolumeControlCallback);
-                    }
+                            mVolumeControl =
+                                    mLocalBtManager.getProfileManager().getVolumeControlProfile();
+                            if (mVolumeControl != null) {
+                                mVolumeControlCallback = new VolumeControlCallback();
+                                mVolumeControl.registerCallback(
+                                        getHandler()::post, mVolumeControlCallback);
+                            }
 
-                    mBroadcastAssistantCallback = new AssistantCallback();
-                    mLeBroadcastAssistant.registerServiceCallBack(
-                            getHandler()::post, mBroadcastAssistantCallback);
+                            mBroadcastAssistantCallback = new AssistantCallback();
+                            mLeBroadcastAssistant.registerServiceCallBack(
+                                    getHandler()::post, mBroadcastAssistantCallback);
 
-                    mHysteresisModeFixAvailable =
-                            BluetoothUtils.isAudioSharingHysteresisModeFixAvailable(this);
+                            mHysteresisModeFixAvailable =
+                                    BluetoothUtils.isAudioSharingHysteresisModeFixAvailable(this);
 
-                    if (mCaptionController != null) {
-                        mCaptionController.registerCallback(
-                                enabled -> {
-                                    Log.d(TAG, "onCaptionStateChanged: " + enabled);
-                                    getHandler().post(this::updateMediaSession);
-                                });
-                    }
-                });
+                            if (mCaptionController != null) {
+                                mCaptionController.registerCallback(
+                                        enabled -> {
+                                            Log.d(TAG, "onCaptionStateChanged: " + enabled);
+                                            getHandler().post(this::updateMediaSession);
+                                        });
+                            }
+                        });
     }
 
     @VisibleForTesting
@@ -213,36 +221,41 @@ public class AudioStreamMediaService extends Service {
     @Override
     public void onDestroy() {
         Log.d(TAG, "onDestroy()");
-        getHandler().post(
-                () -> {
-                    if (mStateByDevice != null) {
-                        mStateByDevice.clear();
-                        mStateByDevice = null;
-                    }
-                    mActiveDevice = null;
-                    if (mLocalSession != null) {
-                        mLocalSession.release();
-                        mLocalSession = null;
-                    }
-                    if (mLocalBtManager != null) {
-                        mLocalBtManager.getEventManager().unregisterCallback(
-                                mBluetoothCallback);
-                    }
-                    if (mLeBroadcastAssistant != null && mBroadcastAssistantCallback != null) {
-                        mLeBroadcastAssistant.unregisterServiceCallBack(
-                                mBroadcastAssistantCallback);
-                    }
-                    if (mVolumeControl != null && mVolumeControlCallback != null) {
-                        try {
-                            mVolumeControl.unregisterCallback(mVolumeControlCallback);
-                        } catch (IllegalArgumentException e) {
-                            Log.w(TAG, "VolumeControl unregister failed. " + e.getMessage());
-                        }
-                    }
-                    if (mCaptionController != null) {
-                        mCaptionController.unregisterCallback();
-                    }
-                });
+        getHandler()
+                .post(
+                        () -> {
+                            if (mStateByDevice != null) {
+                                mStateByDevice.clear();
+                                mStateByDevice = null;
+                            }
+                            mActiveDevice = null;
+                            if (mLocalSession != null) {
+                                mLocalSession.release();
+                                mLocalSession = null;
+                            }
+                            if (mLocalBtManager != null) {
+                                mLocalBtManager
+                                        .getEventManager()
+                                        .unregisterCallback(mBluetoothCallback);
+                            }
+                            if (mLeBroadcastAssistant != null
+                                    && mBroadcastAssistantCallback != null) {
+                                mLeBroadcastAssistant.unregisterServiceCallBack(
+                                        mBroadcastAssistantCallback);
+                            }
+                            if (mVolumeControl != null && mVolumeControlCallback != null) {
+                                try {
+                                    mVolumeControl.unregisterCallback(mVolumeControlCallback);
+                                } catch (IllegalArgumentException e) {
+                                    Log.w(
+                                            TAG,
+                                            "VolumeControl unregister failed. " + e.getMessage());
+                                }
+                            }
+                            if (mCaptionController != null) {
+                                mCaptionController.unregisterCallback();
+                            }
+                        });
         mHandlerThread.quitSafely();
     }
 
@@ -277,8 +290,8 @@ public class AudioStreamMediaService extends Service {
         // Service not running yet.
         if (mBroadcastId == 0) {
             Log.d(TAG, "handleIntentData(): sending " + data + " to handleInitialSetup()");
-            handleInitialSetup(broadcastId, device, state, sourceId, programInfo,
-                    selectedChannelIndex);
+            handleInitialSetup(
+                    broadcastId, device, state, sourceId, programInfo, selectedChannelIndex);
             return;
         }
 
@@ -286,13 +299,15 @@ public class AudioStreamMediaService extends Service {
         // broadcast Id to handle.
         if (mBroadcastId != broadcastId) {
             Log.d(TAG, "handleIntentData(): sending " + data + " to handleNewBroadcastId()");
-            handleNewBroadcastId(broadcastId, device, state, sourceId, programInfo,
-                    selectedChannelIndex);
+            handleNewBroadcastId(
+                    broadcastId, device, state, sourceId, programInfo, selectedChannelIndex);
             return;
         }
 
-        boolean isStateChanged = mStateByDevice != null
-                && (!mStateByDevice.containsKey(device) || mStateByDevice.get(device) != state);
+        boolean isStateChanged =
+                mStateByDevice != null
+                        && (!mStateByDevice.containsKey(device)
+                                || mStateByDevice.get(device) != state);
 
         String resolvedProgramInfo = getResolvedProgramInfo(broadcastId, programInfo);
         boolean isProgramInfoChanged = !Objects.equals(mCurrentProgramInfo, resolvedProgramInfo);
@@ -308,8 +323,12 @@ public class AudioStreamMediaService extends Service {
         Log.d(TAG, "handleIntentData(): nothing to update.");
     }
 
-    private void handleInitialSetup(int broadcastId, BluetoothDevice device,
-            LocalBluetoothLeBroadcastSourceState state, int sourceId, String programInfo,
+    private void handleInitialSetup(
+            int broadcastId,
+            BluetoothDevice device,
+            LocalBluetoothLeBroadcastSourceState state,
+            int sourceId,
+            String programInfo,
             Set<Integer> selectedChannelIndex) {
         if (state == DECRYPTION_FAILED) {
             Log.d(TAG, "handleInitialSetup() : decryption failed. Service will not start.");
@@ -328,12 +347,16 @@ public class AudioStreamMediaService extends Service {
 
         String broadcastName = getBroadcastName(device, sourceId, resolvedProgramInfo);
         MediaSession.Token token = getOrCreateLocalMediaSession(resolvedProgramInfo, broadcastName);
-        startForeground(NOTIFICATION_ID,
-                buildNotification(token, resolvedProgramInfo, broadcastName));
+        startForeground(
+                NOTIFICATION_ID, buildNotification(token, resolvedProgramInfo, broadcastName));
     }
 
-    private void handleNewBroadcastId(int broadcastId, BluetoothDevice device,
-            LocalBluetoothLeBroadcastSourceState state, int sourceId, String programInfo,
+    private void handleNewBroadcastId(
+            int broadcastId,
+            BluetoothDevice device,
+            LocalBluetoothLeBroadcastSourceState state,
+            int sourceId,
+            String programInfo,
             Set<Integer> selectedChannelIndex) {
         if (state == DECRYPTION_FAILED) {
             Log.d(TAG, "handleNewBroadcastId() : decryption failed. Ignore.");
@@ -348,8 +371,11 @@ public class AudioStreamMediaService extends Service {
         updateMediaSessionAndNotify(device, sourceId, programInfo);
     }
 
-    private void handleNewDeviceOrState(BluetoothDevice device,
-            LocalBluetoothLeBroadcastSourceState state, int sourceId, String programInfo,
+    private void handleNewDeviceOrState(
+            BluetoothDevice device,
+            LocalBluetoothLeBroadcastSourceState state,
+            int sourceId,
+            String programInfo,
             Set<Integer> selectedChannelIndex) {
         mActiveDevice = device;
         if (mStateByDevice != null) {
@@ -406,8 +432,9 @@ public class AudioStreamMediaService extends Service {
                 // Only if any LE headset's source was added by this phone, we can potentially
                 // retrieve the selected channel and perform play/pause actions. Otherwise, we hide
                 // action buttons (this could happen during multi-point).
-                boolean canPlayPause = deviceStreaming.stream().anyMatch(
-                        mSelectedChannelCacheByDevice::containsKey);
+                boolean canPlayPause =
+                        deviceStreaming.stream()
+                                .anyMatch(mSelectedChannelCacheByDevice::containsKey);
                 return canPlayPause
                         ? createPlaybackState(
                                 PlaybackState.STATE_PLAYING,
@@ -418,8 +445,9 @@ public class AudioStreamMediaService extends Service {
             if (!deviceReceiverPaused.isEmpty()) {
                 // Similarly, only if any paused LE headset's source was added by this phone,
                 // we can potentially perform play/pause actions. Otherwise, we hide action buttons.
-                boolean canPlayPause = deviceReceiverPaused.stream().anyMatch(
-                        mSelectedChannelCacheByDevice::containsKey);
+                boolean canPlayPause =
+                        deviceReceiverPaused.stream()
+                                .anyMatch(mSelectedChannelCacheByDevice::containsKey);
                 return canPlayPause
                         ? createPlaybackState(
                                 PlaybackState.STATE_PAUSED,
@@ -448,8 +476,10 @@ public class AudioStreamMediaService extends Service {
         if (mStateByDevice == null || mStateByDevice.isEmpty()) {
             return emptyList();
         }
-        return mStateByDevice.entrySet().stream().filter(
-                entry -> STREAMING.equals(entry.getValue())).map(Map.Entry::getKey).toList();
+        return mStateByDevice.entrySet().stream()
+                .filter(entry -> STREAMING.equals(entry.getValue()))
+                .map(Map.Entry::getKey)
+                .toList();
     }
 
     private boolean isAnyDeviceStreaming() {
@@ -461,13 +491,15 @@ public class AudioStreamMediaService extends Service {
         if (mStateByDevice == null || mStateByDevice.isEmpty()) {
             return emptyList();
         }
-        return mStateByDevice.entrySet().stream().filter(
-                entry -> PAUSED_BY_RECEIVER.equals(entry.getValue())).map(
-                Map.Entry::getKey).toList();
+        return mStateByDevice.entrySet().stream()
+                .filter(entry -> PAUSED_BY_RECEIVER.equals(entry.getValue()))
+                .map(Map.Entry::getKey)
+                .toList();
     }
 
     private boolean isAllDeviceHysteresis() {
-        return mHysteresisModeFixAvailable && mStateByDevice != null
+        return mHysteresisModeFixAvailable
+                && mStateByDevice != null
                 && mStateByDevice.values().stream().allMatch(v -> v == PAUSED);
     }
 
@@ -496,8 +528,7 @@ public class AudioStreamMediaService extends Service {
         }
         boolean isStreaming = isAnyDeviceStreaming();
         CharSequence contentText;
-        if (isStreaming && !programInfo.isEmpty()
-                && !Objects.equals(programInfo, broadcastName)) {
+        if (isStreaming && !programInfo.isEmpty() && !Objects.equals(programInfo, broadcastName)) {
             contentText = programInfo;
         } else {
             int textResId =
@@ -514,8 +545,8 @@ public class AudioStreamMediaService extends Service {
         return notificationBuilder.build();
     }
 
-    private void updateMediaSessionAndNotify(BluetoothDevice device, int sourceId,
-            String programInfo) {
+    private void updateMediaSessionAndNotify(
+            BluetoothDevice device, int sourceId, String programInfo) {
         if (mNotificationManager == null || mLocalSession == null) {
             Log.w(TAG, "mNotificationManager or mLocalSession is null, ignore update.");
             return;
@@ -526,23 +557,26 @@ public class AudioStreamMediaService extends Service {
         String broadcastName = getBroadcastName(device, sourceId, resolvedProgramInfo);
         updateMetadataAndExtras(resolvedProgramInfo, broadcastName);
         mLocalSession.setPlaybackState(getPlaybackState());
-        mNotificationManager.notify(NOTIFICATION_ID,
+        mNotificationManager.notify(
+                NOTIFICATION_ID,
                 buildNotification(
                         mLocalSession.getSessionToken(), resolvedProgramInfo, broadcastName));
     }
 
     private String getBroadcastName(BluetoothDevice sink, int sourceId, String programInfo) {
         if (mLeBroadcastAssistant == null || sink == null) {
-            return !programInfo.isEmpty()
-                    ? programInfo
-                    : DEFAULT_BROADCAST_NAME;
+            return !programInfo.isEmpty() ? programInfo : DEFAULT_BROADCAST_NAME;
         }
         var metadata = mLeBroadcastAssistant.getSourceMetadata(sink, sourceId);
-        if (metadata == null || metadata.getBroadcastId() != mBroadcastId
-                || metadata.getBroadcastName() == null || metadata.getBroadcastName().isEmpty()) {
+        if (metadata == null
+                || metadata.getBroadcastId() != mBroadcastId
+                || metadata.getBroadcastName() == null
+                || metadata.getBroadcastName().isEmpty()) {
             if (!programInfo.isEmpty()) {
-                Log.d(TAG, "getBroadcastName(): source metadata not found, using programInfo: "
-                        + programInfo);
+                Log.d(
+                        TAG,
+                        "getBroadcastName(): source metadata not found, using programInfo: "
+                                + programInfo);
                 return programInfo;
             }
             Log.d(TAG, "getBroadcastName(): programInfo empty, using default.");
@@ -564,8 +598,10 @@ public class AudioStreamMediaService extends Service {
             Log.w(TAG, "getDeviceInValidState() : mStateByDevice is null or empty!");
             return emptyList();
         }
-        return mStateByDevice.entrySet().stream().filter(
-                entry -> entry.getValue() != DECRYPTION_FAILED).map(Map.Entry::getKey).toList();
+        return mStateByDevice.entrySet().stream()
+                .filter(entry -> entry.getValue() != DECRYPTION_FAILED)
+                .map(Map.Entry::getKey)
+                .toList();
     }
 
     @Nullable
@@ -595,8 +631,9 @@ public class AudioStreamMediaService extends Service {
 
         private void handleRemoveSource() {
             if (mAudioStreamsHelper != null
-                    && !mAudioStreamsHelper.getConnectedBroadcastIdAndState(
-                            mHysteresisModeFixAvailable).containsKey(mBroadcastId)) {
+                    && !mAudioStreamsHelper
+                            .getConnectedBroadcastIdAndState(mHysteresisModeFixAvailable)
+                            .containsKey(mBroadcastId)) {
                 stopSelf();
             }
         }
@@ -607,7 +644,8 @@ public class AudioStreamMediaService extends Service {
         public void onDeviceVolumeChanged(
                 @NonNull BluetoothDevice device, @IntRange(from = -255, to = 255) int volume) {
             if (Flags.audioStreamPlayPauseByModifySource()) {
-                Log.d(TAG,
+                Log.d(
+                        TAG,
                         "onDeviceVolumeChanged() : skip as audioStreamPlayPauseByModifySource "
                                 + "flag is on.");
                 return;
@@ -634,12 +672,14 @@ public class AudioStreamMediaService extends Service {
     private class BtCallback implements BluetoothCallback {
         @Override
         public void onBluetoothStateChanged(int bluetoothState) {
-            getHandler().post(() -> {
-                if (BluetoothAdapter.STATE_OFF == bluetoothState) {
-                    Log.d(TAG, "onBluetoothStateChanged() : stopSelf");
-                    stopSelf();
-                }
-            });
+            getHandler()
+                    .post(
+                            () -> {
+                                if (BluetoothAdapter.STATE_OFF == bluetoothState) {
+                                    Log.d(TAG, "onBluetoothStateChanged() : stopSelf");
+                                    stopSelf();
+                                }
+                            });
         }
 
         @Override
@@ -647,17 +687,20 @@ public class AudioStreamMediaService extends Service {
                 @NonNull CachedBluetoothDevice cachedDevice,
                 @ConnectionState int state,
                 int bluetoothProfile) {
-            getHandler().post(() -> {
-                if (state == BluetoothAdapter.STATE_DISCONNECTED
-                        && bluetoothProfile == BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT
-                        && mStateByDevice != null) {
-                    mStateByDevice.remove(cachedDevice.getDevice());
-                }
-                if (getDeviceInValidState().isEmpty()) {
-                    Log.d(TAG, "onProfileConnectionStateChanged() : stopSelf");
-                    stopSelf();
-                }
-            });
+            getHandler()
+                    .post(
+                            () -> {
+                                if (state == BluetoothAdapter.STATE_DISCONNECTED
+                                        && bluetoothProfile
+                                                == BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT
+                                        && mStateByDevice != null) {
+                                    mStateByDevice.remove(cachedDevice.getDevice());
+                                }
+                                if (getDeviceInValidState().isEmpty()) {
+                                    Log.d(TAG, "onProfileConnectionStateChanged() : stopSelf");
+                                    stopSelf();
+                                }
+                            });
         }
     }
 
@@ -714,51 +757,78 @@ public class AudioStreamMediaService extends Service {
 
     private void handleOnPlay() {
         if (Flags.audioStreamPlayPauseByModifySource()) {
-            getDeviceInValidState().forEach(device -> {
-                if (mStateByDevice == null || mLocalBtManager == null) {
-                    return;
-                }
-                var state = mStateByDevice.get(device);
-                if (state != PAUSED_BY_RECEIVER
-                        || !mSelectedChannelCacheByDevice.containsKey(device)) {
-                    Log.d(TAG, "onPlay() skipped. Not paused or no channel cache.");
-                    return;
-                }
-                BluetoothUtils.modifySelectedChannelIndex(
-                        mLocalBtManager.getProfileManager(), device, mSourceId,
-                        mSelectedChannelCacheByDevice.get(device), true);
-            });
+            getDeviceInValidState()
+                    .forEach(
+                            device -> {
+                                if (mStateByDevice == null || mLocalBtManager == null) {
+                                    return;
+                                }
+                                var state = mStateByDevice.get(device);
+                                if (state != PAUSED_BY_RECEIVER
+                                        || !mSelectedChannelCacheByDevice.containsKey(device)) {
+                                    Log.d(TAG, "onPlay() skipped. Not paused or no channel cache.");
+                                    return;
+                                }
+                                BluetoothUtils.modifySelectedChannelIndex(
+                                        mLocalBtManager.getProfileManager(),
+                                        device,
+                                        mSourceId,
+                                        mSelectedChannelCacheByDevice.get(device),
+                                        true);
+                            });
             return;
         }
-        getDeviceInValidState().forEach(device -> {
-            Log.d(TAG, "onPlay() setting volume for device : " + device + " volume: "
-                    + mLatestPositiveVolume);
-            setDeviceVolume(device, mLatestPositiveVolume);
-        });
+        getDeviceInValidState()
+                .forEach(
+                        device -> {
+                            Log.d(
+                                    TAG,
+                                    "onPlay() setting volume for device : "
+                                            + device
+                                            + " volume: "
+                                            + mLatestPositiveVolume);
+                            setDeviceVolume(device, mLatestPositiveVolume);
+                        });
     }
 
     private void handleOnPause() {
         if (Flags.audioStreamPlayPauseByModifySource()) {
-            getDeviceInValidState().forEach(device -> {
-                if (mStateByDevice == null || mLocalBtManager == null) {
-                    return;
-                }
-                var state = mStateByDevice.get(device);
-                if (state != STREAMING
-                        || !mSelectedChannelCacheByDevice.containsKey(device)) {
-                    Log.d(TAG, "onPause() skipped. Not streaming or no channel selected: " + state);
-                    return;
-                }
-                BluetoothUtils.modifySelectedChannelIndex(
-                        mLocalBtManager.getProfileManager(), device, mSourceId,
-                        mSelectedChannelCacheByDevice.get(device), false);
-            });
+            getDeviceInValidState()
+                    .forEach(
+                            device -> {
+                                if (mStateByDevice == null || mLocalBtManager == null) {
+                                    return;
+                                }
+                                var state = mStateByDevice.get(device);
+                                if (state != STREAMING
+                                        || !mSelectedChannelCacheByDevice.containsKey(device)) {
+                                    Log.d(
+                                            TAG,
+                                            "onPause() skipped. Not streaming or no channel"
+                                                    + " selected: "
+                                                    + state);
+                                    return;
+                                }
+                                BluetoothUtils.modifySelectedChannelIndex(
+                                        mLocalBtManager.getProfileManager(),
+                                        device,
+                                        mSourceId,
+                                        mSelectedChannelCacheByDevice.get(device),
+                                        false);
+                            });
             return;
         }
-        getDeviceInValidState().forEach(device -> {
-            Log.d(TAG, "onPause() setting volume for device : " + device + " volume: " + 0);
-            setDeviceVolume(device, /* volume= */ 0);
-        });
+        getDeviceInValidState()
+                .forEach(
+                        device -> {
+                            Log.d(
+                                    TAG,
+                                    "onPause() setting volume for device : "
+                                            + device
+                                            + " volume: "
+                                            + 0);
+                            setDeviceVolume(device, /* volume= */ 0);
+                        });
     }
 
     private void setDeviceVolume(BluetoothDevice device, int volume) {
@@ -774,47 +844,44 @@ public class AudioStreamMediaService extends Service {
                         });
     }
 
-    private void cacheSelectedChannelIndex(Set<Integer> selectedChannelIndex,
-            BluetoothDevice device) {
-        if (!selectedChannelIndex.equals(UNKNOWN_CHANNEL)
-                && !selectedChannelIndex.isEmpty()) {
+    private void cacheSelectedChannelIndex(
+            Set<Integer> selectedChannelIndex, BluetoothDevice device) {
+        if (!selectedChannelIndex.equals(UNKNOWN_CHANNEL) && !selectedChannelIndex.isEmpty()) {
             mSelectedChannelCacheByDevice.put(device, selectedChannelIndex);
-            Log.d(TAG, "mSelectedChannelCacheByDevice:"
-                    + mSelectedChannelCacheByDevice);
+            Log.d(TAG, "mSelectedChannelCacheByDevice:" + mSelectedChannelCacheByDevice);
         }
     }
 
     private PlaybackState.Builder createBaseBuilder(
             int state, long actions, boolean showLiveCaption, int liveCaptionIconRes) {
-        PlaybackState.Builder builder = new PlaybackState.Builder()
-                .setState(state, STATIC_PLAYBACK_POSITION, ZERO_PLAYBACK_SPEED)
-                .addCustomAction(
-                        LEAVE_BROADCAST_ACTION,
-                        LEAVE_BROADCAST_TEXT,
-                        R.drawable.ic_clear);
+        PlaybackState.Builder builder =
+                new PlaybackState.Builder()
+                        .setState(state, STATIC_PLAYBACK_POSITION, ZERO_PLAYBACK_SPEED)
+                        .addCustomAction(
+                                LEAVE_BROADCAST_ACTION, LEAVE_BROADCAST_TEXT, R.drawable.ic_clear);
         if (actions != 0) {
             builder.setActions(actions);
         }
         if (showLiveCaption) {
             builder.addCustomAction(
-                    TOGGLE_LIVE_CAPTION_ACTION,
-                    LIVE_CAPTION_TEXT,
-                    liveCaptionIconRes);
+                    TOGGLE_LIVE_CAPTION_ACTION, LIVE_CAPTION_TEXT, liveCaptionIconRes);
         }
         return builder;
     }
 
     private PlaybackState createPlaybackState(int state, long actions) {
-        boolean showLiveCaption = mCaptionController != null
-                && mCaptionController.isCaptioningSupported();
+        boolean showLiveCaption =
+                mCaptionController != null && mCaptionController.isCaptioningSupported();
         int iconRes = 0;
         if (showLiveCaption && mCaptionController != null) {
-            iconRes = mCaptionController.isLiveCaptionEnabled()
-                    ? R.drawable.ic_volume_odi_captions
-                    : R.drawable.ic_volume_odi_captions_disabled;
+            iconRes =
+                    mCaptionController.isLiveCaptionEnabled()
+                            ? R.drawable.ic_volume_odi_captions
+                            : R.drawable.ic_volume_odi_captions_disabled;
         }
         return createBaseBuilder(state, actions, showLiveCaption, iconRes).build();
     }
+
     private boolean isBroadcastSinkProfileEnabled() {
         BluetoothAdapter adapter = BluetoothAdapter.getDefaultAdapter();
         if (adapter == null) {
@@ -823,8 +890,9 @@ public class AudioStreamMediaService extends Service {
         }
         List<Integer> supported = adapter.getSupportedProfiles();
         boolean enabled = supported.contains(BluetoothProfile.LE_AUDIO_BROADCAST_SINK);
-        Log.i(TAG, "isBroadcastSinkProfileEnabled: enabled=" + enabled
-                + ", supported=" + supported);
+        Log.i(
+                TAG,
+                "isBroadcastSinkProfileEnabled: enabled=" + enabled + ", supported=" + supported);
         return enabled;
     }
 
