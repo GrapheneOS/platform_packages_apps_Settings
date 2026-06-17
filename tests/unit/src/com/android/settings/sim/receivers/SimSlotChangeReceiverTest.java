@@ -79,15 +79,18 @@ public class SimSlotChangeReceiverTest {
         when(mockBase.getSystemServiceName(TelephonyManager.class))
                 .thenReturn(Context.TELEPHONY_SERVICE);
         when(mockBase.getSystemService(Context.TELEPHONY_SERVICE)).thenReturn(telephonyManager);
+        when(mockBase.getSystemService(TelephonyManager.class)).thenReturn(telephonyManager);
 
         when(mockBase.getSystemServiceName(SubscriptionManager.class))
                 .thenReturn(Context.TELEPHONY_SUBSCRIPTION_SERVICE);
         when(mockBase.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE))
                 .thenReturn(subscriptionManager);
+        when(mockBase.getSystemService(SubscriptionManager.class)).thenReturn(subscriptionManager);
 
         when(mockBase.getSystemServiceName(EuiccManager.class))
                 .thenReturn(Context.EUICC_SERVICE);
         when(mockBase.getSystemService(Context.EUICC_SERVICE)).thenReturn(euiccManager);
+        when(mockBase.getSystemService(EuiccManager.class)).thenReturn(euiccManager);
 
         ContextWrapper wrapper = new ContextWrapper(mockBase);
         when(mockBase.getApplicationContext()).thenReturn(wrapper);
