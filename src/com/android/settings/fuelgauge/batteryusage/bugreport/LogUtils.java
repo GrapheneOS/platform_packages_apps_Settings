@@ -77,6 +77,27 @@ public final class LogUtils {
         }
     }
 
+    /** Dumps the battery usage slot database to the given {@link PrintWriter}. */
+    public static void dumpBatteryUsageSlotDatabaseHist(Context context, PrintWriter writer) {
+        try {
+            final BatteryUsageSlotDao dao =
+                    BatteryStateDatabase.getInstance(context).batteryUsageSlotDao();
+            writer.println("\n\tBattery Usage Slot TimeZone ID: " + TimeZone.getDefault().getID());
+            writer.println("\n\tBattery Usage Slot DatabaseHistory:");
+            final List<BatteryUsageSlotEntity> entities =
+                    dao.getAllAfterForLog(getLastFullChargeTimestamp(context));
+            dumpListItems(
+                    writer,
+                    entities,
+                    entity ->
+                            BatteryUtils.parseProtoFromString(
+                                    entity.batteryUsageSlot,
+                                    BatteryUsageSlot.getDefaultInstance()));
+        } catch (Exception e) {
+            Log.e(TAG, "failed to run dumpBatteryUsageSlotDatabaseHist()", e);
+        }
+    }
+
     static void dumpAppOptimizationModeEventHist(Context context, PrintWriter writer) {
         writer.println("\n\tApp Optimization Mode Event History:");
         final List<AppOptimizationModeEvent> events =
@@ -130,21 +151,6 @@ public final class LogUtils {
         final List<AppUsageEventEntity> eventList =
                 dao.getAllAfter(Clock.systemUTC().millis() - DUMP_TIME_OFFSET_FOR_ENTRY.toMillis());
         dumpListItems(writer, eventList, event -> event);
-    }
-
-    static void dumpBatteryUsageSlotDatabaseHist(Context context, PrintWriter writer) {
-        final BatteryUsageSlotDao dao =
-                BatteryStateDatabase.getInstance(context).batteryUsageSlotDao();
-        writer.println("\n\tBattery Usage Slot TimeZone ID: " + TimeZone.getDefault().getID());
-        writer.println("\n\tBattery Usage Slot DatabaseHistory:");
-        final List<BatteryUsageSlotEntity> entities =
-                dao.getAllAfterForLog(getLastFullChargeTimestamp(context));
-        dumpListItems(
-                writer,
-                entities,
-                entity ->
-                        BatteryUtils.parseProtoFromString(
-                                entity.batteryUsageSlot, BatteryUsageSlot.getDefaultInstance()));
     }
 
     static void dumpBatteryEventDatabaseHist(Context context, PrintWriter writer) {

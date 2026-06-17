@@ -47,6 +47,9 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 
+import java.io.FileDescriptor;
+import java.io.PrintWriter;
+import java.io.StringWriter;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
@@ -67,6 +70,8 @@ public final class BatteryUsageContentProviderTest {
 
     private Context mContext;
     private BatteryUsageContentProvider mProvider;
+    private PrintWriter mPrintWriter;
+    private StringWriter mStringWriter;
 
     @Mock
     private UserManager mUserManager;
@@ -75,9 +80,12 @@ public final class BatteryUsageContentProviderTest {
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         mContext = spy(ApplicationProvider.getApplicationContext());
+        doReturn(mContext).when(mContext).getApplicationContext();
         when(mContext.getSystemService(UserManager.class)).thenReturn(mUserManager);
         mProvider = new BatteryUsageContentProvider();
         mProvider.attachInfo(mContext, /* info= */ null);
+        mStringWriter = new StringWriter();
+        mPrintWriter = new PrintWriter(mStringWriter);
         BatteryTestUtils.setUpBatteryStateDatabase(mContext);
     }
 
@@ -306,6 +314,39 @@ public final class BatteryUsageContentProviderTest {
         assertThat(cursor3.getCount()).isEqualTo(1);
         cursor3.moveToFirst();
         assertThat(cursor3.getLong(0)).isEqualTo(0);
+    }
+
+    @Test
+    public void dump_nullContext_doesNotDumpBatteryUsageData() {
+        mProvider = new BatteryUsageContentProvider();
+
+        mProvider.dump(FileDescriptor.out, mPrintWriter, new String[] {});
+
+        assertThat(mStringWriter.toString()).isEmpty();
+    }
+
+    @Test
+    public void dump_inWorkProfileMode_doesNotDumpBatteryUsageData() {
+        doReturn(true).when(mUserManager).isManagedProfile();
+        mProvider.dump(FileDescriptor.out, mPrintWriter, new String[] {});
+        assertThat(mStringWriter.toString()).isEmpty();
+    }
+
+    @Test
+    public void dump_inPrivateProfileMode_doesNotDumpBatteryUsageData() {
+        doReturn(true).when(mUserManager).isPrivateProfile();
+        mProvider.dump(FileDescriptor.out, mPrintWriter, new String[] {});
+        assertThat(mStringWriter.toString()).isEmpty();
+    }
+
+    @Test
+    public void dump_inMainProfile_dumpsBatteryUsageSlotData() {
+        mProvider.dump(FileDescriptor.out, mPrintWriter, new String[] {});
+
+        String dumpContent = mStringWriter.toString();
+        assertThat(dumpContent).contains("dump BatteryUsage states:");
+        assertThat(dumpContent).contains("Battery Usage Slot TimeZone ID:");
+        assertThat(dumpContent).contains("Battery Usage Slot DatabaseHistory:");
     }
 
     @Test
