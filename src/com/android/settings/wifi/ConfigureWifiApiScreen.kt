@@ -109,8 +109,8 @@ class ConfigureWifiApiScreen :
             purpose = R.string.wifi_allow_wep_networks_purpose,
             type = AnyBoolean,
         ) {
-            //TODO b/515703123 add sensitivity after review
-            //Network & internet > Internet > Network Preferences > Allow WEP networks
+            sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
+
             precondition(R.string.wifi_allow_wep_networks_precondition) {
                 val wifiManager = context.getSystemService(WifiManager::class.java)!!
                 if (wifiManager.isWepSupported) {

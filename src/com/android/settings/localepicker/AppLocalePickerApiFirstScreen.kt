@@ -26,6 +26,7 @@ import com.android.settings.flags.Flags
 import com.android.settings.localepicker.AppLocalePickerFragment.ARG_PACKAGE_NAME
 import com.android.settings.localepicker.LocaleUtils.canDisplayLocaleUi
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -88,8 +89,7 @@ class AppLocalePickerApiFirstScreen :
                     }
                 },
         ) {
-            //TODO b/515703123 add sensitivity after review
-            // System > Languages & region > App Languages > [Select an App] > [Language selection]
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             get {
                 execute {
                     val localeInfoList =

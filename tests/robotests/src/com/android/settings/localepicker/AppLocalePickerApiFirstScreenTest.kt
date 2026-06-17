@@ -46,6 +46,7 @@ import com.android.settings.testutils.shadow.ShadowActivityManager
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.Parameters
+import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
 import java.util.Locale
 import kotlin.test.assertFailsWith
@@ -312,5 +313,12 @@ class AppLocalePickerApiFirstScreenTest {
             ResolveInfo().apply {
                 activityInfo = ActivityInfo().apply { this.packageName = packageName }
             }
+    }
+
+    @Test
+    fun appLocalePreference_hasCorrectSensitivityLevel() {
+        val screen = AppLocalePickerApiFirstScreen()
+        val preference = screen.preferences.first { it.key == AppLocalePickerApiFirstScreen.KEY_PREFERENCE }
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.REQUIRES_CONFIRMATION)
     }
 }

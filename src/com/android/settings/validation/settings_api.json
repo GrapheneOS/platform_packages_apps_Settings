@@ -2178,7 +2178,7 @@
       "type": "AnyBoolean",
       "purpose": "Allows the device to connect to legacy Wi-Fi networks using the insecure WEP security protocol.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "DeepLinkOnly",
       "get": {
         "permissions": [
           "android.permission.NETWORK_SETTINGS",
@@ -2660,7 +2660,7 @@
       "type": "GeneratedType:default_system_language_description",
       "purpose": "The primary language used by the device, apps, and websites.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": []
@@ -3030,7 +3030,7 @@
       "type": "AnyBoolean",
       "purpose": "Low light mode dims the screen brightness and filters blue light to reduce eye strain in low-light environments.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -3838,7 +3838,7 @@
           "required": false
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -4163,7 +4163,7 @@
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed system gesture which pulls down the top half of the screen",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
