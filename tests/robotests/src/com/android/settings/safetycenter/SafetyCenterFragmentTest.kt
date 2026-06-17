@@ -227,6 +227,7 @@ class SafetyCenterFragmentTest {
 
             onView(isRoot()).perform(swipeUp())
             onView(withText(mApplication.getString(R.string.privacy_sources_title)))
+                .perform(scrollTo())
                 .check(matches(isDisplayed()))
 
             onView(withText(mApplication.getString(R.string.permissions_usage_title)))
@@ -234,9 +235,11 @@ class SafetyCenterFragmentTest {
                 .check(matches(isDisplayed()))
 
             onView(withText(mApplication.getString(R.string.more_security_privacy_category_title)))
+                .perform(scrollTo())
                 .check(matches(isDisplayed()))
 
             onView(withText(mApplication.getString(R.string.more_security_privacy_settings)))
+                .perform(scrollTo())
                 .check(matches(isDisplayed()))
         }
     }
