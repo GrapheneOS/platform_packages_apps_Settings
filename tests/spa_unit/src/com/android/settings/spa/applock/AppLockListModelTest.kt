@@ -115,6 +115,64 @@ class AppLockListModelTest {
     }
 
     @Test
+    fun filter_lockedAtTop_reloadsAppLockEnabledInitiallySnapshot() = runTest {
+        val app =
+            ApplicationInfo().apply {
+                packageName = "com.test"
+                isAppLockSupported = true
+                isAppLockEnabled = false
+            }
+        val record = AppLockRecord(app = app, controller = mock(), lastTimeUsed = 0L)
+        val recordListFlow = flowOf(listOf(record))
+
+        // Initial state load.
+        val initialList =
+            model.filter(flowOf(0), SpinnerItem.LockedAtTop.ordinal, recordListFlow).first()
+        assertThat(initialList[0].isAppLockEnabledInitially).isFalse()
+
+        // Simulate state change (toggle ON).
+        app.isAppLockEnabled = true
+
+        // Simulate filter call when option remains LockedAtTop.
+        val updatedList =
+            model.filter(flowOf(0), SpinnerItem.LockedAtTop.ordinal, recordListFlow).first()
+        assertThat(updatedList[0].isAppLockEnabledInitially).isTrue()
+    }
+
+    @Test
+    fun filter_recentAllOptions_doNotReloadAppLockEnabledInitiallySnapshot() = runTest {
+        val app =
+            ApplicationInfo().apply {
+                packageName = "com.test"
+                isAppLockSupported = true
+                isAppLockEnabled = false
+            }
+        val record = AppLockRecord(app = app, controller = mock(), lastTimeUsed = 0L)
+        val recordListFlow = flowOf(listOf(record))
+
+        // Initial state load.
+        val initialListRecent =
+            model.filter(flowOf(0), SpinnerItem.Recent.ordinal, recordListFlow).first()
+        assertThat(initialListRecent[0].isAppLockEnabledInitially).isFalse()
+
+        val initialListAll =
+            model.filter(flowOf(0), SpinnerItem.All.ordinal, recordListFlow).first()
+        assertThat(initialListAll[0].isAppLockEnabledInitially).isFalse()
+
+        // Simulate state change (toggle ON).
+        app.isAppLockEnabled = true
+
+        // Filter calls under other options should not update the snapshot.
+        val updatedListRecent =
+            model.filter(flowOf(0), SpinnerItem.Recent.ordinal, recordListFlow).first()
+        assertThat(updatedListRecent[0].isAppLockEnabledInitially).isFalse()
+
+        val updatedListAll =
+            model.filter(flowOf(0), SpinnerItem.All.ordinal, recordListFlow).first()
+        assertThat(updatedListAll[0].isAppLockEnabledInitially).isFalse()
+    }
+
+    @Test
     fun getComparator_lockedAtTop_ordersLockedFirst() {
         val entryLocked = createAppEntry(packageName = "com.a", isAppLockEnabled = true)
         val entryNotLocked = createAppEntry(packageName = "com.b", isAppLockEnabled = false)
@@ -136,6 +194,38 @@ class AppLockListModelTest {
 
         assertThat(comparator.compare(entryLabelA, entryLabelB)).isLessThan(0)
         assertThat(comparator.compare(entryLabelB, entryLabelA)).isGreaterThan(0)
+    }
+
+    @Test
+    fun getComparator_lockedAtTop_remainStableWhenAppLockStateChanges() {
+        val appA =
+            ApplicationInfo().apply {
+                packageName = "com.test.stable1"
+                isAppLockSupported = true
+                isAppLockEnabled = false
+            }
+        val recordA = AppLockRecord(app = appA, controller = mock(), lastTimeUsed = 0L)
+
+        // Create another app that was initially App Lock enabled.
+        val appZ =
+            ApplicationInfo().apply {
+                packageName = "com.test.stable2"
+                isAppLockSupported = true
+                isAppLockEnabled = true
+            }
+        val recordZ = AppLockRecord(app = appZ, controller = mock(), lastTimeUsed = 0L)
+
+        // Simulate in-place state change (toggle ON).
+        appA.isAppLockEnabled = true
+
+        val comparator = model.getComparator(SpinnerItem.LockedAtTop.ordinal)
+        val entryA = AppEntry(recordA, "A App", collator.getCollationKey("A App"))
+        val entryZ = AppEntry(recordZ, "Z App", collator.getCollationKey("Z App"))
+
+        // Even though "A App" (entryA) is alphabetically first, since it was initially App Lock
+        // disabled, it should be sorted after "Z App" (entryZ) which was initially App Lock
+        // enabled.
+        assertThat(comparator.compare(entryZ, entryA)).isLessThan(0)
     }
 
     @Test
@@ -200,6 +290,28 @@ class AppLockListModelTest {
         assertThat(model.getGroupTitle(SpinnerItem.LockedAtTop.ordinal, recordAppLockEnabled))
             .isEqualTo(context.getString(R.string.app_lock_locked_header))
         assertThat(model.getGroupTitle(SpinnerItem.LockedAtTop.ordinal, recordAppLockDisabled))
+            .isEqualTo(context.getString(R.string.app_lock_not_locked_header))
+    }
+
+    @Test
+    fun getGroupTitle_lockedAtTop_remainStableWhenAppLockStateChanges() {
+        val appA =
+            ApplicationInfo().apply {
+                packageName = "com.test.stable1"
+                isAppLockSupported = true
+                isAppLockEnabled = false
+            }
+        val recordA = AppLockRecord(app = appA, controller = mock(), lastTimeUsed = 0L)
+
+        // Verify initial state is App Lock disabled.
+        assertThat(model.getGroupTitle(SpinnerItem.LockedAtTop.ordinal, recordA))
+            .isEqualTo(context.getString(R.string.app_lock_not_locked_header))
+
+        // Simulate in-place state change (toggle ON)
+        appA.isAppLockEnabled = true
+
+        // Verify group title remains stable.
+        assertThat(model.getGroupTitle(SpinnerItem.LockedAtTop.ordinal, recordA))
             .isEqualTo(context.getString(R.string.app_lock_not_locked_header))
     }
 
