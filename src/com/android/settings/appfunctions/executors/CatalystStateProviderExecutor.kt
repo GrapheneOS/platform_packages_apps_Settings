@@ -27,6 +27,7 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
+import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.getStorage
 import com.android.settingslib.metadata.PersistentPreference
@@ -296,15 +297,12 @@ class CatalystStateProviderExecutor(
         }
 
         val basicDescription =
-            listOfNotNull(
-                    screenMetaData.getPreferenceScreenTitle(context)?.toString(),
-                    screenMetaData.getPreferencePurpose(context).toString(),
-                    screenMetaData.resolvedAccessAndGetPreconditionsAsString(context, apiContext),
-                    screenMetaData.resolvedSetPreconditionsAsString(context, apiContext),
-                )
-                .filter { it.isNotBlank() }
-                .joinToString(". ")
-                .replace("..", ".")
+            buildDescriptionParagraph(
+                screenMetaData.getPreferenceScreenTitle(context)?.toString(),
+                screenMetaData.getPreferencePurpose(context).toString(),
+                screenMetaData.resolvedAccessAndGetPreconditionsAsString(context, apiContext),
+                screenMetaData.resolvedSetPreconditionsAsString(context, apiContext),
+            )
 
         val keyParameters = screenMetaData.keyParameters
 

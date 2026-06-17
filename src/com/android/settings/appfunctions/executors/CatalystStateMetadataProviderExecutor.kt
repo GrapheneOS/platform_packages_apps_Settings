@@ -28,6 +28,7 @@ import android.util.Log
 import com.android.settings.appfunctions.CatalystConfig
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateMetadataProviderExecutorResult
+import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settingslib.datastore.ApiContext
 import com.android.settingslib.graph.PreferenceGetterFlags
 import com.android.settingslib.graph.proto.PreferenceProto
@@ -124,77 +125,86 @@ class CatalystStateMetadataProviderExecutor(
         val startTimeAll = android.os.SystemClock.elapsedRealtime()
         withTimeoutOrNull(maxExecutionTimeMs) {
             supervisorScope {
-                deferredList = screenKeyList.map { screenKey ->
-                    screenKey to
-                        async {
-                            var executionTime = -1L
-                            try {
-                                semaphore.withPermit {
-                                    val startTime = android.os.SystemClock.elapsedRealtime()
-                                    try {
-                                        withTimeout(perScreenTimeoutMs) {
-                                            try {
-                                                val screenMetadata =
-                                                    PreferenceScreenRegistry
-                                                        .createScreenInstanceForMetadata(
-                                                            context,
-                                                            screenKey,
-                                                            apiContext
-                                                        )
-                                                val result = if (
-                                                    screenMetadata != null &&
-                                                        screenMetadata.isExposable(context) &&
-                                                            screenMetadata.isFlagEnabled(context)
-                                                ) {
-                                                    buildPerScreenDeviceStatesMetadata(screenKey)
-                                                } else {
-                                                    val factory =
+                deferredList =
+                    screenKeyList.map { screenKey ->
+                        screenKey to
+                            async {
+                                var executionTime = -1L
+                                try {
+                                    semaphore.withPermit {
+                                        val startTime = android.os.SystemClock.elapsedRealtime()
+                                        try {
+                                            withTimeout(perScreenTimeoutMs) {
+                                                try {
+                                                    val screenMetadata =
                                                         PreferenceScreenRegistry
-                                                            .preferenceScreenMetadataFactories[
-                                                                screenKey]
-                                                    val isParameterized =
-                                                        factory is
-                                                            PreferenceScreenMetadataParameterizedFactory
-                                                    if (isParameterized) {
-                                                        // Try and build the metadata with no
-                                                        // itemization entries
-                                                        buildPerScreenDeviceStatesMetadata(
-                                                            factory,
-                                                            screenKey,
-                                                        )
-                                                    } else {
-                                                        null
-                                                    }
+                                                            .createScreenInstanceForMetadata(
+                                                                context,
+                                                                screenKey,
+                                                                apiContext,
+                                                            )
+                                                    val result =
+                                                        if (
+                                                            screenMetadata != null &&
+                                                                screenMetadata.isExposable(
+                                                                    context
+                                                                ) &&
+                                                                screenMetadata.isFlagEnabled(
+                                                                    context
+                                                                )
+                                                        ) {
+                                                            buildPerScreenDeviceStatesMetadata(
+                                                                screenKey
+                                                            )
+                                                        } else {
+                                                            val factory =
+                                                                PreferenceScreenRegistry
+                                                                    .preferenceScreenMetadataFactories[
+                                                                        screenKey]
+                                                            val isParameterized =
+                                                                factory is
+                                                                    PreferenceScreenMetadataParameterizedFactory
+                                                            if (isParameterized) {
+                                                                // Try and build the metadata with
+                                                                // no
+                                                                // itemization entries
+                                                                buildPerScreenDeviceStatesMetadata(
+                                                                    factory,
+                                                                    screenKey,
+                                                                )
+                                                            } else {
+                                                                null
+                                                            }
+                                                        }
+                                                    result
+                                                } catch (e: Exception) {
+                                                    Log.e(TAG, "error building $screenKey", e)
+                                                    null
                                                 }
-                                                result
-                                            } catch (e: Exception) {
-                                                Log.e(TAG, "error building $screenKey", e)
-                                                null
                                             }
+                                        } finally {
+                                            executionTime =
+                                                android.os.SystemClock.elapsedRealtime() - startTime
                                         }
-                                    } finally {
-                                        executionTime =
-                                            android.os.SystemClock.elapsedRealtime() - startTime
                                     }
-                                }
-                            } catch (e: TimeoutCancellationException) {
-                                Log.e(TAG, "Timed out building screen: $screenKey", e)
-                                if (logAppFunctionTime) {
-                                    timeLogs[screenKey] = -1L
-                                }
-                                null
-                            } finally {
-                                if (logAppFunctionTime && !timeLogs.containsKey(screenKey)) {
-                                    if (executionTime == -1L) {
-                                        Log.e(TAG, "executionTime is -1 for screen: $screenKey")
+                                } catch (e: TimeoutCancellationException) {
+                                    Log.e(TAG, "Timed out building screen: $screenKey", e)
+                                    if (logAppFunctionTime) {
                                         timeLogs[screenKey] = -1L
-                                    } else {
-                                        timeLogs[screenKey] = executionTime
+                                    }
+                                    null
+                                } finally {
+                                    if (logAppFunctionTime && !timeLogs.containsKey(screenKey)) {
+                                        if (executionTime == -1L) {
+                                            Log.e(TAG, "executionTime is -1 for screen: $screenKey")
+                                            timeLogs[screenKey] = -1L
+                                        } else {
+                                            timeLogs[screenKey] = executionTime
+                                        }
                                     }
                                 }
                             }
-                        }
-                }
+                    }
                 try {
                     deferredList.map { it.second }.awaitAll()
                 } catch (e: Exception) {
@@ -247,7 +257,11 @@ class CatalystStateMetadataProviderExecutor(
             try {
                 res.itemizationTypes.forEach { itemizationTypes[it.key] = it }
             } catch (e: BadParcelableException) {
-                Log.e(TAG, "Failed to read itemizationTypes for a screen result due to IPC failure", e)
+                Log.e(
+                    TAG,
+                    "Failed to read itemizationTypes for a screen result due to IPC failure",
+                    e,
+                )
             }
         }
 
@@ -261,19 +275,23 @@ class CatalystStateMetadataProviderExecutor(
 
     private suspend fun CoroutineScope.buildPerScreenDeviceStatesMetadata(
         parameterizedFactory: PreferenceScreenMetadataParameterizedFactory,
-        screenKey: String
+        screenKey: String,
     ): DeviceStateMetadataProviderExecutorResult? {
         val screenMetadata =
             if (CatalystFlagProviderFactory.catalystUseKeyParameters()) {
                 PreferenceScreenRegistry.createWithKeyParameters(
                     context,
                     screenKey,
-                    parameterizedFactory.parametersSchema.prepareEmpty()
+                    parameterizedFactory.parametersSchema.prepareEmpty(),
                 )
             } else {
                 PreferenceScreenRegistry.create(context, screenKey, Bundle.EMPTY)
             }
-        if (screenMetadata != null && screenMetadata.isExposable(context) && screenMetadata.isFlagEnabled(context)) {
+        if (
+            screenMetadata != null &&
+                screenMetadata.isExposable(context) &&
+                screenMetadata.isFlagEnabled(context)
+        ) {
             val hierarchy = getEnabledPreferencesHierarchy(context, screenMetadata)
             return buildHierarchyMetadata(hierarchy, isParameterized = true)
         }
@@ -302,20 +320,22 @@ class CatalystStateMetadataProviderExecutor(
         hierarchy: Map<PreferenceScreenMetadata, List<PreferenceHierarchyNode>>,
         isParameterized: Boolean,
     ): DeviceStateMetadataProviderExecutorResult {
-        val metadata = hierarchy.map { entry ->
-            val screenMetaData = entry.key
-            val preferencesHierarchy = entry.value
-            buildPerScreenDeviceStatesMetadata(
-                screenMetaData,
-                preferencesHierarchy,
-                isParameterized,
-            )
-        }
+        val metadata =
+            hierarchy.map { entry ->
+                val screenMetaData = entry.key
+                val preferencesHierarchy = entry.value
+                buildPerScreenDeviceStatesMetadata(
+                    screenMetaData,
+                    preferencesHierarchy,
+                    isParameterized,
+                )
+            }
 
         val types = mutableMapOf<String, ItemizationType>()
         hierarchy.values.flatten().forEach { node ->
             (node.metadata as? ApiPreference<*, *>)?.let {
-                types[it.type.toItemizationType(context, apiContext).key] = it.type.toItemizationType(context, apiContext)
+                types[it.type.toItemizationType(context, apiContext).key] =
+                    it.type.toItemizationType(context, apiContext)
             }
         }
         hierarchy.keys.forEach { screenMetaData ->
@@ -383,16 +403,15 @@ class CatalystStateMetadataProviderExecutor(
             // contain a full stop at the end and this joins with
             // the separator
             val hintText =
-                listOfNotNull(
-                        metadata.accessPreconditionsAsString(context),
-                        metadata.getPreconditionsAsString(context),
-                        metadata.setPreconditionsAsString(context),
-                        metadata.setWarningAsString(context),
-                        metadata.stableAccessPreconditionFailuresAsString(context, apiContext),
-                        metadata.stableSetPreconditionFailuresAsString(context, apiContext),
-                    )
-                    .joinToString(separator = "\n")
-                    .replace("..", ".")
+                buildDescriptionParagraph(
+                    metadata.accessPreconditionsAsString(context),
+                    metadata.getPreconditionsAsString(context),
+                    metadata.setPreconditionsAsString(context),
+                    metadata.setWarningAsString(context),
+                    metadata.stableAccessPreconditionFailuresAsString(context, apiContext),
+                    metadata.stableSetPreconditionFailuresAsString(context, apiContext),
+                    separator = "\n",
+                )
             deviceStateItemMetadataList.add(
                 DeviceStateItemMetadata(
                     key = "${screenMetaData.key}/${metadataProto.key}",
@@ -450,21 +469,18 @@ class CatalystStateMetadataProviderExecutor(
 
         return PerScreenMetadata(
             description =
-                (listOfNotNull(
-                        if (shouldIncludeScreenKey()) "[key=${screenMetaData.key}]" else "",
-                        // This is a hack to remove the title from parameterised screens as it may
-                        // contain
-                        // some text referring to that specific parameter which could confuse the
-                        // agent.
-                        if (isParameterized) ""
-                        else screenMetaData.getPreferenceScreenTitle(context)?.toString() ?: "",
-                        screenMetaData.getPreferencePurpose(context),
-                        screenMetaData.accessPreconditionsAsString(context),
-                        screenMetaData.stableAccessPreconditionFailuresAsString(context, apiContext)
-                    )
-                    .filter { it.isNotBlank() }
-                    .joinToString(". ")
-                    .replace("..", ".")),
+                buildDescriptionParagraph(
+                    if (shouldIncludeScreenKey()) "[key=${screenMetaData.key}]" else "",
+                    // This is a hack to remove the title from parameterised screens as it may
+                    // contain
+                    // some text referring to that specific parameter which could confuse the
+                    // agent.
+                    if (isParameterized) ""
+                    else screenMetaData.getPreferenceScreenTitle(context)?.toString() ?: "",
+                    screenMetaData.getPreferencePurpose(context),
+                    screenMetaData.accessPreconditionsAsString(context),
+                    screenMetaData.stableAccessPreconditionFailuresAsString(context, apiContext),
+                ),
             deviceStateItemsMetadata = deviceStateItemMetadataList,
             intentUri = launchingIntent,
 
@@ -583,7 +599,7 @@ class CatalystStateMetadataProviderExecutor(
 
 suspend fun ApiType<*, *>.toItemizationType(
     context: Context,
-    apiContext: ApiContext
+    apiContext: ApiContext,
 ): ItemizationType {
     return ItemizationType(
         key = getKey(),
