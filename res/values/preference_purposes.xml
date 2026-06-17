@@ -1019,6 +1019,7 @@
     <string name="status_bar_agent_task_toggle_purpose" translatable="false">Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.</string>
     <string name="battery_percentage_visibility_toggle_purpose" translatable="false">Control whether the battery percentage text is shown next to the battery icon in the status bar.</string>
     <string name="mute_icon_visibility_toggle_purpose" translatable="false">Control visibility of the mute icon, which indicates if the phone is set to silent or mute.</string>
+    <string name="vibrate_icon_visibility_toggle_purpose" translatable="false">Control visibility of the vibrate icon, which indicates if the phone is set to vibrate mode.</string>
     <!-- Status Bar settings end -->
     <!-- App Pinning Screen API -->
     <string name="screen_pinning_settings_screen_purpose" translatable="false">Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.</string>
