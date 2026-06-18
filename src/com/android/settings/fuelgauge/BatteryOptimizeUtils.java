@@ -178,6 +178,13 @@ public class BatteryOptimizeUtils {
         return isSystemOrDefaultApp(mContext, mPowerAllowListBackend, mPackageName, mUid);
     }
 
+    /** Return {@code true} if this package is system or default active app. */
+    public boolean isSystemOrDefaultApp(boolean refreshList) {
+        if(refreshList)
+            mPowerAllowListBackend.refreshList();
+        return isSystemOrDefaultApp(mContext, mPowerAllowListBackend, mPackageName, mUid);
+    }
+
     /** Return {@code true} if the optimization mode of this package can be changed */
     public boolean isOptimizeModeMutable() {
         return !isDisabledForOptimizeModeOnly() && !isSystemOrDefaultApp();

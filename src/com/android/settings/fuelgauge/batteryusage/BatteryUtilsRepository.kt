@@ -21,6 +21,7 @@ import androidx.annotation.OpenForTesting
 import com.android.settings.api.ApiCache
 import com.android.settings.api.asSettings
 import com.android.settingslib.datastore.ApiContext
+import java.util.concurrent.atomic.AtomicBoolean
 
 
 /**
@@ -34,6 +35,15 @@ open class BatteryUtilsRepository (
     @FuelGaugeInternalApi
     open val batteryDiffDataSinceLastFullCharge = ApiCache("BatteryUtils_getBatteryDiffDataSinceLastFullCharge") {
         batteryUtilsDataSource.getBatteryDiffDataSinceLastFullCharge()
+    }
+
+    private val hasRefreshPowerAllowlistBackendBeenCalled = AtomicBoolean(false)
+
+    @FuelGaugeInternalApi
+    open fun refreshPowerAllowlistBackend() {
+        if(!hasRefreshPowerAllowlistBackendBeenCalled.getAndSet(true)) {
+            batteryUtilsDataSource.refreshPowerAllowlistBackend()
+        }
     }
 }
 

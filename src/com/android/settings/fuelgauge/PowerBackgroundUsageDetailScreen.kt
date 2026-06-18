@@ -28,12 +28,15 @@ import com.android.settings.fuelgauge.PowerBackgroundUsageDetail.EXTRA_LAUNCH_SO
 import com.android.settings.fuelgauge.PowerBackgroundUsageDetail.EXTRA_PACKAGE_NAME
 import com.android.settings.fuelgauge.PowerBackgroundUsageDetail.EXTRA_UID
 import com.android.settings.fuelgauge.PowerBackgroundUsageDetail.LaunchSourceType
+import com.android.settings.fuelgauge.batteryusage.FuelGaugeInternalApi
+import com.android.settings.fuelgauge.batteryusage.asBattery
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
+@OptIn(FuelGaugeInternalApi::class)
 @ProvidePreferenceScreen(PowerBackgroundUsageDetailScreen.KEY, parameterized = true)
 open class PowerBackgroundUsageDetailScreen :
     PowerUsageDetailBaseApiScreen(key = KEY, fragment = PowerBackgroundUsageDetail::class) {
@@ -77,14 +80,16 @@ open class PowerBackgroundUsageDetailScreen :
             get {
                 execute {
                     ensureBatteryOptimizeUtilsInitialized()
-                    val mode = batteryOptimizeUtils.appOptimizationMode
+                    apiContext.asBattery().refreshPowerAllowlistBackend()
+                    val mode = batteryOptimizeUtils.getAppOptimizationMode(false, true)
                     return@execute mode != MODE_RESTRICTED
                 }
             }
             set {
                 execute { allowed ->
                     ensureBatteryOptimizeUtilsInitialized()
-                    val currentMode = batteryOptimizeUtils.appOptimizationMode
+                    apiContext.asBattery().refreshPowerAllowlistBackend()
+                    val currentMode = batteryOptimizeUtils.getAppOptimizationMode(false, true)
                     val targetMode =
                         when (allowed) {
                             false -> MODE_RESTRICTED
