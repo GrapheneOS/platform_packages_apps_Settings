@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility;
 
+import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
@@ -23,15 +24,20 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.view.AccessibilityDelegateCompat;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.CollectionItemInfoCompat;
 import androidx.preference.Preference;
+import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceGroupAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.RecyclerViewAccessibilityDelegate;
 
+import com.android.settings.applications.SpacePreference;
 import com.android.settingslib.widget.IllustrationPreference;
+import com.android.settingslib.widget.LayoutPreference;
 
 /** Utilities for {@code Settings > Accessibility} fragments. */
 public class AccessibilityFragmentUtils {
@@ -46,6 +52,8 @@ public class AccessibilityFragmentUtils {
      * preferences), <=N 'important' rows (image prefs without content descriptions). This
      * is not intended for use with generic {@link RecyclerView}s.
      */
+    // TODO(b/543069859): Remove this custom delegate once TalkBack has a way to handle
+    // getImportantForAccessibilityItemCount() gracefully and standardizes counts generically.
     public static RecyclerView addCollectionInfoToAccessibilityDelegate(RecyclerView recyclerView) {
         final RecyclerViewAccessibilityDelegate delegate =
                 recyclerView.getCompatAccessibilityDelegate();
@@ -53,8 +61,12 @@ public class AccessibilityFragmentUtils {
             // No delegate, so do nothing. This should not occur for real RecyclerViews.
             return recyclerView;
         }
+        final boolean isPc = recyclerView.getContext().getPackageManager()
+                .hasSystemFeature(PackageManager.FEATURE_PC);
         recyclerView.setAccessibilityDelegateCompat(
                 new RvAccessibilityDelegateWrapper(recyclerView, delegate) {
+                    @Nullable private AccessibilityDelegateCompat mItemDelegate;
+
                     @Override
                     public void onInitializeAccessibilityNodeInfo(@NonNull View host,
                             @NonNull AccessibilityNodeInfoCompat info) {
@@ -70,14 +82,87 @@ public class AccessibilityFragmentUtils {
                                 importantCount++;
                             }
                         }
+                        // Only override rowCount/itemCount to importantCount on Desktop
+                        final int count = isPc ? importantCount : visibleCount;
                         info.unwrap().setCollectionInfo(
                                 new AccessibilityNodeInfo.CollectionInfo(
-                                        /*rowCount=*/visibleCount,
+                                        /*rowCount=*/count,
                                         /*columnCount=*/1,
                                         /*hierarchical=*/false,
                                         AccessibilityNodeInfo.CollectionInfo.SELECTION_MODE_SINGLE,
-                                        /*itemCount=*/visibleCount,
+                                        /*itemCount=*/count,
                                         /*importantForAccessibilityItemCount=*/importantCount));
+                    }
+
+                    @Override
+                    @NonNull
+                    public AccessibilityDelegateCompat getItemDelegate() {
+                        // Retain standard handset behavior for non-PC form factors
+                        if (!isPc) {
+                            return super.getItemDelegate();
+                        }
+                        if (mItemDelegate == null) {
+                            final AccessibilityDelegateCompat originalItemDelegate =
+                                    super.getItemDelegate();
+                            mItemDelegate = new AccessibilityDelegateCompat() {
+                                @Override
+                                public void onInitializeAccessibilityNodeInfo(@NonNull View host,
+                                        @NonNull AccessibilityNodeInfoCompat info) {
+                                    originalItemDelegate.onInitializeAccessibilityNodeInfo(
+                                            host, info);
+                                    if (!(recyclerView.getAdapter()
+                                            instanceof final PreferenceGroupAdapter
+                                                    preferenceGroupAdapter)) {
+                                        return;
+                                    }
+                                    final int position = recyclerView.getChildAdapterPosition(host);
+                                    if (position == RecyclerView.NO_POSITION) {
+                                        return;
+                                    }
+                                    final Preference pref =
+                                            preferenceGroupAdapter.getItem(position);
+                                    if (pref == null) {
+                                        return;
+                                    }
+
+                                    if (!isPreferenceImportantToA11y(pref)) {
+                                        info.setCollectionItemInfo(null);
+                                        return;
+                                    }
+
+                                    int importantIndex = 0;
+                                    // Note: Dynamic O(N) iteration is sufficient here
+                                    // as Settings preference lists are typically small.
+                                    // If performance issues arise during future profiling,
+                                    // consider pre-calculating and caching cumulative
+                                    // "important" indices in the adapter or utility
+                                    // whenever the backing data set changes.
+                                    for (int i = 0; i < position; i++) {
+                                        if (isPreferenceImportantToA11y(
+                                                preferenceGroupAdapter.getItem(i))) {
+                                            importantIndex++;
+                                        }
+                                    }
+
+                                    boolean isSelected = false;
+                                    final CollectionItemInfoCompat originalInfo =
+                                            info.getCollectionItemInfo();
+                                    if (originalInfo != null) {
+                                        isSelected = originalInfo.isSelected();
+                                    }
+
+                                    info.setCollectionItemInfo(
+                                            CollectionItemInfoCompat.obtain(
+                                                    /*rowIndex=*/importantIndex,
+                                                    /*rowSpan=*/1,
+                                                    /*columnIndex=*/0,
+                                                    /*columnSpan=*/1,
+                                                    /*heading=*/info.isHeading(),
+                                                    /*selected=*/isSelected));
+                                }
+                            };
+                        }
+                        return mItemDelegate;
                     }
                 });
         return recyclerView;
@@ -93,14 +178,25 @@ public class AccessibilityFragmentUtils {
      */
     @VisibleForTesting
     static boolean isPreferenceImportantToA11y(Preference pref) {
-        if ((pref instanceof IllustrationPreference illustrationPref
-                && TextUtils.isEmpty(illustrationPref.getContentDescription()))
+        if (pref instanceof SpacePreference
+                || (pref instanceof IllustrationPreference illustrationPref
+                        && TextUtils.isEmpty(illustrationPref.getContentDescription()))
                 || pref instanceof PaletteListPreference) {
-            // Illustration preference that is visible but unannounced by accessibility services.
+            // These preferences are blank spacers or decorative illustrations without description.
             return false;
         }
-        // All other preferences from the PreferenceGroupAdapter are important.
+        // Only exclude empty structural categories or layout placeholders.
+        if (pref instanceof PreferenceCategory || pref instanceof LayoutPreference) {
+            if (isBlank(pref.getTitle()) && isBlank(pref.getSummary())) {
+                return false;
+            }
+        }
+        // All other preferences (including active items, headings with titles) are important.
         return true;
+    }
+
+    private static boolean isBlank(CharSequence cs) {
+        return TextUtils.isEmpty(cs) || TextUtils.getTrimmedLength(cs) == 0;
     }
 
     /**
