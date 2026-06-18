@@ -199,57 +199,23 @@ constructor(
     private fun loadAndFilterApps(
         apps: List<ApplicationsState.AppEntry>
     ): List<ApplicationsState.AppEntry> {
-        // Step 1: Load recently used apps that support App Lock.
+        // Step 1: Load recently used apps stats to build a usage map
         val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
         recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
-        val loadedRecentApps = recentAppStatsMixin.recentApps
-        logDebug("loadAndFilterApps: loadedRecentApps count = ${loadedRecentApps.size}")
-
-        val displayAppsList = mutableListOf<ApplicationsState.AppEntry>()
-        // Set of package names of apps already added to the display list, used to prevent duplicate
-        // entries when filling the remaining slots with fallback apps.
-        val recentKeys = mutableSetOf<String>()
-
-        // Step 2: Add recently used apps to the display list. App Lock is only supported for the
-        // primary user/profile, so we only fetch entries for the current user (profiles like work
-        // profile are not supported yet).
-        val myUserId = UserHandle.myUserId()
-        for (statsWrapper in loadedRecentApps) {
-            val pkgName = statsWrapper.mUsageStats.packageName
-            val appEntry = applicationsState.getEntry(pkgName, myUserId) ?: continue
-            if (appEntry.info?.isAppLockSupported != true) continue
-            displayAppsList.add(appEntry)
-            recentKeys.add(pkgName)
-        }
-
-        // Step 3: Fallback if we have fewer than [SHOW_APP_COUNT] recent apps. We fill the
-        // remaining slots with other installed apps supporting App Lock (passed in apps list,
-        // sorted by App Lock enabled state and alphabetically).
-        if (displayAppsList.size < SHOW_APP_COUNT) {
-            for (entry in apps) {
-                val info = entry.info ?: continue
-                if (!info.isAppLockSupported) continue
-                val pkgName = info.packageName
-                // Avoid adding duplicates of apps already added from recents.
-                if (pkgName !in recentKeys) {
-                    displayAppsList.add(entry)
-                    recentKeys.add(pkgName)
-                    if (displayAppsList.size >= SHOW_APP_COUNT) {
-                        break
-                    }
-                }
-            }
-        }
-
-        // Step 4: Sort the final selected apps to ensure App Lock enabled apps are always at the
-        // top, sub-sorted by recency (most recent first), and alphabetically for fallbacks.
         val recentsUsageMap =
-            loadedRecentApps.associate { it.mUsageStats.packageName to it.mUsageStats.lastTimeUsed }
-        return displayAppsList.sortedWith(
-            compareByDescending<ApplicationsState.AppEntry> { it.info.isAppLockEnabled }
-                .thenByDescending { recentsUsageMap[it.info.packageName] ?: 0L }
-                .then(ApplicationsState.ALPHA_COMPARATOR)
-        )
+            recentAppStatsMixin.recentApps.associate {
+                it.mUsageStats.packageName to it.mUsageStats.lastTimeUsed
+            }
+
+        // Step 2: Filter for supported apps, sort them, and take the top SHOW_APP_COUNT
+        return apps
+            .filter { it.info?.isAppLockSupported == true }
+            .sortedWith(
+                compareByDescending<ApplicationsState.AppEntry> { it.info.isAppLockEnabled }
+                    .thenByDescending { recentsUsageMap[it.info.packageName] ?: 0L }
+                    .then(ApplicationsState.ALPHA_COMPARATOR)
+            )
+            .take(SHOW_APP_COUNT)
     }
 
     private fun hideUi() {
