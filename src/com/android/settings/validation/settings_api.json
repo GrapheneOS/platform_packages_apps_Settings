@@ -2154,6 +2154,24 @@
       }
     },
     {
+      "screenKey": "api_button_navigation_settings_page",
+      "prefKey": "button_order",
+      "type": "CustomEnum:com.android.settings.gestures.ButtonNavigationSettingsApiScreen.ButtonNavigationOrder",
+      "purpose": "Allows users to configure the button order displayed on the 3-button navigation bar.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "prefKey": "color_mode",
       "type": "GeneratedType:color_mode_options_purpose",

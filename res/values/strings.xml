@@ -16047,4 +16047,9 @@
     <string name="sim_security_category_title">SIM security</string>
     <!-- Summary for SIM protection preference under SIM security category [CHAR LIMIT=NONE] -->
     <string name="sim_protection_preference_summary">You can require a PIN to unlock your SIM when it\u2019s removed from this device</string>
+
+    <!-- 3 Button Order Options start -->
+    <string name="button_order_option_back_home_recents">Back, Home, Recents.</string>
+    <string name="button_order_option_recents_home_back">Recents, Home, Back.</string>
+    <!-- 3 Button Order Options end -->
 </resources>
