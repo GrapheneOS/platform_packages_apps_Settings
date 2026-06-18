@@ -18,13 +18,6 @@ flag {
 }
 
 flag {
-  name: "catalyst_timing_controls_screen"
-  namespace: "accessibility"
-  description: "Migrate timing controls screen to Catalyst infrastructure"
-  bug: "440381971"
-}
-
-flag {
   name: "enable_a11y_menu_survey"
   namespace: "accessibility"
   description: "Allows a11y menu users to take survey."

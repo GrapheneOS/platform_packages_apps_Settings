@@ -17,19 +17,17 @@
 package com.android.settings.accessibility.timingcontrols.ui
 
 import android.app.settings.SettingsEnums
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.TapAssistanceFragment
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
+import org.junit.runner.RunWith
 
 /** Test for [TimingControlsScreen]. */
-class TimingControlsScreenTest : SettingsCatalystTestCase() {
-    override val flagName: String
-        get() = Flags.FLAG_CATALYST_TIMING_CONTROLS_SCREEN
-
-    override val preferenceScreenCreator = TimingControlsScreen()
+@RunWith(AndroidJUnit4::class)
+class TimingControlsScreenTest {
+    private val preferenceScreenCreator = TimingControlsScreen()
 
     @Test
     fun verifyTitleResource() {
