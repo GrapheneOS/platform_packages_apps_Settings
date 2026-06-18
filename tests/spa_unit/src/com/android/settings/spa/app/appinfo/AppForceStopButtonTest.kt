@@ -41,6 +41,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.anyString
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
@@ -105,7 +106,7 @@ class AppForceStopButtonTest {
             on { isPackageStateProtected(PACKAGE_NAME, UserHandle.getUserId(UID)) } doReturn false
         }
         mockDevicePolicyManager.stub {
-            on { getEnforcingAdminsForPolicy(any(), anyInt()) } doReturn PolicyEnforcementInfo(
+            on { getEnforcingAdminsForPolicy(anyString(), anyInt()) } doReturn PolicyEnforcementInfo(
                 emptyList<EnforcingAdmin>()
             )
         }
