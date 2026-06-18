@@ -1041,5 +1041,5 @@
     <string name="contacts_search_purpose" translatable="false">Whether work apps should show up alongside personal apps in the search functionality.</string>
     <string name="contacts_search_preference_availability" translatable="false">Whether the functionality of work apps showing up in search is available or not.</string>
     <string name="contacts_search_set_precondition" translatable="false">Requirements for toggling whether work apps show up in personal apps search.</string>
-
+    <string name="auto_rotate_preference_purpose" translatable="false">Whether automatic screen rotation is enabled.</string>
 </resources>

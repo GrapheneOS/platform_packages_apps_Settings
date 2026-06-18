@@ -15,11 +15,15 @@
  */
 package com.android.settings.display
 
+import android.Manifest.permission.WRITE_SETTINGS
+import com.android.internal.view.RotationPolicy
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SmartAutoRotateApiScreen.KEY)
@@ -32,6 +36,27 @@ class SmartAutoRotateApiScreen :
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
+
+        preference(
+            key = "auto_rotate",
+            purpose = R.string.auto_rotate_preference_purpose,
+            type = AnyBoolean,
+        ) {
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            flag { Flags.catalystMigration26q3() }
+
+            get {
+                execute {
+                    !RotationPolicy.isRotationLocked(context)
+                }
+            }
+            set {
+                permissions(WRITE_SETTINGS)
+                execute { value ->
+                    RotationPolicy.setRotationLock(context, !value, "SmartAutoRotateApiScreen")
+                }
+            }
+        }
     }
 
     companion object {
