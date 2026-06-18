@@ -22,10 +22,12 @@ import android.os.UserManager
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.google.common.truth.Truth.assertThat
@@ -140,12 +142,22 @@ class AppLockPageProviderTest {
         whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
         AppLockAuthTracker.isAuthed = true
 
+        val testLifecycleOwner = TestLifecycleOwner(Lifecycle.State.RESUMED)
         composeTestRule.setContent {
-            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+            CompositionLocalProvider(
+                LocalContext provides context,
+                LocalLifecycleOwner provides testLifecycleOwner,
+            ) {
+                AppLockListPage()
+            }
         }
+        composeTestRule.waitForIdle()
 
-        // Simulate Back press by finishing the activity on main thread
-        composeTestRule.activityRule.scenario.onActivity { it.finish() }
+        // Mock finishing on our context activity so the observer sees it immediately
+        doReturn(true).whenever(context as ComponentActivity).isFinishing
+
+        // Trigger ON_STOP on our isolated lifecycle owner
+        testLifecycleOwner.handleLifecycleEvent(Lifecycle.Event.ON_STOP)
         composeTestRule.waitForIdle()
 
         assertThat(AppLockAuthTracker.isAuthed).isTrue()
