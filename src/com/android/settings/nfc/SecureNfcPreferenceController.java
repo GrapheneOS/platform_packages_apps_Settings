@@ -58,7 +58,7 @@ public class SecureNfcPreferenceController extends TogglePreferenceController
 
     @Override
     public void updateState(Preference preference) {
-        if (isNfcUserChangeRestricted() || !mNfcAdapter.isEnabled()) {
+        if (isNfcUserChangeRestricted() || !mNfcAdapter.isEnabled() || mUserManager.isGuestUser()) {
             preference.setEnabled(false);
         } else {
             preference.setEnabled(true);
