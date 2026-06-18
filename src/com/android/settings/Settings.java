@@ -182,7 +182,6 @@ public class Settings extends SettingsActivity {
             super(AppInfoStorageScreen.KEY, AppStorageSettings.class);
         }
     }
-    public static class ManageAssistActivity extends SettingsActivity { /* empty */ }
     public static class HighPowerApplicationsActivity extends SettingsActivity { /* empty */ }
     public static class BackgroundCheckSummaryActivity extends SettingsActivity { /* empty */ }
     public static class StorageUseActivity extends SettingsActivity { /* empty */ }

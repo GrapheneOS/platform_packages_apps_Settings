@@ -61,7 +61,6 @@ import com.android.settings.applications.appinfo.MediaManagementAppsDetails;
 import com.android.settings.applications.appinfo.TurnScreenOnDetails;
 import com.android.settings.applications.appinfo.WriteSettingsDetails;
 import com.android.settings.applications.appops.BackgroundCheckSummary;
-import com.android.settings.applications.assist.ManageAssist;
 import com.android.settings.applications.contacts.ContactsStorageSettings;
 import com.android.settings.applications.manageapplications.ManageApplications;
 import com.android.settings.applications.managedomainurls.ManageDomainUrls;
@@ -267,7 +266,6 @@ public class SettingsGateway {
             ManageApplications.class.getName(),
             AppStorageSettings.class.getName(),
             FirmwareVersionSettings.class.getName(),
-            ManageAssist.class.getName(),
             ProcessStatsUi.class.getName(),
             NotificationStation.class.getName(),
             LocationSettings.class.getName(),

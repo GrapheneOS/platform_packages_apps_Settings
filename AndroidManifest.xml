@@ -1372,21 +1372,6 @@
                        android:value="@string/menu_key_system"/>
         </activity>
 
-        <activity
-            android:name="Settings$ManageAssistActivity"
-            android:exported="true"
-            android:label="@string/assist_and_voice_input_title"
-            android:featureFlag="!android.permission.flags.assist_settings_privacy_improvements_enabled">
-            <intent-filter android:priority="1">
-                <action android:name="android.settings.VOICE_INPUT_SETTINGS" />
-                <category android:name="android.intent.category.BROWSABLE" />
-                <category android:name="android.intent.category.DEFAULT" />
-            </intent-filter>
-            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
-                android:value="com.android.settings.applications.assist.ManageAssist" />
-            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
-                       android:value="@string/menu_key_apps"/>
-        </activity>
 
         <activity android:name="Settings$KeyboardLayoutPickerActivity"
             android:label="@string/keyboard_layout_picker_title"
