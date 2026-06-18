@@ -19,10 +19,13 @@ package com.android.settings.binarytransparency
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
+import android.view.View
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
+import androidx.fragment.app.FragmentManager
 import com.android.settings.R
 import com.android.settings.SetupWizardUtils
+import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.util.ThemeHelper
 import java.util.HashMap
 
@@ -54,6 +57,26 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
     var scannedInformation: String = ""
     var buildInformation: Map<AttestationUtils.AttestedBuildInformation, String?> = emptyMap()
 
+    private val fragmentLifecycleCallbacks =
+        object : FragmentManager.FragmentLifecycleCallbacks() {
+            override fun onFragmentViewCreated(
+                fm: FragmentManager,
+                f: Fragment,
+                v: View,
+                savedInstanceState: Bundle?,
+            ) {
+                super.onFragmentViewCreated(fm, f, v, savedInstanceState)
+                val glifLayout = v.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                if (glifLayout != null) {
+                    val headerText = glifLayout.headerText
+                    if (!headerText.isNullOrEmpty()) {
+                        setTitle(headerText)
+                        v.accessibilityPaneTitle = headerText
+                    }
+                }
+            }
+        }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         if (ThemeHelper.shouldApplyGlifExpressiveStyle(applicationContext)) {
             ThemeHelper.trySetSuwTheme(this)
@@ -69,6 +92,8 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
         if (action == Intent.ACTION_VIEW && uri != null) {
             scannedInformation = uri.toString()
         }
+
+        supportFragmentManager.registerFragmentLifecycleCallbacks(fragmentLifecycleCallbacks, true)
 
         if (savedInstanceState == null) {
             val fragment =
@@ -102,6 +127,11 @@ class VerifyAnotherDeviceActivity : FragmentActivity() {
             BUILD_INFORMATION_KEY,
             HashMap<AttestationUtils.AttestedBuildInformation, String>(buildInformation),
         )
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        supportFragmentManager.unregisterFragmentLifecycleCallbacks(fragmentLifecycleCallbacks)
     }
 
     fun showStep(step: Step) {
