@@ -114,6 +114,7 @@ class AppLockControllerTest {
         verify(repository).addListener(eq(app.packageName), listenerCaptor.capture())
 
         instrumentation.runOnMainSync { listenerCaptor.firstValue.onAppLockEnabledChanged(true) }
+        instrumentation.waitForIdleSync()
 
         verify(observer).onChanged(true)
 
