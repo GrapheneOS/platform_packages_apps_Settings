@@ -33,10 +33,10 @@ import android.widget.Toolbar;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.FragmentActivity;
+import androidx.window.WindowSdkExtensions;
 import androidx.window.embedding.ActivityEmbeddingController;
 import androidx.window.embedding.ActivityEmbeddingOptions;
 import androidx.window.embedding.ActivityStack;
-import androidx.window.WindowSdkExtensions;
 
 import com.android.settings.R;
 import com.android.settings.Utils;
@@ -129,13 +129,9 @@ public interface SearchFeatureProvider {
         // Set a component name since activity embedding requires a component name for
         // registering a rule.
         intent.setComponent(searchComponentName);
-        if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(context)
-                && ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)) {
-            ActivityEmbeddingRulesController.registerTwoPanePairRuleForSearchInPrimaryPane(
-                    context,
-                    searchComponentName,
-                    null /* secondaryIntentAction */);
-        } else {
+        // When "Search in Primary Pane" is enabled, search will be in the primary pane,
+        // same as the homepage, so we don't need to register a pair rule here.
+        if (!ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)) {
             ActivityEmbeddingRulesController.registerTwoPanePairRuleForSettingsHome(
                     context,
                     searchComponentName,
