@@ -3620,6 +3620,8 @@
     <!-- The title for the second SIM card slot preference. [CHAR LIMIT=NONE] -->
     <string name="second_sim_card_slot_title">Second SIM card slot</string>
 
+    <!-- Text for the toast informing the user the SIM PIN was successfully reset to the previous PIN. [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_reset_to_original_success">SIM PIN reset to previous PIN</string>
 
     <!-- Title asking user if they wish to change the default sim for cellular data.  [CHAR LIMIT=40] -->
     <string name="sim_change_data_title">

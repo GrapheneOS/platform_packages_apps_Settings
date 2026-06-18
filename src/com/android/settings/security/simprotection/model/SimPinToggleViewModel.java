@@ -24,6 +24,7 @@ import android.security.Flags;
 import android.telephony.PinResult;
 import android.telephony.TelephonyManager;
 import android.util.Log;
+import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -32,6 +33,7 @@ import androidx.lifecycle.AndroidViewModel;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
+import com.android.settings.R;
 import com.android.settings.security.simprotection.AutoManagedSimPinHelper;
 
 import com.google.common.util.concurrent.FutureCallback;
@@ -318,6 +320,9 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                             @Override
                             public void onResult(Void result) {
                                 Log.d(TAG, "Unenrollment successful.");
+                                Toast.makeText(getApplication(),
+                                        R.string.sim_pin_reset_to_original_success,
+                                        Toast.LENGTH_LONG).show();
                                 finishFlow();
                             }
 
