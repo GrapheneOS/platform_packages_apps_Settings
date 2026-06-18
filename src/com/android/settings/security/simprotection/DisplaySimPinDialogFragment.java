@@ -18,8 +18,11 @@ package com.android.settings.security.simprotection;
 
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
-import android.content.DialogInterface;
 import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -32,17 +35,16 @@ import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
  * Dialog fragment for showing the generated SIM PIN to the user (the user needs this PIN to use the
  * SIM on other devices).
  */
-public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment
-        implements DialogInterface.OnClickListener {
-    private boolean mSuccess;
-    private String mPin;
+public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
+    private String mTitle;
+    private String mMessage;
 
-    static DisplaySimPinDialogFragment newInstance(boolean success, String pin) {
+    static DisplaySimPinDialogFragment newInstance(String title, String message) {
         DisplaySimPinDialogFragment f = new DisplaySimPinDialogFragment();
 
         Bundle args = new Bundle();
-        args.putBoolean("success", success);
-        args.putString("pin", pin);
+        args.putString("title", title);
+        args.putString("message", message);
         f.setArguments(args);
 
         return f;
@@ -53,32 +55,26 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment
         super.onCreate(savedInstanceState);
 
         Bundle args = getArguments();
-        mSuccess = args.getBoolean("success");
-        mPin = args.getString("pin");
+        mTitle = args.getString("title");
+        mMessage = args.getString("message");
     }
 
     @Override
     public @NonNull Dialog onCreateDialog(@Nullable Bundle savedInstanceState) {
-        String message = null;
-        if (mSuccess) {
-            message = getContext().getString(R.string.sim_platform_managed_pin_value, mPin);
-        } else {
-            message =
-                    getContext()
-                            .getResources()
-                            .getString(R.string.sim_platform_managed_pin_failure);
-        }
-        return new AlertDialog.Builder(getActivity())
-                .setTitle(R.string.sim_display_platform_managed_pin)
-                .setMessage(message)
-                .setCancelable(false)
-                .setPositiveButton(com.android.internal.R.string.ok, this)
-                .create();
-    }
+        View view = LayoutInflater.from(requireContext())
+                .inflate(R.layout.dialog_sim_pin_display, null);
+        TextView titleView = view.findViewById(R.id.dialog_title);
+        TextView messageView = view.findViewById(R.id.dialog_message);
+        Button okButton = view.findViewById(R.id.ok_button);
 
-    @Override
-    public void onClick(DialogInterface dialog, int which) {
-        dismiss();
+        titleView.setText(mTitle);
+        messageView.setText(mMessage);
+        okButton.setOnClickListener(v -> dismiss());
+
+        return new AlertDialog.Builder(requireActivity())
+                .setView(view)
+                .setCancelable(false)
+                .create();
     }
 
     @Override

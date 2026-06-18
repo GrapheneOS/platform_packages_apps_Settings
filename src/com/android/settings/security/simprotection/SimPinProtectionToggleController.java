@@ -429,8 +429,11 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
     private void showGeneratedPinDialog(String generatedPin) {
         if (mFragment != null && generatedPin != null) {
+            String title = mContext.getString(R.string.sim_display_platform_managed_pin);
+            String message = mContext.getString(
+                    R.string.sim_platform_managed_pin_value, generatedPin);
             DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(true, generatedPin);
+                    DisplaySimPinDialogFragment.newInstance(title, message);
             df.showNow(mFragment.getChildFragmentManager(), "PinShow");
         }
     }

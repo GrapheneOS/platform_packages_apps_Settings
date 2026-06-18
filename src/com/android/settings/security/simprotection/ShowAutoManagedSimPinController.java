@@ -21,6 +21,7 @@ import static com.google.common.base.Preconditions.checkNotNull;
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
 import android.os.OutcomeReceiver;
+import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.util.Log;
@@ -31,6 +32,7 @@ import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 
 /**
@@ -44,8 +46,10 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
     private static final String FRAGMENT_TAG = "PinShow";
 
     private TelephonyManager mTelephonyManager;
+    private SubscriptionManager mSubscriptionManager;
 
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+    private int mSlotIndex = 0;
 
     @Nullable private Fragment mFragment;
 
@@ -57,6 +61,7 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
             @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
         mTelephonyManager = context.getSystemService(TelephonyManager.class);
+        mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(mContext);
     }
 
@@ -102,6 +107,7 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
 
     /** Initializes the controller with the sim slot and the parent fragment. */
     public void init(int slotIndex, Fragment fragment) {
+        mSlotIndex = slotIndex;
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
     }
@@ -130,13 +136,25 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
         mAutoManagedSimPinHelper.showAuthenticationPromptForCallback(authenticationCallback);
     }
 
+    private String getCarrierName() {
+        SubscriptionInfo info = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
+        CharSequence displayName =
+                AutoManagedSimPinHelper.getSubscriptionName(mContext, info, mSlotIndex);
+        return displayName != null ? displayName.toString() : "";
+    }
+
     private class GetAutoManagedPinReceiver
             implements OutcomeReceiver<String, TelephonyManager.SimAutoPinManagementException> {
         private GetAutoManagedPinReceiver() {}
 
         @Override
         public void onResult(String result) {
-            DisplaySimPinDialogFragment df = DisplaySimPinDialogFragment.newInstance(true, result);
+            String title = mContext.getString(
+                    R.string.sim_view_platform_managed_pin_title, getCarrierName());
+            String message = mContext.getString(
+                    R.string.sim_view_platform_managed_pin_value, result);
+            DisplaySimPinDialogFragment df =
+                    DisplaySimPinDialogFragment.newInstance(title, message);
 
             if (mFragment != null) {
                 df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
@@ -146,7 +164,12 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
         @Override
         public void onError(@NonNull TelephonyManager.SimAutoPinManagementException error) {
             Log.w(TAG, "Failure getting PIN: " + error);
-            DisplaySimPinDialogFragment df = DisplaySimPinDialogFragment.newInstance(false, "");
+
+            String title = mContext.getString(
+                    R.string.sim_view_platform_managed_pin_title, getCarrierName());
+            String message = mContext.getString(R.string.sim_platform_managed_pin_failure);
+            DisplaySimPinDialogFragment df =
+                    DisplaySimPinDialogFragment.newInstance(title, message);
             if (mFragment != null) {
                 df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
             }
