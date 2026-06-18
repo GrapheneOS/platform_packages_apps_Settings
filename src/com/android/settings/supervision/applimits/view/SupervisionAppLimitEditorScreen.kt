@@ -240,8 +240,6 @@ open class SupervisionAppLimitEditorScreen :
                     +SupervisionAppLimitEditorAllowSwitchPreference()
                     +SupervisionAppLimitEditorAppBlockedTextPreference()
                 }
-            +SupervisionAppLimitEditorAllowSwitchPreference()
-            +SupervisionAppLimitEditorAppBlockedTextPreference()
             +SupervisionAppLimitEditorAppDetailsPreference()
             +UntitledPreferenceCategoryMetadata(
                 key = FOOTER_CATEGORY_KEY,
