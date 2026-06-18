@@ -3573,6 +3573,10 @@
     <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings.</string>
     <!-- Dialog for showing the platform-managed PIN, text when there's a failure. [CHAR LIMIT=NONE] -->
     <string name="sim_platform_managed_pin_failure">Failed getting PIN</string>
+    <!-- Dialog for viewing the platform-managed PIN, title. [CHAR LIMIT=40] -->
+    <string name="sim_view_platform_managed_pin_title"><xliff:g id="carrier_name" example="Verizon">%1$s</xliff:g> SIM PIN</string>
+    <!-- Dialog for viewing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
+    <string name="sim_view_platform_managed_pin_value">PIN: <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>\n\nDon\u2019t share this PIN with anyone.</string>
     <!-- Automatic SIM card lock protection screen, preference summary when nothing is set. [CHAR LIMIT=NONE] -->
     <string name="sim_choose_protection_mode_title">Require PIN to use phone</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is platform-managed. [CHAR LIMIT=NONE] -->
