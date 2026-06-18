@@ -15504,6 +15504,12 @@
     <string name="supervision_app_store_filters_zero_state_summary">App store filters for content are unavailable because there are no app stores enabled on this device. To set content filters, re-enable app stores in Settings &gt; Apps</string>
     <!-- Title for app limits entry [CHAR LIMIT=60] -->
     <string name="supervision_manage_all_apps_title">App limits</string>
+    <!-- Summary for app limits entry when at least one app is blocked or has a time limit set [CHAR LIMIT=40] -->
+    <string name="supervision_app_limits_summary_with_limits">App limits set</string>
+    <!-- Summary for app limits entry when no apps are blocked or have a time limit set [CHAR LIMIT=40] -->
+    <string name="supervision_app_limits_summary_no_limits">None</string>
+    <!-- Summary for app limits entry when supervision is disabled [CHAR LIMIT=40] -->
+    <string name="supervision_app_limits_summary_supervision_disabled">Block apps &amp; set limits</string>
     <!-- Title for supervision app sorting option to sort apps by name. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_sort_by_name">Name</string>
     <!-- Title for supervision app sorting option to sort apps by recently installed. [CHAR LIMIT=30] -->
