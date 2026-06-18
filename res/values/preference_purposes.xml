@@ -536,6 +536,9 @@
     <string name="supervision_app_limit_editor_allow_switch_purpose" translatable="false">supervision_app_limit_editor_allow_switch</string>
     <string name="supervision_app_limit_editor_app_blocked_text_purpose" translatable="false">supervision_app_limit_editor_app_blocked_text</string>
     <string name="supervision_app_limit_editor_app_details_purpose" translatable="false">supervision_app_limit_editor_app_details</string>
+    <string name="supervision_app_limit_editor_allow_switch_category_purpose" translatable="false">Category grouping the allow switch and text explaining that the app is currently blocked.</string>
+    <string name="supervision_app_limit_editor_footer_category_purpose" translatable="false">Category grouping the footer preference.</string>
+    <string name="supervision_app_limit_editor_footer_purpose" translatable="false">Footer text indicating that changes only apply to this device</string>
     <string name="delete_pin_group_purpose" translatable="false">delete_pin_group</string>
     <string name="pin_management_footer_purpose" translatable="false">pin_management_footer</string>
     <string name="pin_management_group_purpose" translatable="false">pin_management_group</string>

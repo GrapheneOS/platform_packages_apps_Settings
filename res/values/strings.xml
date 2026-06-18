@@ -15550,6 +15550,8 @@
     <string name="supervision_app_blocking_dialog_cancel">Cancel</string>
     <!-- Title for app details entry in app limit editor screen [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_app_details_title">App details</string>
+    <!-- Title for app limit editor footer [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_footer_title">Changes to these app settings apply only to this device</string>
     <!-- Title for web content filters entry [CHAR LIMIT=60] [BACKUP_MESSAGE_ID=2412562442507104921] -->
     <string name="supervision_web_content_filters_title">Web content filters</string>
     <!-- Search keywords for web content filters entry [CHAR LIMIT=NONE] -->
