@@ -32,12 +32,12 @@ import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.anyLong;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.when;
 import static org.mockito.kotlin.VerificationKt.times;
 
@@ -137,8 +137,7 @@ public class AudioStreamMediaServiceTest {
     @Mock private VolumeControlProfile mVolumeControlProfile;
     @Mock private CachedBluetoothDevice mCachedBluetoothDevice;
     @Mock private BluetoothDevice mDevice;
-    @Mock
-    private BluetoothDevice mDevice2;
+    @Mock private BluetoothDevice mDevice2;
     @Mock private ISession mISession;
     @Mock private ISessionController mISessionController;
     @Mock private PackageManager mPackageManager;
@@ -185,10 +184,12 @@ public class AudioStreamMediaServiceTest {
                 .thenReturn(mVolumeControlProfile);
         when(mLocalBluetoothProfileManager.getLeAudioBroadcastAssistantProfile())
                 .thenReturn(mLeBroadcastAssistant);
-        when(mHandler.post(any(Runnable.class))).thenAnswer(invocation -> {
-            ((Runnable) invocation.getArgument(0)).run();
-            return null;
-        });
+        when(mHandler.post(any(Runnable.class)))
+                .thenAnswer(
+                        invocation -> {
+                            ((Runnable) invocation.getArgument(0)).run();
+                            return null;
+                        });
         when(mHandler.getLooper()).thenReturn(Looper.getMainLooper());
         mAudioStreamMediaService = spy(new AudioStreamMediaService());
         doReturn(mHandler).when(mAudioStreamMediaService).getHandler();
@@ -303,14 +304,16 @@ public class AudioStreamMediaServiceTest {
     public void onStartCommand_metadataNull_fallsBackToProgramInfo() {
         mAudioStreamMediaService.onCreate();
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(null);
-        doReturn("Listening now").when(mAudioStreamMediaService)
+        doReturn("Listening now")
+                .when(mAudioStreamMediaService)
                 .getString(com.android.settings.R.string.audio_streams_listening_now);
 
         String programInfo = PROGRAM_INFO;
         Intent intent = new Intent();
-        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
-                        new HashSet<>(List.of(1))));
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
 
         mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
 
@@ -339,9 +342,10 @@ public class AudioStreamMediaServiceTest {
 
         String programInfo = PROGRAM_INFO;
         Intent intent = new Intent();
-        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
-                        new HashSet<>(List.of(1))));
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
 
         mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
 
@@ -370,9 +374,10 @@ public class AudioStreamMediaServiceTest {
 
         String programInfo = PROGRAM_INFO;
         Intent intent = new Intent();
-        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
-                        new HashSet<>(List.of(1))));
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
 
         mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
 
@@ -387,8 +392,7 @@ public class AudioStreamMediaServiceTest {
         ArgumentCaptor<Bundle> extrasCaptor = ArgumentCaptor.forClass(Bundle.class);
         verify(mISession).setExtras(extrasCaptor.capture());
         Bundle capturedExtras = extrasCaptor.getValue();
-        assertThat(capturedExtras.getString(EXTRA_BROADCAST_NAME))
-                .isEqualTo(BROADCAST_NAME);
+        assertThat(capturedExtras.getString(EXTRA_BROADCAST_NAME)).isEqualTo(BROADCAST_NAME);
     }
 
     @Test
@@ -398,14 +402,16 @@ public class AudioStreamMediaServiceTest {
         when(metadata.getBroadcastId()).thenReturn(1);
         when(metadata.getBroadcastName()).thenReturn(BROADCAST_NAME);
         when(mLeBroadcastAssistant.getSourceMetadata(any(), anyInt())).thenReturn(metadata);
-        doReturn("Listening now").when(mAudioStreamMediaService)
+        doReturn("Listening now")
+                .when(mAudioStreamMediaService)
                 .getString(com.android.settings.R.string.audio_streams_listening_now);
 
         String programInfo = "";
         Intent intent = new Intent();
-        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, programInfo, STREAMING,
-                        new HashSet<>(List.of(1))));
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, programInfo, STREAMING, new HashSet<>(List.of(1))));
 
         mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
 
@@ -420,8 +426,7 @@ public class AudioStreamMediaServiceTest {
         ArgumentCaptor<Bundle> extrasCaptor = ArgumentCaptor.forClass(Bundle.class);
         verify(mISession).setExtras(extrasCaptor.capture());
         Bundle capturedExtras = extrasCaptor.getValue();
-        assertThat(capturedExtras.getString(EXTRA_BROADCAST_NAME))
-                .isEqualTo(BROADCAST_NAME);
+        assertThat(capturedExtras.getString(EXTRA_BROADCAST_NAME)).isEqualTo(BROADCAST_NAME);
 
         ArgumentCaptor<Notification> notificationCapture =
                 ArgumentCaptor.forClass(Notification.class);
@@ -692,11 +697,10 @@ public class AudioStreamMediaServiceTest {
                 .isEqualTo(DEFAULT_BROADCAST_NAME);
     }
 
-
     @Test
     public void onStartCommand_decryptionFailed_stopSelf() {
-        Intent intent = setupReceiveDataIntent(1, mDevice, DECRYPTION_FAILED,
-                new HashSet<>(List.of(-1)));
+        Intent intent =
+                setupReceiveDataIntent(1, mDevice, DECRYPTION_FAILED, new HashSet<>(List.of(-1)));
         mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
 
         verify(mAudioStreamMediaService).stopSelf();
@@ -710,8 +714,8 @@ public class AudioStreamMediaServiceTest {
         Intent intent2 = setupReceiveDataIntent(1, mDevice2, PAUSED, new HashSet<>(List.of(2)));
         mAudioStreamMediaService.onStartCommand(intent2, /* flags= */ 0, /* startId= */ 0);
 
-        ArgumentCaptor<Notification> notificationCapture = ArgumentCaptor.forClass(
-                Notification.class);
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
         verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
         var notification = notificationCapture.getValue();
         assertThat(notification.getSmallIcon()).isNotNull();
@@ -724,12 +728,12 @@ public class AudioStreamMediaServiceTest {
         var device2State = mAudioStreamMediaService.mStateByDevice.get(mDevice2);
         assertThat(device2State).isNotNull();
         assertThat(device2State).isEqualTo(PAUSED);
-        var device1ToSelectedChannel = mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(
-                mDevice);
+        var device1ToSelectedChannel =
+                mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(mDevice);
         assertThat(device1ToSelectedChannel).isNotNull();
         assertThat(device1ToSelectedChannel).isEqualTo(new HashSet<>(List.of(1)));
-        var device2ToSelectedChannel = mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(
-                mDevice2);
+        var device2ToSelectedChannel =
+                mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(mDevice2);
         assertThat(device2ToSelectedChannel).isNotNull();
         assertThat(device2ToSelectedChannel).isEqualTo(new HashSet<>(List.of(2)));
         verify(mAudioStreamMediaService, never()).stopSelf();
@@ -744,8 +748,8 @@ public class AudioStreamMediaServiceTest {
         Intent intent2 = setupReceiveDataIntent(1, mDevice, PAUSED, new HashSet<>(List.of(2)));
         mAudioStreamMediaService.onStartCommand(intent2, /* flags= */ 0, /* startId= */ 0);
 
-        ArgumentCaptor<Notification> notificationCapture = ArgumentCaptor.forClass(
-                Notification.class);
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
         verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
         var notification = notificationCapture.getValue();
         assertThat(notification.getSmallIcon()).isNotNull();
@@ -755,8 +759,8 @@ public class AudioStreamMediaServiceTest {
         var deviceState = mAudioStreamMediaService.mStateByDevice.get(mDevice);
         assertThat(deviceState).isNotNull();
         assertThat(deviceState).isEqualTo(PAUSED);
-        var device1ToSelectedChannel = mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(
-                mDevice);
+        var device1ToSelectedChannel =
+                mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(mDevice);
         assertThat(device1ToSelectedChannel).isNotNull();
         assertThat(device1ToSelectedChannel).isEqualTo(new HashSet<>(List.of(2)));
         verify(mAudioStreamMediaService, never()).stopSelf();
@@ -769,15 +773,17 @@ public class AudioStreamMediaServiceTest {
         when(mAudioStreamsHelper.getProgramInfo(anyInt())).thenReturn(null);
 
         Intent intent1 = new Intent();
-        intent1.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, PROGRAM_INFO_INITIAL, STREAMING,
-                        new HashSet<>(List.of(1))));
+        intent1.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, PROGRAM_INFO_INITIAL, STREAMING, new HashSet<>(List.of(1))));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         Intent intent2 = new Intent();
-        intent2.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(mDevice, 1, 1, PROGRAM_INFO_UPDATED, STREAMING,
-                        new HashSet<>(List.of(1))));
+        intent2.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        mDevice, 1, 1, PROGRAM_INFO_UPDATED, STREAMING, new HashSet<>(List.of(1))));
 
         BluetoothLeBroadcastMetadata metadata = mock(BluetoothLeBroadcastMetadata.class);
         when(metadata.getBroadcastId()).thenReturn(1);
@@ -803,8 +809,8 @@ public class AudioStreamMediaServiceTest {
         Intent intent2 = setupReceiveDataIntent(2, mDevice2, PAUSED, new HashSet<>(List.of(2)));
         mAudioStreamMediaService.onStartCommand(intent2, /* flags= */ 0, /* startId= */ 0);
 
-        ArgumentCaptor<Notification> notificationCapture = ArgumentCaptor.forClass(
-                Notification.class);
+        ArgumentCaptor<Notification> notificationCapture =
+                ArgumentCaptor.forClass(Notification.class);
         verify(mAudioStreamMediaService).startForeground(anyInt(), notificationCapture.capture());
         var notification = notificationCapture.getValue();
         assertThat(notification.getSmallIcon()).isNotNull();
@@ -815,8 +821,8 @@ public class AudioStreamMediaServiceTest {
         assertThat(oldDeviceState).isNull();
         var newDeviceState = mAudioStreamMediaService.mStateByDevice.get(mDevice2);
         assertThat(newDeviceState).isEqualTo(PAUSED);
-        var device1ToSelectedChannel = mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(
-                mDevice2);
+        var device1ToSelectedChannel =
+                mAudioStreamMediaService.mSelectedChannelCacheByDevice.get(mDevice2);
         assertThat(device1ToSelectedChannel).isNotNull();
         assertThat(device1ToSelectedChannel).isEqualTo(new HashSet<>(List.of(2)));
         verify(mAudioStreamMediaService, never()).stopSelf();
@@ -830,8 +836,8 @@ public class AudioStreamMediaServiceTest {
         Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(emptyList()));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(PlaybackState.STATE_PLAYING, 0).toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(buildExpectedPlaybackState(PlaybackState.STATE_PLAYING, 0).toString());
     }
 
     @Test
@@ -841,38 +847,42 @@ public class AudioStreamMediaServiceTest {
         Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(
-                        PlaybackState.STATE_PLAYING,
-                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
-                        .toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(
+                        buildExpectedPlaybackState(
+                                        PlaybackState.STATE_PLAYING,
+                                        PlaybackState.ACTION_PLAY_PAUSE
+                                                | PlaybackState.ACTION_SEEK_TO)
+                                .toString());
     }
 
     @Test
     public void getPlayState_pausedByReceiver_noActionButton() {
         mSetFlagsRule.enableFlags(Flags.FLAG_AUDIO_STREAM_PLAY_PAUSE_BY_MODIFY_SOURCE);
         mAudioStreamMediaService.onCreate();
-        Intent intent1 = setupReceiveDataIntent(1, mDevice, PAUSED_BY_RECEIVER,
-                new HashSet<>(emptyList()));
+        Intent intent1 =
+                setupReceiveDataIntent(1, mDevice, PAUSED_BY_RECEIVER, new HashSet<>(emptyList()));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(PlaybackState.STATE_PAUSED, 0).toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(buildExpectedPlaybackState(PlaybackState.STATE_PAUSED, 0).toString());
     }
 
     @Test
     public void getPlayState_pausedByReceiver_hasActionButton() {
         mSetFlagsRule.enableFlags(Flags.FLAG_AUDIO_STREAM_PLAY_PAUSE_BY_MODIFY_SOURCE);
         mAudioStreamMediaService.onCreate();
-        Intent intent1 = setupReceiveDataIntent(1, mDevice, PAUSED_BY_RECEIVER,
-                new HashSet<>(List.of(1)));
+        Intent intent1 =
+                setupReceiveDataIntent(1, mDevice, PAUSED_BY_RECEIVER, new HashSet<>(List.of(1)));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(
-                        PlaybackState.STATE_PAUSED,
-                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
-                        .toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(
+                        buildExpectedPlaybackState(
+                                        PlaybackState.STATE_PAUSED,
+                                        PlaybackState.ACTION_PLAY_PAUSE
+                                                | PlaybackState.ACTION_SEEK_TO)
+                                .toString());
     }
 
     @Test
@@ -882,8 +892,8 @@ public class AudioStreamMediaServiceTest {
         Intent intent1 = setupReceiveDataIntent(1, mDevice, PAUSED, new HashSet<>(List.of(1)));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(PlaybackState.STATE_PAUSED, 0).toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(buildExpectedPlaybackState(PlaybackState.STATE_PAUSED, 0).toString());
     }
 
     @Test
@@ -912,7 +922,6 @@ public class AudioStreamMediaServiceTest {
         verify(mAudioStreamMediaService).stopSelf();
     }
 
-
     @Test
     public void mediaSessionCallback_onPause_setVolume() {
         mSetFlagsRule.enableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING);
@@ -925,8 +934,11 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.mMediaSessionCallback.onPause();
 
         verify(mVolumeControlProfile).setDeviceVolume(any(), anyInt(), anyBoolean());
-        verify(mFeatureFactory.metricsFeatureProvider).action(any(),
-                eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_MUTE_BUTTON_CLICK), eq(1));
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_MUTE_BUTTON_CLICK),
+                        eq(1));
     }
 
     @Test
@@ -974,13 +986,17 @@ public class AudioStreamMediaServiceTest {
         assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
 
         Intent buttonEvent = new Intent();
-        buttonEvent.putExtra(Intent.EXTRA_KEY_EVENT,
+        buttonEvent.putExtra(
+                Intent.EXTRA_KEY_EVENT,
                 new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PLAY));
         mAudioStreamMediaService.mMediaSessionCallback.onMediaButtonEvent(buttonEvent);
 
         verify(mVolumeControlProfile).setDeviceVolume(any(), anyInt(), anyBoolean());
-        verify(mFeatureFactory.metricsFeatureProvider).action(any(),
-                eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_MUTE_BUTTON_CLICK), eq(0));
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_MUTE_BUTTON_CLICK),
+                        eq(0));
     }
 
     @Test
@@ -994,7 +1010,8 @@ public class AudioStreamMediaServiceTest {
         assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
 
         Intent buttonEvent = new Intent();
-        buttonEvent.putExtra(Intent.EXTRA_KEY_EVENT,
+        buttonEvent.putExtra(
+                Intent.EXTRA_KEY_EVENT,
                 new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PLAY));
         mAudioStreamMediaService.mMediaSessionCallback.onMediaButtonEvent(buttonEvent);
 
@@ -1013,15 +1030,18 @@ public class AudioStreamMediaServiceTest {
         assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
 
         Intent buttonEvent = new Intent();
-        buttonEvent.putExtra(Intent.EXTRA_KEY_EVENT,
+        buttonEvent.putExtra(
+                Intent.EXTRA_KEY_EVENT,
                 new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PAUSE));
         mAudioStreamMediaService.mMediaSessionCallback.onMediaButtonEvent(buttonEvent);
 
         verify(mVolumeControlProfile).setDeviceVolume(any(), anyInt(), anyBoolean());
-        verify(mFeatureFactory.metricsFeatureProvider).action(any(),
-                eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_MUTE_BUTTON_CLICK), eq(1));
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_MUTE_BUTTON_CLICK),
+                        eq(1));
     }
-
 
     @Test
     public void mediaSessionCallback_onButtonEventPause_modifySource() {
@@ -1033,7 +1053,8 @@ public class AudioStreamMediaServiceTest {
         assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
 
         Intent buttonEvent = new Intent();
-        buttonEvent.putExtra(Intent.EXTRA_KEY_EVENT,
+        buttonEvent.putExtra(
+                Intent.EXTRA_KEY_EVENT,
                 new KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_MEDIA_PAUSE));
         mAudioStreamMediaService.mMediaSessionCallback.onMediaButtonEvent(buttonEvent);
 
@@ -1050,12 +1071,14 @@ public class AudioStreamMediaServiceTest {
         Intent intent = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
         mAudioStreamMediaService.onStartCommand(intent, /* flags= */ 0, /* startId= */ 0);
         assertThat(mAudioStreamMediaService.mMediaSessionCallback).isNotNull();
-        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(LEAVE_BROADCAST_ACTION,
-                Bundle.EMPTY);
+        mAudioStreamMediaService.mMediaSessionCallback.onCustomAction(
+                LEAVE_BROADCAST_ACTION, Bundle.EMPTY);
 
         verify(mAudioStreamsHelper).removeSource(anyInt());
-        verify(mFeatureFactory.metricsFeatureProvider).action(any(),
-                eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_LEAVE_BUTTON_CLICK));
+        verify(mFeatureFactory.metricsFeatureProvider)
+                .action(
+                        any(),
+                        eq(SettingsEnums.ACTION_AUDIO_STREAM_NOTIFICATION_LEAVE_BUTTON_CLICK));
     }
 
     @Test
@@ -1131,23 +1154,22 @@ public class AudioStreamMediaServiceTest {
     }
 
     private PlaybackState buildExpectedPlaybackState(int state, long actions) {
-        PlaybackState.Builder builder = new PlaybackState.Builder()
-                .setState(state, 30, 0)
-                .addCustomAction(
-                        "leave_broadcast_action",
-                        "Leave Broadcast",
-                        com.android.settings.R.drawable.ic_clear);
+        PlaybackState.Builder builder =
+                new PlaybackState.Builder()
+                        .setState(state, 30, 0)
+                        .addCustomAction(
+                                "leave_broadcast_action",
+                                "Leave Broadcast",
+                                com.android.settings.R.drawable.ic_clear);
         if (actions != 0) {
             builder.setActions(actions);
         }
         if (isBroadcastSinkProfileEnabled() && mCaptioningSupported) {
-            int iconRes = mLiveCaptionEnabled
-                    ? com.android.settings.R.drawable.ic_volume_odi_captions
-                    : com.android.settings.R.drawable.ic_volume_odi_captions_disabled;
-            builder.addCustomAction(
-                    "toggle_live_caption_action",
-                    "Live Caption",
-                    iconRes);
+            int iconRes =
+                    mLiveCaptionEnabled
+                            ? com.android.settings.R.drawable.ic_volume_odi_captions
+                            : com.android.settings.R.drawable.ic_volume_odi_captions_disabled;
+            builder.addCustomAction("toggle_live_caption_action", "Live Caption", iconRes);
         }
         return builder.build();
     }
@@ -1160,14 +1182,17 @@ public class AudioStreamMediaServiceTest {
         return adapter.getSupportedProfiles().contains(BluetoothProfile.LE_AUDIO_BROADCAST_SINK);
     }
 
-    private Intent setupReceiveDataIntent(int broadcastId, BluetoothDevice device,
+    private Intent setupReceiveDataIntent(
+            int broadcastId,
+            BluetoothDevice device,
             LocalBluetoothLeBroadcastAssistant.LocalBluetoothLeBroadcastSourceState state,
             HashSet<Integer> selectedChannelIndex) {
         when(mCachedBluetoothDevice.getDevice()).thenReturn(mDevice);
         Intent intent = new Intent();
-        intent.putExtra(EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
-                new PrivateBroadcastReceiveData(device, 1, broadcastId, "programInfo", state,
-                        selectedChannelIndex));
+        intent.putExtra(
+                EXTRA_PRIVATE_BROADCAST_RECEIVE_DATA,
+                new PrivateBroadcastReceiveData(
+                        device, 1, broadcastId, "programInfo", state, selectedChannelIndex));
         return intent;
     }
 
@@ -1180,11 +1205,13 @@ public class AudioStreamMediaServiceTest {
         Intent intent1 = setupReceiveDataIntent(1, mDevice, STREAMING, new HashSet<>(List.of(1)));
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(
-                        PlaybackState.STATE_PLAYING,
-                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
-                        .toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(
+                        buildExpectedPlaybackState(
+                                        PlaybackState.STATE_PLAYING,
+                                        PlaybackState.ACTION_PLAY_PAUSE
+                                                | PlaybackState.ACTION_SEEK_TO)
+                                .toString());
     }
 
     @Test
@@ -1222,11 +1249,13 @@ public class AudioStreamMediaServiceTest {
         verify(mISession, atLeastOnce()).setPlaybackState(stateCaptor.capture());
         List<PlaybackState> capturedStates = stateCaptor.getAllValues();
         PlaybackState lastState = capturedStates.get(capturedStates.size() - 1);
-        assertThat(lastState.toString()).isEqualTo(
-                buildExpectedPlaybackState(
-                        PlaybackState.STATE_PLAYING,
-                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO)
-                        .toString());
+        assertThat(lastState.toString())
+                .isEqualTo(
+                        buildExpectedPlaybackState(
+                                        PlaybackState.STATE_PLAYING,
+                                        PlaybackState.ACTION_PLAY_PAUSE
+                                                | PlaybackState.ACTION_SEEK_TO)
+                                .toString());
     }
 
     @Test
@@ -1244,9 +1273,13 @@ public class AudioStreamMediaServiceTest {
         mAudioStreamMediaService.onStartCommand(intent1, /* flags= */ 0, /* startId= */ 0);
 
         // Expect PlaybackState without Live Caption action even if streaming
-        assertThat(mAudioStreamMediaService.getPlaybackState().toString()).isEqualTo(
-                buildExpectedPlaybackState(PlaybackState.STATE_PLAYING,
-                        PlaybackState.ACTION_PLAY_PAUSE | PlaybackState.ACTION_SEEK_TO).toString());
+        assertThat(mAudioStreamMediaService.getPlaybackState().toString())
+                .isEqualTo(
+                        buildExpectedPlaybackState(
+                                        PlaybackState.STATE_PLAYING,
+                                        PlaybackState.ACTION_PLAY_PAUSE
+                                                | PlaybackState.ACTION_SEEK_TO)
+                                .toString());
     }
 
     @Test

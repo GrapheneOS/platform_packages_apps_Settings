@@ -15,15 +15,15 @@
  */
 package com.android.settings.appinteraction
 
-import android.app.appfunctions.AppFunctionManager
+import android.app.AppInteractionManager
 import android.content.Context
 import com.android.settings.appinteraction.AppInteractionAccessUtil.isAppInteractionAccessEnabled
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /**
- * A helper class used for tests. AppFunctionManager cannot be mocked out because it's marked final.
- * This class can be mocked out instead.
+ * A helper class used for tests. AppInteractionManager cannot be mocked out because it's marked
+ * final. This class can be mocked out instead.
  */
 interface AppInteractionManagerWrapper {
     /** Returns {@code true} when the packageName is a valid agent */
@@ -36,8 +36,8 @@ interface AppInteractionManagerWrapper {
 /** [AppInteractionManagerWrapper] helper class implementation */
 class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManagerWrapper {
     private val isAppInteractionAccessEnabled = isAppInteractionAccessEnabled(context)
-    private val appFunctionManager =
-        context.getSystemService(Context.APP_FUNCTION_SERVICE) as AppFunctionManager?
+    private val appInteractionManager =
+        context.getSystemService(Context.APP_INTERACTION_SERVICE) as AppInteractionManager?
 
     override suspend fun isValidAgent(packageName: String): Boolean =
         withContext(Dispatchers.IO) {
@@ -45,7 +45,7 @@ class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManager
                 return@withContext false
             }
 
-            return@withContext appFunctionManager?.validAgents?.contains(packageName) ?: false
+            return@withContext appInteractionManager?.validAgents?.contains(packageName) ?: false
         }
 
     override suspend fun isValidTarget(packageName: String): Boolean =
@@ -54,6 +54,6 @@ class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManager
                 return@withContext false
             }
 
-            return@withContext appFunctionManager?.validTargets?.contains(packageName) ?: false
+            return@withContext appInteractionManager?.validTargets?.contains(packageName) ?: false
         }
 }

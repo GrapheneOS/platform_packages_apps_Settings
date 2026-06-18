@@ -52,6 +52,10 @@ public class SilentStatusBarPreferenceController extends TogglePreferenceControl
 
     @Override
     public int getAvailabilityStatus() {
+        if (android.app.Flags.statusBarSettings()) {
+
+            return CONDITIONALLY_UNAVAILABLE;
+        }
         return UserManager.get(mContext).isGuestUser() ? DISABLED_FOR_USER : AVAILABLE;
     }
 

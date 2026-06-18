@@ -30,6 +30,7 @@ import com.android.settings.testutils2.FailedFlagCheckException
 import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settingslib.dream.DreamBackend
 import com.android.settingslib.metadata.preferencesapi.types.FiniteOptionsType
+import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
 import com.google.testing.junit.testparameterinjector.TestParameter
 import kotlin.test.assertFailsWith
@@ -433,5 +434,12 @@ class DreamSettingsApiScreenTest {
             R.array.low_light_display_behavior_values,
             arrayOf("behavior")
         )
+    }
+
+    @Test
+    fun lowLightMode_hasCorrectSensitivityLevel() {
+        val screen = DreamSettingsApiScreen()
+        val preference = screen.preferences.first { it.key == DreamSettingsApiScreen.PREF_KEY_LOW_LIGHT_MODE }
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
     }
 }

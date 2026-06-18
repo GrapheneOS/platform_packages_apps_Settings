@@ -61,8 +61,7 @@ class OneHandedApiScreen : PreferencesApiScreen(
             type = AnyBoolean,
             purpose = R.string.one_handed_pref_screen_main_switch_purpose,
         ) {
-            //TODO b/515703123 add sensitivity after review
-            //System > Gestures > One-handed mode > Use one-handed mode
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
                     OneHandedSettingsUtils.isOneHandedModeEnabled(context)

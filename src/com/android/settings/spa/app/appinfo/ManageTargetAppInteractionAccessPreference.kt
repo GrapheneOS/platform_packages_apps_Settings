@@ -15,7 +15,7 @@
  */
 package com.android.settings.spa.app.appinfo
 
-import android.app.appfunctions.AppFunctionManager
+import android.app.AppInteractionManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -64,7 +64,7 @@ fun ManageTargetAppInteractionAccessPreference(app: ApplicationInfo) {
 
 private fun startManageAppInteractionAccessActivity(context: Context, app: ApplicationInfo) {
     val intent =
-        Intent(AppFunctionManager.ACTION_MANAGE_TARGET_APP_FUNCTION_ACCESS)
+        Intent(AppInteractionManager.ACTION_MANAGE_TARGET_APP_INTERACTION_ACCESS)
             .putExtra(Intent.EXTRA_PACKAGE_NAME, app.packageName)
     context.startActivityAsUser(intent, app.userHandle)
 }

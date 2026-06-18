@@ -81,6 +81,7 @@ class ConfigureNotificationSettingsApiScreenTest {
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_silentIcons_returnsValueFromBackend() {
         whenever(notificationBackend.shouldHideSilentStatusBarIcons(context)).thenReturn(true)
         assertThat(tester.get<Boolean>("silent_icons")).isTrue()
@@ -91,6 +92,7 @@ class ConfigureNotificationSettingsApiScreenTest {
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_silentIcons_updatesBackend() {
         tester.set("silent_icons", true)
         verify(notificationBackend).setHideSilentStatusIcons(true)
@@ -101,6 +103,7 @@ class ConfigureNotificationSettingsApiScreenTest {
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_silentIcons_guestUser_throwsException() {
         val userManager = mock<UserManager>()
         context.addMockSystemService(UserManager::class.java, userManager)
@@ -111,12 +114,25 @@ class ConfigureNotificationSettingsApiScreenTest {
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
+    @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_silentIcons_guestUser_throwsException() {
         val userManager = mock<UserManager>()
         context.addMockSystemService(UserManager::class.java, userManager)
         whenever(userManager.isGuestUser).thenReturn(true)
 
         assertFailsWith<DisabledForUserException> { tester.set("silent_icons", true) }
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun get_silentIcons_statusBarSettingsFlagOn_throwsException() {
+        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("silent_icons") }
+    }
+
+    @Test
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
+    fun set_silentIcons_statusBarSettingsFlagOn_throwsException() {
+        assertFailsWith<FailedFlagCheckException> { tester.set("silent_icons", true) }
     }
 
     @Test

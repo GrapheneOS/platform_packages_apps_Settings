@@ -15,7 +15,7 @@
  */
 package com.android.settings.spa.app.appinfo
 
-import android.app.appfunctions.AppFunctionManager
+import android.app.AppInteractionManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ApplicationInfo
@@ -60,7 +60,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     @get:Rule val composeTestRule = createComposeRule()
     @get:Rule val checkFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule()
 
-    @Mock private lateinit var appFunctionManager: AppFunctionManager
+    @Mock private lateinit var appInteractionManager: AppInteractionManager
     @Mock private lateinit var packageManager: PackageManager
     @Mock private lateinit var userManager: UserManager
 
@@ -78,9 +78,9 @@ class ManageTargetAppInteractionAccessPreferenceTest {
                 .initMocks(this)
                 .strictness(Strictness.LENIENT)
                 .startMocking()
-        whenever(context.getSystemService(Context.APP_FUNCTION_SERVICE))
-            .thenReturn(appFunctionManager)
-        doReturn(listOf(PACKAGE_NAME)).whenever(appFunctionManager).validTargets
+        whenever(context.getSystemService(Context.APP_INTERACTION_SERVICE))
+            .thenReturn(appInteractionManager)
+        doReturn(listOf(PACKAGE_NAME)).whenever(appInteractionManager).validTargets
         whenever(context.packageManager).thenReturn(packageManager)
         doReturn(false).whenever(packageManager).hasSystemFeature(any())
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
@@ -93,7 +93,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     }
 
     @Test
-    @RequiresFlagsDisabled(Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED)
+    @RequiresFlagsDisabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_flagDisabled() {
         setContent()
 
@@ -110,10 +110,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_flagEnabled() {
         setContent()
 
@@ -130,12 +127,9 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_invalidTarget_flagEnabled() {
-        doReturn(emptyList<String>()).whenever(appFunctionManager).validTargets
+        doReturn(emptyList<String>()).whenever(appInteractionManager).validTargets
 
         setContent()
 
@@ -152,10 +146,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_isProfile_flagEnabled() {
         doReturn(true).whenever(userManager).isProfile
 
@@ -174,10 +165,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_invalidFormFactor_flagEnabled() {
         for (formFactor in unsupportedFormFactors) {
             doReturn(true)
@@ -200,10 +188,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     }
 
     @Test
-    @RequiresFlagsEnabled(
-        Flags.FLAG_APP_FUNCTION_ACCESS_API_ENABLED,
-        Flags.FLAG_APP_FUNCTION_ACCESS_UI_ENABLED,
-    )
+    @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun whenClick_startActivity() {
         setContent()
         composeTestRule.onRoot().performClick()
@@ -212,7 +197,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
         val intent =
             argumentCaptor { verify(context).startActivityAsUser(capture(), any()) }.firstValue
         assertThat(intent.action)
-            .isEqualTo(AppFunctionManager.ACTION_MANAGE_TARGET_APP_FUNCTION_ACCESS)
+            .isEqualTo(AppInteractionManager.ACTION_MANAGE_TARGET_APP_INTERACTION_ACCESS)
         assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
     }
 

@@ -26,6 +26,7 @@ import com.android.settings.flags.Flags.FLAG_CATALYST_MIGRATION_26Q3
 import com.android.settings.gestures.OneHandedApiScreen.SwipeDownState
 import com.android.settings.gestures.OneHandedSettingsUtils.SUPPORT_ONE_HANDED_MODE
 import com.android.settings.testutils2.ApiTester
+import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -161,5 +162,12 @@ class OneHandedApiScreenTest {
             SwipeDownState.SHOW_NOTIFICATIONS.asApiValue
         )
         assertThat(OneHandedSettingsUtils.isSwipeDownNotificationEnabled(context)).isEqualTo(true)
+    }
+
+    @Test
+    fun mainSwitch_hasCorrectSensitivityLevel() {
+        val screen = OneHandedApiScreen()
+        val preference = screen.preferences.first { it.key == "gesture_one_handed_mode_enabled_main_switch" }
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
     }
 }

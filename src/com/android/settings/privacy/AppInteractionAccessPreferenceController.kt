@@ -16,7 +16,7 @@
 
 package com.android.settings.privacy
 
-import android.app.appfunctions.AppFunctionManager
+import android.app.AppInteractionManager
 import android.content.Context
 import android.content.Intent
 import androidx.preference.Preference
@@ -41,7 +41,7 @@ class AppInteractionAccessPreferenceController(context: Context, preferenceKey: 
         val pref = screen.findPreference<Preference>(preferenceKey)
         if (pref != null) {
             pref.intent =
-                Intent(AppFunctionManager.ACTION_MANAGE_APP_FUNCTION_ACCESS)
+                Intent(AppInteractionManager.ACTION_MANAGE_APP_INTERACTION_ACCESS)
                     .setPackage(mContext.packageManager.permissionControllerPackageName)
         }
     }

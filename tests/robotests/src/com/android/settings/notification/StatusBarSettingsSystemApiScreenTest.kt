@@ -137,6 +137,17 @@ class StatusBarSettingsSystemApiScreenTest {
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getAgentIconPreference_enabled_returnsTrue() {
+        Settings.Secure.putInt(
+            context.contentResolver,
+            Settings.Secure.STATUS_BAR_AGENT_ICON_ENABLED,
+            1,
+        )
+        assertThat(tester.get<Boolean>("status_bar_agent_icon")).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
     fun getAgentIconPreference_disabled_returnsFalse() {
         Settings.Secure.putInt(
             context.contentResolver,
@@ -218,5 +229,15 @@ class StatusBarSettingsSystemApiScreenTest {
                 -1,
             )
         assertThat(setting).isEqualTo(0)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
+    fun getAgentIconPreference_statusBarManagerNull_throwsDisabledByDeviceConfigurationException() {
+        shadowOf(context as Application)
+            .setSystemService(Context.STATUS_BAR_SERVICE, null)
+        assertThrows(DisabledByDeviceConfigurationException::class.java) {
+            tester.get<Boolean>("status_bar_agent_icon")
+        }
     }
 }

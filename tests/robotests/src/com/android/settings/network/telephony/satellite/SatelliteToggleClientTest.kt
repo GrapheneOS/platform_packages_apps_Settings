@@ -36,7 +36,9 @@ import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.Mock
 import org.mockito.Mockito.any
+import org.mockito.Mockito.anyInt
 import org.mockito.Mockito.eq
+import org.mockito.Mockito.mockConstruction
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
@@ -202,6 +204,35 @@ class SatelliteToggleClientTest {
         assertThat(captor.value.connectType).isEqualTo(connectType)
         callbackCaptor.value.accept(SatelliteManager.SATELLITE_RESULT_SUCCESS)
         resultDeferred.await()
+    }
+
+    @Test
+    fun requestEnabled_builderThrowsException_returnsFalse() = runTest {
+        val spyClient = spy(client as SatelliteToggleClientImpl)
+        `when`(
+            spyClient.createEnableRequestAttributes(org.mockito.Mockito.anyBoolean(), anyInt())
+        ).thenThrow(IllegalArgumentException("Mocked exception"))
+
+        val invalidConnectType = -1
+
+        val resultDeferred = async { spyClient.requestEnabled(true, invalidConnectType) }
+        runCurrent()
+
+        assertThat(resultDeferred.await()).isFalse()
+    }
+
+    @Test
+    fun requestEnabled_builderThrowsIllegalStateException_returnsFalse() = runTest {
+        val spyClient = spy(client as SatelliteToggleClientImpl)
+        `when`(
+            spyClient.createEnableRequestAttributes(org.mockito.Mockito.anyBoolean(), anyInt())
+        ).thenThrow(IllegalStateException("Mocked exception"))
+
+        val connectType = CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC
+        val resultDeferred = async { spyClient.requestEnabled(true, connectType) }
+        runCurrent()
+
+        assertThat(resultDeferred.await()).isFalse()
     }
 
     companion object {

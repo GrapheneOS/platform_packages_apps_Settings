@@ -25,6 +25,7 @@ import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateItemProviderExecutorResult
 import com.android.settings.appfunctions.DeviceStateItemsProviderExecutorResult
 import com.android.settings.appfunctions.DeviceStateScreensProviderExecutorResult
+import com.android.settings.appfunctions.utils.buildDescriptionParagraph
 import com.android.settings.appfunctions.utils.determineParamName
 import com.android.settings.appfunctions.utils.getPreference
 import com.android.settings.appfunctions.utils.getPreferences
@@ -139,22 +140,18 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
                                     .toUri(Intent.URI_INTENT_SCHEME)
 
                             val description =
-                                (listOfNotNull(
-                                        if (isParameterized) ""
-                                        else
-                                            screenMetadata
-                                                .getPreferenceScreenTitle(context)
-                                                ?.toString() ?: "",
-                                        screenMetadata.getPreferencePurpose(context),
-                                        screenMetadata.accessPreconditionsAsString(context),
-                                        screenMetadata.stableAccessPreconditionFailuresAsString(
-                                            context,
-                                            apiContext,
-                                        ),
-                                    )
-                                    .filter { it.isNotBlank() }
-                                    .joinToString(". ")
-                                    .replace("..", "."))
+                                buildDescriptionParagraph(
+                                    if (isParameterized) ""
+                                    else
+                                        screenMetadata.getPreferenceScreenTitle(context)?.toString()
+                                            ?: "",
+                                    screenMetadata.getPreferencePurpose(context),
+                                    screenMetadata.accessPreconditionsAsString(context),
+                                    screenMetadata.stableAccessPreconditionFailuresAsString(
+                                        context,
+                                        apiContext,
+                                    ),
+                                )
 
                             DeviceStateScreen(
                                 description = description,

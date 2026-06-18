@@ -48,6 +48,7 @@ class ConfigureNotificationSettingsApiScreen :
             purpose = R.string.silent_icons_purpose,
             type = AnyBoolean,
         ) {
+            flag { !android.app.Flags.statusBarSettings() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             precondition(R.string.silent_icons_toggle_precondition) {

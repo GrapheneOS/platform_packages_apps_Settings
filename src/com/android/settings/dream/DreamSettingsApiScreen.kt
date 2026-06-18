@@ -146,8 +146,8 @@ class DreamSettingsApiScreen :
             type = AnyBoolean,
         ) {
             flag { android.os.Flags.lowLightDreamBehavior() }
-            //TODO b/515703123 add sensitivity after review
-            //Display > Screen Saver > Low light mode > Use low light mode
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+
 
             precondition(R.string.low_light_mode_preconditions) {
                 if (!DreamUtils.getLowLightBehaviors(context.resources).isEmpty()) {

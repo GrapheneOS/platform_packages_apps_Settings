@@ -16,7 +16,10 @@
 
 package com.android.settings.notification
 
+import android.app.admin.DevicePolicyManager
+import android.content.ComponentName
 import android.content.Context
+import android.os.UserHandle
 import android.os.Vibrator
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -26,12 +29,16 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.flags.Flags
 import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.EnterpriseRestrictionException
 import com.android.settings.testutils2.HardwareUnsupportedException
 import com.google.common.truth.Truth.assertThat
+import kotlin.test.assertFailsWith
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.whenever
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowVibrator
@@ -42,10 +49,14 @@ class SoundApiScreenTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val tester = ApiTester(SoundApiScreen())
+    private lateinit var dpm: DevicePolicyManager
 
     @Before
     fun setUp() {
         Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 0)
+        dpm = mock()
+        val app = context as android.app.Application
+        shadowOf(app).setSystemService(Context.DEVICE_POLICY_SERVICE, dpm)
     }
 
     @Test
@@ -77,7 +88,7 @@ class SoundApiScreenTest {
     @Test
     @Config(shadows = [ShadowVibrator::class])
     fun set_vibrateIcon_whenHardwareSupported_updatesSettings() {
-        //Hardware supports vibration
+        // Hardware supports vibration
         val vibrator = context.getSystemService(Vibrator::class.java)
         shadowOf(vibrator).setHasVibrator(true)
 
@@ -108,5 +119,22 @@ class SoundApiScreenTest {
         shadowOf(vibrator).setHasVibrator(false)
 
         tester.set("vibrate_icon", true)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @Config(shadows = [ShadowVibrator::class])
+    fun get_vibrateIcon_restricted_throwsEnterpriseRestrictionException() {
+        // Hardware supports vibration
+        val vibrator = context.getSystemService(Vibrator::class.java)
+        shadowOf(vibrator).setHasVibrator(true)
+
+        val adminComponent = ComponentName("com.android.test", "TestAdminReceiver")
+        whenever(dpm.getDeviceOwnerComponentOnAnyUser()).thenReturn(adminComponent)
+        whenever(dpm.getDeviceOwnerUser()).thenReturn(UserHandle.of(0))
+        whenever(dpm.isLockTaskPermitted(context.packageName)).thenReturn(true)
+        whenever(dpm.getLockTaskFeatures(null)).thenReturn(0) // Disable system info
+
+        assertFailsWith<EnterpriseRestrictionException> { tester.get<Boolean>("vibrate_icon") }
     }
 }

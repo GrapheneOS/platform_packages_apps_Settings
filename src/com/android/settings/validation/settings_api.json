@@ -910,6 +910,7 @@
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": [
+        "The device must have a work profile.",
         "The device must have a work profile."
       ]
     },
@@ -2178,7 +2179,7 @@
       "type": "AnyBoolean",
       "purpose": "Allows the device to connect to legacy Wi-Fi networks using the insecure WEP security protocol.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "DeepLinkOnly",
       "get": {
         "permissions": [
           "android.permission.NETWORK_SETTINGS",
@@ -2660,7 +2661,7 @@
       "type": "GeneratedType:default_system_language_description",
       "purpose": "The primary language used by the device, apps, and websites.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": []
@@ -3030,7 +3031,7 @@
       "type": "AnyBoolean",
       "purpose": "Low light mode dims the screen brightness and filters blue light to reduce eye strain in low-light environments.",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -3282,12 +3283,14 @@
       "get": {
         "permissions": [],
         "preconditions": [
+          "The IT admin's Lock Task Mode policy must allow showing system information in the status bar.",
           "This device must have a vibration motor."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
+          "The IT admin's Lock Task Mode policy must allow showing system information in the status bar.",
           "This device must have a vibration motor."
         ]
       }
@@ -3838,7 +3841,7 @@
           "required": false
         }
       ],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "RequiresConfirmation",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -3956,6 +3959,49 @@
           "Long press power for Assistant must be enabled.",
           "Requires that long pressing the power button can be configured for Assistant",
           "The device must support multiple long press power durations."
+        ]
+      }
+    },
+    {
+      "screenKey": "managed_profile_settings_screen",
+      "prefKey": "contacts_search",
+      "type": "AnyBoolean",
+      "purpose": "Whether work apps should show up alongside personal apps in the search functionality.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile.",
+          "Whether the functionality of work apps showing up in search is available or not."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Requirements for toggling whether work apps show up in personal apps search.",
+          "The device must have a work profile.",
+          "Whether the functionality of work apps showing up in search is available or not."
+        ]
+      }
+    },
+    {
+      "screenKey": "managed_profile_settings_screen",
+      "prefKey": "work_mode",
+      "type": "AnyBoolean",
+      "purpose": "Whether to pause work apps.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have a work profile."
         ]
       }
     },
@@ -4163,7 +4209,7 @@
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed system gesture which pulls down the top half of the screen",
       "parameters": [],
-      "sensitivity": "DoNotExpose",
+      "sensitivity": "NoSensitivity",
       "get": {
         "permissions": [],
         "preconditions": [
@@ -4632,6 +4678,26 @@
         "preconditions": [
           "The device must have a spatializer.",
           "The device must support wired headphones."
+        ]
+      }
+    },
+    {
+      "screenKey": "status_bar_settings_notification_screen",
+      "prefKey": "notification_icons_status",
+      "type": "AnyInt",
+      "purpose": "Control visibility of notification icons in the status bar (e.g. show all, hide silent, or show none).",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "Restricted by Lock Task Mode policy"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "Restricted by Lock Task Mode policy"
         ]
       }
     },
