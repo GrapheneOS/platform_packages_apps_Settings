@@ -18,6 +18,7 @@ package com.android.settings.fuelgauge.batteryusage;
 
 import android.content.ContentProvider;
 import android.content.ContentValues;
+import android.content.Context;
 import android.content.UriMatcher;
 import android.database.Cursor;
 import android.net.Uri;
@@ -28,6 +29,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
+import com.android.settings.fuelgauge.batteryusage.bugreport.LogUtils;
 import com.android.settings.fuelgauge.batteryusage.db.AppUsageEventDao;
 import com.android.settings.fuelgauge.batteryusage.db.AppUsageEventEntity;
 import com.android.settings.fuelgauge.batteryusage.db.BatteryEventDao;
@@ -39,6 +41,8 @@ import com.android.settings.fuelgauge.batteryusage.db.BatteryUsageSlotDao;
 import com.android.settings.fuelgauge.batteryusage.db.BatteryUsageSlotEntity;
 import com.android.settingslib.fuelgauge.BatteryUtils;
 
+import java.io.FileDescriptor;
+import java.io.PrintWriter;
 import java.time.Clock;
 import java.time.Duration;
 import java.util.ArrayList;
@@ -153,6 +157,26 @@ public class BatteryUsageContentProvider extends ContentProvider {
             default:
                 throw new IllegalArgumentException("unknown URI: " + uri);
         }
+    }
+
+    @Override
+    public void dump(FileDescriptor fd, PrintWriter writer, String[] args) {
+        Context context = getContext();
+        if (context == null) {
+            Log.w(TAG, "failed to dump BatteryUsage state: null context");
+            return;
+        }
+        context = context.getApplicationContext();
+        if (context == null) {
+            Log.w(TAG, "failed to dump BatteryUsage state: null application context");
+            return;
+        }
+        if (BatteryUtils.isAdditionalProfile(context)) {
+            Log.w(TAG, "ignore BatteryUsage states dump in the additional profile");
+            return;
+        }
+        writer.println("dump BatteryUsage states:");
+        LogUtils.dumpBatteryUsageSlotDatabaseHist(context, writer);
     }
 
     @Nullable

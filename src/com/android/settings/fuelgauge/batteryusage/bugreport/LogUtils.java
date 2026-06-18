@@ -16,7 +16,10 @@
 
 package com.android.settings.fuelgauge.batteryusage.bugreport;
 
+import static com.android.settings.fuelgauge.batteryusage.DataProcessor.getBatteryUsageStatsForDump;
+
 import android.content.Context;
+import android.os.BatteryUsageStats;
 import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
@@ -53,6 +56,47 @@ public final class LogUtils {
     private static final String TAG = "LogUtils";
     private static final Duration DUMP_TIME_OFFSET = Duration.ofHours(24);
     private static final Duration DUMP_TIME_OFFSET_FOR_ENTRY = Duration.ofHours(4);
+
+    /** Dumps the accumulated battery usage stats to the given {@link PrintWriter}. */
+    public static void dumpBatteryUsageStats(Context context, PrintWriter writer) {
+        try {
+            dumpBatteryUsageStats(getBatteryUsageStatsForDump(context), writer);
+        } catch (Exception e) {
+            Log.e(TAG, "failed to run dumpBatteryUsageStats()", e);
+        }
+    }
+
+    /** Dumps the battery reattribution database history to the given {@link PrintWriter}. */
+    public static void dumpBatteryReattributeDatabaseHist(Context context, PrintWriter writer) {
+        try {
+            dumpBatteryReattributeDatabaseHist(
+                    BatteryStateDatabase.getInstance(context).batteryReattributeDao(),
+                    writer);
+        } catch (Exception e) {
+            Log.e(TAG, "failed to run dumpBatteryReattributeDatabaseHist()", e);
+        }
+    }
+
+    /** Dumps the battery usage slot database to the given {@link PrintWriter}. */
+    public static void dumpBatteryUsageSlotDatabaseHist(Context context, PrintWriter writer) {
+        try {
+            final BatteryUsageSlotDao dao =
+                    BatteryStateDatabase.getInstance(context).batteryUsageSlotDao();
+            writer.println("\n\tBattery Usage Slot TimeZone ID: " + TimeZone.getDefault().getID());
+            writer.println("\n\tBattery Usage Slot DatabaseHistory:");
+            final List<BatteryUsageSlotEntity> entities =
+                    dao.getAllAfterForLog(getLastFullChargeTimestamp(context));
+            dumpListItems(
+                    writer,
+                    entities,
+                    entity ->
+                            BatteryUtils.parseProtoFromString(
+                                    entity.batteryUsageSlot,
+                                    BatteryUsageSlot.getDefaultInstance()));
+        } catch (Exception e) {
+            Log.e(TAG, "failed to run dumpBatteryUsageSlotDatabaseHist()", e);
+        }
+    }
 
     static void dumpAppOptimizationModeEventHist(Context context, PrintWriter writer) {
         writer.println("\n\tApp Optimization Mode Event History:");
@@ -109,21 +153,6 @@ public final class LogUtils {
         dumpListItems(writer, eventList, event -> event);
     }
 
-    static void dumpBatteryUsageSlotDatabaseHist(Context context, PrintWriter writer) {
-        final BatteryUsageSlotDao dao =
-                BatteryStateDatabase.getInstance(context).batteryUsageSlotDao();
-        writer.println("\n\tBattery Usage Slot TimeZone ID: " + TimeZone.getDefault().getID());
-        writer.println("\n\tBattery Usage Slot DatabaseHistory:");
-        final List<BatteryUsageSlotEntity> entities =
-                dao.getAllAfterForLog(getLastFullChargeTimestamp(context));
-        dumpListItems(
-                writer,
-                entities,
-                entity ->
-                        BatteryUtils.parseProtoFromString(
-                                entity.batteryUsageSlot, BatteryUsageSlot.getDefaultInstance()));
-    }
-
     static void dumpBatteryEventDatabaseHist(Context context, PrintWriter writer) {
         final BatteryEventDao dao = BatteryStateDatabase.getInstance(context).batteryEventDao();
         writer.println("\n\tBattery Event DatabaseHistory:");
@@ -132,14 +161,11 @@ public final class LogUtils {
         dumpListItems(writer, entities, entity -> entity);
     }
 
-    static void dumpBatteryReattributeDatabaseHist(Context context, PrintWriter writer) {
-        try {
-            dumpBatteryReattributeDatabaseHist(
-                    BatteryStateDatabase.getInstance(context).batteryReattributeDao(),
-                    writer);
-        } catch (Exception e) {
-            Log.e(TAG, "failed to run dumpBatteryReattributeDatabaseHist()", e);
-        }
+    @VisibleForTesting
+    static void dumpBatteryUsageStats(BatteryUsageStats batteryUsageStats, PrintWriter writer) {
+        writer.println("\n\tBatteryUsageStats.UidBatteryConsumer DatabaseHistory:");
+        batteryUsageStats.dump(writer, "[acc]");
+        writer.flush();
     }
 
     @VisibleForTesting
