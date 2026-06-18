@@ -54,8 +54,8 @@ sealed class ButtonNavigationSettingsOrderPreference(
 
     override fun storage(context: Context): KeyValueStore = store
 
-    // TODO(b/496489797): Remove UI ONLY tag after System > Navigation mode > Navigation Mode radio
-    // is migrated
+    // Tagged as UI_ONLY_PREFERENCE because the API representation is consolidated
+    // into a single CustomEnum (button_order) in ButtonNavigationSettingsApiScreen.kt.
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
     override fun onRadioButtonClicked(source: ButtonNavigationSettingsOrderRadioButton) {
