@@ -41,6 +41,7 @@ import androidx.test.espresso.matcher.ViewMatchers.isRoot
 import androidx.test.espresso.matcher.ViewMatchers.withId
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
 import com.android.settings.Settings
 import com.android.settings.SubSettings
@@ -66,6 +67,7 @@ import com.android.settings.safetycenter.ui.SafetyCenterSessionUtils.EXTRA_SESSI
 import com.android.settings.safetycenter.ui.SafetyCenterSubpageRegistry.DEVICE_UNLOCK_SUBPAGE_KEY
 import com.android.settings.safetycenter.ui.SafetySourceProfileType
 import com.android.settings.safetycenter.ui.ViewType
+import com.android.settings.security.SecurityFeatureProvider
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider
 import com.android.settingslib.drawer.CategoryKey
 import com.android.settingslib.drawer.DashboardCategory
@@ -81,6 +83,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
 import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
@@ -104,6 +107,8 @@ class DeviceUnlockSubpageFragmentTest {
     @Mock private lateinit var mockFeatureFactory: FeatureFactory
     @Mock private lateinit var mockDashboardFeatureProvider: DashboardFeatureProvider
     @Mock private lateinit var mockMetricsFeatureProvider: MetricsFeatureProvider
+    @Mock private lateinit var mockSecurityFeatureProvider: SecurityFeatureProvider
+    @Mock private lateinit var mockLockPatternUtils: LockPatternUtils
     @Mock private lateinit var mockTile: Tile
 
     private lateinit var application: Application
@@ -131,6 +136,10 @@ class DeviceUnlockSubpageFragmentTest {
         FeatureFactory.setFactory(application, mockFeatureFactory)
         `when`(mockFeatureFactory.dashboardFeatureProvider).thenReturn(mockDashboardFeatureProvider)
         `when`(mockFeatureFactory.metricsFeatureProvider).thenReturn(mockMetricsFeatureProvider)
+        `when`(mockFeatureFactory.securityFeatureProvider).thenReturn(mockSecurityFeatureProvider)
+        `when`(mockSecurityFeatureProvider.getLockPatternUtils(any()))
+            .thenReturn(mockLockPatternUtils)
+        `when`(mockLockPatternUtils.isSecure(anyInt())).thenReturn(true)
     }
 
     private fun runTest(data: SafetyCenterData, testBlock: (DeviceUnlockSubpageFragment) -> Unit) {
