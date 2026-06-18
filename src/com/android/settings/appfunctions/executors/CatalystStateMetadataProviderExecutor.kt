@@ -165,9 +165,8 @@ class CatalystStateMetadataProviderExecutor(
                                                                 factory is
                                                                     PreferenceScreenMetadataParameterizedFactory
                                                             if (isParameterized) {
-                                                                // Try and build the metadata with
-                                                                // no
-                                                                // itemization entries
+                                                                /* Try and build the metadata with no itemization entries
+                                                                 */
                                                                 buildPerScreenDeviceStatesMetadata(
                                                                     factory,
                                                                     screenKey,
