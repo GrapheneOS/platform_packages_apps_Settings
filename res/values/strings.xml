@@ -14406,7 +14406,7 @@
     <!-- Lock screen tile privacy preference title. Clicking quick setting tiles will require authentication. [CHAR LIMIT=None] -->
     <string name="lockscreen_privacy_tiles_switch_title">Require unlock for Quick Settings</string>
     <!-- Lock screen tile privacy preference summary. Clicking quick setting tiles will require authentication.  [CHAR LIMIT=None] -->
-    <string name="lockscreen_privacy_tiles_switch_summary">To prevent unauthorized changes, you must unlock your device to use any Quick Settings tile except the Flashlight</string>
+    <string name="lockscreen_privacy_tiles_switch_summary">To prevent unauthorized changes, you must unlock your device to use Wi-Fi, Bluetooth, Mobile Data, and Airplane Mode.</string>
 
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title"></string>
@@ -16047,7 +16047,6 @@
     <!-- Section header for App Lock disabled apps in App Lock settings page [CHAR LIMIT=50] -->
     <string name="app_lock_not_locked_header">Not locked</string>
     <!-- App Lock settings end -->
-
     <!-- Gesture Navigation Mode screen begin -->
     <string name="navigation_mode_option_3button" translatable="false">Navigation option that has a navigation bar with 3 buttons. This navigation mode is only available if com.android.internal.systemui.navbar.threebutton package is available.</string>
     <string name="navigation_mode_option_2button" translatable="false">Navigation option that has a navigation bar with 2 buttons.This navigation mode is only available if com.android.internal.systemui.navbar.twobutton package is available.</string>
