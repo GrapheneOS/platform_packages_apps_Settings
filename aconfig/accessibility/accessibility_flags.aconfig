@@ -4,13 +4,6 @@ container: "system_ext"
 # NOTE: Keep alphabetized to help limit merge conflicts from multiple simultaneous editors.
 
 flag {
-  name: "catalyst_flash_notifications"
-  namespace: "accessibility"
-  description: "Migrate flash notification screen to the Catalyst infrastructure"
-  bug: "337243568"
-}
-
-flag {
   name: "catalyst_hearing_devices"
   namespace: "accessibility"
   description: "Migrate hearing device screen to the Catalyst infrastructure"
