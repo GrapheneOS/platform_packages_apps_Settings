@@ -186,7 +186,6 @@ constructor(
             if (needsEntitlement && !isEntitled) {
                 preference.summary =
                     mContext.getString(R.string.satellite_setting_summary_without_entitlement)
-                return
             } else {
                 Log.d(TAG, "updateState: subId=$mSubId, isEntitled=true, isEligible=$isEligible")
                 preference.summary = mContext.getString(
