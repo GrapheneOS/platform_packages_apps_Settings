@@ -3550,6 +3550,10 @@
     <string name="sim_enter_ok">OK</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_cancel">Cancel</string>
+    <!-- Dialog showing the generated SIM PIN, text for the button to save the PIN to the password manager. [CHAR LIMIT=40] -->
+    <string name="sim_save_platform_managed_pin">Save PIN to password manager</string>
+    <!-- Suffix for the SIM PIN entry saved in the password manager. [CHAR LIMIT=40] -->
+    <string name="sim_credential_manager_username_suffix" translatable="false">SIM</string>
 
     <!-- More security and Privacy, SIM protection setting screen title  [CHAR LIMIT=40] -->
     <string name="automatic_sim_lock_protection">SIM protection settings</string>
