@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"Məxfi sahə"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Şəxsi tətbiqləri kilidli və gizli saxlayın"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Məxfi tətbiqləri gizlədə və ya kilidləyə biləcəyiniz ayrı yerdə saxlayın"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"Məxfi sahə kilidi"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Şəxsi sahənin kilidini cihaz ilə eyni qaydada aça və ya başqa kilid seçə bilərsiniz"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Cihazın ekran kilidini istifadə edin"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM PIN"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4-8 rəqəmli PIN daxil edin"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN-lər eyni deyil"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"SIM PIN-i dəyişdirildi"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"SIM kilidini deaktiv etmək mümkün deyil"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM kilidini aktiv etmək mümkün deyil"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Ləğv edin"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM qoruma ayarları"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PIN-ini daxil edin"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Birinci SIM kart yuvası"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"İkinci SIM kart yuvası"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"Mobil data üçün <xliff:g id="CARRIER">%1$s</xliff:g> istifadə edilsin?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Mobil data üçün <xliff:g id="CARRIER2_0">%2$s</xliff:g> operatorundan istifadə edirsiniz. <xliff:g id="CARRIER1">%1$s</xliff:g> operatoruna keçsəniz, <xliff:g id="CARRIER2_1">%2$s</xliff:g> artıq mobil data üçün istifadə olunmayacaq."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> istifadə edin"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"<xliff:g id="NAME">^1</xliff:g> format edilsin?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"<xliff:g id="NAME_0">^1</xliff:g> tətbiq, fayl və medianı saxlamaq üçün format edilməlidir. \n\nFormatlama mövcud <xliff:g id="NAME_1">^2</xliff:g> kontentini siləcək. Kontenti itirməmək üçün onu digər <xliff:g id="NAME_2">^3</xliff:g> və ya cihazda yedəkləyin."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Bu <xliff:g id="NAME_0">^1</xliff:g> fotolar, videolar, musiqi və s. saxlamaq üçün formatlanmalıdır. \n\nFormatlandıqda <xliff:g id="NAME_1">^2</xliff:g> cihazındakı mövcud məzmun silinəcək. Məzmunu itirməmək üçün onu digər <xliff:g id="NAME_2">^3</xliff:g> və ya cihazda yedəkləyin."</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g> formatlansın"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Kontent <xliff:g id="NAME">^1</xliff:g> ünvanına köçürülsün?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Film ərzində:"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Cihaz dilini dəyişmək icazəniz yoxdur."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Alətlər"</string>
     <string name="system_language" msgid="1146762166579643257">"Sistem dilləri"</string>
-    <string name="phone_language" msgid="5986939176239963826">"Dillər"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"Avtomatik əvəzləmə"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"Səhv yazılmış sözləri düzəldin"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"Avto-kapitalizasiya"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"Cümlələrdə ilk hərflər böyük olsun"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"Avtomatik punktuasiya"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"\".\" daxil etmək üçün Boşluq düyməsini iki dəfə basın"</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"Parolları göstərin"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Yazarkən simvollar qısamüddətlik göstərilsin"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Sensor ekran üçün parolları göstərmək"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Nitq"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Nitq"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Nitqin tanınması və çıxışa nəzarət edin"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"Görmə yardımı"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Kursorun sürəti"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Kursor ölçüsü"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Kursorun miqyasını azaldın"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Sİ ilə idarə edin"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Status paneli"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Status panelində sistem və bildiriş ikonlarına nəzarət edin"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Status panelində assistent agenti göstərilsin"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Status panelində tapşırıq irəliləyişi və güncəllənmələrin göstərilməsi üçün assistent agentinə icazə verin"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"Sistem ikonları"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Batareya səviyyəsi göstərilsin"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Bildiriş xülasələri"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Daha uzun mesajların qısa icmalını əldə edin"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Wi-Fi və ya mobil şəbəkəni yoxlayın və təkrar cəhd edin"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Cihazınızı doğrulamaq olmur"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Sonra cəhd edin və ya problem davam edərsə, cihazın istehsalçısı ilə əlaqə saxlayın"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"Problem aşkar edilmədi"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"Risklər aşkarlandı"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"Zərərli proqram təminatına qarşı qorunmanı azalda biləcək problemlər var"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"Riskləri nəzərdən keçirin"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Ehtiyacınız olanlar"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Brauzeri olan başqa cihaz"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Etibar etdiyiniz kompüter, planşet və ya telefondan istifadə edin."</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Doğrulama tamamlanıb"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Uyğun olduqlarına əmin olmaq üçün aşağıdakı cihaz məlumatlarını digər cihazınızdakılarla müqayisə edin."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Hər iki cihazdakı məlumatlar uyğun gəlmirsə, bu cihaz təhlükəsizlik riskləri olan təhlükəli Android versiyasından istifadə etmiş ola bilər."</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Cihaz haqqında məlumatlar göndərilsin?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Göndərin"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"və"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"Kamera önizləməsi"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"Android OS Doğrulaması haqqında ətraflı məlumat"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Bu iş profilini idarə edir:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> tərəfindən idarə olunur"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Defolt olaraq açılsın"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"İcazə meneceri"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Məkan üzrə data paylaşma yenilikləri"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Məkan datasını paylaşma üsulunu dəyişən tətbiqləri nəzərdən keçirin"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agentlər"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Tətbiqlərdə məlumatlara daxil ola bilən və ya tədbir görə bilən agentlər"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Tətbiq girişi"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Bu agentin tətbiqlərdə məlumatlara daxil olmasına və tədbir görməsinə icazə verin"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Agent girişi"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Bu tətbiqdə məlumatlara daxil ola bilən və ya tədbir görə bilən agentlər"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Oyatmaq üçün tıklayın"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Cihazı oyatmaq üçün ekranın istənilən yerində iki dəfə basın"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Linklərin açılması"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Aktiv tətbiq mağazası yoxdur"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Bu cihazda tətbiq mağazası aktiv edilmədiyinə görə kontent üçün tətbiq mağazası filtrləri əlçatan deyil. Kontent filtrləri ayarlamaq üçün Ayarlar &gt; Tətbiqlər bölməsində tətbiq mağazalarını yenidən aktivləşdirin"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Tətbiq limitləri"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Ad"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Son quraşdırılanlar"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blok edilib (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Bütün tətbiqlər"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tətbiqə icazə verin"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloklanıb"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Bu tətbiq artıq bu cihazda bloklanıb. Onu görmək və ya istifadə etmək olmur."</string>
@@ -6403,12 +6420,9 @@
     <string name="peripheral_customization_switch_title" msgid="7343746192470699254">"Tətbiqin giriş cihazına daxil olmasına icazə verin"</string>
     <string name="peripheral_customization_description" msgid="4750094560110006252">"Bu tətbiqə giriş cihazlarınızın fəaliyyətini dəyişmək icazəsi verin. İcazə verilsə, açıq şəkildə xəbəriniz olmadan təhlükəli əməliyyatlar yerinə yetirmək üçün klaviş və ya düymələri dəyişdirə bilər."</string>
     <string name="keywords_peripheral_customization" msgid="5413413142933738281">"klaviatura, maus, periferiya, fərdiləşdirmə"</string>
-    <!-- no translation found for app_lock_page_title (5740278745481856170) -->
-    <skip />
-    <!-- no translation found for app_lock_page_summary (783594747523700805) -->
-    <skip />
-    <!-- no translation found for app_lock_search_terms (3290640182320591839) -->
-    <skip />
+    <string name="app_lock_page_title" msgid="5740278745481856170">"Tətbiq kilidi"</string>
+    <string name="app_lock_page_summary" msgid="783594747523700805">"İcazəsiz girişin qarşısını almaq üçün tətbiqləri cəld kilidləyin"</string>
+    <string name="app_lock_search_terms" msgid="3290640182320591839">"Tətbiq kilidi, Tətbiqləri kilidləyin, Tətbiqləri qoruyun"</string>
     <string name="app_lock_intro_auth_pin" msgid="8886566146357368266">"Təhlükəsizlik üçün kilidli tətbiqə PIN vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
     <string name="app_lock_intro_auth_pattern" msgid="5907952127652187424">"Təhlükəsizlik üçün kilidli tətbiqə model vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
     <string name="app_lock_intro_auth_password" msgid="7352593945193107308">"Təhlükəsizlik üçün kilidli tətbiqə parol vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
@@ -6422,46 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma, Üz ilə Kiliddən Açma və ya model vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Təhlükəsizlik üçün kilidli tətbiqə Barmaqla Kiliddən Açma, Üz ilə Kiliddən Açma və ya parol vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Təhlükəsizlik üçün kilidli tətbiqə biometrik məlumatlar və ya ekran kilidi vasitəsilə yalnız siz daxil ola bilərsiniz"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Tətbiq kilidi haqqında&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Bildiriş kontenti gizlədiləcək&lt;/li&gt;\n&lt;li&gt;Vidcet və qısayollar silinəcək&lt;/li&gt;\n&lt;li&gt;Kilidli tətbiqlərə giriş icazəsi verdiyiniz Sİ agentləri və xidmətləri onun datasına daxil ola biləcək&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Tətbiq kilidi haqqında ətraflı məlumat"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Cihazı başqaları ilə paylaşırsınızsa, həssas tətbiqlərinizi ayrıca kilidlə gizlədə bilərsiniz"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Həssas tətbiqləri necə gizlətmək olar"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Cihazı paylaşarkən də tətbiqləri gizlətmək üçün şəxsi sahədən istifadə edin"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Yalnız sizin baxa və daxil ola biləcəyiniz həssas tətbiqlər üçün ayrıca kilidi olan cihazda gizli sahə yaradın"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Ayarlara keçin"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"Anladım"</string>
+    <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Tətbiq kilidini dəstəkləyən tətbiq yoxdur"</string>
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Ekran kilidi tələb olunur"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Tətbiq kilidini ayarlamazdan əvvəl cihaza PIN, model və ya parol əlavə edin"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Ekran kilidi əlavə edin"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Barmaq izi və ya Üz ilə Kiliddən Açma funksiyası əlavə edin"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Kilidli tətbiqlərə təhlükəsiz və tez daxil olun"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Əlavə edin"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Xeyr, təşəkkürlər"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Kilidlilər ən üstdədir"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"Sonuncular"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"Hamısı"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"Kilidli"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Kilidlənməyib"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
-    <!-- no translation found for app_lock_zero_state_title (6443211242354177892) -->
-    <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
-    <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
-    <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

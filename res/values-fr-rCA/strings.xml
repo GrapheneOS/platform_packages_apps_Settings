@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"Espace privé"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Verrouillez et cachez les applis privées"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Conservez les applis privées dans un espace séparé que vous pouvez masquer ou verrouiller"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"Verrouillage de l\'espace privé"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Vous pouvez déverrouiller votre espace privé de la même manière que votre appareil ou choisir un autre type de verrouillage"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Utiliser le verrouillage de l\'écran de l\'appareil"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"NIP de la carte SIM"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Entrez un NIP de quatre à huit chiffres"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"Les NIP ne correspondent pas"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"Le NIP de la carte SIM a été modifié"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Impossible de désactiver le verrouillage de carte SIM"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Impossible d\'activer le verrouillage de carte SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Annuler"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Paramètres de protection de la carte SIM"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Entrez le NIP de la carte SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Première fente pour carte SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Deuxième fente pour carte SIM"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utiliser <xliff:g id="CARRIER">%1$s</xliff:g> pour les donn. cell.?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Vous utilisez <xliff:g id="CARRIER2_0">%2$s</xliff:g> pour les données cellulaires. Si vous passez à <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> ne sera plus utilisé pour les données cellulaires."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Utiliser le réseau de <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Formater cette <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Cette <xliff:g id="NAME_0">^1</xliff:g> doit être formatée pour stocker des applis et des fichiers. \n\nLe formatage effacera le contenu existant de la <xliff:g id="NAME_1">^2</xliff:g>. Pour éviter de perdre votre contenu, sauvegardez-le sur une autre <xliff:g id="NAME_2">^3</xliff:g> ou un autre appareil."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Vous devez formater cette <xliff:g id="NAME_0">^1</xliff:g> pour pouvoir y stocker des photos, des vidéos, de la musique, et plus encore. \n\nLe formatage supprimera le contenu existant de la <xliff:g id="NAME_1">^2</xliff:g>. Pour éviter de perdre votre contenu, sauvegardez-le sur une autre <xliff:g id="NAME_2">^3</xliff:g> ou un autre appareil."</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"Formater <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Déplacer le contenu vers <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Pendant le déplacement :"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Vous n\'êtes pas autorisé à modifier la langue de l\'appareil."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Outils"</string>
     <string name="system_language" msgid="1146762166579643257">"Langues du système"</string>
-    <string name="phone_language" msgid="5986939176239963826">"Langues"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"Remplacement automatique"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"Corriger les mots mal saisis"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"Majuscules automatiques"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"Mettre une majuscule en début de phrase"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"Ponctuation automatique"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"Appuyez deux fois sur la touche Espace pour insérer « . »"</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"Afficher les mots de passe"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Les caractères s\'affichent brièvement pendant la saisie"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Afficher les mots de passe pour l\'écran tactile"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Parole"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Voix"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Contrôlez la reconnaissance/sortie vocale"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"Assistance visuelle"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Vitesse du curseur"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Taille du curseur"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Diminuer l\'échelle du curseur"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gérer avec l\'IA"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barre d\'état"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Contrôler les icônes du système et de notification dans la barre d\'état"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Afficher l\'agent assistant dans la barre d\'état"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Autoriser l\'agent assistant à afficher la progression et les mises à jour des tâches dans la barre d\'état"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"Icônes système"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Afficher le niveau de la pile"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Résumés des notifications"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Obtenez des récapitulations rapides de messages plus longs"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Vérifiez votre réseau Wi-Fi ou cellulaire et réessayez"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Impossible de vérifier votre appareil"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Réessayez plus tard ou communiquez avec le fabricant de votre appareil si le problème persiste"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"Aucun problème détecté"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"Risques détectés"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"Certains problèmes peuvent réduire votre protection contre les logiciels malveillants"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"Examiner les risques"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Ce dont vous aurez besoin"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Un autre appareil avec un navigateur"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Utilisez un ordinateur, une tablette ou un téléphone de confiance."</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Vérification terminée"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Comparez les informations sur l\'appareil ci-dessous avec celles affichées sur votre autre appareil pour vous assurer qu\'elles correspondent."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Si les informations sur les deux appareils ne correspondent pas, il se peut que cet appareil utilise une version non sécurisée d\'Android présentant des risques de sécurité."</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Envoyer les renseignements sur l\'appareil?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Envoyer"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"et"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"Aperçu de l\'appareil photo"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"En savoir plus sur la vérification du système d\'exploitation Android"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Le profil professionnel est géré par :"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Géré par <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Ouvrir par défaut"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"Gestionnaire des autorisations"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Mises à jour du partage des données pour la localisation"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Passez en revue les applis qui ont changé la façon dont elles peuvent partager vos données de localisation"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Les agents qui peuvent accéder à des informations ou effectuer des actions dans les applis"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Accès à l\'appli"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Autorisez cet agent à accéder à des informations ou à effectuer des actions dans les applis"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Accès des agents"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Les agents qui peuvent accéder à des informations ou effectuer des actions dans cette appli"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Toucher pour réveiller"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Double-touchez l\'écran pour réveiller l\'appareil"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Ouverture des liens"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Aucune boutique d\'applis activée"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Les filtres de contenu de la boutique d\'applis ne sont pas accessibles, car aucune boutique d\'applis n\'est activée sur cet appareil. Pour définir des filtres de contenu, réactivez les boutiques d\'applis dans Paramètres &gt; Applis"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites d\'appli"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nom"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installées récemment"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloquées (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Toutes les applis"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Autoriser l\'appli"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloquée"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Cette appli est actuellement bloquée sur cet appareil. Elle ne peut pas être vue ni utilisée."</string>
@@ -6419,45 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Pour votre sécurité, vous êtes la seule personne à pouvoir accéder à une appli verrouillée avec le Déverrouillage par empreinte digitale, le Déverrouillage par reconnaissance faciale ou votre schéma"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Pour votre sécurité, vous êtes la seule personne à pouvoir accéder à une appli verrouillée avec le Déverrouillage par empreinte digitale, le Déverrouillage par reconnaissance faciale ou votre mot de passe"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Pour votre sécurité, vous êtes la seule personne à pouvoir accéder à une appli verrouillée avec vos données biométriques ou le verrouillage de l\'écran"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;À propos du verrouillage d\'applis&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Le contenu des notifications sera masqué.&lt;/li&gt;\n&lt;li&gt;Les widgets et les raccourcis seront retirés.&lt;/li&gt;\n&lt;li&gt;Les agents et les services d\'IA auxquels vous avez autorisé l\'accès aux applis verrouillées pourront toujours accéder à leurs données.&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"En savoir plus sur le verrouillage d\'appli"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Si vous partagez votre appareil, vous pouvez aussi masquer vos applis sensibles à l\'aide d\'un verrouillage distinct"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Comment masquer les applis sensibles"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Utilisez l\'espace privé pour masquer des applis, même si vous partagez votre appareil"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Créez un espace masqué sur votre appareil avec un verrouillage distinct pour vos applis sensibles, afin d\'être la seule personne à pouvoir les voir et y accéder"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Accéder aux paramètres"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"OK"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Aucune appli ne prend en charge le verrouillage d\'appli"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Verrouillage de l\'écran requis"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Avant de configurer le verrouillage d\'appli, ajoutez d\'abord un NIP, un schéma ou un mot de passe à votre appareil"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Ajouter verrouillage d\'écran"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Ajoutez le déverrouillage par empreinte digitale ou par reconnaissance faciale"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Accédez rapidement à vos applis verrouillées, en toute sécurité"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Ajouter"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Non merci"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Verrouillé en haut de la liste"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"Récents"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"Tous"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"Verrouillé"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Non verrouillé"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

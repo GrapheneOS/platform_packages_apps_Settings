@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"พื้นที่ส่วนตัว"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"ล็อกและซ่อนแอปส่วนตัวไว้"</string>
     <string name="private_space_description" msgid="4059594203775816136">"เก็บแอปส่วนตัวไว้ในพื้นที่แยกต่างหากซึ่งคุณจะซ่อนหรือล็อกได้"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"การล็อกพื้นที่ส่วนตัว"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"คุณจะปลดล็อกพื้นที่ส่วนตัวได้โดยใช้วิธีเดียวกับที่คุณปลดล็อกอุปกรณ์ หรือเลือกการล็อกอื่น"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"ใช้การล็อกหน้าจออุปกรณ์"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"PIN ของซิม"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"พิมพ์ PIN ซึ่งเป็นตัวเลข 4-8 หลัก"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN ไม่ตรงกัน"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"เปลี่ยน PIN ของซิมแล้ว"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"ปิดใช้การล็อกซิมไม่ได้"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"เปิดใช้การล็อกซิมไม่ได้"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ตกลง"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ยกเลิก"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"การตั้งค่าการป้องกันซิม"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"ป้อน PIN ของซิม"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ช่องซิมการ์ดแรก"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ช่องใส่ซิมการ์ดที่ 2"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"ใช้อินเทอร์เน็ตมือถือของ <xliff:g id="CARRIER">%1$s</xliff:g> ไหม"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"คุณกำลังใช้อินเทอร์เน็ตมือถือของ <xliff:g id="CARRIER2_0">%2$s</xliff:g> หากเปลี่ยนเป็น <xliff:g id="CARRIER1">%1$s</xliff:g> ระบบจะหยุดใช้อินเทอร์เน็ตมือถือของ <xliff:g id="CARRIER2_1">%2$s</xliff:g>"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"ใช้ <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"ฟอร์แมต<xliff:g id="NAME">^1</xliff:g> นี้ไหม"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"ต้องฟอร์แมต<xliff:g id="NAME_0">^1</xliff:g> นี้เพื่อจัดเก็บแอป ไฟล์ และสื่อ \n\nการฟอร์แมตจะลบเนื้อหาที่มีอยู่ใน<xliff:g id="NAME_1">^2</xliff:g> โปรดสำรองข้อมูลไว้ในอุปกรณ์หรือ<xliff:g id="NAME_2">^3</xliff:g> อื่นเพื่อป้องกันเนื้อหาสูญหาย"</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"ต้องฟอร์แมต<xliff:g id="NAME_0">^1</xliff:g> นี้เพื่อจัดเก็บรูปภาพ วิดีโอ เพลง และอื่นๆ \n\nการฟอร์แมตจะลบเนื้อหาที่มีอยู่ใน<xliff:g id="NAME_1">^2</xliff:g> โปรดสำรองข้อมูลไว้ในอุปกรณ์หรือ<xliff:g id="NAME_2">^3</xliff:g> อื่นเพื่อป้องกันเนื้อหาสูญหาย"</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"ฟอร์แมต <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"ย้ายเนื้อหาไปที่ <xliff:g id="NAME">^1</xliff:g> ไหม"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"ในระหว่างการย้าย"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"คุณไม่มีสิทธิ์เปลี่ยนภาษาของอุปกรณ์"</string>
     <string name="input_assistance" msgid="3437568284144952104">"เครื่องมือ"</string>
     <string name="system_language" msgid="1146762166579643257">"ภาษาของระบบ"</string>
-    <string name="phone_language" msgid="5986939176239963826">"ภาษา"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"แทนที่อัตโนมัติ"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"แก้คำที่พิมพ์ผิด"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"การทำให้เป็นตัวพิมพ์ใหญ่โดยอัตโนมัติ"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"ปรับอักษรขึ้นต้นประโยคเป็นตัวพิมพ์ใหญ่"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"ใส่เครื่องหมายวรรคตอนอัตโนมัติ"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"กดปุ่ม Space สองครั้งเพื่อแทรก \".\""</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"แสดงรหัสผ่าน"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"แสดงอักขระชั่วครู่ขณะพิมพ์"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"แสดงรหัสผ่านสำหรับหน้าจอสัมผัส"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"เสียงพูด"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"เสียงพูด"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"ควบคุมการจดจำคำพูดและเอาต์พุต"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"ความช่วยเหลือด้านการมองเห็น"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"ความเร็วของเคอร์เซอร์"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"ขนาดของเคอร์เซอร์"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"ลดขนาดเคอร์เซอร์"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"จัดการด้วย AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"แถบสถานะ"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"ควบคุมไอคอนระบบและการแจ้งเตือนในแถบสถานะ"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"แสดงตัวแทนผู้ช่วยในแถบสถานะ"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"อนุญาตให้ตัวแทนผู้ช่วยแสดงความคืบหน้าและข้อมูลอัปเดตของงานในแถบสถานะ"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"ไอคอนระบบ"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"แสดงระดับแบตเตอรี่"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"สรุปการแจ้งเตือน"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"รับสรุปข้อความยาวๆ อย่างรวดเร็ว"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"โปรดตรวจสอบ Wi-Fi หรือเครือข่ายมือถือแล้วลองอีกครั้ง"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"ยืนยันอุปกรณ์ไม่ได้"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"โปรดลองอีกครั้งในภายหลัง หรือติดต่อผู้ผลิตอุปกรณ์หากยังพบปัญหาอยู่"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"ไม่พบปัญหา"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"ตรวจพบความเสี่ยง"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"มีปัญหาที่อาจลดการป้องกันซอฟต์แวร์ที่เป็นอันตราย"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"ตรวจสอบความเสี่ยง"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"สิ่งที่คุณต้องมี"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"อุปกรณ์อื่นที่มีเบราว์เซอร์"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ใช้คอมพิวเตอร์ แท็บเล็ต หรือโทรศัพท์ที่คุณเชื่อถือ"</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"การยืนยันเสร็จสมบูรณ์แล้ว"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"เปรียบเทียบข้อมูลอุปกรณ์ด้านล่างกับข้อมูลในอุปกรณ์เครื่องอื่นเพื่อให้แน่ใจว่าตรงกัน"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"หากข้อมูลในอุปกรณ์ทั้ง 2 เครื่องไม่ตรงกัน อุปกรณ์นี้อาจใช้ Android เวอร์ชันที่ไม่ปลอดภัยซึ่งมีความเสี่ยงด้านความปลอดภัย"</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"ส่งข้อมูลอุปกรณ์ไหม"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"ส่ง"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"และ"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"ตัวอย่างจากกล้อง"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"ดูข้อมูลเพิ่มเติมเกี่ยวกับการยืนยันระบบปฏิบัติการ Android"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"โปรไฟล์งานนี้ได้รับการจัดการโดย"</string>
     <string name="managing_admin" msgid="2633920317425356619">"จัดการโดย <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"เปิดโดยค่าเริ่มต้น"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"เครื่องมือจัดการสิทธิ์"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"การอัปเดตการแชร์ข้อมูลตำแหน่ง"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ตรวจสอบแอปที่เปลี่ยนแปลงวิธีที่อาจใช้แชร์ข้อมูลตำแหน่งของคุณ"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ตัวแทน"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"ตัวแทนที่เข้าถึงข้อมูลหรือดำเนินการในแอปได้"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"สิทธิ์การเข้าถึงของแอป"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"อนุญาตให้ตัวแทนนี้เข้าถึงข้อมูลหรือดำเนินการในแอป"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"สิทธิ์เข้าถึงของตัวแทน"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"ตัวแทนที่เข้าถึงข้อมูลหรือดำเนินการในแอปนี้ได้"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"แตะเพื่อปลุก"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"แตะที่ใดก็ได้บนหน้าจอ 2 ครั้งเพื่อปลุกอุปกรณ์"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"การเปิดลิงก์"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ไม่ได้เปิดใช้ App Store"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"ตัวกรอง App Store สำหรับเนื้อหาไม่พร้อมใช้งานเนื่องจากไม่มี App Store ที่เปิดใช้อยู่ในอุปกรณ์นี้ หากต้องการตั้งค่าตัวกรองเนื้อหา ให้เปิดใช้ App Store อีกครั้งในการตั้งค่าและแอป"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"การจำกัดการใช้แอป"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ชื่อ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ติดตั้งล่าสุด"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ถูกบล็อก (<xliff:g id="COUNT">%1$d</xliff:g> รายการ)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"แอปทั้งหมด"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"อนุญาตแอป"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ถูกบล็อก"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ตอนนี้แอปถูกบล็อกในอุปกรณ์นี้แล้ว ไม่สามารถดูหรือใช้งานได้"</string>
@@ -6419,45 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"เพื่อความปลอดภัย คุณเท่านั้นที่จะเข้าถึงแอปที่ล็อกได้ด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือรูปแบบ"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"เพื่อความปลอดภัย คุณเท่านั้นที่จะเข้าถึงแอปที่ล็อกได้ด้วยการปลดล็อกด้วยลายนิ้วมือ การปลดล็อกด้วยใบหน้า หรือรหัสผ่าน"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"เพื่อความปลอดภัย คุณเท่านั้นที่จะเข้าถึงแอปที่ล็อกได้ด้วยข้อมูลไบโอเมตริกหรือการล็อกหน้าจอ"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;เกี่ยวกับการล็อกแอป&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;ระบบจะซ่อนเนื้อหาการแจ้งเตือน&lt;/li&gt;\n&lt;li&gt;ระบบจะนำวิดเจ็ตและแป้นพิมพ์ลัดออก&lt;/li&gt;\n&lt;li&gt;AI Agent และบริการที่คุณอนุญาตให้เข้าถึงแอปที่ล็อกไว้จะยังคงเข้าถึงข้อมูลของแอปได้&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ดูข้อมูลเพิ่มเติมเกี่ยวกับการล็อกแอป"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"หากใช้อุปกรณ์ร่วมกัน คุณอาจต้องการซ่อนแอปที่มีความละเอียดอ่อนไม่ให้ผู้อื่นเห็นด้วยการล็อกแยกต่างหาก"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"วิธีซ่อนแอปที่มีความละเอียดอ่อน"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"ใช้พื้นที่ส่วนตัวเพื่อซ่อนแอปแม้ในขณะที่แชร์อุปกรณ์"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"สร้างพื้นที่ซ่อนในอุปกรณ์ของคุณด้วยการล็อกแยกต่างหากสำหรับแอปที่มีความละเอียดอ่อนซึ่งมีเพียงคุณเท่านั้นที่ดูและเข้าถึงได้"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"ไปที่การตั้งค่า"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"รับทราบ"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"ไม่มีแอปที่รองรับการล็อกแอป"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"ต้องล็อกหน้าจอ"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"ก่อนตั้งค่าการล็อกแอป ให้เพิ่ม PIN, รูปแบบ หรือรหัสผ่านลงในอุปกรณ์ก่อน"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"เพิ่มการล็อกหน้าจอ"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"เพิ่มการปลดล็อกด้วยลายนิ้วมือหรือใบหน้า"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"เข้าถึงแอปที่ล็อกได้อย่างปลอดภัยและรวดเร็ว"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"เพิ่ม"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"ไม่เป็นไร"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"ล็อกไว้ด้านบน"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"ล่าสุด"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"ทั้งหมด"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"ล็อกอยู่"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"ไม่ได้ล็อก"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

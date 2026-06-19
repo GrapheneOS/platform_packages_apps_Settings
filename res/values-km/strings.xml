@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"លំហ​ឯកជន"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"រក្សាកម្មវិធីឯកជនឱ្យនៅជាប់សោ និងលាក់"</string>
     <string name="private_space_description" msgid="4059594203775816136">"រក្សាកម្មវិធីឯកជនក្នុងលំហដាច់ដោយឡែកដែលអ្នកអាចលាក់ ឬចាក់សោបាន"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"ការចាក់សោលំហឯកជន"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"អ្នកអាចដោះសោលំហឯកជនរបស់អ្នកតាមវិធីតែមួយដែលអ្នកប្រើសម្រាប់ដោះសោឧបករណ៍របស់អ្នក ឬជ្រើសរើសការចាក់សោផ្សេង"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"ប្រើការចាក់សោអេក្រង់ឧបករណ៍"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"កូដ​ PIN ស៊ីម​កាត"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"បញ្ចូល​កូដ PIN ដែលមានពី 4 ទៅ 8 ខ្ទង់"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"កូដ PIN មិន​ដូច​គ្នា"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"បានប្ដូរកូដ PIN របស់ស៊ីម"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"មិនអាចបិទ​ការចាក់សោស៊ីម​បានទេ"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"មិនអាចបើកការចាក់សោស៊ីមបានទេ"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"យល់​ព្រម​"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"បោះ​បង់​"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"ការកំណត់ការការពារស៊ីម"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"បញ្ចូលកូដ PIN របស់ស៊ីម"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"រន្ធស៊ីមកាតទីមួយ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"រន្ធស៊ីមកាតទីពីរ"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"ប្រើ <xliff:g id="CARRIER">%1$s</xliff:g> ទិន្នន័យទូរសព្ទចល័ត?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"អ្នក​កំពុង​ប្រើប្រាស់ <xliff:g id="CARRIER2_0">%2$s</xliff:g> សម្រាប់​ទិន្នន័យ​ទូរសព្ទចល័ត។ ប្រសិនបើប្ដូរទៅ <xliff:g id="CARRIER1">%1$s</xliff:g> <xliff:g id="CARRIER2_1">%2$s</xliff:g> នឹងមិនត្រូវបានប្រើ​សម្រាប់ទិន្នន័យទូរសព្ទចល័ត​ទៀតទេ។"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"ប្រើ <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"សម្អាត <xliff:g id="NAME">^1</xliff:g> នេះ​ដែរទេ?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"ត្រូវការ​ឈូស<xliff:g id="NAME_0">^1</xliff:g> នេះ​​ ដើម្បី​រក្សា​ទុកកម្មវិធី ឯកសារ និងមេឌៀ។ \n\nការឈូស​នឹង​លុប​ខ្លឹមសារ​ដែល​មាន​ស្រាប់នៅលើ <xliff:g id="NAME_1">^2</xliff:g> ។ ដើម្បី​ជៀសវាង​ការ​បាត់បង់​ខ្លឹមសារ សូម​បម្រុង​វា​ទុក​ទៅ​ក្នុង<xliff:g id="NAME_2">^3</xliff:g> ឬ​ឧបករណ៍​ផ្សេង​ទៀត។"</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"ត្រូវការ​ឈូស​<xliff:g id="NAME_0">^1</xliff:g> នេះ ដើម្បី​រក្សា​ទុក​រូបថត វីដេអូ តន្ត្រី និង​អ្វីៗ​ជាច្រើន​ទៀត។ \n\nការឈូស​នឹង​លុប​ខ្លឹមសារ​ដែល​មាន​ស្រាប់​នៅ​លើ​<xliff:g id="NAME_1">^2</xliff:g>។ ដើម្បី​ជៀសវាង​កុំ​ឱ្យ​បាត់បង់​ខ្លឹមសារ សូម​បម្រុង​ទុក​ខ្លឹមសារ​ទៅ​ឧបករណ៍ ឬ<xliff:g id="NAME_2">^3</xliff:g> ផ្សេង។"</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"សម្អាត <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"ផ្លាស់ទី​ខ្លឹមសារ​ទៅ <xliff:g id="NAME">^1</xliff:g> មែនទេ?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"អំឡុង​ពេល​ផ្លាស់​ទី៖"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"អ្នកមិនមានសិទ្ធិអនុញ្ញាតក្នុងការប្ដូរភាសាឧបករណ៍នេះទេ។"</string>
     <string name="input_assistance" msgid="3437568284144952104">"ឧបករណ៍"</string>
     <string name="system_language" msgid="1146762166579643257">"ភាសាប្រព័ន្ធ"</string>
-    <string name="phone_language" msgid="5986939176239963826">"ភាសា"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"ជំនួស​ស្វ័យ​ប្រវត្តិ"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"កែ​ពាក្យ​ដែល​វាយ​ខុស"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"អក្សរ​ធំ​ស្វ័យប្រវត្តិ"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"ក្នុងប្រយោគនិមួយៗសូមសរសេរផ្ដើមដោយអក្សរធំ"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"ដាក់​សញ្ញា​វណ្ណយុត្ត​ស្វ័យ​ប្រវត្តិ"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"ចុច​ប៊ូតុង Space ពីរ​ដើម្បី​បញ្ចូល \".\""</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"បង្ហាញ​ពាក្យ​សម្ងាត់"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"បង្ហាញ​តួអក្សរ​មួយភ្លែត​ខណៈ​ពេល​វាយ​បញ្ចូល"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"បង្ហាញពាក្យសម្ងាត់សម្រាប់អេក្រង់ថាច់"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"ការ​និយាយ"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"ការ​និយាយ"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"គ្រប់គ្រងការសម្គាល់ការនិយាយ និងធាតុចេញ"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"ជំនួយផ្នែកគំហើញ"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"ល្បឿនទស្សន៍ទ្រនិច"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"ទំហំ​ទស្សន៍ទ្រនិច"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"បន្ថយសមាមាត្រទស្សន៍ទ្រនិច"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"គ្រប់គ្រងដោយប្រើ AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"របារ​ស្ថានភាព"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"គ្រប់គ្រងរូបតំណាងប្រព័ន្ធ និងការជូនដំណឹងនៅលើរបារ​ស្ថានភាព"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"បង្ហាញភ្នាក់ងារជាជំនួយការនៅក្នុងរបារស្ថានភាព"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"អនុញ្ញាតឱ្យភ្នាក់ងារជាជំនួយការបង្ហាញដំណើរការ និងព័ត៌មានថ្មីៗអំពីកិច្ចការនៅក្នុងរបារ​ស្ថានភាព"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"រូបប្រព័ន្ធ"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"បង្ហាញកម្រិតថ្ម"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"ការសង្ខេបការ​ជូនដំណឹង"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"ទទួលបានការសង្ខេបខ្លីៗអំពីសារកាន់តែវែង"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"សូមពិនិត្យមើលបណ្ដាញ Wi-Fi ឬបណ្ដាញ​ទូរសព្ទ​ចល័តរបស់អ្នក រួចព្យាយាមម្ដងទៀត"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"មិនអាចផ្ទៀងផ្ទាត់ឧបករណ៍របស់អ្នកបានទេ"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"សូមព្យាយាមម្ដងទៀតនៅពេលក្រោយ ឬទាក់ទងទៅក្រុមហ៊ុនផលិតឧបករណ៍របស់អ្នក ប្រសិនបើបញ្ហានៅតែកើតមាន"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"រកមិនឃើញ​បញ្ហាទេ"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"បានរកឃើញហានិភ័យ"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"មានបញ្ហាដែលអាចកាត់បន្ថយការការពាររបស់អ្នកប្រឆាំងនឹងកម្មវិធីគ្រោះថ្នាក់"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"ពិនិត្យមើលហានិភ័យ"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"អ្វី​ដែល​អ្នក​ត្រូវ​ការ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ឧបករណ៍មួយទៀតដែលមានកម្មវិធីរុករកតាមអ៊ីនធឺណិត"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ប្រើកុំព្យូទ័រ ថេប្លេត ឬទូរសព្ទដែលអ្នកទុកចិត្ត។"</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ការផ្ទៀងផ្ទាត់ចប់ហើយ"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ប្រៀបធៀបព័ត៌មានឧបករណ៍ខាងក្រោមជាមួយព័ត៌មាននៅលើឧបករណ៍មួយទៀតរបស់អ្នក ដើម្បីប្រាកដថាព័ត៌មានទាំងនោះត្រូវគ្នា។"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ប្រសិនបើព័ត៌មាននៅលើឧបករណ៍ទាំងពីរមិនត្រូវគ្នាទេ ឧបករណ៍នេះអាចកំពុងប្រើកំណែ Android គ្មានសុវត្ថិភាពដែលមានហានិភ័យសុវត្ថិភាព។"</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"ផ្ញើព័ត៌មានឧបករណ៍ឬ?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"ផ្ញើ"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"និង"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"ការមើលកាមេរ៉ាសាកល្បង"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"ស្វែងយល់បន្ថែមអំពីការផ្ទៀងផ្ទាត់ប្រព័ន្ធប្រតិបត្តិការ Android"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"កម្រងព័ត៌មានការងារនេះត្រូវបានគ្រប់គ្រងដោយ៖"</string>
     <string name="managing_admin" msgid="2633920317425356619">"គ្រប់គ្រងដោយ <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"បើកតាមលំនាំដើម"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"កម្មវិធីគ្រប់គ្រង​ការអនុញ្ញាត"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ការធ្វើបច្ចុប្បន្នភាពការចែករំលែកទិន្នន័យសម្រាប់ទីតាំង"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ពិនិត្យមើលកម្មវិធីដែលបានផ្លាស់ប្ដូររបៀបដែលកម្មវិធីទាំងនោះអាចចែករំលែកទិន្នន័យទីតាំងរបស់អ្នក"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ភ្នាក់ងារ"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"ភ្នាក់ងារដែលអាចចូលប្រើព័ត៌មាន ឬធ្វើសកម្មភាពនៅក្នុងកម្មវិធីបាន"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"សិទ្ធិចូលប្រើកម្មវិធី"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"អនុញ្ញាតឱ្យភ្នាក់ងារនេះចូលប្រើព័ត៌មាន ឬធ្វើសកម្មភាពនៅក្នុងកម្មវិធី"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"សិទ្ធិចូលប្រើរបស់ភ្នាក់ងារ"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"ភ្នាក់ងារដែលអាចចូលប្រើព័ត៌មាន ឬធ្វើសកម្មភាពនៅក្នុងកម្មវិធីនេះបាន"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"ប៉ះដើម្បីដាស់"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ប៉ះកន្លែងណាមួយនៅលើអេក្រង់ពីរដងដើម្បីដាស់ឧបករណ៍ឲ្យភ្ញាក់"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ការបើកតំណ"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"មិនបានបើកហាងកម្មវិធីទេ"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"មិនអាចប្រើតម្រងហាងកម្មវិធីសម្រាប់ខ្លឹមសារបានទេ ដោយសារមិនមានហាងកម្មវិធីដែលបានបើកនៅលើឧបករណ៍នេះ។ ដើម្បីកំណត់តម្រងខ្លឹមសារ សូមបើកហាងកម្មវិធីឡើងវិញនៅក្នុងការកំណត់ &gt; កម្មវិធី"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"រយៈពេលកំណត់ក្នុងការប្រើប្រាស់កម្មវិធី"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ឈ្មោះ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"បាន​ដំឡើង​ថ្មីៗ"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"បាន​ទប់ស្កាត់ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"កម្មវិធី​ទាំងអស់"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"អនុញ្ញាត​កម្មវិធី"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"បាន​ទប់ស្កាត់"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ឥឡូវនេះ កម្មវិធីនេះត្រូវបាន​ទប់ស្កាត់នៅលើឧបករណ៍នេះ។ មិនអាចមើលឃើញ ឬប្រើកម្មវិធីនេះបានទេ។"</string>
@@ -6419,45 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ដើម្បីសុវត្ថិភាពរបស់អ្នក មានតែអ្នកប៉ុណ្ណោះទើបអាចចូលប្រើកម្មវិធីដែលបានចាក់សោដោយប្រើការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ ការដោះ​សោ​ដោយស្កេន​មុខ ឬលំនាំរបស់អ្នក"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ដើម្បីសុវត្ថិភាពរបស់អ្នក មានតែអ្នកប៉ុណ្ណោះទើបអាចចូលប្រើកម្មវិធីដែលបានចាក់សោដោយប្រើការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ ការដោះ​សោ​ដោយស្កេន​មុខ ឬពាក្យសម្ងាត់របស់អ្នក"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ដើម្បីសុវត្ថិភាពរបស់អ្នក មានតែអ្នកប៉ុណ្ណោះទើបអាចចូលប្រើកម្មវិធីដែលបានចាក់សោដោយប្រើជីវមាត្រ ឬការចាក់សោអេក្រង់របស់អ្នក"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;អំពីការចាក់សោកម្មវិធី&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;ខ្លឹមសារជូនដំណឹងនឹងត្រូវបានលាក់&lt;/li&gt;\n&lt;li&gt;ធាតុក្រាហ្វិក និងផ្លូវកាត់នឹងត្រូវបានដកចេញ&lt;/li&gt;\n&lt;li&gt;សេវាកម្ម និងភ្នាក់ងារ AI ដែលអ្នកបានអនុញ្ញាតឱ្យចូលប្រើកម្មវិធីដែលបានចាក់សោនឹងនៅតែអាចចូលប្រើទិន្នន័យរបស់កម្មវិធីដែលបានចាក់សោ&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ស្វែងយល់បន្ថែមអំពីការចាក់សោកម្មវិធី"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"ប្រសិនបើអ្នកកំពុងប្រើឧបករណ៍រួមគ្នា អ្នកក៏ប្រហែលជាចង់លាក់កម្មវិធីរសើបរបស់អ្នកពីការមើលឃើញដោយប្រើការចាក់សោដាច់ដោយឡែក"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"របៀបលាក់កម្មវិធីរសើប"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"ប្រើលំហឯកជន ដើម្បីលាក់កម្មវិធី សូម្បីនៅពេលកំពុងប្រើឧបករណ៍រួមគ្នាក៏ដោយ"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"បង្កើតលំហដែលលាក់នៅលើឧបករណ៍របស់អ្នកដោយមានការចាក់សោដាច់ដោយឡែកសម្រាប់តែកម្មវិធីរសើបដែលអ្នកអាចមើល និងចូលប្រើ"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"ចូលទៅ \"ការកំណត់\""</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"យល់ហើយ"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"គ្មានកម្មវិធីដែលអាចប្រើការចាក់សោកម្មវិធីបានទេ"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"ត្រូវការការចាក់សោអេក្រង់"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"មុនពេលរៀបចំការចាក់សោកម្មវិធី សូមបញ្ចូលកូដ PIN, លំនាំ ឬពាក្យសម្ងាត់ទៅឧបករណ៍របស់អ្នកជាមុនសិន"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"បញ្ចូល​ការចាក់​សោ​អេក្រង់"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"បញ្ចូលការដោះ​សោ​ដោយស្កេន​មុខ ឬស្នាមម្រាមដៃ"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"ចូលប្រើកម្មវិធីដែលបានចាក់សោរបស់អ្នកដោយសុវត្ថិភាព និងរហ័ស"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"បញ្ចូល"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"ទេ អរគុណ"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"បានចាក់សោនៅផ្នែកខាងលើ"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"ថ្មីៗ"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"ទាំងអស់"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"បានចាក់សោ"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"មិនបានចាក់សោ"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

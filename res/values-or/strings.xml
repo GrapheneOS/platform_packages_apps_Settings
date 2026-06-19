@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"ପ୍ରାଇଭେଟ ସ୍ପେସ"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"ପ୍ରାଇଭେଟ ଆପ୍ସକୁ ଲକ ଏବଂ ଲୁକ୍କାୟିତ ରଖନ୍ତୁ"</string>
     <string name="private_space_description" msgid="4059594203775816136">"ଆପଣ ଲୁଚାଇ ପାରୁଥିବା କିମ୍ବା ଲକ କରିପାରୁଥିବା ଏକ ଅଲଗା ସ୍ପେସରେ ପ୍ରାଇଭେଟ ଆପ୍ସକୁ ରଖନ୍ତୁ"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"ପ୍ରାଇଭେଟ ସ୍ପେସ ଲକ"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"ଆପଣଙ୍କ ଡିଭାଇସକୁ ଆପଣ ଅନଲକ କରିବା ପରି ଆପଣଙ୍କର ପ୍ରାଇଭେଟ ସ୍ପେସକୁ ଅନଲକ କରିପାରିବେ କିମ୍ୱା ଏକ ଭିନ୍ନ ଲକ ବାଛିପାରିବେ"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"ଡିଭାଇସ ସ୍କ୍ରିନ ଲକ ବ୍ୟବହାର କରନ୍ତୁ"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM PIN"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"4ରୁ 8 ସଂଖ୍ୟା ବିଶିଷ୍ଟ ଏକ PIN ଟାଇପ କରନ୍ତୁ"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PINଗୁଡ଼ିକ ମେଳ ହେଉନାହିଁ"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"SIMର PINକୁ ପରିବର୍ତ୍ତନ କରାଯାଇଛି"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"SIM ଲକକୁ ବନ୍ଦ କରାଯାଇପାରିବ ନାହିଁ"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM ଲକକୁ ଚାଲୁ କରାଯାଇପାରିବ ନାହିଁ"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ଠିକ ଅଛି"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ବାତିଲ କରନ୍ତୁ"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM ସୁରକ୍ଷା ସେଟିଂସ"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PIN ଲେଖନ୍ତୁ"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ପ୍ରଥମ SIM କାର୍ଡ ସ୍ଲଟ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ଦ୍ୱିତୀୟ SIM କାର୍ଡ ସ୍ଲଟ"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"ମୋବାଇଲ୍ ଡାଟା ପାଇଁ <xliff:g id="CARRIER">%1$s</xliff:g> ବ୍ୟବହାର କରିବେ?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"ମୋବାଇଲ୍ ଡାଟା ପାଇଁ ଆପଣ <xliff:g id="CARRIER2_0">%2$s</xliff:g> ବ୍ୟବହାର କରୁଛନ୍ତି। ଯଦି ଆପଣ <xliff:g id="CARRIER1">%1$s</xliff:g>କୁ ସ୍ବିଚ୍ କରୁଛନ୍ତି, ତେବେ ମୋବାଇଲ୍ ଡାଟା ପାଇଁ ଆଉ <xliff:g id="CARRIER2_1">%2$s</xliff:g> ବ୍ୟବହୃତ ହେବ ନାହିଁ।"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> ବ୍ୟବହାର କରନ୍ତୁ"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"ଏହି <xliff:g id="NAME">^1</xliff:g>କୁ ଫର୍ମାଟ କରିବେ?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"ଆପ୍ସ, ଫାଇଲ ଓ ମିଡିଆ ଷ୍ଟୋର କରିବା ପାଇଁ ଏହି <xliff:g id="NAME_0">^1</xliff:g>କୁ ଫର୍ମାଟ କରିବାକୁ ପଡ଼ିବ। \n\nଫର୍ମାଟ କରିବା ଦ୍ୱାରା <xliff:g id="NAME_1">^2</xliff:g>ରେ ପୂର୍ବରୁ ଥିବା ବିଷୟବସ୍ତୁ ଖାଲି ହୋଇଯିବ। ବିଷୟବସ୍ତୁ ନହରାଇବା ପାଇଁ ଅନ୍ୟ ଏକ <xliff:g id="NAME_2">^3</xliff:g> କିମ୍ୱା ଡିଭାଇସରେ ଏହାର ବେକଅପ ନିଅନ୍ତୁ।"</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"ଫଟୋ, ଭିଡିଓ, ମ୍ୟୁଜିକ ଏବଂ ଆହୁରି ଅନେକ କିଛି ଷ୍ଟୋର କରିବା ପାଇଁ ଏହି <xliff:g id="NAME_0">^1</xliff:g>କୁ ଫର୍ମାଟ କରାଯିବା ଆବଶ୍ୟକ। \n\nଫର୍ମାଟ କରିବା ଦ୍ୱାରା <xliff:g id="NAME_1">^2</xliff:g>ରେ ପୂର୍ବରୁ ଥିବା ବିଷୟବସ୍ତୁ ଡିଲିଟ ହୋଇଯିବ। ବିଷୟବସ୍ତୁକୁ ନହରାଇବା ପାଇଁ, ଅନ୍ୟ ଏକ <xliff:g id="NAME_2">^3</xliff:g> ବା ଡିଭାଇସରେ ଏହାକୁ ବ୍ୟାକ ଅପ ନିଅନ୍ତୁ।"</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g> ଫର୍ମାଟ୍"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"<xliff:g id="NAME">^1</xliff:g>କୁ କଣ୍ଟେଣ୍ଟ ନେବେ?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"ଅନ୍ୟ ସ୍ଥାନକୁ ନେବା ସମୟରେ:"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"ଆପଣ ଡିଭାଇସ୍‌ର ଭାଷା ବଦଳାଇପାରିବେ ନାହିଁ।"</string>
     <string name="input_assistance" msgid="3437568284144952104">"ଟୁଲ"</string>
     <string name="system_language" msgid="1146762166579643257">"ସିଷ୍ଟମ ଭାଷା"</string>
-    <string name="phone_language" msgid="5986939176239963826">"ଭାଷାଗୁଡ଼ିକ"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"ଅଟୋ-ରିପ୍ଲେସ"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"ଭୁଲ ଟାଇପ୍‌ ହୋଇଥିବା ଶବ୍ଦକୁ ଠିକ୍ କରନ୍ତୁ"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"ସ୍ଵତଃ-କ୍ୟାପିଟାଲାଇଜେଶନ୍"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"ବାକ୍ୟର ପ୍ରଥମ ଅକ୍ଷରକୁ ବଡ଼ କରନ୍ତୁ"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"ସ୍ୱତଃ-ବିରାମ ଚିହ୍ନ"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"\".\" ଲେଖିବାକୁ ସ୍ପେସ୍‌ କୀ ଦୁଇଥର ଦବାନ୍ତୁ"</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"ପାସୱାର୍ଡ ଦେଖାନ୍ତୁ"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"ଆପଣ ଟାଇପ୍‌ କରିବା ଅନୁସାରେ ଅକ୍ଷର ଦେଖାଏ"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"ଟଚସ୍କ୍ରିନ ପାଇଁ ପାସୱାର୍ଡଗୁଡ଼ିକ ଦେଖାନ୍ତୁ"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"ସ୍ପିଚ"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"ସ୍ପିଚ"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"ସ୍ପିଚ ଚିହ୍ନଟକରଣ ଏବଂ ଆଉଟପୁଟକୁ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"ଭିଜନ ଆସିଷ୍ଟାନ୍ସ"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"କର୍ସର ସ୍ପିଡ"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"କର୍ସର ସାଇଜ"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"କର୍ସର ସ୍କେଲ କମାନ୍ତୁ"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI ମାଧ୍ୟମରେ ପରିଚାଳନା କରନ୍ତୁ"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"ଷ୍ଟାଟସ ବାର"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"ଷ୍ଟାଟସ ବାରରେ ସିଷ୍ଟମ ଏବଂ ବିଜ୍ଞପ୍ତି ଆଇକନଗୁଡ଼ିକୁ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"ଷ୍ଟାଟସ ବାରରେ ଆସିଷ୍ଟାଣ୍ଟ ଏଜେଣ୍ଟକୁ ଦେଖାନ୍ତୁ"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"ଷ୍ଟାଟସ ବାରରେ ଟାସ୍କ ପ୍ରୋଗ୍ରେସ ଏବଂ ଅପଡେଟଗୁଡ଼ିକୁ ଡିସପ୍ଲେ କରିବା ପାଇଁ ଆସିଷ୍ଟାଣ୍ଟ ଏଜେଣ୍ଟକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"ସିଷ୍ଟମ ଆଇକନ"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"ବେଟେରୀ ଲେଭେଲ ଦେଖାନ୍ତୁ"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"ବିଜ୍ଞପ୍ତି ସାରାଂଶ"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"ଲମ୍ବା ମେସେଜଗୁଡ଼ିକର କ୍ୱିକ ରିକେପ ପାଆନ୍ତୁ"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"ଆପଣଙ୍କ ୱାଇ-ଫାଇ କିମ୍ବା ମୋବାଇଲ ନେଟୱାର୍କ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"ଆପଣଙ୍କ ଡିଭାଇସକୁ ଯାଞ୍ଚ କରାଯାଇପାରିବ ନାହିଁ"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ କିମ୍ବା ଯଦି ସମସ୍ୟା ଜାରି ରୁହେ, ତେବେ ଆପଣଙ୍କ ଡିଭାଇସ ନିର୍ମାତାଙ୍କ ସହ କଣ୍ଟାକ୍ଟ କରନ୍ତୁ"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"କୌଣସି ସମସ୍ୟା ଚିହ୍ନଟ କରାଯାଇନାହିଁ"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"ରିସ୍କଗୁଡ଼ିକୁ ଚିହ୍ନଟ କରାଯାଇଛି"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"କ୍ଷତିକାରକ ସଫ୍ଟୱେର ବିରୁଦ୍ଧରେ ଆପଣଙ୍କ ସୁରକ୍ଷାକୁ ହ୍ରାସ କରିପାରୁଥିବା କିଛି ସମସ୍ୟା ଅଛି"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"ରିସ୍କଗୁଡ଼ିକର ରିଭ୍ୟୁ କରନ୍ତୁ"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"ଆପଣଙ୍କୁ କଣ ଆବଶ୍ୟକ ହେବ"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ଏକ ବ୍ରାଉଜର ଥିବା ଅନ୍ୟ ଏକ ଡିଭାଇସ"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"ଆପଣ ବିଶ୍ୱାସ କରୁଥିବା ଏକ କମ୍ପ୍ୟୁଟର, ଟାବଲେଟ କିମ୍ବା ଫୋନ ବ୍ୟବହାର କରନ୍ତୁ।"</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"ଯାଞ୍ଚକରଣ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"ନିମ୍ନରେ ଥିବା ଡିଭାଇସ ସୂଚନାକୁ ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସରେ ଥିବା ସୂଚନା ସହ ତୁଳନା କରି ସେଗୁଡ଼ିକ ମେଳ ହେଉଥିବା ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"ଯଦି ଉଭୟ ଡିଭାଇସରେ ଥିବା ସୂଚନା ମେଳ ହେଉନାହିଁ, ତେବେ ଏହି ଡିଭାଇସ ସିକ୍ୟୁରିଟି ବିପଦଗୁଡ଼ିକ ସହିତ Androidର ଏକ ଅସୁରକ୍ଷିତ ଭର୍ସନ ବ୍ୟବହାର କରୁଥାଇପାରେ।"</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"ଡିଭାଇସ ସୂଚନା ପଠାଇବେ?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"ପଠାନ୍ତୁ"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"ଏବଂ"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"କେମେରା ପ୍ରିଭ୍ୟୁ"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"Android OS ଯାଞ୍ଚକରଣ ବିଷୟରେ ଅଧିକ ଜାଣନ୍ତୁ"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"ଏହି ୱାର୍କ ପ୍ରୋଫାଇଲ ଏହାଙ୍କ ଦ୍ୱାରା ପରିଚାଳିତ:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> ଦ୍ୱାରା ପରିଚାଳିତ"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ଡିଫଲ୍ଟ ଭାବେ ଖୋଲନ୍ତୁ"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"ଅନୁମତି ପରିଚାଳକ"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"ଲୋକେସନ ପାଇଁ ଡାଟା ସେୟାରିଂ ଅପଡେଟଗୁଡ଼ିକ"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"ଆପଣଙ୍କ ଲୋକେସନ ଡାଟା ସେୟାର କରିବାର ଉପାୟକୁ ପରିବର୍ତ୍ତନ କରିଥିବା ଆପ୍ସର ରିଭ୍ୟୁ କରନ୍ତୁ"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"ଏଜେଣ୍ଟ"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"ଆପ୍ସରେ ସୂଚନାକୁ ଆକ୍ସେସ କରିପାରୁଥିବା କିମ୍ବା ପଦକ୍ଷେପ ନେଇପାରୁଥିବା ଏଜେଣ୍ଟ"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"ଆପର ଆକ୍ସେସ"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"ଆପ୍ସରେ ସୂଚନାକୁ ଆକ୍ସେସ କରିବା କିମ୍ବା ପଦକ୍ଷେପ ନେବା ପାଇଁ ଏହି ଏଜେଣ୍ଟକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"ଏଜେଣ୍ଟ ଆକ୍ସେସ"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"ଏହି ଆପରେ ସୂଚନାକୁ ଆକ୍ସେସ କରିପାରୁଥିବା କିମ୍ବା ପଦକ୍ଷେପ ନେଇପାରୁଥିବା ଏଜେଣ୍ଟ"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"ଜାଗ୍ରତ କରିବାକୁ ଟାପ୍‌ କରନ୍ତୁ"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ଡିଭାଇସ୍‌କୁ ଜାଗ୍ରତ କରିବା ପାଇଁ ସ୍କ୍ରୀନ୍‌ର ଯେକୌଣସି ସ୍ଥାନରେ ଟାପ୍‌ କରନ୍ତୁ"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"ଓପନିଂ ଲିଙ୍କ୍"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"କୌଣସି ଆପ ଷ୍ଟୋର ସକ୍ଷମ କରାଯାଇନାହିଁ"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"ଏହି ଡିଭାଇସରେ କୌଣସି ଆପ ଷ୍ଟୋର ସକ୍ଷମ କରାଯାଇନଥିବା ଯୋଗୁଁ ବିଷୟବସ୍ତୁ ପାଇଁ ଆପ ଷ୍ଟୋର ଫିଲ୍ଟରଗୁଡ଼ିକ ଉପଲବ୍ଧ ନାହିଁ। ବିଷୟବସ୍ତୁ ଫିଲ୍ଟରଗୁଡ଼ିକ ସେଟ କରିବାକୁ ସେଟିଂସ &gt; ଆପ୍ସରେ ଆପ ଷ୍ଟୋରଗୁଡ଼ିକୁ ପୁଣି-ସକ୍ଷମ କରନ୍ତୁ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ଆପର ସୀମା"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ନାମ"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ବର୍ତ୍ତମାନ ଇନଷ୍ଟଲ କରାଯାଇଛି"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ବ୍ଲକ କରାଯାଇଛି (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ସମସ୍ତ ଆପ୍ସ"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ବ୍ଲକ କରାଯାଇଛି"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ବର୍ତ୍ତମାନ ଏହି ଡିଭାଇସରେ ଏହି ଆପକୁ ବ୍ଲକ କରାଯାଇଛି। ଏହାକୁ ଦେଖାଯାଇପାରିବ ନାହିଁ କିମ୍ବା ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ।"</string>
@@ -6419,45 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"ଆପଣଙ୍କ ସିକ୍ୟୁରିଟି ପାଇଁ କେବଳ ଆପଣ ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ଅନଲକ, ଫେସ ଅନଲକ କିମ୍ବା ଆପଣଙ୍କ ପାଟର୍ନ ମାଧ୍ୟମରେ ଏକ ଲକ ହୋଇଥିବା ଆପକୁ ଆକ୍ସେସ କରିପାରିବେ"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"ଆପଣଙ୍କ ସିକ୍ୟୁରିଟି ପାଇଁ କେବଳ ଆପଣ ଫିଙ୍ଗରପ୍ରିଣ୍ଟ ଅନଲକ, ଫେସ ଅନଲକ କିମ୍ବା ଆପଣଙ୍କ ପାସୱାର୍ଡ ମାଧ୍ୟମରେ ଏକ ଲକ ହୋଇଥିବା ଆପକୁ ଆକ୍ସେସ କରିପାରିବେ"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"ଆପଣଙ୍କ ସିକ୍ୟୁରିଟି ପାଇଁ କେବଳ ଆପଣ ଆପଣଙ୍କ ବାୟୋମେଟ୍ରିକ୍ସ କିମ୍ବା ସ୍କ୍ରିନ ଲକ ମାଧ୍ୟମରେ ଏକ ଲକ ହୋଇଥିବା ଆପକୁ ଆକ୍ସେସ କରିପାରିବେ"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;ଆପ ଲକ ବିଷୟରେ&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;ବିଜ୍ଞପ୍ତି ବିଷୟବସ୍ତୁ ଲୁକ୍କାୟିତ ହେବ&lt;/li&gt;\n&lt;li&gt;ୱିଜେଟ ଏବଂ ସର୍ଟକଟଗୁଡ଼ିକୁ କାଢ଼ି ଦିଆଯିବ&lt;/li&gt;\n&lt;li&gt;ଆପଣ ଲକ ହୋଇଥିବା ଆପ୍ସକୁ ଆକ୍ସେସ କରିବା ପାଇଁ ଅନୁମତି ଦେଇଥିବା AI ଏଜେଣ୍ଟ ଏବଂ ସର୍ଭିସେସ ଏବେ ବି ଏହାର ଡାଟାକୁ ଆକ୍ସେସ କରିବାକୁ ସକ୍ଷମ ହେବ&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"ଆପ ଲକ ବିଷୟରେ ଅଧିକ ଜାଣନ୍ତୁ"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"ଯଦି ଆପଣ ଏକ ଡିଭାଇସ ସେୟାର କରୁଛନ୍ତି, ତେବେ ଆପଣ ଏକ ଅଲଗା ଲକ ସହ ଆପଣଙ୍କ ସମ୍ବେଦନଶୀଳ ଆପ୍ସକୁ ଭ୍ୟୁରୁ ଲୁଚାଇବାକୁ ମଧ୍ୟ ଚାହିଁପାରନ୍ତି"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"ସମ୍ବେଦନଶୀଳ ଆପ୍ସକୁ କିପରି ଲୁଚାଇବେ"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"ଏକ ଡିଭାଇସ ସେୟାର କରିବା ସମୟରେ ମଧ୍ୟ ଆପ୍ସକୁ ଲୁଚାଇବା ପାଇଁ ପ୍ରାଇଭେଟ ସ୍ପେସ ବ୍ୟବହାର କରନ୍ତୁ"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"ସମ୍ବେଦନଶୀଳ ଆପ୍ସ ପାଇଁ କେବଳ ଆପଣ ଭ୍ୟୁ ଏବଂ ଆକ୍ସେସ କରିପାରୁଥିବା ଏକ ଅଲଗା ଲକ ସହିତ ଆପଣଙ୍କ ଡିଭାଇସରେ ଏକ ଲୁକ୍କାୟିତ ସ୍ପେସ ତିଆରି କରନ୍ତୁ"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"ସେଟିଂସକୁ ଯାଆନ୍ତୁ"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"ବୁଝିଗଲି"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"କୌଣସି ଆପ୍ସ ଆପ ଲକକୁ ସପୋର୍ଟ କରୁନାହିଁ"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"ସ୍କ୍ରିନ ଲକ ଆବଶ୍ୟକ"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"ଆପ ଲକ ସେଟ ଅପ କରିବା ପୂର୍ବରୁ ପ୍ରଥମେ ଆପଣଙ୍କ ଡିଭାଇସରେ ଏକ PIN, ପାଟର୍ନ କିମ୍ବା ପାସୱାର୍ଡ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"ସ୍କ୍ରିନ ଲକ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"ଫିଙ୍ଗରପ୍ରିଣ୍ଟ କିମ୍ବା ଫେସ ଅନଲକ ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"ଲକ ହୋଇଥିବା ଆପଣଙ୍କ ଆପ୍ସକୁ ସୁରକ୍ଷିତ ଭାବେ ଏବଂ ଶୀଘ୍ର ଆକ୍ସେସ କରନ୍ତୁ"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"ଯୋଗ କରନ୍ତୁ"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"ନା, ଧନ୍ୟବାଦ"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"ଶୀର୍ଷରେ ଲକ କରାଯାଇଛି"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"ବର୍ତ୍ତମାନର"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"ସମସ୍ତ"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"ଲକ କରାଯାଇଛି"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"ଲକ କରାଯାଇନାହିଁ"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

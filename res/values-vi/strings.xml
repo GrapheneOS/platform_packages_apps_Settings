@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"Không gian riêng tư"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Luôn khoá và ẩn các ứng dụng riêng tư"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Đưa các ứng dụng riêng tư vào một không gian riêng biệt mà bạn có thể ẩn hoặc khoá"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"Phương thức khoá không gian riêng tư"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Bạn có thể mở khoá không gian riêng tư theo cách tương tự như mở khoá thiết bị của mình, hoặc chọn một phương thức khoá khác"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Sử dụng phương thức khoá màn hình thiết bị"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"Mã PIN của SIM"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Nhập mã PIN gồm 4 đến 8 chữ số"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"Các mã PIN không khớp"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"Đã thay đổi mã PIN của SIM"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Không tắt được khoá SIM"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Không bật được khoá SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Hủy"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Cài đặt tính năng bảo vệ SIM"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Nhập mã PIN của SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Khe cắm thẻ SIM thứ nhất"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Khe cắm thẻ SIM thứ hai"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"Sử dụng <xliff:g id="CARRIER">%1$s</xliff:g> cho dữ liệu di động?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Bạn đang sử dụng <xliff:g id="CARRIER2_0">%2$s</xliff:g> cho dữ liệu di động. Nếu chuyển sang <xliff:g id="CARRIER1">%1$s</xliff:g>, bạn sẽ không dùng được <xliff:g id="CARRIER2_1">%2$s</xliff:g> cho dữ liệu di động nữa."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Sử dụng <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Định dạng <xliff:g id="NAME">^1</xliff:g> này?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Cần phải định dạng <xliff:g id="NAME_0">^1</xliff:g> này để lưu trữ ứng dụng, tệp và phương tiện. \n\nViệc định dạng sẽ xóa nội dung hiện có trên <xliff:g id="NAME_1">^2</xliff:g>. Để tránh mất nội dung, hãy sao lưu nội dung này vào <xliff:g id="NAME_2">^3</xliff:g> hoặc thiết bị khác."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"<xliff:g id="NAME_0">^1</xliff:g> này cần được định dạng để lưu trữ ảnh, video, nhạc và các nội dung nghe nhìn khác. \n\nĐịnh dạng sẽ xóa nội dung hiện có trên <xliff:g id="NAME_1">^2</xliff:g>. Để tránh mất nội dung, hãy sao lưu nội dung này vào <xliff:g id="NAME_2">^3</xliff:g> hoặc thiết bị khác."</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"Định dạng <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Di chuyển nội dung sang <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Trong quá trình di chuyển:"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Bạn không có quyền thay đổi ngôn ngữ trên thiết bị."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Công cụ"</string>
     <string name="system_language" msgid="1146762166579643257">"Ngôn ngữ hệ thống"</string>
-    <string name="phone_language" msgid="5986939176239963826">"Ngôn ngữ"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"Tự động thay thế"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"Sửa từ bị đánh sai"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"Tự động viết hoa"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"Viết hoa chữ cái đầu tiên trong câu"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"Tự động chấm câu"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"Nhấn phím Cách hai lần để chèn \".\""</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"Hiện mật khẩu"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Hiện các ký tự trong thời gian ngắn khi bạn nhập"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Hiện mật khẩu cho màn hình cảm ứng"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Lời nói"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Lời nói"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Kiểm soát nhận dạng lời nói và đầu ra"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"Hỗ trợ thị giác"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Tốc độ con trỏ"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Kích thước con trỏ"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Giảm kích thước con trỏ"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Quản lý bằng AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Thanh trạng thái"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kiểm soát các biểu tượng hệ thống và thông báo trên thanh trạng thái"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Hiện tác nhân trợ lý trên thanh trạng thái"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Cho phép tác nhân trợ lý hiển thị tiến trình và thông tin cập nhật về nhiệm vụ trên thanh trạng thái"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"Biểu tượng hệ thống"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Hiện mức pin"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Bản tóm tắt thông báo"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Nhận bản tóm tắt nhanh của các tin nhắn dài"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Hãy kiểm tra Wi-Fi hoặc mạng di động rồi thử lại"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Không xác minh được thiết bị của bạn"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Hãy thử lại sau hoặc liên hệ với nhà sản xuất thiết bị nếu vấn đề vẫn tiếp diễn"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"Không phát hiện thấy vấn đề nào"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"Đã phát hiện rủi ro"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"Có những vấn đề có thể làm giảm khả năng bảo vệ của bạn trước phần mềm độc hại"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"Xem xét rủi ro"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Bạn cần có"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Một thiết bị khác có trình duyệt"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Dùng máy tính, máy tính bảng hoặc điện thoại mà bạn tin tưởng."</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Hoàn tất việc xác minh"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"So sánh thông tin thiết bị bên dưới với thông tin trên thiết bị kia của bạn để đảm bảo chúng khớp nhau."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Nếu thông tin trên cả hai thiết bị không khớp, thì có thể thiết bị này đang sử dụng một phiên bản Android không an toàn và có rủi ro về bảo mật."</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Gửi thông tin thiết bị?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Gửi"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"và"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"Bản xem trước của camera"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"Tìm hiểu thêm về tính năng Xác minh hệ điều hành Android"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Hồ sơ công việc này được quản lý bằng:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Quản lý bởi <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Mở theo mặc định"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"Trình quản lý quyền"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Cập nhật đối với tính năng chia sẻ dữ liệu vị trí"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Xem xét những ứng dụng đã thay đổi cách mà chúng có thể chia sẻ dữ liệu vị trí của bạn"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Tác nhân"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Tác nhân có thể truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Quyền truy cập của ứng dụng"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Cho phép tác nhân này truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Quyền truy cập của tác nhân"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Tác nhân có thể truy cập vào thông tin hoặc thực hiện thao tác trong ứng dụng này"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Nhấn để đánh thức"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Nhấn đúp vào vị trí bất kỳ trên màn hình để đánh thức thiết bị"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Mở đường liên kết"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Chưa bật cửa hàng ứng dụng nào"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Không dùng được bộ lọc nội dung cho cửa hàng ứng dụng vì không có cửa hàng ứng dụng nào được bật trên thiết bị này. Để đặt bộ lọc nội dung, hãy bật lại cửa hàng ứng dụng trong phần Cài đặt &gt; Ứng dụng"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Giới hạn sử dụng ứng dụng"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Tên"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Mới cài đặt gần đây"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bị chặn (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Tất cả ứng dụng"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Cho phép ứng dụng"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bị chặn"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ứng dụng này hiện đã bị chặn trên thiết bị này, nên bạn không thể xem hoặc sử dụng."</string>
@@ -6419,45 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay, Mở khoá bằng khuôn mặt hoặc hình mở khoá của bạn"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng tính năng Mở khoá bằng vân tay, Mở khoá bằng khuôn mặt hoặc mật khẩu của bạn"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Để đảm bảo an toàn cho bạn, chỉ bạn mới có thể truy cập vào một ứng dụng đã khoá bằng dữ liệu sinh trắc học hoặc phương thức khoá màn hình"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Giới thiệu về tính năng khoá ứng dụng&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Nội dung thông báo sẽ bị ẩn&lt;/li&gt;\n&lt;li&gt;Tiện ích và lối tắt sẽ bị xoá&lt;/li&gt;\n&lt;li&gt;Các dịch vụ và tác nhân AI mà bạn đã cho phép truy cập vào những ứng dụng bị khoá vẫn có thể truy cập vào dữ liệu của những ứng dụng đó&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Tìm hiểu thêm về tính năng khoá ứng dụng"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Nếu đang dùng chung thiết bị, bạn cũng có thể ẩn các ứng dụng nhạy cảm bằng một khoá riêng"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Cách ẩn các ứng dụng nhạy cảm"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Dùng không gian riêng tư để ẩn ứng dụng ngay cả khi dùng chung thiết bị"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Tạo một không gian ẩn trên thiết bị của bạn với khoá riêng cho các ứng dụng nhạy cảm mà chỉ bạn mới có thể xem và truy cập"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Chuyển đến phần Cài đặt"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"Tôi hiểu"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Không có ứng dụng nào hỗ trợ tính năng khoá ứng dụng"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Cần có phương thức khoá màn hình"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Trước khi thiết lập tính năng khoá ứng dụng, hãy thêm mã PIN, hình mở khoá hoặc mật khẩu vào thiết bị của bạn"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Thêm phương thức khoá màn hình"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Thêm vân tay hoặc tính năng Mở khoá bằng khuôn mặt"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Truy cập an toàn và nhanh chóng vào các ứng dụng đã khoá"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Thêm"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Không, cảm ơn"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Đã khoá ở trên cùng"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"Gần đây"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"Tất cả"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"Đã khoá"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Chưa khoá"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>
