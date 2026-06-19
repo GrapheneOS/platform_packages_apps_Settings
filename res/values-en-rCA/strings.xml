@@ -643,6 +643,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"Private space"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Keep private apps locked and hidden"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Keep private apps in a separate space that you can hide or lock"</string>
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Private Space creation must be allowed by the administrator and profile creation limit must not be exhausted"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Private Space creation is disabled by administrator"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"Private Space creation limit is exhausted"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"Private space lock"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"You can unlock your private space the same way you unlock your device, or choose a different lock"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Use device screen lock"</string>
@@ -1543,6 +1546,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Enter the SIM PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"First SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Second SIM card slot"</string>
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN reset to previous PIN"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Use <xliff:g id="CARRIER">%1$s</xliff:g> for mobile data?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"You\'re using <xliff:g id="CARRIER2_0">%2$s</xliff:g> for mobile data. If you switch to <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> will no longer be used for mobile data."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Use <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1655,6 +1659,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Format this <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"This <xliff:g id="NAME_0">^1</xliff:g> needs to be formatted to store apps, files, and media. \n\nFormatting will erase existing content on the <xliff:g id="NAME_1">^2</xliff:g>. To avoid losing content, back it up to another <xliff:g id="NAME_2">^3</xliff:g> or device."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"This <xliff:g id="NAME_0">^1</xliff:g> needs to be formatted to store photos, videos, music, and more. \n\nFormatting will erase existing content on the <xliff:g id="NAME_1">^2</xliff:g>. To avoid losing content, back it up to another <xliff:g id="NAME_2">^3</xliff:g> or device."</string>
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"Format this <xliff:g id="NAME">^1</xliff:g> to store files. \n\nFormatting will delete all files and erase all partitions. Back up your files to another location so you do not lose them."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"Format <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Move content to <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"During the move:"</string>
@@ -2125,14 +2130,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"You don’t have permission to change the device language."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Tools"</string>
     <string name="system_language" msgid="1146762166579643257">"System Languages"</string>
-    <string name="phone_language" msgid="5986939176239963826">"Languages"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"Auto-replace"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"Correct mistyped words"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"Auto-capitalization"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"Capitalize first letter in sentences"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"Auto-punctuate"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"Press Space key twice to insert \".\""</string>
+    <string name="phone_language" msgid="7740501685031145455">"Language"</string>
     <string name="show_password" msgid="7101900779571040117">"Show passwords"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Display characters briefly as you type"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Show passwords for touchscreen"</string>
@@ -3986,10 +3984,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Control system and notification icons on status bar"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Show assistant agent in status bar"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Allow assistant agent to display task progress and updates in the status bar"</string>
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
-    <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"All"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Priority only"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"None"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Show all notification icons"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Show priority notifications only"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Show no notification icons"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Notification icons"</string>
+    <string name="system_icons_category" msgid="6383912646003882949">"System icons"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Show battery level"</string>
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Mute"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Show when device is muted"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibrate"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Show when device is set to vibrate"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Notification summaries"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Get quick recaps of longer messages"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Use notification summaries"</string>
@@ -4508,8 +4515,7 @@
     <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Send"</string>
     <string name="and_conjunction" msgid="2599775505762006503">"and"</string>
     <string name="abt_camera_preview" msgid="6375915891842942893">"Camera preview"</string>
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_learn_more" msgid="3463406142588235247">"Learn more about Android OS Verification"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"This work profile is managed by:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Managed by <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Open by default"</string>
@@ -6219,10 +6225,20 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"No app stores enabled"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"App store filters for content are unavailable because there are no app stores enabled on this device. To set content filters, re-enable app stores in Settings &gt; Apps"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Time spent today"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blocked (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"All apps"</string>
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# hr}other{# hr}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blocked"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"This app is now blocked on this device. It can’t be seen or used."</string>
@@ -6399,22 +6415,14 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"For your security, only you can access a locked app with Fingerprint Unlock, Face Unlock, or your pattern"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"For your security, only you can access a locked app with Fingerprint Unlock, Face Unlock, or your password"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"For your security, only you can access a locked app with your biometrics or screen lock"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you\'ve allowed to access locked apps will still be able to access its data&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Learn more about app lock"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"If you’re sharing a device, you may also want to hide your sensitive apps from view with a separate lock"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"How to hide sensitive apps"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Use private space to hide apps even when sharing a device"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Create a hidden space on your device with a separate lock for sensitive apps only you can view and access"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Go to Settings"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"Got it"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"No apps support app lock"</string>
     <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Screen lock needed"</string>
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Before setting up app lock, first add a PIN, pattern, or password to your device"</string>
@@ -6423,14 +6431,13 @@
     <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Access your locked apps safely and quickly"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Add"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"No thanks"</string>
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
-    <skip />
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Locked at top"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"Recent"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"All"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"Locked"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Not locked"</string>
+    <string name="sim_security_category_title" msgid="4735020574255896556">"SIM security"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"You can require a PIN to unlock your SIM when it’s removed from this device"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Back, Home, Recents."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
 </resources>
