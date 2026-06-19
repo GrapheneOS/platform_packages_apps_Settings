@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Copyright (C) 2025 The Android Open Source Project
   ~
@@ -14,10 +15,40 @@
   ~ limitations under the License.
   -->
 
-<shape xmlns:android="http://schemas.android.com/apk/res/android"
-    android:shape="oval">
-    <size
-        android:width="@dimen/screen_flash_color_button_frame_size"
-        android:height="@dimen/screen_flash_color_button_frame_size" />
-    <solid android:color="@color/screen_flash_color_background" />
-</shape>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/settingslib_expressive_radius_full" />
+            <size
+                android:width="@dimen/screen_flash_color_button_frame_size"
+                android:height="@dimen/screen_flash_color_button_frame_size" />
+            <solid android:color="@color/screen_flash_color_background" />
+        </shape>
+    </item>
+    <item>
+        <selector>
+            <item android:state_checked="true">
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/settingslib_expressive_radius_full" />
+                    <size
+                        android:width="@dimen/screen_flash_color_button_outer_circle_size"
+                        android:height="@dimen/screen_flash_color_button_outer_circle_size" />
+                    <solid android:color="@android:color/transparent" />
+                    <stroke
+                        android:width="@dimen/screen_flash_color_button_outer_circle_stroke_width"
+                        android:color="@color/screen_flash_color_button_outer_circle_stroke_color" />
+                </shape>
+            </item>
+        </selector>
+    </item>
+    <item android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">
+        <com.google.android.material.focus.FocusRingDrawable
+            app:focusRingsRadius="@dimen/settingslib_expressive_radius_full">
+            <shape android:shape="rectangle">
+                <corners android:radius="@dimen/settingslib_expressive_radius_full" />
+                <solid android:color="@android:color/transparent" />
+            </shape>
+        </com.google.android.material.focus.FocusRingDrawable>
+    </item>
+</layer-list>
