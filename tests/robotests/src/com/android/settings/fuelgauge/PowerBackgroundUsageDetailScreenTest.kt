@@ -247,6 +247,11 @@ internal class ShadowBatteryOptimizeUtils {
     }
 
     @Implementation
+    fun isSystemOrDefaultApp(refreshList: Boolean): Boolean {
+        return systemOrDefaultApp
+    }
+
+    @Implementation
     fun setAppUsageState(mode: Int, action: Action) {
         optMode = mode
         optAction = action
@@ -254,6 +259,11 @@ internal class ShadowBatteryOptimizeUtils {
 
     @Implementation
     fun getAppOptimizationMode(): Int {
+        return optMode
+    }
+
+    @Implementation
+    fun getAppOptimizationMode(refreshList: Boolean, ignoreUnknownMode: Boolean): Int {
         return optMode
     }
 

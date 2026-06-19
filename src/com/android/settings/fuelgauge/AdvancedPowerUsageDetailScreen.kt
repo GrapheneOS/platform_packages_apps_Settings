@@ -78,7 +78,8 @@ open class AdvancedPowerUsageDetailScreen :
             get {
                 execute {
                     ensureBatteryOptimizeUtilsInitialized()
-                    val mode = batteryOptimizeUtils.appOptimizationMode
+                    apiContext.asBattery().refreshPowerAllowlistBackend()
+                    val mode = batteryOptimizeUtils.getAppOptimizationMode(false, true)
                     return@execute mode != MODE_RESTRICTED
                 }
             }
@@ -89,7 +90,8 @@ open class AdvancedPowerUsageDetailScreen :
 
                 execute { allowed ->
                     ensureBatteryOptimizeUtilsInitialized()
-                    val currentMode = batteryOptimizeUtils.appOptimizationMode
+                    apiContext.asBattery().refreshPowerAllowlistBackend()
+                    val currentMode = batteryOptimizeUtils.getAppOptimizationMode(false, true)
                     val targetMode =
                         when (allowed) {
                             false -> MODE_RESTRICTED

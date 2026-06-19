@@ -150,6 +150,20 @@ public class BatteryOptimizeUtilsTest {
     }
 
     @Test
+    public void testIsSystemOrDefaultApp_refreshListTrue_callsRefresh() {
+        mBatteryOptimizeUtils.isSystemOrDefaultApp(true);
+
+        verify(mMockBackend).refreshList();
+    }
+
+    @Test
+    public void testIsSystemOrDefaultApp_refreshListFalse_doesNotCallRefresh() {
+        mBatteryOptimizeUtils.isSystemOrDefaultApp(false);
+
+        verify(mMockBackend, never()).refreshList();
+    }
+
+    @Test
     public void isDisabledForOptimizeModeOnly_invalidPackageName_returnTrue() {
         final BatteryOptimizeUtils testBatteryOptimizeUtils =
                 new BatteryOptimizeUtils(mContext, UID, null);

@@ -32,10 +32,12 @@ import org.junit.After
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+import com.android.settingslib.fuelgauge.PowerAllowlistBackend
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.Implementation
@@ -165,6 +167,17 @@ class BatteryUtilsDataSourceTest {
         assertThat(result).isNull()
     }
 
+    @Test
+    @Config(shadows = [ShadowPowerAllowlistBackend::class])
+    fun refreshPowerAllowlistBackend_callsRefreshList() {
+        val mockBackend = mock<PowerAllowlistBackend>()
+        ShadowPowerAllowlistBackend.mockInstance = mockBackend
+
+        wrapper.refreshPowerAllowlistBackend()
+
+        verify(mockBackend).refreshList()
+    }
+
 
     @Implements(DataProcessManager::class)
     class ShadowDataProcessManager {
@@ -216,6 +229,19 @@ class BatteryUtilsDataSourceTest {
                 capturedBatteryDiffDataMap = batteryDiffDataMap
                 capturedBatteryLevelData = batteryLevelData
                 return fakeBatteryUsageMap
+            }
+        }
+    }
+
+    @Implements(PowerAllowlistBackend::class)
+    class ShadowPowerAllowlistBackend {
+        companion object {
+            var mockInstance: PowerAllowlistBackend? = null
+
+            @Implementation
+            @JvmStatic
+            fun getInstance(context: Context): PowerAllowlistBackend {
+                return mockInstance ?: mock()
             }
         }
     }
