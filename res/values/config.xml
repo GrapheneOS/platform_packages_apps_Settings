@@ -1146,4 +1146,7 @@
     <!-- Whether to show the reorganized Connected Devices and Device & accessories categories. -->
     <bool name="config_show_desktop_settings_reorg">false</bool>
 
+    <!-- The feedback category tag for the device feedback reporter. -->
+    <string name="config_feedback_category_tag" translatable="false"></string>
+
 </resources>
