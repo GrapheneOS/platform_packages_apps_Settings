@@ -80,13 +80,13 @@ public class LockScreenSafetySourceTest {
     private static final SafetyEvent EVENT_SOURCE_STATE_CHANGED =
             new SafetyEvent.Builder(SAFETY_EVENT_TYPE_SOURCE_STATE_CHANGED).build();
 
-    private final EnforcingAdmin mEnforcingAdmin = new EnforcingAdmin("package", DPC_AUTHORITY,
-            UserHandle.of(UserHandle.myUserId()));
+    private final EnforcingAdmin mEnforcingAdmin =
+            new EnforcingAdmin("package", DPC_AUTHORITY, UserHandle.of(UserHandle.myUserId()));
+
     @Rule
     public final CheckFlagsRule mCheckFlagsRule = DeviceFlagsValueProvider.createCheckFlagsRule();
 
-    @Rule
-    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     private Context mApplicationContext;
 
@@ -135,7 +135,8 @@ public class LockScreenSafetySourceTest {
                 mApplicationContext, mScreenLockPreferenceDetailsUtils, EVENT_SOURCE_STATE_CHANGED);
 
         verify(mSafetyCenterManagerWrapper, never())
-                .setSafetySourceData(any(), any(), any(), any());
+                .setSafetySourceData(
+                        any(), eq(LockScreenSafetySource.SAFETY_SOURCE_ID), any(), any());
     }
 
     @Test
@@ -173,7 +174,11 @@ public class LockScreenSafetySourceTest {
                 mApplicationContext, mScreenLockPreferenceDetailsUtils, EVENT_SOURCE_STATE_CHANGED);
 
         verify(mSafetyCenterManagerWrapper)
-                .setSafetySourceData(any(), any(), any(), eq(EVENT_SOURCE_STATE_CHANGED));
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        any(),
+                        eq(EVENT_SOURCE_STATE_CHANGED));
     }
 
     @Test
@@ -186,7 +191,11 @@ public class LockScreenSafetySourceTest {
 
         ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
         verify(mSafetyCenterManagerWrapper)
-                .setSafetySourceData(any(), any(), captor.capture(), any());
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        captor.capture(),
+                        any());
         SafetySourceData safetySourceData = captor.getValue();
         SafetySourceStatus safetySourceStatus = safetySourceData.getStatus();
 
@@ -314,7 +323,11 @@ public class LockScreenSafetySourceTest {
 
         ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
         verify(mSafetyCenterManagerWrapper)
-                .setSafetySourceData(any(), any(), captor.capture(), any());
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        captor.capture(),
+                        any());
         SafetySourceData safetySourceData = captor.getValue();
 
         assertThat(safetySourceData.getIssues()).isEmpty();
@@ -375,8 +388,12 @@ public class LockScreenSafetySourceTest {
                 .isEqualTo(FAKE_ACTION_OPEN_SUB_SETTING);
         assertThat(action.getPendingIntent().getIntent().getStringExtra(EXTRA_DESTINATION))
                 .isEqualTo(FAKE_CHOOSE_LOCK_GENERIC_FRAGMENT);
-        assertThat(action.getPendingIntent().getIntent().getBooleanExtra(
-                LockSettingsOnboardingHelper.EXTRA_KEY_FROM_SAFETY_ISSUE, false))
+        assertThat(
+                        action.getPendingIntent()
+                                .getIntent()
+                                .getBooleanExtra(
+                                        LockSettingsOnboardingHelper.EXTRA_KEY_FROM_SAFETY_ISSUE,
+                                        false))
                 .isTrue();
     }
 
@@ -435,7 +452,11 @@ public class LockScreenSafetySourceTest {
 
         ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
         verify(mSafetyCenterManagerWrapper)
-                .setSafetySourceData(any(), any(), captor.capture(), any());
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        captor.capture(),
+                        any());
         SafetySourceData safetySourceData = captor.getValue();
 
         assertThat(safetySourceData.getIssues()).isEmpty();
@@ -576,8 +597,7 @@ public class LockScreenSafetySourceTest {
                 .setSafetySourceData(
                         any(), eq(FingerprintSafetySource.SAFETY_SOURCE_ID), any(), any());
         verify(mSafetyCenterManagerWrapper)
-                .setSafetySourceData(
-                        any(), eq(WearSafetySource.SAFETY_SOURCE_ID), any(), any());
+                .setSafetySourceData(any(), eq(WearSafetySource.SAFETY_SOURCE_ID), any(), any());
     }
 
     @Test
@@ -588,13 +608,16 @@ public class LockScreenSafetySourceTest {
         LockScreenSafetySource.onLockScreenChange(mApplicationContext);
 
         verify(mSafetyCenterManagerWrapper, never())
-                .setSafetySourceData(any(), any(), any(), any());
+                .setSafetySourceData(
+                        any(), eq(LockScreenSafetySource.SAFETY_SOURCE_ID), any(), any());
     }
 
     private void setConfigHidePatternSecurityOptionEnabled(boolean enabled) {
-        final int resId = ResourcesUtils.getResourcesId(
-                ApplicationProvider.getApplicationContext(), "bool",
-                "config_hide_pattern_security_option");
+        final int resId =
+                ResourcesUtils.getResourcesId(
+                        ApplicationProvider.getApplicationContext(),
+                        "bool",
+                        "config_hide_pattern_security_option");
         doReturn(enabled).when(mResources).getBoolean(resId);
     }
 
@@ -615,7 +638,8 @@ public class LockScreenSafetySourceTest {
     private void setPasswordQualityManaged(boolean isManaged) {
         if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
             when(mScreenLockPreferenceDetailsUtils.getPasswordQualityManagedEnforcingAdmin(
-                    anyInt())).thenReturn(isManaged ? mEnforcingAdmin : null);
+                            anyInt()))
+                    .thenReturn(isManaged ? mEnforcingAdmin : null);
         } else {
             when(mScreenLockPreferenceDetailsUtils.isPasswordQualityManaged(anyInt(), any()))
                     .thenReturn(isManaged);
