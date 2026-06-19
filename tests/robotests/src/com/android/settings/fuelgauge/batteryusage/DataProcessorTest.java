@@ -44,7 +44,6 @@ import android.content.pm.UserInfo;
 import android.os.BatteryConsumer;
 import android.os.BatteryManager;
 import android.os.BatteryUsageStats;
-import android.os.Parcel;
 import android.os.RemoteException;
 import android.os.UserManager;
 import android.util.ArrayMap;
@@ -3566,18 +3565,13 @@ public final class DataProcessorTest {
     }
 
     private UsageEvents getUsageEvents(final List<Event> events) {
-        UsageEvents usageEvents = new UsageEvents(events, new String[] {"package"});
-        Parcel parcel = Parcel.obtain();
-        parcel.setDataPosition(0);
-        usageEvents.writeToParcel(parcel, 0);
-        parcel.setDataPosition(0);
-        return UsageEvents.CREATOR.createFromParcel(parcel);
+        return new UsageEvents(events, new String[] {"com.android.settings"});
     }
 
     private Event getUsageEvent(final int eventType, final long timestampMs) {
         final Event event = new Event();
         event.mEventType = eventType;
-        event.mPackage = "package";
+        event.mPackage = "com.android.settings";
         event.mTimeStamp = timestampMs;
         return event;
     }
