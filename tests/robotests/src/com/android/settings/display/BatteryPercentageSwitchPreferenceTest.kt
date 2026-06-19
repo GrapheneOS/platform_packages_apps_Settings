@@ -157,6 +157,7 @@ class BatteryPercentageSwitchPreferenceTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun isEnabled_restricted_flagOff_shouldReturnTrue() {
         val componentName = ComponentName("test", "test")
         shadowDpm.setDeviceOwner(componentName)
