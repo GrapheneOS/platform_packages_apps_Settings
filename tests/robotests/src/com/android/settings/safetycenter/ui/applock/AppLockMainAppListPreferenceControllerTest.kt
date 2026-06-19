@@ -622,6 +622,81 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
+    fun displayApps_hasMaxRecentsNoneLockedAndOneLockedFallback_showsLockedFallbackFirst() {
+        // Recents: 4 unlocked apps
+        (1..4).forEach { i ->
+            setupMockApp("pkg.R$i", isSupported = true, isEnabled = false)
+            addUsageStats("pkg.R$i", System.currentTimeMillis() - i * 1000)
+        }
+
+        // Fallback: App Lock enabled app which is not in recents
+        setupMockApp("pkg.F1", isSupported = true, isEnabled = true)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size)
+            .isEqualTo(AppLockMainAppListPreferenceController.SHOW_APP_COUNT)
+
+        // Expected order: pkg.F1 (locked fallback), pkg.R1 (recent 1), pkg.R2 (recent 2), pkg.R3
+        // (recent 3) and pkg.R4 (recent 4) should be truncated out.
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.F1")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.R1")
+        assertThat(capturedPrefs[2].title).isEqualTo("pkg.R2")
+        assertThat(capturedPrefs[3].title).isEqualTo("pkg.R3")
+    }
+
+    @Test
+    fun displayApps_hasMoreThanMaxLockedApps_sortsByLockedAndRecencyAndAlphabetical() {
+        // Recents: 2 App Lock enabled apps
+        // RL1 (App Lock enabled, used 1s ago), RL2 (App Lock enabled, used 2s ago),
+        val now = System.currentTimeMillis()
+        setupMockApp("pkg.RL1", isSupported = true, isEnabled = true)
+        addUsageStats("pkg.RL1", now - 1000)
+        setupMockApp("pkg.RL2", isSupported = true, isEnabled = true)
+        addUsageStats("pkg.RL2", now - 2000)
+
+        // Fallbacks: 3 App Lock enabled apps
+        // None of these are in recents.
+        // FL1, FL2, FL3 (App Lock enabled)
+        setupMockApp("pkg.FL3", isSupported = true, isEnabled = true)
+        setupMockApp("pkg.FL1", isSupported = true, isEnabled = true)
+        setupMockApp("pkg.FL2", isSupported = true, isEnabled = true)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(capturedPrefs.size)
+            .isEqualTo(AppLockMainAppListPreferenceController.SHOW_APP_COUNT)
+
+        // Expected order: RL1 (locked recent 1), RL2 (locked recent 2), FL1 (fallback locked 1),
+        // FL2 (fallback locked 2). FL3 (fallback locked 3) should be truncated out as per
+        // alphabetical order.
+        assertThat(capturedPrefs[0].title).isEqualTo("pkg.RL1")
+        assertThat(capturedPrefs[1].title).isEqualTo("pkg.RL2")
+        assertThat(capturedPrefs[2].title).isEqualTo("pkg.FL1")
+        assertThat(capturedPrefs[3].title).isEqualTo("pkg.FL2")
+    }
+
+    @Test
     fun packageMonitor_onPackageAppLockEnabled_updatesCheckedState() {
         setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
         val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
