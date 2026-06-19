@@ -182,7 +182,7 @@ public class ProviderModelSliceHelper {
         try {
             drawable = getMobileDrawable(drawable);
         } catch (Throwable e) {
-            e.printStackTrace();
+            Log.e(TAG, "Error getting mobile drawable", e);
         }
         final IconCompat levelIcon = Utils.createIconWithDrawable(drawable);
         final PendingIntent rowIntent = mSliceable.getBroadcastIntent(mContext);
