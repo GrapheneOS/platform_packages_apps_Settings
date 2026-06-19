@@ -307,6 +307,10 @@ public class Settings extends SettingsActivity {
         /* empty */
     }
 
+    public static class ComfortViewSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class NightDisplaySettingsActivity extends SettingsActivity {
         /* empty */
     }
