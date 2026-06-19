@@ -30,6 +30,7 @@ import com.android.settings.accounts.AccountDetailDashboardFragment.KEY_USER_HAN
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
@@ -49,6 +50,8 @@ class AccountDetailApiScreen :
 
     init {
         flag { Flags.catalystMigration26q2() }
+        sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
+
 
         parameters {
             parameter(

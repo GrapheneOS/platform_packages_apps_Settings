@@ -26,7 +26,7 @@
           "required": true
         }
       ],
-      "sensitivity": "NoSensitivity",
+      "sensitivity": "DoNotExpose",
       "permissions": [],
       "preconditions": [
         "The device must have a valid account.",
