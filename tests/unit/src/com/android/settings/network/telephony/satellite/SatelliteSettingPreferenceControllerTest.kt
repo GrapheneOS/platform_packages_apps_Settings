@@ -172,7 +172,34 @@ class SatelliteSettingPreferenceControllerTest {
 
         assertThat(preference.isVisible).isTrue()
         assertThat(getSwitchVisibility(preference)).isTrue()
-        assertThat(preference.summary.toString().lowercase()).contains("carrier")
+        assertThat(preference.summary.toString().lowercase()).contains("contact your")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun updateState_entitlementNotSupported_requestsIsEnabled() {
+        runBlocking {
+            whenever(mockSatelliteSettingsRepository.isSatelliteAttachSupported(anyInt()))
+                .thenReturn(true)
+            whenever(mockSatelliteSettingsRepository.isSatelliteEntitlementSupported(anyInt()))
+                .thenReturn(false)
+
+            whenever(mockSatelliteManagerWrapper.getAttachRestrictionReasonsForCarrier(anyInt()))
+                .thenReturn(Collections.emptySet())
+            whenever(mockSatelliteToggleClient.requestIsEnabled(any())).doReturn(true)
+
+            controller.initialize(TEST_SUB_ID)
+            controller.onViewCreated(lifecycleOwner)
+            controller.displayPreference(preferenceScreen)
+
+            androidx.test.platform.app.InstrumentationRegistry.getInstrumentation().runOnMainSync { controller.updateState(preference) }
+
+
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            verify(mockSatelliteToggleClient).requestIsEnabled(any())
+            assertThat(preference.checkedState).isTrue()
+        }
     }
 
     @Test
