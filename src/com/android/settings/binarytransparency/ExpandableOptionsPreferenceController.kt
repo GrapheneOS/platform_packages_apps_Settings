@@ -17,6 +17,11 @@
 package com.android.settings.binarytransparency
 
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.text.SpannableString
+import android.text.Spanned
+import android.text.style.URLSpan
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
@@ -33,6 +38,8 @@ sealed class OptionData {
     abstract val summaryResId: Int
     abstract val iconResId: Int
     abstract val explanationResId: Int
+    abstract val learnMoreResId: Int
+    abstract val learnMoreUrl: String
     abstract val isRisk: Boolean
 
     data class PlayProtectData(val isApproved: Boolean) : OptionData() {
@@ -45,6 +52,8 @@ sealed class OptionData {
             if (isApproved)
                 R.string.abt_official_certified_android_build_summary_explanation_positive
             else R.string.abt_official_certified_android_build_summary_explanation_negative
+	override val learnMoreResId = R.string.abt_official_certified_android_build_learn_more
+	override val learnMoreUrl = "https://verify.android/about#topic-playprotect"
         override val isRisk = !isApproved
     }
 
@@ -58,6 +67,8 @@ sealed class OptionData {
         override val explanationResId =
             if (isWidelyDistributed) R.string.abt_build_prevalence_summary_explanation_positive
             else R.string.abt_build_prevalence_summary_explanation_negative
+	override val learnMoreResId = R.string.abt_build_prevalence_learn_more
+	override val learnMoreUrl = "https://verify.android/about#topic-build"
         override val isRisk = !isWidelyDistributed
     }
 
@@ -70,6 +81,8 @@ sealed class OptionData {
         override val explanationResId =
             if (isLocked) R.string.abt_bootloader_locked_summary_explanation_positive
             else R.string.abt_bootloader_locked_summary_explanation_negative
+	override val learnMoreResId = R.string.abt_bootloader_locked_learn_more
+	override val learnMoreUrl = "https://verify.android/about#topic-bootloader"
         override val isRisk = !isLocked
     }
 
@@ -95,6 +108,8 @@ sealed class OptionData {
                 BootStatus.UNVERIFIED -> R.string.abt_boot_state_unverified_explanation
                 BootStatus.FAILED -> R.string.abt_boot_state_failed_explanation
             }
+	override val learnMoreResId = R.string.abt_boot_state_learn_more
+	override val learnMoreUrl = "https://verify.android/about#topic-bootstate"
         override val isRisk = status != BootStatus.VERIFIED
     }
 }
@@ -190,13 +205,15 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                 existingGroup.summary = context.getString(data.summaryResId)
                 existingGroup.icon = context.getDrawable(data.iconResId)
                 if (existingExpl != null) {
-                    existingExpl.summary = context.getString(data.explanationResId)
+                    existingExpl.summary = getExplanationSummary(data)
                 } else {
+                    val learnMoreIntent = Intent(Intent.ACTION_VIEW)
+                    learnMoreIntent.data = Uri.parse(data.learnMoreUrl)
                     existingGroup.addPreference(
                         Preference(context).apply {
                             key = explanationKey
-                            summary = context.getString(data.explanationResId)
-                            isSelectable = false
+                            summary = getExplanationSummary(data)
+                            intent = learnMoreIntent
                         }
                     )
                 }
@@ -213,6 +230,25 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
 
     override fun getAvailabilityStatus(): Int {
         return AVAILABLE
+    }
+
+    fun getExplanationSummary(data: OptionData): CharSequence {
+        val learnMore = context.getString(data.learnMoreResId)
+        val message = context.getString(data.explanationResId, learnMore)
+        val learnMoreUrl = data.learnMoreUrl
+        return buildMessageWithLink(message, learnMore, learnMoreUrl)
+    }
+
+    fun buildMessageWithLink(message: String, learnMore: String, learnMoreUrl: String): CharSequence {
+        val startIndex = message.indexOf(learnMore)
+        val endIndex = startIndex + learnMore.length
+
+        val spannable: SpannableString = SpannableString(message)
+        spannable.setSpan(
+            URLSpan(learnMoreUrl), startIndex, endIndex, Spanned.SPAN_INCLUSIVE_EXCLUSIVE
+        )
+
+        return spannable
     }
 
     companion object {
