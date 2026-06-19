@@ -16056,6 +16056,36 @@
     <string name="app_lock_locked_header">Locked</string>
     <!-- Section header for App Lock disabled apps in App Lock settings page [CHAR LIMIT=50] -->
     <string name="app_lock_not_locked_header">Not locked</string>
+    <!-- Title for the App Lock Safety Center promotion card. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_title">Quickly lock your apps from unauthorized access</string>
+    <!-- Description for the App Lock Safety Center promotion card with PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_pin">App lock secures your apps with your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_pattern">App lock secures your apps with your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_password">App lock secures your apps with your password</string>
+    <!-- Description for the App Lock Safety Center promotion card with fingerprint or PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_pin">App lock secures your apps with Fingerprint Unlock or your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with fingerprint or pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_pattern">App lock secures your apps with Fingerprint Unlock or your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with fingerprint or password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_password">App lock secures your apps with Fingerprint Unlock or your password</string>
+    <!-- Description for the App Lock Safety Center promotion card with face or PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_face_pin">App lock secures your apps with Face Unlock or your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with face or pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_face_pattern">App lock secures your apps with Face Unlock or your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with face or password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_face_password">App lock secures your apps with Face Unlock or your password</string>
+    <!-- Description for the App Lock Safety Center promotion card with face, fingerprint or PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_face_pin">App lock secures your apps with Fingerprint Unlock, Face Unlock, or your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with face, fingerprint or pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern">App lock secures your apps with Fingerprint Unlock, Face Unlock, or your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with face, fingerprint or password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_face_password">App lock secures your apps with Fingerprint Unlock, Face Unlock, or your password</string>
+    <!-- Description for the App Lock Safety Center promotion card when missing a screen lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_missing_lock">App lock secures your apps with your biometrics or screen lock</string>
+    <!-- Label for the App Lock settings button in App Lock Safety Center promotion card. [CHAR LIMIT=30] -->
+    <string name="app_lock_promo_card_action_label">App lock settings</string>
     <!-- App Lock settings end -->
     <!-- Gesture Navigation Mode screen begin -->
     <string name="navigation_mode_option_3button" translatable="false">Navigation option that has a navigation bar with 3 buttons. This navigation mode is only available if com.android.internal.systemui.navbar.threebutton package is available.</string>

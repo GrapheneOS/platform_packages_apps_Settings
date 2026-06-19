@@ -136,6 +136,9 @@ public class SafetySourceBroadcastReceiver extends BroadcastReceiver {
         if (sourceIds.contains(IdentityCheckSafetySource.SAFETY_SOURCE_ID)) {
             IdentityCheckSafetySource.Companion.setSafetySourceData(context, safetyEvent);
         }
+        if (sourceIds.contains(AppLockSafetySource.SAFETY_SOURCE_ID)) {
+            AppLockSafetySource.INSTANCE.setSafetySourceData(context, safetyEvent);
+        }
     }
 
     private static void refreshAllSafetySources(Context context, SafetyEvent safetyEvent) {
@@ -147,5 +150,6 @@ public class SafetySourceBroadcastReceiver extends BroadcastReceiver {
         FingerprintSafetySource.setSafetySourceData(context, safetyEvent);
         WearSafetySource.setSafetySourceData(context, safetyEvent);
         IdentityCheckSafetySource.Companion.setSafetySourceData(context, safetyEvent);
+        AppLockSafetySource.INSTANCE.setSafetySourceData(context, safetyEvent);
     }
 }

@@ -47,4 +47,13 @@ object AppLockAuthHelper {
 
         biometricPrompt.authenticate(cancellationSignal, executor, callback)
     }
+
+    /** Returns whether the user has enrolled strong biometrics of the given type. */
+    fun hasStrongBiometricsEnrolled(biometricManager: BiometricManager?, type: Int): Boolean {
+        val enrollmentStatus = biometricManager?.enrollmentStatus ?: emptyMap()
+        val status = enrollmentStatus[type]
+        return status != null &&
+            status.strength == BiometricManager.Authenticators.BIOMETRIC_STRONG &&
+            status.enrollmentCount > 0
+    }
 }
