@@ -24,10 +24,12 @@ import android.annotation.UserIdInt;
 import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
 import android.app.admin.IDevicePolicyManager;
+import android.app.admin.LockTaskPolicy;
 import android.app.admin.ManagedSubscriptionsPolicy;
 import android.app.admin.PasswordMetrics;
 import android.app.admin.PasswordPolicy;
 import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.PolicyIdentifier;
 import android.content.ComponentName;
 import android.content.Context;
 
@@ -56,14 +58,14 @@ public class ShadowDevicePolicyManager extends org.robolectric.shadows.ShadowDev
     private boolean mIsFinancedDevice;
     private Map<Integer, CharSequence> mSupportMessagesMap = new HashMap<>();
     private boolean mIsAdminActiveAsUser = false;
-    private ComponentName mProfileOwner;
-    private ComponentName mDeviceOwnerComponentName;
     private ManagedSubscriptionsPolicy mManagedSubscriptionsPolicy;
     private int mDeviceOwnerUserId = -1;
     private int mPasswordMinQuality = PASSWORD_QUALITY_UNSPECIFIED;
     private int mPasswordMinLength = 0;
     private int mPasswordMinSymbols = 0;
     private Set<String> mCrossProfileCalendarPackages = Collections.emptySet();
+    private static final Map<Integer, ComponentName> sProfileOwners = new HashMap<>();
+    private static final Map<ComponentName, Integer> sLockTaskFeatures = new HashMap<>();
 
     private List<String> mPermittedAccessibilityServices = null;
 
@@ -90,6 +92,16 @@ public class ShadowDevicePolicyManager extends org.robolectric.shadows.ShadowDev
     }
 
     @Implementation
+    protected void setLockTaskFeatures(ComponentName admin, int flags) {
+        sLockTaskFeatures.put(admin, flags);
+    }
+
+    @Implementation
+    protected int getLockTaskFeatures(ComponentName admin) {
+        return sLockTaskFeatures.getOrDefault(admin, 0);
+    }
+
+    @Implementation
     protected int getDeviceOwnerUserId() {
         return mDeviceOwnerUserId;
     }
@@ -101,7 +113,12 @@ public class ShadowDevicePolicyManager extends org.robolectric.shadows.ShadowDev
 
     @Implementation
     protected ComponentName getDeviceOwnerComponentOnAnyUser() {
-        return mDeviceOwnerComponentName;
+        try {
+            // Test if super has it. If it doesn't, this will fail to compile.
+            return super.getDeviceOwnerComponentOnAnyUser();
+        } catch (NoSuchMethodError e) {
+            return null;
+        }
     }
 
     public void setIsAdminActiveAsUser(boolean active) {
@@ -117,7 +134,19 @@ public class ShadowDevicePolicyManager extends org.robolectric.shadows.ShadowDev
     }
 
     public void setDeviceOwnerComponentOnAnyUser(ComponentName admin) {
-        mDeviceOwnerComponentName = admin;
+        setDeviceOwner(admin);
+    }
+
+    /** Sets the profile owner for a specific user ID. */
+    public void setProfileOwnerAsUser(int userId, ComponentName admin) {
+        sProfileOwners.put(userId, admin);
+        setActiveAdmin(admin);
+    }
+
+    @Implementation
+    @Nullable
+    protected ComponentName getProfileOwnerAsUser(int userId) {
+        return sProfileOwners.get(userId);
     }
 
     public void setIsFinancedDevice(boolean financed) {
@@ -186,18 +215,8 @@ public class ShadowDevicePolicyManager extends org.robolectric.shadows.ShadowDev
         mCrossProfileCalendarPackages = packageNames;
     }
 
-    /**
-     * Sets the admin as active admin and profile owner.
-     *
-     * @see DevicePolicyManager#getProfileOwner()
-     */
-    public void setProfileOwner(ComponentName admin) {
-        setActiveAdmin(admin);
-        mProfileOwner = admin;
-    }
-
     private void enforceProfileOwner(ComponentName admin) {
-        if (!admin.equals(mProfileOwner)) {
+        if (!admin.equals(getProfileOwner())) {
             throw new SecurityException("[" + admin + "] is not a profile owner");
         }
     }
@@ -231,5 +250,30 @@ public class ShadowDevicePolicyManager extends org.robolectric.shadows.ShadowDev
             return EMPTY_POLICY_ENFORCEMENT_INFO;
         }
         return mPolicyEnforcementInfoMap.get(policyIdentifier);
+    }
+
+    @Implementation
+    @Nullable
+    protected <T> T getResolvedPerUserPolicy(@NonNull PolicyIdentifier<T> id) {
+        if (id.getId().equals(DevicePolicyIdentifiers.LOCK_TASK_POLICY)) {
+            ComponentName admin = getDeviceOwnerComponentOnAnyUser();
+            if (admin == null) {
+                admin = getProfileOwner();
+            }
+            if (admin == null && !sProfileOwners.isEmpty()) {
+                admin = sProfileOwners.values().iterator().next();
+            }
+            if (admin != null) {
+                int flags = getLockTaskFeatures(admin);
+                return (T) new LockTaskPolicy(flags);
+            }
+        }
+        return null;
+    }
+
+    /** Resets the static state of this shadow. */
+    public static void reset() {
+        sProfileOwners.clear();
+        sLockTaskFeatures.clear();
     }
 }
