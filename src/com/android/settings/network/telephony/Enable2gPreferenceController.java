@@ -371,9 +371,6 @@ public class Enable2gPreferenceController extends TelephonyTogglePreferenceContr
     }
 
     private boolean isCarrierDisabled2gNetwork() {
-        if (!Flags.keyCarrier2gToggle()) {
-            return false;
-        }
         return getCarrierConfig2gToggle(
                 CarrierConfigManager.KEY_CARRIER_DEFAULT_2G_PROTECTION_ENABLED_BOOL);
     }
