@@ -23,6 +23,7 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS
+import com.android.settings.accessibility.shared.utils.shouldShowFocusRingsInSuw
 import com.google.android.setupdesign.util.ThemeHelper
 
 /**
@@ -65,6 +66,9 @@ open class AccessibilitySetupWizardActivity : FragmentActivity() {
             if (!ThemeHelper.trySetSuwTheme(this)) {
                 setTheme(ThemeHelper.getSuwDefaultTheme(context))
                 ThemeHelper.trySetDynamicColor(this)
+            }
+            if (shouldShowFocusRingsInSuw(this)) {
+                theme.applyStyle(R.style.SetupWizardDialogOverlay, /* force= */ true)
             }
         } else {
             ThemeHelper.applyTheme(this)

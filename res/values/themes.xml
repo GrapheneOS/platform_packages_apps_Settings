@@ -288,4 +288,9 @@
 
     <style name="ThemeOverlay.SafetyCenterColors"
         parent="ThemeOverlay.SafetyCenterColors.Light" />
+    <style name="SetupWizardDialogOverlay" parent="">
+        <item name="alertDialogTheme">@style/Theme.AlertDialog.SettingsLib.Expressive</item>
+        <item name="android:alertDialogTheme">@style/Theme.DeviceDefault.AlertDialog.SettingsLib.Expressive</item>
+    </style>
 </resources>
+

@@ -44,6 +44,7 @@ import com.android.settings.supervision.applimits.viewmodel.ManageAllAppsViewMod
 import com.android.settingslib.metadata.EXTRA_BINDING_SCREEN_KEY
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
+import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.supervision.SupervisionIntentProvider
@@ -57,7 +58,10 @@ class SupervisionManageAllAppsActivity :
 /** Screen for managing all apps on the device. (Settings > Parental controls > App limits). */
 @ProvidePreferenceScreen(SupervisionManageAllAppsScreen.KEY)
 open class SupervisionManageAllAppsScreen :
-    PreferenceScreenMixin, PreferenceLifecycleProvider, Preference.OnPreferenceClickListener {
+    PreferenceScreenMixin,
+    PreferenceLifecycleProvider,
+    Preference.OnPreferenceClickListener,
+    PreferenceSummaryProvider {
 
     private lateinit var fragmentViewModel: ManageAllAppsViewModel
     private lateinit var supervisionCredentialLauncher: ActivityResultLauncher<Intent>
@@ -74,6 +78,24 @@ open class SupervisionManageAllAppsScreen :
         }
 
     override val key: String = KEY
+
+    override fun getSummary(context: Context): CharSequence? {
+        val supervisionManager =
+            context.getSystemService(SupervisionManager::class.java) ?: return null
+        if (!supervisionManager.isSupervisionEnabled()) {
+            return context.getString(R.string.supervision_app_limits_summary_supervision_disabled)
+        }
+        val policies = supervisionManager.getPolicies()
+        val hasLimits =
+            policies.filterIsInstance<PackageUsagePolicy>().any {
+                it.type != PackageUsagePolicy.TYPE_ALLOWED
+            }
+        return if (hasLimits) {
+            context.getString(R.string.supervision_app_limits_summary_with_limits)
+        } else {
+            context.getString(R.string.supervision_app_limits_summary_no_limits)
+        }
+    }
 
     override val purpose: Int
         get() = R.string.supervision_manage_all_apps_purpose

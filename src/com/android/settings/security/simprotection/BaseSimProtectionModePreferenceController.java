@@ -31,6 +31,7 @@ import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.security.simprotection.model.ActionRequest;
@@ -128,8 +129,11 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
 
     private void showGeneratedPinDialog(@Nullable String generatedPin) {
         if (mFragment != null && generatedPin != null) {
+            String title = mContext.getString(R.string.sim_display_platform_managed_pin);
+            String message = mContext.getString(
+                    R.string.sim_platform_managed_pin_value, generatedPin);
             DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(true, generatedPin);
+                    DisplaySimPinDialogFragment.newInstance(title, message);
             df.showNow(mFragment.getChildFragmentManager(), "PinShow");
         }
     }

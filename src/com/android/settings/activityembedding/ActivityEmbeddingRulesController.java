@@ -233,34 +233,20 @@ public class ActivityEmbeddingRulesController {
         );
     }
 
-    /**
-     * Registers a {@link SplitPairRule} for SearchActivity.
-     *
-     * <p>SearchActivity is registered as the primary container, so it will appear on the primary
-     * pane. The secondary container is a wildcard, allowing any activity to appear on the secondary
-     * pane.
-     */
-    public static void registerTwoPanePairRuleForSearchInPrimaryPane(Context context,
-            ComponentName searchComponent, String secondaryIntentAction) {
-        if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(context)
-                || !ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(context)) {
-            return;
-        }
-
-        registerTwoPanePairRule(
-                context,
-                searchComponent,
-                COMPONENT_NAME_WILDCARD,
-                secondaryIntentAction,
-                SplitRule.FinishBehavior.NEVER,
-                SplitRule.FinishBehavior.NEVER,
-                false /* clearTop */);
-    }
-
     private void registerHomepagePlaceholderRule() {
         final Set<ActivityFilter> activityFilters = new HashSet<>();
         addActivityFilter(activityFilters, SettingsHomepageActivity.class);
         addActivityFilter(activityFilters, Settings.class);
+
+        if (ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(mContext)) {
+            // Build the search intent with SETTINGS_HOMEPAGE pageId to match the exact intent
+            // fired by the homepage search bar. This ensures the placeholder rule applies when
+            // search is opened from the homepage.
+            final Intent searchIntent = FeatureFactory.getFeatureFactory()
+                    .getSearchFeatureProvider()
+                    .buildSearchIntent(mContext, SettingsEnums.SETTINGS_HOMEPAGE);
+            addActivityFilter(activityFilters, searchIntent);
+        }
 
         final Intent intent = new Intent(mContext, Settings.NetworkDashboardActivity.class);
         intent.putExtra(SettingsActivity.EXTRA_IS_SECOND_LAYER_PAGE, true);

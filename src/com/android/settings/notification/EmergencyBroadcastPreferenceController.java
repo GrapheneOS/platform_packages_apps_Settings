@@ -22,6 +22,7 @@ import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.provider.Telephony;
+import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
@@ -40,6 +41,7 @@ import com.android.settingslib.core.AbstractPreferenceController;
 public class EmergencyBroadcastPreferenceController extends AbstractPreferenceController
         implements PreferenceControllerMixin {
 
+    private static final String TAG = "EmergencyBroadcastPreferenceController";
     static final String KEY_ENABLE_ALERTS_MASTER_TOGGLE = "enable_alerts_master_toggle";
 
     private final String mPrefKey;
@@ -74,11 +76,16 @@ public class EmergencyBroadcastPreferenceController extends AbstractPreferenceCo
 
     @Override
     public CharSequence getSummary() {
-        Bundle result = mContext.getContentResolver().call(
-                "cellbroadcasts-app",
-                Telephony.CellBroadcasts.CALL_METHOD_GET_PREFERENCE,
-                KEY_ENABLE_ALERTS_MASTER_TOGGLE,
-                null);
+        Bundle result = null;
+        try {
+            result = mContext.getContentResolver().call(
+                    "cellbroadcasts-app",
+                    Telephony.CellBroadcasts.CALL_METHOD_GET_PREFERENCE,
+                    KEY_ENABLE_ALERTS_MASTER_TOGGLE,
+                    null);
+        } catch (IllegalArgumentException e) {
+            Log.w(TAG, "Error calling cellbroadcasts-app", e);
+        }
 
         if (result == null || !result.containsKey(KEY_ENABLE_ALERTS_MASTER_TOGGLE)) {
             return "";

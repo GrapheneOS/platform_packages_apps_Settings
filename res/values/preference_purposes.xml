@@ -536,6 +536,9 @@
     <string name="supervision_app_limit_editor_allow_switch_purpose" translatable="false">supervision_app_limit_editor_allow_switch</string>
     <string name="supervision_app_limit_editor_app_blocked_text_purpose" translatable="false">supervision_app_limit_editor_app_blocked_text</string>
     <string name="supervision_app_limit_editor_app_details_purpose" translatable="false">supervision_app_limit_editor_app_details</string>
+    <string name="supervision_app_limit_editor_allow_switch_category_purpose" translatable="false">Category grouping the allow switch and text explaining that the app is currently blocked.</string>
+    <string name="supervision_app_limit_editor_footer_category_purpose" translatable="false">Category grouping the footer preference.</string>
+    <string name="supervision_app_limit_editor_footer_purpose" translatable="false">Footer text indicating that changes only apply to this device</string>
     <string name="delete_pin_group_purpose" translatable="false">delete_pin_group</string>
     <string name="pin_management_footer_purpose" translatable="false">pin_management_footer</string>
     <string name="pin_management_group_purpose" translatable="false">pin_management_group</string>
@@ -1013,6 +1016,8 @@
     <!-- Binary Transparency screen end -->
     <!-- 3 Button Navigation Settings screen begin -->
     <string name="three_button_nav_settings_screen_purpose" translatable="false">Allows users to configure Three Button Navigation settings such as the button order.</string>
+    <string name="button_order_purpose" translatable="false">Allows users to configure the button order displayed on the 3-button navigation bar.</string>
+    <string name="button_order_options_description" translatable="false">Options for the order of the navigation buttons.</string>
     <!-- 3 Button Navigation Settings screen end -->
     <!-- Status Bar settings begin -->
     <string name="status_bar_settings_screen_purpose" translatable="false">Manage status bar settings</string>
@@ -1039,5 +1044,5 @@
     <string name="contacts_search_purpose" translatable="false">Whether work apps should show up alongside personal apps in the search functionality.</string>
     <string name="contacts_search_preference_availability" translatable="false">Whether the functionality of work apps showing up in search is available or not.</string>
     <string name="contacts_search_set_precondition" translatable="false">Requirements for toggling whether work apps show up in personal apps search.</string>
-
+    <string name="auto_rotate_preference_purpose" translatable="false">Whether automatic screen rotation is enabled.</string>
 </resources>

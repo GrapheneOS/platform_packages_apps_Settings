@@ -30,6 +30,7 @@ import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.settings.R
 import com.android.settings.binarytransparency.VerifyAnotherDeviceActivity.Step
+import com.google.android.setupdesign.GlifLayout
 import com.google.android.setupdesign.view.BulletPointView
 import com.google.common.truth.Truth.assertThat
 import java.security.cert.X509Certificate
@@ -65,6 +66,19 @@ class VerifyAnotherDeviceActivityTest {
                 val fragment =
                     activity.supportFragmentManager.findFragmentById(android.R.id.content)
                 assertThat(fragment).isInstanceOf(VerifyAnotherDeviceStep1Fragment::class.java)
+            }
+        }
+    }
+
+    @Test
+    fun onCreate_setsAccessibilityPaneTitle() {
+        ActivityScenario.launch(VerifyAnotherDeviceActivity::class.java).use { scenario ->
+            scenario.onActivity { activity ->
+                val fragment =
+                    activity.supportFragmentManager.findFragmentById(android.R.id.content)
+                val glifLayout = fragment?.view?.findViewById<GlifLayout>(R.id.setup_wizard_layout)
+                assertThat(activity.title).isEqualTo(glifLayout?.headerText)
+                assertThat(fragment?.view?.accessibilityPaneTitle).isEqualTo(glifLayout?.headerText)
             }
         }
     }

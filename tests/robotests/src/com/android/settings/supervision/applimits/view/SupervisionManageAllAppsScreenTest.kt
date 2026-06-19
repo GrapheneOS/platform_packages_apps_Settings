@@ -17,8 +17,10 @@
 package com.android.settings.supervision.applimits.view
 
 import android.app.Activity
+import android.app.Application
 import android.app.settings.SettingsEnums
 import android.app.supervision.PackageUsagePolicy
+import android.app.supervision.SupervisionManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -71,6 +73,7 @@ import org.robolectric.shadows.androidx.fragment.FragmentController
 class SupervisionManageAllAppsScreenTest {
     private val mockRepository = mock<SupervisionAppLimitsRepository>()
     private val mockActivityResultLauncher = mock<ActivityResultLauncher<Intent>>()
+    private val mockSupervisionManager = mock<SupervisionManager>()
     private lateinit var testFragment: CatalystFragment
     private lateinit var mockLifeCycleContext: PreferenceLifecycleContext
     private lateinit var fragmentViewModel: ManageAllAppsViewModel
@@ -135,6 +138,7 @@ class SupervisionManageAllAppsScreenTest {
             on { registerForActivityResult(any<StartActivityForResult>(), any()) } doReturn
                 mockActivityResultLauncher
             on { packageManager } doReturn mockPackageManager
+            on { getSystemService(SupervisionManager::class.java) } doReturn mockSupervisionManager
         }
         mockPackageManager.stub {
             on { queryIntentActivitiesAsUser(any<Intent>(), any<Int>(), any<Int>()) } doReturn
@@ -510,5 +514,60 @@ class SupervisionManageAllAppsScreenTest {
             assertThat(handled).isFalse()
             verify(mockRepository, never()).getPolicies()
         }
+    }
+
+    @Test
+    fun getSummary_supervisionDisabled_returnsDisabledSummary() {
+        whenever(mockSupervisionManager.isSupervisionEnabled()).thenReturn(false)
+
+        val summary = preferenceScreenCreator.getSummary(mockLifeCycleContext)
+
+        assertThat(summary).isEqualTo("Block apps & set limits")
+    }
+
+    @Test
+    fun getSummary_noPolicies_returnsNone() {
+        whenever(mockSupervisionManager.isSupervisionEnabled()).thenReturn(true)
+        whenever(mockSupervisionManager.getPolicies()).thenReturn(emptyList())
+
+        val summary = preferenceScreenCreator.getSummary(mockLifeCycleContext)
+
+        assertThat(summary).isEqualTo("None")
+    }
+
+    @Test
+    fun getSummary_hasAllowedPolicyOnly_returnsNone() {
+        whenever(mockSupervisionManager.isSupervisionEnabled()).thenReturn(true)
+        val mockPolicy = mock<PackageUsagePolicy>()
+        whenever(mockPolicy.type).thenReturn(PackageUsagePolicy.TYPE_ALLOWED)
+        whenever(mockSupervisionManager.getPolicies()).thenReturn(listOf(mockPolicy))
+
+        val summary = preferenceScreenCreator.getSummary(mockLifeCycleContext)
+
+        assertThat(summary).isEqualTo("None")
+    }
+
+    @Test
+    fun getSummary_hasBlockedPolicy_returnsAppLimitsSet() {
+        whenever(mockSupervisionManager.isSupervisionEnabled()).thenReturn(true)
+        val mockPolicy = mock<PackageUsagePolicy>()
+        whenever(mockPolicy.type).thenReturn(PackageUsagePolicy.TYPE_BLOCKED)
+        whenever(mockSupervisionManager.getPolicies()).thenReturn(listOf(mockPolicy))
+
+        val summary = preferenceScreenCreator.getSummary(mockLifeCycleContext)
+
+        assertThat(summary).isEqualTo("App limits set")
+    }
+
+    @Test
+    fun getSummary_hasTimeLimitPolicy_returnsAppLimitsSet() {
+        whenever(mockSupervisionManager.isSupervisionEnabled()).thenReturn(true)
+        val mockPolicy = mock<PackageUsagePolicy>()
+        whenever(mockPolicy.type).thenReturn(PackageUsagePolicy.TYPE_TIME_LIMIT)
+        whenever(mockSupervisionManager.getPolicies()).thenReturn(listOf(mockPolicy))
+
+        val summary = preferenceScreenCreator.getSummary(mockLifeCycleContext)
+
+        assertThat(summary).isEqualTo("App limits set")
     }
 }

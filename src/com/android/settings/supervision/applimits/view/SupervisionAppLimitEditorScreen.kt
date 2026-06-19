@@ -48,6 +48,7 @@ import com.android.settingslib.metadata.PreferenceTitleProvider
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.widget.IntroPreference
+import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.launch
@@ -231,13 +232,29 @@ open class SupervisionAppLimitEditorScreen :
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             +SupervisionAppLimitEditorIntroPreference()
-            +SupervisionAppLimitEditorAllowSwitchPreference()
-            +SupervisionAppLimitEditorAppBlockedTextPreference()
+            +UntitledPreferenceCategoryMetadata(
+                key = ALLOW_SWITCH_CATEGORY_KEY,
+                purpose = R.string.supervision_app_limit_editor_allow_switch_category_purpose,
+            ) +=
+                {
+                    +SupervisionAppLimitEditorAllowSwitchPreference()
+                    +SupervisionAppLimitEditorAppBlockedTextPreference()
+                }
             +SupervisionAppLimitEditorAppDetailsPreference()
+            +UntitledPreferenceCategoryMetadata(
+                key = FOOTER_CATEGORY_KEY,
+                purpose = R.string.supervision_app_limit_editor_footer_category_purpose,
+            ) +=
+                {
+                    +SupervisionAppLimitEditorFooterPreference()
+                }
         }
 
     companion object {
         const val KEY = "supervision_app_limit_editor"
+        const val ALLOW_SWITCH_CATEGORY_KEY =
+            "supervision_app_limit_editor_allow_switch_category_key"
+        const val FOOTER_CATEGORY_KEY = "supervision_app_limit_editor_footer_category_key"
         internal const val ARG_PACKAGE_NAME = "arg_package_name"
         internal const val ARG_POLICY = "arg_policy"
         internal const val RESTORED_POLICY_KEY = "restored_policy"

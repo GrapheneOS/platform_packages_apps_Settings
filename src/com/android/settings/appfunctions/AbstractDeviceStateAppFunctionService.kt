@@ -306,7 +306,7 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
 
                 // Any code beyond this point will not execute
                 callback.onError(
-                    AppFunctionException(ERROR_SYSTEM_ERROR, e.javaClass::class.java.toString())
+                    AppFunctionException(ERROR_SYSTEM_ERROR, e.message ?: e.javaClass.name)
                 )
             } finally {
                 Trace.endAsyncSection("DeviceStateAppFunction ${request.functionIdentifier}", 0)
@@ -315,17 +315,23 @@ abstract class AbstractDeviceStateAppFunctionService : AppFunctionService() {
     }
 
     private fun buildResponse(responseData: Any): ExecuteAppFunctionResponse {
-        val jetpackDocument = androidx.appsearch.app.GenericDocument.fromDocumentClass(responseData)
-        val platformDocument =
-            GenericDocumentToPlatformConverter.toPlatformGenericDocument(jetpackDocument)
-        val result =
-            GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
-                .setPropertyDocument(
-                    ExecuteAppFunctionResponse.PROPERTY_RETURN_VALUE,
-                    platformDocument,
-                )
-                .build()
-        return ExecuteAppFunctionResponse(result)
+        val resultBuilder = GenericDocument.Builder<GenericDocument.Builder<*>>("", "", "")
+        if (responseData is List<*>) {
+            val platformDocuments =
+                GenericDocumentToPlatformConverter.fromDocumentClassList(responseData)
+            resultBuilder.setPropertyDocument(
+                ExecuteAppFunctionResponse.PROPERTY_RETURN_VALUE,
+                *platformDocuments,
+            )
+        } else {
+            val platformDocument =
+                GenericDocumentToPlatformConverter.fromDocumentClass(responseData)
+            resultBuilder.setPropertyDocument(
+                ExecuteAppFunctionResponse.PROPERTY_RETURN_VALUE,
+                platformDocument,
+            )
+        }
+        return ExecuteAppFunctionResponse(resultBuilder.build())
     }
 
     private fun createEnglishContext(): Context {

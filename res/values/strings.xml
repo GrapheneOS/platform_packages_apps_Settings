@@ -3573,6 +3573,10 @@
     <string name="sim_platform_managed_pin_value">Your SIM is protected with PIN <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings.</string>
     <!-- Dialog for showing the platform-managed PIN, text when there's a failure. [CHAR LIMIT=NONE] -->
     <string name="sim_platform_managed_pin_failure">Failed getting PIN</string>
+    <!-- Dialog for viewing the platform-managed PIN, title. [CHAR LIMIT=40] -->
+    <string name="sim_view_platform_managed_pin_title"><xliff:g id="carrier_name" example="Verizon">%1$s</xliff:g> SIM PIN</string>
+    <!-- Dialog for viewing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
+    <string name="sim_view_platform_managed_pin_value">PIN: <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>\n\nDon\u2019t share this PIN with anyone.</string>
     <!-- Automatic SIM card lock protection screen, preference summary when nothing is set. [CHAR LIMIT=NONE] -->
     <string name="sim_choose_protection_mode_title">Require PIN to use phone</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is platform-managed. [CHAR LIMIT=NONE] -->
@@ -3620,6 +3624,8 @@
     <!-- The title for the second SIM card slot preference. [CHAR LIMIT=NONE] -->
     <string name="second_sim_card_slot_title">Second SIM card slot</string>
 
+    <!-- Text for the toast informing the user the SIM PIN was successfully reset to the previous PIN. [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_reset_to_original_success">SIM PIN reset to previous PIN</string>
 
     <!-- Title asking user if they wish to change the default sim for cellular data.  [CHAR LIMIT=40] -->
     <string name="sim_change_data_title">
@@ -14400,7 +14406,7 @@
     <!-- Lock screen tile privacy preference title. Clicking quick setting tiles will require authentication. [CHAR LIMIT=None] -->
     <string name="lockscreen_privacy_tiles_switch_title">Require unlock for Quick Settings</string>
     <!-- Lock screen tile privacy preference summary. Clicking quick setting tiles will require authentication.  [CHAR LIMIT=None] -->
-    <string name="lockscreen_privacy_tiles_switch_summary">To prevent unauthorized changes, you must unlock your device to use any Quick Settings tile except the Flashlight</string>
+    <string name="lockscreen_privacy_tiles_switch_summary">To prevent unauthorized changes, you must unlock your device to use Wi-Fi, Bluetooth, Mobile Data, and Airplane Mode.</string>
 
     <!-- Title for RTT setting. [CHAR LIMIT=NONE] -->
     <string name="rtt_settings_title"></string>
@@ -15502,6 +15508,12 @@
     <string name="supervision_app_store_filters_zero_state_summary">App store filters for content are unavailable because there are no app stores enabled on this device. To set content filters, re-enable app stores in Settings &gt; Apps</string>
     <!-- Title for app limits entry [CHAR LIMIT=60] -->
     <string name="supervision_manage_all_apps_title">App limits</string>
+    <!-- Summary for app limits entry when at least one app is blocked or has a time limit set [CHAR LIMIT=40] -->
+    <string name="supervision_app_limits_summary_with_limits">App limits set</string>
+    <!-- Summary for app limits entry when no apps are blocked or have a time limit set [CHAR LIMIT=40] -->
+    <string name="supervision_app_limits_summary_no_limits">None</string>
+    <!-- Summary for app limits entry when supervision is disabled [CHAR LIMIT=40] -->
+    <string name="supervision_app_limits_summary_supervision_disabled">Block apps &amp; set limits</string>
     <!-- Title for supervision app sorting option to sort apps by name. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_sort_by_name">Name</string>
     <!-- Title for supervision app sorting option to sort apps by recently installed. [CHAR LIMIT=30] -->
@@ -15538,6 +15550,8 @@
     <string name="supervision_app_blocking_dialog_cancel">Cancel</string>
     <!-- Title for app details entry in app limit editor screen [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_app_details_title">App details</string>
+    <!-- Title for app limit editor footer [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_footer_title">Changes to these app settings apply only to this device</string>
     <!-- Title for web content filters entry [CHAR LIMIT=60] [BACKUP_MESSAGE_ID=2412562442507104921] -->
     <string name="supervision_web_content_filters_title">Web content filters</string>
     <!-- Search keywords for web content filters entry [CHAR LIMIT=NONE] -->
@@ -16035,7 +16049,6 @@
     <!-- Section header for App Lock disabled apps in App Lock settings page [CHAR LIMIT=50] -->
     <string name="app_lock_not_locked_header">Not locked</string>
     <!-- App Lock settings end -->
-
     <!-- Gesture Navigation Mode screen begin -->
     <string name="navigation_mode_option_3button" translatable="false">Navigation option that has a navigation bar with 3 buttons. This navigation mode is only available if com.android.internal.systemui.navbar.threebutton package is available.</string>
     <string name="navigation_mode_option_2button" translatable="false">Navigation option that has a navigation bar with 2 buttons.This navigation mode is only available if com.android.internal.systemui.navbar.twobutton package is available.</string>
@@ -16047,4 +16060,9 @@
     <string name="sim_security_category_title">SIM security</string>
     <!-- Summary for SIM protection preference under SIM security category [CHAR LIMIT=NONE] -->
     <string name="sim_protection_preference_summary">You can require a PIN to unlock your SIM when it\u2019s removed from this device</string>
+
+    <!-- 3 Button Order Options start -->
+    <string name="button_order_option_back_home_recents">Back, Home, Recents.</string>
+    <string name="button_order_option_recents_home_back">Recents, Home, Back.</string>
+    <!-- 3 Button Order Options end -->
 </resources>

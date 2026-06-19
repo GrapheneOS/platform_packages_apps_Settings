@@ -119,7 +119,7 @@ public class SearchFeatureProviderImplTest {
 
         mProvider.initSearchToolbar(mActivity, toolbar, SettingsEnums.TESTING);
 
-        assertThat(ShadowRuleController.getAddedRules()).hasSize(1);
+        assertThat(ShadowRuleController.getAddedRules()).isEmpty();
         clickToolbarAndVerifySearchLaunch(toolbar);
     }
 

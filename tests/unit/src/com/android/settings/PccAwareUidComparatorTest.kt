@@ -16,14 +16,11 @@
 
 package com.android.settings
 
-import android.app.privatecompute.flags.Flags as PccFlags
 import android.content.Context
 import android.content.pm.PackageManager
-import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.Mock
@@ -32,8 +29,6 @@ import org.mockito.MockitoAnnotations
 
 @RunWith(AndroidJUnit4::class)
 class PccAwareUidComparatorTest {
-
-    @get:Rule val mSetFlagsRule = SetFlagsRule()
 
     @Mock private lateinit var mContext: Context
 
@@ -59,16 +54,7 @@ class PccAwareUidComparatorTest {
     }
 
     @Test
-    fun isSameApp_pccFlagDisabled_returnsStandardComparison() {
-        mSetFlagsRule.disableFlags(PccFlags.FLAG_ENABLE_PCC_FRAMEWORK_SUPPORT)
-        val uid = 12345
-
-        assertThat(PccAwareUidComparator.isSameApp(mContext, uid, uid)).isTrue()
-    }
-
-    @Test
-    fun isSameApp_pccFlagEnabled_invalidMapping_returnsTrueForSameUid() {
-        mSetFlagsRule.enableFlags(PccFlags.FLAG_ENABLE_PCC_FRAMEWORK_SUPPORT)
+    fun isSameApp_invalidMapping_returnsTrueForSameUid() {
         val uid = 12345
         // This test might not hit the branch if Process.isPrivateComputeCoreUid(uid) is false,
         // but it still verifies that same UID returns true.

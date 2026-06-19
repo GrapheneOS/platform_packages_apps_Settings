@@ -177,6 +177,12 @@ public final class DataProcessor {
                         batteryLevelData);
     }
 
+    /** Gets the {@link BatteryUsageStats} from the system service for dump. */
+    @NonNull
+    public static BatteryUsageStats getBatteryUsageStatsForDump(final Context context) {
+        return getBatteryUsageStats(context, /* maxStatsAgeMs= */ 0L);
+    }
+
     /** Gets the {@link BatteryUsageStats} from system service. */
     @NonNull
     public static BatteryUsageStats getBatteryUsageStats(final Context context) {

@@ -36,8 +36,17 @@ import com.android.settings.biometrics.BiometricUtils;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.flags.Flags;
+import static com.android.settings.accessibility.shared.utils.SetupWizardUtilKt.shouldShowFocusRingsInSuw;
 
 public class SetupFingerprintEnrollFindSensor extends FingerprintEnrollFindSensor {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        if (shouldShowFocusRingsInSuw(this)) {
+            getTheme().applyStyle(R.style.SetupWizardDialogOverlay, true);
+        }
+    }
 
     @Override
     protected Intent getFingerprintEnrollingIntent() {

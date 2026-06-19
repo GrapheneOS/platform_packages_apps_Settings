@@ -76,7 +76,7 @@
             android:summary="@string/lockscreen_trivial_controls_summary"
             settings:controller="com.android.settings.display.ControlsTrivialPrivacyPreferenceController"/>
 
-        <SwitchPreferenceCompat
+        <com.android.settingslib.RestrictedSwitchPreference
             android:key="lockscreen_privacy_tiles_switch"
             android:featureFlag="com.android.settingslib.flags.qs_global_lock"
             android:title="@string/lockscreen_privacy_tiles_switch_title"

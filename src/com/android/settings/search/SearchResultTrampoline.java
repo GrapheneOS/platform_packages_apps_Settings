@@ -22,6 +22,7 @@ import static com.android.settings.activityembedding.EmbeddedDeepLinkUtils.getTr
 import static com.android.settings.activityembedding.EmbeddedDeepLinkUtils.getTrampolineIntentForSearchResult;
 
 import android.app.Activity;
+import android.content.ComponentName;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
@@ -116,10 +117,7 @@ public class SearchResultTrampoline extends Activity {
         if (ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
                 && ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(this)
                 && isSettingsIntelligence(callerPackage)) {
-            // Add the signal to hide the back button in the secondary pane
-            intent.putExtra(SettingsActivity.EXTRA_IS_SECOND_LAYER_PAGE, true);
-            intent.setFlags(intent.getFlags() & ~Intent.FLAG_ACTIVITY_NEW_TASK);
-            startActivity(intent);
+            launchSearchInPrimaryPane(intent);
         } else if (!ActivityEmbeddingUtils.isEmbeddingActivityEnabled(this)
                 || ActivityEmbeddingUtils.isAlreadyEmbedded(this)) {
             startActivity(intent);
@@ -158,5 +156,39 @@ public class SearchResultTrampoline extends Activity {
                 callerPackage,
                 FeatureFactory.getFeatureFactory().getSearchFeatureProvider()
                         .getSettingsIntelligencePkgName(this));
+    }
+
+    private void launchSearchInPrimaryPane(Intent intent) {
+        // Add the signal to hide the back button in the secondary pane
+        intent.putExtra(SettingsActivity.EXTRA_IS_SECOND_LAYER_PAGE, true);
+
+        // Register a blanket rule to pair SubSettings with the homepage. This handles the
+        // majority of standard settings pages, and ensures that clicking deeper into
+        // menus from the search result keeps those subsequent pages in the secondary pane.
+        ActivityEmbeddingRulesController.registerSubSettingsPairRule(this, false /* clearTop */);
+        ComponentName componentName = intent.resolveActivity(getPackageManager());
+        if (componentName != null) {
+            // The search result intent might resolve to a standalone Activity that isn't
+            // SubSettings. We explicitly register a targeted pair rule for the exact
+            // component we are launching to guarantee it opens in the secondary pane.
+            ActivityEmbeddingRulesController.registerTwoPanePairRuleForSettingsHome(
+                    this, componentName, intent.getAction(), false /* clearTop */);
+        }
+
+        // Remove NEW_TASK flag. Activity Embedding requires activities
+        // to be in the same task to split them. NEW_TASK would break the split.
+        intent.setFlags(intent.getFlags() & ~Intent.FLAG_ACTIVITY_NEW_TASK);
+        final SettingsHomepageActivity homeActivity =
+                ((SettingsApplication) getApplicationContext()).getHomeActivity();
+        if (homeActivity != null) {
+            // Route the launch through SettingsHomepageActivity.
+            // Because SearchResultTrampoline finishes instantly, launching directly from it
+            // would cause WindowManager to drop the split pair. The long-lived home activity
+            // serves as a stable anchor for the split.
+            homeActivity.startActivity(intent);
+        } else {
+            // Fallback if the home activity is somehow null.
+            startActivity(intent);
+        }
     }
 }
