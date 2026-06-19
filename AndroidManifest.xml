@@ -6257,6 +6257,24 @@
                        android:value="true"/>
         </activity>
 
+        <activity
+            android:name=".Settings$ControlAutoSimPinManagementActivity"
+            android:label="@string/automatic_sim_lock_protection"
+            android:permission="android.permission.CONTROL_SIM_AUTO_PIN_MANAGEMENT"
+            android:exported="true"
+            android:featureFlag="android.security.enable_auto_sim_pin_ui">
+            <intent-filter android:priority="1">
+                <action android:name="android.telephony.action.SHOW_AUTO_SIM_PIN_MANAGEMENT" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                       android:value="com.android.settings.security.simprotection.ControlAutoSimPinManagementFragment"/>
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                       android:value="@string/menu_key_safety_center"/>
+            <meta-data android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                       android:value="true"/>
+        </activity>
+
         <activity android:name="com.android.settings.biometrics.IdentityCheckPromoCardActivity"
             android:enabled="true"
             android:launchMode="singleTask"
