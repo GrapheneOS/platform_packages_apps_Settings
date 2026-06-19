@@ -45,12 +45,12 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "purpose": "Allows users to manage background power consumption modes for the selected app. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.",
+      "purpose": "Displays battery usage details for the selected app and allows users to manage its background power consumption modes. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.",
       "parameters": [
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
@@ -1076,12 +1076,12 @@
     },
     {
       "screenKey": "power_background_usage_detail",
-      "purpose": "Allows users to manage background power consumption modes for the selected app. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.",
+      "purpose": "Displays battery usage details for the selected app and allows users to manage its background power consumption modes. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.",
       "parameters": [
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
@@ -1738,7 +1738,7 @@
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
@@ -1763,7 +1763,7 @@
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
@@ -1783,7 +1783,7 @@
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
@@ -1803,7 +1803,7 @@
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
@@ -4312,7 +4312,7 @@
         {
           "name": "extra_package_name",
           "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to change the background power consumption modes.",
+          "purpose": "The package of the app to view battery usage details or change background power consumption modes.",
           "required": true
         }
       ],
