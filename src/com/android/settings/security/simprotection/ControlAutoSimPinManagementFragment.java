@@ -21,6 +21,7 @@ import android.content.Context;
 import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
 import android.view.View;
 
 import androidx.annotation.NonNull;
@@ -91,6 +92,25 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
         use(ChangeSimPinPreferenceController.class).obtainViewModel();
 
         updateSubscriptionTitle();
+
+        if (savedInstanceState == null) {
+            showPinDialogIfNeeded();
+        }
+    }
+
+    private void showPinDialogIfNeeded() {
+        Bundle args = getArguments();
+        if (args == null || !args.getBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, false)) {
+            return;
+        }
+
+        int subId = args.getInt(android.provider.Settings.EXTRA_SUB_ID,
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            return;
+        }
+
+        use(ShowAutoManagedSimPinController.class).showPinDialog(subId);
     }
 
     @Override

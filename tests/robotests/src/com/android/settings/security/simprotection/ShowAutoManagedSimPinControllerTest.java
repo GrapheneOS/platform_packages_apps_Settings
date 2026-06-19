@@ -24,11 +24,15 @@ import static com.android.settings.core.BasePreferenceController.DISABLED_DEPEND
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
+import android.hardware.biometrics.BiometricPrompt;
 import android.platform.test.annotations.EnableFlags;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
@@ -37,10 +41,12 @@ import android.telephony.TelephonyManager;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.util.ReflectionHelpers;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -49,6 +55,7 @@ import java.util.List;
 public class ShowAutoManagedSimPinControllerTest {
     @Mock private TelephonyManager mTelephonyManager;
     @Mock private SubscriptionManager mSubscriptionManager;
+    @Mock private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
     private Context mContext;
     private final int mSubscriptionId = 1234;
 
@@ -61,6 +68,8 @@ public class ShowAutoManagedSimPinControllerTest {
 
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
+        when(mContext.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE)).thenReturn(
+                mSubscriptionManager);
 
         SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder();
         builder.setId(mSubscriptionId);
@@ -71,6 +80,8 @@ public class ShowAutoManagedSimPinControllerTest {
         List<SubscriptionInfo> infoList = new ArrayList<>();
         infoList.add(info);
 
+        when(mSubscriptionManager.createForAllUserProfiles()).thenReturn(mSubscriptionManager);
+        when(mSubscriptionManager.setDisplayName(any(), anyInt(), anyInt())).thenReturn(0);
         when(mSubscriptionManager.getActiveSubscriptionInfoList()).thenReturn(infoList);
         when(mSubscriptionManager.getAvailableSubscriptionInfoList()).thenReturn(infoList);
         when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt()))
@@ -109,5 +120,36 @@ public class ShowAutoManagedSimPinControllerTest {
                 .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    public void showPinDialog_validSubId_triggersAuthenticationPromptAndSetsCorrectSubId() {
+        ReflectionHelpers.setField(
+                mController, "mAutoManagedSimPinHelper", mAutoManagedSimPinHelper);
+        int newSubId = 5678;
+        ArgumentCaptor<BiometricPrompt.AuthenticationCallback> callbackCaptor =
+                ArgumentCaptor.forClass(BiometricPrompt.AuthenticationCallback.class);
+
+        mController.showPinDialog(newSubId);
+
+        // Verify the authentication dialog is triggered
+        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(
+                callbackCaptor.capture());
+
+        // Trigger authentication success and verify that it proceeds using the new sub ID
+        callbackCaptor.getValue().onAuthenticationSucceeded(null);
+        verify(mTelephonyManager).createForSubscriptionId(newSubId);
+    }
+
+    @Test
+    public void showPinDialog_invalidSubId_doesNotTriggerAuthenticationPrompt() {
+        ReflectionHelpers.setField(
+                mController, "mAutoManagedSimPinHelper", mAutoManagedSimPinHelper);
+        int invalidSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+
+        mController.showPinDialog(invalidSubId);
+
+        // Verify that the helper is not called for invalid subscription IDs
+        verify(mAutoManagedSimPinHelper, never()).showAuthenticationPromptForCallback(any());
     }
 }
