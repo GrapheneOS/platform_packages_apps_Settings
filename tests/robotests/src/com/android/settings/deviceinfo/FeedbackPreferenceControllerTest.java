@@ -150,4 +150,32 @@ public class FeedbackPreferenceControllerTest {
 
         mController.displayPreference(mScreen);
     }
+
+    @Test
+    public void constructor_whenCategoryTagPresent_shouldAddExtra() {
+        when(mContext.getString(R.string.config_feedback_category_tag)).thenReturn("test_category");
+
+        final FeedbackPreferenceController controller =
+                new FeedbackPreferenceController(mFragment, mContext);
+        controller.updateState(mPreference);
+
+        final ArgumentCaptor<Intent> argumentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(mPreference).setIntent(argumentCaptor.capture());
+        final Intent intent = argumentCaptor.getValue();
+        assertThat(intent.getStringExtra("category_tag")).isEqualTo("test_category");
+    }
+
+    @Test
+    public void constructor_whenCategoryTagEmpty_shouldNotAddExtra() {
+        when(mContext.getString(R.string.config_feedback_category_tag)).thenReturn("");
+
+        final FeedbackPreferenceController controller =
+                new FeedbackPreferenceController(mFragment, mContext);
+        controller.updateState(mPreference);
+
+        final ArgumentCaptor<Intent> argumentCaptor = ArgumentCaptor.forClass(Intent.class);
+        verify(mPreference).setIntent(argumentCaptor.capture());
+        final Intent intent = argumentCaptor.getValue();
+        assertThat(intent.hasExtra("category_tag")).isFalse();
+    }
 }

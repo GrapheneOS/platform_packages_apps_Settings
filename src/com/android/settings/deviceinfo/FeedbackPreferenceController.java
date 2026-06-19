@@ -40,6 +40,11 @@ public class FeedbackPreferenceController extends AbstractPreferenceController i
         super(context);
         this.mHost = host;
         intent = new Intent("android.intent.action.BUG_REPORT");
+
+        String categoryTag = context.getString(R.string.config_feedback_category_tag);
+        if (!TextUtils.isEmpty(categoryTag)) {
+            intent.putExtra("category_tag", categoryTag);
+        }
     }
 
     @Override
