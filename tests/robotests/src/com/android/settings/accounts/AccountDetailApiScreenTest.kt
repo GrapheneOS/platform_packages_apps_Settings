@@ -31,6 +31,7 @@ import com.android.settings.testutils.shadow.ShadowAccountManager
 import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.FailedPreconditionException
+import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
 import org.junit.Rule
@@ -87,5 +88,11 @@ class AccountDetailApiScreenTest {
         userManager?.setIsUserEnabled(0, false)
 
         assertFailsWith<FailedPreconditionException> { tester.getLaunchIntent() }
+    }
+
+    @Test
+    fun sensitivityLevel_isDoNotExpose() {
+        val screen = AccountDetailApiScreen()
+        assertThat(screen.sensitivityLevel).isEqualTo(SensitivityLevel.DO_NOT_EXPOSE)
     }
 }

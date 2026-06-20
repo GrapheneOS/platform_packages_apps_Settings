@@ -112,10 +112,11 @@ class ExpandableOptionsPreferenceControllerTest {
                 "${BinaryTransparencyFragment.CERTIFIED_BUILD_KEY}_explanation"
             )
         assertThat(nestedPref).isNotNull()
-        assertThat(nestedPref?.summary)
+        assertThat(nestedPref?.summary.toString())
             .isEqualTo(
                 context.getString(
-                    R.string.abt_official_certified_android_build_summary_explanation_positive
+                    R.string.abt_official_certified_android_build_summary_explanation_positive,
+                    context.getString(R.string.abt_official_certified_android_build_learn_more)
                 )
             )
 

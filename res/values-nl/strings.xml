@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"Privégedeelte"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Houd privé-apps vergrendeld en verborgen"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Houd privé-apps in een apart gedeelte dat je kunt verbergen of vergrendelen"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"Vergrendeling van privégedeelte"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Je kunt je privégedeelte op dezelfde manier ontgrendelen als je apparaat of een andere vergrendeling kiezen"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Schermvergrendeling van apparaat gebruiken"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"Pincode van simkaart"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Voer een pincode van 4 tot 8 cijfers in"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"Pincodes komen niet overeen"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"Sim-pincode gewijzigd"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Kan simlock niet uitzetten"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Kan simlock niet aanzetten"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Annuleren"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Instellingen voor simbeveiliging"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Voer de pincode van de simkaart in"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Eerste simkaartsleuf"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Tweede simkaartsleuf"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"<xliff:g id="CARRIER">%1$s</xliff:g> gebruiken voor mobiele data?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Je gebruikt <xliff:g id="CARRIER2_0">%2$s</xliff:g> voor mobiele data. Als je overschakelt naar <xliff:g id="CARRIER1">%1$s</xliff:g>, wordt <xliff:g id="CARRIER2_1">%2$s</xliff:g> niet meer gebruikt voor mobiele data."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> gebruiken"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Deze <xliff:g id="NAME">^1</xliff:g> formatteren?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Deze <xliff:g id="NAME_0">^1</xliff:g> moet worden geformatteerd om apps, bestanden en media op te slaan. \n\nTijdens het formatteren worden alle gegevens op de <xliff:g id="NAME_1">^2</xliff:g> gewist. Maak een back-up op een andere <xliff:g id="NAME_2">^3</xliff:g> of een ander apparaat om te voorkomen dat je de gegevens kwijtraakt."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Deze <xliff:g id="NAME_0">^1</xliff:g> moet worden geformatteerd om onder meer foto\'s, video\'s en muziek op te slaan. \n\nTijdens het formatteren wordt bestaande content op de <xliff:g id="NAME_1">^2</xliff:g> gewist. Maak een back-up op een andere <xliff:g id="NAME_2">^3</xliff:g> of een ander apparaat om te voorkomen dat je de content kwijtraakt."</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g> formatteren"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Content naar <xliff:g id="NAME">^1</xliff:g> verplaatsen?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Tijdens het overzetten:"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Je hebt geen rechten om de apparaattaal te wijzigen."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Tools"</string>
     <string name="system_language" msgid="1146762166579643257">"Systeemtalen"</string>
-    <string name="phone_language" msgid="5986939176239963826">"Talen"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"Automatisch vervangen"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"Corrigeer verkeerd getypte woorden"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"Automatisch hoofdlettergebruik"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"Eerste letters in zinnen met hoofdletter"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"Automatische interpunctie"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"Druk twee keer op de spatiebalk om een punt (.) in te voegen"</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"Wachtwoorden tonen"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Geef tekens kort weer terwijl je typt"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Wachtwoorden tonen voor touchscreen"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Spraak"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Spraak"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Beheer spraakherkenning en -uitvoer"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"Hulp bij visuele beperkingen"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Cursorsnelheid"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Grootte van cursor"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Cursorschaal verkleinen"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Beheren met AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusbalk"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Systeem- en meldingsiconen in de statusbalk beheren"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Assistent-agent tonen in statusbalk"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Toestaan dat de assistent-agent de voortgang en updates van taken toont in de statusbalk"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"Systeemiconen"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Batterijniveau tonen"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Meldingssamenvattingen"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Krijg korte samenvattingen van langere berichten"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Check je wifi- of mobiele netwerk en probeer het opnieuw"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Kan je apparaat niet verifiëren"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Probeer het later opnieuw of neem contact op met de fabrikant van je apparaat als het probleem aanhoudt"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"Geen problemen gevonden"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"Risico\'s gevonden"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"Er zijn problemen die je bescherming tegen schadelijke software kunnen verminderen"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"Risico\'s beoordelen"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Wat je nodig hebt"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Een ander apparaat met een browser"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Gebruik een computer, tablet of telefoon die je vertrouwt."</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verificatie voltooid"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Vergelijk de apparaatgegevens hieronder met die op je andere apparaat om te controleren of ze overeenkomen."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Als de informatie op beide apparaten niet overeenkomt, gebruikt dit apparaat misschien een onveilige Android-versie die beveiligingsrisico\'s met zich mee kan brengen."</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Informatie over het apparaat sturen?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Sturen"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"en"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"Cameravoorbeeld"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"Meer informatie over verificatie van het Android-besturingssysteem"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Dit werkprofiel wordt beheerd door:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Beheerd door <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Standaard openen"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"Rechten­beheer"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Updates voor het delen van locatiegegevens"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Controleer de apps die de manier hebben veranderd waarop ze je locatiegegevens delen"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Agents"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in apps"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"App-toegang"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Sta toe dat deze agent toegang heeft tot informatie of acties kan uitvoeren in apps"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Toegang voor agent"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Agents die toegang hebben tot informatie of acties kunnen uitvoeren in deze app"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Tikken om te activeren"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Dubbeltikken op het scherm om het apparaat te activeren"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Links openen"</string>
@@ -6239,10 +6242,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Geen appstores aangezet"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Appstore-filters voor content zijn niet beschikbaar omdat er geen appstores zijn aangezet op dit apparaat. Als je contentfilters wilt instellen, zet je appstores opnieuw aan via Instellingen en apps"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-limieten"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Naam"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recent geïnstalleerd"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Geblokkeerd (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alle apps"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App toestaan"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Geblokkeerd"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Deze app is nu geblokkeerd op dit apparaat. De app is niet meer zichtbaar en kan niet worden gebruikt."</string>
@@ -6419,45 +6436,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Ter beveiliging heb jij als enige toegang tot een vergrendelde app met Ontgrendelen met vingerafdruk, Ontgrendelen via gezichtsherkenning of je patroon"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Ter beveiliging heb jij als enige toegang tot een vergrendelde app met Ontgrendelen met vingerafdruk, Ontgrendelen via gezichtsherkenning of je wachtwoord"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Ter beveiliging heb jij als enige toegang tot een vergrendelde app met je biometrische gegevens of schermvergrendeling"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Over app-vergrendeling&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;De content van meldingen wordt verborgen&lt;/li&gt;\n&lt;li&gt;Widgets en snelkoppelingen worden verwijderd&lt;/li&gt;\n&lt;li&gt;AI-agents en -services die je toegang hebt gegeven tot vergrendelde apps, hebben nog steeds toegang tot de gegevens van de app&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Meer informatie over app-vergrendeling"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Als je een apparaat deelt, kun je je gevoelige apps ook verbergen met een afzonderlijke vergrendeling"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Gevoelige apps verbergen"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Gebruik het privégedeelte om apps te verbergen, zelfs als je een apparaat deelt"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Maak een verborgen gedeelte op je apparaat met een afzonderlijke vergrendeling voor gevoelige apps die alleen jij kunt bekijken en openen"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Naar Instellingen"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"OK"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Geen apps die app-vergrendeling ondersteunen"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Schermvergrendeling nodig"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Voeg eerst een pincode, patroon of wachtwoord toe aan je apparaat voordat je app-vergrendeling instelt"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Schermvergrendeling toevoegen"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Ontgrendelen met vingerafdruk of via gezichtsherkenning toevoegen"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Krijg snel en beveiligd toegang tot je vergrendelde apps"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Toevoegen"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nee, bedankt"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Vergrendelde apps bovenaan"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"Recent"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"Alle"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"Vergrendeld"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Niet vergrendeld"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

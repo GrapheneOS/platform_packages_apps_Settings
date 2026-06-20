@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"প্রাইভেট স্পেস"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"ব্যক্তিগত অ্যাপ লক করে লুকিয়ে রাখুন"</string>
     <string name="private_space_description" msgid="4059594203775816136">"আপনি লুকাতে বা লক করতে পারবেন এমন কোনও আলাদা স্পেসে ব্যক্তিগত অ্যাপ রাখুন"</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"প্রাইভেট স্পেস লক"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"যেভাবে আপনার ডিভাইস আনলক করেন সেইভাবেই আপনার প্রাইভেট স্পেস আনলক করতে অথবা অন্য কোনও লক বেছে নিতে পারবেন"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"ডিভাইসের স্ক্রিন লক ব্যবহার করুন"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"সিম পিন"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"৪ থেকে ৮ সংখ্যার একটি পিন লিখুন"</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"পিন মিলছে না"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"সিমের পিন পরিবর্তন করা হয়েছে"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"সিম লক বন্ধ করা যাচ্ছে না"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"সিম লক চালু করা যাচ্ছে না"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ঠিক আছে"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"বাতিল করুন"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"সিম কার্ডের সুরক্ষা সংক্রান্ত সেটিংস"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"সিম কার্ডের পিন লিখুন"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"প্রথম সিম কার্ড স্লট"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"দ্বিতীয় সিম কার্ড স্লট"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"ডেটার জন্য <xliff:g id="CARRIER">%1$s</xliff:g> ব্যবহার করবেন?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"মোবাইল ডেটার জন্য আপনি <xliff:g id="CARRIER2_0">%2$s</xliff:g> ব্যবহার করছেন। <xliff:g id="CARRIER1">%1$s</xliff:g>-এ পাল্টালে, মোবাইল ডেটার জন্য <xliff:g id="CARRIER2_1">%2$s</xliff:g> আর ব্যবহার করা হবে না।"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> ব্যবহার করুন"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"<xliff:g id="NAME">^1</xliff:g> ফরম্যাট করবেন?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"অ্যাপ, ফাইল এবং মিডিয়া স্টোর করার জন্য <xliff:g id="NAME_0">^1</xliff:g>টিকে ফরম্যাট করতে হবে। \n\nফরম্যাট করা হলে <xliff:g id="NAME_1">^2</xliff:g>-তে থাকা কন্টেন্ট মুছে যাবে। কন্টেন্ট হারানো এড়াতে, অন্য একটি <xliff:g id="NAME_2">^3</xliff:g>-তে বা ডিভাইসে ব্যাক-আপ নিন।"</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"ফটো, ভিডিও, মিউজিক ও আরও অনেক কিছু সেভ করার জন্য এই <xliff:g id="NAME_0">^1</xliff:g> ফর্ম্যাট করতে হবে। \n\nফর্ম্যাট করলে, <xliff:g id="NAME_1">^2</xliff:g>-এ বর্তমানে থাকা কন্টেন্ট মুছে যাবে। কন্টেন্ট হারানো এড়াতে, অন্য একটি <xliff:g id="NAME_2">^3</xliff:g> বা ডিভাইসে ব্যাক-আপ নিন।"</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g> ফরম্যাট করুন"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"<xliff:g id="NAME">^1</xliff:g>-এ কন্টেন্ট সরাবেন?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"সরানোর সময়:"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"ডিভাইসের ভাষা পরিবর্তন করার অনুমতি আপনার নেই।"</string>
     <string name="input_assistance" msgid="3437568284144952104">"টুল"</string>
     <string name="system_language" msgid="1146762166579643257">"সিস্টেমের ভাষা"</string>
-    <string name="phone_language" msgid="5986939176239963826">"ভাষা"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"স্বতঃ-প্রতিস্থাপন"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"ভুলভাবে টাইপ করা শব্দ সঠিক করুন"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"স্বতঃ-ক্যাপিটালাইজেশন"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"বাক্যের প্রথম অক্ষর বড় হাতের লিখুন"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"স্বতঃ স্বরাঘাত"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"\"।\" প্রবেশ করাতে দুইবার \'স্পেস\' কী টিপুন"</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"পাসওয়ার্ড দেখুন"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"টাইপ করার সময় অক্ষরগুলি কয়েক মুহূর্তের জন্য দেখুন"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"টাচস্ক্রিনের জন্য পাসওয়ার্ড দেখুন"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"স্পিচ"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"স্পিচ"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"স্পিচ রিকগনিশন ও আউটপুট কন্ট্রোল করুন"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"দৃষ্টিহীন ব্যক্তিদের জন্য সহায়তা"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"কার্সরের স্পিড"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"কার্সর সাইজ"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"কার্সর স্কেল ছোট করা"</string>
@@ -3323,7 +3323,7 @@
     <string name="data_usage_change_cycle" msgid="4501026427365283899">"চক্র পরিবর্তন করুন..."</string>
     <string name="data_usage_pick_cycle_day" msgid="3548922497494790123">"ডেটা ব্যবহারের চক্র আবার সেট করতে মাসের দিন:"</string>
     <string name="data_usage_empty" msgid="5619908658853726866">"এই সময়ের মধ্যে কোনো অ্যাপ্লিকেশান ডেট ব্যবহার করবে না।"</string>
-    <string name="data_usage_label_foreground" msgid="8782117644558473624">"পুরোভাগ"</string>
+    <string name="data_usage_label_foreground" msgid="8782117644558473624">"ফোরগ্রাউন্ড"</string>
     <string name="data_usage_label_background" msgid="8862781660427421859">"ব্যাকগ্রাউন্ড"</string>
     <string name="data_usage_app_restricted" msgid="312065316274378518">"সীমাবদ্ধ"</string>
     <string name="data_usage_disable_mobile" msgid="6183809500102606801">"মোবাইল ডেটা বন্ধ করবেন?"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI-এর মাধ্যমে ম্যানেজ করুন"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"স্ট্যাটাস বার"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"স্ট্যাটাস বারের সিস্টেম ও বিজ্ঞপ্তি আইকন কন্ট্রোল করুন"</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"স্ট্যাটাস বারে অ্যাসিস্ট্যান্ট এজেন্ট দেখান"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"অ্যাসিস্ট্যান্ট এজেন্টকে স্ট্যাটাস বারে টাস্কের প্রোগ্রেস ও আপডেট দেখানোর অনুমতি দিন"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"সিস্টেম আইকন"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"ব্যাটারি লেভেল দেখুন"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"বিজ্ঞপ্তি সম্পর্কিত সারসংক্ষেপ"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"অপেক্ষাকৃত দীর্ঘ মেসেজের দ্রুত রিক্যাপ পান"</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"ওয়াই-ফাই বা মোবাইল নেটওয়ার্ক চেক করে আবার চেষ্টা করুন"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"আপনার ডিভাইস যাচাই করা যাচ্ছে না"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"পরে আবার চেষ্টা করুন অথবা সমস্যা চলতে থাকলে আপনার ডিভাইস প্রস্তুতকারকের সাথে যোগাযোগ করুন"</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"কোনও সমস্যা খুঁজে পাওয়া যায়নি"</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"ঝুঁকি খুঁজে পাওয়া গেছে"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"এখানে এমন কিছু সমস্যা আছে যা ক্ষতিকর সফ্টওয়্যার থেকে আপনার সুরক্ষা কমিয়ে দিতে পারে"</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"ঝুঁকি পর্যালোচনা করুন"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"আপনার কী প্রয়োজন হবে"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ব্রাউজার সহ অন্য ডিভাইস"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"আপনার বিশ্বস্ত কম্পিউটার, ট্যাবলেট বা ফোন ব্যবহার করুন।"</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"যাচাইকরণ সম্পূর্ণ হয়েছে"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"নিচে দেওয়া ডিভাইসের তথ্য আপনার অন্য ডিভাইসের তথ্যের সাথে মিলিয়ে দেখুন।"</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"দুটি ডিভাইসের তথ্য না মিললে, এই ডিভাইসটি নিরাপত্তা সংক্রান্ত ঝুঁকি সহ Android-এর কোনও অসুরক্ষিত ভার্সন ব্যবহার করতে পারে।"</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"ডিভাইসের তথ্য পাঠাবেন?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"পাঠান"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"এবং"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"ক্যামেরা প্রিভিউ"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"Android OS যাচাইকরণ সম্পর্কে আরও জানুন"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"এর দ্বারা এই অফিস প্রোফাইলটি পরিচালিত হয়:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"<xliff:g id="ADMIN_APP_LABEL">%s</xliff:g> এর দ্বারা পরিচালিত"</string>
     <string name="launch_by_default" msgid="892824422067985734">"ডিফল্ট হিসেবে খোলে"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"অনুমতি ম্যানেজার"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"লোকেশনের জন্য ডেটা শেয়ার করা সম্পর্কিত আপডেট"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"আপনার লোকেশন ডেটা শেয়ার করার উপায় পরিবর্তন করে এমন অ্যাপ পর্যালোচনা করুন"</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"এজেন্ট"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"যেসব এজেন্ট অ্যাপের মধ্যে তথ্য অ্যাক্সেস করতে বা অ্যাকশন নিতে পারে"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"অ্যাপের অ্যাক্সেস"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"এই এজেন্টকে অ্যাপে তথ্য অ্যাক্সেস করতে বা অ্যাকশন নিতে অনুমতি দিন"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"এজেন্টের অ্যাক্সেস"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"যেসব এজেন্ট এই অ্যাপের তথ্য অ্যাক্সেস করতে বা অ্যাকশন নিতে পারে"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"জাগাতে আলতো চাপুন"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"ডিভাইসকে জাগাতে স্ক্রিনের যেকোনও জায়গায় ডাবল-ট্যাপ করুন"</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"লিঙ্ক খোলা"</string>
@@ -6240,10 +6243,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"কোনও অ্যাপ স্টোর চালু করা নেই"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"কন্টেন্টের জন্য অ্যাপ স্টোর ফিল্টার উপলভ্য নেই, কারণ এই ডিভাইসে কোনও অ্যাপ স্টোর চালু করা নেই। কন্টেন্ট ফিল্টার সেট করতে, \'সেটিংস এবং অ্যাপ\' বিকল্পে গিয়ে অ্যাপ স্টোর আবার চালু করুন"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"অ্যাপ ব্যবহারের সময়সীমা"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"নাম"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"সম্প্রতি ইনস্টল করা হয়েছে"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ব্লক করা হয়েছে (<xliff:g id="COUNT">%1$d</xliff:g>টি)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"সব অ্যাপ"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"অ্যাপকে অনুমতি দিন"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ব্লক করা হয়েছে"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"অ্যাপটি এখন এই ডিভাইসে ব্লক করা আছে। এটি দেখা বা ব্যবহার করা যাবে না।"</string>
@@ -6420,45 +6437,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"আপনার নিরাপত্তার জন্য, শুধুমাত্র আপনিই ফিঙ্গারপ্রিন্ট আনলক, ফেস আনলক অথবা আপনার প্যাটার্ন ব্যবহার করে লক করা অ্যাপ অ্যাক্সেস করতে পারবেন"</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"আপনার নিরাপত্তার জন্য, শুধুমাত্র আপনিই ফিঙ্গারপ্রিন্ট আনলক, ফেস আনলক অথবা আপনার পাসওয়ার্ড ব্যবহার করে লক করা অ্যাপ অ্যাক্সেস করতে পারবেন"</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"আপনার নিরাপত্তার জন্য, শুধুমাত্র আপনিই নিজের বায়োমেট্রিক্স বা স্ক্রিন লক ব্যবহার করে লক করা অ্যাপ অ্যাক্সেস করতে পারবেন"</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;অ্যাপ লক সম্পর্কে&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;বিজ্ঞপ্তির কন্টেন্ট লুকানো হবে&lt;/li&gt;\n&lt;li&gt;উইজেট ও শর্টকাট সরানো হবে&lt;/li&gt;\n&lt;li&gt;লক করা অ্যাপ অ্যাক্সেস করার অনুমতি দেওয়া হয়েছে এমন AI এজেন্ট ও পরিষেবা এখনও এর ডেটা অ্যাক্সেস করতে পারবে&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"অ্যাপ লক সম্পর্কে আরও জানুন"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"আপনি কোনও ডিভাইস শেয়ার করলে, আলাদা লকের মাধ্যমে আপনার সংবেদনশীল অ্যাপগুলি আড়াল করে রাখতেও চাইতে পারেন"</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"সংবেদনশীল অ্যাপ কীভাবে লুকাবেন"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"ডিভাইস শেয়ার করার সময়ও অ্যাপ লুকানোর জন্য প্রাইভেট স্পেস ব্যবহার করুন"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"সংবেদনশীল অ্যাপের জন্য আলাদা লক সহ আপনার ডিভাইসে একটি গোপন স্পেস তৈরি করুন, যা শুধুমাত্র আপনি দেখতে ও অ্যাক্সেস করতে পারবেন"</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"সেটিংসে যান"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"বুঝেছি"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"কোনও অ্যাপেই অ্যাপ লক কাজ করে না"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"স্ক্রিন লক করা প্রয়োজন"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"অ্যাপ লক সেট-আপ করার আগে, প্রথমে আপনার ডিভাইসে পিন, প্যাটার্ন বা পাসওয়ার্ড যোগ করুন"</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"\'স্ক্রিন লক\' যোগ করুন"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"ফিঙ্গারপ্রিন্ট বা ফেস আনলক যোগ করুন"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"আপনার লক করা অ্যাপ নিরাপদে ও দ্রুততার সাথে অ্যাক্সেস করুন"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"যোগ করুন"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"না থাক"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"সবচেয়ে উপরে লক করা আছে"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"সাম্প্রতিক"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"সব"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"লক করা আছে"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"লক করা নেই"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

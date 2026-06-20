@@ -67,4 +67,19 @@ class BatteryUtilsRepositoryTest {
         assertThat(result).isSameInstanceAs(fakeData)
         verify(mMockBatteryUtilsDataSource, times(1)).getBatteryDiffDataSinceLastFullCharge()
     }
+
+    @Test
+    fun refreshPowerListBackground_delegatesToDataSource() {
+        val result = repository.refreshPowerAllowlistBackend()
+
+        verify(mMockBatteryUtilsDataSource).refreshPowerAllowlistBackend()
+    }
+
+    @Test
+    fun refreshPowerListBackground_isLazy() {
+        val result1 = repository.refreshPowerAllowlistBackend()
+        val result2 = repository.refreshPowerAllowlistBackend()
+
+        verify(mMockBatteryUtilsDataSource, times(1)).refreshPowerAllowlistBackend()
+    }
 }

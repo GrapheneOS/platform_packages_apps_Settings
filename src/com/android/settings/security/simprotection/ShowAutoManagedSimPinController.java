@@ -112,7 +112,20 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
         mFragment = fragment;
     }
 
+    /**
+     * Shows the authentication dialog (and if successful, the PIN).
+     */
+    public void showPinDialog(int subId) {
+        // TODO(b/496115785): Use setter when it's implemented.
+        mSubId = subId;
+        showAuthenticationDialog();
+    }
+
     private void showAuthenticationDialog() {
+        if (!SubscriptionManager.isValidSubscriptionId(mSubId)) {
+            Log.w(TAG, "Invalid subscription ID.");
+            return;
+        }
         final BiometricPrompt.AuthenticationCallback authenticationCallback =
                 new BiometricPrompt.AuthenticationCallback() {
                     @Override

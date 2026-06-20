@@ -125,6 +125,7 @@ class CatalystStateGetterExecutorTest {
         val proto =
             PreferenceProto.newBuilder()
                 .setValue(PreferenceValueProto.newBuilder().setBooleanValue(false).build())
+                .setPurpose(android.R.string.ok)
                 .build()
 
         val coord = PreferenceCoordinate("unparameterized_screen", "key")
@@ -151,6 +152,7 @@ class CatalystStateGetterExecutorTest {
         assertThat(result.result).isNotNull()
         assertThat(result.result?.deviceStateItem?.key).isEqualTo("unparameterized_screen/key")
         assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("false")
+        assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("OK")
     }
 
     @Test
@@ -158,6 +160,7 @@ class CatalystStateGetterExecutorTest {
         val proto1 =
             PreferenceProto.newBuilder()
                 .setValue(PreferenceValueProto.newBuilder().setBooleanValue(true).build())
+                .setPurpose(android.R.string.ok)
                 .build()
         val proto2 =
             PreferenceProto.newBuilder()
@@ -204,10 +207,12 @@ class CatalystStateGetterExecutorTest {
         val item1 = result.items.find { it.key == "unparameterized_screen/key1" }
         assertThat(item1).isNotNull()
         assertThat(item1?.jsonValue).isEqualTo("true")
+        assertThat(item1?.purpose).isEqualTo("OK")
 
         val item2 = result.items.find { it.key == "unparameterized_screen/key2" }
         assertThat(item2).isNotNull()
         assertThat(item2?.jsonValue).isEqualTo("value2")
+        assertThat(item2?.purpose).isEqualTo("unparameterized_screen/key2")
     }
 
     @Test
@@ -424,5 +429,77 @@ class CatalystStateGetterExecutorTest {
         assertThat(resultReverse.screens[0].screenKey).isEqualTo("screen2")
         assertThat(resultReverse.screens[1].description).contains("Title 1")
         assertThat(resultReverse.screens[1].screenKey).isEqualTo("screen1")
+    }
+
+    @Test
+    fun execute_invalidPurposeResourceId_fallsBackToKey() = runTest {
+        val proto =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setBooleanValue(false).build())
+                .setPurpose(999999) // Invalid resource ID
+                .build()
+
+        val coord = PreferenceCoordinate("unparameterized_screen", "key")
+        val response =
+            PreferenceGetterResponse(
+                errors = emptyMap<PreferenceCoordinate, Int>(),
+                preferences = mapOf<PreferenceCoordinate, PreferenceProto>(coord to proto),
+            )
+        ShadowPreferenceServiceClient.mockGetterResponse = response
+
+        val innerDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyString("key", "unparameterized_screen/key")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateItemParams", innerDoc)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+                as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo("unparameterized_screen/key")
+        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("false")
+        // Should fall back to key because purpose resource was not found
+        assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("unparameterized_screen/key")
+    }
+
+    @Test
+    fun execute_purposeResourceIdZero_fallsBackToKey() = runTest {
+        val proto =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setBooleanValue(false).build())
+                .setPurpose(0) // Explicitly set to 0
+                .build()
+
+        val coord = PreferenceCoordinate("unparameterized_screen", "key")
+        val response =
+            PreferenceGetterResponse(
+                errors = emptyMap<PreferenceCoordinate, Int>(),
+                preferences = mapOf<PreferenceCoordinate, PreferenceProto>(coord to proto),
+            )
+        ShadowPreferenceServiceClient.mockGetterResponse = response
+
+        val innerDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyString("key", "unparameterized_screen/key")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateItemParams", innerDoc)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+                as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo("unparameterized_screen/key")
+        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("false")
+        // Should fall back to key because purpose resource ID is 0
+        assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("unparameterized_screen/key")
     }
 }

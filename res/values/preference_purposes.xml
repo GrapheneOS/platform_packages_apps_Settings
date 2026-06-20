@@ -404,8 +404,8 @@
     <string name="percentage_category_purpose" translatable="false">percentage_category</string>
     <string name="power_usage_summary_category_purpose" translatable="false">power_usage_summary_category</string>
     <string name="power_usage_summary_screen_purpose" translatable="false">Allows users to monitor current battery level and status, view detailed usage statistics, and manage power-saving and battery health features such as Battery Saver and Adaptive Charging.</string>
-    <string name="power_background_usage_details_screen_purpose" translatable="false">Allows users to manage background power consumption modes for the selected app. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.</string>
-    <string name="power_background_usage_app_parameter_purpose" translatable="false">The package to change the background power consumption modes.</string>
+    <string name="power_background_usage_details_screen_purpose" translatable="false">Displays battery usage details for the selected app and allows users to manage its background power consumption modes. This can be optimized based on usage, unrestricted which will use more battery, or disabled entirely which may cause apps to not work as expected. For example, notifications may be delayed.</string>
+    <string name="power_background_usage_app_parameter_purpose" translatable="false">The package of the app to view battery usage details or change background power consumption modes.</string>
     <string name="battery_level_purpose" translatable="false">The current battery level percentage.</string>
     <string name="battery_status_purpose" translatable="false">The general state of the battery, such as whether it is charging, discharging, full, etc.</string>
     <string name="plugged_status_purpose" translatable="false">The power source type the battery is plugged into, such as a usb charger, wireless charger etc.</string>

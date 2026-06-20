@@ -10920,9 +10920,11 @@
     <!-- [CHAR LIMIT=60] Label when build is not Play Protect certified. -->
     <string name="abt_official_certified_android_build_summary_negative">Not certified</string>
     <!-- [CHAR LIMIT=NONE] Explanation for Play Protect approval when build is Play Protect certified. -->
-    <string name="abt_official_certified_android_build_summary_explanation_positive">This device passed Android compatibility testing and can securely run apps from Google and the Play Store.</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive">This device passed Android compatibility testing and can securely run apps from Google and the Play Store.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] Explanation for Play Protect approval when build is not Play Protect certified. The device may lack protection from security threats. -->
-    <string name="abt_official_certified_android_build_summary_explanation_negative">Your device is not Play Protect certified and may lack protection from security threats.</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative">Your device is not Play Protect certified and may lack protection from security threats.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
+    <!-- [CHAR LIMIT=NONE] Link to learn more information about Play Protect Certification. This value is injected into the summary after linkification. -->
+    <string name="abt_official_certified_android_build_learn_more">Learn more about Play Protect certification</string>
     <!-- [CHAR LIMIT=60] Title for build prevalence. -->
     <string name="abt_build_prevalence_title">Build number</string>
     <!-- [CHAR LIMIT=60] Summary for build prevalence when build is widely distributed. -->
@@ -10930,9 +10932,11 @@
     <!-- [CHAR LIMIT=60] Summary for build prevalence when build is uncommon. -->
     <string name="abt_build_prevalence_summary_negative">Not widely used</string>
     <!-- [CHAR LIMIT=NONE] Explanation for build prevalence when build is widely distributed. -->
-    <string name="abt_build_prevalence_summary_explanation_positive">The android version on your device is used by many other devices. Widely distributed builds are more likely to be secure.</string>
+    <string name="abt_build_prevalence_summary_explanation_positive">The android version on your device is used by many other devices. Widely distributed builds are more likely to be secure.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] Explanation for build prevalence when build is uncommon which might be due to recent software updates, custom software, or an older version on the device. -->
-    <string name="abt_build_prevalence_summary_explanation_negative">Your specific Android version is not shared by many devices. This may be due to recent software updates, custom software, or an older version on your device. Update your device to keep your Android version up to date.</string>
+    <string name="abt_build_prevalence_summary_explanation_negative">Your specific Android version is not shared by many devices. This may be due to recent software updates, custom software, or an older version on your device. Update your device to keep your Android version up to date.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
+    <!-- [CHAR LIMIT=NONE] Link to learn more information about Android Build prevalence. This value is injected into the summary after linkification. -->
+    <string name="abt_build_prevalence_learn_more">Learn more about build prevalence</string>
     <!-- [CHAR LIMIT=60] Title for bootloader. -->
     <string name="abt_bootloader_locked_title">Bootloader</string>
     <!-- [CHAR LIMIT=60] Summary for bootloader when bootloader is locked. -->
@@ -10940,27 +10944,31 @@
     <!-- [CHAR LIMIT=60] Summary for bootloader when bootloader is unlocked. -->
     <string name="abt_bootloader_locked_summary_negative">Unlocked</string>
     <!-- [CHAR LIMIT=NONE] Explanation for bootloader when bootloader is locked. -->
-    <string name="abt_bootloader_locked_summary_explanation_positive">A locked bootloader ensures that only the official, signed operating system can load on this device.</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive">A locked bootloader ensures that only the official, signed operating system can load on this device.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
     <!-- [CHAR LIMIT=NONE] Explanation for bootloader when bootloader is unlocked. -->
-    <string name="abt_bootloader_locked_summary_explanation_negative">An unlocked bootloader allows unofficial versions of operating systems to be installed, which bypasses the security checks used during startup.</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative">An unlocked bootloader allows unofficial versions of operating systems to be installed, which bypasses the security checks used during startup.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
+    <!-- [CHAR LIMIT=NONE] Link to learn more information about Android Bootloader. This value is injected into the bootloader locked summary after linkification. -->
+    <string name="abt_bootloader_locked_learn_more">Learn more about bootloader</string>
     <!-- [CHAR LIMIT=60] Title for boot state. -->
     <string name="abt_boot_state_title">Boot state</string>
     <!-- [CHAR LIMIT=60] Summary for boot state when boot state is verified. -->
     <string name="abt_boot_state_verified_summary">Verified</string>
     <!-- [CHAR LIMIT=NONE] Explanation for boot state when boot state is verified. -->
-    <string name="abt_boot_state_verified_explanation">A verified boot state indicates an official and unmodified operating system that helps prevent unauthorized changes to its settings.</string>
+    <string name="abt_boot_state_verified_explanation">A verified boot state indicates an official and unmodified operating system that helps prevent unauthorized changes to its settings.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
     <!-- [CHAR LIMIT=60] Summary for boot state when boot state is self-signed. -->
     <string name="abt_boot_state_self_signed_summary">Self-signed</string>
     <!-- [CHAR LIMIT=NONE] Explanation for boot state when boot state is self-signed. -->
-    <string name="abt_boot_state_self_signed_explanation">A self-signed boot state indicates an operating system that has been signed with a custom key rather than the official manufacturer\'s key. This is typical for custom software you\'ve installed, but may pose risks if you didn\'t personally authorize it.</string>
+    <string name="abt_boot_state_self_signed_explanation">A self-signed boot state indicates an operating system that has been signed with a custom key rather than the official manufacturer\'s key. This is typical for custom software you\'ve installed, but may pose risks if you didn\'t personally authorize it.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
     <!-- [CHAR LIMIT=60] Summary for boot state when boot state is unverified. -->
     <string name="abt_boot_state_unverified_summary">Unverified</string>
     <!-- [CHAR LIMIT=NONE] Explanation for boot state when boot state is unverified. -->
-    <string name="abt_boot_state_unverified_explanation">An unverified boot state suggests that your device\'s bootloader is unlocked. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats.</string>
+    <string name="abt_boot_state_unverified_explanation">An unverified boot state suggests that your device\'s bootloader is unlocked. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
     <!-- [CHAR LIMIT=60] Summary for boot state when boot state is failed. -->
     <string name="abt_boot_state_failed_summary">Failed</string>
     <!-- [CHAR LIMIT=NONE] Explanation for boot state when boot state is failed. -->
-    <string name="abt_boot_state_failed_explanation">A failed boot state suggests that your device software has been modified or tampered with. Your device may not to start up normally or protect your data safely.</string>
+    <string name="abt_boot_state_failed_explanation">A failed boot state suggests that your device software has been modified or tampered with. Your device may not to start up normally or protect your data safely.\n\n<xliff:g id="learn_more_link" example="Learn more">%s</xliff:g></string>
+    <!-- [CHAR LIMIT=NONE] Link to learn more information about Android boot states. This value is injected into different boot state summaries after linkification. -->
+    <string name="abt_boot_state_learn_more">Learn more about boot states</string>
     <!-- [CHAR LIMIT=60] Title for verify with another device. -->
     <string name="abt_verify_another_device_title">Verify with another device</string>
     <!-- [CHAR LIMIT=60] Title for verified boot hash. -->
@@ -16048,6 +16056,36 @@
     <string name="app_lock_locked_header">Locked</string>
     <!-- Section header for App Lock disabled apps in App Lock settings page [CHAR LIMIT=50] -->
     <string name="app_lock_not_locked_header">Not locked</string>
+    <!-- Title for the App Lock Safety Center promotion card. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_title">Quickly lock your apps from unauthorized access</string>
+    <!-- Description for the App Lock Safety Center promotion card with PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_pin">App lock secures your apps with your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_pattern">App lock secures your apps with your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_password">App lock secures your apps with your password</string>
+    <!-- Description for the App Lock Safety Center promotion card with fingerprint or PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_pin">App lock secures your apps with Fingerprint Unlock or your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with fingerprint or pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_pattern">App lock secures your apps with Fingerprint Unlock or your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with fingerprint or password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_password">App lock secures your apps with Fingerprint Unlock or your password</string>
+    <!-- Description for the App Lock Safety Center promotion card with face or PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_face_pin">App lock secures your apps with Face Unlock or your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with face or pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_face_pattern">App lock secures your apps with Face Unlock or your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with face or password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_face_password">App lock secures your apps with Face Unlock or your password</string>
+    <!-- Description for the App Lock Safety Center promotion card with face, fingerprint or PIN. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_face_pin">App lock secures your apps with Fingerprint Unlock, Face Unlock, or your PIN</string>
+    <!-- Description for the App Lock Safety Center promotion card with face, fingerprint or pattern. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern">App lock secures your apps with Fingerprint Unlock, Face Unlock, or your pattern</string>
+    <!-- Description for the App Lock Safety Center promotion card with face, fingerprint or password. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_fp_face_password">App lock secures your apps with Fingerprint Unlock, Face Unlock, or your password</string>
+    <!-- Description for the App Lock Safety Center promotion card when missing a screen lock. [CHAR LIMIT=NONE] -->
+    <string name="app_lock_settings_promo_card_description_missing_lock">App lock secures your apps with your biometrics or screen lock</string>
+    <!-- Label for the App Lock settings button in App Lock Safety Center promotion card. [CHAR LIMIT=30] -->
+    <string name="app_lock_promo_card_action_label">App lock settings</string>
     <!-- App Lock settings end -->
     <!-- Gesture Navigation Mode screen begin -->
     <string name="navigation_mode_option_3button" translatable="false">Navigation option that has a navigation bar with 3 buttons. This navigation mode is only available if com.android.internal.systemui.navbar.threebutton package is available.</string>

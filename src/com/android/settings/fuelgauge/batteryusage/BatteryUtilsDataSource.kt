@@ -20,6 +20,7 @@ import android.content.Context
 import android.util.Log
 import androidx.annotation.OpenForTesting
 import com.android.settings.fuelgauge.batteryusage.BatteryChartViewModel.SELECTED_INDEX_ALL
+import com.android.settingslib.fuelgauge.PowerAllowlistBackend
 import kotlinx.coroutines.CompletableDeferred
 
 /**
@@ -57,6 +58,9 @@ open class BatteryUtilsDataSource (private val context: Context) {
             return null
         }
         return batteryUsageMap[SELECTED_INDEX_ALL]?.get(SELECTED_INDEX_ALL)
+    }
+    open fun refreshPowerAllowlistBackend() {
+        PowerAllowlistBackend.getInstance(context).refreshList()
     }
     companion object {
         const val TAG = "BatteryUtilsDataSource"

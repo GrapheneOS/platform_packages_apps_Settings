@@ -325,6 +325,25 @@ public class SafetySourceBroadcastReceiverTest {
     }
 
     @Test
+    public void onReceive_onRefresh_withAppLockSourceId_setsAppLockData() {
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        Intent intent =
+                new Intent()
+                        .setAction(ACTION_REFRESH_SAFETY_SOURCES)
+                        .putExtra(
+                                EXTRA_REFRESH_SAFETY_SOURCE_IDS,
+                                new String[] {AppLockSafetySource.SAFETY_SOURCE_ID})
+                        .putExtra(EXTRA_REFRESH_SAFETY_SOURCES_BROADCAST_ID, REFRESH_BROADCAST_ID);
+
+        mSafetySourceBroadcastReceiver.onReceive(mApplicationContext, intent);
+        ArgumentCaptor<String> captor = ArgumentCaptor.forClass(String.class);
+        verify(mSafetyCenterManagerWrapper, times(1))
+                .setSafetySourceData(any(), captor.capture(), any(), any());
+
+        assertThat(captor.getValue()).isEqualTo(AppLockSafetySource.SAFETY_SOURCE_ID);
+    }
+
+    @Test
     public void onReceive_onBootCompleted_setsBootCompleteEvent() {
         when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
         Intent intent = new Intent().setAction(Intent.ACTION_BOOT_COMPLETED);
@@ -345,7 +364,7 @@ public class SafetySourceBroadcastReceiverTest {
 
         mSafetySourceBroadcastReceiver.onReceive(mApplicationContext, intent);
         ArgumentCaptor<String> captor = ArgumentCaptor.forClass(String.class);
-        verify(mSafetyCenterManagerWrapper, times(7))
+        verify(mSafetyCenterManagerWrapper, times(8))
                 .setSafetySourceData(any(), captor.capture(), any(), any());
         List<String> safetySourceIdList = captor.getAllValues();
 
@@ -379,6 +398,10 @@ public class SafetySourceBroadcastReceiverTest {
         assertThat(
                 safetySourceIdList.stream()
                         .anyMatch(id -> id.equals(IdentityCheckSafetySource.SAFETY_SOURCE_ID)))
+                .isTrue();
+        assertThat(
+                safetySourceIdList.stream()
+                        .anyMatch(id -> id.equals(AppLockSafetySource.SAFETY_SOURCE_ID)))
                 .isTrue();
     }
 }

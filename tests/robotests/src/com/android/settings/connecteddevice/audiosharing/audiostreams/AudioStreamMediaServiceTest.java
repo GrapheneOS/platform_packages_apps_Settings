@@ -209,6 +209,7 @@ public class AudioStreamMediaServiceTest {
                 .getSystemService(NotificationManager.class);
         setCaptioningSupported(true);
         setLiveCaptionEnabled(false);
+        when(mContext.getPackageName()).thenReturn("com.android.settings");
         doReturn(new ApplicationInfo()).when(mAudioStreamMediaService).getApplicationInfo();
         doReturn(mResources).when(mAudioStreamMediaService).getResources();
         doReturn(mPackageManager).when(mAudioStreamMediaService).getPackageManager();

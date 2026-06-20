@@ -643,6 +643,12 @@
     <string name="private_space_title" msgid="1752064212078238723">"Privātā telpa"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Paslēpiet privātās lietotnes un bloķējiet piekļuvi tām"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Glabājiet privātās lietotnes atsevišķā telpā, kuru varat paslēpt vai bloķēt."</string>
+    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
+    <skip />
+    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
+    <skip />
+    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
+    <skip />
     <string name="private_space_lock_title" msgid="7230836881433350526">"Privātās telpas bloķēšana"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Varat atbloķēt privāto telpu tāpat kā ierīci vai izvēlēties citu bloķēšanas metodi."</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Izmantot ierīces ekrāna bloķēšanas metodi"</string>
@@ -1505,12 +1511,9 @@
     <string name="sim_change_pin" msgid="1104103818545005448">"SIM kartes PIN kods"</string>
     <string name="sim_invalid_pin_hint" msgid="3376397829969578877">"Ievadiet PIN (no 4 līdz 8 cipariem)."</string>
     <string name="sim_pins_dont_match" msgid="1540348773896609260">"PIN kodi ir atšķirīgi"</string>
-    <!-- no translation found for sim_change_succeeded (2959530013369404100) -->
-    <skip />
-    <!-- no translation found for sim_pin_disable_failed (8731005351944984576) -->
-    <skip />
-    <!-- no translation found for sim_pin_enable_failed (8807386611979994982) -->
-    <skip />
+    <string name="sim_change_succeeded" msgid="2959530013369404100">"SIM kartes PIN kods ir mainīts"</string>
+    <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Nevar izslēgt SIM bloķēšanu"</string>
+    <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Nevar ieslēgt SIM bloķēšanu"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"Labi"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Atcelt"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM aizsardzības iestatījumi"</string>
@@ -1546,6 +1549,8 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Ievadiet SIM kartes PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmās SIM kartes slots"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Otrās SIM kartes slots"</string>
+    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
+    <skip />
     <string name="sim_change_data_title" msgid="4663239438584588847">"Vai lietot <xliff:g id="CARRIER">%1$s</xliff:g> mobilajiem datiem?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Jūs izmantojat mobilajiem datiem <xliff:g id="CARRIER2_0">%2$s</xliff:g>. Pārslēdzoties uz <xliff:g id="CARRIER1">%1$s</xliff:g>, <xliff:g id="CARRIER2_1">%2$s</xliff:g> SIM vairs netiks izmantota mobilajiem datiem."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Izmantot operatoru <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1658,6 +1663,8 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Vai formatēt šo: <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Lai saglabātu lietotnes, failus un multivides saturu, SD karte <xliff:g id="NAME_0">^1</xliff:g> ir jāformatē. \n\nFormatējot tiks dzēsts viss saturs, kas saglabāts šeit: <xliff:g id="NAME_1">^2</xliff:g>. Lai nezaudētu saturu, dublējiet to citā datu nesējā <xliff:g id="NAME_2">^3</xliff:g> vai citā ierīcē."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Lai saglabātu fotoattēlus, videoklipus, mūziku un citu saturu, <xliff:g id="NAME_0">^1</xliff:g> ir jāformatē. \n\nFormatējot tiks dzēsts viss saturs, kas saglabāts šeit: <xliff:g id="NAME_1">^2</xliff:g>. Lai nezaudētu saturu, dublējiet to citā datu nesējā <xliff:g id="NAME_2">^3</xliff:g> vai citā ierīcē."</string>
+    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
+    <skip />
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"Formatēt <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Vai pārvietot saturu uz ierīci <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Pārvietošanas laikā"</string>
@@ -2128,14 +2135,8 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"Jums nav atļaujas mainīt ierīces valodu."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Rīki"</string>
     <string name="system_language" msgid="1146762166579643257">"Sistēmas valodas"</string>
-    <string name="phone_language" msgid="5986939176239963826">"Valodas"</string>
-    <string name="phone_language_summary" msgid="863041222809685325"></string>
-    <string name="auto_replace" msgid="4830732960264447043">"Automātiski aizstāt"</string>
-    <string name="auto_replace_summary" msgid="1285443414597153423">"Izlabot nepareizi uzrakstītos vārdus"</string>
-    <string name="auto_caps" msgid="5573583581288305355">"Automātisks lielo burtu lietojums"</string>
-    <string name="auto_caps_summary" msgid="3144141933426846665">"Lielais sākuma burts teikuma pirmajam vārdam"</string>
-    <string name="auto_punctuate" msgid="2838809477621809507">"Automātiski likt pieturzīmes"</string>
-    <string name="auto_punctuate_summary" msgid="3549190848611386748">"Divreiz nospiediet atstarpes taustiņu, lai ievietotu “.”"</string>
+    <!-- no translation found for phone_language (7740501685031145455) -->
+    <skip />
     <string name="show_password" msgid="7101900779571040117">"Rādīt paroles"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Rakstot tiek īslaicīgi rādītas rakstzīmes"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Rādīt paroles, izmantojot ievadi skārienekrānā"</string>
@@ -2337,8 +2338,7 @@
     <string name="speech_category_title" msgid="5995161659186229742">"Runa"</string>
     <string name="speech_preference_title" msgid="5080497338234779098">"Runa"</string>
     <string name="speech_preference_summary" msgid="5190362663352347487">"Kontrolējiet runas atpazīšanu un izvadi"</string>
-    <!-- no translation found for camera_category_title (2627078443681884210) -->
-    <skip />
+    <string name="camera_category_title" msgid="2627078443681884210">"Atbalsts vājredzīgiem lietotājiem"</string>
     <string name="pointer_speed" msgid="5284291781349402396">"Kursora ātrums"</string>
     <string name="pointer_scale" msgid="3170694549809691557">"Kursora lielums"</string>
     <string name="pointer_scale_decrease_content_description" msgid="4410507171942820948">"Samazināt kursora mērogu"</string>
@@ -3988,13 +3988,31 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Pārvaldība, izmantojot MI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusa josla"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Pārvaldiet sistēmas un paziņojumu ikonas statusa joslā."</string>
-    <!-- no translation found for status_bar_agent_icon_title (1805035006311981868) -->
+    <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Rādīt asistenta aģentu statusa joslā"</string>
+    <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Atļaut asistenta aģentam rādīt uzdevuma izpildes norisi un jaunumus statusa joslā"</string>
+    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
     <skip />
-    <!-- no translation found for status_bar_agent_icon_summary (4314177119504465421) -->
+    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
     <skip />
-    <!-- no translation found for system_icons_category (6383912646003882949) -->
+    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
     <skip />
-    <!-- no translation found for battery_percentage_summary_status_bar (3626401752228924701) -->
+    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
+    <skip />
+    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
+    <skip />
+    <!-- no translation found for notification_icons_category (8289751970713488602) -->
+    <skip />
+    <string name="system_icons_category" msgid="6383912646003882949">"Sistēmas ikonas"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Rādīt akumulatora uzlādes līmeni"</string>
+    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
+    <skip />
+    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
+    <skip />
+    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
     <skip />
     <string name="notification_summarization_title" msgid="1516039882005781529">"Paziņojumu apkopojumi"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Saņemiet īsus kopsavilkumus par garākiem ziņojumiem."</string>
@@ -4489,14 +4507,10 @@
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Pārbaudiet Wi-Fi vai mobilā tīkla savienojumu un mēģiniet vēlreiz."</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"Nevar verificēt jūsu ierīci"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"Vēlāk mēģiniet vēlreiz vai sazinieties ar ierīces ražotāju, ja problēma atkārtojas."</string>
-    <!-- no translation found for abt_banner_no_issues_detected (3876184793838547031) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_title (5308982195790345788) -->
-    <skip />
-    <!-- no translation found for abt_banner_risks_detected_summary (3303337079198354631) -->
-    <skip />
-    <!-- no translation found for abt_banner_positive_button_text (4269885647449783608) -->
-    <skip />
+    <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"Nav atrasta neviena problēma."</string>
+    <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"Konstatēti riski"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"Radās problēmas, kas var samazināt jūsu aizsardzību pret kaitīgu programmatūru."</string>
+    <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"Pārskatīt riskus"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"Lietošanai nepieciešamais"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"Cita ierīce ar pārlūku"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"Izmantojiet uzticamu datoru, planšetdatoru vai tālruni."</string>
@@ -4514,16 +4528,11 @@
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"Verifikācija pabeigta"</string>
     <string name="abt_verify_step5_subtitle" msgid="7414579666375012995">"Salīdziniet tālāk norādīto ierīces informāciju ar otrā ierīcē redzamo informāciju, lai pārliecinātos, ka tā saskan."</string>
     <string name="abt_verify_step5_warning" msgid="1581838528529360138">"Ja abās ierīcēs rādītā informācija nesaskan, šajā ierīcē, iespējams, tiek izmantota nedroša Android versija, kas rada drošības riskus."</string>
-    <!-- no translation found for abt_verify_scanned_fragment_title (2648227965267875918) -->
-    <skip />
-    <!-- no translation found for abt_verify_scanned_fragment_primary_button_text (7492958886548811612) -->
-    <skip />
-    <!-- no translation found for and_conjunction (2599775505762006503) -->
-    <skip />
-    <!-- no translation found for abt_camera_preview (6375915891842942893) -->
-    <skip />
-    <!-- no translation found for abt_learn_more (3463406142588235247) -->
-    <skip />
+    <string name="abt_verify_scanned_fragment_title" msgid="2648227965267875918">"Vai sūtīt ierīces informāciju?"</string>
+    <string name="abt_verify_scanned_fragment_primary_button_text" msgid="7492958886548811612">"Sūtīt"</string>
+    <string name="and_conjunction" msgid="2599775505762006503">"un"</string>
+    <string name="abt_camera_preview" msgid="6375915891842942893">"Kameras priekšskatījums"</string>
+    <string name="abt_learn_more" msgid="3463406142588235247">"Uzzināt vairāk par Android OS verifikāciju"</string>
     <string name="opening_paragraph_delete_profile_unknown_company" msgid="2951348192319498135">"Šis darba profils tiek pārvaldīts, izmantojot:"</string>
     <string name="managing_admin" msgid="2633920317425356619">"Pārvalda <xliff:g id="ADMIN_APP_LABEL">%s</xliff:g>"</string>
     <string name="launch_by_default" msgid="892824422067985734">"Atvērt pēc noklusējuma"</string>
@@ -4581,18 +4590,12 @@
     <string name="app_permissions" msgid="8666537659217653626">"Atļauju pārvaldnieks"</string>
     <string name="app_data_sharing_updates_title" msgid="1694297952320402788">"Atjauninājumi atrašanās vietas datu kopīgošanā"</string>
     <string name="app_data_sharing_updates_summary" msgid="4465929918457739443">"Pārskatiet lietotnes, kurās ir mainīti atrašanās vietas datu kopīgošanas veidi."</string>
-    <!-- no translation found for app_interaction_access_settings_title (8806982747684590667) -->
-    <skip />
-    <!-- no translation found for app_interaction_access_settings_summary (4489479411971626769) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_title (7403244709793718560) -->
-    <skip />
-    <!-- no translation found for manage_agent_app_interaction_access_settings_summary (6883270165978976912) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_title (2715701756486753102) -->
-    <skip />
-    <!-- no translation found for manage_target_app_interaction_access_settings_summary (1492170196521981071) -->
-    <skip />
+    <string name="app_interaction_access_settings_title" msgid="8806982747684590667">"Aģenti"</string>
+    <string name="app_interaction_access_settings_summary" msgid="4489479411971626769">"Aģenti, kas var piekļūt informācijai vai veikt darbības lietotnēs"</string>
+    <string name="manage_agent_app_interaction_access_settings_title" msgid="7403244709793718560">"Piekļuve lietotnēm"</string>
+    <string name="manage_agent_app_interaction_access_settings_summary" msgid="6883270165978976912">"Atļaujiet šim aģentam piekļūt informācijai vai veikt darbības lietotnēs"</string>
+    <string name="manage_target_app_interaction_access_settings_title" msgid="2715701756486753102">"Aģenta piekļuve"</string>
+    <string name="manage_target_app_interaction_access_settings_summary" msgid="1492170196521981071">"Aģenti, kas var piekļūt informācijai vai veikt darbības šajā lietotnē"</string>
     <string name="tap_to_wake" msgid="3313433536261440068">"Pieskarieties, lai aktivizētu"</string>
     <string name="tap_to_wake_summary" msgid="6641039858241611072">"Lai aktivizētu ierīci, veiciet dubultskārienu jebkurā ekrāna vietā."</string>
     <string name="domain_urls_title" msgid="7012209752049678876">"Saišu atvēršana"</string>
@@ -6240,10 +6243,24 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Nav iespējots neviens lietotņu veikals"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Lietotņu veikalu satura filtri nav pieejami, jo šajā ierīcē nav iespējots neviens lietotņu veikals. Lai iestatītu satura filtrus, atkārtoti iespējojiet lietotņu veikalus sadaļā Iestatījumi &gt; Lietotnes."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Lietotņu ierobežojumi"</string>
+    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
+    <skip />
+    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
+    <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nosaukums"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nesen instalētās"</string>
+    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloķētās (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Visas lietotnes"</string>
+    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
+    <skip />
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Atļaut lietotni"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloķēta"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Šī lietotne tagad ir bloķēta šajā ierīcē. To nevar redzēt vai izmantot."</string>
@@ -6420,45 +6437,33 @@
     <string name="app_lock_intro_auth_fp_face_pattern" msgid="6249259147174955611">"Drošības nolūkos tikai jūs varat piekļūt bloķētai lietotnei, izmantojot autorizāciju ar pirksta nospiedumu, autorizāciju pēc sejas vai kombināciju."</string>
     <string name="app_lock_intro_auth_fp_face_password" msgid="7405964652769794490">"Drošības nolūkos tikai jūs varat piekļūt bloķētai lietotnei, izmantojot autorizāciju ar pirksta nospiedumu, autorizāciju pēc sejas vai paroli."</string>
     <string name="app_lock_intro_auth_missing_lock" msgid="6275538259030950699">"Drošības nolūkos tikai jūs varat piekļūt bloķētai lietotnei, izmantojot autentifikāciju ar biometriskajiem datiem vai ekrāna bloķēšanas metodi."</string>
-    <!-- no translation found for app_lock_main_footer (6530616311682972036) -->
-    <skip />
-    <!-- no translation found for app_lock_page_main_footer_learn_more (6279970439997505505) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_footer (4862034369580750564) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_promo_title (5809475394525748222) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_title (331615669121701957) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_card_body (3494433467830923999) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_settings_text_button (5684838825649546412) -->
-    <skip />
-    <!-- no translation found for app_lock_private_space_dialog_dismiss_button (111645563551938168) -->
-    <skip />
+    <string name="app_lock_main_footer" msgid="6530616311682972036">"&lt;b&gt;Par lietotņu bloķēšanu&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Paziņojumu saturs tiks paslēpts.&lt;/li&gt;\n&lt;li&gt;Logrīki un saīsnes tiks noņemtas.&lt;/li&gt;\n&lt;li&gt;MI aģenti un pakalpojumi, kam atļāvāt piekļūt bloķētajām lietotnēm, joprojām varēs piekļūt to datiem.&lt;/li&gt;&lt;/ul&gt;"</string>
+    <string name="app_lock_page_main_footer_learn_more" msgid="6279970439997505505">"Uzzināt vairāk par lietotņu bloķēšanu"</string>
+    <string name="app_lock_private_space_footer" msgid="4862034369580750564">"Ja koplietojat ierīci, iespējams, vēlaties paslēpt sensitīvas lietotnes, izmantojot atsevišķu bloķēšanas metodi."</string>
+    <string name="app_lock_private_space_promo_title" msgid="5809475394525748222">"Sensitīvu lietotņu paslēpšana"</string>
+    <string name="app_lock_private_space_dialog_card_title" msgid="331615669121701957">"Izmantojiet privāto telpu, lai lietotnes paslēptu pat koplietotā ierīcē"</string>
+    <string name="app_lock_private_space_dialog_card_body" msgid="3494433467830923999">"Izveidojiet ierīcē slēptu telpu ar atsevišķu bloķēšanas metodi sensitīvām lietotnēm, kuras skatīt vai kurām piekļūt varēsiet tikai jūs."</string>
+    <string name="app_lock_private_space_dialog_settings_text_button" msgid="5684838825649546412">"Pāriet uz iestatījumiem"</string>
+    <string name="app_lock_private_space_dialog_dismiss_button" msgid="111645563551938168">"Labi"</string>
     <string name="app_lock_zero_state_title" msgid="6443211242354177892">"Nevienā lietotnē netiek atbalstīta lietotņu bloķēšana"</string>
-    <!-- no translation found for app_lock_missing_lskf_banner_title (7563582508625693228) -->
+    <string name="app_lock_missing_lskf_banner_title" msgid="7563582508625693228">"Nepieciešama ekrāna bloķēšana"</string>
+    <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"Pirms lietotņu bloķēšanas iestatīšanas ierīcē pievienojiet PIN, kombināciju vai paroli."</string>
+    <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"Pievienot ekrāna bloķēšanu"</string>
+    <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"Pievienojiet pirksta nospiedumu vai autorizāciju pēc sejas"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"Droši un ātri piekļūstiet savām bloķētajām lietotnēm"</string>
+    <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"Pievienot"</string>
+    <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"Nē, paldies"</string>
+    <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"Bloķētās augšpusē"</string>
+    <string name="app_lock_sort_recent" msgid="2988692809366120111">"Nesenās"</string>
+    <string name="app_lock_sort_all" msgid="5855051070079773694">"Visas"</string>
+    <string name="app_lock_locked_header" msgid="1308536486038625082">"Bloķētas"</string>
+    <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Nav bloķētas"</string>
+    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_summary (8104384138191036279) -->
+    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
     <skip />
-    <!-- no translation found for app_lock_missing_lskf_banner_positive_button (8863414747375637166) -->
+    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
     <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_title (4816000744430698211) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_summary (1174491068221709630) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_positive_button (1758667398604485207) -->
-    <skip />
-    <!-- no translation found for app_lock_promote_biometrics_banner_negative_button (8970939361183707737) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_locked_at_top (8012212103465704956) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_recent (2988692809366120111) -->
-    <skip />
-    <!-- no translation found for app_lock_sort_all (5855051070079773694) -->
-    <skip />
-    <!-- no translation found for app_lock_locked_header (1308536486038625082) -->
-    <skip />
-    <!-- no translation found for app_lock_not_locked_header (6383279314503498265) -->
+    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
     <skip />
 </resources>

@@ -17,6 +17,7 @@
 package com.android.settings.appfunctions.utils
 
 import android.content.Context
+import android.content.res.Resources
 import android.service.settings.preferences.SettingsPreferenceValue
 import android.util.Log
 import com.android.settings.appfunctions.PreferenceServiceClient
@@ -51,13 +52,11 @@ data class PreferenceDetails(
     val isAvailable: Boolean,
     val isEnabled: Boolean,
     val isWriteable: Boolean,
-    val hasError: Boolean
+    val hasError: Boolean,
+    val purpose: String?,
 )
 
-data class SettingsPreferenceValueResult(
-    val value: SettingsPreferenceValue?,
-    val hasError: Boolean
-)
+data class SettingsPreferenceValueResult(val value: SettingsPreferenceValue?, val hasError: Boolean)
 
 /** Helper method to get a preference value using the SettingsPreferenceServiceClient. */
 suspend fun getPreference(
@@ -87,19 +86,7 @@ suspend fun getPreference(
             return null
         }
 
-        val result = preferenceProto.toSettingsPreferenceValue()
-        Log.d(TAG, "Result value: $result")
-
-        val sensitivityLevelString = getSensitivityLevelString(preferenceProto)
-
-        PreferenceDetails(
-            settingsPreferenceValue = result.value,
-            sensitivityLevel = sensitivityLevelString,
-            isAvailable = preferenceProto.available,
-            isEnabled = preferenceProto.enabled,
-            isWriteable = preferenceProto.writable,
-            hasError = result.hasError
-        )
+        return preferenceProto.toPreferenceDetails(context)
     } catch (e: Exception) {
         Log.e(TAG, "Error getting preference value", e)
         null
@@ -124,17 +111,7 @@ suspend fun getPreferences(
             if (preferenceProto == null) {
                 null
             } else {
-                val result = preferenceProto.toSettingsPreferenceValue()
-                val sensitivityLevelString = getSensitivityLevelString(preferenceProto)
-
-                PreferenceDetails(
-                    settingsPreferenceValue = result.value,
-                    sensitivityLevel = sensitivityLevelString,
-                    isAvailable = preferenceProto.available,
-                    isEnabled = preferenceProto.enabled,
-                    isWriteable = preferenceProto.writable,
-                    hasError = result.hasError
-                )
+                preferenceProto.toPreferenceDetails(context)
             }
         }
     } catch (e: Exception) {
@@ -204,60 +181,58 @@ suspend fun setPreference(
 private fun PreferenceProto.toSettingsPreferenceValue(): SettingsPreferenceValueResult {
     var hasError = false
 
-    val settingsPreferenceValue = if (hasValue()) {
-        val protoValue = value
-        when {
-            protoValue.hasBooleanValue() -> {
-                SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_BOOLEAN)
-                    .setBooleanValue(protoValue.booleanValue)
-                    .build()
-            }
+    val settingsPreferenceValue =
+        if (hasValue()) {
+            val protoValue = value
+            when {
+                protoValue.hasBooleanValue() -> {
+                    SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_BOOLEAN)
+                        .setBooleanValue(protoValue.booleanValue)
+                        .build()
+                }
 
-            protoValue.hasIntValue() -> {
-                SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_INT)
-                    .setIntValue(protoValue.intValue)
-                    .build()
-            }
+                protoValue.hasIntValue() -> {
+                    SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_INT)
+                        .setIntValue(protoValue.intValue)
+                        .build()
+                }
 
-            protoValue.hasStringValue() -> {
-                SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_STRING)
-                    .setStringValue(protoValue.stringValue)
-                    .build()
-            }
+                protoValue.hasStringValue() -> {
+                    SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_STRING)
+                        .setStringValue(protoValue.stringValue)
+                        .build()
+                }
 
-            protoValue.hasLongValue() -> {
-                SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_LONG)
-                    .setLongValue(protoValue.longValue)
-                    .build()
-            }
+                protoValue.hasLongValue() -> {
+                    SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_LONG)
+                        .setLongValue(protoValue.longValue)
+                        .build()
+                }
 
-            protoValue.hasFloatValue() -> {
-                SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_DOUBLE)
-                    .setDoubleValue(protoValue.floatValue.toDouble())
-                    .build()
-            }
+                protoValue.hasFloatValue() -> {
+                    SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_DOUBLE)
+                        .setDoubleValue(protoValue.floatValue.toDouble())
+                        .build()
+                }
 
-            protoValue.hasError() -> {
-                hasError = true
-                SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_STRING)
-                    .setStringValue("${protoValue.error.error}")
-                    .build()
-            }
+                protoValue.hasError() -> {
+                    hasError = true
+                    SettingsPreferenceValue.Builder(SettingsPreferenceValue.TYPE_STRING)
+                        .setStringValue("${protoValue.error.error}")
+                        .build()
+                }
 
-            else -> {
-                hasError = true
-                null
+                else -> {
+                    hasError = true
+                    null
+                }
             }
+        } else {
+            hasError = true
+            null
         }
-    } else {
-        hasError = true
-        null
-    }
 
-    return SettingsPreferenceValueResult(
-        value = settingsPreferenceValue,
-        hasError = hasError
-    )
+    return SettingsPreferenceValueResult(value = settingsPreferenceValue, hasError = hasError)
 }
 
 /** Helper method to convert a SettingsPreferenceValue to its string representation. */
@@ -327,4 +302,31 @@ fun determineParamName(screenKey: String): String? {
         }
     }
     return null
+}
+
+private fun PreferenceProto.toPreferenceDetails(context: Context): PreferenceDetails {
+    val result = toSettingsPreferenceValue()
+    val sensitivityLevelString = getSensitivityLevelString(this)
+
+    val purposeString =
+        if (hasPurpose() && purpose != 0) {
+            try {
+                context.getString(purpose)
+            } catch (e: Resources.NotFoundException) {
+                Log.w(TAG, "Cannot get purpose for: $key", e)
+                null
+            }
+        } else {
+            null
+        }
+
+    return PreferenceDetails(
+        settingsPreferenceValue = result.value,
+        sensitivityLevel = sensitivityLevelString,
+        isAvailable = available,
+        isEnabled = enabled,
+        isWriteable = writable,
+        hasError = result.hasError,
+        purpose = purposeString,
+    )
 }
