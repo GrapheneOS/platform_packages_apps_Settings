@@ -1693,8 +1693,7 @@ public final class Utils extends com.android.settingslib.Utils {
             return false;
         }
         try {
-            return Flags.disableKeyboardSettingsInDemoMode()
-                && UserManager.isDeviceInDemoMode(context)
+            return UserManager.isDeviceInDemoMode(context)
                 && context.getResources().getBoolean(
                     R.bool.config_disable_keyboard_settings_in_demo_mode);
         } catch (Exception e) {

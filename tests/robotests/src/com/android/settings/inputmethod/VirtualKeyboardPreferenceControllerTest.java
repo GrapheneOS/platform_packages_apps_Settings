@@ -16,7 +16,6 @@
 
 package com.android.settings.inputmethod;
 
-import static com.android.settings.flags.Flags.FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -29,7 +28,6 @@ import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.pm.PackageManager;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 import android.view.inputmethod.InputMethodInfo;
@@ -106,7 +104,6 @@ public class VirtualKeyboardPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void isAvailable_inDemoMode_returnsFalse() {
         final Context context = spy(RuntimeEnvironment.application);
         mController = new VirtualKeyboardPreferenceController(context);

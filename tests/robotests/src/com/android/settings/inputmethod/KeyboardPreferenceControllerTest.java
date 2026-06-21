@@ -18,12 +18,10 @@ package com.android.settings.inputmethod;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
-import static com.android.settings.flags.Flags.FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE;
 
 import static com.google.common.truth.Truth.assertThat;
 
 import android.content.Context;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
@@ -61,7 +59,6 @@ public class KeyboardPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void getAvailabilityStatus_inDemoMode_returnsUnsupported() {
         // Put the device in demo mode.
         Settings.Global.putInt(mContext.getContentResolver(),
