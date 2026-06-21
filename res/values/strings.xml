@@ -1712,6 +1712,13 @@
     <!-- Title for dialog in screen lock settings, allowing users to choose other types of screen locks. [CHAR LIMIT=40] -->
     <string name="setup_lock_settings_options_dialog_title">Screen lock options</string>
 
+    <!-- Label for button to switch to PIN entry [CHAR LIMIT=40] -->
+    <string name="setup_lock_settings_options_button_set_pin_instead">Set a PIN instead</string>
+    <!-- Label for button to switch to Password entry [CHAR LIMIT=40] -->
+    <string name="setup_lock_settings_options_button_set_password_instead">Set a password instead</string>
+    <!-- Label for button to switch to Pattern entry [CHAR LIMIT=40] -->
+    <string name="setup_lock_settings_options_button_set_pattern_instead">Set a pattern instead</string>
+
     <!-- Title of the lock screen auto pin confirm setting. [CHAR LIMIT=NONE] -->
     <string name="lock_screen_auto_pin_confirm_title">Auto-confirm unlock</string>
     <!-- Summary of the lock screen auto pin confirm setting. [CHAR LIMIT=NONE] -->
