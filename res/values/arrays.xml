@@ -1751,4 +1751,15 @@
         <item>Quick settings</item>
         <item>Lockscreen</item>
     </string-array>
+
+    <!-- Packages allowlisted for Supervising Profile.
+         Note: Preinstalled (system) input method editors (IMEs) are automatically included at
+         runtime, so they do not need to be explicitly allowlisted here. -->
+    <string-array name="supervising_profile_allowlisted_packages" translatable="false">
+        <item>com.android.providers.settings</item>
+        <item>com.android.systemui</item>
+        <item>com.android.settings</item>
+        <!-- TODO(b/427300899): Remove telephony dependency (com.android.phone) -->
+        <item>com.android.phone</item>
+    </string-array>
 </resources>
