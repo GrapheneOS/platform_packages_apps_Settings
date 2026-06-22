@@ -4,13 +4,6 @@ container: "system_ext"
 # NOTE: Keep alphabetized to help limit merge conflicts from multiple simultaneous editors.
 
 flag {
-  name: "catalyst_hearing_devices"
-  namespace: "accessibility"
-  description: "Migrate hearing device screen to the Catalyst infrastructure"
-  bug: "337244007"
-}
-
-flag {
   name: "enable_a11y_menu_survey"
   namespace: "accessibility"
   description: "Allows a11y menu users to take survey."
