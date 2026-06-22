@@ -16,18 +16,35 @@
 
 package com.android.settings.system
 
+import android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES
 import android.content.Context
 import android.content.ContextWrapper
+import android.content.Intent
 import android.content.res.Resources
+import android.os.Process
+import android.os.UserManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settingslib.RestrictedPreference
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.anyString
+import org.mockito.Mockito.clearInvocations
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.verifyNoInteractions
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.shadows.ShadowLooper
 
 // LINT.IfChange
 @RunWith(AndroidJUnit4::class)
@@ -41,6 +58,8 @@ class ResetDashboardScreenTest {
 
     private val preferenceScreenCreator = ResetDashboardScreen()
 
+    @get:Rule val setFlagsRule = SetFlagsRule()
+
     @Test
     fun isAvailable_configIsTrue_returnsTrue() {
         mockResources.stub { on { getBoolean(anyInt()) } doReturn true }
@@ -53,6 +72,83 @@ class ResetDashboardScreenTest {
         mockResources.stub { on { getBoolean(anyInt()) } doReturn false }
 
         assertThat(preferenceScreenCreator.isAvailable(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onCreate_flagEnabled_returnsEarly() {
+        val lifecycleContext = mock<PreferenceLifecycleContext>()
+
+        preferenceScreenCreator.onCreate(lifecycleContext)
+
+        verify(lifecycleContext, never()).findPreference<RestrictedPreference>(anyString())
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onDestroy_flagEnabled_returnsEarly() {
+        val lifecycleContext = mock<PreferenceLifecycleContext>()
+
+        preferenceScreenCreator.onDestroy(lifecycleContext)
+
+        verifyNoInteractions(lifecycleContext)
+    }
+
+    @Test
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onCreate_flagDisabled_registersObserverAndTriggersCallback() {
+        val restrictedPreference = mock<RestrictedPreference>()
+        val lifecycleContext = mock<PreferenceLifecycleContext> {
+            on { applicationContext } doReturn appContext
+            on {
+                findPreference<RestrictedPreference>(ResetDashboardScreen.FACTORY_RESET_KEY)
+            } doReturn restrictedPreference
+        }
+
+        preferenceScreenCreator.onCreate(lifecycleContext)
+
+        val userManager = appContext.getSystemService(UserManager::class.java)
+        shadowOf(userManager).setUserRestriction(
+            Process.myUserHandle(),
+            UserManager.DISALLOW_FACTORY_RESET,
+            true,
+        )
+
+        appContext.sendBroadcast(Intent(UserManager.ACTION_USER_RESTRICTIONS_CHANGED))
+        ShadowLooper.idleMainLooper()
+
+        verify(restrictedPreference)
+            .checkRestrictionAndSetDisabled(UserManager.DISALLOW_FACTORY_RESET)
+        verify(lifecycleContext).notifyPreferenceChange(ResetDashboardScreen.FACTORY_RESET_KEY)
+    }
+
+    @Test
+    @DisableFlags(FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onDestroy_flagDisabled_unregistersObserverAndNoCallbackTriggered() {
+        val restrictedPreference = mock<RestrictedPreference>()
+        val lifecycleContext = mock<PreferenceLifecycleContext> {
+            on { applicationContext } doReturn appContext
+            on {
+                findPreference<RestrictedPreference>(ResetDashboardScreen.FACTORY_RESET_KEY)
+            } doReturn restrictedPreference
+        }
+
+        preferenceScreenCreator.onCreate(lifecycleContext)
+        preferenceScreenCreator.onDestroy(lifecycleContext)
+
+        clearInvocations(restrictedPreference, lifecycleContext)
+
+        val userManager = appContext.getSystemService(UserManager::class.java)
+        shadowOf(userManager).setUserRestriction(
+            Process.myUserHandle(),
+            UserManager.DISALLOW_FACTORY_RESET,
+            true,
+        )
+        appContext.sendBroadcast(Intent(UserManager.ACTION_USER_RESTRICTIONS_CHANGED))
+        ShadowLooper.idleMainLooper()
+
+        verifyNoInteractions(restrictedPreference)
+        verify(lifecycleContext, never()).notifyPreferenceChange(anyString())
     }
 }
 // LINT.ThenChange(ResetPreferenceControllerTest.java)

@@ -17,6 +17,7 @@
 package com.android.settings.system
 
 import android.app.settings.SettingsEnums
+import android.app.supervision.flags.Flags;
 import android.content.Context
 import android.os.UserManager
 import androidx.fragment.app.Fragment
@@ -83,6 +84,7 @@ open class ResetDashboardScreen :
 
     override fun onCreate(context: PreferenceLifecycleContext) {
         super.onCreate(context)
+        if (Flags.enableSupervisionSettingsSessionUpdates()) return
         val restrictedPreference: RestrictedPreference =
             context.findPreference(FACTORY_RESET_KEY) ?: return
         factoryResetRestrictionObserver = KeyedObserver { _, _ ->
@@ -99,6 +101,7 @@ open class ResetDashboardScreen :
 
     override fun onDestroy(context: PreferenceLifecycleContext) {
         super.onDestroy(context)
+        if (Flags.enableSupervisionSettingsSessionUpdates()) return
         if (factoryResetRestrictionObserver != null) {
             val userRestrictions = UserRestrictions.get(context)
             userRestrictions.removeObserver(
