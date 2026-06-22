@@ -535,6 +535,61 @@ class DisplayBlockTest {
             .inOrder()
     }
 
+    @Test
+    fun resetWithDifferentInnerSizeButSamePaddedSize_updatesInnerLayout() {
+        // 1. First reset with arrows enabled and visible
+        val arrowMovement = ArrowMovement(mapOf(Direction.LEFT to true))
+        block.reset(
+            DISPLAY_ID,
+            DISPLAY_ID,
+            PointF(0f, 0f),
+            PointF(BLOCK_WIDTH, BLOCK_HEIGHT),
+            0.5f,
+            DISPLAY_SIZE,
+            arrowMovement,
+        )
+        block.setArrowVisible(true)
+        applyRequestedSize()
+
+        // Extract dimensions dynamically from layout params
+        val w1 = block.wallpaperView().layoutParams.width
+        val lp = block.wallpaperView().layoutParams as FrameLayout.LayoutParams
+        val margin1 = lp.leftMargin // H + A
+
+        val backgroundLp = block.findViewById<View>(R.id.display_block_background).layoutParams as FrameLayout.LayoutParams
+        val a = backgroundLp.leftMargin // horizontalArrowMargin (A)
+        val h = margin1 - a // highlightPx (H)
+
+        val paddedWidth1 = block.layoutParams.width
+        val paddedHeight1 = block.layoutParams.height
+
+        // 2. Calculate new inner size to keep padded size constant when arrows are removed
+        // New padded size: W2 + 2*H + 2*0
+        // We want: W2 + 2*H == W1 + 2*H + 2*A => W2 = W1 + 2*A
+        val w2 = w1 + 2 * a
+        val h2 = block.wallpaperView().layoutParams.height // keep height same
+
+        // Second reset with arrows disabled (immovable) -> horizontalArrowMargin becomes 0
+        block.reset(
+            DISPLAY_ID,
+            DISPLAY_ID,
+            PointF(0f, 0f),
+            PointF(w2.toFloat(), h2.toFloat()),
+            0.5f,
+            DISPLAY_SIZE,
+            ArrowMovement.immovable(),
+        )
+
+        // Verify that the outer padded size remained exactly the same
+        assertThat(block.layoutParams.width).isEqualTo(paddedWidth1)
+        assertThat(block.layoutParams.height).isEqualTo(paddedHeight1)
+
+        // Verify that the inner wallpaperView was correctly resized and its margins updated
+        val newWpLp = block.wallpaperView().layoutParams as FrameLayout.LayoutParams
+        assertThat(newWpLp.width).isEqualTo(w2)
+        assertThat(newWpLp.leftMargin).isEqualTo(h) // New margin should be just H
+    }
+
     private fun applyRequestedSize() {
         block.right = block.left + block.layoutParams.width
         block.bottom = block.top + block.layoutParams.height

@@ -26,17 +26,19 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
 // LINT.IfChange
 @ProvidePreferenceScreen(LanguageAndRegionScreen.KEY)
 open class LanguageAndRegionScreen : PreferenceScreenMixin {
-    override fun tags(context: Context) = arrayOf(
-        APP_FUNCTION_UNCATEGORIZED,
-        // exclude this screen from api result since we have the data in api_language_and_region_settings screen
-        UI_ONLY_PREFERENCE,
-    )
+    override fun tags(context: Context) =
+        arrayOf(
+            APP_FUNCTION_UNCATEGORIZED,
+            // exclude this screen from api result since we have the data in
+            // api_language_and_region_settings screen
+            UI_ONLY_PREFERENCE,
+        )
 
     override val key: String
         get() = KEY
@@ -53,6 +55,9 @@ open class LanguageAndRegionScreen : PreferenceScreenMixin {
 
     override val icon: Int
         get() = R.drawable.ic_settings_languages
+
+    override val keywords: Int
+        get() = R.string.keywords_language_and_region
 
     override fun getMetricsCategory() = SettingsEnums.SETTINGS_LANGUAGES_CATEGORY
 
