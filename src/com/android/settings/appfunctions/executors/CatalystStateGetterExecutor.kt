@@ -63,22 +63,36 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
             if (appFunctionType == DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS) {
                 val unparsedParamsArray =
                     params.getPropertyDocumentArray(GET_DEVICE_STATE_ITEMS_PARAMS) ?: emptyArray()
-                val keys: List<String> =
-                    unparsedParamsArray.mapNotNull { itemParams ->
-                        itemParams.getPropertyString(PREFERENCE_KEY)
-                    }
-
-                if (keys.isEmpty()) {
-                    return@withContext DeviceStateItemsProviderExecutorResult(emptyList())
-                }
-
                 val coordinates =
-                    keys.map { fullKey ->
+                    unparsedParamsArray.mapNotNull { itemParams ->
+                        val fullKey =
+                            itemParams.getPropertyString(PREFERENCE_KEY) ?: return@mapNotNull null
                         val keyParts = fullKey.split("/", limit = 2)
                         val screenKey = keyParts[0]
                         val key = keyParts.getOrElse(1) { fullKey }
-                        PreferenceCoordinate(screenKey, keyParameters = null, key = key)
+
+                        val itemizationKeys =
+                            itemParams.getPropertyStringArray(ITEMIZATION_KEYS)?.toList()
+                                ?: emptyList()
+                        val keyParameters =
+                            if (itemizationKeys.isNotEmpty()) {
+                                val paramName = determineParamName(screenKey)
+                                if (paramName != null) {
+                                    KeyParameters(
+                                        mapOf(paramName to itemizationKeys.joinToString(","))
+                                    )
+                                } else {
+                                    null
+                                }
+                            } else {
+                                null
+                            }
+                        PreferenceCoordinate(screenKey, keyParameters = keyParameters, key = key)
                     }
+
+                if (coordinates.isEmpty()) {
+                    return@withContext DeviceStateItemsProviderExecutorResult(emptyList())
+                }
 
                 val preferenceDetailsMap = getPreferences(context, coordinates)
 

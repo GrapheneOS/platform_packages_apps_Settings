@@ -216,6 +216,69 @@ class CatalystStateGetterExecutorTest {
     }
 
     @Test
+    fun execute_validItemizedParams_batchGet_returnsSuccessResult() = runTest {
+        val proto1 =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setBooleanValue(true).build())
+                .build()
+        val proto2 =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setBooleanValue(false).build())
+                .build()
+
+        val keyParameters1 = KeyParameters(mapOf("pkg" to "com.android.chrome"))
+        val keyParameters2 = KeyParameters(mapOf("pkg" to "com.android.youtube"))
+
+        val coord1 = PreferenceCoordinate("parameterized_screen", keyParameters1, "key1")
+        val coord2 = PreferenceCoordinate("parameterized_screen", keyParameters2, "key2")
+
+        val response =
+            PreferenceGetterResponse(
+                errors = emptyMap(),
+                preferences = mapOf(coord1 to proto1, coord2 to proto2),
+            )
+        ShadowPreferenceServiceClient.mockGetterResponse = response
+
+        val itemParam1 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id1",
+                    "GetDeviceStateItemParams",
+                )
+                .setPropertyString("key", "parameterized_screen/key1")
+                .setPropertyString("itemizationKeys", "com.android.chrome")
+                .build()
+        val itemParam2 =
+            GenericDocument.Builder<GenericDocument.Builder<*>>(
+                    "namespace",
+                    "id2",
+                    "GetDeviceStateItemParams",
+                )
+                .setPropertyString("key", "parameterized_screen/key2")
+                .setPropertyString("itemizationKeys", "com.android.youtube")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateItemsParams", itemParam1, itemParam2)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params)
+                as DeviceStateItemsProviderExecutorResult
+
+        assertThat(result).isNotNull()
+        assertThat(result.items).hasSize(2)
+
+        val item1 = result.items.find { it.key == "parameterized_screen/key1" }
+        assertThat(item1).isNotNull()
+        assertThat(item1?.jsonValue).isEqualTo("true")
+
+        val item2 = result.items.find { it.key == "parameterized_screen/key2" }
+        assertThat(item2).isNotNull()
+        assertThat(item2?.jsonValue).isEqualTo("false")
+    }
+
+    @Test
     fun execute_missingParams_throwsException() = runTest {
         val exception =
             assertThrows(IllegalArgumentException::class.java) {
