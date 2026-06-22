@@ -83,7 +83,8 @@ class MobileDataRepositoryTest {
         repository.setMobileDataPolicyEnabled(
             subId = SUB_ID,
             policy = TelephonyManager.MOBILE_DATA_POLICY_AUTO_DATA_SWITCH,
-            enabled = true)
+            enabled = true,
+        )
 
         verify(mockTelephonyManager)
             .setMobileDataPolicyEnabled(TelephonyManager.MOBILE_DATA_POLICY_AUTO_DATA_SWITCH, true)
@@ -116,6 +117,7 @@ class MobileDataRepositoryTest {
         var mobileDataEnabledForSubId by
             context.settingsGlobalBoolean(Settings.Global.MOBILE_DATA + SUB_ID)
         mobileDataEnabledForSubId = false
+        delay(100)
 
         val listDeferred = async {
             repository.mobileDataEnabledChangedFlow(SUB_ID).toListWithTimeout()
@@ -131,6 +133,7 @@ class MobileDataRepositoryTest {
         var mobileDataEnabledForSubId by
             context.settingsGlobalBoolean(Settings.Global.MOBILE_DATA + SUB_ID)
         mobileDataEnabledForSubId = false
+        delay(100)
 
         val listDeferred = async {
             repository.mobileDataEnabledChangedFlow(SUB_ID).toListWithTimeout()
@@ -144,9 +147,7 @@ class MobileDataRepositoryTest {
     @Test
     fun isMobileDataEnabledFlow_invalidSub_returnFalse() = runBlocking {
         val state =
-            repository.isMobileDataEnabledFlow(
-                subId = SubscriptionManager.INVALID_SUBSCRIPTION_ID,
-            )
+            repository.isMobileDataEnabledFlow(subId = SubscriptionManager.INVALID_SUBSCRIPTION_ID)
 
         assertThat(state.firstWithTimeoutOrNull()).isFalse()
     }
