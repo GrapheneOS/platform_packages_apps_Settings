@@ -22,6 +22,7 @@ import android.app.usage.UsageStats
 import android.app.usage.UsageStatsManager
 import android.content.ComponentName
 import android.content.Context
+import android.content.ContextWrapper
 import android.content.Intent
 import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
@@ -1215,6 +1216,177 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
+    fun displayApps_withInitialPackageOrderRestored_restoresExactPreRotationOrder() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Simulate re-sorting after rotation.
+        val appD = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_D })
+        appD.info.isAppLockEnabled = true
+
+        // Clear displayedApps cache by simulating leaving the page.
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        // Set the restored package order (pre-rotation order: A, B, C, D).
+        mController.initialPackageOrder = listOf(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+
+        // Trigger rebuild.
+        capturedPrefs.clear()
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify that the restored order (A, B, C, D) is preserved instead of sorting D to the top.
+        assertThat(capturedPrefs.map { it.title })
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+            .inOrder()
+    }
+
+    @Test
+    fun displayApps_withRestoredOrderUnmatchedApps_clearsInitialPackageOrderAndFallsBack() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Clear displayedApps cache by simulating leaving the page.
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        // Set restored package order to an unknown package name.
+        mController.initialPackageOrder = listOf("unknown.pkg")
+
+        // Trigger rebuild.
+        capturedPrefs.clear()
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify initialPackageOrder was reset to null and standard sorting took over.
+        assertThat(mController.initialPackageOrder).isNull()
+        assertThat(capturedPrefs.map { it.title })
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+            .inOrder()
+    }
+
+    @Test
+    fun displayApps_returningToPageWithStaleCheckedState_synchronizesPreferenceState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+        assertThat(prefA.isChecked).isFalse()
+
+        // Simulate leaving page (ON_STOP clears displayedApps cache, appPreferences remains).
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        // Simulate system state changing while away.
+        val appA = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_A })
+        appA.info.isAppLockEnabled = true
+
+        // Return to page.
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify preference switch state was synchronized to true.
+        assertThat(prefA.isChecked).isTrue()
+    }
+
+    @Test
+    fun displayApps_returningToPageWithUpToDateCheckedState_preservesPreferenceState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = true)
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+        assertThat(prefA.isChecked).isTrue()
+
+        // Simulate leaving page (ON_STOP clears displayedApps cache, appPreferences remains).
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        // Return to page (system state unchanged).
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify preference switch state remains true.
+        assertThat(prefA.isChecked).isTrue()
+    }
+
+    @Test
+    fun displayApps_backgroundRefreshWithoutFreshLoad_doesNotSyncStalePreferenceState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        // Initial load.
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+        assertThat(prefA.isChecked).isFalse()
+
+        // System state changes, but page is active (displayedApps is NOT empty -> isFreshLoad =
+        // false)
+        val appA = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_A })
+        appA.info.isAppLockEnabled = true
+
+        // Trigger background session callbacks refresh (isFreshLoad = false -> shouldSyncState =
+        // false)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify preference switch state was NOT synced.
+        assertThat(prefA.isChecked).isFalse()
+    }
+
+    @Test
     fun onStop_clearsDisplayedAppsCache_onResumeReAppliesSorting() {
         val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
         setupMockAppsABCDForSortingTest(capturedPrefs)
@@ -1239,6 +1411,79 @@ class AppLockMainAppListPreferenceControllerTest {
         // top.
         assertThat(capturedPrefs.map { it.title })
             .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_D, TEST_PKG_C)
+            .inOrder()
+    }
+
+    @Test
+    fun onStop_isChangingConfigurations_doesNotClearDisplayedAppsCache() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Stub the activity to simulate that it is undergoing a configuration change.
+        doReturn(true).whenever(mContext as FragmentActivity).isChangingConfigurations
+
+        // Trigger ON_STOP
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        // Verify getDisplayedPackageOrder still returns the cached order.
+        assertThat(mController.getDisplayedPackageOrder())
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+            .inOrder()
+    }
+
+    @Test
+    fun onStop_wrappedContextIsChangingConfigurations_doesNotClearDisplayedAppsCache() {
+        // Wrap mContext in a ContextWrapper
+        val wrappedContext = spy(ContextWrapper(mContext))
+        val wrappedController =
+            AppLockMainAppListPreferenceController(
+                wrappedContext,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+                mAppState,
+                mMainExecutor,
+            )
+        wrappedController.displayPreference(mPreferenceScreen)
+
+        // Initialize wrappedController lifecycle to capture session callbacks and load entries.
+        val lifecycleOwner = mock(LifecycleOwner::class.java)
+        wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
+        wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Stub the activity to simulate that it is undergoing a configuration change.
+        doReturn(true).whenever(mContext as FragmentActivity).isChangingConfigurations
+
+        // Trigger ON_STOP
+        wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_STOP)
+
+        // Verify getDisplayedPackageOrder still returns the cached order.
+        assertThat(wrappedController.getDisplayedPackageOrder())
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+            .inOrder()
+    }
+
+    @Test
+    fun onStop_notChangingConfigurations_clearsDisplayedAppsCache() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        assertThat(mController.getDisplayedPackageOrder()).isEmpty()
+    }
+
+    @Test
+    fun getDisplayedPackageOrder_returnsCorrectOrderedPackageNames() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Verify getDisplayedPackageOrder returns the correct order matching the initial display.
+        assertThat(mController.getDisplayedPackageOrder())
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
             .inOrder()
     }
 

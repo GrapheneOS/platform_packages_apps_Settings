@@ -80,6 +80,7 @@ import org.junit.runner.RunWith
 import org.mockito.ArgumentMatchers.any
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
+import org.mockito.Mockito.mock
 import org.mockito.MockitoAnnotations
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestParameterInjector
@@ -894,6 +895,62 @@ class AppLockFragmentTest {
             assertThat(controller.pendingPackageToEnableAppLock).isEqualTo(testPackage)
         }
         scenario.close()
+    }
+
+    @Test
+    fun saveDisplayedPackageOrderForAppListController_savesOrderToBundle() {
+        val testPkgA = "pkg.A"
+        val testPkgB = "pkg.B"
+        val fragment = AppLockFragment()
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val controller =
+            AppLockMainAppListPreferenceController(
+                context,
+                AppLockMainAppListPreferenceController.KEY_APPS_CATEGORY,
+            )
+
+        // Populate displayedApps list inside the controller via reflection
+        val displayedApps =
+            ReflectionHelpers.getField<MutableList<ApplicationsState.AppEntry>>(
+                controller,
+                "displayedApps",
+            )
+
+        val appA =
+            ApplicationsState.AppEntry(
+                context,
+                android.content.pm.ApplicationInfo().apply { packageName = testPkgA },
+                /* id= */ 1,
+            )
+        val appB =
+            ApplicationsState.AppEntry(
+                context,
+                android.content.pm.ApplicationInfo().apply { packageName = testPkgB },
+                /* id= */ 2,
+            )
+
+        synchronized(displayedApps) {
+            displayedApps.add(appA)
+            displayedApps.add(appB)
+        }
+
+        // Inject the real controller into the fragment's preference controllers map.
+        val controllersMap = mutableMapOf<Class<*>, List<AbstractPreferenceController>>()
+        controllersMap[AppLockMainAppListPreferenceController::class.java] = listOf(controller)
+        ReflectionHelpers.setField(fragment, "mPreferenceControllers", controllersMap)
+
+        // Invoke the private saveDisplayedPackageOrderForAppListController(Bundle) method.
+        val bundle = Bundle()
+        ReflectionHelpers.callInstanceMethod<Void>(
+            fragment,
+            "saveDisplayedPackageOrderForAppListController",
+            ReflectionHelpers.ClassParameter.from(Bundle::class.java, bundle),
+        )
+
+        // Verify the bundle contains the package order.
+        assertThat(bundle.getStringArrayList("displayed_package_order"))
+            .containsExactly(testPkgA, testPkgB)
+            .inOrder()
     }
 
     @Test
