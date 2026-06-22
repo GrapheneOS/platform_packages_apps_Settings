@@ -40,6 +40,8 @@ import com.google.android.material.button.MaterialButton;
 import com.google.android.setupcompat.util.WizardManagerHelper;
 import com.google.android.setupdesign.util.ThemeHelper;
 
+import java.util.List;
+
 /**
  * Setup Wizard's version of ChooseLockPattern screen. It inherits the logic and basic structure
  * from ChooseLockPattern class, and should remain similar to that behaviorally. This class should
@@ -90,7 +92,25 @@ public class SetupChooseLockPattern extends ChooseLockPattern {
             View view = super.onCreateView(inflater, container, savedInstanceState);
             final boolean isExpressiveStyle = ThemeHelper.shouldApplyGlifExpressiveStyle(
                     getContext());
-            if (!getResources().getBoolean(R.bool.config_lock_pattern_minimal_ui)) {
+            ChooseLockGenericController controller =
+                    new ChooseLockGenericController.Builder(getActivity(), mUserId)
+                    .setHideInsecureScreenLockTypes(true)
+                    .build();
+            List<ScreenLockType> options = controller.getVisibleAndEnabledScreenLockTypes();
+
+            boolean useBinarySwitch = PasswordUtils.shouldSkipLockSelectionDialog(getContext())
+                    && options.size() == 2;
+            ScreenLockType otherLockType = useBinarySwitch
+                    ? PasswordUtils.getOtherScreenLockType(options, ScreenLockType.PATTERN)
+                    : null;
+
+            boolean shouldShowButton =
+                    !getResources().getBoolean(R.bool.config_lock_pattern_minimal_ui);
+            if (PasswordUtils.shouldSkipLockSelectionDialog(getContext())) {
+                shouldShowButton &= (options.size() >= 2);
+            }
+
+            if (shouldShowButton) {
                 if (isExpressiveStyle) {
                     mOptionsButton = new MaterialButton(new ContextThemeWrapper(getActivity(),
                             style.SettingslibTextButtonStyle_Expressive));
@@ -101,12 +121,20 @@ public class SetupChooseLockPattern extends ChooseLockPattern {
                 mOptionsButton.setId(R.id.screen_lock_options);
                 PasswordUtils.setupScreenLockOptionsButton(getActivity(), view, mOptionsButton,
                         isExpressiveStyle);
-                mOptionsButton.setOnClickListener((btn) -> {
-                    addOnboardingAction(
-                                OnboardingAction.ACTION_SCREEN_LOCK_OPTION_DIALOG_SHOWN_VALUE);
-                    ChooseLockTypeDialogFragment.newInstance(mUserId)
-                            .show(getChildFragmentManager(), TAG_SKIP_SCREEN_LOCK_DIALOG);
-                });
+
+                if (otherLockType != null) {
+                    mOptionsButton.setText(PasswordUtils.getBinarySwitchButtonLabel(otherLockType));
+                    mOptionsButton.setOnClickListener((btn) -> {
+                        onLockTypeSelected(otherLockType);
+                    });
+                } else {
+                    mOptionsButton.setOnClickListener((btn) -> {
+                        addOnboardingAction(
+                                    OnboardingAction.ACTION_SCREEN_LOCK_OPTION_DIALOG_SHOWN_VALUE);
+                        ChooseLockTypeDialogFragment.newInstance(mUserId)
+                                .show(getChildFragmentManager(), TAG_SKIP_SCREEN_LOCK_DIALOG);
+                    });
+                }
             }
             // Show the skip button during SUW but not during Settings > Biometric Enrollment
             mSkipOrClearButton.setOnClickListener(this::onSkipOrClearButtonClick);

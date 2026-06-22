@@ -34,9 +34,12 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.annotation.StringRes;
 
 import com.android.settings.R;
 import com.android.settings.Utils;
+
+import java.util.List;
 
 public final class PasswordUtils extends com.android.settingslib.Utils {
 
@@ -129,5 +132,51 @@ public final class PasswordUtils extends com.android.settingslib.Utils {
             optButton.setText(context.getString(R.string.setup_lock_settings_options_button_label));
             headerLayout.addView(optButton);
         }
+    }
+
+    /**
+     * Returns whether we should skip the lock selection dialog and directly switch to the other
+     * option.
+     */
+    public static boolean shouldSkipLockSelectionDialog(@NonNull Context context) {
+        // Strictly limited to desktop devices for now.
+        // Easy to expand later by adding a flag check here.
+        return context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_PC);
+    }
+
+    /**
+     * Returns the other secure lock type if there are exactly two options available.
+     */
+    @Nullable
+    public static ScreenLockType getOtherScreenLockType(@NonNull List<ScreenLockType> options,
+            @NonNull ScreenLockType current) {
+        if (options.size() != 2) {
+            return null;
+        }
+        for (ScreenLockType lock : options) {
+            if (lock != current) {
+                // Only support binary switch for standard secure types
+                if (lock == ScreenLockType.PIN
+                        || lock == ScreenLockType.PASSWORD
+                        || lock == ScreenLockType.PATTERN) {
+                    return lock;
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Returns the button label resource ID for the binary switch.
+     */
+    @StringRes
+    public static int getBinarySwitchButtonLabel(@NonNull ScreenLockType otherLockType) {
+        return switch (otherLockType) {
+            case PIN -> R.string.setup_lock_settings_options_button_set_pin_instead;
+            case PASSWORD -> R.string.setup_lock_settings_options_button_set_password_instead;
+            case PATTERN -> R.string.setup_lock_settings_options_button_set_pattern_instead;
+            default -> throw new IllegalArgumentException(
+                    "Unsupported binary switch type: " + otherLockType);
+        };
     }
 }

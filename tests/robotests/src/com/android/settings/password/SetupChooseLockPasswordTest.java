@@ -23,8 +23,10 @@ import static com.google.common.truth.Truth.assertWithMessage;
 
 import static org.junit.Assert.assertThrows;
 
+import android.app.admin.DevicePolicyManager;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.platform.test.annotations.EnableFlags;
@@ -37,6 +39,7 @@ import android.widget.LinearLayout;
 import androidx.appcompat.app.AlertDialog;
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.R;
 import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment;
 import com.android.settings.password.ChooseLockPassword.ChooseLockPasswordFragment.Stage;
@@ -74,6 +77,7 @@ import org.robolectric.shadows.ShadowDialog;
 import org.robolectric.shadows.ShadowInputMethodManager;
 import org.robolectric.shadows.ShadowLooper;
 
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
@@ -278,9 +282,15 @@ public class SetupChooseLockPasswordTest {
 
     @Implements(ChooseLockGenericController.class)
     public static class ShadowChooseLockGenericController {
+        private static List<ScreenLockType> sVisibleAndEnabledTypes = Collections.emptyList();
+
+        public static void setVisibleAndEnabledTypes(List<ScreenLockType> types) {
+            sVisibleAndEnabledTypes = types;
+        }
+
         @Implementation
         protected List<ScreenLockType> getVisibleAndEnabledScreenLockTypes() {
-            return Collections.emptyList();
+            return sVisibleAndEnabledTypes;
         }
     }
 
@@ -309,5 +319,137 @@ public class SetupChooseLockPasswordTest {
         assertThat(event.getScreenInfos()).hasSize(1);
         int[] actions = event.getScreenInfos().get(0).getActions();
         assertThat(actions).asList().contains(OnboardingAction.ACTION_SKIP_DIALOG_SKIP_VALUE);
+    }
+
+    @Test
+    @Config(shadows = ShadowChooseLockGenericController.class)
+    public void optionsButton_onDesktopWithTwoOptionsPIN_shouldShowSetPasswordInstead() {
+        Shadows.shadowOf(mApplication.getPackageManager())
+                .setSystemFeature(PackageManager.FEATURE_PC, true);
+        ShadowChooseLockGenericController.setVisibleAndEnabledTypes(
+                Arrays.asList(ScreenLockType.PIN, ScreenLockType.PASSWORD));
+
+        SetupChooseLockPassword activity = createSetupChooseLockPassword();
+        Button optionsButton = activity.findViewById(R.id.screen_lock_options);
+
+        assertThat(optionsButton).isNotNull();
+        assertThat(optionsButton.getVisibility()).isEqualTo(View.VISIBLE);
+        String expectedText = mApplication.getString(
+                R.string.setup_lock_settings_options_button_set_password_instead);
+        assertThat(optionsButton.getText().toString()).isEqualTo(expectedText);
+
+        optionsButton.performClick();
+        ShadowLooper.idleMainLooper();
+
+        ShadowActivity shadowActivity = Shadows.shadowOf(activity);
+        Intent nextStartedActivity = shadowActivity.getNextStartedActivity();
+        assertThat(nextStartedActivity).isNotNull();
+        assertThat(nextStartedActivity.getComponent().getClassName())
+                .isEqualTo(SetupChooseLockGeneric.class.getName());
+        assertThat(nextStartedActivity.getIntExtra(LockPatternUtils.PASSWORD_TYPE_KEY, 0))
+                .isEqualTo(DevicePolicyManager.PASSWORD_QUALITY_ALPHABETIC);
+    }
+
+    @Test
+    @Config(shadows = ShadowChooseLockGenericController.class)
+    public void optionsButton_onDesktopWithTwoOptionsPassword_shouldShowSetPinInstead() {
+        Shadows.shadowOf(mApplication.getPackageManager())
+                .setSystemFeature(PackageManager.FEATURE_PC, true);
+        ShadowChooseLockGenericController.setVisibleAndEnabledTypes(
+                Arrays.asList(ScreenLockType.PIN, ScreenLockType.PASSWORD));
+
+        // Launch in Password mode (alpha)
+        Intent intent = new IntentBuilder(mApplication).build();
+        intent.putExtra(ChooseLockGenericFragment.EXTRA_SHOW_OPTIONS_BUTTON, true);
+        intent.putExtra(LockPatternUtils.PASSWORD_TYPE_KEY,
+                DevicePolicyManager.PASSWORD_QUALITY_ALPHABETIC);
+        intent = SetupChooseLockPassword.modifyIntentForSetup(mApplication, intent);
+        SetupChooseLockPassword activity =
+                ActivityController.of(new SetupChooseLockPassword(), intent).setup().get();
+
+        Button optionsButton = activity.findViewById(R.id.screen_lock_options);
+
+        assertThat(optionsButton).isNotNull();
+        assertThat(optionsButton.getVisibility()).isEqualTo(View.VISIBLE);
+        String expectedText = mApplication.getString(
+                R.string.setup_lock_settings_options_button_set_pin_instead);
+        assertThat(optionsButton.getText().toString()).isEqualTo(expectedText);
+
+        optionsButton.performClick();
+        ShadowLooper.idleMainLooper();
+
+        ShadowActivity shadowActivity = Shadows.shadowOf(activity);
+        Intent nextStartedActivity = shadowActivity.getNextStartedActivity();
+        assertThat(nextStartedActivity).isNotNull();
+        assertThat(nextStartedActivity.getComponent().getClassName())
+                .isEqualTo(SetupChooseLockGeneric.class.getName());
+        assertThat(nextStartedActivity.getIntExtra(LockPatternUtils.PASSWORD_TYPE_KEY, 0))
+                .isEqualTo(DevicePolicyManager.PASSWORD_QUALITY_NUMERIC);
+    }
+
+    @Test
+    @Config(shadows = ShadowChooseLockGenericController.class)
+    public void optionsButton_onDesktopWithOneOption_shouldBeHidden() {
+        Shadows.shadowOf(mApplication.getPackageManager())
+                .setSystemFeature(PackageManager.FEATURE_PC, true);
+        // Only PIN is available
+        ShadowChooseLockGenericController.setVisibleAndEnabledTypes(
+                Arrays.asList(ScreenLockType.PIN));
+
+        SetupChooseLockPassword activity = createSetupChooseLockPassword();
+        Button optionsButton = activity.findViewById(R.id.screen_lock_options);
+
+        // If only 1 option, button should not be shown (either null or GONE)
+        if (optionsButton != null) {
+            assertThat(optionsButton.getVisibility()).isEqualTo(View.GONE);
+        }
+    }
+
+    @Test
+    @Config(shadows = ShadowChooseLockGenericController.class)
+    public void optionsButton_onDesktopWithThreeOptions_shouldShowDialog() {
+        Shadows.shadowOf(mApplication.getPackageManager())
+                .setSystemFeature(PackageManager.FEATURE_PC, true);
+        ShadowChooseLockGenericController.setVisibleAndEnabledTypes(
+                Arrays.asList(ScreenLockType.PATTERN, ScreenLockType.PIN, ScreenLockType.PASSWORD));
+
+        SetupChooseLockPassword activity = createSetupChooseLockPassword();
+        Button optionsButton = activity.findViewById(R.id.screen_lock_options);
+
+        assertThat(optionsButton).isNotNull();
+        assertThat(optionsButton.getVisibility()).isEqualTo(View.VISIBLE);
+        assertThat(optionsButton.getText().toString()).isEqualTo(
+                mApplication.getString(R.string.setup_lock_settings_options_button_label));
+
+        optionsButton.performClick();
+        ShadowLooper.idleMainLooper();
+
+        // Should show dialog
+        assertThat(ShadowDialog.getLatestDialog()).isNotNull();
+    }
+
+    @Test
+    @Config(shadows = ShadowChooseLockGenericController.class)
+    public void optionsButton_onNonDesktopWithTwoOptions_shouldShowDialog() {
+        // Ensure FEATURE_PC is false (non-desktop)
+        Shadows.shadowOf(mApplication.getPackageManager())
+                .setSystemFeature(PackageManager.FEATURE_PC, false);
+        ShadowChooseLockGenericController.setVisibleAndEnabledTypes(
+                Arrays.asList(ScreenLockType.PIN, ScreenLockType.PASSWORD));
+
+        SetupChooseLockPassword activity = createSetupChooseLockPassword();
+        Button optionsButton = activity.findViewById(R.id.screen_lock_options);
+
+        assertThat(optionsButton).isNotNull();
+        assertThat(optionsButton.getVisibility()).isEqualTo(View.VISIBLE);
+        // Should still say "Screen lock options"
+        assertThat(optionsButton.getText().toString()).isEqualTo(
+                mApplication.getString(R.string.setup_lock_settings_options_button_label));
+
+        optionsButton.performClick();
+        ShadowLooper.idleMainLooper();
+
+        // Should show dialog
+        assertThat(ShadowDialog.getLatestDialog()).isNotNull();
     }
 }
