@@ -92,6 +92,8 @@ import com.android.settings.connecteddevice.BluetoothDashboardScreenApi
 import com.android.settings.connecteddevice.ConnectedDeviceDashboardScreen
 import com.android.settings.connecteddevice.NfcAndPaymentScreen
 import com.android.settings.connecteddevice.PreviouslyConnectedDeviceScreen
+import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceDetailsApiFirstScreen
+import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceListScreen
 import com.android.settings.connecteddevice.display.ResolutionRefreshRateApiScreen
 import com.android.settings.connecteddevice.display.TabbedDisplayApiScreen
 import com.android.settings.connecteddevice.stylus.StylusUsiDetailsApiScreen
@@ -1021,4 +1023,9 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = PhysicalKeyboardApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = NewKeyboardLayoutPickerApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = GestureNavigationDemoApiScreen.KEY),
+        PerScreenCatalystConfig(
+            enabled = true,
+            screenKey = AssociatedDeviceDetailsApiFirstScreen.KEY,
+        ),
+        PerScreenCatalystConfig(enabled = true, screenKey = AssociatedDeviceListScreen.KEY),
     )

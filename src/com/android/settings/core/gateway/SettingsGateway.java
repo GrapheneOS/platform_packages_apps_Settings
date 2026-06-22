@@ -90,6 +90,8 @@ import com.android.settings.connecteddevice.BluetoothDashboardFragment;
 import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment;
 import com.android.settings.connecteddevice.NfcAndPaymentFragment;
 import com.android.settings.connecteddevice.PreviouslyConnectedDeviceDashboardFragment;
+import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceDetailsFragment;
+import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceListFragment;
 import com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamsDashboardFragment;
 import com.android.settings.connecteddevice.stylus.StylusUsiDetailsFragment;
 import com.android.settings.connecteddevice.usb.UsbDetailsFragment;
@@ -198,11 +200,11 @@ import com.android.settings.safetycenter.ui.SafetyCenterFragment;
 import com.android.settings.safetycenter.ui.SafetyCenterQsFragment;
 import com.android.settings.safetycenter.ui.applock.AppLockFragment;
 import com.android.settings.security.ContentProtectionPreferenceFragment;
-import com.android.settings.security.simprotection.ControlAutoSimPinManagementFragment;
 import com.android.settings.security.LockscreenDashboardFragment;
 import com.android.settings.security.MemtagPage;
 import com.android.settings.security.SecurityAdvancedSettings;
 import com.android.settings.security.SecuritySettings;
+import com.android.settings.security.simprotection.ControlAutoSimPinManagementFragment;
 import com.android.settings.shortcut.CreateShortcut;
 import com.android.settings.sound.MediaControlsSettings;
 import com.android.settings.supervision.SupervisionDashboardFragment;
@@ -389,6 +391,8 @@ public class SettingsGateway {
             MobileNetworkListFragment.class.getName(),
             PowerMenuSettings.class.getName(),
             DarkModeSettingsFragment.class.getName(),
+            AssociatedDeviceListFragment.class.getName(),
+            AssociatedDeviceDetailsFragment.class.getName(),
             BugReportHandlerPicker.class.getName(),
             GestureNavigationSettingsFragment.class.getName(),
             ButtonNavigationSettingsFragment.class.getName(),

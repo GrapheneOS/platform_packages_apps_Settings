@@ -676,6 +676,11 @@ public class Settings extends SettingsActivity {
 
     public static class ScreenTimeoutActivity extends SettingsActivity { /* empty */ }
 
+    /**
+     * Activity for Associated Device List Settings
+     */
+    public static class AssociatedDeviceListActivity extends SettingsActivity { /* empty */ }
+
     /** Activity for the Reset mobile network settings. */
     public static class ResetMobileNetworkSettingsActivity extends SettingsActivity { /* empty */ }
 

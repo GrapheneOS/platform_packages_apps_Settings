@@ -511,6 +511,31 @@
       ]
     },
     {
+      "screenKey": "associated_device_details_screen",
+      "purpose": "Allows configuring trust settings and viewing details for a specific associated device, including enabling UI Automation and Personal Context Sync.",
+      "parameters": [
+        {
+          "name": "association_id",
+          "type": "AssociationId",
+          "purpose": "The unique association ID representing the specific associated device to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "associated_devices",
+      "purpose": "Allows users to view a list of associated devices and manage their settings.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "At least one trusted associated device must be present."
+      ]
+    },
+    {
       "screenKey": "available_virtual_keyboard_screen",
       "purpose": "Allows users to enable and disable input method editors and to invoke settings activities specific to each input method editor.",
       "parameters": [],
@@ -3458,6 +3483,52 @@
         "preconditions": [
           "This device must support notification badging."
         ]
+      }
+    },
+    {
+      "screenKey": "associated_device_details_screen",
+      "prefKey": "trust_proactive_assistance",
+      "type": "AnyBoolean",
+      "purpose": "Whether the associated device is allowed to sync context data for personalized proactive assistance.",
+      "parameters": [
+        {
+          "name": "association_id",
+          "type": "AssociationId",
+          "purpose": "The unique association ID representing the specific associated device to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "associated_device_details_screen",
+      "prefKey": "trust_screen_automation",
+      "type": "AnyBoolean",
+      "purpose": "Whether the associated device is allowed to perform context-aware AI screen automation.",
+      "parameters": [
+        {
+          "name": "association_id",
+          "type": "AssociationId",
+          "purpose": "The unique association ID representing the specific associated device to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
       }
     },
     {
