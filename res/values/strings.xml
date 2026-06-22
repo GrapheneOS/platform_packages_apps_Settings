@@ -579,6 +579,8 @@
     <string name="keywords_numbering_system_page">digit, digits, number, numbers, numbering system</string>
     <!-- Search keywords for the First day of week page. [CHAR_LIMIT=NONE] -->
     <string name="keywords_first_day_of_week_page">sunday, monday, tuesday, wednesday, thursday, friday, saturday, first day</string>
+    <!-- Search keywords for Language & Region settings. [CHAR_LIMIT=NONE] -->
+    <string name="keywords_language_and_region">language, local, region</string>
     <!-- Language Settings keywords end -->
 
     <!-- Regional Preferences begin -->
