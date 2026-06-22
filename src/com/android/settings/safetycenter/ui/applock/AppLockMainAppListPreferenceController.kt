@@ -108,7 +108,7 @@ constructor(
      */
     private var permissionReviewLauncher: ActivityResultLauncher<Intent>? = null
     private val displayedApps = mutableListOf<ApplicationsState.AppEntry>()
-    internal var pendingPackageToEnableAppLock: String? = null
+    internal var pendingAppLockEnablement: PendingAppLockEnablement? = null
     internal var initialPackageOrder: List<String>? = null
 
     override fun getAvailabilityStatus(): Int = AVAILABLE_UNSEARCHABLE
@@ -192,11 +192,22 @@ constructor(
      * enabling App Lock.
      */
     internal fun onPermissionReviewResult(resultCode: Int) {
-        val packageName = pendingPackageToEnableAppLock
-        pendingPackageToEnableAppLock = null
-        if (packageName != null && resultCode == Activity.RESULT_OK) {
-            mContext.packageManager.setPackageAppLockEnabled(packageName, /* enabled= */ true)
-            updateAppLockEnabledState(packageName, true)
+        val pendingAppLockEnablement = this.pendingAppLockEnablement
+        this.pendingAppLockEnablement = null
+        if (pendingAppLockEnablement != null && resultCode == Activity.RESULT_OK) {
+            val success =
+                mContext.packageManager.setPackageAppLockEnabled(
+                    pendingAppLockEnablement.packageName,
+                    /* enabled= */ true,
+                )
+            if (success) {
+                updateAppLockEnabledState(pendingAppLockEnablement.packageName, isEnabled = true)
+            } else {
+                AppLockResultHelper.showEnablementFailureToast(
+                    mContext,
+                    pendingAppLockEnablement.packageLabel,
+                )
+            }
         }
     }
 
@@ -431,7 +442,11 @@ constructor(
                     // actively managed by PackageMonitor and onPermissionReviewResult.
                     this.isChecked = entry.info.isAppLockEnabled
                     this.setOnPreferenceChangeListener { _, newValue ->
-                        handlePreferenceChange(packageName, newValue as Boolean)
+                        handlePreferenceChange(
+                            packageName,
+                            entry.label?.toString() ?: packageName,
+                            newValue as Boolean,
+                        )
                     }
                 }
             appPreferences[key] = pref
@@ -476,7 +491,11 @@ constructor(
         return appIndex == appsSize
     }
 
-    private fun handlePreferenceChange(packageName: String, isChecked: Boolean): Boolean {
+    private fun handlePreferenceChange(
+        packageName: String,
+        packageLabel: String,
+        isChecked: Boolean,
+    ): Boolean {
         val reviewType =
             if (isChecked) {
                 AppLockActivity.getPermissionReviewType(mContext, packageName)
@@ -485,13 +504,22 @@ constructor(
             }
 
         if (reviewType == AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID) {
-            // TODO(b/524656838): Return the result of the setPackageAppLockEnabled.
-            mContext.packageManager.setPackageAppLockEnabled(packageName, /* enabled= */ isChecked)
-            return true
+            val success = mContext.packageManager.setPackageAppLockEnabled(packageName, isChecked)
+            if (!success) {
+                if (isChecked) {
+                    AppLockResultHelper.showEnablementFailureToast(mContext, packageLabel)
+                } else {
+                    // A failed disablement of App Lock is not reported, as this state is considered
+                    // impossible and indicates an implementation error.
+                    Log.w(TAG, "Failed to disable App Lock for $packageName, which should not be"
+                            + " possible.")
+                }
+            }
+            return success
         }
 
         // Permission review required.
-        pendingPackageToEnableAppLock = packageName
+        pendingAppLockEnablement = PendingAppLockEnablement(packageName, packageLabel)
         val intent =
             AppLockPermissionReviewActivity.createIntent(
                 packageName,

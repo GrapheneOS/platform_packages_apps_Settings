@@ -956,7 +956,7 @@ class AppLockFragmentTest {
             ShadowLooper.idleMainLooper()
             val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
             assertThat(controller).isNotNull()
-            controller.pendingPackageToEnableAppLock = testPackage
+            controller.pendingAppLockEnablement = PendingAppLockEnablement(testPackage, testPackage)
         }
 
         // Simulate a device configuration change, causing the fragment and its controller to be
@@ -969,7 +969,8 @@ class AppLockFragmentTest {
             ShadowLooper.idleMainLooper()
             val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
             assertThat(controller).isNotNull()
-            assertThat(controller.pendingPackageToEnableAppLock).isEqualTo(testPackage)
+            assertThat(controller.pendingAppLockEnablement)
+                .isEqualTo(PendingAppLockEnablement(testPackage, testPackage))
         }
         scenario.close()
     }

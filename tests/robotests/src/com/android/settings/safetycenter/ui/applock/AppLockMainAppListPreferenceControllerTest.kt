@@ -81,6 +81,7 @@ import org.robolectric.shadows.ShadowBinder
 import org.robolectric.shadows.ShadowKeyguardManager
 import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowPackageManager
+import org.robolectric.shadows.ShadowToast
 
 @RunWith(RobolectricTestRunner::class)
 @Config(shadows = [ShadowApplicationPackageManager::class, ShadowKeyguardManager::class])
@@ -591,9 +592,7 @@ class AppLockMainAppListPreferenceControllerTest {
     @Test
     fun displayApps_hasMoreThanMaxFallbackApps_bubblesLockedAppToTop() {
         // Fallback: 4 unlocked apps
-        (1..4).forEach { i ->
-            setupMockApp("pkg.F$i", isSupported = true, isEnabled = false)
-        }
+        (1..4).forEach { i -> setupMockApp("pkg.F$i", isSupported = true, isEnabled = false) }
 
         // Fallback: 1 App Lock enabled app added after the unlocked ones
         setupMockApp("pkg.L1", isSupported = true, isEnabled = true)
@@ -983,22 +982,79 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onPermissionReviewResult_permissionReviewSuccess_enablesAppLock() {
-        mController.pendingPackageToEnableAppLock = TEST_PKG_A
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
 
         mController.onPermissionReviewResult(Activity.RESULT_OK)
 
         verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_A, true)
-        assertThat(mController.pendingPackageToEnableAppLock).isNull()
+        assertThat(mController.pendingAppLockEnablement).isNull()
     }
 
     @Test
     fun onPermissionReviewResult_permissionReviewCancelled_doesNotEnableAppLock() {
-        mController.pendingPackageToEnableAppLock = TEST_PKG_A
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
 
         mController.onPermissionReviewResult(Activity.RESULT_CANCELED)
 
         verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_A, true)
-        assertThat(mController.pendingPackageToEnableAppLock).isNull()
+        assertThat(mController.pendingAppLockEnablement).isNull()
+    }
+
+    @Test
+    fun onPermissionReviewResult_success_showsNoToastAndUpdatesUi() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+        assertThat(prefA.isChecked).isFalse()
+
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
+        doReturn(true)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(TEST_PKG_A, /* enabled= */ true)
+
+        mController.onPermissionReviewResult(Activity.RESULT_OK)
+
+        assertThat(prefA.isChecked).isTrue()
+        assertThat(ShadowToast.getLatestToast()).isNull()
+    }
+
+    @Test
+    fun onPermissionReviewResult_failure_showsFailureToastAndDoesNotUpdateUi() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+        assertThat(prefA.isChecked).isFalse()
+
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
+        doReturn(false)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(TEST_PKG_A, /* enabled= */ true)
+
+        mController.onPermissionReviewResult(Activity.RESULT_OK)
+
+        assertThat(prefA.isChecked).isFalse()
+        val expectedToastText =
+            mContext.getString(
+                com.android.internal.R.string.enable_app_lock_failure_toast_message,
+                TEST_PKG_A,
+            )
+        assertThat(ShadowToast.getTextOfLatestToast()).isEqualTo(expectedToastText)
     }
 
     @Test
@@ -1010,7 +1066,8 @@ class AppLockMainAppListPreferenceControllerTest {
             mockAsPhotosApp = true,
         ) { _, launcher ->
             verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_B, true)
-            assertThat(mController.pendingPackageToEnableAppLock).isEqualTo(TEST_PKG_B)
+            assertThat(mController.pendingAppLockEnablement)
+                .isEqualTo(PendingAppLockEnablement(TEST_PKG_B, TEST_PKG_B))
 
             val intentCaptor = argumentCaptor<Intent>()
             verify(assertNotNull(launcher)).launch(intentCaptor.capture())
@@ -1043,7 +1100,8 @@ class AppLockMainAppListPreferenceControllerTest {
             mockAsFilesApp = true,
         ) { _, launcher ->
             verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_B, true)
-            assertThat(mController.pendingPackageToEnableAppLock).isEqualTo(TEST_PKG_B)
+            assertThat(mController.pendingAppLockEnablement)
+                .isEqualTo(PendingAppLockEnablement(TEST_PKG_B, TEST_PKG_B))
 
             val intentCaptor = argumentCaptor<Intent>()
             verify(assertNotNull(launcher)).launch(intentCaptor.capture())
@@ -1069,9 +1127,116 @@ class AppLockMainAppListPreferenceControllerTest {
             mockAsFilesApp = true,
         ) { _, launcher ->
             verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_B, false)
-            assertThat(mController.pendingPackageToEnableAppLock).isNull()
+            assertThat(mController.pendingAppLockEnablement).isNull()
             verify(assertNotNull(launcher), never()).launch(kotlinAny())
         }
+    }
+
+    @Test
+    fun toggleApp_enableSuccess_showsNoToastAndReturnsTrue() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+
+        // Stub package manager to return true (success)
+        doReturn(true)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(TEST_PKG_A, /* enabled= */ true)
+
+        val result = assertNotNull(prefA.onPreferenceChangeListener).onPreferenceChange(prefA, true)
+
+        assertThat(result).isTrue()
+        assertThat(ShadowToast.getLatestToast()).isNull()
+    }
+
+    @Test
+    fun toggleApp_enableFailure_showsFailureToastAndReturnsFalse() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+
+        // Stub package manager to return false (failure)
+        doReturn(false)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(TEST_PKG_A, /* enabled= */ true)
+
+        val result = assertNotNull(prefA.onPreferenceChangeListener).onPreferenceChange(prefA, true)
+
+        assertThat(result).isFalse()
+        val expectedToastText =
+            mContext.getString(
+                com.android.internal.R.string.enable_app_lock_failure_toast_message,
+                TEST_PKG_A,
+            )
+        assertThat(ShadowToast.getTextOfLatestToast()).isEqualTo(expectedToastText)
+    }
+
+    @Test
+    fun toggleApp_disableSuccess_showsNoToastAndReturnsTrue() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = true)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+
+        // Stub package manager to return true (success)
+        doReturn(true)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(TEST_PKG_A, /* enabled= */ false)
+
+        val result =
+            assertNotNull(prefA.onPreferenceChangeListener).onPreferenceChange(prefA, false)
+
+        assertThat(result).isTrue()
+        assertThat(ShadowToast.getLatestToast()).isNull()
+    }
+
+    @Test
+    fun toggleApp_disableFailure_showsNoToastAndReturnsFalse() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = true)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+
+        // Stub package manager to return false (failure)
+        doReturn(false)
+            .whenever(mSpyPackageManager)
+            .setPackageAppLockEnabled(TEST_PKG_A, /* enabled= */ false)
+
+        val result =
+            assertNotNull(prefA.onPreferenceChangeListener).onPreferenceChange(prefA, false)
+
+        assertThat(result).isFalse()
+        assertThat(ShadowToast.getLatestToast()).isNull()
     }
 
     @Test

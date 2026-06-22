@@ -51,6 +51,7 @@ import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.never
 import org.mockito.kotlin.spy
@@ -177,7 +178,13 @@ class AppLockListModelTest {
                 isAppLockSupported = true
                 isAppLockEnabled = false
             }
-        val record = AppLockRecord(app = app, controller = mock(), lastTimeUsed = 0L)
+        val record =
+            AppLockRecord(
+                app = app,
+                label = app.packageName,
+                controller = mock(),
+                lastTimeUsed = 0L,
+            )
         val recordListFlow = flowOf(listOf(record))
 
         // Initial state load.
@@ -202,7 +209,13 @@ class AppLockListModelTest {
                 isAppLockSupported = true
                 isAppLockEnabled = false
             }
-        val record = AppLockRecord(app = app, controller = mock(), lastTimeUsed = 0L)
+        val record =
+            AppLockRecord(
+                app = app,
+                label = app.packageName,
+                controller = mock(),
+                lastTimeUsed = 0L,
+            )
         val recordListFlow = flowOf(listOf(record))
 
         // Initial state load.
@@ -259,7 +272,13 @@ class AppLockListModelTest {
                 isAppLockSupported = true
                 isAppLockEnabled = false
             }
-        val recordA = AppLockRecord(app = appA, controller = mock(), lastTimeUsed = 0L)
+        val recordA =
+            AppLockRecord(
+                app = appA,
+                label = appA.packageName,
+                controller = mock(),
+                lastTimeUsed = 0L,
+            )
 
         // Create another app that was initially App Lock enabled.
         val appZ =
@@ -268,14 +287,20 @@ class AppLockListModelTest {
                 isAppLockSupported = true
                 isAppLockEnabled = true
             }
-        val recordZ = AppLockRecord(app = appZ, controller = mock(), lastTimeUsed = 0L)
+        val recordZ =
+            AppLockRecord(
+                app = appZ,
+                label = appZ.packageName,
+                controller = mock(),
+                lastTimeUsed = 0L,
+            )
 
         // Simulate in-place state change (toggle ON).
         appA.isAppLockEnabled = true
 
         val comparator = model.getComparator(SpinnerItem.LockedAtTop.ordinal)
-        val entryA = AppEntry(recordA, "A App", collator.getCollationKey("A App"))
-        val entryZ = AppEntry(recordZ, "Z App", collator.getCollationKey("Z App"))
+        val entryA = AppEntry(recordA, appA.packageName, collator.getCollationKey(appA.packageName))
+        val entryZ = AppEntry(recordZ, appZ.packageName, collator.getCollationKey(appZ.packageName))
 
         // Even though "A App" (entryA) is alphabetically first, since it was initially App Lock
         // disabled, it should be sorted after "Z App" (entryZ) which was initially App Lock
@@ -329,15 +354,27 @@ class AppLockListModelTest {
 
     @Test
     fun getGroupTitle_lockedAtTop_returnsCorrectTitle() {
+        val appLocked =
+            ApplicationInfo().apply {
+                packageName = "com.locked"
+                isAppLockEnabled = true
+            }
         val recordAppLockEnabled =
             AppLockRecord(
-                app = ApplicationInfo().apply { isAppLockEnabled = true },
+                app = appLocked,
+                label = appLocked.packageName,
                 controller = mock(),
                 lastTimeUsed = 0L,
             )
+        val appUnlocked =
+            ApplicationInfo().apply {
+                packageName = "com.unlocked"
+                isAppLockEnabled = false
+            }
         val recordAppLockDisabled =
             AppLockRecord(
-                app = ApplicationInfo().apply { isAppLockEnabled = false },
+                app = appUnlocked,
+                label = appUnlocked.packageName,
                 controller = mock(),
                 lastTimeUsed = 0L,
             )
@@ -356,7 +393,13 @@ class AppLockListModelTest {
                 isAppLockSupported = true
                 isAppLockEnabled = false
             }
-        val recordA = AppLockRecord(app = appA, controller = mock(), lastTimeUsed = 0L)
+        val recordA =
+            AppLockRecord(
+                app = appA,
+                label = appA.packageName,
+                controller = mock(),
+                lastTimeUsed = 0L,
+            )
 
         // Verify initial state is App Lock disabled.
         assertThat(model.getGroupTitle(SpinnerItem.LockedAtTop.ordinal, recordA))
@@ -372,15 +415,27 @@ class AppLockListModelTest {
 
     @Test
     fun getGroupTitle_recentAndAll_returnNull() {
+        val appLocked =
+            ApplicationInfo().apply {
+                packageName = "com.locked"
+                isAppLockEnabled = true
+            }
         val recordAppLockEnabled =
             AppLockRecord(
-                app = ApplicationInfo().apply { isAppLockEnabled = true },
+                app = appLocked,
+                label = appLocked.packageName,
                 controller = mock(),
                 lastTimeUsed = 0L,
             )
+        val appUnlocked =
+            ApplicationInfo().apply {
+                packageName = "com.unlocked"
+                isAppLockEnabled = false
+            }
         val recordAppLockDisabled =
             AppLockRecord(
-                app = ApplicationInfo().apply { isAppLockEnabled = false },
+                app = appUnlocked,
+                label = appUnlocked.packageName,
                 controller = mock(),
                 lastTimeUsed = 0L,
             )
@@ -443,6 +498,75 @@ class AppLockListModelTest {
         }
     }
 
+    @Test
+    fun appItem_toggleAppForAppLockEnablement_onEnablementSuccess_doesNotShowToast() {
+        testToggleAppLock(
+            packageName = "com.normal",
+            initialEnabled = false,
+            stubControllerSetEnabledResult = true,
+        ) { _, controller ->
+            assertThat(launchAppPermissionReviewCalled).isFalse()
+            verify(controller).setEnabled(true)
+            verify(context, never())
+                .getString(
+                    eq(com.android.internal.R.string.enable_app_lock_failure_toast_message),
+                    any(),
+                )
+        }
+    }
+
+    @Test
+    fun appItem_toggleAppForAppLockEnablement_onEnablementFailure_showsFailureToast() {
+        testToggleAppLock(
+            packageName = "com.normal",
+            initialEnabled = false,
+            stubControllerSetEnabledResult = false,
+        ) { _, controller ->
+            assertThat(launchAppPermissionReviewCalled).isFalse()
+            verify(controller).setEnabled(true)
+
+            verify(context)
+                .getString(
+                    com.android.internal.R.string.enable_app_lock_failure_toast_message,
+                    "com.normal",
+                )
+        }
+    }
+
+    @Test
+    fun appItem_toggleAppForAppLockDisablement_onDisablementSuccess_doesNotShowToast() {
+        testToggleAppLock(
+            packageName = "com.normal",
+            initialEnabled = true,
+            stubControllerSetEnabledResult = true,
+        ) { _, controller ->
+            assertThat(launchAppPermissionReviewCalled).isFalse()
+            verify(controller).setEnabled(false)
+            verify(context, never())
+                .getString(
+                    eq(com.android.internal.R.string.enable_app_lock_failure_toast_message),
+                    any(),
+                )
+        }
+    }
+
+    @Test
+    fun appItem_toggleAppForAppLockDisablement_onDisablementFailure_doesNotShowToast() {
+        testToggleAppLock(
+            packageName = "com.normal",
+            initialEnabled = true,
+            stubControllerSetEnabledResult = false,
+        ) { _, controller ->
+            assertThat(launchAppPermissionReviewCalled).isFalse()
+            verify(controller).setEnabled(false)
+            verify(context, never())
+                .getString(
+                    eq(com.android.internal.R.string.enable_app_lock_failure_toast_message),
+                    any(),
+                )
+        }
+    }
+
     private fun createAppEntry(
         packageName: String,
         isAppLockEnabled: Boolean = false,
@@ -456,6 +580,7 @@ class AppLockListModelTest {
                         this.packageName = packageName
                         this.isAppLockEnabled = isAppLockEnabled
                     },
+                label = label,
                 controller = mock(),
                 lastTimeUsed = lastTimeUsed,
             )
@@ -472,6 +597,7 @@ class AppLockListModelTest {
         initialEnabled: Boolean,
         mockAsPhotosApp: Boolean = false,
         mockAsFilesApp: Boolean = false,
+        stubControllerSetEnabledResult: Boolean? = null,
         verifyAction: (record: AppLockRecord, controller: AppLockController) -> Unit,
     ) {
         val app =
@@ -483,8 +609,17 @@ class AppLockListModelTest {
             }
 
         val controller = mock<AppLockController>()
-        val record = AppLockRecord(app = app, controller = controller, lastTimeUsed = 0L)
+        val record =
+            AppLockRecord(
+                app = app,
+                label = packageName,
+                controller = controller,
+                lastTimeUsed = 0L,
+            )
         whenever(controller.isEnabled).thenReturn(MutableLiveData(initialEnabled))
+        stubControllerSetEnabledResult?.let { result ->
+            whenever(controller.setEnabled(any())).thenReturn(result)
+        }
 
         if (mockAsPhotosApp) {
             val resolveInfo = ResolveInfo()
@@ -511,13 +646,13 @@ class AppLockListModelTest {
         composeTestRule.setContent {
             CompositionLocalProvider(LocalContext provides context) {
                 with(model) {
-                    AppListItemModel(record = record, label = TEST_APP_LABEL, summary = { "" })
+                    AppListItemModel(record = record, label = packageName, summary = { "" })
                         .AppItem()
                 }
             }
         }
 
-        composeTestRule.onNodeWithText(TEST_APP_LABEL).performClick()
+        composeTestRule.onNodeWithText(packageName).performClick()
 
         verifyAction(record, controller)
     }
@@ -525,7 +660,6 @@ class AppLockListModelTest {
     companion object {
         private const val TEST_PHOTOS_PACKAGE = "com.photos"
         private const val TEST_FILES_PACKAGE = "com.files"
-        private const val TEST_APP_LABEL = "TestApp"
         private const val TEST_UID = 10001
     }
 }

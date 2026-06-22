@@ -570,8 +570,11 @@ class AppLockFragment : DashboardFragment() {
         val controller = use(AppLockMainAppListPreferenceController::class.java)
         controller?.setPermissionReviewLauncher(permissionReviewLauncher)
         if (savedInstanceState != null) {
-            controller?.pendingPackageToEnableAppLock =
-                savedInstanceState.getString(KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK)
+            controller?.pendingAppLockEnablement =
+                savedInstanceState.getParcelable(
+                    KEY_PENDING_APP_LOCK_ENABLEMENT,
+                    PendingAppLockEnablement::class.java,
+                )
             controller?.initialPackageOrder =
                 savedInstanceState.getStringArrayList(KEY_DISPLAYED_PACKAGE_ORDER)
         }
@@ -583,8 +586,8 @@ class AppLockFragment : DashboardFragment() {
      */
     private fun savePendingPackageForAppListController(outState: Bundle) {
         val controller = use(AppLockMainAppListPreferenceController::class.java)
-        controller?.pendingPackageToEnableAppLock?.let {
-            outState.putString(KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK, it)
+        controller?.pendingAppLockEnablement?.let {
+            outState.putParcelable(KEY_PENDING_APP_LOCK_ENABLEMENT, it)
         }
     }
 
@@ -638,11 +641,10 @@ class AppLockFragment : DashboardFragment() {
         internal const val KEY_BIOMETRIC_BANNER_DISMISSED = "app_lock_biometric_banner_dismissed"
 
         /**
-         * Key used to persist the package name of the app pending App Lock enablement across
-         * configuration changes.
+         * Key used to persist the App Lock enablement state of the app pending App Lock enablement
+         * across configuration changes.
          */
-        private const val KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK =
-            "pending_package_to_enable_app_lock"
+        private const val KEY_PENDING_APP_LOCK_ENABLEMENT = "pending_app_lock_enablement"
 
         /** Key used to persist the package order of the app list across configuration changes. */
         private const val KEY_DISPLAYED_PACKAGE_ORDER = "displayed_package_order"
