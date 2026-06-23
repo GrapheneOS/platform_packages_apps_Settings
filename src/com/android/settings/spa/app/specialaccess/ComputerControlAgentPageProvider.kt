@@ -68,6 +68,7 @@ import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.fromHtml
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.core.os.bundleOf
 import androidx.lifecycle.ViewModel
@@ -412,6 +413,7 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                     text = agentLabel,
                     style = MaterialTheme.typography.titleLargeEmphasized,
                     color = MaterialTheme.colorScheme.onSurface,
+                    textAlign = TextAlign.Center,
                 )
                 Text(
                     text =
@@ -422,6 +424,7 @@ object ComputerControlTargetAppConsentPageProvider : SettingsPageProvider {
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(vertical = SettingsSpace.extraSmall2),
+                    textAlign = TextAlign.Center,
                 )
             }
 
@@ -588,6 +591,7 @@ object ComputerControlAppInfoPageProvider : SettingsPageProvider {
                         text = appLabel,
                         style = MaterialTheme.typography.titleLargeEmphasized,
                         color = MaterialTheme.colorScheme.onSurface,
+                        textAlign = TextAlign.Center,
                     )
                 }
                 Text(
