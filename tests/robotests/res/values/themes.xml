@@ -4,6 +4,10 @@
         <item name="alertDialogTheme">@style/Theme.AppCompat.DayNight.Dialog.Alert</item>
     </style>
 
+    <style name="Theme.Settings.WithFocusRings" parent="Theme.Settings">
+        <item name="focusRingsEnabled">true</item>
+    </style>
+
     <!-- Override the main app's style for ActionPrimaryButton to get around lack of new style
          support in robolectric  -->
     <style name="ActionPrimaryButton" parent="android:Widget.DeviceDefault.Button"/>
