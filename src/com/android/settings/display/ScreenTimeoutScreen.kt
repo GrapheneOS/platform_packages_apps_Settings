@@ -22,7 +22,6 @@ import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.ScreenTimeoutActivity
 import com.android.settings.core.PreferenceScreenMixin
-import com.android.settings.flags.Flags
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
@@ -49,8 +48,6 @@ open class ScreenTimeoutScreen : PreferenceScreenMixin {
         get() = R.string.menu_key_display
 
     override fun getMetricsCategory() = SettingsEnums.SCREEN_TIMEOUT
-
-    override fun isFlagEnabled(context: Context) = Flags.catalystScreenTimeout()
 
     override fun fragmentClass(): Class<out Fragment>? = ScreenTimeoutSettings::class.java
 
