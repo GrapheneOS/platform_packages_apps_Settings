@@ -8228,6 +8228,8 @@
     <string name="vpn_show_options">Show advanced options</string>
     <!-- Input label for the optional username of a VPN profile. [CHAR LIMIT=40] -->
     <string name="vpn_username_optional">Username (optional)</string>
+    <!-- Input label for the optional EAP (Extensible Authentication Protocol) Identity used during user authentication for a VPN profile. [CHAR LIMIT=40] -->
+    <string name="vpn_eap_identity_optional">EAP identity (optional)</string>
     <!-- Input label for the optional password of a VPN profile. [CHAR LIMIT=40] -->
     <string name="vpn_password_optional">Password (optional)</string>
     <!-- Input label for the required username of a VPN profile. [CHAR LIMIT=40] -->
