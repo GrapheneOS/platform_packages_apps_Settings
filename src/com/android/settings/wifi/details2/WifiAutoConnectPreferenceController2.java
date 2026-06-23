@@ -23,6 +23,7 @@ import android.net.wifi.WifiConfiguration;
 import android.net.wifi.WifiManager;
 import android.os.UserManager;
 import android.security.Flags;
+import android.security.advancedprotection.AdvancedProtectionFeature;
 import android.security.advancedprotection.AdvancedProtectionManager;
 
 import androidx.annotation.NonNull;
@@ -35,6 +36,8 @@ import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
 import com.android.settings.wifi.WifiUtils;
 import com.android.wifitrackerlib.WifiEntry;
+
+import java.util.List;
 
 /**
  * {@link TogglePreferenceController} that controls whether the Wi-Fi Auto-connect feature should be
@@ -166,9 +169,30 @@ public class WifiAutoConnectPreferenceController2 extends TogglePreferenceContro
         WifiConfiguration config = mWifiEntry.getWifiConfiguration();
         if (config == null) return false;
 
-        return mAdvancedProtectionManager != null
-                && mAdvancedProtectionManager.isAdvancedProtectionEnabled()
-                && isInsecureSecurityType(mWifiEntry.getSecurity());
+        if (!isInsecureSecurityType(mWifiEntry.getSecurity())) {
+            return false;
+        }
+
+        if (mAdvancedProtectionManager == null) {
+            return false;
+        }
+
+        if (!Flags.aapmApiV2()) {
+            return false;
+        }
+
+        List<AdvancedProtectionFeature> features =
+                mAdvancedProtectionManager.getAdvancedProtectionFeatures(
+                        new int[] {
+                            AdvancedProtectionManager
+                                    .FEATURE_ID_DISALLOW_INSECURE_WIFI_AUTOJOIN
+                        });
+        boolean isFeatureEnabled = false;
+        if (features != null && !features.isEmpty() && features.get(0) != null) {
+            isFeatureEnabled = features.get(0).isEnabled();
+        }
+
+        return isFeatureEnabled;
     }
 
     private boolean isInsecureSecurityType(int security) {
