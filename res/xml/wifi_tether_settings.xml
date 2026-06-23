@@ -25,7 +25,7 @@
         android:title="@string/wifi_hotspot_name_title"
         android:summary="@string/summary_placeholder"/>
 
-    <ListPreference
+    <com.android.settings.RestrictedListPreference
         android:key="wifi_tether_security"
         android:title="@string/wifi_security"
         android:summary="@string/summary_placeholder"

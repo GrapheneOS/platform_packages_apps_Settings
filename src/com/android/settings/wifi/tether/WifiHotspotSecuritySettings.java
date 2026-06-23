@@ -26,6 +26,7 @@ import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
+import com.android.settingslib.RestrictedSelectorWithWidgetPreference;
 
 import java.util.HashMap;
 import java.util.List;
@@ -71,7 +72,7 @@ public class WifiHotspotSecuritySettings extends DashboardFragment implements
         viewItemListData.observe(this, this::onViewItemListDataChanged);
         // set the onRadioButtonClicked callback to related preference
         for (WifiHotspotSecurityViewModel.ViewItem viewItem : viewItemListData.getValue()) {
-            SelectorWithWidgetPreference preference = findPreference(viewItem.mKey);
+            RestrictedSelectorWithWidgetPreference preference = findPreference(viewItem.mKey);
             preference.setOnClickListener(this);
         }
         mWifiHotspotSecurityViewModel.getRestarting().observe(this, this::onRestartingChanged);
@@ -81,14 +82,15 @@ public class WifiHotspotSecuritySettings extends DashboardFragment implements
             List<WifiHotspotSecurityViewModel.ViewItem> viewItems) {
         log("onViewItemListDataChanged(), viewItems:" + viewItems);
         for (WifiHotspotSecurityViewModel.ViewItem viewItem : viewItems) {
-            SelectorWithWidgetPreference preference = findPreference(viewItem.mKey);
+            RestrictedSelectorWithWidgetPreference preference = findPreference(viewItem.mKey);
             if (preference == null) {
                 continue;
             }
             if (preference.isChecked() != viewItem.mIsChecked) {
                 preference.setChecked(viewItem.mIsChecked);
             }
-            if (preference.isEnabled() != viewItem.mIsEnabled) {
+            preference.setDisabledByAdmin(viewItem.mEnforcedAdmin);
+            if (viewItem.mEnforcedAdmin == null && preference.isEnabled() != viewItem.mIsEnabled) {
                 preference.setEnabled(viewItem.mIsEnabled);
                 if (viewItem.mIsEnabled) {
                     preference.setSummary(null);

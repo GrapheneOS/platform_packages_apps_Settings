@@ -16,6 +16,9 @@
 
 package com.android.settings.wifi.tether;
 
+import static android.app.admin.flags.Flags.policyStreamlining;
+import static android.app.admin.flags.Flags.policyStreamliningSubscriptions;
+import static android.app.admin.flags.Flags.policyStreamliningWifiTetheringMinimumSecurityLevel;
 import static android.net.wifi.SoftApConfiguration.SECURITY_TYPE_OPEN;
 import static android.net.wifi.SoftApConfiguration.SECURITY_TYPE_WPA2_PSK;
 import static android.net.wifi.SoftApConfiguration.SECURITY_TYPE_WPA3_SAE;
@@ -34,6 +37,10 @@ import androidx.lifecycle.Observer;
 
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.wifi.repository.WifiHotspotRepository;
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
+import com.android.settingslib.RestrictedLockUtilsInternal;
+
+import androidx.annotation.Nullable;
 
 import org.jetbrains.annotations.NotNull;
 
@@ -67,6 +74,16 @@ public class WifiHotspotSecurityViewModel extends AndroidViewModel {
         mViewItemMap.put(SECURITY_TYPE_WPA3_SAE_TRANSITION, new ViewItem(KEY_SECURITY_WPA2_WPA3));
         mViewItemMap.put(SECURITY_TYPE_WPA2_PSK, new ViewItem(KEY_SECURITY_WPA2));
         mViewItemMap.put(SECURITY_TYPE_OPEN, new ViewItem(KEY_SECURITY_NONE));
+
+        if (policyStreamlining()
+                && policyStreamliningSubscriptions()
+                && policyStreamliningWifiTetheringMinimumSecurityLevel()) {
+            for (Map.Entry<Integer, ViewItem> entry : mViewItemMap.entrySet()) {
+                entry.getValue().mEnforcedAdmin =
+                        RestrictedLockUtilsInternal.checkIfWifiTetheringSecurityLevelIsRestricted(
+                                application, entry.getKey());
+            }
+        }
 
         mWifiHotspotRepository = FeatureFactory.getFeatureFactory().getWifiFeatureProvider()
                 .getWifiHotspotRepository();
@@ -162,6 +179,7 @@ public class WifiHotspotSecurityViewModel extends AndroidViewModel {
         String mKey;
         boolean mIsChecked;
         boolean mIsEnabled = true;
+        @Nullable EnforcedAdmin mEnforcedAdmin = null;
 
         public ViewItem(String key) {
             mKey = key;

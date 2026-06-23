@@ -32,11 +32,17 @@ import static com.android.settings.wifi.tether.WifiHotspotSecurityViewModel.KEY_
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.app.Application;
+import android.app.admin.DevicePolicyManager;
+import android.app.admin.flags.Flags;
+import android.app.admin.policy.DeviceConnectivityManagement;
 import android.content.Context;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.lifecycle.MutableLiveData;
 import androidx.test.annotation.UiThreadTest;
@@ -57,6 +63,8 @@ import org.mockito.junit.MockitoRule;
 public class WifiHotspotSecurityViewModelTest {
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Spy
     Context mContext = ApplicationProvider.getApplicationContext();
     @Mock
@@ -78,6 +86,9 @@ public class WifiHotspotSecurityViewModelTest {
         when(mWifiHotspotRepository.getSecurityType()).thenReturn(mSecurityType);
         when(mWifiHotspotRepository.getSpeedType()).thenReturn(mSpeedType);
         when(mWifiHotspotRepository.getRestarting()).thenReturn(mRestarting);
+
+        DevicePolicyManager devicePolicyManager = mock(DevicePolicyManager.class);
+        when(mContext.getSystemService(DevicePolicyManager.class)).thenReturn(devicePolicyManager);
 
         mViewModel = new WifiHotspotSecurityViewModel((Application) mContext);
     }
@@ -243,5 +254,27 @@ public class WifiHotspotSecurityViewModelTest {
                 .isEqualTo(enabledWpa2);
         assertThat(mViewModel.mViewItemMap.get(SECURITY_TYPE_OPEN).mIsEnabled)
                 .isEqualTo(enabledNone);
+    }
+
+    @Test
+    @EnableFlags({
+        Flags.FLAG_POLICY_STREAMLINING,
+        Flags.FLAG_POLICY_STREAMLINING_SUBSCRIPTIONS,
+        Flags.FLAG_POLICY_STREAMLINING_WIFI_TETHERING_MINIMUM_SECURITY_LEVEL
+    })
+    public void constructor_withPolicyRestriction_shouldSetEnforcedAdmin() {
+        DevicePolicyManager devicePolicyManager =
+                mContext.getSystemService(DevicePolicyManager.class);
+        when(devicePolicyManager.getResolvedDeviceWidePolicy(
+                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                .thenReturn(
+                        DeviceConnectivityManagement
+                                .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
+
+        WifiHotspotSecurityViewModel viewModel =
+                new WifiHotspotSecurityViewModel((Application) mContext);
+
+        assertThat(viewModel.mViewItemMap.get(SECURITY_TYPE_WPA2_PSK).mEnforcedAdmin).isNotNull();
+        assertThat(viewModel.mViewItemMap.get(SECURITY_TYPE_OPEN).mEnforcedAdmin).isNotNull();
     }
 }
