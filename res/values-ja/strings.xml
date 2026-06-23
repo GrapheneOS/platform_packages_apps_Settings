@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"メートル法, ヤードポンド法, 温度, 身長, 体重, 距離, 摂氏, 華氏, ポンド, キログラム, kg, マイル, キロメートル, インチ, センチメートル, メートル, 単位"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"数字, 数値, 番号, ナンバー, 番号体系"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"日曜日, 月曜日, 火曜日, 水曜日, 木曜日, 金曜日, 土曜日, 最初の曜日"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"地域別の設定"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"使用する単位と数字を指定します"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"地域別の設定を行えば、アプリが機能をパーソナライズします。"</string>
@@ -643,12 +645,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"プライベート スペース"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"プライベート アプリをロック / 非表示状態に保ちます"</string>
     <string name="private_space_description" msgid="4059594203775816136">"非表示またはロックできる個別のスペースにプライベート アプリを保持できます"</string>
-    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
-    <skip />
-    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
-    <skip />
-    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
-    <skip />
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"プライベート スペースの作成には、管理者の許可とプロファイル作成枠の空きが必要です"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"管理者がプライベート スペースの作成を無効にしています"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"プライベート スペースの作成上限に達しました"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"プライベート スペースのロック"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"デバイスのロック解除と同じ方法でプライベート スペースのロックを解除するか、別のロックを設定できます"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"デバイスの画面ロックを使用"</string>
@@ -767,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"画面ロックの設定"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"画面ロックの方法"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"画面ロックの方法"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"ロック解除を自動で確認する"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"6 桁以上の正しい PIN が入力されると自動的にロック解除します。[入力] をタップして確認するよりも、安全面でやや劣ります。"</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"正しい PIN の場合は自動でロックを解除する"</string>
@@ -1516,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM ロックを ON にできません"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"キャンセル"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM の保護の設定"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN を必要とする"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN を必要とする"</string>
@@ -1528,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM が保護されました"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM は PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> で保護されています。\n\nPIN は SIM 保護の設定でいつでも確認できます。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN を取得できませんでした"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"スマートフォンでの使用時に PIN を要求します"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM の PIN は Android で管理されています"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"スマートフォンでの使用時に PIN を要求します"</string>
@@ -1549,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM の PIN を入力"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"1 番目の SIM カードスロット"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"2 番目の SIM カードスロット"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN を以前の PIN に戻しました"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"モバイルデータに <xliff:g id="CARRIER">%1$s</xliff:g> を使用？"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"モバイルデータに <xliff:g id="CARRIER2_0">%2$s</xliff:g> を使用しています。<xliff:g id="CARRIER1">%1$s</xliff:g> に切り替えると、モバイルデータに <xliff:g id="CARRIER2_1">%2$s</xliff:g> は使用されなくなります。"</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> を使用"</string>
@@ -1663,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"この <xliff:g id="NAME">^1</xliff:g>のフォーマット"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"アプリ、ファイル、メディアを保存するには、この <xliff:g id="NAME_0">^1</xliff:g>をフォーマットする必要があります。\n\nフォーマットを行うと <xliff:g id="NAME_1">^2</xliff:g>の既存のコンテンツは消去されます。コンテンツの喪失を防ぐため、別の <xliff:g id="NAME_2">^3</xliff:g>またはデバイスにバックアップしてください。"</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"写真、動画、音楽などを保存するには、この <xliff:g id="NAME_0">^1</xliff:g>をフォーマットする必要があります。\n\nフォーマットすると、<xliff:g id="NAME_1">^2</xliff:g>上の既存のコンテンツは消去されます。コンテンツを失うことがないよう、別の <xliff:g id="NAME_2">^3</xliff:g>またはデバイスにバックアップしてください。"</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"ファイルを保存するには、この <xliff:g id="NAME">^1</xliff:g> をフォーマットしてください。\n\nフォーマットを行うと、すべてのファイルが削除され、すべてのパーティションが消去されます。ファイルを失わないように、別の場所にバックアップしてください。"</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g>をフォーマット"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"<xliff:g id="NAME">^1</xliff:g>へコンテンツを移動しますか？"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"移動中:"</string>
@@ -2135,8 +2144,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"デバイスの言語を変更する権限がありません。"</string>
     <string name="input_assistance" msgid="3437568284144952104">"ツール"</string>
     <string name="system_language" msgid="1146762166579643257">"システムの言語"</string>
-    <!-- no translation found for phone_language (7740501685031145455) -->
-    <skip />
+    <string name="phone_language" msgid="7740501685031145455">"言語"</string>
     <string name="show_password" msgid="7101900779571040117">"パスワードを表示"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"入力した文字を一瞬だけ表示します"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"タッチスクリーンで入力したパスワードを表示する"</string>
@@ -2508,15 +2516,15 @@
     <string name="accessibility_text_reading_options_title" msgid="2059907327364152763">"表示サイズとテキスト"</string>
     <string name="accessibility_text_reading_options_subtext" msgid="3480489973093251705">"フォントサイズ、表示サイズ、太字機能、アウトライン テキスト"</string>
     <string name="accessibility_text_reading_options_suggestion_title" msgid="2492155642665312733">"テキストの表示方法を変更する"</string>
-    <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"件名: 熱気球の設計"</string>
+    <string name="accessibility_text_reading_preview_mail_subject" msgid="4597374768612733616">"件名: 熱気球の設計について"</string>
     <string name="accessibility_text_reading_preview_mail_from" msgid="1797499780365288020">"送信元: 大介"</string>
-    <string name="accessibility_text_reading_preview_mail_content" msgid="8078152365771951802">"おはようございます。\n\nデザインの進捗はいかがでしょうか。新しいバルーンの制作を開始するまでに間に合いそうですか？"</string>
+    <string name="accessibility_text_reading_preview_mail_content" msgid="8078152365771951802">"お世話になっております。\n\n熱気球の設計状況はいかがでしょうか。新規バルーンの制作スケジュールに間に合わせるため、進捗について教えていただけますと幸いです。"</string>
     <string name="accessibility_text_reading_reset_button_title" msgid="5960753279788187669">"設定をリセット"</string>
     <string name="accessibility_text_reading_reset_message" msgid="824644303661026712">"サイズとテキストの表示設定をリセットしました"</string>
     <string name="accessibility_text_reading_confirm_dialog_title" msgid="2865331351355690389">"ディスプレイのサイズとテキストをリセットしますか？"</string>
     <string name="accessibility_text_reading_confirm_dialog_reset_button" msgid="8215800137850243736">"リセット"</string>
     <string name="accessibility_text_reading_conversation_message_1" msgid="7883952203831957831">"週末の予定は？"</string>
-    <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"ビーチに行こうと思っています。一緒にいかがですか？"</string>
+    <string name="accessibility_text_reading_conversation_message_2" msgid="8112160435318635856">"ビーチに行こうと思ってるよ。一緒にどう？"</string>
     <string name="accessibility_screen_option" msgid="8465307075278878145">"オプション"</string>
     <string name="accessibility_preference_magnification_summary" msgid="2875518904115896888">"画面を拡大します"</string>
     <string name="accessibility_screen_magnification_short_summary" msgid="2207048420669939150">"ズームするには 3 回タップします"</string>
@@ -2608,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"テキストのコントラストを向上させる"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"高コントラスト テキストはアウトライン テキストに置き換えられました。<xliff:g id="SETTINGS">%1$s</xliff:g>で ON にできます。"</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g>に移動"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"アウトライン テキスト"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"テキストの背景色を黒または白にして、コントラストが際立つようにします"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"画面の拡大を自動更新"</string>
@@ -2804,15 +2818,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"ユーザー補助機能のショートカット"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"ユーザー補助機能ボタン、音量ボタンのショートカット"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"クイック設定に表示"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"赤 - 緑、緑色弱"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"赤 - 緑、赤色弱"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"青 / 黄"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"グレースケール"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"強さ"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"グレースケール モード選択時、または色補正が無効に設定されているときは使用できません"</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"第二色弱"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"第一色弱"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"第三色弱"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"さらに輝度を下げる"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"画面の輝度をさらに下げる"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"さらに輝度を下げる機能のショートカット"</string>
@@ -3990,30 +4034,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"ステータスバーのシステム アイコンと通知アイコンを管理します"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"ステータスバーにアシスタント エージェントを表示する"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"アシスタント エージェントがステータスバーにタスクの進行状況と最新情報を表示することを許可します"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"すべて"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"優先度の高い通知のみ"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"なし"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"すべての通知アイコンを表示します"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"優先度の高い通知のみを表示します"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"通知アイコンを表示しません"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"通知アイコン"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"システム アイコン"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"バッテリー残量を表示"</string>
-    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
-    <skip />
-    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"ミュート"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"デバイスがミュートのときに表示します"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"バイブレーション"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"デバイスがバイブレーションに設定されているときに表示します"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"通知の要約"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"長いメッセージをすばやく要約できます"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"通知の要約を使用する"</string>
@@ -4479,27 +4512,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play プロテクト認定"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"認定済み"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未認定"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"このデバイスは Android 互換性テストに合格しており、Google 製アプリと Google Play ストアからダウンロードしたアプリを安全に実行できます。"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"お使いのデバイスは Play プロテクト認定を受けていないため、セキュリティ上の脅威から保護されない可能性があります。"</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ビルド番号"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"幅広く配信されている"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"広く使用されていない"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"お使いのデバイスの Android バージョンは、他の多くのデバイスで使用されています。広く配信されているビルドは安全である可能性が高くなります。"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"お使いの Android バージョンは、多くのデバイスで共有されていません。最新のソフトウェア アップデート、カスタム ソフトウェア、またはデバイスの古いバージョンが原因である可能性があります。Android のバージョンを最新の状態に保つには、デバイスを更新してください。"</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ブートローダー"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ロック中"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ロック解除中"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"ブートローダーがロックされているため、このデバイスには公式の署名付きオペレーティング システムのみを読み込むことができます。"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"ブートローダーのロックが解除されているため、非公式バージョンのオペレーティング システムをインストールできます。これにより、起動時に使用されるセキュリティ チェックが回避されます。"</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"ブート状態"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"確認済み"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"ブート状態が「確認済み」の場合、オペレーティング システムが改変されていない公式のものであり、設定の不正な変更が抑止されていることを示しています。"</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"自己署名"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"ブート状態が「自己署名」の場合、オペレーティング システムがメーカーの公式鍵ではなくカスタム鍵で署名されていることを示しています。自分でインストールしたカスタム ソフトウェアであれば問題ありませんが、自分で承認したものでない場合はリスクが生じるおそれがあります。"</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"未確認"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"ブート状態が「未確認」の場合、デバイスのブートローダーがロック解除されていることを示しています。ブートローダーがロック解除されていると、システム ソフトウェアの改変が可能で、ユーザーのデータがセキュリティ上の脅威にさらされるリスクが高まります。"</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"失敗"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"ブート状態が「失敗」の場合、デバイスのソフトウェアが改変または改ざんされていることを示しています。デバイスが正常に起動しない、またはデータを安全に保護できない可能性があります。"</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"別のデバイスで確認"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"確認付きブートのハッシュ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"信頼できる 2 台目のデバイスを使用して、Android のバージョンが正規のものかどうかを再確認できます。"</string>
@@ -5759,7 +5810,8 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"クイック設定にロック解除を要求する"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"不正な変更を防ぐため、ライト以外のクイック設定タイルを使用するには、デバイスのロックを解除する必要があります"</string>
+    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
+    <skip />
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"通話中にテキストを使用して会話できます"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6251,23 +6303,31 @@
     <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名前"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近インストールされたアプリ"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"今日の利用時間"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ブロック中（<xliff:g id="COUNT">%1$d</xliff:g>）"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"すべてのアプリ"</string>
-    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
-    <skip />
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# 分}other{# 分}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# 時間}other{# 時間}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"アプリを許可"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ブロック中"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"このアプリは、このデバイスではブロックされました。表示も使用もできません。"</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"このアプリをブロックすると、Android などの他のアプリが正しく動作しなくなる恐れがあります。このアプリはこのデバイスにプリインストールされているため削除できません。ブロックするには、このアプリを OFF にし、デバイスにアプリが表示されないようにします。"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"アプリをブロック"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"キャンセル"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"アプリの詳細"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ウェブ コンテンツ フィルタ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ウェブサイト フィルタ, サイトのブロック, ブラウザ フィルタ, 露骨な表現を含むサイトのブロック, サイトのフィルタ, 検索結果のブロック, 露骨な表現を含む検索結果のフィルタ, コンテンツの制限"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ウェブサイト"</string>
@@ -6458,12 +6518,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"すべて"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"ロック中"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"ロック解除中"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"SIM のセキュリティ"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"このデバイスから SIM を取り外したときに、SIM のロック解除に PIN を要求するように設定できます"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"[戻る]、[ホーム]、[最近]。"</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"[最近]、[ホーム]、[戻る]。"</string>
 </resources>

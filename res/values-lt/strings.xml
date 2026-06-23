@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"metrinė, imperinė, temperatūra, ūgis, svoris, atstumas, Celsijaus, Farenheito, svarai, kilogramai, kg, mylia, kilometras, coliai, centimetrai, metrai, matavimo vienetas"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"skaitmuo, skaitmenys, skaičius, skaičiai, numeravimo sistema"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"sekmadienis, pirmadienis, antradienis, trečiadienis, ketvirtadienis, penktadienis, šeštadienis, pirma diena"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"Tinkamumo nustatymai pagal regioną"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Nustatyti vienetus ir numerių nuostatas"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Leiskite programoms žinoti jūsų tinkamumo nustatymus pagal regioną, kad galėtų suasmeninti funkcijas."</string>
@@ -764,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Ekrano užrakto nustatymai"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Ekrano užrakto parinktys"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Ekrano užrakto parinktys"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Atrakinimas automatiškai patvirtinus"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Atrakinkite automatiškai įvedę tinkamą ne mažiau kaip šešių skaitmenų PIN kodą. Tai ne taip saugu kaip patvirtinimas palietus „Enter“."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Automatiškai patvirtinti tinkamą PIN kodą"</string>
@@ -1513,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Nepavyko įjungti SIM kortelės užrakto"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"Gerai"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Atšaukti"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM kortelės apsaugos nustatymai"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Reikalauti SIM kortelės PIN kodo"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Reikalauti „eSIM“ kortelės PIN kodo"</string>
@@ -1525,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM kortelė dabar apsaugota"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM kortelė apsaugota PIN kodu <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPIN kodą galite bet kada peržiūrėti SIM kortelės apsaugos nustatymuose."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Nepavyko gauti PIN kodo"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Reikalauti PIN kodo, kad būtų galima naudoti telefoną"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"„Android“ tvarko SIM kortelės PIN kodą"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Reikalauti PIN kodo, kad būtų galima naudoti telefoną"</string>
@@ -1546,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Įveskite SIM kortelės PIN kodą"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Pirmas SIM kortelės lizdas"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Antras SIM kortelės lizdas"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM kortelės PIN kodas nustatytas iš naujo į ankstesnį PIN kodą"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Naudoti „<xliff:g id="CARRIER">%1$s</xliff:g>“ mob. ryšio duomen.?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Naudojate „<xliff:g id="CARRIER2_0">%2$s</xliff:g>“ mobiliojo ryšio duomenims. Jei perjungsite į „<xliff:g id="CARRIER1">%1$s</xliff:g>“, „<xliff:g id="CARRIER2_1">%2$s</xliff:g>“ paslaugos nebebus naudojamos mobiliojo ryšio duomenims."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Naudoti „<xliff:g id="CARRIER">%1$s</xliff:g>“"</string>
@@ -1660,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Formatuoti šią saugyklą (<xliff:g id="NAME">^1</xliff:g>)?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Reikia formatuoti „<xliff:g id="NAME_0">^1</xliff:g>“, kad galėtumėte saugoti programas, failus ir mediją. \n\nFormatuojant bus ištrintas „<xliff:g id="NAME_1">^2</xliff:g>“ esantis turinys. Kad neprarastumėte turinio, sukurkite atsarginę jo kopiją kitoje „<xliff:g id="NAME_2">^3</xliff:g>“ ar kitame įrenginyje."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Šią „<xliff:g id="NAME_0">^1</xliff:g>“ reikia formatuoti, kad būtų galima joje saugoti nuotraukas, vaizdo įrašus, muziką ir kitą turinį. \n\nFormatuojant bus ištrinamas „<xliff:g id="NAME_1">^2</xliff:g>“ esantis turinys. Kad neprarastumėte turinio, sukurkite atsarginę jo kopiją kitoje „<xliff:g id="NAME_2">^3</xliff:g>“ ar kitame įrenginyje."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"Suformatuokite šį „<xliff:g id="NAME">^1</xliff:g>“, kad galėtumėte saugoti failus. \n\nFormatuojant bus ištrinti visi failai ir visi skaidiniai. Sukurkite atsarginę failų kopiją kitoje vietoje, kad jų neprarastumėte."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"Formatuoti: <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Perkelti turinį į saugyklą (<xliff:g id="NAME">^1</xliff:g>)?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Perkeliant:"</string>
@@ -2604,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Teksto kontrasto pagerinimas"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Didelio kontrasto tekstas pakeistas teksto kontūru. Galite jį įjungti skiltyje „<xliff:g id="SETTINGS">%1$s</xliff:g>“."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Eiti į „<xliff:g id="SETTINGS">%1$s</xliff:g>“"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Teksto kontūras"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Pridėkite juodos arba baltos spalvos foną aplink tekstą, kad padidintumėte kontrastą"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Automat. atnaujinti ekrano didinimą"</string>
@@ -2800,15 +2818,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Pritaikomumo spartieji klavišai"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Pritaikomumo mygtukas, spartusis garsumo klavišas"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Rodyti sparčiuosiuose nustatymuose"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Raudona-žalia, silpna žalia"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Raudona-žalia, silpna raudona"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Mėlyna, geltona"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Pilkumo tonas"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intensyvumas"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Nepasiekiama naudojant pilkumo tono režimą arba kai spalvų taisymas yra išjungtas"</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomalija"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalija"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalija"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Itin blanku"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Padaryti ekraną itin blankų"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Funkcijos „Itin blanku“ spartusis klavišas"</string>
@@ -3986,28 +4034,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Valdykite sistemos ir pranešimų piktogramas būsenos juostoje"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Rodyti padėjėjo tarpininką būsenos juostoje"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Leisti padėjėjo tarpininkui rodyti užduoties eigą ir naujinius būsenos juostoje"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Visi"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Tik prioritetiniai"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Nė vienas"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Rodyti visų pranešimų piktogramas"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Rodyti tik prioritetinius pranešimus"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Nerodyti pranešimų piktogramų"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Pranešimų piktogramos"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Sistemos piktogramos"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Rodyti akumuliatoriaus lygį"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Nutildyti"</string>
     <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Rodyti, kai įrenginys nutildytas"</string>
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibravimas"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Rodyti, kai įrenginys nustatytas vibruoti"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Pranešimų suvestinės"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Gauti trumpas ilgesnių pranešimų santraukas"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Naudoti pranešimų suvestines"</string>
@@ -4473,27 +4512,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"„Play Protect“ sertifikatas"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertifikuota"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nesertifikuota"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Šis įrenginys išlaikė „Android“ suderinamumo testavimą ir jame galima saugiai vykdyti programas iš „Google“ ir „Google Play“ parduotuvės."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Įrenginys nėra teikiamas su „Play Protect“ sertifikatu ir gali būti neapsaugotas nuo saugos grėsmių."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Versijos numeris"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plačiai platinama"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nenaudojama plačiai"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Įrenginyje esančią „Android“ versiją naudoja daug kitų įrenginių. Plačiai platinamos versijos dažniausiai būna saugios."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Jūsų konkrečios versijos „Android“ nebendrina daug įrenginių. Taip gali būti dėl naujausių programinės įrangos naujinių, tinkintos programinės įrangos arba senesnės įrenginio versijos. Atnaujinkite įrenginį, kad „Android“ versija būtų atnaujinta."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Paleidyklė"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Užrakinta"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atrakinta"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Užrakinta paleidyklė užtikrina, kad šiame įrenginyje būtų galima įkelti tik oficialią, pasirašytą operacinę sistemą."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Atrakinta paleidyklė leidžia įdiegti neoficialias operacinių sistemų versijas, kurios apeina paleidžiant naudojamas saugos patikras."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Paleidimo būsena"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Patvirtinta"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Patvirtinto operacinės sistemos paleidimo būsena nurodo oficialią ir nepakeistą operacinę sistemą, kuri padeda išvengti neteisėtų jos nustatymų pakeitimų."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Automatiškai pasirašyta"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Automatiškai pasirašyto operacinės sistemos paleidimo būsena nurodo operacinę sistemą, kuri buvo pasirašyta naudojant tinkintą raktą, o ne oficialų gamintojo raktą. Tai būdinga tinkintai programinei įrangai, kurią įdiegėte, bet gali kelti riziką, jei asmeniškai jos nepatvirtinote."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Nepatvirtinta"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Nepatvirtinto operacinės sistemos paleidimo būsena rodo, kad įrenginio paleidyklė yra atrakinta. Atrakinta paleidyklė leidžia modifikuoti sistemos programinę įrangą ir padidina duomenų riziką dėl saugos grėsmių."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nepavyko"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Nepavykusio operacinės sistemos paleidimo būsena rodo, kad įrenginio programinė įranga buvo pakeista arba su ja buvo manipuliuojama. Įrenginys gali būti paleistas neįprastai arba jūsų duomenys gali būti nesaugūs."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Patvirtinimas naudojant kitą įrenginį"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Patvirtinto operacinės sistemos paleidimo maiša"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Galite dar kartą patikrinti, ar „Android“ versija yra autentiška, naudodami patikimą antrą įrenginį."</string>
@@ -5755,7 +5812,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Reikalauti atrakinti, kad būtų galima naudoti sparčiuosius nustatymus"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Kad būtų išvengta neteisėtų pakeitimų, turite atrakinti įrenginį, kad galėtumėte naudoti bet kurį sparčiųjų nustatymų išklotinės elementą, išskyrus žibintuvėlį"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Kad būtų išvengta neteisėtų pakeitimų, turite atrakinti įrenginį, kad galėtumėte naudoti „Wi-Fi“, „Bluetooth“, mobiliojo ryšio duomenis ir lėktuvo režimą."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Bendraukite teksto pranešimais vykdydami skambutį"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6249,6 +6306,8 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Neseniai įdiegta"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Šiandien praleistas laikas"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Užblokuota (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Visos programos"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min.}one{# min.}few{# min.}many{# min.}other{# min.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# val.}one{# val.}few{# val.}many{# val.}other{# val.}}"</string>
@@ -6256,10 +6315,20 @@
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Leisti programą"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Užblokuota"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ši programa dabar užblokuota šiame įrenginyje. Jos negalima matyti ar naudoti."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jei užblokuosite šią programą, „Android“ ir kitos programos gali neveikti, kaip numatyta. Atminkite, kad negalite ištrinti šios programos, nes ji buvo iš anksto įdiegta šiame įrenginyje. Užblokavę išjungsite šią programą ir paslėpsite ją įrenginyje."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokuoti programą"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Atšaukti"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Išsami programos informacija"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Žiniatinklio turinio filtrai"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Svetainių filtrai, blokuojamos svetainės, naršyklės filtrai, blokuoti nepadoraus turinio svetaines, filtruoti svetaines, blokuoti paieškos rezultatus, filtruoti nepadoraus turinio paieškos rezultatus, turinio apribojimai"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Svetainės"</string>
@@ -6450,12 +6519,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Visos"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Užrakinta"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Neužrakinta"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"SIM kortelės sauga"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Galite nustatyti reikalavimą įvesti PIN kodą, norint atrakinti SIM kortelę, kai ji išimama iš šio įrenginio"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atgal, pagrindinis, naujausi."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Naujausi, pagrindinis, atgal."</string>
 </resources>

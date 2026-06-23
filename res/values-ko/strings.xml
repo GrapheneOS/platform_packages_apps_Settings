@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"미터법, 야드파운드법, 온도, 높이, 무게, 거리, 섭씨, 화씨, 파운드, 킬로그램, kg, 마일, 킬로미터, 인치, 센티미터, 미터, 단위"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"숫자, 자리, 번호, 수, 번호 지정 시스템"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"일요일, 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 첫째 날"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"지역 설정"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"단위 및 숫자 환경설정"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"앱 환경을 맞춤설정할 수 있도록 지역 설정을 알려주세요."</string>
@@ -643,12 +645,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"비공개 스페이스"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"비공개 앱을 잠그고 숨겨진 상태로 유지"</string>
     <string name="private_space_description" msgid="4059594203775816136">"숨기거나 잠글 수 있는 별도의 스페이스에 비공개 앱을 보관하세요."</string>
-    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
-    <skip />
-    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
-    <skip />
-    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
-    <skip />
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"관리자가 비공개 스페이스 생성을 허용해야 하며 프로필 생성 한도에 도달하지 않아야 합니다"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"관리자가 비공개 스페이스 생성을 사용 중지했습니다"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"비공개 스페이스 생성 한도에 도달했습니다"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"비공개 스페이스 잠금"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"기기를 잠금 해제하는 방식과 동일하게 비공개 스페이스를 잠금 해제하거나 다른 잠금 방식을 선택할 수 있습니다."</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"기기 화면 잠금 사용"</string>
@@ -767,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"화면 잠금 설정"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"화면 잠금 옵션"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"화면 잠금 옵션"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"잠금 해제 자동 확인"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"6자리 이상의 PIN을 정확하게 입력하면 자동으로 잠금 해제(Enter 키를 눌러 확인하는 방식보다는 다소 취약한 보안 설정)"</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"올바른 PIN 입력 여부 자동 확인"</string>
@@ -1516,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM 잠금을 사용 설정할 수 없음"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"확인"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"취소"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM 보호 설정"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN 필요"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN 필요"</string>
@@ -1528,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM이 보호됩니다"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM이 PIN(<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>)으로 보호됩니다.\n\nSIM 보호 설정에서 언제든지 PIN을 확인할 수 있습니다."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN을 가져올 수 없음"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"휴대전화를 사용하려면 PIN 필요"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN을 Android에서 관리함"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"휴대전화를 사용하려면 PIN 필요"</string>
@@ -1549,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PIN 입력"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"첫 번째 SIM 카드 슬롯"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"두 번째 SIM 카드 슬롯"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN이 이전 PIN으로 재설정됨"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"<xliff:g id="CARRIER">%1$s</xliff:g>의 모바일 데이터를 사용하시겠습니까?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"<xliff:g id="CARRIER2_0">%2$s</xliff:g> 모바일 데이터를 사용하고 있습니다. <xliff:g id="CARRIER1">%1$s</xliff:g>(으)로 전환하면 <xliff:g id="CARRIER2_1">%2$s</xliff:g> 모바일 데이터를 더 이상 사용하지 않게 됩니다."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> 사용"</string>
@@ -1663,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"<xliff:g id="NAME">^1</xliff:g>을(를) 포맷하시겠습니까?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"앱, 파일, 미디어를 저장하려면 <xliff:g id="NAME_0">^1</xliff:g>을(를) 포맷해야 합니다. \n\n포맷하면 <xliff:g id="NAME_1">^2</xliff:g>에 저장된 기존 콘텐츠가 삭제됩니다. 콘텐츠가 삭제되지 않도록 다른 <xliff:g id="NAME_2">^3</xliff:g> 또는 기기에 백업하세요."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"<xliff:g id="NAME_0">^1</xliff:g>에 사진, 동영상, 음악 등을 저장하려면 포맷해야 합니다. \n\n포맷하면 <xliff:g id="NAME_1">^2</xliff:g>에 저장된 기존 콘텐츠가 삭제됩니다. 콘텐츠가 삭제되지 않도록 다른 <xliff:g id="NAME_2">^3</xliff:g> 또는 기기에 백업하세요."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"파일을 저장하려면 이 <xliff:g id="NAME">^1</xliff:g>을(를) 포맷하세요. \n\n포맷하면 모든 파일과 파티션이 삭제됩니다. 손실되지 않도록 파일을 다른 위치에 백업하세요."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g> 포맷"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"콘텐츠를 <xliff:g id="NAME">^1</xliff:g>(으)로 이동하시겠습니까?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"이동할 때 유의사항:"</string>
@@ -2135,8 +2144,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"기기 언어를 변경할 수 있는 권한이 없습니다."</string>
     <string name="input_assistance" msgid="3437568284144952104">"도구"</string>
     <string name="system_language" msgid="1146762166579643257">"시스템 언어"</string>
-    <!-- no translation found for phone_language (7740501685031145455) -->
-    <skip />
+    <string name="phone_language" msgid="7740501685031145455">"언어"</string>
     <string name="show_password" msgid="7101900779571040117">"비밀번호 표시"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"입력할 때 잠깐 표시"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"터치 스크린에 비밀번호 표시"</string>
@@ -2608,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"텍스트 대비 개선"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"고대비 텍스트 기능이 윤곽선 있는 텍스트 기능으로 대체되었습니다. <xliff:g id="SETTINGS">%1$s</xliff:g>에서 이 기능을 사용 설정할 수 있습니다."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g> 앱으로 이동"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"윤곽선 텍스트"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"텍스트 주변에 검은색 또는 흰색 배경을 추가하여 대비 높이기"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"화면 확대 자동 업데이트"</string>
@@ -2804,15 +2818,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"접근성 바로가기"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"접근성 버튼, 볼륨 키 바로가기"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"빠른 설정에 표시"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"적녹색약, 녹색약"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"적녹색약, 적색약"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"청황색약"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"그레이 스케일"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"강도"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"그레이 스케일 모드에서나 색상 보정이 사용 중지된 경우 사용할 수 없습니다"</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"녹색약"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"적색약"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"청색약"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"더 어둡게"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"화면 더 어둡게 하기"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"더 어둡게 바로가기"</string>
@@ -3990,30 +4034,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"상태 표시줄에서 시스템 및 알림 아이콘 제어"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"상태 표시줄에 어시스턴트 에이전트 표시"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"어시스턴트 에이전트가 상태 표시줄에 작업 진행 상황 및 업데이트를 표시하도록 허용"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"모두"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"우선순위 알림만"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"없음"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"모든 알림 아이콘 표시"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"우선순위 알림만 표시"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"알림 아이콘 표시 안함"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"알림 아이콘"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"시스템 아이콘"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"배터리 잔량 표시"</string>
-    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
-    <skip />
-    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"음소거"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"기기가 음소거되었을 때 표시"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"진동"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"기기가 진동으로 설정된 경우 표시"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"알림 요약"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"긴 메시지의 요약을 빠르게 확인할 수 있습니다."</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"알림 요약 사용"</string>
@@ -4479,27 +4512,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 프로텍트 인증"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"인증됨"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"인증되지 않음"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"이 기기는 Android 호환성 테스트를 통과했으며, Google 및 Play 스토어의 앱을 안전하게 실행할 수 있습니다."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"기기가 Play 프로텍트 인증되지 않았으며 보안 위협으로부터 보호되지 않을 수 있습니다."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"빌드 번호"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"널리 배포됨"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"널리 사용되지 않음"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"지금 사용 중인 기기의 Android 버전이 다른 기기에서도 많이 사용되고 있습니다. 널리 배포된 빌드는 안전할 가능성이 높습니다."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"지금 사용 중인 Android 버전은 대다수의 기기에서 사용되지 않는 버전입니다. 이는 최근 소프트웨어 업데이트, 맞춤 소프트웨어 또는 기기의 이전 버전 때문일 수 있습니다. 기기를 업데이트하여 Android 버전을 최신 상태로 유지하세요."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"부트로더"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"잠김"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"잠금 해제됨"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"잠긴 부트로더를 사용하면 인증된 공식 운영체제만 이 기기에 로드할 수 있습니다."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"잠금 해제된 부트로더를 사용하면 비공식 버전의 운영체제를 설치할 수 있으며, 이 경우 부팅 중에 사용되는 보안 검사를 우회하게 됩니다."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"부팅 상태"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"자체 검사됨"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"자체 검사 부팅 상태는 설정에 대한 무단 변경을 방지하는 데 도움이 되는 공식적이고 수정되지 않은 운영체제를 나타냅니다."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"자체 서명됨"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"자체 서명된 부팅 상태는 공식 제조업체의 키가 아닌 커스텀 키로 서명된 운영체제를 나타냅니다. 사용자가 설치한 맞춤 소프트웨어에서는 흔하지만, 사용자가 직접 승인하지 않은 경우 위험할 수 있습니다."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"인증되지 않음"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"인증되지 않은 부팅 상태는 기기의 부트로더가 잠금 해제되어 있음을 나타냅니다. 잠금 해제된 부트로더는 시스템 소프트웨어가 개조되도록 허용하여 데이터를 더 큰 보안 위협에 처하게 만듭니다."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"실패"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"부팅 실패 상태는 기기 소프트웨어가 개조 또는 변조되었음을 나타냅니다. 기기가 정상적으로 시작되거나 데이터를 안전하게 보호하지 못할 수 있습니다."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"다른 기기로 확인"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"자체 검사 부팅 해시"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"신뢰할 수 있는 다른 기기를 사용하여 Android 버전이 정품인지 재확인할 수 있습니다"</string>
@@ -5759,7 +5810,8 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"빠른 설정을 사용하려면 잠금 해제 필요"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"무단 변경을 방지하기 위해 손전등을 제외한 다른 모든 빠른 설정 타일은 기기를 잠금 해제한 후에 사용할 수 있습니다"</string>
+    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
+    <skip />
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"통화 중에 텍스트로 소통할 수 있습니다"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6250,23 +6302,31 @@
     <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"이름"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"최근 설치됨"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"오늘 사용 시간"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"차단된 앱(<xliff:g id="COUNT">%1$d</xliff:g>개)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"모든 앱"</string>
-    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
-    <skip />
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{#분}other{#분}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{#시간}other{#시간}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"차단됨"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"이제 이 기기에서 이 앱이 차단되었습니다. 앱이 표시되거나 사용될 수 없습니다."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"이 앱을 차단하면 Android와 다른 앱이 제대로 작동하지 않을 수도 있습니다. 기기에 사전 설치된 앱이므로 이 앱을 삭제할 수 없습니다. 차단하면 이 앱이 사용 중지되고 기기에서 숨겨집니다."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"앱 차단"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"취소"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"앱 세부정보"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"웹사이트 필터, 사이트 차단, 브라우저 필터, 선정적인 사이트 차단, 사이트 필터링, 검색 결과 차단, 선정적인 검색 결과 필터링, 콘텐츠 제한"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"웹사이트"</string>
@@ -6457,12 +6517,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"모두"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"잠김"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"잠기지 않음"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"SIM 보안"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"이 기기에서 SIM이 분리되었을 때 SIM을 잠금 해제하려면 PIN 입력을 요구하도록 설정할 수 있습니다"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"뒤로, 홈, 최근 항목"</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"최근 항목, 홈, 뒤로"</string>
 </resources>
