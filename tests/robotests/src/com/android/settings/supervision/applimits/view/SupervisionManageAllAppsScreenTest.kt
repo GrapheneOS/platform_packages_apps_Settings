@@ -110,6 +110,19 @@ class SupervisionManageAllAppsScreenTest {
                 PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_BLOCKED).build(),
             isSystemApp = false,
         )
+    private val appD =
+        AppItemData(
+            appName = "App D",
+            icon = ColorDrawable(Color.YELLOW),
+            packageName = "com.app.d",
+            installationTime = Instant.parse("2026-01-04T00:00:00Z"),
+            policy =
+                PackageUsagePolicy.Builder("com.app.d", PackageUsagePolicy.TYPE_TIME_LIMIT)
+                    .setTimeLimit(Duration.ofMinutes(30))
+                    .build(),
+            isSystemApp = false,
+            usageDuration = Duration.ofMinutes(15),
+        )
 
     private val preferenceScreenCreator =
         object : SupervisionManageAllAppsScreen() {
@@ -145,7 +158,7 @@ class SupervisionManageAllAppsScreenTest {
                 listOf(android.content.pm.ResolveInfo())
         }
 
-        val apps = listOf(appB, appA, appC)
+        val apps = listOf(appB, appA, appC, appD)
         runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(apps) }
 
         val factory = ManageAllAppsViewModel.Factory(mockRepository)
@@ -201,13 +214,16 @@ class SupervisionManageAllAppsScreenTest {
 
         shadowOf(getMainLooper()).idle()
 
-        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(4)
+        // Default sort is TIME_SPENT_TODAY: B (2h), A (1.5h), D (15m), C (Blocked)
         assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App B")
         assertThat(preferenceGroup.getPreference(0).summary).isEqualTo("2 hr")
         assertThat(preferenceGroup.getPreference(1).title).isEqualTo("App A")
         assertThat(preferenceGroup.getPreference(1).summary).isEqualTo("1 hr 30 min")
-        assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App C")
-        assertThat(preferenceGroup.getPreference(2).summary)
+        assertThat(preferenceGroup.getPreference(2).title).isEqualTo("App D")
+        assertThat(preferenceGroup.getPreference(2).summary).isEqualTo("15 min")
+        assertThat(preferenceGroup.getPreference(3).title).isEqualTo("App C")
+        assertThat(preferenceGroup.getPreference(3).summary)
             .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
     }
 
@@ -227,10 +243,13 @@ class SupervisionManageAllAppsScreenTest {
 
         shadowOf(getMainLooper()).idle()
 
-        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(4)
+        // Assert on 'order' property because Robolectric PreferenceGroup does not dynamically
+        // re-order indices.
         assertThat(preferenceGroup.findPreference<Preference>(appA.packageName)?.order).isEqualTo(0)
         assertThat(preferenceGroup.findPreference<Preference>(appB.packageName)?.order).isEqualTo(1)
         assertThat(preferenceGroup.findPreference<Preference>(appC.packageName)?.order).isEqualTo(2)
+        assertThat(preferenceGroup.findPreference<Preference>(appD.packageName)?.order).isEqualTo(3)
     }
 
     @Test
@@ -249,10 +268,11 @@ class SupervisionManageAllAppsScreenTest {
 
         shadowOf(getMainLooper()).idle()
 
-        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
-        assertThat(preferenceGroup.findPreference<Preference>(appA.packageName)?.order).isEqualTo(0)
-        assertThat(preferenceGroup.findPreference<Preference>(appC.packageName)?.order).isEqualTo(1)
-        assertThat(preferenceGroup.findPreference<Preference>(appB.packageName)?.order).isEqualTo(2)
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(4)
+        assertThat(preferenceGroup.findPreference<Preference>(appD.packageName)?.order).isEqualTo(0)
+        assertThat(preferenceGroup.findPreference<Preference>(appA.packageName)?.order).isEqualTo(1)
+        assertThat(preferenceGroup.findPreference<Preference>(appC.packageName)?.order).isEqualTo(2)
+        assertThat(preferenceGroup.findPreference<Preference>(appB.packageName)?.order).isEqualTo(3)
     }
 
     @Test
@@ -271,7 +291,7 @@ class SupervisionManageAllAppsScreenTest {
 
         shadowOf(getMainLooper()).idle()
 
-        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(4)
 
         // Retrieve all preferences by key instead of index because Robolectric PreferenceGroup does
         // not dynamically re - order children indices when their 'order' changes (it retains the
@@ -279,8 +299,17 @@ class SupervisionManageAllAppsScreenTest {
         val preferenceA = preferenceGroup.findPreference<Preference>(appA.packageName)!!
         val preferenceB = preferenceGroup.findPreference<Preference>(appB.packageName)!!
         val preferenceC = preferenceGroup.findPreference<Preference>(appC.packageName)!!
+        val preferenceD = preferenceGroup.findPreference<Preference>(appD.packageName)!!
 
-        // App A is newest. It has usage duration, but sorted by recently installed, so date summary
+        // App D is newest. Date summary.
+        val expectedDateD =
+            DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+                .withZone(ZoneId.systemDefault())
+                .format(appD.installationTime)
+        assertThat(preferenceD.summary).isEqualTo(expectedDateD)
+
+        // App A is second newest. It has usage duration, but sorted by recently installed, so date
+        // summary
         // should take precedence.
         val expectedDateA =
             DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
@@ -394,11 +423,12 @@ class SupervisionManageAllAppsScreenTest {
 
         shadowOf(getMainLooper()).idle()
 
-        assertThat(preferenceGroup.preferenceCount).isEqualTo(3)
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(4)
 
         val preferenceA = preferenceGroup.findPreference<Preference>(appA.packageName)!!
         val preferenceB = preferenceGroup.findPreference<Preference>(appB.packageName)!!
         val preferenceC = preferenceGroup.findPreference<Preference>(appC.packageName)!!
+        val preferenceD = preferenceGroup.findPreference<Preference>(appD.packageName)!!
 
         // App A: 1 hr 30 min
         assertThat(preferenceA.summary).isEqualTo("1 hr 30 min")
@@ -409,6 +439,9 @@ class SupervisionManageAllAppsScreenTest {
         // App C: Blocked (Blocked summary should take precedence over usage duration)
         assertThat(preferenceC.summary)
             .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
+
+        // App D: 15 min
+        assertThat(preferenceD.summary).isEqualTo("15 min")
     }
 
     @Test
@@ -429,6 +462,26 @@ class SupervisionManageAllAppsScreenTest {
 
         assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
         assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App C")
+    }
+
+    @Test
+    fun onCreate_filterOptionWithLimits_showsOnlyAppsWithLimits() {
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        fragmentViewModel.setFilterOption(ManageAllAppsViewModel.FilterOption.WITH_LIMITS)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+        assertThat(preferenceGroup.getPreference(0).title).isEqualTo("App D")
     }
 
     @Test

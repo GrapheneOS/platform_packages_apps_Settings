@@ -76,9 +76,14 @@ class SupervisionManageAllAppsFilterSpinnerPreference(
 
             context.lifecycleScope.launch {
                 context.lifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                    viewModel.blockedAppsCount.collect { count ->
+                    viewModel.installedApps.collect { apps ->
                         val adapter = SettingsSpinnerAdapter<String>(prefContext)
-                        adapter.addAll(FilterOption.entries.map { it.getLabel(prefContext, count) })
+                        adapter.addAll(
+                            FilterOption.entries.map { option ->
+                                val count = option.filterFunction(apps).size
+                                option.getLabel(prefContext, count)
+                            }
+                        )
                         preference.setAdapter(adapter)
                     }
                 }

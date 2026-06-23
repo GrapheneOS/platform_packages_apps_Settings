@@ -31,7 +31,6 @@ import android.os.Looper.getMainLooper
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
-import android.util.Log
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
@@ -48,6 +47,7 @@ import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepos
 import com.android.settings.supervision.applimits.viewmodel.AppLimitEditorViewModel
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.utils.StringUtil
+import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.IntroPreference
 import com.android.settingslib.widget.SelectorWithWidgetPreference
 import com.google.common.truth.Truth.assertThat
@@ -314,10 +314,9 @@ class SupervisionAppLimitEditorScreenTest {
             viewModel.updateBlockingPolicy(true) // Set a pending change (Block)
             val pendingPolicy = viewModel.updatedPolicy!!
 
-            // Stub getPolicies to return the saved policy upon refresh to simulate a successful save
-            mockRepository.stub {
-                onBlocking { getPolicies() } doReturn listOf(pendingPolicy)
-            }
+            // Stub getPolicies to return the saved policy upon refresh to simulate a successful
+            // save
+            mockRepository.stub { onBlocking { getPolicies() } doReturn listOf(pendingPolicy) }
 
             // Start a real session to satisfy the active session check
             val controller = SupervisionSessionController.getInstance(context)
@@ -461,7 +460,7 @@ class SupervisionAppLimitEditorScreenTest {
     }
 
     @Test
-    fun onCreate_disablesSwitch_whenForceEnabled() {
+    fun onCreate_disablesSwitchAndLimitPreferences_whenForceEnabled() {
         mockInstalledApps(
             testPackageName,
             ColorDrawable(Color.RED),
@@ -469,18 +468,37 @@ class SupervisionAppLimitEditorScreenTest {
             canBeDisabled = false,
         )
         val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference = SelectorWithWidgetPreference(context)
+        val setLimitPreference = SelectorWithWidgetPreference(context)
+        val timePickerPreference = Preference(context)
         mockLifeCycleContext.stub {
             on {
                 findPreference<SwitchPreferenceCompat>(
                     SupervisionAppLimitEditorAllowSwitchPreference.KEY
                 )
             } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
+            } doReturn timePickerPreference
         }
 
         preferenceScreenCreator.onCreate(mockLifeCycleContext)
         shadowOf(getMainLooper()).idle()
 
         assertThat(switchPreference.isEnabled).isFalse()
+        assertThat(noLimitPreference.isEnabled).isFalse()
+        assertThat(setLimitPreference.isEnabled).isFalse()
+        assertThat(timePickerPreference.isEnabled).isFalse()
     }
 
     @Test
@@ -701,12 +719,14 @@ class SupervisionAppLimitEditorScreenTest {
     fun onLimitPreferenceClick_updatesCheckedStateAndPolicy() {
         mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
         val switchPreference = SwitchPreferenceCompat(context)
-        val noLimitPreference = SelectorWithWidgetPreference(context).apply {
-            key = SupervisionAppLimitEditorNoLimitPreference.KEY
-        }
-        val setLimitPreference = SelectorWithWidgetPreference(context).apply {
-            key = SupervisionAppLimitEditorSetLimitPreference.KEY
-        }
+        val noLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorNoLimitPreference.KEY
+            }
+        val setLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorSetLimitPreference.KEY
+            }
         mockLifeCycleContext.stub {
             on {
                 findPreference<SwitchPreferenceCompat>(
@@ -887,6 +907,31 @@ class SupervisionAppLimitEditorScreenTest {
             assertThat(updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_TIME_LIMIT)
             assertThat(updatedPolicy?.getTimeLimit()).isEqualTo(newLimit)
         }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun initPreferences_appCannotBeDisabled_updatesFooterTitle() {
+        mockInstalledApps(
+            testPackageName,
+            ColorDrawable(Color.RED),
+            testLabel,
+            canBeDisabled = false,
+        )
+        val footerPreference = FooterPreference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorFooterPreference.KEY)
+            } doReturn footerPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(footerPreference.title.toString())
+            .isEqualTo(
+                context.getString(R.string.supervision_app_limit_editor_restricted_app_footer_title)
+            )
     }
 
     private fun mockInstalledApps(

@@ -15572,6 +15572,8 @@
     <string name="supervision_manage_all_apps_sort_by_time_spent_today">Time spent today</string>
     <!-- Title for supervision app filter option to filter apps by blocked. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_filter_by_blocked">Blocked (<xliff:g id="count" example="3">%1$d</xliff:g>)</string>
+    <!-- Title for supervision app filter option to filter apps by limits. [CHAR LIMIT=30] -->
+    <string name="supervision_manage_all_apps_filter_by_limits">With limits (<xliff:g id="count" example="3">%1$d</xliff:g>)</string>
     <!-- Title for supervision app filter option to display all apps. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_filter_all_apps">All apps</string>
     <!-- Summary for app entry to indicate the daily usage duration in minutes [CHAR LIMIT=NONE] -->
@@ -15608,6 +15610,8 @@
     <string name="supervision_app_limit_editor_app_details_title">App details</string>
     <!-- Title for app limit editor footer [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_footer_title">Changes to these app settings apply only to this device</string>
+    <!-- Footer text displayed when the app cannot be blocked or limited because it is required by the system. [CHAR LIMIT=NONE] -->
+    <string name="supervision_app_limit_editor_restricted_app_footer_title">System apps are always available &amp; cannot have time limits or be blocked</string>
     <!-- Title for web content filters entry [CHAR LIMIT=60] [BACKUP_MESSAGE_ID=2412562442507104921] -->
     <string name="supervision_web_content_filters_title">Web content filters</string>
     <!-- Search keywords for web content filters entry [CHAR LIMIT=NONE] -->

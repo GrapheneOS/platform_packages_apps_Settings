@@ -64,9 +64,15 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
         val position: Int,
         val filterFunction: (List<AppItemData>) -> List<AppItemData>,
     ) {
-        ALL(0, { apps -> apps }) {
+        WITH_LIMITS(
+            0,
+            { apps -> apps.filter { it.policy?.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT } },
+        ) {
             override fun getLabel(context: Context, count: Int): String {
-                return context.getString(R.string.supervision_manage_all_apps_filter_all_apps)
+                return context.getString(
+                    R.string.supervision_manage_all_apps_filter_by_limits,
+                    count,
+                )
             }
         },
         BLOCKED(
@@ -78,6 +84,11 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
                     R.string.supervision_manage_all_apps_filter_by_blocked,
                     count,
                 )
+            }
+        },
+        ALL(2, { apps -> apps }) {
+            override fun getLabel(context: Context, count: Int): String {
+                return context.getString(R.string.supervision_manage_all_apps_filter_all_apps)
             }
         };
 
@@ -100,10 +111,6 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
             }
             .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
-    val blockedAppsCount: StateFlow<Int> =
-        _installedApps
-            .map { apps -> apps.count { it.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED } }
-            .stateIn(viewModelScope, SharingStarted.Eagerly, 0)
 
     var selectedPackageName: String? = null
 

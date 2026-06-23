@@ -75,7 +75,7 @@ class SupervisionManageAllAppsFilterSpinnerPreferenceTest {
             on { lifecycleScope } doReturn TestScope(UnconfinedTestDispatcher())
         }
 
-        // Mock repository to return some apps so blocked count is calculated
+        // Mock repository to return some apps so counts are calculated
         val appBlocked =
             AppItemData(
                 appName = "App Blocked",
@@ -90,7 +90,24 @@ class SupervisionManageAllAppsFilterSpinnerPreferenceTest {
                         .build(),
                 isSystemApp = false,
             )
-        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(listOf(appBlocked)) }
+        val appLimited =
+            AppItemData(
+                appName = "App Limit",
+                icon = null,
+                packageName = "com.app.limit",
+                installationTime = java.time.Instant.ofEpochMilli(2000L),
+                policy =
+                    android.app.supervision.PackageUsagePolicy.Builder(
+                            "com.app.limit",
+                            android.app.supervision.PackageUsagePolicy.TYPE_TIME_LIMIT,
+                        )
+                        .setTimeLimit(java.time.Duration.ofHours(1))
+                        .build(),
+                isSystemApp = false,
+            )
+        runBlocking {
+            whenever(mockRepository.loadInstalledApps()).thenReturn(listOf(appBlocked, appLimited))
+        }
 
         val factory = ManageAllAppsViewModel.Factory(mockRepository)
         fragmentViewModel =
@@ -126,11 +143,13 @@ class SupervisionManageAllAppsFilterSpinnerPreferenceTest {
         val adapter = spinner.adapter as? SettingsSpinnerAdapter<String>
 
         assertThat(adapter).isNotNull()
-        assertThat(adapter?.count).isEqualTo(2)
+        assertThat(adapter?.count).isEqualTo(3)
 
         assertThat(adapter?.getItem(0))
-            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_filter_all_apps))
+            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_filter_by_limits, 1))
         assertThat(adapter?.getItem(1))
             .isEqualTo(context.getString(R.string.supervision_manage_all_apps_filter_by_blocked, 1))
+        assertThat(adapter?.getItem(2))
+            .isEqualTo(context.getString(R.string.supervision_manage_all_apps_filter_all_apps))
     }
 }
