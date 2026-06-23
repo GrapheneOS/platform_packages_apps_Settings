@@ -216,6 +216,20 @@ open class SupervisionAppLimitEditorScreen :
                 it.isEnabled = false
             }
         }
+        val noLimitPreference =
+            context.findPreference<Preference>(SupervisionAppLimitEditorNoLimitPreference.KEY)
+        val setLimitPreference =
+            context.findPreference<Preference>(SupervisionAppLimitEditorSetLimitPreference.KEY)
+        val timePickerPreference =
+            context.findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
+        val footer =
+            context.findPreference<Preference>(SupervisionAppLimitEditorFooterPreference.KEY)
+        if (!fragmentViewModel.canBeDisabled) {
+            noLimitPreference?.isEnabled = false
+            setLimitPreference?.isEnabled = false
+            timePickerPreference?.isEnabled = false
+            footer?.setTitle(R.string.supervision_app_limit_editor_restricted_app_footer_title)
+        }
     }
 
     private fun updatePreferencesState(
