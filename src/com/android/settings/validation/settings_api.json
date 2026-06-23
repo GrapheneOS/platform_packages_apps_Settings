@@ -734,6 +734,16 @@
       ]
     },
     {
+      "screenKey": "gesture_navigation_demo",
+      "purpose": "Learn how to use gestures to navigate between screens on your phone and discover navigation best practices.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "This device must use the default display and have a valid activity to display the Gesture Navigation tutorial."
+      ]
+    },
+    {
       "screenKey": "gesture_navigation_settings_page",
       "purpose": "Allows users to configuring Gesture Navigation settings and access the Gesture Navigation Demo.",
       "parameters": [],
