@@ -23,7 +23,6 @@ import android.app.Application
 import android.app.TaskStackListener
 import android.content.Context
 import android.hardware.display.DisplayManager
-import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
@@ -44,7 +43,6 @@ import com.android.graphics.surfaceflinger.flags.Flags.FLAG_FORCE_SLOWER_FOLLOWE
 import com.android.graphics.surfaceflinger.flags.Flags.FLAG_SYNCED_RESOLUTION_SWITCH
 import com.android.settings.RestrictedListPreference
 import com.android.settings.connecteddevice.display.SelectedDisplayPreferenceFragment.PrefInfo
-import com.android.settings.flags.Flags.FLAG_ENABLE_RESOLUTION_REFRESH_RATE_SETTING
 import com.android.settings.testutils.InstantTaskExecutorRule
 import com.android.settingslib.RestrictedSwitchPreference
 import com.android.window.flags.Flags.FLAG_ENABLE_USER_PREFERRED_HDR_MODE
@@ -283,7 +281,6 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
 
     @Test
     @EnableFlags(
-        FLAG_ENABLE_RESOLUTION_REFRESH_RATE_SETTING,
         FLAG_FOLLOWER_ARBITRARY_REFRESH_RATE_SELECTION_PLATFORM,
         FLAG_FOLLOWER_DISPLAY_BACKPRESSURE_PLATFORM,
         FLAG_FORCE_SLOWER_FOLLOWER_GPU_COMPOSITION_PLATFORM,
@@ -481,22 +478,6 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
                 Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY,
             )
         assertThat(valueAfterToggleOff).isEqualTo(0)
-    }
-
-    @Test
-    @DisableFlags(FLAG_ENABLE_RESOLUTION_REFRESH_RATE_SETTING)
-    fun testExternalDisplaySelected_resolutionRefreshRateFlagDisabled_showsOnlyResolution() {
-        // Setup: Do NOT enable FLAG_ENABLE_RESOLUTION_REFRESH_RATE_SETTING
-        fragment = initFragment()
-        val display = mDisplays.first { it.id == EXTERNAL_DISPLAY_ID }
-        viewModel.updateSelectedDisplay(display.id)
-
-        val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
-        val resolutionPref = category.findPreference<Preference>(PrefInfo.DISPLAY_RESOLUTION.key)!!
-
-        val expectedSummary = "${display.mode?.physicalWidth} x ${display.mode?.physicalHeight}"
-        assertThat(resolutionPref.summary.toString()).isEqualTo(expectedSummary)
-        assertThat(resolutionPref.summary.toString()).doesNotContain("Hz")
     }
 
     private fun setMirroringMode(enable: Boolean) {

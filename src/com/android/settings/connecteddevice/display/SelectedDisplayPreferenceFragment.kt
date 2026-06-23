@@ -87,13 +87,7 @@ open class SelectedDisplayPreferenceFragment(
                 putInt(ExternalDisplaySettingsConfiguration.DISPLAY_ID_ARG, displayId)
             }
         SubSettingLauncher(requireContext())
-            .setDestination(
-                if (ConnectedDisplayInjector.isRefreshRateFlagsEnabled()) {
-                    ResolutionRefreshRatePreferenceFragment::class.java.name
-                } else {
-                    ResolutionPreferenceFragment::class.java.name
-                }
-            )
+            .setDestination(ResolutionRefreshRatePreferenceFragment::class.java.name)
             .setArguments(args)
             .setSourceMetricsCategory(metricsCategory)
             .launch()
