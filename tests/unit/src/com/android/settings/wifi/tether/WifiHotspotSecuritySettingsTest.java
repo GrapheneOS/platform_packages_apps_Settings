@@ -34,6 +34,7 @@ import static org.mockito.Mockito.when;
 
 import androidx.test.platform.app.InstrumentationRegistry;
 
+import com.android.settingslib.RestrictedSelectorWithWidgetPreference;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
 import org.junit.Before;
@@ -52,13 +53,13 @@ public class WifiHotspotSecuritySettingsTest {
     @Mock
     WifiHotspotSecurityViewModel mViewModel;
     @Mock
-    SelectorWithWidgetPreference mRadioButtonWpa3;
+    RestrictedSelectorWithWidgetPreference mRadioButtonWpa3;
     @Mock
-    SelectorWithWidgetPreference mRadioButtonWpa2Wpa3;
+    RestrictedSelectorWithWidgetPreference mRadioButtonWpa2Wpa3;
     @Mock
-    SelectorWithWidgetPreference mRadioButtonWpa2;
+    RestrictedSelectorWithWidgetPreference mRadioButtonWpa2;
     @Mock
-    SelectorWithWidgetPreference mRadioButtonNone;
+    RestrictedSelectorWithWidgetPreference mRadioButtonNone;
 
     Map<Integer, WifiHotspotSecurityViewModel.ViewItem> mViewItemMap = new HashMap<>();
     WifiHotspotSecurityViewModel.ViewItem mViewItemWpa3 =

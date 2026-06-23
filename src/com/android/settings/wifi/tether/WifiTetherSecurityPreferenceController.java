@@ -16,6 +16,10 @@
 
 package com.android.settings.wifi.tether;
 
+import static android.app.admin.flags.Flags.policyStreamlining;
+import static android.app.admin.flags.Flags.policyStreamliningSubscriptions;
+import static android.app.admin.flags.Flags.policyStreamliningWifiTetheringMinimumSecurityLevel;
+
 import android.content.Context;
 import android.net.wifi.SoftApCapability;
 import android.net.wifi.SoftApConfiguration;
@@ -28,7 +32,10 @@ import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
+import com.android.settings.RestrictedListPreference;
 import com.android.settings.overlay.FeatureFactory;
+import com.android.settingslib.RestrictedLockUtils;
+import com.android.settingslib.RestrictedLockUtilsInternal;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
@@ -90,13 +97,29 @@ public class WifiTetherSecurityPreferenceController extends WifiTetherBasePrefer
         if (mPreference == null) {
             return;
         }
-        final ListPreference preference = (ListPreference) mPreference;
+        final RestrictedListPreference preference = (RestrictedListPreference) mPreference;
+        preference.clearRestrictedItems();
         // If the device is not support WPA3 then remove the WPA3 options.
         if (!mIsWpa3Supported && mSecurityMap.keySet()
                 .removeIf(key -> key > SoftApConfiguration.SECURITY_TYPE_WPA2_PSK)) {
             preference.setEntries(mSecurityMap.values().stream().toArray(CharSequence[]::new));
             preference.setEntryValues(mSecurityMap.keySet().stream().map(i -> Integer.toString(i))
                     .toArray(CharSequence[]::new));
+        }
+
+        if (policyStreamlining()
+                && policyStreamliningSubscriptions()
+                && policyStreamliningWifiTetheringMinimumSecurityLevel()) {
+            for (Map.Entry<Integer, String> entry : mSecurityMap.entrySet()) {
+                int secType = entry.getKey();
+                RestrictedLockUtils.EnforcedAdmin admin =
+                        RestrictedLockUtilsInternal.checkIfWifiTetheringSecurityLevelIsRestricted(
+                                mContext, secType);
+                if (admin != null) {
+                    preference.addRestrictedItem(new RestrictedListPreference.RestrictedItem(
+                            entry.getValue(), Integer.toString(secType), admin));
+                }
+            }
         }
 
         final int securityType = mWifiManager.getSoftApConfiguration().getSecurityType();
