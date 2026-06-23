@@ -31,6 +31,7 @@ import static org.mockito.Mockito.when;
 import android.content.Context;
 import android.view.WindowInsets;
 
+import androidx.preference.Preference;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.settings.R;
@@ -143,5 +144,91 @@ public class TopLevelSettingsTest {
         mSettings.setHighlightPreferenceKey(PREF_KEY_SUPPORT);
 
         verify(mHighlightMixin).setHighlightPreferenceKey(null);
+    }
+
+    @Test
+    public void isSecondaryPaneCurrent_noActivity_returnsFalse() {
+        final Preference pref = new Preference(mContext);
+        pref.setFragment("target_fragment");
+
+        final boolean isCurrent = mSettings.isSecondaryPaneCurrent(pref);
+
+        assertThat(isCurrent).isFalse();
+    }
+
+    @Test
+    public void isSecondaryPaneCurrent_finishingActivity_returnsFalse() {
+        final Preference pref = new Preference(mContext);
+        pref.setFragment("target_fragment");
+        final android.app.Activity mockActivity = mock(android.app.Activity.class);
+        when(mockActivity.isFinishing()).thenReturn(true);
+        org.robolectric.util.ReflectionHelpers.setField(mSettings,
+                "mCurrentSecondaryPaneActivity", mockActivity);
+
+        final boolean isCurrent = mSettings.isSecondaryPaneCurrent(pref);
+
+        assertThat(isCurrent).isFalse();
+    }
+
+    @Test
+    public void isSecondaryPaneCurrent_intentMatches_returnsTrue() {
+        final Preference pref = new Preference(mContext);
+        pref.setIntent(new android.content.Intent("some_action"));
+        final android.app.Activity mockActivity = mock(android.app.Activity.class);
+        when(mockActivity.getIntent()).thenReturn(new android.content.Intent("some_action"));
+        org.robolectric.util.ReflectionHelpers.setField(mSettings,
+                "mCurrentSecondaryPaneActivity", mockActivity);
+
+        final boolean isCurrent = mSettings.isSecondaryPaneCurrent(pref);
+
+        assertThat(isCurrent).isTrue();
+    }
+
+    @Test
+    public void isSecondaryPaneCurrent_intentMismatch_returnsFalse() {
+        final Preference pref = new Preference(mContext);
+        pref.setIntent(new android.content.Intent("some_action"));
+        final android.app.Activity mockActivity = mock(android.app.Activity.class);
+        when(mockActivity.getIntent()).thenReturn(new android.content.Intent("different_action"));
+        org.robolectric.util.ReflectionHelpers.setField(mSettings,
+                "mCurrentSecondaryPaneActivity", mockActivity);
+
+        final boolean isCurrent = mSettings.isSecondaryPaneCurrent(pref);
+
+        assertThat(isCurrent).isFalse();
+    }
+
+    @Test
+    public void isSecondaryPaneCurrent_fragmentMatches_returnsTrue() {
+        final Preference pref = new Preference(mContext);
+        pref.setFragment("target_fragment");
+        final android.app.Activity mockActivity = mock(android.app.Activity.class);
+        final android.content.Intent mIntent = new android.content.Intent();
+        mIntent.putExtra(com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT,
+                "target_fragment");
+        when(mockActivity.getIntent()).thenReturn(mIntent);
+        org.robolectric.util.ReflectionHelpers.setField(mSettings,
+                "mCurrentSecondaryPaneActivity", mockActivity);
+
+        final boolean isCurrent = mSettings.isSecondaryPaneCurrent(pref);
+
+        assertThat(isCurrent).isTrue();
+    }
+
+    @Test
+    public void isSecondaryPaneCurrent_fragmentMismatch_returnsFalse() {
+        final Preference pref = new Preference(mContext);
+        pref.setFragment("target_fragment");
+        final android.app.Activity mockActivity = mock(android.app.Activity.class);
+        final android.content.Intent mIntent = new android.content.Intent();
+        mIntent.putExtra(com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT,
+                "different_fragment");
+        when(mockActivity.getIntent()).thenReturn(mIntent);
+        org.robolectric.util.ReflectionHelpers.setField(mSettings,
+                "mCurrentSecondaryPaneActivity", mockActivity);
+
+        final boolean isCurrent = mSettings.isSecondaryPaneCurrent(pref);
+
+        assertThat(isCurrent).isFalse();
     }
 }

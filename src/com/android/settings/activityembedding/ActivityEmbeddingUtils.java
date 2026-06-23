@@ -146,7 +146,7 @@ public class ActivityEmbeddingUtils {
 
     /** Whether to enable search in primary pane of a two-pane layout. */
     public static boolean isSearchInPrimaryPaneEnabled(Context context) {
-        return Flags.enableSearchInPrimaryPane() &&
+        return Flags.enableSearchInPrimaryPane() && isEmbeddingActivityEnabled(context) &&
             context.getResources().getBoolean(R.bool.config_enable_search_in_primary_pane);
     }
 }
