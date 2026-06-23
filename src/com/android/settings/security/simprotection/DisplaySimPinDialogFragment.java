@@ -18,7 +18,13 @@ package com.android.settings.security.simprotection;
 
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
+import android.content.Context;
 import android.os.Bundle;
+import android.os.CancellationSignal;
+import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
+import android.text.TextUtils;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.Button;
@@ -27,6 +33,13 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AlertDialog;
+import androidx.core.content.ContextCompat;
+import androidx.credentials.CreateCredentialResponse;
+import androidx.credentials.CreatePasswordRequest;
+import androidx.credentials.CredentialManager;
+import androidx.credentials.CredentialManagerCallback;
+import androidx.credentials.exceptions.CreateCredentialException;
+import androidx.credentials.exceptions.CreateCredentialNoCreateOptionException;
 
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
@@ -36,15 +49,34 @@ import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
  * SIM on other devices).
  */
 public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
+    private static final String TAG = "DisplaySimPinDialog";
+
+    private static final String ARG_TITLE = "title";
+    private static final String ARG_MESSAGE = "message";
+    private static final String ARG_PIN = "pin";
+    private static final String ARG_SUBSCRIPTION_ID = "subscription_id";
+
+    /**
+     * The number of characters to extract from the end of the SIM's ICCID
+     * to append to the generated username.
+     */
+    private static final int ICCID_SUFFIX_LENGTH = 4;
+
     private String mTitle;
     private String mMessage;
+    private String mPin;
+    private int mSubscriptionId;
 
-    static DisplaySimPinDialogFragment newInstance(String title, String message) {
+    static DisplaySimPinDialogFragment newInstance(String title, String message,
+                                                   @Nullable String pin,
+                                                   int subscriptionId) {
         DisplaySimPinDialogFragment f = new DisplaySimPinDialogFragment();
 
         Bundle args = new Bundle();
-        args.putString("title", title);
-        args.putString("message", message);
+        args.putString(ARG_TITLE, title);
+        args.putString(ARG_MESSAGE, message);
+        args.putString(ARG_PIN, pin);
+        args.putInt(ARG_SUBSCRIPTION_ID, subscriptionId);
         f.setArguments(args);
 
         return f;
@@ -55,8 +87,11 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         super.onCreate(savedInstanceState);
 
         Bundle args = getArguments();
-        mTitle = args.getString("title");
-        mMessage = args.getString("message");
+        mTitle = args.getString(ARG_TITLE);
+        mMessage = args.getString(ARG_MESSAGE);
+        mPin = args.getString(ARG_PIN);
+        mSubscriptionId = args.getInt(ARG_SUBSCRIPTION_ID,
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
     }
 
     @Override
@@ -71,6 +106,14 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
         messageView.setText(mMessage);
         okButton.setOnClickListener(v -> dismiss());
 
+        Button saveToCredManButton = view.findViewById(R.id.save_to_credential_manager_button);
+        if (!TextUtils.isEmpty(mPin)) {
+            saveToCredManButton.setOnClickListener(v -> savePinToCredentialManager());
+            saveToCredManButton.setVisibility(View.VISIBLE);
+        } else {
+            saveToCredManButton.setVisibility(View.GONE);
+        }
+
         return new AlertDialog.Builder(requireActivity())
                 .setView(view)
                 .setCancelable(false)
@@ -80,5 +123,84 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     @Override
     public int getMetricsCategory() {
         return SettingsEnums.AUTOMATIC_SIM_PIN_MANAGEMENT;
+    }
+
+    private void savePinToCredentialManager() {
+        if (getActivity() == null) return;
+
+        CredentialManager credentialManager = CredentialManager.create(requireContext());
+
+        String username = getSimUsername(requireContext(), mSubscriptionId);
+        CreatePasswordRequest createPasswordRequest = new CreatePasswordRequest(username, mPin);
+
+        credentialManager.createCredentialAsync(
+                getActivity(),
+                createPasswordRequest,
+                new CancellationSignal(),
+                ContextCompat.getMainExecutor(requireContext()),
+                new CredentialManagerCallback<>() {
+                    @Override
+                    public void onResult(CreateCredentialResponse result) {
+                        Log.d(TAG, "Successfully saved SIM PIN to Credential Manager.");
+                        dismissSafely();
+                    }
+
+                    @Override
+                    public void onError(CreateCredentialException e) {
+                        if (e instanceof CreateCredentialNoCreateOptionException) {
+                            Log.w(TAG, "No credential manager available to save the PIN.");
+                        } else {
+                            Log.e(TAG, "Failed to save SIM PIN to Credential Manager.", e);
+                        }
+                        dismissSafely();
+                    }
+                }
+        );
+    }
+
+    private void dismissSafely() {
+        if (isAdded()) {
+            dismissAllowingStateLoss();
+        }
+    }
+
+    private String getSimUsername(Context context, int subscriptionId) {
+        SubscriptionManager subscriptionManager = context.getSystemService(
+                SubscriptionManager.class);
+        if (subscriptionManager == null) {
+            return context.getString(R.string.sim_editor_title);
+        }
+
+        SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subscriptionId);
+
+        String usernameSuffix = context.getString(R.string.sim_credential_manager_username_suffix);
+        int slotIndex = (info != null) ? info.getSimSlotIndex() : 0;
+        CharSequence baseName =
+                AutoManagedSimPinHelper.getSubscriptionName(context, info, slotIndex);
+
+        String iccidSuffix = getIccidSuffix(info);
+
+        if (!TextUtils.isEmpty(iccidSuffix)) {
+            return baseName.toString() + " - " + iccidSuffix + " " + usernameSuffix;
+        } else {
+            return baseName.toString() + " " + usernameSuffix;
+        }
+    }
+
+    private String getIccidSuffix(@Nullable SubscriptionInfo info) {
+        if (info == null) {
+            return "";
+        }
+
+        String iccid = info.getIccId();
+        if (TextUtils.isEmpty(iccid)) {
+            return "";
+        }
+
+        if (iccid.length() <= ICCID_SUFFIX_LENGTH) {
+            return iccid;
+        }
+
+        return iccid.substring(iccid.length() - ICCID_SUFFIX_LENGTH);
     }
 }

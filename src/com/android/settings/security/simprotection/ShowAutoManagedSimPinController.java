@@ -167,7 +167,7 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
             String message = mContext.getString(
                     R.string.sim_view_platform_managed_pin_value, result);
             DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(title, message);
+                    DisplaySimPinDialogFragment.newInstance(title, message, result, mSubId);
 
             if (mFragment != null) {
                 df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
@@ -182,7 +182,8 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
                     R.string.sim_view_platform_managed_pin_title, getCarrierName());
             String message = mContext.getString(R.string.sim_platform_managed_pin_failure);
             DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(title, message);
+                    DisplaySimPinDialogFragment.newInstance(
+                            title, message, /* pin= */ null, mSubId);
             if (mFragment != null) {
                 df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
             }
