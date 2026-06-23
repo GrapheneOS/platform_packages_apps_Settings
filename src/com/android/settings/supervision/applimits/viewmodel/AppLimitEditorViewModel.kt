@@ -21,9 +21,13 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
+import java.time.Duration
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 /** ViewModel for managing the state of the app limit editor screen. */
@@ -35,7 +39,37 @@ class AppLimitEditorViewModel(
     private val _appItem = MutableStateFlow<AppItemData?>(null)
     val appItem: StateFlow<AppItemData?> = _appItem.asStateFlow()
 
-    var updatedPolicy: PackageUsagePolicy? = null
+    private val _isAppAllowed =
+        MutableStateFlow(policy == null || policy.getType() != PackageUsagePolicy.TYPE_BLOCKED)
+    val isAppAllowed: StateFlow<Boolean> = _isAppAllowed.asStateFlow()
+
+    private val _isTimeLimitEnabled =
+        MutableStateFlow(policy?.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT)
+    val isTimeLimitEnabled: StateFlow<Boolean> = _isTimeLimitEnabled.asStateFlow()
+
+    private val _timeLimit = MutableStateFlow(policy?.getTimeLimit() ?: Duration.ofMinutes(15))
+    val timeLimit: StateFlow<Duration> = _timeLimit.asStateFlow()
+
+    // Derived State Flow representing the pending policy (null if no change from original)
+    val updatedPolicyFlow: StateFlow<PackageUsagePolicy?> =
+        combine(_isAppAllowed, _isTimeLimitEnabled, _timeLimit, appItem) {
+                allowed,
+                limitEnabled,
+                limit,
+                item ->
+                if (item == null) {
+                    null // No changes possible if data is still loading
+                } else {
+                    val currentPolicy = constructPolicy(allowed, limitEnabled, limit, item.policy)
+                    val originalPolicy = item.policy
+                    if (isPolicyIdentical(currentPolicy, originalPolicy)) null else currentPolicy
+                }
+            }
+            .stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
+    val updatedPolicy: PackageUsagePolicy?
+        get() = updatedPolicyFlow.value
+
     var canBeDisabled: Boolean = true
 
     init {
@@ -46,20 +80,17 @@ class AppLimitEditorViewModel(
     }
 
     fun updateBlockingPolicy(isBlocked: Boolean) {
-        val originalAppItem = appItem.value ?: return
-        val originalPolicy = originalAppItem.policy
-        val originalPolicyType = originalPolicy?.getType() ?: PackageUsagePolicy.TYPE_ALLOWED
-        val updatedPolicyType =
-            if (isBlocked) PackageUsagePolicy.TYPE_BLOCKED else PackageUsagePolicy.TYPE_ALLOWED
+        _isAppAllowed.value = !isBlocked
+    }
 
-        if (originalPolicyType == updatedPolicyType) {
-            updatedPolicy = null
-        } else {
-            val builder = PackageUsagePolicy.Builder(originalAppItem.packageName, updatedPolicyType)
-            if (originalPolicy != null) {
-                builder.setVersion(originalPolicy.version)
+    fun updateLimitPolicy(limitType: Int, timeLimit: Duration? = null) {
+        if (limitType == PackageUsagePolicy.TYPE_TIME_LIMIT) {
+            _isTimeLimitEnabled.value = true
+            if (timeLimit != null) {
+                _timeLimit.value = timeLimit
             }
-            updatedPolicy = builder.build()
+        } else if (limitType == PackageUsagePolicy.TYPE_ALLOWED) {
+            _isTimeLimitEnabled.value = false
         }
     }
 
@@ -72,6 +103,45 @@ class AppLimitEditorViewModel(
             val policy = policies.firstOrNull { it.getPackageName() == packageName }
             _appItem.value = _appItem.value?.copy(policy = policy)
         }
+    }
+
+    private fun constructPolicy(
+        allowed: Boolean,
+        limitEnabled: Boolean,
+        limit: Duration,
+        originalPolicy: PackageUsagePolicy?,
+    ): PackageUsagePolicy {
+        val type =
+            if (!allowed) {
+                PackageUsagePolicy.TYPE_BLOCKED
+            } else if (limitEnabled) {
+                PackageUsagePolicy.TYPE_TIME_LIMIT
+            } else {
+                PackageUsagePolicy.TYPE_ALLOWED
+            }
+        val builder = PackageUsagePolicy.Builder(packageName, type)
+        if (originalPolicy != null) {
+            builder.setVersion(originalPolicy.version)
+        }
+        if (type == PackageUsagePolicy.TYPE_TIME_LIMIT) {
+            builder.setTimeLimit(limit)
+        }
+        return builder.build()
+    }
+
+    private fun isPolicyIdentical(
+        currentPolicy: PackageUsagePolicy,
+        originalPolicy: PackageUsagePolicy?,
+    ): Boolean {
+        if (originalPolicy == null) {
+            // If original was null (default Allowed), then currentPolicy is identical if it is TYPE_ALLOWED
+            return currentPolicy.getType() == PackageUsagePolicy.TYPE_ALLOWED
+        }
+        if (currentPolicy.getType() != originalPolicy.getType()) return false
+        if (currentPolicy.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT) {
+            return currentPolicy.getTimeLimit() == originalPolicy.getTimeLimit()
+        }
+        return true
     }
 
     class Factory(

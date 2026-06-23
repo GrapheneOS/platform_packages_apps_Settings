@@ -31,6 +31,7 @@ import android.os.Looper.getMainLooper
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import android.util.Log
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
@@ -46,8 +47,11 @@ import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.viewmodel.AppLimitEditorViewModel
 import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.utils.StringUtil
 import com.android.settingslib.widget.IntroPreference
+import com.android.settingslib.widget.SelectorWithWidgetPreference
 import com.google.common.truth.Truth.assertThat
+import java.time.Duration
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.collect
@@ -307,17 +311,24 @@ class SupervisionAppLimitEditorScreenTest {
             // Subscribe to the flow so it performs mapping
             val job = launch { viewModel.appItem.collect {} }
 
-            viewModel.updateBlockingPolicy(true) // Set a pending change
+            viewModel.updateBlockingPolicy(true) // Set a pending change (Block)
             val pendingPolicy = viewModel.updatedPolicy!!
+
+            // Stub getPolicies to return the saved policy upon refresh to simulate a successful save
+            mockRepository.stub {
+                onBlocking { getPolicies() } doReturn listOf(pendingPolicy)
+            }
 
             // Start a real session to satisfy the active session check
             val controller = SupervisionSessionController.getInstance(context)
             controller.startSession(0, SupervisionSessionController.SUPERVISION_AUTH_SESSION_KEY)
 
             preferenceScreenCreator.onPause(mockLifeCycleContext)
+            // Wait for the async save and refresh coroutine to complete
+            shadowOf(getMainLooper()).idle()
 
             verify(mockRepository).setPolicy(pendingPolicy)
-            // Verify pending policy is cleared to avoid double-saves
+            // Verify pending policy is reactively cleared to null after successful save & refresh
             assertThat(viewModel.updatedPolicy).isNull()
 
             job.cancel()
@@ -365,12 +376,14 @@ class SupervisionAppLimitEditorScreenTest {
 
     @Test
     fun onCreate_updatesSwitchPreference_whenPolicyIsBlocked() {
-        mockInstalledApps(
-            testPackageName,
-            ColorDrawable(Color.RED),
-            testLabel,
-            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build(),
-        )
+        val blockedPolicy =
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build()
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, blockedPolicy)
+        testFragment.arguments =
+            android.os.Bundle().apply {
+                putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, blockedPolicy)
+            }
         val switchPreference =
             SupervisionAppLimitEditorAllowSwitchPreference().createWidget(context)
                 as SwitchPreferenceCompat
@@ -544,6 +557,336 @@ class SupervisionAppLimitEditorScreenTest {
         assertThat(switchPreference.summaryOff)
             .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
         assertThat(blockedTextPreference.isVisible).isTrue()
+    }
+
+    @Test
+    fun onCreate_updatesLimitPreferences_whenAllowedAndNoLimit() {
+        mockInstalledApps(
+            testPackageName,
+            ColorDrawable(Color.RED),
+            testLabel,
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED).build(),
+        )
+        val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference = SelectorWithWidgetPreference(context)
+        val setLimitPreference = SelectorWithWidgetPreference(context)
+        val categoryPreference = Preference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorScreen.TIME_LIMIT_CATEGORY_KEY)
+            } doReturn categoryPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isChecked).isTrue()
+        assertThat(categoryPreference.isVisible).isTrue()
+        assertThat(noLimitPreference.isChecked).isTrue()
+        assertThat(noLimitPreference.isVisible).isTrue()
+        assertThat(setLimitPreference.isChecked).isFalse()
+        assertThat(setLimitPreference.isVisible).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onCreate_updatesLimitPreferences_whenAllowedAndSetLimit() {
+        val limitPolicy =
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_TIME_LIMIT)
+                .setTimeLimit(java.time.Duration.ofHours(2))
+                .build()
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, limitPolicy)
+        testFragment.arguments =
+            android.os.Bundle().apply {
+                putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, limitPolicy)
+            }
+        val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference = SelectorWithWidgetPreference(context)
+        val setLimitPreference = SelectorWithWidgetPreference(context)
+        val categoryPreference = Preference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorScreen.TIME_LIMIT_CATEGORY_KEY)
+            } doReturn categoryPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isChecked).isTrue()
+        assertThat(categoryPreference.isVisible).isTrue()
+        assertThat(noLimitPreference.isChecked).isFalse()
+        assertThat(noLimitPreference.isVisible).isTrue()
+        assertThat(setLimitPreference.isChecked).isTrue()
+        assertThat(setLimitPreference.isVisible).isTrue()
+    }
+
+    @Test
+    fun onCreate_updatesLimitPreferences_whenBlocked() {
+        val blockedPolicy =
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_BLOCKED).build()
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, blockedPolicy)
+        testFragment.arguments =
+            android.os.Bundle().apply {
+                putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, blockedPolicy)
+            }
+        val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference = SelectorWithWidgetPreference(context)
+        val setLimitPreference = SelectorWithWidgetPreference(context)
+        val categoryPreference = Preference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorScreen.TIME_LIMIT_CATEGORY_KEY)
+            } doReturn categoryPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(switchPreference.isChecked).isFalse()
+        assertThat(categoryPreference.isVisible).isFalse()
+        assertThat(noLimitPreference.isVisible).isFalse()
+        assertThat(setLimitPreference.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onLimitPreferenceClick_updatesCheckedStateAndPolicy() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference = SelectorWithWidgetPreference(context).apply {
+            key = SupervisionAppLimitEditorNoLimitPreference.KEY
+        }
+        val setLimitPreference = SelectorWithWidgetPreference(context).apply {
+            key = SupervisionAppLimitEditorSetLimitPreference.KEY
+        }
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        // Initial state: No limit is checked
+        assertThat(noLimitPreference.isChecked).isTrue()
+        assertThat(setLimitPreference.isChecked).isFalse()
+
+        // Click "Set time limit"
+        setLimitPreference.onClick()
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(noLimitPreference.isChecked).isFalse()
+        assertThat(setLimitPreference.isChecked).isTrue()
+
+        // Verify policy in ViewModel is updated to TYPE_TIME_LIMIT
+        val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+        assertThat(viewModel.updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_TIME_LIMIT)
+        assertThat(viewModel.updatedPolicy?.getTimeLimit())
+            .isEqualTo(java.time.Duration.ofMinutes(15)) // Default 15m
+
+        // Click "No time limit" back
+        noLimitPreference.onClick()
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(noLimitPreference.isChecked).isTrue()
+        assertThat(setLimitPreference.isChecked).isFalse()
+        assertThat(viewModel.updatedPolicy).isNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun updatedPolicyFlow_updatesSummaryAndSetsResult() {
+        runBlocking {
+            mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+            val setLimitPreference = SelectorWithWidgetPreference(context)
+            mockLifeCycleContext.stub {
+                on {
+                    findPreference<SelectorWithWidgetPreference>(
+                        SupervisionAppLimitEditorSetLimitPreference.KEY
+                    )
+                } doReturn setLimitPreference
+            }
+
+            preferenceScreenCreator.onCreate(mockLifeCycleContext)
+            shadowOf(getMainLooper()).idle()
+
+            val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+
+            // Trigger a change that updates updatedPolicyFlow
+            val newLimit = java.time.Duration.ofMinutes(30)
+            viewModel.updateLimitPolicy(PackageUsagePolicy.TYPE_TIME_LIMIT, newLimit)
+            shadowOf(getMainLooper()).idle()
+
+            // Verify summary is updated
+            val expectedSummary =
+                StringUtil.getIcuPluralsString(
+                    context,
+                    30,
+                    R.string.supervision_app_limit_usage_summary_minutes,
+                )
+            assertThat(setLimitPreference.summary.toString()).isEqualTo(expectedSummary)
+
+            // Verify activity result is set with the new policy
+            val resultIntent = shadowOf(testFragment.requireActivity()).resultIntent
+            val updatedPolicy =
+                resultIntent?.getParcelableExtra(
+                    SupervisionAppLimitEditorScreen.UPDATED_POLICY_KEY,
+                    PackageUsagePolicy::class.java,
+                )
+            assertThat(updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_TIME_LIMIT)
+            assertThat(updatedPolicy?.getTimeLimit()).isEqualTo(newLimit)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun updateLimitPolicy_nullLimit_reusesOriginalLimit() {
+        runBlocking {
+            // Set up original policy with 45 minutes limit
+            val originalLimit = Duration.ofMinutes(45)
+            val originalPolicy =
+                PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_TIME_LIMIT)
+                    .setTimeLimit(originalLimit)
+                    .build()
+            mockInstalledApps(
+                testPackageName,
+                ColorDrawable(Color.RED),
+                testLabel,
+                policy = originalPolicy,
+            )
+
+            // Pass the original policy in arguments as well
+            val args =
+                android.os.Bundle().apply {
+                    putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                    putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, originalPolicy)
+                }
+            testFragment.arguments = args
+
+            preferenceScreenCreator.onCreate(mockLifeCycleContext)
+            shadowOf(getMainLooper()).idle()
+
+            val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+
+            // Call updateLimitPolicy with null limit (simulating toggling back to limit)
+            viewModel.updateLimitPolicy(PackageUsagePolicy.TYPE_TIME_LIMIT, null)
+            shadowOf(getMainLooper()).idle()
+
+            // Verify that the updated policy reuses the original 45 minutes limit, not 15 minutes.
+            // Since it matches the original policy, updatedPolicy should be null (no pending
+            // changes).
+            assertThat(viewModel.updatedPolicy).isNull()
+            // But the internal UI state must be correctly set to the original 45 minutes.
+            assertThat(viewModel.timeLimit.value).isEqualTo(originalLimit)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun updateLimitPolicy_togglingPreservesUnsavedLimit() {
+        runBlocking {
+            // Start with an allowed app (no limit)
+            val originalPolicy =
+                PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_ALLOWED).build()
+            mockInstalledApps(
+                testPackageName,
+                ColorDrawable(Color.RED),
+                testLabel,
+                policy = originalPolicy,
+            )
+
+            val args =
+                android.os.Bundle().apply {
+                    putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                    putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, originalPolicy)
+                }
+            testFragment.arguments = args
+
+            preferenceScreenCreator.onCreate(mockLifeCycleContext)
+            shadowOf(getMainLooper()).idle()
+
+            val viewModel = ViewModelProvider(testFragment)[AppLimitEditorViewModel::class.java]
+
+            // 1. Set limit to 45 minutes (unsaved)
+            val newLimit = Duration.ofMinutes(45)
+            viewModel.updateLimitPolicy(PackageUsagePolicy.TYPE_TIME_LIMIT, newLimit)
+            shadowOf(getMainLooper()).idle()
+
+            // 2. Toggle to Blocked (unsaved)
+            viewModel.updateBlockingPolicy(isBlocked = true)
+            shadowOf(getMainLooper()).idle()
+
+            // 3. Toggle back to "Set time limit" (unblock first, then set limit with null)
+            viewModel.updateBlockingPolicy(isBlocked = false)
+            viewModel.updateLimitPolicy(PackageUsagePolicy.TYPE_TIME_LIMIT, null)
+            shadowOf(getMainLooper()).idle()
+
+            // Verify that the updated policy preserves the unsaved 45 minutes limit
+            val updatedPolicy = viewModel.updatedPolicy
+            assertThat(updatedPolicy?.getType()).isEqualTo(PackageUsagePolicy.TYPE_TIME_LIMIT)
+            assertThat(updatedPolicy?.getTimeLimit()).isEqualTo(newLimit)
+        }
     }
 
     private fun mockInstalledApps(
