@@ -52,8 +52,8 @@ sealed class OptionData {
             if (isApproved)
                 R.string.abt_official_certified_android_build_summary_explanation_positive
             else R.string.abt_official_certified_android_build_summary_explanation_negative
-	override val learnMoreResId = R.string.abt_official_certified_android_build_learn_more
-	override val learnMoreUrl = "https://verify.android/about#topic-playprotect"
+        override val learnMoreResId = R.string.abt_official_certified_android_build_learn_more
+        override val learnMoreUrl = "https://verify.android/about#topic-playprotect"
         override val isRisk = !isApproved
     }
 
@@ -67,8 +67,8 @@ sealed class OptionData {
         override val explanationResId =
             if (isWidelyDistributed) R.string.abt_build_prevalence_summary_explanation_positive
             else R.string.abt_build_prevalence_summary_explanation_negative
-	override val learnMoreResId = R.string.abt_build_prevalence_learn_more
-	override val learnMoreUrl = "https://verify.android/about#topic-build"
+        override val learnMoreResId = R.string.abt_build_prevalence_learn_more
+        override val learnMoreUrl = "https://verify.android/about#topic-build"
         override val isRisk = !isWidelyDistributed
     }
 
@@ -81,8 +81,8 @@ sealed class OptionData {
         override val explanationResId =
             if (isLocked) R.string.abt_bootloader_locked_summary_explanation_positive
             else R.string.abt_bootloader_locked_summary_explanation_negative
-	override val learnMoreResId = R.string.abt_bootloader_locked_learn_more
-	override val learnMoreUrl = "https://verify.android/about#topic-bootloader"
+        override val learnMoreResId = R.string.abt_bootloader_locked_learn_more
+        override val learnMoreUrl = "https://verify.android/about#topic-bootloader"
         override val isRisk = !isLocked
     }
 
@@ -108,8 +108,8 @@ sealed class OptionData {
                 BootStatus.UNVERIFIED -> R.string.abt_boot_state_unverified_explanation
                 BootStatus.FAILED -> R.string.abt_boot_state_failed_explanation
             }
-	override val learnMoreResId = R.string.abt_boot_state_learn_more
-	override val learnMoreUrl = "https://verify.android/about#topic-bootstate"
+        override val learnMoreResId = R.string.abt_boot_state_learn_more
+        override val learnMoreUrl = "https://verify.android/about#topic-bootstate"
         override val isRisk = status != BootStatus.VERIFIED
     }
 }
@@ -239,13 +239,23 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
         return buildMessageWithLink(message, learnMore, learnMoreUrl)
     }
 
-    fun buildMessageWithLink(message: String, learnMore: String, learnMoreUrl: String): CharSequence {
+    fun buildMessageWithLink(
+        message: String,
+        learnMore: String,
+        learnMoreUrl: String,
+    ): CharSequence {
         val startIndex = message.indexOf(learnMore)
+        if (startIndex == -1) {
+            return message
+        }
         val endIndex = startIndex + learnMore.length
 
         val spannable: SpannableString = SpannableString(message)
         spannable.setSpan(
-            URLSpan(learnMoreUrl), startIndex, endIndex, Spanned.SPAN_INCLUSIVE_EXCLUSIVE
+            URLSpan(learnMoreUrl),
+            startIndex,
+            endIndex,
+            Spanned.SPAN_INCLUSIVE_EXCLUSIVE,
         )
 
         return spannable
