@@ -95,13 +95,6 @@ class SupervisionAppStoreFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
-    fun flagEnabled() {
-        assertThat(supervisionAppStoreFiltersScreen.isFlagEnabled(context)).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun topIntroExists() {
         supervisionAppStoreFiltersScreen.launchFragmentScenario().onFragment { fragment ->
             val topIntroPreference =
@@ -113,7 +106,6 @@ class SupervisionAppStoreFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun preferenceGroupExists() {
         addAppStoreActivity(
             componentName = ComponentName("com.example.appstore", "Activity"),
@@ -132,7 +124,6 @@ class SupervisionAppStoreFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun footerPreference() {
         addAppStoreActivity(
             componentName = ComponentName("com.example.appstore", "Activity"),
@@ -215,7 +206,6 @@ class SupervisionAppStoreFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun getAppStoreFiltersEntries_findsAppsWithPermission() {
         val appWithPermissionPackage = "com.example.goodapp"
         val appWithPermissionLabel = "Good App Store"
@@ -281,7 +271,6 @@ class SupervisionAppStoreFiltersScreenTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_APP_STORE_FILTERS_SCREEN)
     fun onAppStorePreferenceClick_launchesIntent() {
         val appPackage = "com.example.appstore"
         val appClass = "com.example.appstore.SettingsActivity"
