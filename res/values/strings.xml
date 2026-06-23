@@ -15532,6 +15532,8 @@
     <string name="supervision_manage_all_apps_sort_by_time_spent_today">Time spent today</string>
     <!-- Title for supervision app filter option to filter apps by blocked. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_filter_by_blocked">Blocked (<xliff:g id="count" example="3">%1$d</xliff:g>)</string>
+    <!-- Title for supervision app filter option to filter apps by limits. [CHAR LIMIT=30] -->
+    <string name="supervision_manage_all_apps_filter_by_limits">With limits (<xliff:g id="count" example="3">%1$d</xliff:g>)</string>
     <!-- Title for supervision app filter option to display all apps. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_filter_all_apps">All apps</string>
     <!-- Summary for app entry to indicate the daily usage duration in minutes [CHAR LIMIT=NONE] -->
