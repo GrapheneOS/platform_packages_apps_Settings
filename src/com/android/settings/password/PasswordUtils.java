@@ -141,7 +141,8 @@ public final class PasswordUtils extends com.android.settingslib.Utils {
     public static boolean shouldSkipLockSelectionDialog(@NonNull Context context) {
         // Strictly limited to desktop devices for now.
         // Easy to expand later by adding a flag check here.
-        return context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_PC);
+        return context.getPackageManager().hasSystemFeature(PackageManager.FEATURE_PC)
+                || com.android.settings.flags.Flags.skipLockSelectionDialog();
     }
 
     /**
