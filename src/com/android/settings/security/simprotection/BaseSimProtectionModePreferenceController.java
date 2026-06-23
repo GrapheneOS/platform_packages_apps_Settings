@@ -133,7 +133,7 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
             String message = mContext.getString(
                     R.string.sim_platform_managed_pin_value, generatedPin);
             DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(title, message);
+                    DisplaySimPinDialogFragment.newInstance(title, message, generatedPin, mSubId);
             df.showNow(mFragment.getChildFragmentManager(), "PinShow");
         }
     }

@@ -28,6 +28,8 @@ import static android.app.admin.DevicePolicyResources.UNDEFINED;
 import static android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING;
 import static android.view.View.ACCESSIBILITY_LIVE_REGION_ASSERTIVE;
 import static android.view.View.ACCESSIBILITY_LIVE_REGION_POLITE;
+import static android.view.View.GONE;
+import static android.view.View.VISIBLE;
 
 import static com.android.internal.widget.LockPatternUtils.CREDENTIAL_TYPE_NONE;
 import static com.android.internal.widget.PasswordValidationError.CONTAINS_INVALID_CHARACTERS;
@@ -79,6 +81,7 @@ import android.view.inputmethod.EditorInfo;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.EditText;
+import android.widget.ImageView;
 import android.widget.ImeAwareEditText;
 import android.widget.LinearLayout;
 import android.widget.TextView;
@@ -110,6 +113,7 @@ import com.android.settings.password.metrics.LockSettingsOnboardingHelper;
 import com.android.settings.widget.ImeAwareTextInputEditText;
 import com.android.settingslib.utils.StringUtil;
 
+import com.airbnb.lottie.LottieAnimationView;
 import com.google.android.material.textfield.TextInputLayout;
 import com.google.android.setupcompat.template.FooterBarMixin;
 import com.google.android.setupcompat.template.FooterButton;
@@ -657,6 +661,21 @@ public class ChooseLockPassword extends SettingsActivity {
             mMessage = view.findViewById(R.id.sud_layout_description);
 
             mLayout.setIcon(getIcon());
+
+            if (android.app.supervision.flags.Flags.enableStaticIconForSupervisingProfile()
+                    && isSupervisingProfile()) {
+                // TODO: b/525036543 - Update to replace animated icon with static icon.
+                // Disable animated icon for supervising profile.
+                LottieAnimationView lottieView =
+                        mLayout.findManagedViewById(
+                                com.google.android.setupdesign.R.id.sud_layout_animation_icon);
+                lottieView.setVisibility(GONE);
+                // Only display the static icon for supervising profile.
+                ImageView iconView =
+                        mLayout.findManagedViewById(
+                                com.google.android.setupdesign.R.id.sud_layout_icon);
+                iconView.setVisibility(VISIBLE);
+            }
 
             mIsAlphaMode = DevicePolicyManager.PASSWORD_QUALITY_ALPHABETIC == mPasswordType
                     || DevicePolicyManager.PASSWORD_QUALITY_ALPHANUMERIC == mPasswordType

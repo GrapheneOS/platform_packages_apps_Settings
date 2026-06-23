@@ -36,7 +36,10 @@ import android.app.ActivityManager;
 import android.app.AppGlobals;
 import android.app.IActivityManager;
 import android.app.KeyguardManager;
+import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.LockTaskPolicy;
+import android.app.admin.PolicyIdentifier;
 import android.content.ActivityNotFoundException;
 import android.content.ComponentName;
 import android.content.ContentResolver;
@@ -1821,7 +1824,15 @@ public final class Utils extends com.android.settingslib.Utils {
     @Nullable
     public static EnforcedAdmin checkIfLockTaskFeatureDisabled(Context context,
             int lockTaskFeature, int userId) {
-        DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+        DevicePolicyManager dpm = null;
+        try {
+            Context userContext = context.createContextAsUser(
+                    UserHandle.of(userId), /* flags= */ 0);
+            dpm = userContext.getSystemService(DevicePolicyManager.class);
+        } catch (Throwable t) {
+            // Fallback to default DPM if we lack permissions to interact across users
+            dpm = context.getSystemService(DevicePolicyManager.class);
+        }
         if (dpm == null) {
             return null;
         }
@@ -1833,7 +1844,16 @@ public final class Utils extends com.android.settingslib.Utils {
             }
         }
         if (admin != null) {
-            int flags = dpm.getLockTaskFeatures(admin.component);
+            int flags;
+            if (android.app.admin.flags.Flags.policyStreamlining()) {
+                LockTaskPolicy policy = dpm.getResolvedPerUserPolicy(
+                        new PolicyIdentifier<LockTaskPolicy>(
+                                DevicePolicyIdentifiers.LOCK_TASK_POLICY));
+                flags = (policy != null) ? policy.getFlags()
+                        : DevicePolicyManager.LOCK_TASK_FEATURE_NONE;
+            } else {
+                flags = dpm.getLockTaskFeatures(admin.component);
+            }
             boolean isRestricted = (flags & lockTaskFeature) == 0;
             if (isRestricted) {
                 return admin;

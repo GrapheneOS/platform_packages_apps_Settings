@@ -17,6 +17,9 @@
 package com.android.settings.accessibility.autoclick.ui
 
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.view.accessibility.AccessibilityManager
 import androidx.fragment.app.Fragment
@@ -33,6 +36,7 @@ import com.android.settings.testutils.AccessibilityTestUtils.assertDialogShown
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.inflateViewHolder
 import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.flags.Flags
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
@@ -51,6 +55,7 @@ import org.robolectric.RobolectricTestRunner
 @RunWith(RobolectricTestRunner::class)
 class AutoclickDelayPreferenceTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
+    @get:Rule val mSetFlagsRule = SetFlagsRule()
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val secureStore by lazy { SettingsSecureStore.get(context) }
     private lateinit var preference: AutoclickDelayPreference
@@ -136,7 +141,31 @@ class AutoclickDelayPreferenceTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY)
     fun onStart_validPreference_showsDelayDialogOnClick() {
+        launchFragment<Fragment>(themeResId = androidx.appcompat.R.style.Theme_AppCompat)
+            .onFragment { fragment ->
+                val preferenceScreen = PreferenceManager(context).createPreferenceScreen(context)
+                val preferenceWidget =
+                    preference.createAndBindWidget<Preference>(context, preferenceScreen)
+                preferenceScreen.addPreference(preferenceWidget)
+                val preferenceLifecycleContext: PreferenceLifecycleContext = mock {
+                    on { findPreference<Preference>(preference.bindingKey) } doReturn
+                        preferenceWidget
+                    on { childFragmentManager } doReturn fragment.childFragmentManager
+                }
+
+                preference.onStart(preferenceLifecycleContext)
+                preferenceWidget.inflateViewHolder()
+                preferenceWidget.performClick()
+
+                assertDialogShown(fragment, AutoclickDelayDialogFragment::class.java)
+            }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_FOCUS_RINGS, Flags.FLAG_ENABLE_FOCUS_RINGS_READ_ONLY)
+    fun onStart_validPreference_showsDelayDialogOnClick_withFlagEnabled() {
         launchFragment<Fragment>(themeResId = androidx.appcompat.R.style.Theme_AppCompat)
             .onFragment { fragment ->
                 val preferenceScreen = PreferenceManager(context).createPreferenceScreen(context)

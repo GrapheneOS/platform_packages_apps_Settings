@@ -16,11 +16,11 @@
 
 package com.android.settings.users;
 
-import static android.os.UserManager.SWITCHABILITY_STATUS_OK;
 import static android.app.admin.flags.Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED;
+import static android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES;
+import static android.os.UserManager.SWITCHABILITY_STATUS_OK;
 
 import static com.android.settings.flags.Flags.FLAG_SHOW_USER_DETAILS_SETTINGS_FOR_SELF;
-import static android.app.supervision.flags.Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES;
 import static com.android.settings.testutils.DevicePolicyUtils.DPC_ADMIN;
 import static com.android.settings.testutils.DevicePolicyUtils.SUPERVISION_SYSTEM_ADMIN;
 import static com.android.settings.testutils.DevicePolicyUtils.SYSTEM_ADMIN;
@@ -79,20 +79,28 @@ import android.widget.Button;
 import androidx.fragment.app.FragmentActivity;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceManager;
 import androidx.preference.PreferenceScreen;
+import androidx.window.embedding.EmbeddingRule;
+import androidx.window.embedding.SplitPairRule;
 
 import com.android.settings.R;
 import com.android.settings.SettingsActivity;
 import com.android.settings.SubSettings;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
+import com.android.settings.testutils.shadow.ShadowActivityEmbeddingUtils;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
+import com.android.settings.testutils.shadow.ShadowRuleController;
+import com.android.settings.testutils.shadow.ShadowSplitController;
 import com.android.settings.testutils.shadow.ShadowUserManager;
+import com.android.settings.widget.SettingsMainSwitchPreference;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
 import com.android.settingslib.search.SearchIndexableRaw;
+import com.android.settingslib.users.CreateUserActivity;
 
 import org.junit.After;
 import org.junit.Before;
@@ -125,6 +133,9 @@ import java.util.List;
         SettingsShadowResources.class,
         ShadowLockPatternUtils.class,
         com.android.settings.testutils.shadow.ShadowFragment.class,
+        ShadowActivityEmbeddingUtils.class,
+        ShadowRuleController.class,
+        ShadowSplitController.class
 })
 public class UserSettingsTest {
 
@@ -1704,5 +1715,40 @@ public class UserSettingsTest {
                 null,
                 UserInfo.FLAG_FULL | UserInfo.FLAG_INITIALIZED | UserInfo.FLAG_GUEST,
                 UserManager.USER_TYPE_FULL_GUEST);
+    }
+
+    @Test
+    public void onCreate_embeddingEnabled_registersCreateUserActivitySplitRule() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        givenUsers(getAdminUser(true));
+        doReturn(mUserManager).when(mActivity).getSystemService(Context.USER_SERVICE);
+        doNothing().when(mFragment).addPreferencesFromResource(anyInt());
+
+        PreferenceScreen mockScreen = mock(PreferenceScreen.class);
+        doReturn(mockScreen).when(mFragment).getPreferenceScreen();
+
+        Preference mockPref = mock(Preference.class);
+        PreferenceGroup mockGroup = mock(PreferenceCategory.class);
+        SettingsMainSwitchPreference mockMainSwitch = mock(SettingsMainSwitchPreference.class);
+
+        doReturn(mockPref).when(mFragment).findPreference(anyString());
+        doReturn(mockGroup).when(mFragment).findPreference(eq("user_list"));
+        doReturn(mockGroup).when(mFragment).findPreference(eq("guest_category"));
+        doReturn(mockGroup).when(mFragment).findPreference(eq("guest_user_category"));
+        doReturn(mockGroup).when(mFragment).findPreference(eq("add_user_settings_category"));
+
+        doReturn(mockPref).when(mockScreen).findPreference(anyString());
+        doReturn(mockMainSwitch).when(mockScreen).findPreference(eq("multiple_users_main_switch"));
+
+        mFragment.onCreate(null);
+
+        List<EmbeddingRule> rules = ShadowRuleController.getAddedRules();
+        boolean hasCreateUserRule = rules.stream()
+                .filter(SplitPairRule.class::isInstance)
+                .map(SplitPairRule.class::cast)
+                .flatMap(rule -> rule.getFilters().stream())
+                .anyMatch(filter -> filter.getSecondaryActivityName().getClassName()
+                        .equals(CreateUserActivity.class.getName()));
+        assertThat(hasCreateUserRule).isTrue();
     }
 }

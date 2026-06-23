@@ -414,9 +414,8 @@ open class ConnectedDisplayInjector(open val context: Context) {
         private const val TAG = "ConnectedDisplayInjector"
 
         fun isRefreshRateFlagsEnabled() =
-            com.android.settings.flags.Flags.enableResolutionRefreshRateSetting() &&
-                com.android.graphics.surfaceflinger.flags.Flags
-                    .followerArbitraryRefreshRateSelectionPlatform() &&
+            com.android.graphics.surfaceflinger.flags.Flags
+                .followerArbitraryRefreshRateSelectionPlatform() &&
                 com.android.graphics.surfaceflinger.flags.Flags
                     .forceSlowerFollowerGpuCompositionPlatform() &&
                 com.android.graphics.surfaceflinger.flags.Flags

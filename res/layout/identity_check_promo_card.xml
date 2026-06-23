@@ -62,7 +62,9 @@
                 android:paddingBottom="16dp"
                 android:orientation="vertical"
                 android:textColorLink="@color/materialColorPrimary"
-                android:text="@string/identity_check_promo_card_summary"/>
+                android:text="@string/identity_check_promo_card_summary"
+                android:focusable="true"
+                android:background="?android:attr/selectableItemBackground"/>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 
@@ -76,5 +78,6 @@
         android:src="@drawable/ic_close"
         android:contentDescription="@string/dismiss"
         android:tint="@color/materialColorOnSurfaceVariant"
-    android:background="@drawable/identity_check_promo_card_close_button_background"/>
+        android:focusable="true"
+        android:background="@drawable/identity_check_promo_card_close_button_background"/>
 </FrameLayout>

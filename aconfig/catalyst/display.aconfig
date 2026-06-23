@@ -16,13 +16,6 @@ flag {
 }
 
 flag {
-  name: "catalyst_screen_timeout"
-  namespace: "android_settings"
-  description: "Flag for Screen Timeout settings"
-  bug: "323791114"
-}
-
-flag {
   name: "catalyst_screen_timeout_25q3"
   namespace: "android_settings"
   description: "Flag for Screen Timeout settings in 25Q3"

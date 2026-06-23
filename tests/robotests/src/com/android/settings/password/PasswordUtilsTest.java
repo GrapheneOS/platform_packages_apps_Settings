@@ -21,7 +21,9 @@ import static android.content.pm.PackageManager.PERMISSION_GRANTED;
 
 import static com.android.settings.password.PasswordUtils.getCallingAppLabel;
 import static com.android.settings.password.PasswordUtils.getCallingAppPackageName;
+import static com.android.settings.password.PasswordUtils.getOtherScreenLockType;
 import static com.android.settings.password.PasswordUtils.isCallingAppPermitted;
+import static com.android.settings.password.PasswordUtils.shouldSkipLockSelectionDialog;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -48,6 +50,9 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
+
+import java.util.Arrays;
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowActivityManager.class})
@@ -154,5 +159,55 @@ public class PasswordUtilsTest {
         when(mActivityService.getLaunchedFromUid(mActivityToken)).thenThrow(new RemoteException());
 
         assertThat(isCallingAppPermitted(mContext, mActivityToken, PERMISSION)).isFalse();
+    }
+
+    @Test
+    public void shouldSkipLockSelectionDialog_hasPcFeature_returnsTrue() {
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PC)).thenReturn(true);
+
+        assertThat(shouldSkipLockSelectionDialog(mContext)).isTrue();
+    }
+
+    @Test
+    public void shouldSkipLockSelectionDialog_noPcFeature_returnsFalse() {
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PC)).thenReturn(false);
+
+        assertThat(shouldSkipLockSelectionDialog(mContext)).isFalse();
+    }
+
+    @Test
+    public void getOtherScreenLockType_singleOption_returnsNull() {
+        List<ScreenLockType> singleOption = Arrays.asList(ScreenLockType.PIN);
+
+        assertThat(getOtherScreenLockType(singleOption, ScreenLockType.PASSWORD)).isNull();
+    }
+
+    @Test
+    public void getOtherScreenLockType_threeOptions_returnsNull() {
+        List<ScreenLockType> threeOptions = Arrays.asList(
+                ScreenLockType.PIN, ScreenLockType.PASSWORD, ScreenLockType.PATTERN);
+
+        assertThat(getOtherScreenLockType(threeOptions, ScreenLockType.PASSWORD)).isNull();
+    }
+
+    @Test
+    public void getOtherScreenLockType_optionsSizeTwo_returnsOtherStandardType() {
+        List<ScreenLockType> options = Arrays.asList(ScreenLockType.PIN, ScreenLockType.PASSWORD);
+
+        assertThat(getOtherScreenLockType(options, ScreenLockType.PASSWORD)).isEqualTo(ScreenLockType.PIN);
+    }
+
+    @Test
+    public void getOtherScreenLockType_optionsSizeTwo_reverseOrder_returnsOtherStandardType() {
+        List<ScreenLockType> options = Arrays.asList(ScreenLockType.PIN, ScreenLockType.PASSWORD);
+
+        assertThat(getOtherScreenLockType(options, ScreenLockType.PIN)).isEqualTo(ScreenLockType.PASSWORD);
+    }
+
+    @Test
+    public void getOtherScreenLockType_optionsSizeTwo_otherTypeNotStandard_returnsNull() {
+        List<ScreenLockType> options = Arrays.asList(ScreenLockType.PIN, ScreenLockType.NONE);
+
+        assertThat(getOtherScreenLockType(options, ScreenLockType.PIN)).isNull();
     }
 }

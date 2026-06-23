@@ -1,0 +1,12 @@
+package: "com.android.settings.flags"
+container: "system_ext"
+
+flag {
+  name: "unknown_call_developer_options_blocking"
+  namespace: "android_settings"
+  description: "Prevent users from enabling developer options during an unknown call"
+  bug: "500924784"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}

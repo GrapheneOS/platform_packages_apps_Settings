@@ -1714,6 +1714,13 @@
     <!-- Title for dialog in screen lock settings, allowing users to choose other types of screen locks. [CHAR LIMIT=40] -->
     <string name="setup_lock_settings_options_dialog_title">Screen lock options</string>
 
+    <!-- Label for button to switch to PIN entry [CHAR LIMIT=40] -->
+    <string name="setup_lock_settings_options_button_set_pin_instead">Set a PIN instead</string>
+    <!-- Label for button to switch to Password entry [CHAR LIMIT=40] -->
+    <string name="setup_lock_settings_options_button_set_password_instead">Set a password instead</string>
+    <!-- Label for button to switch to Pattern entry [CHAR LIMIT=40] -->
+    <string name="setup_lock_settings_options_button_set_pattern_instead">Set a pattern instead</string>
+
     <!-- Title of the lock screen auto pin confirm setting. [CHAR LIMIT=NONE] -->
     <string name="lock_screen_auto_pin_confirm_title">Auto-confirm unlock</string>
     <!-- Summary of the lock screen auto pin confirm setting. [CHAR LIMIT=NONE] -->
@@ -3550,6 +3557,10 @@
     <string name="sim_enter_ok">OK</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_cancel">Cancel</string>
+    <!-- Dialog showing the generated SIM PIN, text for the button to save the PIN to the password manager. [CHAR LIMIT=40] -->
+    <string name="sim_save_platform_managed_pin">Save PIN to password manager</string>
+    <!-- Suffix for the SIM PIN entry saved in the password manager. [CHAR LIMIT=40] -->
+    <string name="sim_credential_manager_username_suffix" translatable="false">SIM</string>
 
     <!-- More security and Privacy, SIM protection setting screen title  [CHAR LIMIT=40] -->
     <string name="automatic_sim_lock_protection">SIM protection settings</string>
@@ -6128,6 +6139,12 @@
     <string name="accessibility_notification_high_contrast_text_body_message">Outline text has replaced high contrast text. You can turn it on in <xliff:g example="Settings" id="settings">%1$s</xliff:g>.</string>
     <!-- Action for the notification to high contrast text to open the Settings app. [CHAR LIMIT=35] -->
     <string name="accessibility_notification_high_contrast_text_action_open_settings">Go to <xliff:g example="Settings" id="settings">%1$s</xliff:g></string>
+    <!-- Title of the notification for the Color Correction migration. [CHAR LIMIT=45] -->
+    <string name="accessibility_notification_color_correction_title">Color correction has been updated</string>
+    <!-- Body of the notification for the Color Correction migration. [CHAR LIMIT=100] -->
+    <string name="accessibility_notification_color_correction_body">Review your color correction settings</string>
+    <!-- Action for the notification for the Color Correction migration to open settings. [CHAR LIMIT=35] -->
+    <string name="accessibility_notification_color_correction_action_review">Review</string>
     <!-- Title for the accessibility preference that adds an outline behind text to increase contrast and legibility. [CHAR LIMIT=35] -->
     <string name="accessibility_toggle_maximize_text_contrast_preference_title">Outline text</string>
     <!-- Summary for the accessibility preference to high contrast text. [CHAR LIMIT=NONE] -->
@@ -6537,24 +6554,47 @@
 
     <!-- Title for the preference to show a tile for a particular feature in the Quick Settings pane. [CHAR LIMIT=NONE] -->
     <string name="enable_quick_setting">Show in Quick Settings</string>
+
+    <!-- Summary for color correction main switch [CHAR LIMIT=NONE] -->
+    <string name="color_correction_main_switch_summary">Adjusts how colors display to help with color vision deficiencies</string>
+    <!-- Title for color correction type category [CHAR LIMIT=45] -->
+    <string name="color_correction_type_title">Correction types</string>
+    <!-- Descriptive footer for color correction [CHAR LIMIT=NONE] -->
+    <string name="color_correction_footer_description">Color correction modifies screen colors to help distinguish between different hues. This feature is designed for people with color vision deficiencies and is not intended for general-purpose display enhancement.</string>
+    <!-- Title for the sample email content shown in the color correction preview [CHAR LIMIT=50] -->
+    <string name="color_correction_preview_email_title">Sample Email</string>
+    <!-- Body text for the email preview page, containing HTML tags for links and colored alert text [CHAR LIMIT=NONE] -->
+    <string name="color_correction_preview_email_body">Good morning! Here is the &lt;a href=""&gt;shared document&lt;/a&gt; for the project. Please review the &lt;font color="red"&gt;urgent items&lt;/font&gt; marked in red and the &lt;font color="green"&gt;completed items&lt;/font&gt; in green.</string>
     <!-- Title shown for deuteranomaly (red-green color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_deuteranomaly_title">Red-green, green weak</string>
+    <string name="color_correction_deuteranomaly_title">Red-green (Deuteranomaly)</string>
     <!-- Title shown for protanomaly (red-green color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_protanomaly_title">Red-green, red weak</string>
+    <string name="color_correction_protanomaly_title">Red-green (Protanomaly)</string>
     <!-- Title shown for tritanomaly (blue-yellow color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_tritanomaly_title">Blue-yellow</string>
+    <string name="color_correction_tritanomaly_title">Blue-yellow (Tritanomaly)</string>
     <!-- Title shown for grayscale [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_grayscale_title">Grayscale</string>
+    <string name="color_correction_grayscale_title">Grayscale</string>
     <!-- Title shown for settings that controls color correction saturation level [CHAR LIMIT=45] -->
     <string name="daltonizer_saturation_title">Intensity</string>
+    <string name="color_correction_saturation_title">Intensity</string>
     <!-- The summary shown for settings that controls color correction intensity/saturation level. It is shown when intensity slider is grayed out and is not usable and it explains why it's not usable to the user. [CHAR LIMIT=NONE] -->
     <string name="daltonizer_saturation_unavailable_summary">Unavailable for grayscale mode or when color correction is disabled</string>
+    <!-- Summary shown for settings that controls color correction saturation level [CHAR LIMIT=NONE] -->
+    <string name="color_correction_saturation_summary">Adjust until the sample images look clear to you</string>
     <!-- Summary shown for deuteranomaly (red-green color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_deuteranomaly_summary">Deuteranomaly</string>
+    <string name="color_correction_deuteranomaly_summary">Separate overlapping greens, reds, and browns</string>
     <!-- Summary shown for protanomaly (red-green color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_protanomaly_summary">Protanomaly</string>
+    <string name="color_correction_protanomaly_summary">Brighten dim reds and separate them from greens</string>
     <!-- Summary shown for tritanomaly (blue-yellow color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_tritanomaly_summary">Tritanomaly</string>
+    <string name="color_correction_tritanomaly_summary">Separate overlapping blues, greens, and yellows</string>
+    <!-- Summary shown for grayscale redesign [CHAR LIMIT=NONE] -->
+    <string name="color_correction_grayscale_summary">Remove all color</string>
 
     <!-- Title for the accessibility preference of the Extra Dim/Reduce Brightness feature that dims your screen. [CHAR LIMIT=NONE] -->
     <string name="reduce_bright_colors_preference_title">Extra dim</string>

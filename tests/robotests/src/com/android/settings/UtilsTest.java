@@ -16,6 +16,7 @@
 
 package com.android.settings;
 
+import static android.app.admin.flags.Flags.FLAG_POLICY_STREAMLINING;
 import static android.hardware.biometrics.SensorProperties.STRENGTH_CONVENIENCE;
 import static android.hardware.biometrics.SensorProperties.STRENGTH_STRONG;
 import static android.hardware.biometrics.SensorProperties.STRENGTH_WEAK;
@@ -97,7 +98,9 @@ import androidx.fragment.app.FragmentActivity;
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
+import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
+import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.datastore.SettingsGlobalStore;
 
 import org.junit.After;
@@ -120,7 +123,7 @@ import java.util.Arrays;
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = ShadowLockPatternUtils.class)
+@Config(shadows = {ShadowLockPatternUtils.class, ShadowDevicePolicyManager.class})
 public class UtilsTest {
 
     @Rule
@@ -170,6 +173,7 @@ public class UtilsTest {
     @After
     public void tearDown() {
         ShadowLockPatternUtils.reset();
+        ShadowDevicePolicyManager.reset();
     }
 
     @Test
@@ -1083,5 +1087,77 @@ public class UtilsTest {
 
         // Clean up to default value:
         SettingsGlobalStore.get(mContext).setInt(Settings.Global.DEVICE_DEMO_MODE, 0);
+    }
+
+    @Test
+    @EnableFlags(FLAG_POLICY_STREAMLINING)
+    public void checkIfLockTaskFeatureDisabled_policyStreamliningOn_restricted_returnsAdmin() {
+        Context context = RuntimeEnvironment.getApplication();
+        ShadowDevicePolicyManager shadowDpm = ShadowDevicePolicyManager.getShadow();
+        DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+
+        ComponentName adminComponent = new ComponentName("test", "test");
+        shadowDpm.setProfileOwnerAsUser(10, adminComponent);
+        dpm.setLockTaskFeatures(adminComponent, 0); // Restricted (no features enabled)
+
+        EnforcedAdmin enforcedAdmin = Utils.checkIfLockTaskFeatureDisabled(context,
+                DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO, 10);
+
+        assertThat(enforcedAdmin).isNotNull();
+        assertThat(enforcedAdmin.component).isEqualTo(adminComponent);
+        assertThat(enforcedAdmin.user.getIdentifier()).isEqualTo(10);
+    }
+
+    @Test
+    @EnableFlags(FLAG_POLICY_STREAMLINING)
+    public void checkIfLockTaskFeatureDisabled_policyStreamliningOn_notRestricted_returnsNull() {
+        Context context = RuntimeEnvironment.getApplication();
+        ShadowDevicePolicyManager shadowDpm = ShadowDevicePolicyManager.getShadow();
+        DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+
+        ComponentName adminComponent = new ComponentName("test", "test");
+        shadowDpm.setProfileOwnerAsUser(10, adminComponent);
+        dpm.setLockTaskFeatures(adminComponent, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO);
+
+        EnforcedAdmin enforcedAdmin = Utils.checkIfLockTaskFeatureDisabled(context,
+                DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO, 10);
+
+        assertThat(enforcedAdmin).isNull();
+    }
+
+    @Test
+    @DisableFlags(FLAG_POLICY_STREAMLINING)
+    public void checkIfLockTaskFeatureDisabled_policyStreamliningOff_restricted_returnsAdmin() {
+        Context context = RuntimeEnvironment.getApplication();
+        ShadowDevicePolicyManager shadowDpm = ShadowDevicePolicyManager.getShadow();
+        DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+
+        ComponentName adminComponent = new ComponentName("test", "test");
+        shadowDpm.setProfileOwnerAsUser(10, adminComponent);
+        dpm.setLockTaskFeatures(adminComponent, 0); // Restricted (no features enabled)
+
+        EnforcedAdmin enforcedAdmin = Utils.checkIfLockTaskFeatureDisabled(context,
+                DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO, 10);
+
+        assertThat(enforcedAdmin).isNotNull();
+        assertThat(enforcedAdmin.component).isEqualTo(adminComponent);
+        assertThat(enforcedAdmin.user.getIdentifier()).isEqualTo(10);
+    }
+
+    @Test
+    @DisableFlags(FLAG_POLICY_STREAMLINING)
+    public void checkIfLockTaskFeatureDisabled_policyStreamliningOff_notRestricted_returnsNull() {
+        Context context = RuntimeEnvironment.getApplication();
+        ShadowDevicePolicyManager shadowDpm = ShadowDevicePolicyManager.getShadow();
+        DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+
+        ComponentName adminComponent = new ComponentName("test", "test");
+        shadowDpm.setProfileOwnerAsUser(10, adminComponent);
+        dpm.setLockTaskFeatures(adminComponent, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO);
+
+        EnforcedAdmin enforcedAdmin = Utils.checkIfLockTaskFeatureDisabled(context,
+                DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO, 10);
+
+        assertThat(enforcedAdmin).isNull();
     }
 }

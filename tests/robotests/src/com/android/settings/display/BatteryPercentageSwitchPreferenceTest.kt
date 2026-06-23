@@ -15,8 +15,9 @@
  */
 package com.android.settings.display
 
-import android.app.Flags
+import android.app.Flags as PlatformFlags
 import android.app.admin.DevicePolicyManager
+import android.app.admin.flags.Flags as DpmFlags
 import android.content.ComponentName
 import android.content.Context
 import android.content.ContextWrapper
@@ -133,8 +134,8 @@ class BatteryPercentageSwitchPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
-    fun isEnabled_restricted_shouldReturnFalse() {
+    @EnableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS, DpmFlags.FLAG_POLICY_STREAMLINING)
+    fun isEnabled_restricted_policyStreamliningOn_shouldReturnFalse() {
         val componentName = ComponentName("test", "test")
         shadowDpm.setDeviceOwner(componentName)
         shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
@@ -145,7 +146,20 @@ class BatteryPercentageSwitchPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    @EnableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
+    @DisableFlags(DpmFlags.FLAG_POLICY_STREAMLINING)
+    fun isEnabled_restricted_policyStreamliningOff_shouldReturnFalse() {
+        val componentName = ComponentName("test", "test")
+        shadowDpm.setDeviceOwner(componentName)
+        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
+        shadowDpm.setDeviceOwnerUserId(10)
+        dpm.setLockTaskFeatures(componentName, 0)
+
+        assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
     fun isEnabled_notRestricted_shouldReturnTrue() {
         val componentName = ComponentName("test", "test")
         shadowDpm.setDeviceOwner(componentName)
@@ -157,7 +171,7 @@ class BatteryPercentageSwitchPreferenceTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    @DisableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
     fun isEnabled_restricted_flagOff_shouldReturnTrue() {
         val componentName = ComponentName("test", "test")
         shadowDpm.setDeviceOwner(componentName)
@@ -170,14 +184,14 @@ class BatteryPercentageSwitchPreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    @EnableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
     fun getEnabledDescription_flagOn_returnsControlledByAdmin() {
         assertThat(batteryPercentageSwitchPreference.getEnabledDescription())
             .isEqualTo("Controlled by admin")
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
+    @DisableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
     fun getEnabledDescription_flagOff_returnsNull() {
         assertThat(batteryPercentageSwitchPreference.getEnabledDescription()).isNull()
     }

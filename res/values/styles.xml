@@ -1194,9 +1194,21 @@
         <item name="cornerSize">12dp</item>
     </style>
 
+    <style name="IdentityCheckPromoCardIconRoundedCornerStyle">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
     <style name="IdentityCheckPromoCardDialogStyle" parent="Theme.Design.BottomSheetDialog">
         <item name="android:windowIsFloating">false</item>
         <item name="bottomSheetStyle">@style/Widget.App.BottomSheet.Modal</item>
+        <item name="focusRingsEnabled" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">true</item>
+        <item name="focusRingsOuterStrokeColor" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@color/settingslib_materialColorSecondary</item>
+        <item name="focusRingsInnerStrokeColor" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@color/settingslib_materialColorOnSecondary</item>
+        <item name="android:selectableItemBackground" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background</item>
+        <item name="selectableItemBackground" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background</item>
+        <item name="android:selectableItemBackgroundBorderless" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background_borderless</item>
+        <item name="selectableItemBackgroundBorderless" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@drawable/m3_focus_ring_item_background_borderless</item>
     </style>
 
     <style name="AppLockPrivateSpacePromoCardDialogStyle" parent="Theme.Design.BottomSheetDialog">

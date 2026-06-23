@@ -26,30 +26,34 @@ import static org.mockito.Mockito.verify;
 
 import android.content.Context;
 import android.content.res.Configuration;
+import android.content.res.Resources;
 import android.content.res.TypedArray;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 
+import androidx.fragment.app.FragmentActivity;
 import androidx.preference.PreferenceViewHolder;
-import androidx.test.core.app.ApplicationProvider;
 import androidx.viewpager.widget.ViewPager;
 
 import com.android.settings.R;
+import com.android.settings.accessibility.shared.utils.PreviewPagerViewModel;
 import com.android.settings.display.PreviewPagerAdapter;
 
 import org.junit.Assume;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 
 /**
- * Tests for {@link TextReadingPreferenceFragment}.
+ * Tests for {@link TextReadingPreviewPreference}.
  */
 @RunWith(RobolectricTestRunner.class)
 public class TextReadingPreviewPreferenceTest {
+    private FragmentActivity mActivity;
     private TextReadingPreviewPreference mTextReadingPreviewPreference;
     private PreferenceViewHolder mHolder;
     private ViewPager mViewPager;
@@ -58,7 +62,8 @@ public class TextReadingPreviewPreferenceTest {
 
     @Before
     public void setUp() {
-        final Context context = ApplicationProvider.getApplicationContext();
+        mActivity = Robolectric.setupActivity(FragmentActivity.class);
+        final Context context = mActivity;
         final int[] previewSamples = getPreviewSampleLayouts(context);
         mPreviewSampleCount = previewSamples.length;
         final Configuration[] configurations = createConfigurations(mPreviewSampleCount);
@@ -80,38 +85,32 @@ public class TextReadingPreviewPreferenceTest {
         mTextReadingPreviewPreference.onBindViewHolder(mHolder);
 
         assertThat(mViewPager.getAdapter()).isEqualTo(mPreviewPagerAdapter);
+        assertThat(mViewPager.getCurrentItem()).isEqualTo(0);
     }
 
     @Test
-    public void setPreviewAdapterWithNull_resetCurrentItem() {
-        final int currentItem = mPreviewSampleCount - 1;
+    public void onBindViewHolder_inRtl_defaultsToLastPage() {
+        Configuration config = new Configuration(mActivity.getResources().getConfiguration());
+        config.setLayoutDirection(new java.util.Locale("ar"));
+        Resources resources = mActivity.getResources();
+        resources.updateConfiguration(config, resources.getDisplayMetrics());
+
         mTextReadingPreviewPreference.setPreviewAdapter(mPreviewPagerAdapter);
-        mTextReadingPreviewPreference.setCurrentItem(currentItem);
         mTextReadingPreviewPreference.onBindViewHolder(mHolder);
 
-        mTextReadingPreviewPreference.setPreviewAdapter(null);
-        mTextReadingPreviewPreference.onBindViewHolder(mHolder);
-
-        assertThat(mTextReadingPreviewPreference.getCurrentItem()).isEqualTo(0);
+        assertThat(mViewPager.getCurrentItem()).isEqualTo(mPreviewSampleCount - 1);
     }
 
     @Test
-    public void setCurrentItem_success() {
-        final int currentItem = mPreviewSampleCount - 1;
+    public void onBindViewHolder_withStateKey_restoresIndexFromViewModel() {
+        PreviewPagerViewModel viewModel = PreviewPagerViewModel.get(mActivity);
+        assertThat(viewModel).isNotNull();
+        viewModel.setPageIndex("TextReadingPreviewPreference", 2);
+
         mTextReadingPreviewPreference.setPreviewAdapter(mPreviewPagerAdapter);
         mTextReadingPreviewPreference.onBindViewHolder(mHolder);
 
-        mTextReadingPreviewPreference.setCurrentItem(currentItem);
-        mTextReadingPreviewPreference.onBindViewHolder(mHolder);
-
-        assertThat(mViewPager.getCurrentItem()).isEqualTo(currentItem);
-    }
-
-    @Test(expected = NullPointerException.class)
-    public void setCurrentItemBeforeSetPreviewAdapter_throwNPE() {
-        final int currentItem = mPreviewSampleCount + 2;
-
-        mTextReadingPreviewPreference.setCurrentItem(currentItem);
+        assertThat(mViewPager.getCurrentItem()).isEqualTo(2);
     }
 
     @Test(expected = NullPointerException.class)
@@ -134,17 +133,6 @@ public class TextReadingPreviewPreferenceTest {
         mTextReadingPreviewPreference.notifyPreviewPagerChanged(index);
 
         verify(mPreviewPagerAdapter).setPreviewLayer(eq(index), anyInt(), anyInt(), anyBoolean());
-    }
-
-    @Test
-    public void afterPagerChange_updateCurrentItem() {
-        final int currentItem = mPreviewSampleCount - 1;
-        mTextReadingPreviewPreference.setPreviewAdapter(mPreviewPagerAdapter);
-        mTextReadingPreviewPreference.onBindViewHolder(mHolder);
-
-        mViewPager.setCurrentItem(currentItem);
-
-        assertThat(mTextReadingPreviewPreference.getCurrentItem()).isEqualTo(currentItem);
     }
 
     @Test
