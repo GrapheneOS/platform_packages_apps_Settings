@@ -94,7 +94,31 @@ class AppLimitPreferenceTest {
     }
 
     @Test
-    fun setAppItemData_timeLimit_setsCorrectWidgetLayoutAndSummary() {
+    fun setAppItemData_timeLimitNotReached_setsCorrectSummary() {
+        val app =
+            AppItemData(
+                appName = "App A",
+                packageName = "com.app.a",
+                icon = ColorDrawable(Color.RED),
+                installationTime = Instant.now(),
+                policy =
+                    PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_TIME_LIMIT)
+                        .setTimeLimit(Duration.ofMinutes(15))
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofMinutes(10),
+            )
+
+        preference.setAppItemData(app, SortOption.NAME)
+
+        assertThat(preference.widgetLayoutResource)
+            .isEqualTo(R.layout.supervision_app_limit_preference_time_limit)
+        assertThat(preference.summary.toString())
+            .isEqualTo("10 min") // Summary is usage duration since limit is not reached
+    }
+
+    @Test
+    fun setAppItemData_timeLimitReached_setsTimeLimitReachedSummary() {
         val app =
             AppItemData(
                 appName = "App A",
@@ -114,7 +138,7 @@ class AppLimitPreferenceTest {
         assertThat(preference.widgetLayoutResource)
             .isEqualTo(R.layout.supervision_app_limit_preference_time_limit)
         assertThat(preference.summary.toString())
-            .isEqualTo("30 min") // Summary is still usage duration
+            .isEqualTo(context.getString(R.string.supervision_app_limit_time_limit_reached_summary))
     }
 
     @Test

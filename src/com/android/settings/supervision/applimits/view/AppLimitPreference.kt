@@ -50,22 +50,31 @@ class AppLimitPreference(context: Context) : Preference(context) {
         key = appItemData.packageName
         title = appItemData.appName
         icon = appItemData.icon
-        summary =
-            if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
-                context.getString(R.string.supervision_app_limits_blocked_app_summary)
-            } else if (sortOption == ManageAllAppsViewModel.SortOption.RECENTLY_INSTALLED) {
+
+        val policy = appItemData.policy
+        val isBlocked = policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED
+        val isTimeLimitReached =
+            policy?.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT &&
+                policy.getTimeLimit() != null &&
+                appItemData.usageDuration >= policy.getTimeLimit()
+
+        summary = when {
+            sortOption == ManageAllAppsViewModel.SortOption.RECENTLY_INSTALLED ->
                 DATE_FORMATTER.format(appItemData.installationTime)
-            } else {
+            isBlocked ->
+                context.getString(R.string.supervision_app_limits_blocked_app_summary)
+            isTimeLimitReached ->
+                context.getString(R.string.supervision_app_limit_time_limit_reached_summary)
+            else ->
                 formatDuration(appItemData.usageDuration)
-            }
-        widgetLayoutResource =
-            if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_BLOCKED) {
+        }
+        widgetLayoutResource = when (appItemData.policy?.getType()) {
+            PackageUsagePolicy.TYPE_BLOCKED ->
                 R.layout.supervision_app_limit_preference_blocked
-            } else if (appItemData.policy?.getType() == PackageUsagePolicy.TYPE_TIME_LIMIT) {
+            PackageUsagePolicy.TYPE_TIME_LIMIT ->
                 R.layout.supervision_app_limit_preference_time_limit
-            } else {
-                0
-            }
+            else -> 0
+        }
 
         if (policyChanged) {
             notifyChanged()
