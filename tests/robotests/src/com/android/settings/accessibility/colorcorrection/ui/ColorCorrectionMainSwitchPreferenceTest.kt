@@ -17,12 +17,17 @@
 package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.test.core.app.ApplicationProvider
+import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
 import com.android.settings.R
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.ReadWritePermit
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.MainSwitchPreference
 import com.google.common.truth.Truth.assertThat
@@ -35,6 +40,7 @@ import org.robolectric.RobolectricTestRunner
 @RunWith(RobolectricTestRunner::class)
 class ColorCorrectionMainSwitchPreferenceTest {
     @get:Rule val settingStoreRule = SettingsStoreRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private lateinit var appContext: Context
     private lateinit var preference: ColorCorrectionMainSwitchPreference
@@ -113,6 +119,24 @@ class ColorCorrectionMainSwitchPreferenceTest {
     fun getTitle_returnCorrectTitle() {
         assertThat(preference.title)
             .isEqualTo(R.string.accessibility_daltonizer_primary_switch_title)
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getSummary_flagOn_returnCorrectSummary() {
+        assertThat(preference.getSummary(appContext))
+            .isEqualTo(appContext.getText(R.string.color_correction_main_switch_summary))
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun getSummary_flagOff_returnNull() {
+        assertThat(preference.getSummary(appContext)).isNull()
+    }
+
+    @Test
+    fun getSensitivityLevel_returnsNoSensitivity() {
+        assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.NO_SENSITIVITY)
     }
 
     private fun setColorCorrectionStateInSetting(enable: Boolean) {

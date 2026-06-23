@@ -18,6 +18,7 @@ package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
 import android.text.Html
+import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceBinding
 import com.android.settings.accessibility.shared.ui.AccessibilityFooterPreferenceMetadata
@@ -37,15 +38,20 @@ class FooterPreference :
 
     override fun tags(context: Context) = arrayOf(UI_ONLY_PREFERENCE)
 
-    override fun getTitle(context: Context): CharSequence? =
-        Html.fromHtml(
-            context.getString(
+    override fun getTitle(context: Context): CharSequence? {
+        val stringRes =
+            if (Flags.improveColorCorrectionNonDesktop()) {
+                R.string.color_correction_footer_description
+            } else {
                 SettingsLibR.string.accessibility_display_daltonizer_preference_subtitle
-            ),
+            }
+        return Html.fromHtml(
+            context.getString(stringRes),
             Html.FROM_HTML_MODE_COMPACT,
             /* imageGetter= */ null,
             /* tagHandler= */ null,
         )
+    }
 
     override val introductionTitle: Int
         get() = R.string.accessibility_daltonizer_about_title

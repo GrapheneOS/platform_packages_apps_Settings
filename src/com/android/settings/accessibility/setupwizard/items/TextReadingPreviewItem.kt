@@ -22,15 +22,26 @@ import android.view.View
 import android.widget.ImageButton
 import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
+import com.android.settings.accessibility.shared.utils.PreviewPagerController
+import com.android.settings.accessibility.shared.utils.PreviewPagerViewModel
 import com.android.settings.display.PreviewPagerAdapter
 import com.android.settings.widget.DotsPageIndicator
 import com.google.android.setupdesign.items.AbstractItem
+import java.lang.ref.WeakReference
 
 /** A custom item acting as a preview for text reading settings within a Setup Wizard page. */
 class TextReadingPreviewItem : AbstractItem {
     private var isItemEnabled = true
+    private var controllerRef: WeakReference<PreviewPagerController>? = null
+    private var contextRef: WeakReference<Context>? = null
 
-    var currentItem = 0
+    private val currentItem: Int
+        get() =
+            controllerRef?.get()?.viewPager?.currentItem
+                ?: contextRef?.get()?.let { ctx ->
+                    PreviewPagerViewModel.get(ctx)?.getPageIndex(javaClass.simpleName)
+                }
+                ?: 0
 
     var lastLayerIndex = 0
 
@@ -54,6 +65,8 @@ class TextReadingPreviewItem : AbstractItem {
     override fun getLayoutResource(): Int = R.layout.setup_items_text_reading_preview
 
     override fun onBindView(view: View) {
+        contextRef = WeakReference(view.context)
+
         /**
          * We explicitly set isClickable to false that prevents the theme from triggering accidental
          * visual feedback, such as ripple effects or highlights, which can occur even if no
@@ -61,71 +74,41 @@ class TextReadingPreviewItem : AbstractItem {
          */
         view.isClickable = false
 
-        val viewPager =
-            view.findViewById<ViewPager>(R.id.preview_pager).apply {
-                clearOnPageChangeListeners()
-                addOnPageChangeListener(createPageChangeListener(view, this))
-            }
-
+        val viewPager = view.findViewById<ViewPager>(R.id.preview_pager)
         val pageIndicator = view.findViewById<DotsPageIndicator>(R.id.page_indicator)
-        updateAdapterIfNeeded(viewPager, pageIndicator)
-        updatePagerAndIndicator(viewPager, pageIndicator)
+        val leftButton = view.findViewById<ImageButton>(R.id.preview_left_button)
+        val rightButton = view.findViewById<ImageButton>(R.id.preview_right_button)
 
-        setupNavigationButtons(view, viewPager)
+        updateAdapterIfNeeded(viewPager)
+
+        if (viewPager.adapter != null) {
+            var controller = controllerRef?.get()
+            if (controller == null || controller.viewPager != viewPager) {
+                controller?.destroy()
+                controller =
+                    PreviewPagerController(
+                        viewPager = viewPager,
+                        pageIndicator = pageIndicator,
+                        leftButton = leftButton,
+                        rightButton = rightButton,
+                        stateKey = javaClass.simpleName,
+                    )
+                controllerRef = WeakReference(controller)
+            } else {
+                controller.update()
+            }
+        }
     }
 
-    private fun updateAdapterIfNeeded(viewPager: ViewPager, indicator: DotsPageIndicator) {
+    private fun updateAdapterIfNeeded(viewPager: ViewPager) {
         if (viewPager.adapter == previewAdapter) return
 
         viewPager.adapter = previewAdapter
-        if (previewAdapter != null) {
-            indicator.setViewPager(viewPager)
-        } else {
-            currentItem = 0
-        }
-    }
-
-    private fun updatePagerAndIndicator(viewPager: ViewPager, indicator: DotsPageIndicator) {
-        val adapter = viewPager.adapter ?: return
-        if (viewPager.currentItem != currentItem) {
-            viewPager.setCurrentItem(currentItem, false)
-        }
-        indicator.visibility = if (adapter.count > 1) View.VISIBLE else View.GONE
-    }
-
-    private fun createPageChangeListener(view: View, viewPager: ViewPager) =
-        object : ViewPager.SimpleOnPageChangeListener() {
-            override fun onPageSelected(position: Int) {
-                currentItem = position
-                updateNavigationButtons(view, viewPager)
+        if (previewAdapter == null) {
+            contextRef?.get()?.let { ctx ->
+                PreviewPagerViewModel.get(ctx)?.setPageIndex(javaClass.simpleName, 0)
             }
         }
-
-    private fun updateNavigationButtons(view: View, viewPager: ViewPager) {
-        val isRtl = view.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
-        val (prevId, nextId) = getNavigationButtonIds(isRtl)
-
-        val adapter = viewPager.adapter ?: return
-        val count = adapter.count
-        view.findViewById<View>(prevId)?.isEnabled = currentItem > 0
-        view.findViewById<View>(nextId)?.isEnabled = currentItem < count - 1
-    }
-
-    private fun setupNavigationButtons(view: View, viewPager: ViewPager) {
-        val isRtl = view.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
-        val (prevId, nextId) = getNavigationButtonIds(isRtl)
-
-        view.findViewById<ImageButton>(prevId)?.apply {
-            setOnClickListener { viewPager.currentItem = currentItem - 1 }
-            contentDescription = context.getString(R.string.preview_pager_previous_button)
-        }
-
-        view.findViewById<ImageButton>(nextId)?.apply {
-            setOnClickListener { viewPager.currentItem = currentItem + 1 }
-            contentDescription = context.getString(R.string.preview_pager_next_button)
-        }
-
-        updateNavigationButtons(view, viewPager)
     }
 
     fun notifyPreviewPagerChanged(pagerIndex: Int) {
@@ -143,14 +126,4 @@ class TextReadingPreviewItem : AbstractItem {
      * styled correctly as the last element in its group.
      */
     override fun isGroupDivider(): Boolean = true
-
-    companion object {
-        fun getNavigationButtonIds(isRtl: Boolean): Pair<Int, Int> {
-            return if (isRtl) {
-                R.id.preview_right_button to R.id.preview_left_button
-            } else {
-                R.id.preview_left_button to R.id.preview_right_button
-            }
-        }
-    }
 }

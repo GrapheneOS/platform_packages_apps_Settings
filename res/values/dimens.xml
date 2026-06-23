@@ -36,6 +36,9 @@
 
     <dimen name="color_mode_preview_height">320dp</dimen>
 
+    <!-- Height of the accessibility preview ViewPager -->
+    <dimen name="accessibility_preview_height">240dp</dimen>
+
     <dimen name="ring_progress_bar_thickness">4dp</dimen>
 
     <dimen name="notification_importance_menu_margin">16dp</dimen>

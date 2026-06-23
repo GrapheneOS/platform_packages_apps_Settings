@@ -18,7 +18,6 @@ package com.android.settings.accessibility.textreading.ui
 
 import android.content.Context
 import android.view.Display
-import android.view.View
 import com.android.settings.R
 import com.android.settings.accessibility.TextReadingPreviewPreference
 import com.android.settings.accessibility.textreading.data.DisplaySize
@@ -98,13 +97,7 @@ internal class TextReadingPreview(
                             /* animate= */ false,
                         )
                     }
-            val isLayoutRtl =
-                previewPreference.context.resources.configuration.layoutDirection ==
-                    View.LAYOUT_DIRECTION_RTL
             previewPreference.setPreviewAdapter(previewPagerAdapter)
-            previewPreference.setCurrentItem(
-                if (isLayoutRtl) previewPagerAdapter!!.count - 1 else 0
-            )
             previewPreference.setLastLayerIndex(updatedPagerIndex)
         } else {
             previewPreference.notifyPreviewPagerChanged(updatedPagerIndex)

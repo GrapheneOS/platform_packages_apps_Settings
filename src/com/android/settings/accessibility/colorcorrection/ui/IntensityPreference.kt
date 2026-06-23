@@ -20,6 +20,7 @@ import android.content.Context
 import android.provider.Settings
 import android.view.accessibility.AccessibilityManager
 import androidx.preference.Preference
+import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.shared.utils.DebounceConfigurationChangeCommitController
 import com.android.settingslib.datastore.HandlerExecutor
@@ -27,24 +28,25 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.IntRangeValuePreference
+import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.SliderPreference
 import com.android.settingslib.widget.SliderPreferenceBinding
 import kotlin.time.Duration.Companion.milliseconds
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-
 
 /** A preference that allows the user to adjust the intensity of color correction. */
 class IntensityPreference(context: Context) :
     IntRangeValuePreference,
     SliderPreferenceBinding,
     PreferenceSummaryProvider,
-    PreferenceLifecycleProvider {
+    PreferenceLifecycleProvider,
+    PreferenceAvailabilityProvider {
 
     private var debounceCommitController: DebounceConfigurationChangeCommitController? = null
     private var settingsKeyedObserver: KeyedObserver<String>? = null
@@ -62,11 +64,17 @@ class IntensityPreference(context: Context) :
         get() = R.string.accessibility_display_daltonizer_saturation_level_purpose
 
     override val title: Int
-        get() = R.string.daltonizer_saturation_title
+        get() =
+            if (Flags.improveColorCorrectionNonDesktop()) R.string.color_correction_saturation_title
+            else R.string.daltonizer_saturation_title
 
-    override fun getSummary(context: Context): CharSequence? =
-        if (isEnabled(context)) ""
+    override fun getSummary(context: Context): CharSequence? {
+        if (Flags.improveColorCorrectionNonDesktop()) {
+            return context.getText(R.string.color_correction_saturation_summary)
+        }
+        return if (isEnabled(context)) ""
         else context.getText(R.string.daltonizer_saturation_unavailable_summary)
+    }
 
     override fun storage(context: Context): KeyValueStore = dataStore
 
@@ -81,9 +89,28 @@ class IntensityPreference(context: Context) :
         ReadWritePermit.ALLOW
 
     override val supportsWrite = true
-    override fun getEnabledDescription(): String = "Color correction must be enabled and the mode must not be grayscale."
+
+    override fun getEnabledDescription(): String = CONDITION_DESCRIPTION
 
     override fun getEnabledStability() = PreconditionStability.UNSTABLE
+
+    override val availabilityDescription = CONDITION_DESCRIPTION
+
+    override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
+
+    override fun isAvailable(context: Context): Boolean {
+        if (!Flags.improveColorCorrectionNonDesktop()) {
+            return true
+        }
+        val colorCorrectionEnabled =
+            dataStore.getBoolean(SETTING_KEY_COLOR_CORRECTION_ENABLED) ?: false
+        val colorCorrectionMode =
+            dataStore.getInt(SETTING_KEY_COLOR_CORRECTION_MODE) ?: DEFAULT_MODE
+        val isNotMonochromacy =
+            colorCorrectionMode != AccessibilityManager.DALTONIZER_SIMULATE_MONOCHROMACY
+
+        return colorCorrectionEnabled && isNotMonochromacy
+    }
 
     override fun isEnabled(context: Context): Boolean {
         val colorCorrectionEnabled =
@@ -153,6 +180,9 @@ class IntensityPreference(context: Context) :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
+        private const val CONDITION_DESCRIPTION =
+            "Color correction must be enabled and the mode must not be grayscale."
+
         internal const val KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL
         private const val SETTING_KEY_COLOR_CORRECTION_ENABLED =
             Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED

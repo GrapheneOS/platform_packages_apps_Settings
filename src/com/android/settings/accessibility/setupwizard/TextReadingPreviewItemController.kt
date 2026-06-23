@@ -17,8 +17,6 @@
 package com.android.settings.accessibility.setupwizard
 
 import android.content.Context
-import android.os.Bundle
-import android.view.View
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.accessibility.setupwizard.items.TextReadingPreviewItem
 import com.android.settings.accessibility.textreading.data.DisplaySize
@@ -43,7 +41,6 @@ class TextReadingPreviewItemController(
 
     private var previewPagerAdapter: PreviewPagerAdapter? = null
     private var collectJob: Job? = null
-    private var savedCurrentItem: Int? = null
 
     private val displaySize: Flow<DisplaySize> by lazy { displaySizeProvider.invoke() }
     private val fontSize: Flow<FontSize> by lazy { fontSizeProvider.invoke() }
@@ -63,16 +60,6 @@ class TextReadingPreviewItemController(
 
     override fun onItemSelected(activity: FragmentActivity) {
         // Previews are usually non-selectable in SUW
-    }
-
-    override fun onSaveInstanceState(outState: Bundle) {
-        outState.putInt(KEY_CURRENT_ITEM, targetItem.currentItem)
-    }
-
-    override fun onRestoreInstanceState(savedInstanceState: Bundle) {
-        if (savedInstanceState.containsKey(KEY_CURRENT_ITEM)) {
-            savedCurrentItem = savedInstanceState.getInt(KEY_CURRENT_ITEM)
-        }
     }
 
     private fun updatePreviewPagerConfigIndex(
@@ -102,24 +89,10 @@ class TextReadingPreviewItemController(
                         )
                     }
 
-            val isLayoutRtl =
-                context.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
-            previewItem.currentItem =
-                savedCurrentItem
-                    ?: if (isLayoutRtl) {
-                        previewPagerAdapter!!.count - 1
-                    } else {
-                        0
-                    }
             previewItem.previewAdapter = previewPagerAdapter
             previewItem.lastLayerIndex = updatedPagerIndex
-            savedCurrentItem = null
         } else {
             previewItem.notifyPreviewPagerChanged(updatedPagerIndex)
         }
-    }
-
-    companion object {
-        internal const val KEY_CURRENT_ITEM = "current_item"
     }
 }

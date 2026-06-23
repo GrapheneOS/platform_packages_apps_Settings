@@ -6208,6 +6208,19 @@
             </intent-filter>
         </receiver>
 
+        <receiver
+            android:name=".accessibility.ColorCorrectionMigrationReceiver"
+            android:featureFlag="com.android.graphics.surfaceflinger.flags.improve_color_correction_non_desktop"
+            android:permission="android.permission.MANAGE_ACCESSIBILITY"
+            android:exported="true"> <!-- Exported for SettingsProvider restore from backup. -->
+            <intent-filter>
+                <action android:name="android.intent.action.PRE_BOOT_COMPLETED"/>
+                <action android:name="com.android.settings.accessibility.ACTION_COLOR_CORRECTION_RESTORED"/>
+                <!-- For dev/debugging: adb shell am broadcast -a com.android.settings.accessibility.ACTION_DEBUG_COLOR_CORRECTION_MIGRATION -->
+                <action android:name="com.android.settings.accessibility.ACTION_DEBUG_COLOR_CORRECTION_MIGRATION"/>
+            </intent-filter>
+        </receiver>
+
         <activity
             android:name="Settings$ChangeNfcTagAppsActivity"
             android:exported="true"

@@ -17,9 +17,13 @@
 package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.widget.TextView
 import androidx.test.core.app.ApplicationProvider
+import com.android.graphics.surfaceflinger.flags.Flags as SurfaceFlingerFlags
 import com.android.settings.R
 import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
 import com.android.settings.testutils.SettingsStoreRule
@@ -43,6 +47,7 @@ import org.robolectric.shadows.ShadowLooper
 @RunWith(RobolectricTestRunner::class)
 class ModePreferenceTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
+    @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val colorCorrectionModeDataStore = ColorCorrectionModeDataStore(appContext)
 
@@ -109,23 +114,51 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun isEnabled_colorCorrectionOff_returnFalse() {
-        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun performClick_flagOn_colorCorrectionOff_enablesColorCorrection() {
         setColorCorrectionState(enabled = false)
-
-        assertThat(modePreference.isEnabled(appContext)).isFalse()
-    }
-
-    @Test
-    fun isEnabled_colorCorrectionOn_returnTrue() {
         val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
-        setColorCorrectionState(enabled = true)
+        val widget =
+            modePreference.createAndBindWidget<SelectorWithWidgetPreference>(appContext).apply {
+                inflateViewHolder()
+            }
+        // Keeps enabled when color correction is off
+        assertThat(widget.isEnabled).isTrue()
 
-        assertThat(modePreference.isEnabled(appContext)).isTrue()
+        widget.performClick()
+
+        assertThat(widget.isChecked).isTrue()
+        assertThat(
+                SettingsSecureStore.get(appContext)
+                    .getBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED)
+            )
+            .isTrue()
     }
 
     @Test
-    fun turnOffColorCorrection_disableModePreferenceWidget() {
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun performClick_flagOff_colorCorrectionOn_setsCheckedToTrue() {
+        setColorCorrectionState(enabled = true)
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+        val widget =
+            modePreference.createAndBindWidget<SelectorWithWidgetPreference>(appContext).apply {
+                inflateViewHolder()
+            }
+        assertThat(widget.isEnabled).isTrue()
+
+        widget.performClick()
+
+        assertThat(widget.isChecked).isTrue()
+        assertThat(
+                SettingsSecureStore.get(appContext)
+                    .getBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED)
+            )
+            .isTrue()
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun turnOffColorCorrection_flagOff_disableModePreferenceWidget() {
         setColorCorrectionState(enabled = true)
         val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
         val widget =
@@ -143,7 +176,28 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun turnOnColorCorrection_enableModePreferenceWidget() {
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun turnOffColorCorrection_flagOn_modePreferenceWidgetStaysEnabled() {
+        setColorCorrectionState(enabled = true)
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+        val widget =
+            modePreference.createAndBindWidget<SelectorWithWidgetPreference>(appContext).apply {
+                inflateViewHolder()
+            }
+        assertThat(widget.isEnabled).isTrue()
+        val lifecycleContext = getPreferenceLifecycleContext(widget, modePreference)
+        modePreference.onCreate(lifecycleContext)
+
+        setColorCorrectionState(enabled = false)
+        ShadowLooper.idleMainLooper()
+
+        // Keeps the options active when color correction is disabled
+        assertThat(widget.isEnabled).isTrue()
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun turnOnColorCorrection_flagOff_enableModePreferenceWidget() {
         setColorCorrectionState(enabled = false)
         val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
         val widget =
@@ -161,7 +215,8 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun turnOnColorCorrectionAfterOnDestroy_didNotTriggerNotifyChange() {
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun turnOnColorCorrectionAfterOnDestroy_flagOff_didNotTriggerNotifyChange() {
         setColorCorrectionState(enabled = false)
         val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
         val widget =
@@ -180,7 +235,56 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun deuteranomalyModePreference_verifyKeyTitleSummary() {
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun turnOnColorCorrectionAfterOnDestroy_flagOn_didNotTriggerNotifyChange() {
+        setColorCorrectionState(enabled = false)
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+        val widget =
+            modePreference.createAndBindWidget<SelectorWithWidgetPreference>(appContext).apply {
+                inflateViewHolder()
+            }
+        // Keeps enabled when color correction is off
+        assertThat(widget.isEnabled).isTrue()
+        val lifecycleContext = getPreferenceLifecycleContext(widget, modePreference)
+        modePreference.onCreate(lifecycleContext)
+        modePreference.onDestroy(lifecycleContext)
+
+        setColorCorrectionState(enabled = true)
+        ShadowLooper.idleMainLooper()
+
+        verify(lifecycleContext, never()).notifyPreferenceChange(any())
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun isEnabled_colorCorrectionOff_flagOff_returnFalse() {
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+        setColorCorrectionState(enabled = false)
+
+        assertThat(modePreference.isEnabled(appContext)).isFalse()
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun isEnabled_colorCorrectionOn_flagOff_returnTrue() {
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+        setColorCorrectionState(enabled = true)
+
+        assertThat(modePreference.isEnabled(appContext)).isTrue()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun isEnabled_colorCorrectionOff_flagOn_returnsTrue() {
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+        setColorCorrectionState(enabled = false)
+
+        assertThat(modePreference.isEnabled(appContext)).isTrue()
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun deuteranomalyModePreference_flagOff_verifyKeyTitleSummary() {
         val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
 
         assertThat(modePreference.key).isEqualTo("daltonizer_mode_deuteranomaly")
@@ -189,7 +293,19 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun protanomalyModePreference_verifyKeyTitleSummary() {
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun deuteranomalyModePreference_flagOn_verifyKeyTitleSummary() {
+        val modePreference = DeuteranomalyModePreference(colorCorrectionModeDataStore)
+
+        assertThat(modePreference.key).isEqualTo("daltonizer_mode_deuteranomaly")
+        assertThat(modePreference.title).isEqualTo(R.string.color_correction_deuteranomaly_title)
+        assertThat(modePreference.summary)
+            .isEqualTo(R.string.color_correction_deuteranomaly_summary)
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun protanomalyModePreference_flagOff_verifyKeyTitleSummary() {
         val modePreference = ProtanomalyModePreference(colorCorrectionModeDataStore)
 
         assertThat(modePreference.key).isEqualTo("daltonizer_mode_protanomaly")
@@ -198,7 +314,18 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun tritanomalyModePreference_verifyKeyTitleSummary() {
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun protanomalyModePreference_flagOn_verifyKeyTitleSummary() {
+        val modePreference = ProtanomalyModePreference(colorCorrectionModeDataStore)
+
+        assertThat(modePreference.key).isEqualTo("daltonizer_mode_protanomaly")
+        assertThat(modePreference.title).isEqualTo(R.string.color_correction_protanomaly_title)
+        assertThat(modePreference.summary).isEqualTo(R.string.color_correction_protanomaly_summary)
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun tritanomalyModePreference_flagOff_verifyKeyTitleSummary() {
         val modePreference = TritanomalyModePreference(colorCorrectionModeDataStore)
 
         assertThat(modePreference.key).isEqualTo("daltonizer_mode_tritanomaly")
@@ -207,12 +334,33 @@ class ModePreferenceTest {
     }
 
     @Test
-    fun grayscaleModePreference_verifyKeyTitle() {
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun tritanomalyModePreference_flagOn_verifyKeyTitleSummary() {
+        val modePreference = TritanomalyModePreference(colorCorrectionModeDataStore)
+
+        assertThat(modePreference.key).isEqualTo("daltonizer_mode_tritanomaly")
+        assertThat(modePreference.title).isEqualTo(R.string.color_correction_tritanomaly_title)
+        assertThat(modePreference.summary).isEqualTo(R.string.color_correction_tritanomaly_summary)
+    }
+
+    @Test
+    @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun grayscaleModePreference_flagOff_verifyKeyTitle() {
         val modePreference = GrayscaleModePreference(colorCorrectionModeDataStore)
 
         assertThat(modePreference.key).isEqualTo("daltonizer_mode_grayscale")
         assertThat(modePreference.title).isEqualTo(R.string.daltonizer_mode_grayscale_title)
         assertThat(modePreference.summary).isEqualTo(0)
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun grayscaleModePreference_flagOn_verifyKeyTitleSummary() {
+        val modePreference = GrayscaleModePreference(colorCorrectionModeDataStore)
+
+        assertThat(modePreference.key).isEqualTo("daltonizer_mode_grayscale")
+        assertThat(modePreference.title).isEqualTo(R.string.color_correction_grayscale_title)
+        assertThat(modePreference.summary).isEqualTo(R.string.color_correction_grayscale_summary)
     }
 
     private fun setColorCorrectionState(enabled: Boolean) {
