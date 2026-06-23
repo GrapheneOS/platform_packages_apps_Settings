@@ -317,9 +317,13 @@ class SupervisionManageAllAppsScreenTest {
                 .format(appA.installationTime)
         assertThat(preferenceA.summary).isEqualTo(expectedDateA)
 
-        // App C is blocked. Blocked summary should take precedence over date.
-        assertThat(preferenceC.summary)
-            .isEqualTo(context.getString(R.string.supervision_app_limits_blocked_app_summary))
+        // App C is blocked. Sorted by recently installed, so date summary should take precedence
+        // (Blocked is NOT shown).
+        val expectedDateC =
+            DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+                .withZone(ZoneId.systemDefault())
+                .format(appC.installationTime)
+        assertThat(preferenceC.summary).isEqualTo(expectedDateC)
 
         // App B is oldest. Standard date summary.
         val expectedDateB =
@@ -442,6 +446,146 @@ class SupervisionManageAllAppsScreenTest {
 
         // App D: 15 min
         assertThat(preferenceD.summary).isEqualTo("15 min")
+    }
+
+    @Test
+    fun onCreate_appLimitReached_showsTimesUpSummary() {
+        val appLimitedReached =
+            AppItemData(
+                appName = "App Limited Reached",
+                icon = ColorDrawable(Color.YELLOW),
+                packageName = "com.app.limited.reached",
+                installationTime = Instant.parse("2026-01-04T00:00:00Z"),
+                policy =
+                    PackageUsagePolicy.Builder(
+                            "com.app.limited.reached",
+                            PackageUsagePolicy.TYPE_TIME_LIMIT,
+                        )
+                        .setTimeLimit(Duration.ofHours(1))
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofHours(1), // Limit reached
+            )
+        val testApps = listOf(appLimitedReached)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(testApps) }
+        testFragment.viewModelStore.clear()
+
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+
+        val preferenceReached =
+            preferenceGroup.findPreference<Preference>(appLimitedReached.packageName)!!
+
+        // Reached -> "Time's up"
+        assertThat(preferenceReached.summary)
+            .isEqualTo(context.getString(R.string.supervision_app_limit_time_limit_reached_summary))
+    }
+
+    @Test
+    fun onCreate_appLimitNotReached_showsUsageSummary() {
+        val appLimitedNotReached =
+            AppItemData(
+                appName = "App Limited Not Reached",
+                icon = ColorDrawable(Color.BLUE),
+                packageName = "com.app.limited.notreached",
+                installationTime = Instant.parse("2026-01-04T00:00:00Z"),
+                policy =
+                    PackageUsagePolicy.Builder(
+                            "com.app.limited.notreached",
+                            PackageUsagePolicy.TYPE_TIME_LIMIT,
+                        )
+                        .setTimeLimit(Duration.ofHours(2))
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofHours(1), // Limit not reached
+            )
+        val testApps = listOf(appLimitedNotReached)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(testApps) }
+        testFragment.viewModelStore.clear()
+
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+
+        val preferenceNotReached =
+            preferenceGroup.findPreference<Preference>(appLimitedNotReached.packageName)!!
+
+        // Not reached -> Usage duration ("1 hr")
+        assertThat(preferenceNotReached.summary).isEqualTo("1 hr")
+    }
+
+    @Test
+    fun onCreate_sortOptionRecentlyInstalled_limitReached_showsDateSummary() {
+        val appLimitedReached =
+            AppItemData(
+                appName = "App Limited Reached",
+                icon = ColorDrawable(Color.YELLOW),
+                packageName = "com.app.limited.reached",
+                installationTime = Instant.parse("2026-01-04T00:00:00Z"),
+                policy =
+                    PackageUsagePolicy.Builder(
+                            "com.app.limited.reached",
+                            PackageUsagePolicy.TYPE_TIME_LIMIT,
+                        )
+                        .setTimeLimit(Duration.ofHours(1))
+                        .build(),
+                isSystemApp = false,
+                usageDuration = Duration.ofHours(1), // Limit reached
+            )
+        val testApps = listOf(appLimitedReached)
+        runBlocking { whenever(mockRepository.loadInstalledApps()).thenReturn(testApps) }
+        testFragment.viewModelStore.clear()
+
+        val preferenceGroup = PreferenceCategory(context, null)
+        PreferenceManager(context).createPreferenceScreen(context).addPreference(preferenceGroup)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<PreferenceGroup>(SupervisionManageAllAppsScreen.INSTALLED_APPS_GROUP)
+            } doReturn preferenceGroup
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+
+        // Retrieve the ViewModel again because onCreate recreated it after we cleared the store.
+        val factory = ManageAllAppsViewModel.Factory(mockRepository)
+        fragmentViewModel =
+            ViewModelProvider(testFragment, factory).get(ManageAllAppsViewModel::class.java)
+
+        fragmentViewModel.setSortOption(SortOption.RECENTLY_INSTALLED)
+
+        shadowOf(getMainLooper()).idle()
+
+        assertThat(preferenceGroup.preferenceCount).isEqualTo(1)
+        val preference = preferenceGroup.getPreference(0)
+
+        // Sorted by recently installed, so date summary should take precedence (Limit reached is
+        // NOT shown).
+        val expectedDate =
+            DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM)
+                .withZone(ZoneId.systemDefault())
+                .format(appLimitedReached.installationTime)
+        assertThat(preference.summary).isEqualTo(expectedDate)
     }
 
     @Test

@@ -50,6 +50,7 @@ import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.supervision.SupervisionIntentProvider
 import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.launch
 
 class SupervisionManageAllAppsActivity :
@@ -136,36 +137,46 @@ open class SupervisionManageAllAppsScreen :
             preferenceGroup?.let { group ->
                 context.lifecycleScope.launch {
                     fragment.repeatOnLifecycle(Lifecycle.State.STARTED) {
-                        fragmentViewModel.sortedApps.collect { apps ->
-                            val sortOption = fragmentViewModel.sortOption.value
+                        // Combine sortedApps with sortOption because sortedApps is a StateFlow,
+                        // and if a sort option change does not alter the order or content of the
+                        // list (e.g., if there is only one app), sortedApps will not emit due to
+                        // StateFlow skipping emissions for identical values. Combining with
+                        // sortOption ensures that we always re-bind the preferences to update their
+                        // summaries (which depend on the sort option) whenever the sort option
+                        // changes.
+                        combine(fragmentViewModel.sortedApps, fragmentViewModel.sortOption) {
+                                apps,
+                                sortOption ->
+                                apps to sortOption
+                            }
+                            .collect { (apps, sortOption) ->
+                                val currentPreferences =
+                                    (0 until group.preferenceCount)
+                                        .map { group.getPreference(it) }
+                                        .associateBy { it.key }
 
-                            val currentPreferences =
-                                (0 until group.preferenceCount)
-                                    .map { group.getPreference(it) }
-                                    .associateBy { it.key }
+                                val updatedPackageNames = apps.map { it.packageName }.toSet()
 
-                            val updatedPackageNames = apps.map { it.packageName }.toSet()
-
-                            // Remove preferences that are no longer in the list
-                            currentPreferences.forEach { (key, pref) ->
-                                if (key !in updatedPackageNames) {
-                                    group.removePreference(pref)
+                                // Remove preferences that are no longer in the list
+                                currentPreferences.forEach { (key, pref) ->
+                                    if (key !in updatedPackageNames) {
+                                        group.removePreference(pref)
+                                    }
+                                }
+                                apps.forEachIndexed { index, app ->
+                                    val pref =
+                                        currentPreferences[app.packageName] as? AppLimitPreference
+                                            ?: AppLimitPreference(context).apply {
+                                                key = app.packageName
+                                                setOnPreferenceClickListener(
+                                                    this@SupervisionManageAllAppsScreen
+                                                )
+                                                group.addPreference(this)
+                                            }
+                                    pref.order = index
+                                    pref.setAppItemData(app, sortOption)
                                 }
                             }
-                            apps.forEachIndexed { index, app ->
-                                val pref =
-                                    currentPreferences[app.packageName] as? AppLimitPreference
-                                        ?: AppLimitPreference(context).apply {
-                                            key = app.packageName
-                                            setOnPreferenceClickListener(
-                                                this@SupervisionManageAllAppsScreen
-                                            )
-                                            group.addPreference(this)
-                                        }
-                                pref.order = index
-                                pref.setAppItemData(app, sortOption)
-                            }
-                        }
                     }
                 }
             }
