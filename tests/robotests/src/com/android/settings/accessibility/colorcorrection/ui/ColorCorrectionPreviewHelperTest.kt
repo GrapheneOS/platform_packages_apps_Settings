@@ -17,8 +17,12 @@
 package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
+import android.os.SystemClock
 import android.view.LayoutInflater
+import android.view.MotionEvent
 import android.view.View
+import android.view.ViewConfiguration
+import android.view.ViewGroup
 import android.widget.ImageButton
 import android.widget.TextView
 import androidx.fragment.app.FragmentActivity
@@ -38,6 +42,9 @@ import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doThrow
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.times
+import org.mockito.kotlin.verify
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowLooper
 
@@ -53,13 +60,15 @@ class ColorCorrectionPreviewHelperTest {
     private lateinit var leftButton: ImageButton
     private lateinit var rightButton: ImageButton
 
+    private val peekingCallback = mock<(Boolean) -> Unit>()
+
     @Before
     fun setUp() {
         scenario = ActivityScenario.launch(EmptyFragmentActivity::class.java)
         scenario.onActivity { act ->
             activity = act
             context = act
-            helper = ColorCorrectionPreviewHelper(context)
+            helper = ColorCorrectionPreviewHelper(context, peekingCallback)
 
             // Inflate the real redesign preview layout
             headerView =
@@ -244,6 +253,140 @@ class ColorCorrectionPreviewHelperTest {
         val incompleteHeaderView = View(context)
         val controller = helper.setup(incompleteHeaderView)
         assertThat(controller).isNull()
+    }
+
+    @Test
+    fun touchPeek_longPressStarts_notifiesPeekingStart() {
+        helper.setup(headerView)
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        verify(peekingCallback, times(1)).invoke(true)
+    }
+
+    @Test
+    fun touchPeek_longPressEnds_notifiesPeekingEnd() {
+        helper.setup(headerView)
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+
+        // Trigger the peeking start
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        val upTime = downTime + ViewConfiguration.getLongPressTimeout()
+        val upEvent =
+            MotionEvent.obtain(downTime, upTime, MotionEvent.ACTION_UP, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(upEvent)
+        upEvent.recycle()
+        ShadowLooper.idleMainLooper()
+
+        verify(peekingCallback, times(1)).invoke(false)
+    }
+
+    @Test
+    fun viewPagerDetached_isPeeking_notifiesPeekingEnd() {
+        helper.setup(headerView)
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+
+        // Trigger the peeking start
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+        verify(peekingCallback, times(1)).invoke(true)
+
+        // Detach the view pager from its parent view group
+        val parent = viewPager.parent as ViewGroup
+        parent.removeView(viewPager)
+        ShadowLooper.idleMainLooper()
+
+        // Verify that it automatically triggered peeking end
+        verify(peekingCallback, times(1)).invoke(false)
+    }
+
+    @Test
+    fun touchPeek_onEmailPage_longPressStarts_notifiesPeekingStart() {
+        helper.setup(headerView)
+        // Swipe to email page (2)
+        viewPager.setCurrentItem(2, false)
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        verify(peekingCallback, times(1)).invoke(true)
+    }
+
+    @Test
+    fun touchPeek_moveExceedingTouchSlop_doesNotStartPeeking() {
+        helper.setup(headerView)
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+        val touchSlop = ViewConfiguration.get(context).scaledTouchSlop
+
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+
+        // Move beyond touch slop
+        val moveEvent =
+            MotionEvent.obtain(
+                downTime,
+                downTime + 10,
+                MotionEvent.ACTION_MOVE,
+                centerX + touchSlop + 1,
+                centerY,
+                0,
+            )
+        viewPager.dispatchTouchEvent(moveEvent)
+        moveEvent.recycle()
+
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        verify(peekingCallback, never()).invoke(any())
     }
 
     private fun layoutView(view: View, width: Int, height: Int) {

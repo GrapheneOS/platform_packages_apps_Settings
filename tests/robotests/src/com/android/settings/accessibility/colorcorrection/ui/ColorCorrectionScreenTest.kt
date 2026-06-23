@@ -18,12 +18,16 @@ package com.android.settings.accessibility.colorcorrection.ui
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import android.os.SystemClock
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
 import android.view.LayoutInflater
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewConfiguration
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -50,6 +54,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
+import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.never
@@ -306,10 +311,8 @@ class ColorCorrectionScreenTest {
         val hierarchy: PreferenceHierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
         val intensityCategory =
-            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
-
-        assertThat(intensityCategory).isNotNull()
-        assertThat(intensityCategory!!.isAvailable(appContext)).isFalse()
+            checkNotNull(hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider)
+        assertThat(intensityCategory.isAvailable(appContext)).isFalse()
     }
 
     @Test
@@ -326,10 +329,8 @@ class ColorCorrectionScreenTest {
         val hierarchy: PreferenceHierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
         val intensityCategory =
-            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
-
-        assertThat(intensityCategory).isNotNull()
-        assertThat(intensityCategory!!.isAvailable(appContext)).isFalse()
+            checkNotNull(hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider)
+        assertThat(intensityCategory.isAvailable(appContext)).isFalse()
     }
 
     @Test
@@ -346,10 +347,8 @@ class ColorCorrectionScreenTest {
         val hierarchy: PreferenceHierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
         val intensityCategory =
-            hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider
-
-        assertThat(intensityCategory).isNotNull()
-        assertThat(intensityCategory!!.isAvailable(appContext)).isTrue()
+            checkNotNull(hierarchy.find("intensity_category") as? PreferenceAvailabilityProvider)
+        assertThat(intensityCategory.isAvailable(appContext)).isTrue()
     }
 
     @Test
@@ -398,15 +397,15 @@ class ColorCorrectionScreenTest {
         val mockCoroutineScope = mock<CoroutineScope>()
         val hierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
-        val intensityCategory = hierarchy.find("intensity_category") as? PreferenceLifecycleProvider
-        assertThat(intensityCategory).isNotNull()
+        val intensityCategory =
+            checkNotNull(hierarchy.find("intensity_category") as? PreferenceLifecycleProvider)
 
         val mockLifecycleContext =
             mock<PreferenceLifecycleContext> {
                 on { contentResolver } doReturn appContext.contentResolver
             }
 
-        intensityCategory!!.onCreate(mockLifecycleContext)
+        intensityCategory.onCreate(mockLifecycleContext)
 
         // Change the setting
         SettingsSecureStore.get(appContext)
@@ -423,15 +422,15 @@ class ColorCorrectionScreenTest {
         val mockCoroutineScope = mock<CoroutineScope>()
         val hierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
-        val intensityCategory = hierarchy.find("intensity_category") as? PreferenceLifecycleProvider
-        assertThat(intensityCategory).isNotNull()
+        val intensityCategory =
+            checkNotNull(hierarchy.find("intensity_category") as? PreferenceLifecycleProvider)
 
         val mockLifecycleContext =
             mock<PreferenceLifecycleContext> {
                 on { contentResolver } doReturn appContext.contentResolver
             }
 
-        intensityCategory!!.onCreate(mockLifecycleContext)
+        intensityCategory.onCreate(mockLifecycleContext)
         intensityCategory.onDestroy(mockLifecycleContext)
 
         // Change the setting
@@ -516,6 +515,145 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun startsPeeking_flagOn_disablesSettings_alignsPeekingToPreferences() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        SettingsSecureStore.get(appContext)
+            .setInt(
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+            )
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+
+        preferenceScreenCreator.setPeeking(appContext, true)
+
+        val newSettingsValue =
+            SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+                ?: false
+        assertThat(newSettingsValue).isFalse()
+
+        val mainSwitch =
+            checkNotNull(
+                hierarchy.find(ColorCorrectionMainSwitchPreference.KEY)
+                    as? ColorCorrectionMainSwitchPreference
+            )
+        val slider =
+            checkNotNull(
+                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                    as? IntensityPreference
+            )
+        assertThat(mainSwitch.isPeeking).isTrue()
+        assertThat(slider.isPeeking).isTrue()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun startsPeeking_colorCorrectionOff_flagOn_doesNotEnablePeeking() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, false)
+        SettingsSecureStore.get(appContext)
+            .setInt(
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+            )
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+
+        preferenceScreenCreator.setPeeking(appContext, true)
+
+        val newSettingsValue =
+            SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+                ?: true
+        assertThat(newSettingsValue).isFalse()
+
+        val mainSwitch =
+            checkNotNull(
+                hierarchy.find(ColorCorrectionMainSwitchPreference.KEY)
+                    as? ColorCorrectionMainSwitchPreference
+            )
+        val slider =
+            checkNotNull(
+                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                    as? IntensityPreference
+            )
+        assertThat(mainSwitch.isPeeking).isFalse()
+        assertThat(slider.isPeeking).isFalse()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun endsPeeking_flagOn_restoresSettings_alignsPeekingToPreferences() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        SettingsSecureStore.get(appContext)
+            .setInt(
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+            )
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        preferenceScreenCreator.setPeeking(appContext, true)
+
+        preferenceScreenCreator.setPeeking(appContext, false)
+
+        val newSettingsValue =
+            SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+                ?: false
+        assertThat(newSettingsValue).isTrue()
+
+        val mainSwitch =
+            checkNotNull(
+                hierarchy.find(ColorCorrectionMainSwitchPreference.KEY)
+                    as? ColorCorrectionMainSwitchPreference
+            )
+        val slider =
+            checkNotNull(
+                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                    as? IntensityPreference
+            )
+        assertThat(mainSwitch.isPeeking).isFalse()
+        assertThat(slider.isPeeking).isFalse()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStop_isPeeking_flagOn_endsPeekingAndRestoresSettings() {
+        val mockCoroutineScope = mock<CoroutineScope>()
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        SettingsSecureStore.get(appContext)
+            .setInt(
+                Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER,
+                AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+            )
+        val hierarchy =
+            preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
+        preferenceScreenCreator.setPeeking(appContext, true)
+
+        val mockLifecycleContext = mock<PreferenceLifecycleContext>()
+        preferenceScreenCreator.onStop(mockLifecycleContext)
+
+        val newSettingsValue =
+            SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+                ?: false
+        assertThat(newSettingsValue).isTrue()
+
+        val mainSwitch =
+            checkNotNull(
+                hierarchy.find(ColorCorrectionMainSwitchPreference.KEY)
+                    as? ColorCorrectionMainSwitchPreference
+            )
+        val slider =
+            checkNotNull(
+                hierarchy.find(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
+                    as? IntensityPreference
+            )
+        assertThat(mainSwitch.isPeeking).isFalse()
+        assertThat(slider.isPeeking).isFalse()
+    }
+
+    @Test
     @Config(qualifiers = "h300dp")
     @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun onStart_flagOn_screenTooShort_doesNotSetPinnedHeader() {
@@ -530,6 +668,44 @@ class ColorCorrectionScreenTest {
     }
 
     @Test
+    @Config(qualifiers = "h300dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStart_flagOn_screenTooShort_setsPeekingCallbackOnInlinePreference() {
+        // Use screen height 300dp here to ensure it's too short then the inline pref is used.
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+        val realInlinePref = ViewPagerPreviewPreference(appContext)
+        val mockFragment =
+            mock<ToggleDaltonizerPreferenceFragment> {
+                on {
+                    findPreference<ViewPagerPreviewPreference>(ColorCorrectionPreviewPreference.KEY)
+                } doReturn realInlinePref
+            }
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { lifecycleOwner } doReturn mockFragment
+                on { resources } doReturn appContext.resources
+                on { getSystemService(Context.LAYOUT_INFLATER_SERVICE) } doReturn
+                    appContext.getSystemService(Context.LAYOUT_INFLATER_SERVICE)
+            }
+
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+
+        assertThat(realInlinePref.onPeekingChanged).isNotNull()
+
+        // Trigger peeking changed and verify settings
+        realInlinePref.onPeekingChanged!!.invoke(true)
+        assertThat(
+                SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+            )
+            .isFalse()
+        realInlinePref.onPeekingChanged!!.invoke(false)
+        assertThat(
+                SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+            )
+            .isTrue()
+    }
+
+    @Test
     @Config(qualifiers = "h800dp")
     @DisableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
     fun onStart_flagOff_doesNotSetPinnedHeader() {
@@ -539,6 +715,76 @@ class ColorCorrectionScreenTest {
         preferenceScreenCreator.onStart(mockLifecycleContext)
 
         verify(mockFragment, never()).setPinnedHeaderView(any<Int>())
+    }
+
+    @Test
+    @Config(qualifiers = "h800dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStart_flagOn_screenTallEnough_setsPeekingCallbackOnStickyHeader() {
+        // Use screen height 800dp here to ensure it's tall enough to use the sticky header.
+        SettingsSecureStore.get(appContext).setBoolean(ColorCorrectionScreen.SETTING_KEY, true)
+
+        val testHeaderView =
+            LayoutInflater.from(appContext).inflate(R.layout.color_correction_preview, null)
+        val realViewPager = testHeaderView.findViewById<ViewPager>(R.id.preview_pager)
+
+        val mockFragment =
+            mock<ToggleDaltonizerPreferenceFragment> {
+                on { setPinnedHeaderView(R.layout.color_correction_preview) } doReturn
+                    testHeaderView
+            }
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> {
+                on { lifecycleOwner } doReturn mockFragment
+                on { resources } doReturn appContext.resources
+                on { getSystemService(Context.LAYOUT_INFLATER_SERVICE) } doReturn
+                    appContext.getSystemService(Context.LAYOUT_INFLATER_SERVICE)
+                on { getString(any()) } doAnswer
+                    { invocation ->
+                        appContext.getString(invocation.getArgument(0))
+                    }
+            }
+
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+
+        // Verify that touch on the view pager triggers peeking changes in settings
+        val centerX = realViewPager.width / 2f
+        val centerY = realViewPager.height / 2f
+
+        // Force measure and layout to populate real non-zero bounds
+        testHeaderView.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED)
+        testHeaderView.layout(0, 0, testHeaderView.measuredWidth, testHeaderView.measuredHeight)
+
+        // Trigger the peeking start (long press)
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        realViewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        // Verify settings are disabled during peek
+        assertThat(
+                SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+            )
+            .isFalse()
+
+        // Trigger peek end
+        val upTime = downTime + ViewConfiguration.getLongPressTimeout()
+        val upEvent =
+            MotionEvent.obtain(downTime, upTime, MotionEvent.ACTION_UP, centerX, centerY, 0)
+        realViewPager.dispatchTouchEvent(upEvent)
+        upEvent.recycle()
+        ShadowLooper.idleMainLooper()
+
+        // Verify settings are restored
+        assertThat(
+                SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
+            )
+            .isTrue()
     }
 
     private fun createMockLifecycleContext(

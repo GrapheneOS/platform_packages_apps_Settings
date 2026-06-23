@@ -22,6 +22,7 @@ import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.shared.data.ToggleFeatureDataStore
+import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.ReadWritePermit
@@ -38,11 +39,35 @@ class ColorCorrectionMainSwitchPreference(context: Context) :
     MainSwitchPreferenceBinding,
     PreferenceSummaryProvider {
 
+    var isPeeking = false
+
     private val storage by lazy {
-        ToggleFeatureDataStore(
-            AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME,
-            SettingsSecureStore.get(context).apply { setDefaultValue(KEY, false) },
-        )
+        val baseStorage =
+            ToggleFeatureDataStore(
+                AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME,
+                SettingsSecureStore.get(context).apply { setDefaultValue(KEY, false) },
+            )
+        object : KeyValueStore by baseStorage {
+            override fun <T : Any> getValue(key: String, valueType: Class<T>): T? {
+                if (
+                    isPeeking &&
+                        key == KEY &&
+                        (valueType == Boolean::class.javaObjectType ||
+                            valueType == Boolean::class.java)
+                ) {
+                    @Suppress("UNCHECKED_CAST")
+                    return true as T
+                }
+                return baseStorage.getValue(key, valueType)
+            }
+
+            override fun getBoolean(key: String): Boolean? {
+                if (isPeeking && key == KEY) {
+                    return true
+                }
+                return baseStorage.getBoolean(key)
+            }
+        }
     }
 
     override fun storage(context: Context) = storage

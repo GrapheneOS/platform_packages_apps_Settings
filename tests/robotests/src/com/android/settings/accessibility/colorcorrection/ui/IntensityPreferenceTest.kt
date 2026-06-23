@@ -122,6 +122,17 @@ class IntensityPreferenceTest {
     }
 
     @Test
+    fun isEnabled_colorCorrectionOff_isPeeking_returnsTrue() {
+        setColorCorrectionSetting(
+            enabled = false,
+            mode = AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+        )
+        preference.isPeeking = true
+
+        assertThat(preference.isEnabled(context)).isTrue()
+    }
+
+    @Test
     fun setSliderPosition_min_settingsUpdated() {
         val widget = preference.createAndBindWidget<SliderPreference>(context)
         widget.value = SATURATION_MIN
@@ -344,6 +355,18 @@ class IntensityPreferenceTest {
         )
 
         assertThat(preference.isAvailable(context)).isFalse()
+    }
+
+    @Test
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun isAvailable_colorCorrectionOff_isPeeking_flagOn_returnsTrue() {
+        setColorCorrectionSetting(
+            enabled = false,
+            mode = AccessibilityManager.DALTONIZER_CORRECT_DEUTERANOMALY,
+        )
+        preference.isPeeking = true
+
+        assertThat(preference.isAvailable(context)).isTrue()
     }
 
     @Test

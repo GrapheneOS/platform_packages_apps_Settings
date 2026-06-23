@@ -48,6 +48,7 @@ class IntensityPreference(context: Context) :
     PreferenceLifecycleProvider,
     PreferenceAvailabilityProvider {
 
+    var isPeeking = false
     private var debounceCommitController: DebounceConfigurationChangeCommitController? = null
     private var settingsKeyedObserver: KeyedObserver<String>? = null
     private val dataStore: KeyValueStore by lazy {
@@ -103,7 +104,11 @@ class IntensityPreference(context: Context) :
             return true
         }
         val colorCorrectionEnabled =
-            dataStore.getBoolean(SETTING_KEY_COLOR_CORRECTION_ENABLED) ?: false
+            if (isPeeking) {
+                true
+            } else {
+                dataStore.getBoolean(SETTING_KEY_COLOR_CORRECTION_ENABLED) ?: false
+            }
         val colorCorrectionMode =
             dataStore.getInt(SETTING_KEY_COLOR_CORRECTION_MODE) ?: DEFAULT_MODE
         val isNotMonochromacy =
@@ -114,7 +119,11 @@ class IntensityPreference(context: Context) :
 
     override fun isEnabled(context: Context): Boolean {
         val colorCorrectionEnabled =
-            dataStore.getBoolean(SETTING_KEY_COLOR_CORRECTION_ENABLED) ?: false
+            if (isPeeking) {
+                true
+            } else {
+                dataStore.getBoolean(SETTING_KEY_COLOR_CORRECTION_ENABLED) ?: false
+            }
         val colorCorrectionMode =
             dataStore.getInt(SETTING_KEY_COLOR_CORRECTION_MODE) ?: DEFAULT_MODE
 

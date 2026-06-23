@@ -81,6 +81,20 @@ class ColorCorrectionScreen :
     override val keywords: Int
         get() = R.string.keywords_color_correction
 
+    private var mainSwitchPreference: ColorCorrectionMainSwitchPreference? = null
+    private var intensityPreference: IntensityPreference? = null
+
+    /**
+     * Tracks whether color correction was enabled before peeking started, so that we can re-enable
+     * it in the database when peeking ends.
+     *
+     * Note: [enabledBeforePeeking] is in-memory. If the process is killed during peeking, the
+     * setting might not be restored. This is considered a rare edge case and can easily be restored
+     * by the user revisiting Settings, so this is considered acceptable.
+     */
+    private var enabledBeforePeeking = false
+    private var isPeeking = false
+
     private var settingsKeyedObserver: KeyedObserver<String>? = null
     private var controllerRef: WeakReference<PreviewPagerController>? = null
 
@@ -143,25 +157,74 @@ class ColorCorrectionScreen :
 
     override fun onStart(context: PreferenceLifecycleContext) {
         super.onStart(context)
-        if (
-            Flags.improveColorCorrectionNonDesktop() &&
-                ColorCorrectionPreviewHelper.shouldUseStickyHeader(context)
-        ) {
+        if (Flags.improveColorCorrectionNonDesktop()) {
             val fragment = context.lifecycleOwner as? ToggleDaltonizerPreferenceFragment
             fragment?.let { frag ->
-                val headerView = frag.setPinnedHeaderView(R.layout.color_correction_preview)
-                val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
-                if (viewPager != null) {
-                    var controller = controllerRef?.get()
-                    if (controller == null || controller.viewPager != viewPager) {
-                        controller?.destroy()
-                        controller = ColorCorrectionPreviewHelper(context).setup(headerView)
-                        controllerRef = WeakReference(controller)
-                    } else {
-                        controller.update()
+                if (ColorCorrectionPreviewHelper.shouldUseStickyHeader(context)) {
+                    val headerView = frag.setPinnedHeaderView(R.layout.color_correction_preview)
+                    val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
+                    if (viewPager != null) {
+                        var controller = controllerRef?.get()
+                        if (controller == null || controller.viewPager != viewPager) {
+                            controller?.destroy()
+                            controller =
+                                ColorCorrectionPreviewHelper(context) { peeking ->
+                                        setPeeking(context, peeking)
+                                    }
+                                    .setup(headerView)
+                            controllerRef = WeakReference(controller)
+                        } else {
+                            controller.update()
+                        }
                     }
+                } else {
+                    val inlinePref =
+                        frag.findPreference<ViewPagerPreviewPreference>(
+                            ColorCorrectionPreviewPreference.KEY
+                        )
+                    inlinePref?.onPeekingChanged = { peeking -> setPeeking(context, peeking) }
                 }
             }
+        }
+    }
+
+    override fun onStop(context: PreferenceLifecycleContext) {
+        super.onStop(context)
+        if (Flags.improveColorCorrectionNonDesktop()) {
+            setPeeking(context, false)
+        }
+    }
+
+    /**
+     * Sets the peek comparison state.
+     *
+     * Peeking is active when color correction is enabled but we temporarily disable the color
+     * correction filter to show the original colors in the preview. This method freezes the display
+     * state of dependent preferences to prevent them from flashing or hiding during this
+     * comparison.
+     */
+    fun setPeeking(context: Context, peeking: Boolean) {
+        if (peeking) {
+            val isEnabled = SettingsSecureStore.get(context).getBoolean(SETTING_KEY) == true
+            if (isEnabled) {
+                this.isPeeking = true
+                enabledBeforePeeking = true
+                SettingsSecureStore.get(context).setBoolean(SETTING_KEY, false)
+                // Note: Mode preferences (Deuteranomaly, etc.) do not need explicit peeking
+                // support.
+                // They retrieve their checked states and availability via isMainSwitchOn(), which
+                // implicitly supports peeking because the main switch state is frozen to true here.
+                mainSwitchPreference?.isPeeking = true
+                intensityPreference?.isPeeking = true
+            }
+        } else {
+            this.isPeeking = false
+            if (enabledBeforePeeking) {
+                SettingsSecureStore.get(context).setBoolean(SETTING_KEY, true)
+                enabledBeforePeeking = false
+            }
+            mainSwitchPreference?.isPeeking = false
+            intensityPreference?.isPeeking = false
         }
     }
 
@@ -174,7 +237,12 @@ class ColorCorrectionScreen :
                 if (!ColorCorrectionPreviewHelper.shouldUseStickyHeader(context)) {
                     +ColorCorrectionPreviewPreference()
                 }
-                +ColorCorrectionMainSwitchPreference(context)
+                val mainSwitch =
+                    mainSwitchPreference
+                        ?: ColorCorrectionMainSwitchPreference(context).also {
+                            mainSwitchPreference = it
+                        }
+                +mainSwitch
 
                 val appContext = context.applicationContext
                 val modeStorage = ColorCorrectionModeDataStore(appContext)
@@ -234,12 +302,19 @@ class ColorCorrectionScreen :
                 +AvailablePreferenceCategory(
                     key = "intensity_category",
                     purpose = R.string.accessibility_display_daltonizer_saturation_level_purpose,
-                    isAvailableProvider = { ctx -> IntensityPreference(ctx).isAvailable(ctx) },
+                    isAvailableProvider = { ctx ->
+                        val intensity =
+                            intensityPreference
+                                ?: IntensityPreference(ctx).also { intensityPreference = it }
+                        intensity.isAvailable(ctx)
+                    },
                 ) +=
                     {
-                        +IntensityPreference(context)
+                        val intensity =
+                            intensityPreference
+                                ?: IntensityPreference(context).also { intensityPreference = it }
+                        +intensity
                     }
-
                 +PreferenceCategory(
                     key = "general_categories",
                     purpose = R.string.general_categories_purpose,
@@ -294,8 +369,9 @@ class ColorCorrectionScreen :
         }
 
     private fun isMainSwitchOn(context: Context): Boolean =
-        SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.KEY)
-            ?: false
+        isPeeking ||
+            (SettingsSecureStore.get(context).getBoolean(ColorCorrectionMainSwitchPreference.KEY)
+                ?: false)
 
     private class AvailablePreferenceCategory(
         key: String,
