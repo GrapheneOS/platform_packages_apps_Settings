@@ -21,7 +21,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import androidx.fragment.app.FragmentManager
+import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
@@ -156,7 +156,7 @@ class EditShortcutSetupWizardFragment : BaseSetupWizardFragment() {
         }
 
         fun show(
-            fragmentManager: FragmentManager,
+            activity: FragmentActivity,
             containerId: Int,
             metricsCategory: Int,
             target: ComponentName,
@@ -167,8 +167,9 @@ class EditShortcutSetupWizardFragment : BaseSetupWizardFragment() {
                     )
                     .first()
             val fragment = newInstance(metricsCategory, arrayOf(targetString))
-            fragmentManager
+            activity.supportFragmentManager
                 .beginTransaction()
+                .setSetupWizardTransition(activity)
                 .replace(containerId, fragment)
                 .addToBackStack(/* name= */ null)
                 .commit()

@@ -32,6 +32,7 @@ class TextReadingItemController(item: Item) : BaseItemController<Item>(item) {
         logItemClick(activity)
         activity.supportFragmentManager
             .beginTransaction()
+            .setSetupWizardTransition(activity)
             .replace(R.id.fragment_container, TextReadingSetupWizardFragment())
             .addToBackStack(null)
             .commit()
