@@ -198,7 +198,7 @@ public class NetworkSelectSettingsTest {
         public List<String> mMockSatellitePlmns = new ArrayList<>();
 
         @Override
-        protected List<String> getSatellitePlmnsForCarrierWrapper() {
+        protected List<String> getAllSatellitePlmnsWrapper() {
             return mMockSatellitePlmns;
         }
 

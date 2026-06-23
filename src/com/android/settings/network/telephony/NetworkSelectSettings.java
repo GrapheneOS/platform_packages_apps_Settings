@@ -453,7 +453,7 @@ public class NetworkSelectSettings extends DashboardFragment {
        info list  */
     @VisibleForTesting
     List<CellInfo> filterOutSatellitePlmn(List<CellInfo> cellInfoList) {
-        List<String> aggregatedSatellitePlmn = getSatellitePlmnsForCarrierWrapper();
+        List<String> aggregatedSatellitePlmn = getAllSatellitePlmnsWrapper();
         if (!mShouldFilterOutSatellitePlmn.get() || aggregatedSatellitePlmn.isEmpty()) {
             return cellInfoList;
         }
@@ -464,14 +464,14 @@ public class NetworkSelectSettings extends DashboardFragment {
     }
 
     /**
-     * Serves as a wrapper method for {@link SatelliteManager#getSatellitePlmnsForCarrier(int)}.
+     * Serves as a wrapper method for {@link SatelliteManager#getAllSatellitePlmns()}.
      * Since SatelliteManager is final, this wrapper enables mocking or spying of
-     * {@link SatelliteManager#getSatellitePlmnsForCarrier(int)} for unit testing purposes.
+     * {@link SatelliteManager#getAllSatellitePlmns()} for unit testing purposes.
      */
     @VisibleForTesting
-    protected List<String> getSatellitePlmnsForCarrierWrapper() {
+    protected List<String> getAllSatellitePlmnsWrapper() {
         if (mSatelliteManager != null) {
-            return mSatelliteManager.getSatellitePlmnsForCarrier(mSubId);
+            return mSatelliteManager.getAllSatellitePlmns();
         } else {
             Log.e(TAG, "mSatelliteManager is null, return empty list");
             return new ArrayList<>();
