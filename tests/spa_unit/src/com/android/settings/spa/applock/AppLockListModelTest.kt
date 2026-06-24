@@ -17,36 +17,67 @@
 package com.android.settings.spa.applock
 
 import android.content.Context
+import android.content.Intent
 import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
+import android.content.pm.ResolveInfo
+import android.graphics.drawable.Drawable
 import android.icu.text.Collator
+import android.os.Process
 import android.os.UserHandle
-import androidx.test.core.app.ApplicationProvider
+import androidx.activity.ComponentActivity
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.lifecycle.MutableLiveData
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.internal.app.AppLockActivity
+import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
 import com.android.settingslib.spaprivileged.model.app.AppEntry
+import com.android.settingslib.spaprivileged.template.app.AppListItemModel
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.test.runTest
+import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.Mockito.`when` as whenever
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.mockito.kotlin.any
+import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.spy
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
 class AppLockListModelTest {
 
     @JvmField @Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
+    @get:Rule val composeTestRule = createAndroidComposeRule<ComponentActivity>()
 
     private val repository = mock<AppLockRepository>()
     private lateinit var context: Context
+    private lateinit var testPackageManager: PackageManager
     private lateinit var model: AppLockListModel
     private val collator = Collator.getInstance()
+
+    private var launchAppPermissionReviewCalled = false
+    private var lastReviewType = AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID
+    private var lastRecord: AppLockRecord? = null
+
+    private val launchAppPermissionReview: (AppLockRecord, Int) -> Unit = { record, reviewType ->
+        launchAppPermissionReviewCalled = true
+        lastReviewType = reviewType
+        lastRecord = record
+    }
 
     private val app1_supported =
         ApplicationInfo().apply {
@@ -69,8 +100,32 @@ class AppLockListModelTest {
 
     @Before
     fun setUp() {
-        context = ApplicationProvider.getApplicationContext()
-        model = AppLockListModel(context, repository)
+        val activity = composeTestRule.activity
+        context = spy(activity)
+        testPackageManager = spy(activity.packageManager)
+        whenever(context.packageManager).thenReturn(testPackageManager)
+        whenever(context.applicationContext).thenReturn(context)
+
+        val testDrawable = mock<Drawable>()
+        doReturn(testDrawable)
+            .whenever(testPackageManager)
+            .getApplicationIcon(any<ApplicationInfo>())
+        doReturn(testDrawable).whenever(testPackageManager).getApplicationIcon(any<String>())
+        doReturn(testDrawable).whenever(testPackageManager).getUserBadgedIcon(any(), any())
+
+        val injector =
+            object : AppLockActivity.Injector() {
+                override fun getCallingUid(): Int {
+                    return Process.SYSTEM_UID
+                }
+            }
+        AppLockActivity.setInjectorForTesting(injector)
+        model = AppLockListModel(context, repository, launchAppPermissionReview)
+    }
+
+    @After
+    fun tearDown() {
+        AppLockActivity.setInjectorForTesting(null)
     }
 
     @Test
@@ -336,6 +391,58 @@ class AppLockListModelTest {
         assertThat(model.getGroupTitle(SpinnerItem.All.ordinal, recordAppLockDisabled)).isNull()
     }
 
+    @Test
+    fun appItem_togglePhotosAppOn_launchesPermissionReviewDialog() {
+        testToggleAppLock(
+            packageName = TEST_PHOTOS_PACKAGE,
+            initialEnabled = false,
+            mockAsPhotosApp = true,
+        ) { record, controller ->
+            assertThat(launchAppPermissionReviewCalled).isTrue()
+            assertThat(lastReviewType).isEqualTo(AppLockPermissionReviewActivity.REVIEW_TYPE_PHOTOS)
+            assertThat(lastRecord).isEqualTo(record)
+            verify(controller, never()).setEnabled(any())
+        }
+    }
+
+    @Test
+    fun appItem_toggleFilesAppOn_launchesPermissionReviewDialog() {
+        testToggleAppLock(
+            packageName = TEST_FILES_PACKAGE,
+            initialEnabled = false,
+            mockAsFilesApp = true,
+        ) { record, controller ->
+            assertThat(launchAppPermissionReviewCalled).isTrue()
+            assertThat(lastReviewType).isEqualTo(AppLockPermissionReviewActivity.REVIEW_TYPE_FILES)
+            assertThat(lastRecord).isEqualTo(record)
+            verify(controller, never()).setEnabled(any())
+        }
+    }
+
+    @Test
+    fun appItem_togglePhotosAppOff_disablesDirectlyWithoutPermissionReview() {
+        testToggleAppLock(
+            packageName = TEST_PHOTOS_PACKAGE,
+            initialEnabled = true,
+            mockAsPhotosApp = true,
+        ) { _, controller ->
+            assertThat(launchAppPermissionReviewCalled).isFalse()
+            verify(controller).setEnabled(false)
+        }
+    }
+
+    @Test
+    fun appItem_toggleFilesAppOff_disablesDirectlyWithoutPermissionReview() {
+        testToggleAppLock(
+            packageName = TEST_FILES_PACKAGE,
+            initialEnabled = true,
+            mockAsFilesApp = true,
+        ) { _, controller ->
+            assertThat(launchAppPermissionReviewCalled).isFalse()
+            verify(controller).setEnabled(false)
+        }
+    }
+
     private fun createAppEntry(
         packageName: String,
         isAppLockEnabled: Boolean = false,
@@ -357,5 +464,68 @@ class AppLockListModelTest {
             label = label,
             labelCollationKey = collator.getCollationKey(label),
         )
+    }
+
+    /** Simulates toggling an app's App Lock switch state and runs custom verification. */
+    private fun testToggleAppLock(
+        packageName: String,
+        initialEnabled: Boolean,
+        mockAsPhotosApp: Boolean = false,
+        mockAsFilesApp: Boolean = false,
+        verifyAction: (record: AppLockRecord, controller: AppLockController) -> Unit,
+    ) {
+        val app =
+            ApplicationInfo().apply {
+                this.packageName = packageName
+                this.uid = TEST_UID
+                this.isAppLockSupported = true
+                this.isAppLockEnabled = initialEnabled
+            }
+
+        val controller = mock<AppLockController>()
+        val record = AppLockRecord(app = app, controller = controller, lastTimeUsed = 0L)
+        whenever(controller.isEnabled).thenReturn(MutableLiveData(initialEnabled))
+
+        if (mockAsPhotosApp) {
+            val resolveInfo = ResolveInfo()
+            doReturn(listOf(resolveInfo))
+                .whenever(testPackageManager)
+                .queryIntentActivities(any<Intent>(), any<Int>())
+        } else {
+            doReturn(emptyList<ResolveInfo>())
+                .whenever(testPackageManager)
+                .queryIntentActivities(any<Intent>(), any<Int>())
+        }
+
+        if (mockAsFilesApp) {
+            val resolveInfo = ResolveInfo()
+            doReturn(resolveInfo)
+                .whenever(testPackageManager)
+                .resolveActivity(any<Intent>(), any<PackageManager.ResolveInfoFlags>())
+        } else {
+            doReturn(null)
+                .whenever(testPackageManager)
+                .resolveActivity(any<Intent>(), any<PackageManager.ResolveInfoFlags>())
+        }
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                with(model) {
+                    AppListItemModel(record = record, label = TEST_APP_LABEL, summary = { "" })
+                        .AppItem()
+                }
+            }
+        }
+
+        composeTestRule.onNodeWithText(TEST_APP_LABEL).performClick()
+
+        verifyAction(record, controller)
+    }
+
+    companion object {
+        private const val TEST_PHOTOS_PACKAGE = "com.photos"
+        private const val TEST_FILES_PACKAGE = "com.files"
+        private const val TEST_APP_LABEL = "TestApp"
+        private const val TEST_UID = 10001
     }
 }

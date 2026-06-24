@@ -16,12 +16,15 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.Activity
 import android.app.Application
 import android.app.KeyguardManager
 import android.content.Context
+import android.content.Intent
 import android.os.Build
 import android.os.UserHandle
 import android.util.Log
+import androidx.activity.result.ActivityResultLauncher
 import androidx.annotation.MainThread
 import androidx.annotation.WorkerThread
 import androidx.lifecycle.Lifecycle
@@ -31,6 +34,8 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceScreen
 import androidx.preference.SwitchPreferenceCompat
+import com.android.internal.app.AppLockActivity
+import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.internal.content.PackageMonitor
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
@@ -98,6 +103,14 @@ constructor(
     private var zeroStatePref: ZeroStatePreference? = null
     private var hasPaused = false
 
+    /**
+     * A reference to the [ActivityResultLauncher] registered in [AppLockFragment] used to start the
+     * [AppLockPermissionReviewActivity].
+     */
+    private var permissionReviewLauncher: ActivityResultLauncher<Intent>? = null
+    private val displayedApps = mutableListOf<ApplicationsState.AppEntry>()
+    internal var pendingPackageToEnableAppLock: String? = null
+
     override fun getAvailabilityStatus(): Int = AVAILABLE_UNSEARCHABLE
 
     override fun displayPreference(screen: PreferenceScreen) {
@@ -133,12 +146,44 @@ constructor(
             Lifecycle.Event.ON_STOP -> {
                 logDebug("onStateChanged: ON_STOP")
                 unregisterPackageMonitor()
+                synchronized(displayedApps) { displayedApps.clear() }
             }
             Lifecycle.Event.ON_DESTROY -> {
                 appPreferences.clear()
+                synchronized(displayedApps) { displayedApps.clear() }
+                permissionReviewLauncher = null
                 // Note: session is automatically destroyed by its own lifecycle observer.
             }
             else -> {}
+        }
+    }
+
+    /**
+     * Sets the launcher used to start [AppLockPermissionReviewActivity] for result when the user
+     * attempts to enable App Lock on an application requiring permission review.
+     *
+     * This method is called by the parent fragment ([AppLockFragment]) during initialization or
+     * when it is recreated.
+     */
+    fun setPermissionReviewLauncher(launcher: ActivityResultLauncher<Intent>) {
+        permissionReviewLauncher = launcher
+    }
+
+    /**
+     * Handles the permission review result from [AppLockPermissionReviewActivity].
+     *
+     * This method is called by the parent fragment ([AppLockFragment]) when the permission review
+     * flow finishes. If the user confirms the permission review ([Activity.RESULT_OK]), this method
+     * proceeds to enable App Lock for the pending package and updates the preference toggle state
+     * accordingly. If the review is cancelled, the pending package state is cleared without
+     * enabling App Lock.
+     */
+    internal fun onPermissionReviewResult(resultCode: Int) {
+        val packageName = pendingPackageToEnableAppLock
+        pendingPackageToEnableAppLock = null
+        if (packageName != null && resultCode == Activity.RESULT_OK) {
+            mContext.packageManager.setPackageAppLockEnabled(packageName, /* enabled= */ true)
+            updateAppLockEnabledState(packageName, true)
         }
     }
 
@@ -199,6 +244,11 @@ constructor(
     private fun loadAndFilterApps(
         apps: List<ApplicationsState.AppEntry>
     ): List<ApplicationsState.AppEntry> {
+        val isCacheNotEmpty = synchronized(displayedApps) { displayedApps.isNotEmpty() }
+        if (isCacheNotEmpty) {
+            return refreshDisplayedApps(apps)
+        }
+
         // Step 1: Load recently used apps stats to build a usage map
         val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
         recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
@@ -208,14 +258,46 @@ constructor(
             }
 
         // Step 2: Filter for supported apps, sort them, and take the top SHOW_APP_COUNT
-        return apps
-            .filter { it.info?.isAppLockSupported == true }
-            .sortedWith(
-                compareByDescending<ApplicationsState.AppEntry> { it.info.isAppLockEnabled }
-                    .thenByDescending { recentsUsageMap[it.info.packageName] ?: 0L }
-                    .then(ApplicationsState.ALPHA_COMPARATOR)
-            )
-            .take(SHOW_APP_COUNT)
+        val sortedApps =
+            apps
+                .filter { it.info?.isAppLockSupported == true }
+                .sortedWith(
+                    compareByDescending<ApplicationsState.AppEntry> { it.info.isAppLockEnabled }
+                        .thenByDescending { recentsUsageMap[it.info.packageName] ?: 0L }
+                        .then(ApplicationsState.ALPHA_COMPARATOR)
+                )
+                .take(SHOW_APP_COUNT)
+
+        synchronized(displayedApps) {
+            displayedApps.clear()
+            displayedApps.addAll(sortedApps)
+        }
+        return sortedApps
+    }
+
+    /**
+     * Refreshes the cached list of [displayedApps] with updated [ApplicationsState.AppEntry]
+     * instances during session rebuilds. This ensures icons, labels, and App Lock states are kept
+     * up-to-date while preserving the UI stability and visual order.
+     */
+    @WorkerThread
+    private fun refreshDisplayedApps(
+        apps: List<ApplicationsState.AppEntry>
+    ): List<ApplicationsState.AppEntry> {
+        val appsByPackageName = apps.associateBy { it.info?.packageName }
+        val updatedDisplayedApps = mutableListOf<ApplicationsState.AppEntry>()
+        synchronized(displayedApps) {
+            for (displayedApp in displayedApps) {
+                val packageName = displayedApp.info?.packageName ?: continue
+                val newEntry = appsByPackageName[packageName]
+                if (newEntry != null && newEntry.info?.isAppLockSupported == true) {
+                    updatedDisplayedApps.add(newEntry)
+                }
+            }
+            displayedApps.clear()
+            displayedApps.addAll(updatedDisplayedApps)
+            return ArrayList(displayedApps)
+        }
     }
 
     private fun hideUi() {
@@ -244,16 +326,31 @@ constructor(
     private fun bindAppPreferences(apps: List<ApplicationsState.AppEntry>, totalAppCount: Int) {
         val category = appsCategory ?: return
 
-        // Step 1: Remove preferences for packages that are no longer in the active list from the
-        // cache.
+        // Step 1: Remove obsolete preferences from the category or clear the category container if
+        // the package display order has changed to maintain UI stability and proper rounded
+        // corners.
         val activeKeys = apps.map { getAppLockPreferenceKey(it.info.packageName) }.toSet()
+
+        if (isCategoryOrderSame(apps)) {
+            // Selectively remove preferences from the category that are no longer in the active
+            // list.
+            val obsoletePrefs = mutableListOf<Preference>()
+            for (i in 0 until category.preferenceCount) {
+                val pref = category.getPreference(i)
+                if (pref != seeAllPref && !activeKeys.contains(pref.key)) {
+                    obsoletePrefs.add(pref)
+                }
+            }
+            obsoletePrefs.forEach { category.removePreference(it) }
+        } else {
+            // Clear all preferences from the category container to force a full rebuild and correct
+            // rounded corners.
+            category.removeAll()
+        }
         appPreferences.keys.retainAll(activeKeys)
 
-        // Step 1.1: Clear all preferences from the category container to force a full rebuild and
-        // correct rounded corners.
-        category.removeAll()
-
         // Step 2: Build, update, and add preference for each app in the list.
+        // For preferences already in the category, addPreference() acts as an efficient no-op.
         var showAppsCount = 0
         for (app in apps) {
             val pref = getOrCreateAppPreference(app, order = showAppsCount++)
@@ -292,10 +389,11 @@ constructor(
                 SwitchPreferenceCompat(mContext).apply {
                     this.key = key
                     this.title = entry.label
+                    // Only initialize isChecked on first creation. Subsequent state changes are
+                    // actively managed by PackageMonitor and onPermissionReviewResult.
+                    this.isChecked = entry.info.isAppLockEnabled
                     this.setOnPreferenceChangeListener { _, newValue ->
-                        val isChecked = newValue as Boolean
-                        mContext.packageManager.setPackageAppLockEnabled(packageName, isChecked)
-                        true
+                        handlePreferenceChange(packageName, newValue as Boolean)
                     }
                 }
             appPreferences[key] = pref
@@ -304,11 +402,59 @@ constructor(
         // Bind badged app icon.
         pref.icon = Utils.getBadgedIcon(mContext, entry.info)
 
-        // Update the visual order and the switch state.
+        // Update the visual order.
         pref.order = order
-        pref.isChecked = entry.info.isAppLockEnabled
 
         return pref
+    }
+
+    /**
+     * Returns whether the preferences in [appsCategory] match the package order of the [apps] list.
+     */
+    private fun isCategoryOrderSame(apps: List<ApplicationsState.AppEntry>): Boolean {
+        val category = appsCategory ?: return false
+        var appIndex = 0
+        val appsSize = apps.size
+
+        for (i in 0 until category.preferenceCount) {
+            val pref = category.getPreference(i)
+            if (pref == seeAllPref) continue
+
+            if (appIndex >= appsSize) return false
+
+            val expectedKey = getAppLockPreferenceKey(apps[appIndex].info.packageName)
+            if (pref.key != expectedKey) return false
+
+            appIndex++
+        }
+
+        return appIndex == appsSize
+    }
+
+    private fun handlePreferenceChange(packageName: String, isChecked: Boolean): Boolean {
+        val reviewType =
+            if (isChecked) {
+                AppLockActivity.getPermissionReviewType(mContext, packageName)
+            } else {
+                AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID
+            }
+
+        if (reviewType == AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID) {
+            // TODO(b/524656838): Return the result of the setPackageAppLockEnabled.
+            mContext.packageManager.setPackageAppLockEnabled(packageName, /* enabled= */ isChecked)
+            return true
+        }
+
+        // Permission review required.
+        pendingPackageToEnableAppLock = packageName
+        val intent =
+            AppLockPermissionReviewActivity.createIntent(
+                packageName,
+                reviewType,
+                /* shouldFinishWithAffinity= */ false,
+            )
+        permissionReviewLauncher?.launch(intent)
+        return false
     }
 
     @MainThread
@@ -370,10 +516,11 @@ constructor(
      * Callbacks from [ApplicationsState] to monitor loading and rebuilding of app entries.
      *
      * We only react to [ApplicationsState.Callbacks.onLoadEntriesCompleted] to trigger the initial
-     * rebuild, and [ApplicationsState.Callbacks.onRebuildComplete] to display the loaded apps.
-     * Other changes (like package list, icons, sizes, or launcher info) are ignored here as the
-     * list of up to [SHOW_APP_COUNT] apps remains stable while the user is actively viewing this
-     * page.
+     * rebuild, [ApplicationsState.Callbacks.onRebuildComplete] to display the loaded apps, and
+     * [ApplicationsState.Callbacks.onPackageListChanged] to clear the [displayedApps] cache so that
+     * newly installed or uninstalled packages are immediately reflected in the list. Other changes
+     * (like icons, sizes, or launcher info) are ignored here as the list of up to [SHOW_APP_COUNT]
+     * apps remains stable while the user is actively viewing this page.
      */
     private inner class AppSessionCallbacks : ApplicationsState.Callbacks {
         override fun onRebuildComplete(apps: ArrayList<ApplicationsState.AppEntry>?) {
@@ -406,7 +553,9 @@ constructor(
 
         override fun onRunningStateChanged(running: Boolean) {}
 
-        override fun onPackageListChanged() {}
+        override fun onPackageListChanged() {
+            synchronized(displayedApps) { displayedApps.clear() }
+        }
     }
 
     private fun getAppLockPreferenceKey(packageName: String): String {

@@ -36,11 +36,13 @@ class AppLockController(
     val isEnabled: LiveData<Boolean>
         get() = _isEnabled
 
-    fun setEnabled(enabled: Boolean) {
+    fun setEnabled(enabled: Boolean): Boolean {
         if (repository.setPackageAppLockEnabled(app, enabled)) {
             app.isAppLockEnabled = enabled
             _isEnabled.postValue(enabled)
+            return true
         }
+        return false
     }
 
     /**

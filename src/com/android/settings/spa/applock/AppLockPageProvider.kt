@@ -26,6 +26,8 @@ import android.os.Bundle
 import android.os.CancellationSignal
 import android.os.UserHandle
 import android.util.Log
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -37,6 +39,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -48,6 +51,7 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
+import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
 import com.android.settings.safetycenter.ui.applock.AppLockAuthHelper
 import com.android.settingslib.spa.framework.common.SettingsPageProvider
@@ -147,7 +151,9 @@ fun AppLockListPage() {
 @Composable
 private fun AppLockListPageContent() {
     val context = LocalContext.current
-    val listModel = remember(context) { AppLockListModel(context) }
+    val repository = remember(context) { AppLockRepository(context) }
+    val listModel = rememberAppLockListModel(context, repository)
+
     AppListPage(
         title = stringResource(R.string.app_lock_page_title),
         listModel = listModel,
@@ -155,6 +161,62 @@ private fun AppLockListPageContent() {
         noMoreOptions = true,
         customAppInfoFlags = PackageManager.GET_APP_LOCK_INFO,
     )
+}
+
+/**
+ * Creates and remembers the [AppLockListModel], encapsulating the pending package state and
+ * activity result launcher required to manage the permission review flow before App Lock is
+ * enabled.
+ */
+@Composable
+private fun rememberAppLockListModel(
+    context: Context,
+    repository: AppLockRepository,
+): AppLockListModel {
+    var pendingPackageToEnableAppLock by rememberSaveable { mutableStateOf<String?>(null) }
+    var pendingRecordToEnableAppLock by remember { mutableStateOf<AppLockRecord?>(null) }
+
+    val launcher =
+        rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.StartActivityForResult()
+        ) { result ->
+            if (result.resultCode == Activity.RESULT_OK) {
+                // pendingRecordToEnableAppLock uses [remember], which is scoped to the current
+                // composition and is lost during configuration changes (e.g., screen rotation). In
+                // contrast, pendingPackageToEnableAppLock uses [rememberSaveable], which persists
+                // across configuration changes. If the user rotates the screen while the permission
+                // review dialog is open, pendingRecordToEnableAppLock becomes null, and we
+                // gracefully fall back to enabling App Lock directly via [setPackageAppLockEnabled]
+                // using the persisted package name.
+                val record = pendingRecordToEnableAppLock
+                if (record != null) {
+                    record.controller.setEnabled(true)
+                } else {
+                    pendingPackageToEnableAppLock?.let { pkgName ->
+                        context.packageManager.setPackageAppLockEnabled(
+                            pkgName,
+                            /* enabled = */ true,
+                        )
+                    }
+                }
+            }
+            pendingPackageToEnableAppLock = null
+            pendingRecordToEnableAppLock = null
+        }
+
+    return remember(context, repository, launcher) {
+        AppLockListModel(context, repository) { record, reviewType ->
+            pendingPackageToEnableAppLock = record.app.packageName
+            pendingRecordToEnableAppLock = record
+            val intent =
+                AppLockPermissionReviewActivity.createIntent(
+                    record.app.packageName,
+                    reviewType,
+                    /* shouldFinishWithAffinity = */ false,
+                )
+            launcher.launch(intent)
+        }
+    }
 }
 
 private enum class AuthResult {
