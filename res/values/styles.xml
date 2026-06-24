@@ -882,6 +882,11 @@
         <item name="android:clipChildren">true</item>
     </style>
 
+    <style name="TimePickerDialogTheme.Settings" parent="@*android:style/ThemeOverlay.Material.Dialog.TimePicker">
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.SettingsLib.DialogButton.Filled</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.SettingsLib.DialogButton.Outline</item>
+    </style>
+
     <style name="CrossProfileConsentDialogTitle">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
