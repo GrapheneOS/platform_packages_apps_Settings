@@ -71,7 +71,7 @@ abstract class AccessibilityServiceItemController(
         logItemClick(activity)
         componentName?.let {
             AccessibilityServiceSetupWizardFragment.show(
-                fragmentManager = activity.supportFragmentManager,
+                activity = activity,
                 containerId = R.id.fragment_container,
                 componentName = it,
                 description = targetItem.summary.toString(),

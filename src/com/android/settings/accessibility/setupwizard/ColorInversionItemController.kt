@@ -36,6 +36,7 @@ class ColorInversionItemController(private val context: Context, item: Item) :
         logItemClick(activity)
         activity.supportFragmentManager
             .beginTransaction()
+            .setSetupWizardTransition(activity)
             .replace(R.id.fragment_container, ColorInversionSetupWizardFragment())
             .addToBackStack(null)
             .commit()

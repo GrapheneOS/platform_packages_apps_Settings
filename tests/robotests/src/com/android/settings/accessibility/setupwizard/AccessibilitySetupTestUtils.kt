@@ -128,7 +128,13 @@ fun setupPartnerConfigMock(spyContext: Context, flagName: String, enabled: Boole
  * @throws NoSuchFieldException If the field names in [PartnerConfigHelper] is not exist
  */
 fun clearPartnerConfigCache() {
-    val fields = listOf("enableAnimatedIconBundle", "enableAnimatedQrCodeBundle")
+    val fields =
+        listOf(
+            "enableAnimatedIconBundle",
+            "enableAnimatedQrCodeBundle",
+            "applyTransitionBundle",
+            "applyDynamicColorBundle",
+        )
     fields.forEach { fieldName ->
         runCatching {
                 val field = PartnerConfigHelper::class.java.getDeclaredField(fieldName)

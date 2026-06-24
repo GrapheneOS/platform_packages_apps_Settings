@@ -23,7 +23,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import androidx.fragment.app.FragmentManager
+import androidx.fragment.app.FragmentActivity
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilitySetupWizardUtils
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
@@ -159,15 +159,16 @@ class AccessibilityServiceSetupWizardFragment : BaseSetupWizardFragment() {
             }
 
         fun show(
-            fragmentManager: FragmentManager,
+            activity: FragmentActivity,
             containerId: Int,
             componentName: ComponentName,
             description: String,
             metricsCategory: Int,
         ) {
             val fragment = newInstance(componentName, description, metricsCategory)
-            fragmentManager
+            activity.supportFragmentManager
                 .beginTransaction()
+                .setSetupWizardTransition(activity)
                 .replace(containerId, fragment)
                 .addToBackStack(null)
                 .commit()
