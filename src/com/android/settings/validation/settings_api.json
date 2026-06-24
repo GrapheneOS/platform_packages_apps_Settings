@@ -3170,7 +3170,7 @@
     {
       "screenKey": "api_sim_status",
       "prefKey": "phone_number",
-      "type": "AnyString",
+      "type": "PhoneNumber",
       "purpose": "The phone number associated with the SIM card.",
       "parameters": [
         {

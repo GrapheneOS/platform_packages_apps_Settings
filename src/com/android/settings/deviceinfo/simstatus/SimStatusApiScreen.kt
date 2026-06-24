@@ -39,6 +39,7 @@ import com.android.settingslib.metadata.preferencesapi.types.AnyString
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithString
+import com.android.settingslib.metadata.preferencesapi.types.PhoneNumber
 import com.android.settingslib.metadata.preferencesapi.types.SimSlotId
 import kotlinx.coroutines.flow.first
 
@@ -87,7 +88,7 @@ class SimStatusApiScreen :
         preference(
             key = KEY_PHONE_NUMBER,
             purpose = R.string.sim_status_phone_number_purpose,
-            type = AnyString,
+            type = PhoneNumber,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -102,7 +103,7 @@ class SimStatusApiScreen :
                     val subInfo = getSubscriptionInfo(context, parameters[PARAM_SLOT_INDEX])
                     val subManager = context.getSystemService(SubscriptionManager::class.java)
                     val rawNumber = subInfo?.let { subManager?.getPhoneNumber(it.subscriptionId) }
-                    rawNumber ?: context.getString(R.string.device_info_default)
+                    rawNumber ?: ""
                 }
             }
         }
