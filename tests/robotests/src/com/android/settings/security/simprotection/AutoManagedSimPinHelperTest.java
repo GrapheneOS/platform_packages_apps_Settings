@@ -21,7 +21,9 @@ import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
@@ -30,9 +32,12 @@ import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.platform.test.flag.junit.SetFlagsRule;
+import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
+
+import com.google.common.util.concurrent.ListenableFuture;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -45,6 +50,8 @@ import org.robolectric.RuntimeEnvironment;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.Executor;
+import java.util.function.Consumer;
 
 @RunWith(RobolectricTestRunner.class)
 public class AutoManagedSimPinHelperTest {
@@ -250,5 +257,62 @@ public class AutoManagedSimPinHelperTest {
                 .thenReturn(subscriptionInfoList);
 
         assertThat(mAutoManagedSimPinHelper.getActiveSlots()).isEqualTo(new int[] {1, 2});
+    }
+
+    @Test
+    public void isNumberOfPinEntryAttemptsBelowMinimum_attemptsAboveMinimum_returnsFalse()
+            throws Exception {
+        PinResult pinResult = new PinResult(PinResult.PIN_RESULT_TYPE_SUCCESS, 3);
+        when(mTelephonyManager.supplyIccLockPin("")).thenReturn(pinResult);
+
+        ListenableFuture<Boolean> future =
+                mAutoManagedSimPinHelper.isNumberOfPinEntryAttemptsBelowMinimum(SUBSCRIPTION_ID);
+
+        assertThat(future.get()).isFalse();
+    }
+
+    @Test
+    public void isNumberOfPinEntryAttemptsBelowMinimum_attemptsAtMinimum_returnsTrue()
+            throws Exception {
+        PinResult pinResult = new PinResult(PinResult.PIN_RESULT_TYPE_SUCCESS, 2);
+        when(mTelephonyManager.supplyIccLockPin("")).thenReturn(pinResult);
+
+        ListenableFuture<Boolean> future =
+                mAutoManagedSimPinHelper.isNumberOfPinEntryAttemptsBelowMinimum(SUBSCRIPTION_ID);
+
+        assertThat(future.get()).isTrue();
+    }
+
+    @Test
+    public void isNumberOfPinEntryAttemptsBelowMinimum_attemptsBelowMinimum_returnsTrue()
+            throws Exception {
+        PinResult pinResult = new PinResult(PinResult.PIN_RESULT_TYPE_SUCCESS, 1);
+        when(mTelephonyManager.supplyIccLockPin("")).thenReturn(pinResult);
+
+        ListenableFuture<Boolean> future =
+                mAutoManagedSimPinHelper.isNumberOfPinEntryAttemptsBelowMinimum(SUBSCRIPTION_ID);
+
+        assertThat(future.get()).isTrue();
+    }
+
+    @Test
+    public void isNumberOfPinEntryAttemptsBelowMinimum_telephonyManagerNull_returnsTrue()
+            throws Exception {
+        when(mTelephonyManager.createForSubscriptionId(SUBSCRIPTION_ID)).thenReturn(null);
+
+        ListenableFuture<Boolean> future =
+                mAutoManagedSimPinHelper.isNumberOfPinEntryAttemptsBelowMinimum(SUBSCRIPTION_ID);
+
+        assertThat(future.get()).isTrue();
+    }
+
+    @Test
+    public void getCarrierPresetSimPin_delegatesToSubscriptionManager() {
+        Executor executor = Runnable::run;
+        Consumer<String> callback = pin -> {};
+
+        mAutoManagedSimPinHelper.getCarrierPresetSimPin(SUBSCRIPTION_ID, executor, callback);
+
+        verify(mSubscriptionManager).getCarrierPresetSimPin(SUBSCRIPTION_ID, executor, callback);
     }
 }
