@@ -18,15 +18,19 @@ package com.android.settings.deviceinfo;
 
 import android.app.Activity;
 import android.app.ActivityManager;
+import android.app.ecm.EnhancedConfirmationManager;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.PackageManager.NameNotFoundException;
 import android.content.pm.ResolveInfo;
 import android.os.Build;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.provider.Settings;
 import android.text.BidiFormatter;
 import android.text.TextUtils;
+import android.util.Log;
 import android.widget.Toast;
 
 import androidx.annotation.VisibleForTesting;
@@ -38,6 +42,7 @@ import com.android.settings.Utils;
 import com.android.settings.biometrics.IdentityCheckBiometricErrorDialog;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.core.InstrumentedPreferenceFragment;
+import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
@@ -57,6 +62,8 @@ public class BuildNumberPreferenceController extends BasePreferenceController im
     static final int TAPS_TO_BE_A_DEVELOPER = 7;
     static final int REQUEST_CONFIRM_PASSWORD_FOR_DEV_PREF = 100;
     static final int REQUEST_IDENTITY_CHECK_FOR_DEV_PREF = 101;
+
+    private static final String TAG = "BuildNumberPrefCtrl";
 
     private Activity mActivity;
     private InstrumentedPreferenceFragment mFragment;
@@ -154,9 +161,28 @@ public class BuildNumberPreferenceController extends BasePreferenceController im
 
         if (mDevHitCountdown > 0) {
             mDevHitCountdown--;
+
             if (mDevHitCountdown == 0 && !mProcessingLastDevHit) {
                 // Add 1 count back, then start password confirmation flow.
                 mDevHitCountdown++;
+
+                if (Flags.unknownCallDeveloperOptionsBlocking()) {
+                    try {
+                        final EnhancedConfirmationManager ecm =
+                                mContext.getSystemService(EnhancedConfirmationManager.class);
+                        if (ecm != null && ecm.isRestricted(mContext.getPackageName(),
+                                Settings.Global.DEVELOPMENT_SETTINGS_ENABLED)) {
+                            final Intent intent = ecm.createRestrictedSettingDialogIntent(
+                                    mContext.getPackageName(),
+                                    Settings.Global.DEVELOPMENT_SETTINGS_ENABLED);
+                            mContext.startActivity(intent);
+                            mDevHitCountdown = TAPS_TO_BE_A_DEVELOPER;
+                            return true;
+                        }
+                    } catch (NameNotFoundException e) {
+                        Log.e(TAG, "Failed to check ecm restriction", e);
+                    }
+                }
 
                 final String title = mContext
                         .getString(R.string.unlock_set_unlock_launch_picker_title);
