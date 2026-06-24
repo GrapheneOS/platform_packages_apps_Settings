@@ -30,8 +30,12 @@ import static androidx.test.espresso.matcher.ViewMatchers.withText;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.robolectric.Shadows.shadowOf;
+
 import android.app.Application;
 import android.app.KeyguardManager;
+import android.app.settings.SettingsEnums;
+import android.content.Intent;
 import android.os.PersistableBundle;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -79,6 +83,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
     private static final String KEY_MANUAL_ONLY_TOGGLE = "sim_pin_manual_management_only_toggle_0";
 
     private static final String UNUSED_PIN = "0000";
+
+    private static final String SCREEN_LOCK_INTENT_EXTRA =
+            "com.android.settings.password.ChooseLockGeneric$ChooseLockGenericFragment";
 
     @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
@@ -179,6 +186,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ true);
                     onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
                 });
     }
 
@@ -187,7 +196,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
         android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
-    public void initialState_noScreenLock_manualManagementEnabled_showsCorrectPreferences() {
+    public void initialState_noScreenLock_showsCorrectPreferences() {
         mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
         mShadowKeyguardManager.setIsDeviceSecure(false);
 
@@ -195,11 +204,20 @@ public class ProtectSimPrimaryScreenFragmentTest {
                 fragment -> {
                     assertToggleVisibility(
                             fragment,
-                            /* expectMainToggle= */ true,
-                            /* expectManualOnlyToggle= */ false);
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_protection_screen_lock_missing_summary))
+                            .check(matches(isDisplayed()));
+                    onView(withText(
+                                R.string.security_settings_fingerprint_enroll_setup_screen_lock))
+                            .check(matches(isDisplayed()));
+
                     onView(withText(R.string.sim_auto_pin_management_toggle))
                             .check(matches(isDisplayed()));
-                    assertMainToggle(fragment, /* expectedState= */ false);
+                    assertManualOnlyToggle(fragment, /* expectedState= */ false);
                     onView(withText(R.string.sim_pin_change)).check(doesNotExist());
                 });
     }
@@ -224,6 +242,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ true);
                     onView(withText(R.string.sim_pin_change)).check(doesNotExist());
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
                 });
     }
 
@@ -245,6 +265,62 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ false);
                     onView(withText(R.string.sim_pin_change)).check(doesNotExist());
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void initialState_noScreenLock_eSim_hidesBannerAndShowsManualToggle() {
+        mShadowKeyguardManager.setIsDeviceSecure(false);
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ true); // eSIM
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+
+                    // Verify banner is not displayed
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void bannerButton_clicks_launchesScreenLockSetup() {
+        mShadowKeyguardManager.setIsDeviceSecure(false);
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false); // Physical SIM
+
+        launchFragment(
+                fragment -> {
+                    // Verify banner is displayed
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(matches(isDisplayed()));
+
+                    // Click the "Set up screen lock" button on the banner
+                    onView(withText(
+                                R.string.security_settings_fingerprint_enroll_setup_screen_lock))
+                            .check(matches(isDisplayed()))
+                            .perform(click());
+
+                    // Verify the correct intent was launched via ScreenLockPreferenceDetailsUtils
+                    Application application = ApplicationProvider.getApplicationContext();
+                    Intent intent = shadowOf(application).getNextStartedActivity();
+                    assertThat(intent).isNotNull();
+                    assertThat(intent.getStringExtra(":settings:show_fragment"))
+                            .isEqualTo(SCREEN_LOCK_INTENT_EXTRA);
+                    assertThat(intent.getIntExtra(":settings:source_metrics", -1))
+                            .isEqualTo(SettingsEnums.AUTOMATIC_SIM_PIN_MANAGEMENT);
                 });
     }
 
