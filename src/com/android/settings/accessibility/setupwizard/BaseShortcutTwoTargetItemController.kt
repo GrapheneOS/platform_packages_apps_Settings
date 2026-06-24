@@ -100,7 +100,7 @@ abstract class BaseShortcutTwoTargetItemController(
 
     fun navigateToEditShortcutSettings(activity: FragmentActivity) {
         EditShortcutSetupWizardFragment.show(
-            fragmentManager = activity.supportFragmentManager,
+            activity = activity,
             containerId = R.id.fragment_container,
             metricsCategory = metadata.metricsCategory,
             target = metadata.componentName,

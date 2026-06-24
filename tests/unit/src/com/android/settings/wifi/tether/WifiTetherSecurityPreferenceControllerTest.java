@@ -18,14 +18,23 @@ package com.android.settings.wifi.tether;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.admin.DevicePolicyManager;
+import android.app.admin.flags.Flags;
+import android.app.admin.policy.DeviceConnectivityManagement;
 import android.content.Context;
 import android.net.wifi.SoftApConfiguration;
 import android.net.wifi.WifiManager;
 import android.os.Looper;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.preference.ListPreference;
 import androidx.preference.PreferenceManager;
@@ -33,6 +42,7 @@ import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
+import com.android.settings.RestrictedListPreference;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.wifi.factory.WifiFeatureProvider;
 import com.android.settings.wifi.repository.WifiHotspotRepository;
@@ -59,21 +69,34 @@ public class WifiTetherSecurityPreferenceControllerTest {
 
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Mock
     private WifiManager mWifiManager;
     @Mock
     private WifiTetherBasePreferenceController.OnTetherConfigUpdateListener mListener;
+    @Mock
+    private DevicePolicyManager mDevicePolicyManager;
 
     private WifiTetherSecurityPreferenceController mController;
-    private ListPreference mPreference;
+    private RestrictedListPreference mPreference;
     private SoftApConfiguration mConfig;
+    private Context mContext;
 
     @Before
     public void setUp() {
-        final Context context = spy(ApplicationProvider.getApplicationContext());
+        mContext = spy(ApplicationProvider.getApplicationContext());
+        final Context context = mContext;
         mConfig = new SoftApConfiguration.Builder().setSsid("test_1234")
                 .setPassphrase(null, SoftApConfiguration.SECURITY_TYPE_OPEN).build();
         when(context.getSystemService(Context.WIFI_SERVICE)).thenReturn(mWifiManager);
+        when(context.getSystemService(Context.DEVICE_POLICY_SERVICE))
+                .thenReturn(mDevicePolicyManager);
+        when(context.getSystemService(DevicePolicyManager.class)).thenReturn(mDevicePolicyManager);
+        when(mDevicePolicyManager.getResolvedDeviceWidePolicy(any()))
+                .thenReturn(
+                        DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_ANY);
         when(mWifiManager.getSoftApConfiguration()).thenReturn(mConfig);
         WifiHotspotRepository repository = mock(WifiHotspotRepository.class);
         when(repository.isSpeedFeatureAvailable()).thenReturn(false);
@@ -86,7 +109,7 @@ public class WifiTetherSecurityPreferenceControllerTest {
         }
         final PreferenceManager preferenceManager = new PreferenceManager(context);
         final PreferenceScreen screen = preferenceManager.createPreferenceScreen(context);
-        mPreference = new ListPreference(context);
+        mPreference = spy(new RestrictedListPreference(context));
         mPreference.setKey(PREF_KEY);
         screen.addPreference(mPreference);
         mController.displayPreference(screen);
@@ -218,5 +241,55 @@ public class WifiTetherSecurityPreferenceControllerTest {
         mController.mShouldHidePreference = true;
 
         assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
+    @EnableFlags({
+        Flags.FLAG_POLICY_STREAMLINING,
+        Flags.FLAG_POLICY_STREAMLINING_SUBSCRIPTIONS,
+        Flags.FLAG_POLICY_STREAMLINING_WIFI_TETHERING_MINIMUM_SECURITY_LEVEL
+    })
+    public void updateDisplay_withPolicyRestriction_shouldAddRestrictedItem() {
+        when(mDevicePolicyManager.getResolvedDeviceWidePolicy(
+                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                .thenReturn(
+                        DeviceConnectivityManagement
+                                .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
+
+        mController.updateDisplay();
+
+        verify(mPreference, org.mockito.Mockito.atLeastOnce()).addRestrictedItem(any());
+    }
+
+    @Test
+    @EnableFlags({
+        Flags.FLAG_POLICY_STREAMLINING,
+        Flags.FLAG_POLICY_STREAMLINING_SUBSCRIPTIONS,
+        Flags.FLAG_POLICY_STREAMLINING_WIFI_TETHERING_MINIMUM_SECURITY_LEVEL
+    })
+    public void updateDisplay_withPolicyAny_shouldNotAddRestrictedItem() {
+        when(mDevicePolicyManager.getResolvedDeviceWidePolicy(
+                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                .thenReturn(DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_ANY);
+
+        mController.updateDisplay();
+
+        verify(mPreference, org.mockito.Mockito.never()).addRestrictedItem(any());
+    }
+
+    @Test
+    @DisableFlags({
+        Flags.FLAG_POLICY_STREAMLINING
+    })
+    public void updateDisplay_withFlagsDisabled_shouldNotAddRestrictedItem() {
+        when(mDevicePolicyManager.getResolvedDeviceWidePolicy(
+                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                .thenReturn(
+                        DeviceConnectivityManagement
+                                .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
+
+        mController.updateDisplay();
+
+        verify(mPreference, org.mockito.Mockito.never()).addRestrictedItem(any());
     }
 }

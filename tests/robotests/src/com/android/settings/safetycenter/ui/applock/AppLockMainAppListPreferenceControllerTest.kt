@@ -16,6 +16,7 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.Activity
 import android.app.KeyguardManager
 import android.app.usage.UsageStats
 import android.app.usage.UsageStatsManager
@@ -26,8 +27,10 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.content.pm.ResolveInfo
+import android.os.Process
 import android.os.UserHandle
 import android.os.UserManager
+import androidx.activity.result.ActivityResultLauncher
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleOwner
@@ -37,6 +40,7 @@ import androidx.preference.PreferenceScreen
 import androidx.preference.SwitchPreferenceCompat
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
+import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.spa.SpaActivity
 import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settings.spa.applock.AppLockPageProvider
@@ -46,6 +50,7 @@ import com.android.settingslib.spa.framework.util.KEY_DESTINATION
 import com.android.settingslib.widget.ZeroStatePreference
 import com.google.common.truth.Truth.assertThat
 import java.util.concurrent.Executor
+import kotlin.test.assertNotNull
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -65,11 +70,13 @@ import org.mockito.Mockito.never
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.any as kotlinAny
 import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowBinder
 import org.robolectric.shadows.ShadowKeyguardManager
 import org.robolectric.shadows.ShadowLooper
 import org.robolectric.shadows.ShadowPackageManager
@@ -84,6 +91,7 @@ class AppLockMainAppListPreferenceControllerTest {
     @Mock lateinit var mSeeAllPref: Preference
     private lateinit var mZeroStatePref: ZeroStatePreference
     @Mock lateinit var mSession: ApplicationsState.Session
+    @Mock lateinit var mLauncher: ActivityResultLauncher<Intent>
 
     private lateinit var mShadowKeyguardManager: ShadowKeyguardManager
     private lateinit var mContext: Context
@@ -103,6 +111,7 @@ class AppLockMainAppListPreferenceControllerTest {
     fun setUp() {
         mCloseable = MockitoAnnotations.openMocks(this)
         AppLockAuthTracker.resetForTesting()
+        ShadowBinder.setCallingUid(Process.SYSTEM_UID)
 
         val appContext = ApplicationProvider.getApplicationContext<Context>()
         mShadowPackageManager = shadowOf(appContext.packageManager)
@@ -114,7 +123,7 @@ class AppLockMainAppListPreferenceControllerTest {
         mScenario = ActivityScenario.launch(FragmentActivity::class.java)
         var activity: FragmentActivity? = null
         mScenario.onActivity { act -> activity = act }
-        val realActivity = activity!!
+        val realActivity = assertNotNull(activity)
 
         // We spy on the real Activity context so we can override system services (like
         // PackageManager).
@@ -130,6 +139,9 @@ class AppLockMainAppListPreferenceControllerTest {
         doReturn(ResolveInfo())
             .whenever(mSpyPackageManager)
             .resolveActivityAsUser(any(), anyInt(), anyInt())
+        doReturn(null)
+            .whenever(mSpyPackageManager)
+            .resolveActivity(any(), any<PackageManager.ResolveInfoFlags>())
         doReturn(mSpyPackageManager).whenever(mContext).packageManager
 
         whenever(mUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
@@ -336,18 +348,22 @@ class AppLockMainAppListPreferenceControllerTest {
         assertThat(mZeroStatePref.isVisible).isFalse()
 
         val prefA =
-            capturedPrefs.find {
-                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
-            }!!
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
         val prefB =
-            capturedPrefs.find {
-                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_B
-            }!!
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_B
+                }
+            )
 
         assertThat(prefA.isChecked).isTrue()
         assertThat(prefB.isChecked).isFalse()
 
-        prefB.onPreferenceChangeListener!!.onPreferenceChange(prefB, true)
+        assertNotNull(prefB.onPreferenceChangeListener).onPreferenceChange(prefB, true)
         verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_B, true)
     }
 
@@ -712,9 +728,11 @@ class AppLockMainAppListPreferenceControllerTest {
         ShadowLooper.idleMainLooper()
 
         val prefA =
-            capturedPrefs.find {
-                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
-            }!!
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
         assertThat(prefA.isChecked).isFalse()
 
         mController.packageMonitor?.onPackageAppLockEnabled(TEST_PKG_A)
@@ -738,9 +756,11 @@ class AppLockMainAppListPreferenceControllerTest {
         ShadowLooper.idleMainLooper()
 
         val prefA =
-            capturedPrefs.find {
-                it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
-            }!!
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
         assertThat(prefA.isChecked).isTrue()
 
         mController.packageMonitor?.onPackageAppLockDisabled(TEST_PKG_A)
@@ -932,6 +952,7 @@ class AppLockMainAppListPreferenceControllerTest {
             true
         }
 
+        mSessionCallbacks.onPackageListChanged()
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
         assertThat(capturedPrefs2.size).isEqualTo(1)
@@ -950,6 +971,7 @@ class AppLockMainAppListPreferenceControllerTest {
             true
         }
 
+        mSessionCallbacks.onPackageListChanged()
         mSessionCallbacks.onLoadEntriesCompleted()
         ShadowLooper.idleMainLooper()
         assertThat(capturedPrefs3.size).isEqualTo(1)
@@ -1003,7 +1025,8 @@ class AppLockMainAppListPreferenceControllerTest {
     @Test
     fun displayApps_excludesWorkProfileRecents() {
         val workUser = UserHandle(10)
-        val shadowUserManager = shadowOf(mContext.getSystemService(UserManager::class.java)!!)
+        val shadowUserManager =
+            shadowOf(assertNotNull(mContext.getSystemService(UserManager::class.java)))
         shadowUserManager.addUserProfile(workUser)
 
         val workContext = mock(Context::class.java)
@@ -1078,6 +1101,240 @@ class AppLockMainAppListPreferenceControllerTest {
         assertThat(destination).isEqualTo(AppLockPageProvider.name)
     }
 
+    @Test
+    fun onPermissionReviewResult_permissionReviewSuccess_enablesAppLock() {
+        mController.pendingPackageToEnableAppLock = TEST_PKG_A
+
+        mController.onPermissionReviewResult(Activity.RESULT_OK)
+
+        verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_A, true)
+        assertThat(mController.pendingPackageToEnableAppLock).isNull()
+    }
+
+    @Test
+    fun onPermissionReviewResult_permissionReviewCancelled_doesNotEnableAppLock() {
+        mController.pendingPackageToEnableAppLock = TEST_PKG_A
+
+        mController.onPermissionReviewResult(Activity.RESULT_CANCELED)
+
+        verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_A, true)
+        assertThat(mController.pendingPackageToEnableAppLock).isNull()
+    }
+
+    @Test
+    fun togglePhotosApp_launchesPermissionReviewDialog() {
+        testToggleAppLock(
+            packageName = TEST_PKG_B,
+            initialEnabled = false,
+            newCheckedState = true,
+            mockAsPhotosApp = true,
+        ) { _, launcher ->
+            verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_B, true)
+            assertThat(mController.pendingPackageToEnableAppLock).isEqualTo(TEST_PKG_B)
+
+            val intentCaptor = argumentCaptor<Intent>()
+            verify(assertNotNull(launcher)).launch(intentCaptor.capture())
+            val intent = intentCaptor.firstValue
+            assertThat(intent.component?.className)
+                .isEqualTo(AppLockPermissionReviewActivity::class.java.name)
+            assertThat(
+                    intent.getIntExtra(
+                        AppLockPermissionReviewActivity.EXTRA_PERMISSION_REVIEW_TYPE,
+                        AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID,
+                    )
+                )
+                .isEqualTo(AppLockPermissionReviewActivity.REVIEW_TYPE_PHOTOS)
+            assertThat(
+                    intent.getBooleanExtra(
+                        AppLockPermissionReviewActivity.EXTRA_SHOULD_FINISH_WITH_AFFINITY,
+                        true,
+                    )
+                )
+                .isFalse()
+        }
+    }
+
+    @Test
+    fun toggleFilesApp_launchesPermissionReviewDialog() {
+        testToggleAppLock(
+            packageName = TEST_PKG_B,
+            initialEnabled = false,
+            newCheckedState = true,
+            mockAsFilesApp = true,
+        ) { _, launcher ->
+            verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_B, true)
+            assertThat(mController.pendingPackageToEnableAppLock).isEqualTo(TEST_PKG_B)
+
+            val intentCaptor = argumentCaptor<Intent>()
+            verify(assertNotNull(launcher)).launch(intentCaptor.capture())
+            val intent = intentCaptor.firstValue
+            assertThat(intent.component?.className)
+                .isEqualTo(AppLockPermissionReviewActivity::class.java.name)
+            assertThat(
+                    intent.getIntExtra(
+                        AppLockPermissionReviewActivity.EXTRA_PERMISSION_REVIEW_TYPE,
+                        AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID,
+                    )
+                )
+                .isEqualTo(AppLockPermissionReviewActivity.REVIEW_TYPE_FILES)
+        }
+    }
+
+    @Test
+    fun toggleNonPhotosNonFilesApp_disablesDirectlyWithoutPermissionReview() {
+        testToggleAppLock(
+            packageName = TEST_PKG_B,
+            initialEnabled = true,
+            newCheckedState = false,
+            mockAsFilesApp = true,
+        ) { _, launcher ->
+            verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_B, false)
+            assertThat(mController.pendingPackageToEnableAppLock).isNull()
+            verify(assertNotNull(launcher), never()).launch(kotlinAny())
+        }
+    }
+
+    @Test
+    fun displayApps_onRebuildWithStateChanges_preservesVisualOrder() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Enable App Lock on one of the disabled apps to simulate a state change.
+        val appD = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_D })
+        appD.info.isAppLockEnabled = true
+
+        // Rebuild the session callbacks to reload the list with the updated App Lock state.
+        capturedPrefs.clear()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify that the visual order remains unchanged to preserve UI stability while visible.
+        assertThat(capturedPrefs.map { it.title })
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+            .inOrder()
+    }
+
+    @Test
+    fun onStop_clearsDisplayedAppsCache_onResumeReAppliesSorting() {
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        setupMockAppsABCDForSortingTest(capturedPrefs)
+
+        // Enable App Lock on one of the disabled apps to simulate a state change.
+        val appD = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_D })
+        appD.info.isAppLockEnabled = true
+
+        // Simulate leaving the page, which clears the displayed apps cache.
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        // Simulate re-entering the page to restart the session and trigger a rebuild.
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_START)
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_RESUME)
+
+        // Rebuild the list with the updated App Lock state.
+        capturedPrefs.clear()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        // Verify that the visual order is re-sorted, moving the newly App Lock enabled app to the
+        // top.
+        assertThat(capturedPrefs.map { it.title })
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_D, TEST_PKG_C)
+            .inOrder()
+    }
+
+    /**
+     * Simulates toggling an app's App Lock preference state and runs custom verification provided
+     * via [verifyAction].
+     */
+    private fun testToggleAppLock(
+        packageName: String,
+        initialEnabled: Boolean,
+        newCheckedState: Boolean,
+        mockAsPhotosApp: Boolean = false,
+        mockAsFilesApp: Boolean = false,
+        verifyAction:
+            (pref: SwitchPreferenceCompat, launcher: ActivityResultLauncher<Intent>?) -> Unit,
+    ) {
+        mController.setPermissionReviewLauncher(mLauncher)
+
+        setupMockApp(packageName, isSupported = true, isEnabled = initialEnabled)
+        setupPermissionReviewApp(mockAsPhotosApp, mockAsFilesApp)
+
+        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        val pref =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + packageName
+                }
+            )
+
+        assertNotNull(pref.onPreferenceChangeListener).onPreferenceChange(pref, newCheckedState)
+
+        verifyAction(pref, mLauncher)
+    }
+
+    /**
+     * Sets up and loads a standard set of mock apps with varied App Lock states to test sorting.
+     */
+    private fun setupMockAppsABCDForSortingTest(
+        capturedPrefs: MutableList<SwitchPreferenceCompat>
+    ) {
+        setupMockApp(TEST_PKG_C, isSupported = true, isEnabled = false)
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = true)
+        setupMockApp(TEST_PKG_D, isSupported = true, isEnabled = false)
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = true)
+
+        whenever(mCategory.addPreference(any())).thenAnswer { invocation ->
+            val pref = invocation.getArgument(0) as? SwitchPreferenceCompat
+            if (pref != null) {
+                capturedPrefs.add(pref)
+            }
+            true
+        }
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(capturedPrefs.map { it.title })
+            .containsExactly(TEST_PKG_A, TEST_PKG_B, TEST_PKG_C, TEST_PKG_D)
+            .inOrder()
+    }
+
+    /** Stubs the package manager to simulate a Photos app or Files app for permission review. */
+    private fun setupPermissionReviewApp(mockAsPhotosApp: Boolean, mockAsFilesApp: Boolean) {
+        if (mockAsPhotosApp) {
+            val resolveInfo = ResolveInfo()
+            doReturn(listOf(resolveInfo))
+                .whenever(mSpyPackageManager)
+                .queryIntentActivities(any(), anyInt())
+        } else {
+            doReturn(emptyList<ResolveInfo>())
+                .whenever(mSpyPackageManager)
+                .queryIntentActivities(any(), anyInt())
+        }
+
+        if (mockAsFilesApp) {
+            val resolveInfo = ResolveInfo()
+            doReturn(resolveInfo)
+                .whenever(mSpyPackageManager)
+                .resolveActivity(any(), any<PackageManager.ResolveInfoFlags>())
+        } else {
+            doReturn(null)
+                .whenever(mSpyPackageManager)
+                .resolveActivity(any(), any<PackageManager.ResolveInfoFlags>())
+        }
+    }
+
     private fun setupMockApp(
         packageName: String,
         isSupported: Boolean,
@@ -1121,5 +1378,7 @@ class AppLockMainAppListPreferenceControllerTest {
     companion object {
         private const val TEST_PKG_A = "pkg.A"
         private const val TEST_PKG_B = "pkg.B"
+        private const val TEST_PKG_C = "pkg.C"
+        private const val TEST_PKG_D = "pkg.D"
     }
 }

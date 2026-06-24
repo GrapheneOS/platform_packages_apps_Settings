@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"కొలమానం, ఇంపీరియల్, ఉష్ణోగ్రత, ఎత్తు, వెడల్పు, దూరం, సెల్సియస్, ఫారెన్‌హీట్, పౌండ్‌లు, కిలోగ్రాములు, కేజీ, మైలు, కిలోమీటర్, అంగుళాలు, సెంటీమీటర్‌లు, మీటర్‌లు, యూనిట్"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"అంకె, అంకెలు, సంఖ్య, సంఖ్యలు, సంఖ్యా వ్యవస్థ"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"ఆదివారం, సోమవారం, మంగళవారం, బుధవారం, గురువారం, శుక్రవారం, శనివారం, మొదటి రోజు"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"ప్రాంతీయ ప్రాధాన్యతలు"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"యానిట్‌లు, నంబర్ ప్రాధాన్యతలను సెట్ చేయండి"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"యాప్‌లకు మీ ప్రాంతీయ ప్రాధాన్యతలను తెలియజేయండి, తద్వారా అవి మీ అనుభవాన్ని వ్యక్తిగతీకరించగలుగుతాయి."</string>
@@ -643,12 +645,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"ప్రైవేట్ స్పేస్"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"ప్రైవేట్ యాప్‌లను లాక్ చేసి దాచి ఉంచండి"</string>
     <string name="private_space_description" msgid="4059594203775816136">"మీరు దాచడానికి లేదా లాక్ చేయడానికి వీలు ఉండే ప్రత్యేక స్పేస్‌లో ప్రైవేట్ యాప్‌లను ఉంచండి"</string>
-    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
-    <skip />
-    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
-    <skip />
-    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
-    <skip />
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"ప్రైవేట్ స్పేస్ క్రియేషన్‌ను అడ్మినిస్ట్రేటర్ అనుమతించాలి, ప్రొఫైల్ క్రియేషన్ పరిమితిని మించకూడదు"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"అడ్మినిస్ట్రేటర్ ద్వారా ప్రైవేట్ స్పేస్ క్రియేషన్ డిజేబుల్ చేయబడింది"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"ప్రైవేట్ స్పేస్ క్రియేషన్ పరిమితి ముగిసింది"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"ప్రైవేట్ స్పేస్ లాక్"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"మీ డివైజ్‌ను ఎలా అయితే మీరు అన్‌లాక్ చేస్తారో, అలాగే ప్రైవేట్ స్పేస్‌ను అన్‌లాక్ చేయవచ్చు, లేదా వేరే లాక్‌ను ఎంచుకోవచ్చు"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"డివైజ్ స్క్రీన్ లాక్‌ను ఉపయోగించండి"</string>
@@ -767,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"స్క్రీన్ లాక్ సెట్టింగ్‌లు"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"స్క్రీన్ లాక్ ఆప్షన్‌లు"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"స్క్రీన్ లాక్ ఆప్షన్‌లు"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"అన్‌లాక్‌ను ఆటోమేటిక్‌గా నిర్ధారించండి"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"మీరు 6 అంకెలు లేదా అంతకంటే ఎక్కువ అంకెల సరైన PINను ఇన్‌పుట్‌గా ఉపయోగిస్తే ఆటోమేటిక్‌గా అన్‌లాక్ అవుతుంది. నిర్ధారించడానికి Enter కీని ట్యాప్ చేయడం కంటే ఇది కొంచెం తక్కువ సురక్షితమైనది."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"సరైన PINను ఆటోమేటిక్‌గా నిర్ధారించండి"</string>
@@ -1516,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM లాక్‌‌ను ఆన్ చేయడం సాధ్యపడదు"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"సరే"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"రద్దు చేయండి"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM ప్రొటెక్షన్ సెట్టింగ్‌లు"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN అవసరం"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN అవసరం"</string>
@@ -1528,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"మీ SIM ఇప్పుడు సురక్షితంగా ఉంది"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"మీ SIM, PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>తో సురక్షితంగా ఉంది.\n\nమీరు SIM ప్రొటెక్షన్ సెట్టింగ్‌లలో ఎప్పుడైనా ఈ PINను చూడవచ్చు."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PINను పొందడంలో విఫలమైంది"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ద్వారా మేనేజ్ అయ్యే SIM PIN"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ఫోన్‌ను ఉపయోగించడానికి PIN అవసరం"</string>
@@ -1549,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PINను ఎంటర్ చేయండి"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"మొదటి SIM కార్డ్ స్లాట్"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"రెండవ SIM కార్డ్ స్లాట్"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN మునుపటి PINకు రీసెట్ అయింది"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"మొబైల్ డేటా కోసం <xliff:g id="CARRIER">%1$s</xliff:g> ఉపయోగించాలా?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"మీరు మొబైల్ డేటా కోసం <xliff:g id="CARRIER2_0">%2$s</xliff:g>ను వినియోగిస్తున్నారు. మీరు <xliff:g id="CARRIER1">%1$s</xliff:g>కు మారితే, <xliff:g id="CARRIER2_1">%2$s</xliff:g> ఇప్పటి నుండి మొబైల్ డేటా కోసం ఉపయోగించబడదు."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g>ని ఉపయోగించండి"</string>
@@ -1663,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"ఈ <xliff:g id="NAME">^1</xliff:g>ని ఫార్మాట్ చేయాలా?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"యాప్‌లు, ఫైళ్లు మరియు మీడియాని స్టోరేజ్‌ చేయడం కోసం ఈ <xliff:g id="NAME_0">^1</xliff:g>ని ఫార్మాట్ చేయాలి. \n\nఫార్మాట్ చేయడం వల్ల <xliff:g id="NAME_1">^2</xliff:g>లోని కంటెంట్ తుడిచివేయబడుతుంది. కంటెంట్‌ని కోల్పోవడాన్ని నివారించాలంటే, దీనిని మరో <xliff:g id="NAME_2">^3</xliff:g> లేదా పరికరానికి బ్యాకప్ చేయండి."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"ఫోటోలు, వీడియోలు, మ్యూజిక్, ఇంకా మరిన్నింటిని స్టోర్ చేయడానికి ఈ <xliff:g id="NAME_0">^1</xliff:g>ను ఫార్మాట్ చేయాలి. \n\nఫార్మాటింగ్ ఇప్పటికే <xliff:g id="NAME_1">^2</xliff:g>లో ఉన్న కంటెంట్‌ను ఫ్యాక్టరీ రీసెట్ చేస్తుంది. కంటెంట్‌ను కోల్పోవడాన్ని నివారించాలంటే, దీనిని మరో <xliff:g id="NAME_2">^3</xliff:g> లేదా పరికరానికి బ్యాకప్ చేయండి."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"ఫైల్స్‌ను స్టోర్ చేయడానికి ఈ <xliff:g id="NAME">^1</xliff:g>‌ను ఫార్మాట్ చేయండి. \n\nఫార్మాటింగ్ చేస్తే ఫైల్స్ అన్నీ తొలగిపోతాయి. అలాగే అన్ని పార్టిషన్లు ఎరేజ్ అవుతాయి. మీ ఫైల్స్ డిలీట్ కాకుండా ఉండటానికి, వాటిని మరొక లొకేషన్‌కు బ్యాకప్ చేయండి."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g>ని ఫార్మాట్ చేయి"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"కంటెంట్‌ని <xliff:g id="NAME">^1</xliff:g>కి తరలించాలా?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"తరలించే సమయంలో:"</string>
@@ -2135,8 +2144,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"డివైజ్‌ భాషను మార్చడానికి మీకు అనుమతి లేదు."</string>
     <string name="input_assistance" msgid="3437568284144952104">"టూల్స్"</string>
     <string name="system_language" msgid="1146762166579643257">"సిస్టమ్ భాషలు"</string>
-    <!-- no translation found for phone_language (7740501685031145455) -->
-    <skip />
+    <string name="phone_language" msgid="7740501685031145455">"భాష"</string>
     <string name="show_password" msgid="7101900779571040117">"పాస్‌వర్డ్‌లను చూపించు"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"మీరు టైప్ చేస్తున్నప్పుడు అక్షరాలను క్లుప్తంగా చూపిస్తుంది"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"టచ్‌స్క్రీన్ కోసం పాస్‌వర్డ్‌లను చూపుతుంది"</string>
@@ -2608,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"టెక్స్ట్ కాంట్రాస్ట్‌ను మెరుగుపరచండి"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"అవుట్‌లైన్ టెక్స్ట్ అధిక కాంట్రాస్ట్ టెక్స్ట్‌ను రీప్లేస్ చేసింది. మీరు దీన్ని <xliff:g id="SETTINGS">%1$s</xliff:g>‌లో ఆన్ చేయవచ్చు."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"\'<xliff:g id="SETTINGS">%1$s</xliff:g>‌\'కు వెళ్లండి"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"అవుట్‌లైన్ టెక్స్ట్"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"కాంట్రాస్ట్‌ను పెంచడానికి టెక్స్ట్ చుట్టూ నలుపు లేదా తెలుపు బ్యాక్‌గ్రౌండ్‌ను జోడించండి"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"స్క్రీన్ వర్ధనాన్ని ఆటోమేటిక్‌గా అప్‌డేట్ చేయండి"</string>
@@ -2804,15 +2818,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"యాక్సెసిబిలిటీ షార్ట్‌కట్‌లు"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"యాక్సెసిబిలిటీ బటన్, వాల్యూమ్ కీల షార్ట్‌కట్‌లు"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"శీఘ్ర సెట్టింగ్‌ల్లో చూపు"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"రెడ్-గ్రీన్, గ్రీన్‌ను సరిగా గుర్తించలేకపోవడం"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"రెడ్-గ్రీన్, రెడ్‌ను సరిగా గుర్తించలేకపోవడం"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"బ్లూ-ఎల్లో"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"గ్రేస్కేల్"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"తీవ్రత"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"గ్రే-స్కేల్ మోడ్‌లో ఉన్నప్పుడు లేదా కలర్ కరెక్షన్ డిజేబుల్ అయినప్పుడు అందుబాటులో ఉండదు."</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"డ్యూటెరానోమలీ"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"ప్రొటానోమలీ (కలర్ బ్లయిండ్‌నెస్‌లో మరో రకం)"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"ట్రైటానోమలీ (కలర్ బ్లయిండ్‌నెస్‌లో మరో రకం)"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"ఎక్స్‌ట్రా డిమ్"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"స్క్రీన్ కాంతిని మరింత డిమ్ చేయండి"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"ఎక్స్‌ట్రా డిమ్ షార్ట్‌కట్"</string>
@@ -3990,30 +4034,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"స్టేటస్ బార్‌లో సిస్టమ్, నోటిఫికేషన్ చిహ్నాలను కంట్రోల్ చేయండి"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"స్టేటస్ బార్‌లో అసిస్టెంట్ ఏజెంట్‌ను చూపండి"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"స్టేటస్ బార్‌లో టాస్క్ ప్రోగ్రెస్‌ను, అప్‌డేట్‌లను డిస్‌ప్లే చేయడానికి అసిస్టెంట్ ఏజెంట్‌ను అనుమతించండి"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"అన్నీ"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"ప్రయారిటీ మాత్రమే"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"ఏదీ వద్దు"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"అన్ని నోటిఫికేషన్ చిహ్నాలను చూడండి"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"ప్రయారిటీ నోటిఫికేషన్‌లను మాత్రమే చూడండి"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"నోటిఫికేషన్ ఐకాన్‌లను (చిహ్నాలను) చూపించవద్దు"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"నోటిఫికేషన్ చిహ్నాలు"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"సిస్టమ్ చిహ్నాలు"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"బ్యాటరీ లెవెల్‌ను చూడండి"</string>
-    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
-    <skip />
-    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"మ్యూట్ చేయండి"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"డివైజ్ మ్యూట్ అయినప్పుడు చూపండి"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"వైబ్రేట్"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"డివైజ్‌ను వైబ్రేట్ మోడ్‌లో ఉంచినప్పుడు చూపండి"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"నోటిఫికేషన్ సారాంశాలు"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"పొడవైన మెసేజ్‌లకు క్విక్ రీక్యాప్‌లను పొందండి"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"నోటిఫికేషన్ సారాంశాలను ఉపయోగించండి"</string>
@@ -4479,27 +4512,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect సర్టిఫికేషన్"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"సర్టిఫై అయింది"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"సర్టిఫై చేయబడలేదు"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"ఈ డివైజ్ Android అనుకూలత టెస్టింగ్‌లో పాస్ అయింది, కాబట్టి ఇది, Google, ఇంకా Play Store నుండి యాప్‌లను సురక్షితంగా రన్ చేయగలదు."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"మీ డివైజ్ Play Protect సర్టిఫైడ్ కాదు, దీనివల్ల సెక్యూరిటీ ముప్పుల నుండి రక్షణ ఉండకపోవచ్చు."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"బిల్డ్ నంబర్"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"విస్తృతంగా డిస్ట్రిబ్యూట్ అయింది"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"అంతగా వాడుకలో లేదు"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"మీ డివైజ్‌లోని Android వెర్షన్‌ను చాలా ఇతర డివైజ్‌లు ఉపయోగిస్తున్నాయి. విస్తృతంగా అందుబాటులో ఉన్న బిల్డ్‌లు మరింత సురక్షితంగా ఉండే అవకాశం ఉంది."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"మీరు ఉపయోగిస్తున్న ఈ నిర్దిష్ట Android వెర్షన్ చాలా తక్కువ డివైజ్‌ల్లో మాత్రమే ఉంది. ఇటీవలి సాఫ్ట్‌వేర్ అప్‌డేట్‌లు, అనుకూల సాఫ్ట్‌వేర్ లేదా మీ డివైజ్‌లో ఉన్న పాత వెర్షన్ కారణంగా ఇలా జరిగి ఉండవచ్చు. మీ Android వెర్షన్‌ అప్‌డేట్ అయ్యి ఉండేలా చూసుకోవడానికి మీ డివైజ్‌ను అప్‌డేట్ చేయండి."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"బూట్‌లోడర్"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"లాక్ అయింది"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"అన్‌లాక్ చేయబడింది"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"లాక్ చేసిన బూట్‌లోడర్ ఈ డివైజ్‌లో అధికారిక, సంతకం చేసిన ఆపరేటింగ్ సిస్టమ్ మాత్రమే లోడ్ చేయగలదని నిర్ధారిస్తుంది."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"అన్‌లాక్ చేసిన బూట్‌లోడర్ ఆపరేటింగ్ సిస్టమ్‌ల అనధికారిక వెర్షన్‌లను ఇన్‌స్టాల్ చేయడానికి అనుమతిస్తుంది, ఇది స్టార్టప్ సమయంలో ఉపయోగించే సెక్యూరిటీ చెక్‌లను బైపాస్ చేస్తుంది."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"బూట్ స్టేట్"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"వెరిఫై అయింది"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"వెరిఫై చేయబడిన బూట్ స్టేట్ అనేది అధికారిక, మార్చని ఆపరేటింగ్ సిస్టమ్‌ను సూచిస్తుంది, ఇది దాని సెట్టింగ్‌లకు అనధికారిక మార్పులను చేయకుండా నిరోధించడంలో సహాయపడుతుంది."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"స్వీయ సంతకం గలది"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"స్వీయ సంతకం గల బూట్ స్టేట్ అనేది అధికారిక తయారీదారు కీకి బదులుగా అనుకూల కీతో సంతకం చేసిన ఆపరేటింగ్ సిస్టమ్‌ను సూచిస్తుంది. మీరు ఇన్‌స్టాల్ చేసిన అనుకూల సాఫ్ట్‌వేర్‌కు ఇది సాధారణం, కానీ మీరు వ్యక్తిగతంగా దాన్ని ప్రామాణీకరించకపోతే ప్రమాదాలు జరిగే అవకాశం ఉంది."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"వెరిఫై చేయనిది"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"వెరిఫై చేయని బూట్ స్టేట్ అంటే మీ డివైజ్ బూట్‌లోడర్ అన్‌లాక్ చేశారని అర్థం. అన్‌లాక్ చేసిన బూట్‌లోడర్ వల్ల సిస్టమ్ సాఫ్ట్‌వేర్‌లో మార్పులు చేసే వీలుంటుంది, దీనివల్ల మీ డేటాకు సెక్యూరిటీ ముప్పులు ఎదురయ్యే ప్రమాదం మరింత పెరుగుతుంది."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"విఫలమైంది"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"బూట్ స్టేట్ విఫలమైతే, మీ డివైజ్ సాఫ్ట్‌వేర్ మారిందని లేదా ట్యాంపర్ అయిందని అర్థం. దీనివల్ల మీ డివైజ్ సాధారణంగా స్టార్ట్ కాకపోవచ్చు లేదా మీ డేటాకు సరైన రక్షణ ఉండకపోవచ్చు."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"వేరొక డివైజ్‌తో వెరిఫై చేయండి"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"వెరిఫై చేయబడిన బూట్ హ్యాష్"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"మీరు నమ్మదగిన మరొక డివైజ్‌ను ఉపయోగించి, మీ Android వెర్షన్ అసలైనదో కాదో డబుల్-చెక్ చేసుకోవచ్చు."</string>
@@ -5759,7 +5810,8 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"క్విక్ సెట్టింగ్‌ల కోసం అన్‌లాక్ చేయడం అవసరం"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"అనధికారిక మార్పులను నివారించడానికి, మీరు ఫ్లాష్‌లైట్ మినహా ఏదైనా క్విక్ సెట్టింగ్‌ల టైల్‌ను ఉపయోగించడానికి మీ డివైజ్‌ను అన్‌లాక్ చేయాలి"</string>
+    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
+    <skip />
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"కాల్‌లో ఉన్నప్పుడు సంభాషించడానికి టెక్స్ట్‌ను ఉపయోగించండి"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6251,23 +6303,31 @@
     <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"పేరు"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ఇటీవల ఇన్‌స్టాల్ చేసినవి"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"ఈ రోజు వెచ్చించిన సమయం"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"(<xliff:g id="COUNT">%1$d</xliff:g>) బ్లాక్ అయ్యాయి"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"అన్ని యాప్‌లు"</string>
-    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
-    <skip />
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# నిమి}other{# నిమి}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# గం}other{# గం}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"యాప్‌ను అనుమతించండి"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"బ్లాక్ అయింది"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ఈ యాప్ ఇప్పుడు ఈ డివైజ్‌లో బ్లాక్ అయింది. దాన్ని చూడలేరు లేదా ఉపయోగించలేరు."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"మీరు ఈ యాప్‌ను బ్లాక్ చేస్తే, Android, ఇతర యాప్‌లు ఇకపై ఉద్దేశించిన రీతిలో పని చేయకపోవచ్చు. ఈ యాప్ ఈ డివైజ్‌లో ప్రీ-ఇన్‌స్టాల్ చేసి, అందించినందున మీరు దీనిని తొలగించలేరని గుర్తుంచుకోండి. బ్లాక్ చేయడం ద్వారా, మీరు ఈ యాప్‌ను ఆఫ్ చేసి, మీ డివైజ్‌లో దానిని దాచవచ్చు."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"యాప్ బ్లాక్ చేయండి"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"రద్దు చేయండి"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"యాప్ వివరాలు"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"వెబ్ కంటెంట్ ఫిల్టర్‌లు"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"వెబ్‌సైట్ ఫిల్టర్‌లు, సైట్‌లను బ్లాక్ చేయండి, బ్రౌజర్ ఫిల్టర్‌లు, అందరికీ తగని సైట్‌లను బ్లాక్ చేయండి, సైట్‌లను ఫిల్టర్ చేయండి, సెర్చ్ ఫలితాలను బ్లాక్ చేయండి, అందరికీ తగని సెర్చ్ ఫలితాలను ఫిల్టర్ చేయండి, కంటెంట్ పరిమితులు"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"వెబ్‌సైట్‌లు"</string>
@@ -6458,12 +6518,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"అన్నీ"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"లాక్ చేశారు"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"లాక్ చేయలేదు"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"SIM సెక్యూరిటీ"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ఈ డివైజ్ నుండి తీసివేసినప్పుడు మీ SIMను అన్‌లాక్ చేయడానికి మీకు PIN అవసరం కావచ్చు"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"వెనుకకు, మొదటి స్క్రీన్, ఇటీవలివి."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ఇటీవలివి, హోమ్, వెనుకకు."</string>
 </resources>

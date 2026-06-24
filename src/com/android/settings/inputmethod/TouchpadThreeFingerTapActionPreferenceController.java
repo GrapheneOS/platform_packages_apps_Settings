@@ -16,7 +16,6 @@
 
 package com.android.settings.inputmethod;
 
-import static com.android.settings.flags.Flags.threeFingerTapAppLaunch;
 import static com.android.settings.inputmethod.TouchpadThreeFingerTapUtils.SHARED_PREF_NAME;
 import static com.android.settings.inputmethod.TouchpadThreeFingerTapUtils.TARGET_ACTION_URI;
 import static com.android.settings.inputmethod.TouchpadThreeFingerTapUtils.TRIGGER;
@@ -130,8 +129,7 @@ public class TouchpadThreeFingerTapActionPreferenceController extends BasePrefer
         if (!InputPeripheralsSettingsUtils.isTouchpad()) {
             return CONDITIONALLY_UNAVAILABLE;
         }
-        return (mPreferenceKey.equals(APP_KEY) && !threeFingerTapAppLaunch())
-                ? CONDITIONALLY_UNAVAILABLE : AVAILABLE;
+        return AVAILABLE;
     }
 
     @Override

@@ -116,7 +116,7 @@ class ExpandableOptionsPreferenceControllerTest {
             .isEqualTo(
                 context.getString(
                     R.string.abt_official_certified_android_build_summary_explanation_positive,
-                    context.getString(R.string.abt_official_certified_android_build_learn_more)
+                    context.getString(R.string.abt_official_certified_android_build_learn_more),
                 )
             )
 
@@ -216,5 +216,17 @@ class ExpandableOptionsPreferenceControllerTest {
             assertThat(pref?.summary)
                 .isEqualTo(context.getString(R.string.settings_safetylegal_activity_loading))
         }
+    }
+
+    @Test
+    fun buildMessageWithLink_learnMoreMissing_returnsOriginalMessage() {
+        val result =
+            controller.buildMessageWithLink(
+                message = "Localized message without link text",
+                learnMore = "Learn more",
+                learnMoreUrl = "https://example.com",
+            )
+
+        assertThat(result.toString()).isEqualTo("Localized message without link text")
     }
 }

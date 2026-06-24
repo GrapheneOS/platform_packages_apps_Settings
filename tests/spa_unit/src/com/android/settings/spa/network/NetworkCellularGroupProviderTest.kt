@@ -25,6 +25,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -70,6 +71,13 @@ class NetworkCellularGroupProviderTest {
                 mobileDataSelectedId =
                     mutableIntStateOf(SubscriptionManager.INVALID_SUBSCRIPTION_ID),
             )
+        }
+
+        composeTestRule.waitUntil(5000) {
+            composeTestRule
+                .onAllNodesWithText(context.getString(R.string.primary_sim_title))
+                .fetchSemanticsNodes()
+                .isNotEmpty()
         }
 
         composeTestRule

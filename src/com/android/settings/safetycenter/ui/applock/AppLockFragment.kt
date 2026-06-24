@@ -34,6 +34,7 @@ import android.text.Spanned
 import android.text.style.BulletSpan
 import android.util.Log
 import android.view.View
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.core.net.toUri
 import androidx.core.text.HtmlCompat
 import com.android.internal.widget.LockPatternUtils
@@ -71,6 +72,19 @@ class AppLockFragment : DashboardFragment() {
     private var keyguardManager: KeyguardManager? = null
     private var cancellationSignal: CancellationSignal? = null
     private var isContentVisible: Boolean? = null
+
+    /**
+     * Launcher for the App Lock permission review flow. Shows a dialog with apps holding similar
+     * permissions for user awareness before enabling App Lock on sensitive applications. Registered
+     * in [setUpAppListController] during [onCreatePreferences], persisted via
+     * [savePendingPackageForAppListController] during [onSaveInstanceState], and handled by
+     * [AppLockMainAppListPreferenceController.onPermissionReviewResult].
+     */
+    private val permissionReviewLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            use(AppLockMainAppListPreferenceController::class.java)
+                ?.onPermissionReviewResult(result.resultCode)
+        }
 
     private val isDeviceSecure: Boolean
         get() = keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
@@ -142,6 +156,7 @@ class AppLockFragment : DashboardFragment() {
         lockPatternUtils =
             FeatureFactory.featureFactory.securityFeatureProvider.getLockPatternUtils(context)
 
+        setUpAppListController(savedInstanceState)
         setUpMainFooter()
         setUpPrivateSpacePromo()
     }
@@ -157,6 +172,7 @@ class AppLockFragment : DashboardFragment() {
         if (isChangingConfig && AppLockAuthTracker.isAuthed) {
             outState.putBoolean(KEY_IS_AUTHED, true)
         }
+        savePendingPackageForAppListController(outState)
     }
 
     override fun onStart() {
@@ -527,6 +543,31 @@ class AppLockFragment : DashboardFragment() {
         }
     }
 
+    /**
+     * Initializes the [AppLockMainAppListPreferenceController] and restores the package name of the
+     * app waiting for App Lock to be enabled from the [savedInstanceState] bundle on configuration
+     * changes.
+     */
+    private fun setUpAppListController(savedInstanceState: Bundle?) {
+        val controller = use(AppLockMainAppListPreferenceController::class.java)
+        controller?.setPermissionReviewLauncher(permissionReviewLauncher)
+        if (savedInstanceState != null) {
+            controller?.pendingPackageToEnableAppLock =
+                savedInstanceState.getString(KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK)
+        }
+    }
+
+    /**
+     * Persists the pending package name of the app to be App Lock enabled in the [outState] bundle,
+     * ensuring it is restored across configuration changes.
+     */
+    private fun savePendingPackageForAppListController(outState: Bundle) {
+        val controller = use(AppLockMainAppListPreferenceController::class.java)
+        controller?.pendingPackageToEnableAppLock?.let {
+            outState.putString(KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK, it)
+        }
+    }
+
     private fun logDebug(msg: String) {
         if (DEBUG) {
             Log.d(TAG, msg)
@@ -564,6 +605,13 @@ class AppLockFragment : DashboardFragment() {
         internal const val KEY_PRE_AUTHED = "pre_authed"
         internal val SHARED_PREFS_NAME = AppLockFragment::class.java.name + "_prefs"
         internal const val KEY_BIOMETRIC_BANNER_DISMISSED = "app_lock_biometric_banner_dismissed"
+
+        /**
+         * Key used to persist the package name of the app pending App Lock enablement across
+         * configuration changes.
+         */
+        private const val KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK =
+            "pending_package_to_enable_app_lock"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER =

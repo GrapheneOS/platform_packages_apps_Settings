@@ -253,6 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"metric, imperial, temperature, height, weight, distance, celsius, fahrenheit, pounds, kilograms, kg, mile, kilometer, inches, centimeters, meters, unit"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"digit, digits, number, numbers, numbering system"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"sunday, monday, tuesday, wednesday, thursday, friday, saturday, first day"</string>
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"language, local, region"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Regional preferences"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Set units and number preferences"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Let apps know your regional preferences so they can personalize your experience."</string>
@@ -764,6 +765,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Screen lock settings"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Screen lock options"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Screen lock options"</string>
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Set a PIN instead"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Set a password instead"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Set a pattern instead"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Auto-confirm unlock"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Unlock automatically if you input a correct PIN of 6 digits or more. This is slightly less secure than tapping Enter to confirm."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Auto-confirm correct PIN"</string>
@@ -1513,6 +1517,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Can\'t turn on SIM lock"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancel"</string>
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Save PIN to password manager"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM protection settings"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Require SIM PIN"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Require eSIM PIN"</string>
@@ -1525,6 +1530,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Your SIM is now protected"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Your SIM is protected with PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nYou can view the PIN anytime in the SIM protection settings."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Failed getting PIN"</string>
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM PIN"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nDon’t share this PIN with anyone."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Require PIN to use phone"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN managed by Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Require PIN to use phone"</string>
@@ -2602,6 +2609,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Improve text contrast"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Outline text has replaced high contrast text. You can turn it on in <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Go to <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Color correction has been updated"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Review your color correction settings"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Review"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Outline text"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Add a black or white background around text to increase contrast"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Auto update screen magnification"</string>
@@ -2798,15 +2808,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Accessibility shortcuts"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Accessibility button, volume keys shortcut"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Show in Quick Settings"</string>
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Adjusts how colors display to help with color vision deficiencies"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Correction types"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Color correction modifies screen colors to help distinguish between different hues. This feature is designed for people with color vision deficiencies and is not intended for general-purpose display enhancement."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Sample Email"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Good morning! Here is the &lt;a href=&gt;shared document&lt;/a&gt; for the project. Please review the &lt;font color=red&gt;urgent items&lt;/font&gt; marked in red and the &lt;font color=green&gt;completed items&lt;/font&gt; in green."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Red-green, green weak"</string>
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Red-green (Deuteranomaly)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Red-green, red weak"</string>
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Red-green (Protanomaly)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Blue-yellow"</string>
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Blue-yellow (Tritanomaly)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Grayscale"</string>
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Grayscale"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intensity"</string>
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Intensity"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Unavailable for greyscale mode or when colour correction is disabled"</string>
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Adjust until the sample images look clear to you"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomaly"</string>
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Separate overlapping greens, reds, and browns"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomaly"</string>
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Brighten dim reds and separate them from greens"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomaly"</string>
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Separate overlapping blues, greens, and yellows"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Remove all color"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Extra dim"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Make screen extra dim"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Extra dim shortcut"</string>
@@ -4462,27 +4487,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect certification"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certified"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Not certified"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"This device passed Android compatibility testing and can securely run apps from Google and the Play Store."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Your device is not Play Protect certified and may lack protection from security threats."</string>
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"This device passed Android compatibility testing and can securely run apps from Google and the Play Store.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Your device is not Play Protect certified and may lack protection from security threats.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Learn more about Play Protect certification"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Build number"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Widely distributed"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Not widely used"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"The android version on your device is used by many other devices. Widely distributed builds are more likely to be secure."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Your specific Android version is not shared by many devices. This may be due to recent software updates, custom software, or an older version on your device. Update your device to keep your Android version up to date."</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"The android version on your device is used by many other devices. Widely distributed builds are more likely to be secure.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Your specific Android version is not shared by many devices. This may be due to recent software updates, custom software, or an older version on your device. Update your device to keep your Android version up to date.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Learn more about build prevalence"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Locked"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Unlocked"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"A locked bootloader ensures that only the official, signed operating system can load on this device."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"An unlocked bootloader allows unofficial versions of operating systems to be installed, which bypasses the security checks used during startup."</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"A locked bootloader ensures that only the official, signed operating system can load on this device.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"An unlocked bootloader allows unofficial versions of operating systems to be installed, which bypasses the security checks used during startup.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Learn more about bootloader"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Boot state"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verified"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"A verified boot state indicates an official and unmodified operating system that helps prevent unauthorized changes to its settings."</string>
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"A verified boot state indicates an official and unmodified operating system that helps prevent unauthorized changes to its settings.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Self-signed"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"A self-signed boot state indicates an operating system that has been signed with a custom key rather than the official manufacturer\'s key. This is typical for custom software you\'ve installed, but may pose risks if you didn\'t personally authorize it."</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"A self-signed boot state indicates an operating system that has been signed with a custom key rather than the official manufacturer\'s key. This is typical for custom software you\'ve installed, but may pose risks if you didn\'t personally authorize it.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Unverified"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"An unverified boot state suggests that your device\'s bootloader is unlocked. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats."</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"An unverified boot state suggests that your device\'s bootloader is unlocked. An unlocked bootloader allows the system software to be modified and puts your data at a higher risk from security threats.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Failed"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"A failed boot state suggests that your device software has been modified or tampered with. Your device may not to start up normally or protect your data safely."</string>
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"A failed boot state suggests that your device software has been modified or tampered with. Your device may not to start up normally or protect your data safely.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Learn more about boot states"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verify with another device"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified boot hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"You can double-check if your Android version is authentic by using a trusted second device."</string>
@@ -5742,7 +5771,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Require unlock for Quick Settings"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"To prevent unauthorized changes, you must unlock your device to use any Quick Settings tile except the Flashlight"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"To prevent unauthorized changes, you must unlock your device to use Wi-Fi, Bluetooth, Mobile Data, and Airplane Mode."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Use text to communicate during a call"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6225,16 +6254,15 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"No app stores enabled"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"App store filters for content are unavailable because there are no app stores enabled on this device. To set content filters, re-enable app stores in Settings &gt; Apps"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App limits"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"App limits set"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"None"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Block apps &amp; set limits"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Time spent today"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blocked (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"All apps"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# hr}other{# hr}}"</string>
@@ -6242,10 +6270,16 @@
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blocked"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"This app is now blocked on this device. It can’t be seen or used."</string>
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Set time limit (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can’t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Block app"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancel"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App details"</string>
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Changes to these app settings apply only to this device"</string>
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6436,6 +6470,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"All"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Locked"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Not locked"</string>
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Quickly lock your apps from unauthorized access"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"App lock secures your apps with your PIN"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"App lock secures your apps with your pattern"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"App lock secures your apps with your password"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"App lock secures your apps with Fingerprint Unlock or your PIN"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"App lock secures your apps with Fingerprint Unlock or your pattern"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"App lock secures your apps with Fingerprint Unlock or your password"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"App lock secures your apps with Face Unlock or your PIN"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"App lock secures your apps with Face Unlock or your pattern"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"App lock secures your apps with Face Unlock or your password"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"App lock secures your apps with Fingerprint Unlock, Face Unlock, or your PIN"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"App lock secures your apps with Fingerprint Unlock, Face Unlock, or your pattern"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"App lock secures your apps with Fingerprint Unlock, Face Unlock, or your password"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"App lock secures your apps with your biometrics or screen lock"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"App lock settings"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM security"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"You can require a PIN to unlock your SIM when it’s removed from this device"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Back, Home, Recents."</string>

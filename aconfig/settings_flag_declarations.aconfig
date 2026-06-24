@@ -37,13 +37,6 @@ flag {
 }
 
 flag {
-  name: "three_finger_tap_app_launch"
-  namespace: "android_settings"
-  description: "Use three finger tap to open a custom app"
-  bug: "399645334"
-}
-
-flag {
   name: "homepage_tile_alert"
   namespace: "android_settings"
   description: "Enables alert indicator on homepage tiles"

@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"मेट्रिक, इंपीरियल, तापमान, लंबाई, वज़न, दूरी, सेल्सियस, फ़ैरनहाइट, पाउंड, किलोग्राम, कि॰ग्रा॰, मील, किलोमीटर, इंच, सेंटीमीटर, मीटर, यूनिट"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"अंक, अंक, संख्या, संख्याएं, नंबरिंग सिस्टम"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"रविवार, सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, पहला दिन"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"देश/इलाके के हिसाब से प्राथमिकताएं"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"यूनिट और नंबर की प्राथमिकताएं तय करें"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"ऐप्लिकेशन को जगह के हिसाब से तय की गई अपनी प्राथमिकताओं का ऐक्सेस दें, ताकि आपको मनमुताबिक अनुभव मिल सके."</string>
@@ -643,12 +645,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"प्राइवेट स्पेस"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"यहां निजी ऐप्लिकेशन को लॉक करके और छिपाकर रखा जाता है"</string>
     <string name="private_space_description" msgid="4059594203775816136">"निजी ऐप्लिकेशन ऐसी जगह पर रखें जहां आप उन्हें लॉक कर सकें या छिपा सकें"</string>
-    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
-    <skip />
-    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
-    <skip />
-    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
-    <skip />
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"प्राइवेट स्पेस बनाने की अनुमति एडमिन से ली जानी चाहिए. साथ ही, प्रोफ़ाइल बनाने की तय सीमा पूरी नहीं होनी चाहिए"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"एडमिन ने प्राइवेट स्पेस बनाने की सुविधा बंद कर दी है"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"प्राइवेट स्पेस बनाने की सीमा पूरी हो चुकी है"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"प्राइवेट स्पेस के लिए लॉक"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"डिवाइस की तरह ही, प्राइवेट स्पेस को अनलॉक किया जा सकता है या कोई दूसरा लॉक सेट किया जा सकता है"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"डिवाइस के स्क्रीन लॉक का इस्तेमाल करें"</string>
@@ -767,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"स्क्रीन लॉक की सेटिंग"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"स्क्रीन लॉक के विकल्प"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"स्क्रीन लॉक के विकल्प"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"अपने-आप अनलॉक होने की सुविधा"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"यह सेटिंग चालू करने पर, छह या इससे ज़्यादा अंकों का सही पिन डालने के बाद डिवाइस अपने-आप अनलॉक हो जाएगा. यह सुविधा, Enter पर टैप करके पिन की पुष्टि करने की सुविधा से कम सुरक्षित होती है."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"पिन सही होने की पुष्टि अपने-आप करने वाली सेटिंग चालू करें"</string>
@@ -1516,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"सिम लॉक की सुविधा चालू नहीं की जा सकी"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ठीक है"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"रद्द करें"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"सिम की सुरक्षा से जुड़ी सेटिंग"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"सिम के लिए पिन ज़रूरी है"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ई-सिम के लिए पिन ज़रूरी है"</string>
@@ -1528,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"आपका सिम अब सुरक्षित है"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"आपका सिम, पिन <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> की मदद से सुरक्षित है.\n\nसिम को सुरक्षित करने की सेटिंग में जाकर, पिन को किसी भी समय देखा जा सकता है."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"पिन नहीं मिल सका"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"फ़ोन का इस्तेमाल करने के लिए पिन ज़रूरी है"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"सिम के पिन को Android से मैनेज किया जा रहा है"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"फ़ोन इस्तेमाल करने के लिए पिन डालना ज़रूरी है"</string>
@@ -1549,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"सिम का पिन डालें"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"पहला सिम कार्ड स्लॉट"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"दूसरा सिम कार्ड स्लॉट"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"सिम का पिन, पुराने पिन पर रीसेट किया गया"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"मोबाइल डेटा के लिए <xliff:g id="CARRIER">%1$s</xliff:g> का इस्तेमाल करें?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"मोबाइल डेटा के लिए आप <xliff:g id="CARRIER2_0">%2$s</xliff:g> इस्तेमाल कर रहे हैं. अगर आप <xliff:g id="CARRIER1">%1$s</xliff:g> का इस्तेमाल करते हैं, तो <xliff:g id="CARRIER2_1">%2$s</xliff:g> को मोबाइल डेटा के लिए इस्तेमाल नहीं किया जाएगा."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"<xliff:g id="CARRIER">%1$s</xliff:g> का इस्तेमाल करें"</string>
@@ -1663,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"क्या इस <xliff:g id="NAME">^1</xliff:g> को फ़ॉर्मैट करना है?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"ऐप्लिकेशन, फ़ाइल, और मीडिया सेव करने के लिए इस <xliff:g id="NAME_0">^1</xliff:g> को फ़ॉर्मैट करना ज़रूरी है. \n\nफ़ॉर्मैट करने पर <xliff:g id="NAME_1">^2</xliff:g> पर मौजूद कॉन्टेंट हमेशा के लिए मिट जाएगा. कॉन्टेंट को सेव रखने के लिए, किसी दूसरे <xliff:g id="NAME_2">^3</xliff:g> या डिवाइस पर उसका बैकअप लें."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"फ़ोटो, वीडियो, संगीत वगैरह को सेव करने के लिए, इस <xliff:g id="NAME_0">^1</xliff:g> को फ़ॉर्मैट करने की ज़रूरत है. \n\nफ़ॉर्मैट करने से <xliff:g id="NAME_1">^2</xliff:g> पर मौजूद कॉन्टेंट हमेशा के लिए मिट जाएगा. कॉन्टेंट को अपने पास सेव रखने के लिए, किसी दूसरे <xliff:g id="NAME_2">^3</xliff:g> या डिवाइस पर उसका बैक अप लें."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"फ़ाइलें सेव करने के लिए, इस <xliff:g id="NAME">^1</xliff:g> को फ़ॉर्मैट करें. \n\nफ़ॉर्मैट करने से सभी फ़ाइलें मिट जाएंगी और मेमोरी के सभी हिस्से हमेशा के लिए मिट जाएंगे. अपनी फ़ाइलों का बैक अप किसी दूसरी जगह पर लें, ताकि आप उन्हें खो न दें."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g> फ़ॉर्मैट करें"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"सामग्री को <xliff:g id="NAME">^1</xliff:g> में ले जाएं?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"सामग्री ले जाने के दौरान:"</string>
@@ -2135,8 +2144,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"आप डिवाइस की भाषा नहीं बदल सकते."</string>
     <string name="input_assistance" msgid="3437568284144952104">"टूल"</string>
     <string name="system_language" msgid="1146762166579643257">"सिस्टम की भाषाएं"</string>
-    <!-- no translation found for phone_language (7740501685031145455) -->
-    <skip />
+    <string name="phone_language" msgid="7740501685031145455">"भाषा"</string>
     <string name="show_password" msgid="7101900779571040117">"पासवर्ड दिखाएं"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"लिखते समय वर्ण दिखाएं"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"टचस्क्रीन के लिए पासवर्ड दिखाएं"</string>
@@ -2608,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"टेक्स्ट का कंट्रास्ट बेहतर करें"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"ज़्यादा कंट्रास्ट वाले टेक्स्ट की जगह, आउटलाइन टेक्स्ट का इस्तेमाल किया गया है. <xliff:g id="SETTINGS">%1$s</xliff:g> में जाकर, यह सुविधा चालू की जा सकती है."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g> पर जाएं"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"टेक्स्ट आउटलाइन करें"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"कंट्रास्ट बढ़ाने के लिए, टेक्स्ट के चारों ओर काले या सफ़ेद रंग का बैकग्राउंड जोड़ें"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"स्क्रीन को बड़ा करने की सुविधा को अपने आप अपडेट करें"</string>
@@ -2804,15 +2818,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"सुलभता सुविधाओं के शॉर्टकट की सेटिंग"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"सुलभता बटन, आवाज़ बटन का शॉर्टकट"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"त्वरित सेटिंग में दिखाएं"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ऐसी समस्या जिसमें हरा रंग लाल दिखता है"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ऐसी समस्या जिसमें लाल रंग हरा दिखता है"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"नीले-पीले रंग की पहचान न कर पाना"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"डिसप्ले को ग्रेस्केल में करने की सुविधा"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"इंटेंसिटी"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"ग्रेस्केल मोड या रंग में सुधार करने की सुविधा के बंद होने पर उपलब्ध नहीं है"</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"लाल-हरे रंग की पहचान न कर पाने की समस्या"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"हरे-लाल रंग की पहचान न कर पाने की समस्या"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"नीला-हरा और पीला-लाल रंग न पहचान पाने की समस्या"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"स्क्रीन की रोशनी सामान्य लेवल से भी कम करने की सुविधा"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"स्क्रीन की रोशनी को सामान्य लेवल से और कम करें"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"स्क्रीन की रोशनी को सामान्य लेवल से और कम करने का शॉर्टकट"</string>
@@ -3990,30 +4034,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"स्टेटस बार पर सिस्टम और सूचनाओं के आइकॉन कंट्रोल करें"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"स्टेटस बार में असिस्टेंट एजेंट दिखाएं"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"असिस्टेंट एजेंट को स्टेटस बार में, टास्क की प्रोग्रेस और अपडेट दिखाने की अनुमति दें"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"सभी"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"सिर्फ़ अहम सूचनाएं"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"कोई नहीं"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"सभी सूचनाओं के आइकॉन दिखाएं"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"सिर्फ़ अहम सूचनाएं दिखाएं"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"किसी भी सूचना का आइकॉन न दिखाएं"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"सूचनाओं के आइकॉन"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"सिस्टम आइकॉन"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"बैटरी लेवल दिखाएं"</string>
-    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
-    <skip />
-    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"म्यूट करें"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"डिवाइस म्यूट होने पर सूचना दिखाएं"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"वाइब्रेशन"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"वाइब्रेशन मोड चालू होने पर दिखाएं"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"सूचनाओं की खास जानकारी"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"लंबे मैसेज के रीकैप तुरंत पाएं"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"सूचनाओं की खास जानकारी वाली सुविधा का इस्तेमाल करें"</string>
@@ -4479,27 +4512,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect सर्टिफ़िकेशन"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"सर्टिफ़ाइड है"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"सर्टिफ़ाइड नहीं है"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"इस डिवाइस ने Android के साथ काम करने से जुड़ा टेस्ट पास कर लिया है. इस पर Google और Play Store के ऐप्लिकेशन इस्तेमाल करना सुरक्षित है."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"आपका डिवाइस, Play Protect से सर्टिफ़ाइड नहीं है. इसलिए, ऐसा हो सकता है कि इसमें सुरक्षा से जुड़े खतरे हों."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"बिल्ड नंबर"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ज़्यादा लोगों के साथ शेयर किए गए बिल्ड"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ज़्यादातर लोग इस्तेमाल नहीं करते"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"आपके डिवाइस पर मौजूद Android वर्शन का इस्तेमाल कई अन्य डिवाइसों पर किया जा रहा है. ज़्यादा डिवाइसों पर इस्तेमाल होने वाले बिल्ड के सुरक्षित होने की संभावना ज़्यादा होती है."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"आपका यह Android वर्शन बहुत कम डिवाइसों में इस्तेमाल किया जा रहा है. ऐसा हाल ही में हुए सॉफ़्टवेयर अपडेट, कस्टम सॉफ़्टवेयर या आपके डिवाइस पर मौजूद पुराने वर्शन की वजह से हो सकता है. अपने Android वर्शन को अप-टू-डेट रखने के लिए, अपने डिवाइस को अपडेट करें."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"बूटलोडर"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"लॉक है"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"अनलॉक है"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"बूटलोडर लॉक होने पर, इस डिवाइस पर सिर्फ़ आधिकारिक और हस्ताक्षर किया गया ऑपरेटिंग सिस्टम लोड किया जा सकता है."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"बूटलोडर अनलॉक होने पर, ऑपरेटिंग सिस्टम के गैर-आधिकारिक वर्शन इंस्टॉल किए जा सकते हैं. ये स्टार्टअप के दौरान की जाने वाली सुरक्षा जांच को बाईपास कर देते हैं."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"बूट की स्थिति"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"पुष्टि हो गई"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"बूट की स्थिति \'पुष्टि होना\' का मतलब है कि आपके डिवाइस में आधिकारिक और असली ऑपरेटिंग सिस्टम इंस्टॉल है. यह सिस्टम की सेटिंग में बिना अनुमति के होने वाले बदलावों को रोकने में मदद करता है."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"खुद साइन किया हुआ"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"बूट की स्थिति \'खुद साइन होना\' का मतलब है कि ऑपरेटिंग सिस्टम को मैन्युफ़ैक्चरर की आधिकारिक कुंजी की बजाय, किसी कस्टम कुंजी से साइन किया गया है. इंस्टॉल किए गए आपके कस्टम सॉफ़्टवेयर के लिए यह सामान्य बात है, लेकिन अगर आपने खुद इसकी अनुमति नहीं दी है, तो इससे आपके डिवाइस को खतरा हो सकता है."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"पुष्टि नहीं हुई"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"बूट की स्थिति \'पुष्टि न होना\' का मतलब है कि आपके डिवाइस का बूटलोडर अनलॉक है. बूटलोडर अनलॉक होने पर, सिस्टम सॉफ़्टवेयर में बदलाव किया जा सकता है. इससे आपके डेटा के साथ छेड़छाड़ होने का खतरा बढ़ जाता है."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"फ़ेल हो गया"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"बूट की स्थिति \'फ़ेल होना\' का मतलब है कि आपके डिवाइस के सॉफ़्टवेयर में बदलाव किया गया है या उसके साथ छेड़छाड़ की गई है. ऐसा हो सकता है कि आपका डिवाइस सामान्य तरीके से चालू न हो या आपके डेटा को सुरक्षित न रख पाए."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"किसी दूसरे डिवाइस से पुष्टि करें"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"वेरिफ़ाइड बूट हैश"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"किसी दूसरे भरोसेमंद डिवाइस का इस्तेमाल करके, इस बात की दोबारा जांच की जा सकती है कि आपके Android डिवाइस का वर्शन असली है या नहीं."</string>
@@ -5759,7 +5810,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"क्विक सेटिंग के लिए डिवाइस को अनलॉक करना ज़रूरी है"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"किसी क्विक सेटिंग टाइल इस्तेमाल करने के लिए, आपको अपना डिवाइस अनलॉक करना होगा, ताकि बिना अनुमति के बदलाव न किए जा सकें. हालांकि, फ़्लैशलाइट के लिए ऐसा करना ज़रूरी नहीं है"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"बिना अनुमति के बदलावों को रोकने के लिए, वाई-फ़ाई, ब्लूटूथ, मोबाइल डेटा, और फ़्लाइट मोड का इस्तेमाल करने से पहले, आपको अपना डिवाइस अनलॉक करना होगा."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"कॉल के दौरान, मैसेज के ज़रिए बातचीत करें"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6250,23 +6301,31 @@
     <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"नाम"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हाल ही में इंस्टॉल किए गए"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"आज का कुल स्क्रीन टाइम"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ब्लॉक किए गए ऐप्लिकेशन (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"सभी ऐप्लिकेशन"</string>
-    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
-    <skip />
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# मिनट}one{# मिनट}other{# मिनट}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# घंटा}one{# घंटा}other{# घंटे}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ऐप्लिकेशन को अनुमति दें"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ब्लॉक किया गया"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"यह ऐप्लिकेशन, अब इस डिवाइस पर ब्लॉक कर दिया गया है. इसे देखा या इस्तेमाल नहीं किया जा सकता."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"अगर आपने इस ऐप्लिकेशन को ब्लॉक किया, तो हो सकता है कि Android और अन्य ऐप्लिकेशन ठीक से काम न करें. ध्यान रखें कि इस ऐप्लिकेशन को मिटाया नहीं जा सकता, क्योंकि यह आपके डिवाइस पर पहले से इंस्टॉल किया गया है. इसे ब्लॉक करने पर ऐप्लिकेशन बंद हो जाएगा और आपके डिवाइस पर नहीं दिखेगा."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ऐप्लिकेशन ब्लॉक करें"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"अभी नहीं"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ऐप्लिकेशन के बारे में जानकारी"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कॉन्टेंट के लिए फ़िल्टर"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइट फ़िल्टर, साइटें ब्लॉक करना, ब्राउज़र फ़िल्टर, अश्लील साइटें ब्लॉक करना, साइटें फ़िल्टर करना, खोज के नतीजे ब्लॉक करना, अश्लील कॉन्टेंट वाले खोज नतीजे फ़िल्टर करना, कॉन्टेंट से जुड़ी पाबंदियां"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटें"</string>
@@ -6457,12 +6516,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"सभी"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"लॉक किए गए"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"लॉक नहीं किए गए"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"सिम की सुरक्षा"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"इस डिवाइस से सिम निकालने पर, उसे अनलॉक करने के लिए पिन सेट किया जा सकता है"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"वापस जाएं, होम, हाल ही में इस्तेमाल किए गए ऐप्लिकेशन."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हाल ही में इस्तेमाल किए गए ऐप्लिकेशन, होम, वापस जाएं."</string>
 </resources>

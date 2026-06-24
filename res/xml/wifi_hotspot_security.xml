@@ -21,19 +21,19 @@
     android:title="@string/wifi_security"
     settings:searchable="false">
 
-    <com.android.settingslib.widget.SelectorWithWidgetPreference
+    <com.android.settingslib.RestrictedSelectorWithWidgetPreference
         android:key="wifi_hotspot_security_wpa3"
         android:title="@string/wifi_security_sae"/>
 
-    <com.android.settingslib.widget.SelectorWithWidgetPreference
+    <com.android.settingslib.RestrictedSelectorWithWidgetPreference
         android:key="wifi_hotspot_security_wpa2_wpa3"
         android:title="@string/wifi_security_psk_sae"/>
 
-    <com.android.settingslib.widget.SelectorWithWidgetPreference
+    <com.android.settingslib.RestrictedSelectorWithWidgetPreference
         android:key="wifi_hotspot_security_wpa2"
         android:title="@string/wifi_security_wpa2"/>
 
-    <com.android.settingslib.widget.SelectorWithWidgetPreference
+    <com.android.settingslib.RestrictedSelectorWithWidgetPreference
         android:key="wifi_hotspot_security_none"
         android:title="@string/wifi_security_none"/>
 
