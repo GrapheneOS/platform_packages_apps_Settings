@@ -9644,6 +9644,9 @@
     <!-- Summary for Status Bar entry in Notification settings [CHAR LIMIT=NONE] -->
     <string name="status_bar_settings_summary">Control system and notification icons on status bar</string>
 
+    <!-- Header for digital assistant section in Status Bar Settings [CHAR LIMIT=30] -->
+    <string name="digital_assistant_category">Digital assistant</string>
+
     <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] -->
     <string name="status_bar_agent_icon_title">Show assistant agent in status bar</string>
     <!-- Summary for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=NONE] -->
