@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"mètric, imperial, temperatura, alçada, pes, distància, Celsius, Fahrenheit, lliures, quilograms, kg, milles, quilòmetres, polzades, centímetres, metres, unitat"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"dígit, dígits, número, números, sistema de numeració"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"diumenge, dilluns, dimarts, dimecres, dijous, divendres, dissabte, primer dia"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"Preferències regionals"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Estableix preferències d\'unitats i de números"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Permet a les aplicacions conèixer les preferències regionals perquè puguin personalitzar la teva experiència."</string>
@@ -643,12 +645,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"Espai privat"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Mantén les aplicacions privades bloquejades i amagades"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Mantén les aplicacions privades en un espai separat que puguis amagar o bloquejar"</string>
-    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
-    <skip />
-    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
-    <skip />
-    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
-    <skip />
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"L\'administrador ha de permetre la creació d\'espais privats i no s\'ha d\'haver arribat al límit de creació de perfils"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"L\'administrador ha desactivat la creació d\'espais privats"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"S\'ha arribat al límit de creació d\'espais privats"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"Bloqueig d\'espai privat"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Pots desbloquejar l\'espai privat de la mateixa manera que desbloqueges el dispositiu, o triar un altre bloqueig"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Utilitza el bloqueig de pantalla del dispositiu"</string>
@@ -767,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Configuració del bloqueig de pantalla"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Opcions de bloqueig de pantalla"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Opcions de bloqueig de pantalla"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Desbloqueig amb confirmació automàtica"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Desbloqueja automàticament en introduir un PIN correcte de 6 dígits o més. Aquesta opció és una mica menys segura que tocar Retorn per confirmar."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Confirma el PIN correcte automàticament"</string>
@@ -1516,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"No es pot activar el bloqueig de SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"D\'acord"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancel·la"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Configuració de la protecció de la SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Sol·licita el PIN de la SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Sol·licita el PIN de l\'eSIM"</string>
@@ -1528,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Ara la teva SIM està protegida"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"La SIM està protegida amb un PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPots consultar el PIN en qualsevol moment a la configuració de protecció de la SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"No s\'ha pogut obtenir el PIN"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Sol·licita el PIN per utilitzar el telèfon"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN de la SIM gestionat per Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Sol·licita el PIN per utilitzar el telèfon"</string>
@@ -1549,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introdueix el PIN de la SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primera ranura de la targeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segona ranura de la targeta SIM"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"El PIN de la SIM s\'ha restablert al PIN anterior"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Utilitzar <xliff:g id="CARRIER">%1$s</xliff:g> per a dades mòbils?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Estàs utilitzant <xliff:g id="CARRIER2_0">%2$s</xliff:g> per a les dades mòbils. Si canvies a <xliff:g id="CARRIER1">%1$s</xliff:g>, ja no es farà servir <xliff:g id="CARRIER2_1">%2$s</xliff:g> per a les dades mòbils."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Utilitza <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1663,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Vols formatar aquesta <xliff:g id="NAME">^1</xliff:g>?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Cal formatar la teva <xliff:g id="NAME_0">^1</xliff:g> per poder-hi emmagatzemar aplicacions, fitxers i contingut multimèdia. \n\nEn fer-ho, s\'esborrarà el contingut actual de <xliff:g id="NAME_1">^2</xliff:g>. Per tal d\'evitar que es perdi contingut, fes-ne còpies de seguretat en un altre dispositiu o <xliff:g id="NAME_2">^3</xliff:g>."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Cal formatar aquesta <xliff:g id="NAME_0">^1</xliff:g> per emmagatzemar-hi fotos, vídeos, música i més. \n\nEn formatar-la, s\'esborrarà el contingut existent a <xliff:g id="NAME_1">^2</xliff:g>. Per tal d\'evitar que es perdi contingut, fes-ne una còpia de seguretat en una altra <xliff:g id="NAME_2">^3</xliff:g> o en un altre dispositiu."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"Dona format a aquest <xliff:g id="NAME">^1</xliff:g> per emmagatzemar-hi fitxers. \n\nEn formatar, se suprimiran tots els fitxers i s\'esborraran totes les particions. Crea una còpia de seguretat dels fitxers en una altra ubicació per no perdre\'ls."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"Formata (<xliff:g id="NAME">^1</xliff:g>)"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Vols transferir el contingut (<xliff:g id="NAME">^1</xliff:g>)?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"Durant la transferència:"</string>
@@ -2135,8 +2144,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"No tens permisos per canviar l\'idioma del dispositiu."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Eines"</string>
     <string name="system_language" msgid="1146762166579643257">"Idiomes del sistema"</string>
-    <!-- no translation found for phone_language (7740501685031145455) -->
-    <skip />
+    <string name="phone_language" msgid="7740501685031145455">"Idioma"</string>
     <string name="show_password" msgid="7101900779571040117">"Mostra les contrasenyes"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Mostra els caràcters breument mentre escrius"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Mostra les contrasenyes per a la pantalla tàctil"</string>
@@ -2608,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Millora el contrast del text"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"El text amb contorn ha substituït el text d\'alt contrast. Pots activar-lo a <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Ves a <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Text amb contorn"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Afegeix un fons blanc o negre al voltant del text per augmentar-ne el contrast"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Actualitza ampliació automàticament"</string>
@@ -2806,15 +2820,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Dreceres d\'accessibilitat"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Botó d\'accessibilitat, drecera de les tecles de volum"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Mostra a configuració ràpida"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Vermell-verd, percepció dèbil del verd"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Vermell-verd, percepció dèbil del vermell"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Blau-groc"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Escala de grisos"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intensitat"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"No està disponible per al mode d\'escala de grisos ni quan la correcció de color està desactivada"</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomalia"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalia"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalia"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Atenuació extra"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Atenuació extra de la pantalla"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Drecera de l\'atenuació extra"</string>
@@ -3992,30 +4036,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controla les icones del sistema i de les notificacions a la barra d\'estat"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Mostra l\'agent de l\'assistent a la barra d\'estat"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Permet que l\'agent de l\'assistent mostri el progrés i les actualitzacions de les tasques a la barra d\'estat"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tot"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Només amb prioritat"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Cap"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Mostra totes les icones de notificació"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Mostra només les notificacions prioritàries"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"No mostris cap icona de notificació"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Icones de notificació"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Icones del sistema"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Mostra el nivell de bateria"</string>
-    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
-    <skip />
-    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Silencia"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Mostra quan el dispositiu estigui silenciat"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibra"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Mostra quan el dispositiu estigui configurat perquè vibri"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Resums de les notificacions"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Obtén resums ràpids de missatges més llargs"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Utilitza resums de notificacions"</string>
@@ -4481,27 +4514,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificació de Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificada"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"No certificada"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Aquest dispositiu ha superat les proves de compatibilitat d\'Android i pot executar aplicacions de Google i de Play Store de manera segura."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"El dispositiu no està certificat per Play Protect i és possible que no estigui protegit contra les amenaces de seguretat."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Número de compilació"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribució àmplia"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"No s\'utilitza àmpliament"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"La versió d\'Android del teu dispositiu s\'utilitza en molts dispositius més. Les compilacions amb una distribució àmplia tenen més probabilitats de ser segures."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"La teva versió específica d\'Android no s\'utilitza en gaires dispositius més. Això es pot deure a actualitzacions de programari recents, a programari personalitzat o a una versió anterior al teu dispositiu. Actualitza el dispositiu per mantenir la versió d\'Android actualitzada."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloquejat"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Desbloquejat"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Un bootloader bloquejat garanteix que només es pugui carregar en aquest dispositiu el sistema operatiu oficial signat."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Un bootloader desbloquejat permet que s\'instal·lin versions no oficials de sistemes operatius, que eludeixen les comprovacions de seguretat que s\'utilitzen durant l\'inici."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Estat d\'inici"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verificat"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"L\'estat d\'inici Verificat indica un sistema operatiu oficial i sense modificacions que ajuda a prevenir canvis no autoritzats a la configuració."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Amb firma automàtica"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"L\'estat d\'inici Amb firma automàtica indica que el sistema operatiu s\'ha signat amb una clau personalitzada en lloc de la clau oficial del fabricant. Això sol passar amb el programari personalitzat que has instal·lat, però pot comportar riscos si no ho has autoritzat personalment."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Sense verificar"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Un estat d\'inici sense verificar suggereix que el bootloader del dispositiu està desbloquejat. Un bootloader desbloquejat permet que el programari del sistema es modifiqui i exposa les teves dades a un risc més elevat d\'amenaces de seguretat."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Error"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Un estat d\'inici fallit suggereix que el programari del dispositiu s\'ha modificat o manipulat. És possible que el dispositiu no s\'iniciï amb normalitat o que no protegeixi la seguretat de les teves dades."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifica amb un altre dispositiu"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valor resum d\'inici verificat"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Pots comprovar si la versió d\'Android és autèntica utilitzant un segon dispositiu de confiança."</string>
@@ -5761,7 +5812,8 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Requereix el desbloqueig per a la configuració ràpida"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"A fi d\'evitar canvis no autoritzats, has de desbloquejar el dispositiu per utilitzar qualsevol icona de configuració ràpida, excepte la llanterna"</string>
+    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
+    <skip />
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Utilitza text per comunicar-te durant una trucada"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6252,23 +6304,31 @@
     <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nom"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instal·lades fa poc"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Temps dedicat avui"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Bloquejades (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Totes les aplicacions"</string>
-    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
-    <skip />
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}other{# h}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permet l\'aplicació"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloquejada"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Aquesta aplicació ara està bloquejada en aquest dispositiu. No es pot veure ni utilitzar."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Si bloqueges aquesta aplicació, és possible que Android i altres aplicacions deixin de funcionar com és habitual. Tingues en compte que no pots suprimir aquesta aplicació perquè estava preinstal·lada en aquest dispositiu. Si la bloqueges, l\'aplicació es desactivarà i s\'amagarà al dispositiu."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Bloqueja l\'aplicació"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancel·la"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detalls de l\'aplicació"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtres de contingut web"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtres de llocs web, bloqueig de llocs web, filtres del navegador, bloqueig de llocs web explícits, filtració de llocs web, bloqueig de resultats de cerca, filtració de resultats de cerca explícits, restriccions de contingut"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Llocs web"</string>
@@ -6459,12 +6519,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Tot"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Bloquejades"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"No bloquejades"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"Seguretat de la SIM"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Pots requerir un PIN per desbloquejar la SIM quan es tregui d\'aquest dispositiu"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Enrere, Inici i Recents."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Inici i Enrere."</string>
 </resources>

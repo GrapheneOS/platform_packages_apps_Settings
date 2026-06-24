@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"метрическая система измерений, британская система измерений, температура, рост, вес, расстояние, по Цельсию, по Фаренгейту, фунты, килограммы, кг, мили, километры, дюймы, сантиметры, метры, единица измерения"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"цифра, цифры, число, числа, система нумерации"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"воскресенье, понедельник, вторник, среда, четверг, пятница, суббота, первый день"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"Региональные настройки"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Укажите предпочтительные единицы измерения и форматы отображения чисел"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Приложения используют эти параметры для персонализации."</string>
@@ -643,12 +645,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"Частное пространство"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"Приложения в частном пространстве скрыты и доступны только вам"</string>
     <string name="private_space_description" msgid="4059594203775816136">"Создайте отдельное пространство для личных приложений, которое можно скрыть или защитить с помощью блокировки."</string>
-    <!-- no translation found for private_space_authentication_precondition (5819811430104056727) -->
-    <skip />
-    <!-- no translation found for private_space_creation_disabled_by_admin (4460910375294068836) -->
-    <skip />
-    <!-- no translation found for private_space_creation_limit_reached (4333086823150384942) -->
-    <skip />
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"Администратору нужно разрешить создание частного пространства, а лимит на количество профилей не должен быть исчерпан"</string>
+    <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"Администратор запретил создавать частное пространство."</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"Вы исчерпали лимит на создание частных пространств."</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"Блокировка частного пространства"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Для личного пространства можно установить тот же способ разблокировки, который используется для экрана, или выбрать другой."</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Тот же способ разблокировки, что и на устройстве"</string>
@@ -767,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Настройки блокировки экрана"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Способы разблокировки экрана"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Способы разблокировки экрана"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Разблокировать с автоподтверждением"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Устройство разблокируется автоматически при вводе правильного PIN-кода из 6 и более цифр. Это чуть менее безопасно, чем подтверждение кнопкой ввода."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Автоматическое подтверждение верного PIN-кода"</string>
@@ -1516,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Не удалось включить блокировку SIM-карты."</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ОК"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Отмена"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Настройки защиты SIM-карты"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Запрашивать PIN-код для SIM-карты"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Запрашивать PIN-код для eSIM"</string>
@@ -1528,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM-карта защищена"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM-карта защищена PIN-кодом \"<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\".\n\nПосмотреть PIN-код можно в любое время в настройках защиты SIM-карты."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Не удалось получить PIN-код"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Для использования телефона нужен PIN-код"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-код SIM-карты управляется Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Для использования телефона нужен PIN-код"</string>
@@ -1549,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Введите PIN-код SIM-карты"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Первый слот для SIM-карты"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Второй слот для SIM-карты"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Для SIM-карты установлен прежний PIN-код."</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"Переключиться на оператора \"<xliff:g id="CARRIER">%1$s</xliff:g>\"?"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"Вы пользуетесь мобильным Интернетом в сети оператора \"<xliff:g id="CARRIER2_0">%2$s</xliff:g>\". После переключения на SIM-карту \"<xliff:g id="CARRIER1">%1$s</xliff:g>\" вы не сможете использовать мобильный Интернет оператора \"<xliff:g id="CARRIER2_1">%2$s</xliff:g>\"."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"Выбрать сеть оператора \"<xliff:g id="CARRIER">%1$s</xliff:g>\""</string>
@@ -1663,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"Отформатировать устройство \"<xliff:g id="NAME">^1</xliff:g>\"?"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"Чтобы хранить приложения и файлы, в том числе мультимедиа, на устройстве \"<xliff:g id="NAME_0">^1</xliff:g>\", его необходимо отформатировать.\n\nПри этом весь контент с устройства \"<xliff:g id="NAME_1">^2</xliff:g>\" будет удален. Скопируйте данные на ещё одно устройство \"<xliff:g id="NAME_2">^3</xliff:g>\" или на другой накопитель, чтобы не потерять их."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"Чтобы хранить фото, видео, музыку и файлы на устройстве \"<xliff:g id="NAME_0">^1</xliff:g>\", его необходимо отформатировать. \n\nПри этом все данные с устройства \"<xliff:g id="NAME_1">^2</xliff:g>\" будут удалены. Скопируйте их на другое устройство. Это может быть как <xliff:g id="NAME_2">^3</xliff:g>, так и что-то ещё."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"Отформатируйте устройство (<xliff:g id="NAME">^1</xliff:g>), чтобы хранить на нем файлы. \n\nПри форматировании все файлы и разделы будут удалены. Создайте резервные копии данных в другом месте, если не хотите потерять их."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"<xliff:g id="NAME">^1</xliff:g>: форматировать"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"Перенести на устройство \"<xliff:g id="NAME">^1</xliff:g>\"?"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"В процессе переноса:"</string>
@@ -2135,8 +2144,7 @@
     <string name="language_empty_list_user_restricted" msgid="8050367405839231863">"У вас нет прав на изменение языка."</string>
     <string name="input_assistance" msgid="3437568284144952104">"Инструменты"</string>
     <string name="system_language" msgid="1146762166579643257">"Языки системы"</string>
-    <!-- no translation found for phone_language (7740501685031145455) -->
-    <skip />
+    <string name="phone_language" msgid="7740501685031145455">"Язык"</string>
     <string name="show_password" msgid="7101900779571040117">"Показывать пароли"</string>
     <string name="show_password_summary" msgid="9025960283785111619">"Ненадолго показывать символы при вводе"</string>
     <string name="show_secrets_touch_title" msgid="84204071484216549">"Показывать пароли при вводе на сенсорном экране"</string>
@@ -2608,6 +2616,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Сделайте текст контрастнее"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Вместо контрастного текста теперь доступен текст с контуром. Включить его можно в приложении \"<xliff:g id="SETTINGS">%1$s</xliff:g>\"."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Открыть приложение \"<xliff:g id="SETTINGS">%1$s</xliff:g>\""</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Текст с контуром"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Добавлять к тексту черный или белый фон для большего контраста"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Сохранять масштаб"</string>
@@ -2804,15 +2818,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Быстрый доступ к специальным возможностям"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Кнопка специальных возможностей, кнопки регулировки громкости для быстрого доступа"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Показывать в быстрых настройках"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Красный и зеленый, слабое восприятие зеленого"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Красный и зеленый, слабое восприятие красного"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Синий и желтый"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Оттенки серого"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Интенсивность"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Недоступно, если выбран режим оттенков серого или отключена коррекция цвета."</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Дейтераномалия"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Протаномалия"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Тританомалия"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Дополнительное уменьшение яркости"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Дополнительно уменьшать яркость экрана"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Быстрый запуск дополнительного уменьшения яркости"</string>
@@ -3990,30 +4034,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Управление значками системы и уведомлений в строке состояния"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Показывать значок агента-помощника в строке состояния"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Разрешить агенту-помощнику показывать ход выполнения задач и обновления в строке состояния"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Все"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"Только важные"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Нет"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Показывать значки всех уведомлений"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Показывать значки только важных уведомлений"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"Не показывать значки уведомлений"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"Значки уведомлений"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Системные значки"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Показывать уровень заряда батареи"</string>
-    <!-- no translation found for mute_icon_title_status_bar (3473214880947118067) -->
-    <skip />
-    <!-- no translation found for mute_icon_summary_status_bar (2076728506031865078) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Отключить звук"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Показывать, когда на устройстве отключен звук"</string>
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Вибрация"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Показывать, когда включена вибрация"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Краткие пересказы уведомлений"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Получайте краткие пересказы длинных сообщений"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Краткие пересказы уведомлений"</string>
@@ -4479,27 +4512,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификация Play Защиты"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертифицировано"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Не сертифицировано"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"Это устройство прошло проверку на совместимость с Android. На нем можно безопасно запускать приложения от Google и из Google Play."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"Устройство не сертифицировано Play Защитой и может быть уязвимо для угроз безопасности."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Номер сборки"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко распространенная"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Не используется широко"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"Ваша версия Android используется на многих других устройствах. Широко распространенные сборки с большей вероятностью безопасны."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"Ваша версия Android используется на небольшом количестве устройств. Это может быть связано с нестандартной или более старой версией ПО на устройстве, а также недавними обновлениями. Установите последнюю версию Android."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Загрузчик операционной системы"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Заблокирован"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Разблокирован"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"Заблокированный загрузчик операционной системы позволяет загружать на устройство только официальную подписанную ОС."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"Разблокированный загрузчик операционной системы позволяет устанавливать неофициальные версии ОС, которые не проходят проверки безопасности при запуске."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Состояние загрузки"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Проверена"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"Это означает, что на устройстве установлена официальная версия ОС, защищенная от несанкционированных изменений настроек."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самоподписана"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"Это означает, что операционная система подписана пользовательским ключом, а не официальным ключом производителя. Пользовательское ПО может представлять угрозу, если вы не одобряли его установку."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Не проверена"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"Это означает, что загрузчик операционной системы разблокирован. Разблокированный загрузчик позволяет изменять системное ПО и может подвергнуть ваши данные повышенному риску."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Не удалась"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"Это означает, что ПО на устройстве изменено или взломано. Устройство может подвергать ваши данные риску или не запускаться в обычном режиме."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Подтверждение на другом устройстве"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш проверки при запуске"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Чтобы проверить, является ли ваша версия Android подлинной, используйте второе устройство."</string>
@@ -5761,7 +5812,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Требовать разблокировку экрана для доступа к быстрым настройкам"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"Чтобы никто не мог изменять быстрые настройки без вашего разрешения, для их использования (кроме фонарика) понадобится разблокировать устройство"</string>
+    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
+    <skip />
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Общайтесь с помощью текста во время звонка"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6252,23 +6304,31 @@
     <skip />
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Название"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Недавно установленные"</string>
-    <!-- no translation found for supervision_manage_all_apps_sort_by_time_spent_today (7283583173722765202) -->
-    <skip />
+    <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Время использования сегодня"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Заблокированные (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Все приложения"</string>
-    <!-- no translation found for supervision_app_limit_usage_summary_minutes (751012514710752381) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours (825175284867274901) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_usage_summary_hours_minutes (5164740824921995299) -->
-    <skip />
+    <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# мин.}one{# мин.}few{# мин.}many{# мин.}other{# мин.}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ч.}one{# ч.}few{# ч.}many{# ч.}other{# ч.}}"</string>
+    <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Одобрить"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Заблокировано"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Доступ к приложению теперь заблокирован на этом устройстве. Приложение нельзя увидеть или использовать."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Это может привести к некорректной работе системы Android и других приложений. Приложение установлено производителем, поэтому его нельзя удалить. После блокировки оно перестанет работать и будет скрыто."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Заблокировать"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Отмена"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"О приложении"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фильтры веб-контента"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фильтры сайтов, заблокировать сайты, фильтры браузера, заблокировать сайты для взрослых, отфильтровать сайты, заблокировать результаты поиска, отфильтровать результаты поиска для взрослых, ограничения на контент"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Сайты"</string>
@@ -6395,7 +6455,7 @@
     <string name="satellite_tile_prompt_notification_summary" msgid="1108842668552812176">"Добавьте параметр \"Спутник\" в быстрые настройки, чтобы легко получать информацию о спутниковой связи."</string>
     <string name="add_tile_action" msgid="5271301747196740442">"Добавить параметр"</string>
     <string name="satellite_tile_prompt_channel_title" msgid="5240494188833271282">"Информация о спутниковой связи"</string>
-    <string name="satellite_icon_text" msgid="1080385642493133372">"СПК"</string>
+    <string name="satellite_icon_text" msgid="1080385642493133372">"SAT"</string>
     <string name="satellite_apps_see_all_supported_apps_text" msgid="1053383406430986034">"Развернуть список поддерживаемых приложений"</string>
     <string name="satellite_apps_see_less_text" msgid="3776624493969066217">"Свернуть"</string>
     <string name="satellite_not_available_warning_title" msgid="3448838339621037508">"Спутниковая связь недоступна"</string>
@@ -6459,12 +6519,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Все"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Заблокировано"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Не заблокировано"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"Безопасность SIM-карты"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Вы можете установить PIN-код для разблокировки SIM-карты при ее извлечении"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Назад, Главный экран, Недавнее."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Недавнее, Главный экран, Назад."</string>
 </resources>

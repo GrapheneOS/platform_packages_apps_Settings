@@ -253,6 +253,8 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"سنجه، امپریال، دما، ارتفاع، وزن، مسافت، سلسیوس، فارنهایت، پوند، کیلوگرم، کیلو، مایل، کیلومتر، اینچ، سانتی‌متر، متر، واحد"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"رقم، ارقام، شماره، شماره‌ها، سیستم شماره‌گذاری"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"یکشنبه، دوشنبه، سه‌شنبه، چهارشنبه، پنج‌شنبه، جمعه، شنبه، روز اول"</string>
+    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
+    <skip />
     <string name="regional_preferences_title" msgid="4304567374498629528">"اولویت‌های منطقه‌ای"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"تنظیم اولویت‌های واحد و عدد"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"به برنامه‌ها اجازه می‌دهد اولویت‌های منطقه‌ای شما را بدانند تا بتوانند تجربه‌تان را شخصی‌سازی کنند."</string>
@@ -764,6 +766,12 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"تنظیمات قفل صفحه"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"گزینه‌های قفل صفحه"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"گزینه‌های قفل صفحه"</string>
+    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
+    <skip />
+    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
+    <skip />
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"تأیید خودکار قفل‌گشایی"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"اگر پین صحیح ۶ رقمی یا بیشتر وارد کنید، قفل به‌طور خودکار باز می‌شود. این ویژگی کمی ناامن‌تر از ضربه زدن روی «ورود» برای تأیید است."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"تأیید خودکار پین صحیح"</string>
@@ -1513,6 +1521,8 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"نمی‌توان قفل سیم‌کارت را روشن کرد"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"تأیید"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"لغو"</string>
+    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
+    <skip />
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"تنظیمات «محافظت از سیم‌کارت»"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"الزامی کردن پین سیم‌کارت"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"الزامی کردن پین سیم‌کارت داخلی"</string>
@@ -1525,6 +1535,10 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"اکنون از سیم‌کارتتان محافظت می‌شود"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"سیم‌کارتتان با پین <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> محافظت می‌شود.\n\nهمیشه می‌توانید پین را در تنظیمات «محافظت از سیم‌کارت» مشاهده کنید."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"پین دریافت نشد"</string>
+    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
+    <skip />
+    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
+    <skip />
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"درخواست کردن پین برای استفاده از تلفن"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏پین سیم‌کارت مدیریت‌شده توسط Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"برای استفاده از تلفن به پین نیاز است"</string>
@@ -1546,8 +1560,7 @@
     <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"پین سیم‌کارت را وارد کنید"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"جای سیم‌کارت اول"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"جای سیم‌کارت دوم"</string>
-    <!-- no translation found for sim_pin_reset_to_original_success (8846298655251634781) -->
-    <skip />
+    <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"پین سیم‌کارت به پین قبلی بازنشانی شد"</string>
     <string name="sim_change_data_title" msgid="4663239438584588847">"استفاده از <xliff:g id="CARRIER">%1$s</xliff:g> برای داده همراه؟"</string>
     <string name="sim_change_data_message" msgid="3046178883369645132">"برای داده تلفن همراه، از <xliff:g id="CARRIER2_0">%2$s</xliff:g> استفاده می‌کنید. اگر به <xliff:g id="CARRIER1">%1$s</xliff:g> جابه‌جا شوید، دیگر <xliff:g id="CARRIER2_1">%2$s</xliff:g> برای داده تلفن همراه استفاده نمی‌شود."</string>
     <string name="sim_change_data_ok" msgid="4922114750417276560">"استفاده از <xliff:g id="CARRIER">%1$s</xliff:g>"</string>
@@ -1660,8 +1673,7 @@
     <string name="storage_wizard_format_confirm_v2_title" msgid="6294104100437326067">"این <xliff:g id="NAME">^1</xliff:g> قالب‌بندی شود؟"</string>
     <string name="storage_wizard_format_confirm_v2_body" msgid="635958708974709506">"برای ذخیره کردن برنامه‌ها، فایل‌ها و رسانه باید این <xliff:g id="NAME_0">^1</xliff:g> قالب‌بندی شود. \n\nقالب‌بندی همه محتوای موجود در <xliff:g id="NAME_1">^2</xliff:g> را پاک می‌کند. برای جلوگیری از ازدست رفتن محتوا، در <xliff:g id="NAME_2">^3</xliff:g> یا دستگاهی دیگر از آن پشتیبان‌گیری کنید."</string>
     <string name="storage_wizard_format_confirm_v2_body_external" msgid="5810296966099830035">"برای ذخیره کردن عکس، ویدیو، موسیقی، و غیره این <xliff:g id="NAME_0">^1</xliff:g> باید قالب‌بندی شود. \n\nدرصورت قالب‌بندی، محتوای موجود در این <xliff:g id="NAME_1">^2</xliff:g> پاک خواهد شد. برای جلوگیری از ازدست دادن محتوا، آن را در <xliff:g id="NAME_2">^3</xliff:g> یا دستگاه دیگری پشتیبان‌گیری کنید."</string>
-    <!-- no translation found for storage_wizard_format_confirm_v3_body_external (8052429078930872767) -->
-    <skip />
+    <string name="storage_wizard_format_confirm_v3_body_external" msgid="8052429078930872767">"برای ذخیره کردن فایل‌ها، این <xliff:g id="NAME">^1</xliff:g> را قالب‌بندی کنید. \n\nبا قالب‌بندی، تمام فایل‌ها حذف و همه پارتیشن‌ها پاک‌سازی خواهند شد. از فایل‌هایتان در مکان دیگری پشتیبان‌گیری کنید تا آن‌ها را ازدست ندهید."</string>
     <string name="storage_wizard_format_confirm_v2_action" msgid="5718254101386377126">"قالب <xliff:g id="NAME">^1</xliff:g>"</string>
     <string name="storage_wizard_migrate_v2_title" msgid="3471564531564756698">"محتوا به <xliff:g id="NAME">^1</xliff:g> منتقل شود؟"</string>
     <string name="storage_wizard_migrate_v2_checklist" msgid="2618258869444553060">"درطول انتقال:"</string>
@@ -2142,7 +2154,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"این غلط‌یاب املا ممکن است بتواند همه متنی را که شما وارد می‌کنید از جمله، داده‌های شخصی مانند گذرواژه‌ها و شماره‌های کارت اعتباری را جمع‌آوری کند. این ویژگی توسط برنامه <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g> ارائه می‌شود. از این غلط‌یاب املا استفاده شود؟"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"تنظیمات"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"زبان"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"نشان دادن دکمه تغییردهنده صفحه‌کلید"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"نشان دادن دکمه تعویض صفحه‌کلید"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"هنگام انتخاب یک فیلد ورودی، اجازه دهید کلید تعویض صفحه‌کلید در نوار پیمایش نشان داده شود"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"برنامه‌های صفحه‌کلید"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"تنظیمات زبان و برنامه برای «<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>»"</string>
@@ -2203,7 +2215,7 @@
     <string name="mouse_keys_press_hold_summary" msgid="112969663769147732">"برای فشار دادن و نگه داشتن دکمه اصلی موشواره، از کلید «<xliff:g id="PRESS_HOLD_LABEL">%s</xliff:g>» استفاده کنید"</string>
     <string name="mouse_keys_release_summary" msgid="7209370896835993434">"برای رها کردن دکمه اصلی موشواره، از کلید «<xliff:g id="RELEASE_LABEL">%s</xliff:g>» استفاده کنید"</string>
     <string name="mouse_keys_toggle_scroll_summary" msgid="7492663135290108272">"‏برای روشن/خاموش کردن حالت پیمایش، از کلید «<xliff:g id="RELEASE_LABEL_1">%1$s</xliff:g>» استفاده کنید. با این کار، کلیدهای «‎<xliff:g id="RELEASE_LABEL_2">%2$s</xliff:g>» نما را به بالا، پایین، چپ، یا راست پیمایش می‌کنند"</string>
-    <string name="mouse_keys_release2_summary" msgid="5504548339731577210">"برای کلیک کردن با دکمه دوم موشواره، از کلید «<xliff:g id="RELEASE_2_LABEL">%s</xliff:g>» استفاده کنید"</string>
+    <string name="mouse_keys_release2_summary" msgid="5504548339731577210">"برای کلیک کردن روی دکمه ثانویه موشواره، از کلید «<xliff:g id="RELEASE_2_LABEL">%s</xliff:g>» استفاده کنید"</string>
     <string name="mouse_keys_acceleration_seekbar_title" msgid="2329098889930361504">"شتاب"</string>
     <string name="mouse_keys_acceleration_fast_icon_desc" msgid="4426188473271579794">"سریع"</string>
     <string name="mouse_keys_acceleration_slow_icon_desc" msgid="8370777074987200135">"آهسته"</string>
@@ -2606,6 +2618,12 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"بهبود کنتراست نوشتار"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"نوشتار حاشیه‌دار جایگزین نوشتار با کنتراست بالا شده است. می‌توانید آن را در <xliff:g id="SETTINGS">%1$s</xliff:g> روشن کنید."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"رفتن به «<xliff:g id="SETTINGS">%1$s</xliff:g>»"</string>
+    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
+    <skip />
+    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
+    <skip />
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"افزودن نوشتار حاشیه‌دار"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"برای افزایش کنتراست، پس‌زمینه‌ای سیاه یا سفید در اطراف نوشتار اضافه کنید"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"به‌روزرسانی خودکار درشت‌‌نمایی صفحه"</string>
@@ -2802,15 +2820,45 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"میان‌برهای دسترس‌پذیری"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"دکمه دسترس‌پذیری، میان‌بر کلیدهای میزان صدا"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"نمایش در تنظیمات سریع"</string>
+    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
+    <skip />
+    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
+    <skip />
+    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"قرمز-سبز، کوررنگی نسبی برای سبز"</string>
+    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"قرمز-سبز، کوررنگی نسبی برای قرمز"</string>
+    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"آبی-زرد"</string>
+    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
+    <skip />
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"سیاه‌وسفید"</string>
+    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
+    <skip />
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"شدت"</string>
+    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
+    <skip />
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"برای حالت سیاه‌وسفید یا زمانی که تصحیح رنگ غیرفعال است دردسترس نیست"</string>
+    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"سبزدشواربینی"</string>
+    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
+    <skip />
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"قرمزدشواربینی"</string>
+    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
+    <skip />
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"آبی‌دشواربینی"</string>
+    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
+    <skip />
+    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
+    <skip />
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"بسیار کم‌نور"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"بسیار کم‌نور کردن صفحه‌نمایش"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"میان‌بر «بسیار کم‌نور»"</string>
@@ -3988,28 +4036,19 @@
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"کنترل کردن نمادهای سیستم و اعلان در نوار وضعیت"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"نمایش نماینده دستیار در نوار وضعیت"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"به عامل دستیار اجازه دهید پیشرفت و به‌روزرسانی‌های تکلیف را در نوار وضعیت نمایش دهد"</string>
-    <!-- no translation found for status_bar_notification_icons_show_all (5154372195382798201) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent (6975412228123743355) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none (9208562166597915836) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_all_summary (7657814667987597765) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_hide_silent_summary (8458442813922883870) -->
-    <skip />
-    <!-- no translation found for status_bar_notification_icons_show_none_summary (7361303283275468051) -->
-    <skip />
-    <!-- no translation found for notification_icons_category (8289751970713488602) -->
-    <skip />
+    <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"همه"</string>
+    <string name="status_bar_notification_icons_hide_silent" msgid="6975412228123743355">"فقط اولویت‌دار"</string>
+    <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"هیچ‌کدام"</string>
+    <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"همه نمادهای اعلان نشان داده می‌شوند"</string>
+    <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"فقط اعلان‌های اولویت‌دار نشان داده می‌شوند"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"هیچ نماد اعلانی نشان داده نمی‌شود"</string>
+    <string name="notification_icons_category" msgid="8289751970713488602">"نمادهای اعلان"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"نمادهای سیستم"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"نشان دادن سطح باتری"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"صامت کردن"</string>
     <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"نشان دادن هنگام صامت بودن دستگاه"</string>
-    <!-- no translation found for vibrate_icon_title_status_bar (2705698561165945205) -->
-    <skip />
-    <!-- no translation found for vibrate_icon_summary_status_bar (4677246160848986381) -->
-    <skip />
+    <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"لرزش"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"نشان دادن وقتی که دستگاه روی «لرزش» تنظیم شده باشد"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"خلاصه‌های اعلان"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"دریافت خلاصه اجمالی از پیام‌های طولانی‌تر"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"استفاده از خلاصه‌های اعلان"</string>
@@ -4475,27 +4514,45 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"‏گواهینامه «سپر ایمنی Play»"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"دارای گواهی"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"بدون گواهی"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="3825347879593203251">"‏این دستگاه آزمایش سازگاری Android را گذرانده است و می‌تواند برنامه‌های Google و «فروشگاه Play» را به‌طور ایمن اجرا کند."</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="3893418335259776362">"‏دستگاهتان گواهینامه «سپر ایمنی Play» ندارد و ممکن است دربرابر تهدیدهای امنیتی از آن محافظت نشود."</string>
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
+    <skip />
+    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
+    <skip />
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"شماره ساخت"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"به‌طور گسترده توزیع شده است"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"به‌طور گسترده استفاده نمی‌شود"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5977164702399653913">"‏نسخه Android دستگاهتان در بسیاری از دستگاه‌های دیگر استفاده می‌شود. ساخت‌هایی که به‌طور گسترده توزیع می‌شوند احتمالاً ایمن‌تر هستند."</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="5458801176138942445">"‏نسخه خاص Android شما در دستگاه‌های زیادی استفاده نمی‌شود. این ممکن است به‌دلیل به‌روزرسانی‌های اخیر نرم‌افزار، نرم‌افزار سفارشی، یا نسخه قدیمی‌تر در دستگاهتان باشد. دستگاهتان را به‌روز کنید تا نسخه Android به‌روز بماند."</string>
+    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
+    <skip />
+    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
+    <skip />
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"قفل است"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"باز است"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="1048103944449927358">"‏‫bootloader قفل‌شده تضمین می‌کند که فقط سیستم‌عامل رسمی و امضاشده می‌تواند در این دستگاه بار شود."</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2502546675390237486">"‏‫bootloader قفل‌نشده اجازه می‌دهد نسخه‌های غیررسمی سیستم‌عامل نصب شوند، که این کار باعث دور زدن بررسی‌های امنیتی مورداستفاده درحین راه‌اندازی می‌شود."</string>
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
+    <skip />
+    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
+    <skip />
     <string name="abt_boot_state_title" msgid="3318728960268795934">"وضعیت راه‌اندازی"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"درستی‌سنجی‌شده"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="1729718553664114236">"وضعیت راه‌اندازی درستی‌سنجی‌شده نشان‌دهنده وجود سیستم‌عامل رسمی و دست‌نخورده است که به جلوگیری از تغییرات غیرمجاز در تنظیمات آن کمک می‌کند."</string>
+    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
+    <skip />
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"خودامضا"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="4995359435512134802">"وضعیت راه‌اندازی خودامضا نشان‌دهنده سیستم‌عاملی است که با کلید سفارشی امضا شده است، نه با کلید رسمی سازنده. این امر برای نرم‌افزارهای سفارشی که نصب کرده‌اید معمول است، اما اگر شخصاً آن را مجاز نکرده باشید ممکن است خطراتی ایجاد کند."</string>
+    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
+    <skip />
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"درستی‌سنجی‌نشده"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="1768691101379041194">"‏وضعیت راه‌اندازی درستی‌سنجی‌نشده نشان می‌دهد که قفل bootloader دستگاهتان باز شده است. باز بودن قفل bootloader اجازه می‌دهد نرم‌افزار سیستم دستکاری شود و داده‌های شما را دربرابر تهدیدهای امنیتی درمعرض خطر بیشتری قرار می‌دهد."</string>
+    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
+    <skip />
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ناموفق"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="5740834294206869756">"وضعیت راه‌اندازی ناموفق نشان می‌دهد که نرم‌افزار دستگاه شما تغییر کرده یا دستکاری شده است. دستگاهتان ممکن است به‌طور عادی راه‌اندازی نشود یا از داده‌هایتان به‌طور ایمن محافظت نکند."</string>
+    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
+    <skip />
+    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
+    <skip />
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"درستی‌سنجی کردن با دستگاهی دیگر"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"درهم‌کردن راه‌اندازی درستی‌سنجی‌شده"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"‏بااستفاده از دستگاه دوم معتمد می‌توانید دوباره‌سنجی کنید که نسخه Android شما اصیل است یا نه."</string>
@@ -5615,7 +5672,7 @@
     <string name="network_connection_errorstate_dialog_message" msgid="3360714322047603239">"مشکلی رخ داد. برنامه درخواست انتخاب دستگاه را لغو کرد."</string>
     <string name="network_connection_connect_successful" msgid="2587314077675642476">"اتصال برقرار شد"</string>
     <string name="network_connection_connect_failure" msgid="6803313816657494319">"اتصال برقرار نشد"</string>
-    <string name="network_connection_request_dialog_showall" msgid="6392059758456994944">"نمایش همه"</string>
+    <string name="network_connection_request_dialog_showall" msgid="6392059758456994944">"نشان دادن همه"</string>
     <string name="network_connection_searching_message" msgid="8521819623516926482">"درحال جستجوی دستگاه…"</string>
     <string name="network_connection_connecting_message" msgid="433189540877274889">"درحال متصل شدن به دستگاه…"</string>
     <string name="bluetooth_left_name" msgid="7440064067910080502">"چپ"</string>
@@ -5755,7 +5812,8 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>، <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"الزامی کردن قفل‌گشایی برای دسترسی به «تنظیمات فوری»"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="484455035899695387">"به‌منظور جلوگیری از تغییرات غیرمجاز، برای استفاده از همه کاشی‌های «تنظیمات فوری» به‌جز «چراغ قوه» باید قفل دستگاهتان را باز کنید"</string>
+    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
+    <skip />
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"از نوشتار برای برقراری ارتباط درحین تماس استفاده کنید"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6248,6 +6306,8 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"اخیراً نصب‌شده"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"زمان صرف‌شده امروز"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"مسدودشده (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
+    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
+    <skip />
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"همه برنامه‌ها"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{‫# دقیقه}one{‫# دقیقه}other{‫# دقیقه}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{‫# ساعت}one{‫# ساعت}other{‫# ساعت}}"</string>
@@ -6255,10 +6315,20 @@
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"اجازه دادن به برنامه"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"مسدودشده"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"این برنامه اکنون در این دستگاه مسدود شده است. امکان دیدن یا استفاده کردن از آن وجود ندارد."</string>
+    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
+    <skip />
+    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
+    <skip />
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"‏اگر این برنامه را مسدود کنید، ممکن است Android و سایر برنامه‌ها دیگر کارکرد موردانتظار را نداشته باشند. به‌خاطر داشته باشید نمی‌توانید این برنامه را حذف کنید، زیرا جزو برنامه‌های ازپیش نصب‌شده در این دستگاه است. این برنامه با مسدود کردن خاموش و در دستگاهتان پنهان می‌شود."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"مسدود کردن برنامه"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"لغو"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"جزئیات برنامه"</string>
+    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
+    <skip />
+    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
+    <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"فیلترهای محتوای وب"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"فیلترهای وب‌سایت، مسدود کردن سایت‌ها، فیلترهای مرورگر، مسدود کردن سایت‌های صریح، فیلتر کردن سایت‌ها، مسدود کردن نتایج جستجو، فیلتر کردن نتایج جستجوی صریح، محدودیت‌های محتوا"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"وب‌سایت‌ها"</string>
@@ -6449,12 +6519,38 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"همه"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"قفل‌شده"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"قفل‌نشده"</string>
-    <!-- no translation found for sim_security_category_title (4735020574255896556) -->
+    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
     <skip />
-    <!-- no translation found for sim_protection_preference_summary (4560901484823571675) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
     <skip />
-    <!-- no translation found for button_order_option_back_home_recents (1944111492644189255) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
     <skip />
-    <!-- no translation found for button_order_option_recents_home_back (8136695360162661917) -->
+    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
     <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
+    <skip />
+    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
+    <skip />
+    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
+    <skip />
+    <string name="sim_security_category_title" msgid="4735020574255896556">"امنیت سیم‌کارت"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"می‌توانید تعیین کنید که برای باز کردن قفل سیم‌کارت پس‌از خارج کردن آن از این دستگاه، به پین نیاز باشد"</string>
+    <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"برگشتن، صفحه اصلی، موارد اخیر."</string>
+    <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"موارد اخیر، صفحه اصلی، برگشتن."</string>
 </resources>
