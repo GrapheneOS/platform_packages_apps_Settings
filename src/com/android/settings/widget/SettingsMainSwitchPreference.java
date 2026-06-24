@@ -21,6 +21,7 @@ import static com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import android.app.admin.EnforcingAdmin;
 import android.content.Context;
 import android.util.AttributeSet;
+import android.view.View;
 import android.widget.CompoundButton;
 import android.widget.CompoundButton.OnCheckedChangeListener;
 
@@ -274,6 +275,8 @@ public class SettingsMainSwitchPreference extends TwoStatePreference implements
             // will be the only focusable view for the Main Switch Bar to avoid
             // duplicate a11y focus.
             mMainSwitchBar.setFocusable(false);
+            mMainSwitchBar.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+            mMainSwitchBar.setScreenReaderFocusable(false);
         }
     }
 
