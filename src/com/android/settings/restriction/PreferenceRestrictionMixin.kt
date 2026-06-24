@@ -16,6 +16,10 @@
 
 package com.android.settings.restriction
 
+import android.app.admin.DevicePolicyManager
+import android.app.admin.EnforcingAdmin
+import android.app.admin.PolicyIdentifier
+import android.app.admin.flags.Flags
 import android.content.Context
 import android.os.UserHandle
 import android.os.UserManager
@@ -34,13 +38,23 @@ interface PreferenceRestrictionMixin : PreferenceRestrictionProvider {
      */
     val restrictionKeys: Array<String>
 
+    /**
+     * Policy identifiers for restriction.
+     *
+     * Preference is restricted when **ANY** policy in the list is restricted.
+     */
+    val restrictionPolicyIdentifiers: List<PolicyIdentifier<*>>
+        get() = emptyList()
+
     val useAdminDisabledSummary: Boolean
         get() = false
 
     @CallSuper fun isEnabled(context: Context) = !context.hasBaseUserRestriction(restrictionKeys)
 
     override fun isRestricted(context: Context) =
-        context.getRestrictionEnforcedAdmin(restrictionKeys) != null
+        context.getRestrictionEnforcedAdmin(restrictionKeys) != null ||
+            (Flags.policyStreamlining() &&
+                context.getPolicyEnforcingAdmin(restrictionPolicyIdentifiers) != null)
 }
 
 /** Returns the admin that has enforced restriction on given keys. */
@@ -56,4 +70,19 @@ fun Context.hasBaseUserRestriction(restrictionKeys: Array<String>): Boolean {
     val userManager = getSystemService(UserManager::class.java) ?: return false
     val userHandle = UserHandle.of(UserHandle.myUserId())
     return restrictionKeys.any { userManager.hasBaseUserRestriction(it, userHandle) }
+}
+
+/** Returns the admin that has enforced restriction on given policy identifiers. */
+fun Context.getPolicyEnforcingAdmin(policyIdentifiers: List<PolicyIdentifier<*>>): EnforcingAdmin? {
+    if (policyIdentifiers.isEmpty()) return null
+
+    val dpm = getSystemService(DevicePolicyManager::class.java) ?: return null
+    return policyIdentifiers.firstNotNullOfOrNull { policyId ->
+        val info = dpm.getEnforcingAdminsForPolicy(policyId.id, UserHandle.myUserId())
+        if (!info.allAdmins.isEmpty() && !info.isOnlyEnforcedBySystem) {
+            info.mostImportantEnforcingAdmin
+        } else {
+            null
+        }
+    }
 }
