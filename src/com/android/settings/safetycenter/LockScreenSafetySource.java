@@ -34,8 +34,6 @@ import android.safetycenter.SafetySourceStatus;
 import com.android.settings.R;
 import com.android.settings.flags.Flags;
 import com.android.settings.security.ScreenLockPreferenceDetailsUtils;
-import com.android.settingslib.RestrictedLockUtils;
-import com.android.settingslib.RestrictedLockUtilsInternal;
 
 /** Lock Screen Safety Source for Safety Center. */
 public final class LockScreenSafetySource {
@@ -77,11 +75,13 @@ public final class LockScreenSafetySource {
                         screenLockPreferenceDetailsUtils.getLaunchChooseLockGenericFragmentIntent(
                                 SettingsEnums.SAFETY_CENTER),
                         REQUEST_CODE_SCREEN_LOCK);
-        final boolean lockScreenAllowedByAdmin = isLockScreenAllowedByAdmin(context,
-                screenLockPreferenceDetailsUtils);
-        final boolean isLockPatternSecure = screenLockPreferenceDetailsUtils.isLockPatternSecure();
+        final int userId = UserHandle.myUserId();
+        final boolean lockScreenUnrestrictedByAdmin = screenLockPreferenceDetailsUtils
+                .isLockScreenUnrestrictedByAdmin(userId);
+        final boolean isLockPatternSecure = screenLockPreferenceDetailsUtils
+                .isLockPatternSecure(userId);
         final int severityLevel;
-        if (!lockScreenAllowedByAdmin) {
+        if (!lockScreenUnrestrictedByAdmin) {
             severityLevel = SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED;
         } else if (isLockPatternSecure) {
             severityLevel = SafetySourceData.SEVERITY_LEVEL_INFORMATION;
@@ -94,16 +94,16 @@ public final class LockScreenSafetySource {
         final SafetySourceStatus status =
                 new SafetySourceStatus.Builder(
                                 context.getString(R.string.unlock_set_unlock_launch_picker_title),
-                                lockScreenAllowedByAdmin
+                                lockScreenUnrestrictedByAdmin
                                         ? getScreenLockSummary(screenLockPreferenceDetailsUtils)
                                         : context.getString(R.string.disabled_by_policy_title),
                                 severityLevel)
-                        .setPendingIntent(lockScreenAllowedByAdmin ? pendingIntent : null)
-                        .setEnabled(lockScreenAllowedByAdmin)
+                        .setPendingIntent(lockScreenUnrestrictedByAdmin ? pendingIntent : null)
+                        .setEnabled(lockScreenUnrestrictedByAdmin)
                         .build();
         final SafetySourceData.Builder safetySourceDataBuilder =
                 new SafetySourceData.Builder().setStatus(status);
-        if (lockScreenAllowedByAdmin && !isLockPatternSecure) {
+        if (screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(userId)) {
             final PendingIntent issuePendingIntent =
                     createPendingIntent(
                             context,
@@ -120,18 +120,8 @@ public final class LockScreenSafetySource {
                 .setSafetySourceData(context, SAFETY_SOURCE_ID, safetySourceData, safetyEvent);
     }
 
-    private static boolean isLockScreenAllowedByAdmin(Context context,
-            ScreenLockPreferenceDetailsUtils screenLockPreferenceDetailsUtils) {
-        final int userId = UserHandle.myUserId();
-        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
-            return screenLockPreferenceDetailsUtils.getPasswordQualityManagedEnforcingAdmin(userId)
-                    == null;
-        } else {
-            final RestrictedLockUtils.EnforcedAdmin admin =
-                    RestrictedLockUtilsInternal.checkIfPasswordQualityIsSet(context, userId);
-            return !screenLockPreferenceDetailsUtils.isPasswordQualityManaged(userId, admin);
-        }
-    }
+
+
 
     private static String getScreenLockSummary(
             ScreenLockPreferenceDetailsUtils screenLockPreferenceDetailsUtils) {

@@ -33,8 +33,10 @@ import com.android.settings.biometrics.ParentalControlsUtils;
 import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedLockUtilsInternal;
+import androidx.annotation.Keep;
 
 /** Utilities for face details shared between Security Settings and Safety Center. */
+@Keep
 public class FaceStatusUtils {
 
     private final int mUserId;

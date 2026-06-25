@@ -33,8 +33,10 @@ import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.utils.StringUtil;
+import androidx.annotation.Keep;
 
 /** Utilities for fingerprint details shared between Security Settings and Safety Center. */
+@Keep
 public class FingerprintStatusUtils {
 
     private final int mUserId;

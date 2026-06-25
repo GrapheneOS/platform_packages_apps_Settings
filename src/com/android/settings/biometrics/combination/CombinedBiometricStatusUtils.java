@@ -31,10 +31,12 @@ import com.android.settings.Utils;
 import com.android.settings.biometrics.ParentalControlsUtils;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.utils.StringUtil;
+import androidx.annotation.Keep;
 
 /**
  * Utilities for combined biometric details shared between Security Settings and Safety Center.
  */
+@Keep
 public class CombinedBiometricStatusUtils {
 
     /**

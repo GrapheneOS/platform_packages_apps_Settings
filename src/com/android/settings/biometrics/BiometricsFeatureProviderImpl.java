@@ -16,22 +16,45 @@
 
 package com.android.settings.biometrics;
 
+import android.content.Context;
 import android.safetycenter.SafetySourceIssue;
 
 import androidx.annotation.NonNull;
+import com.android.settings.flags.Flags;
 import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.biometrics.metrics.BiometricsLogger;
 
+/**
+ * Implementation of BiometricsFeatureProvider for AOSP.
+ */
 public class BiometricsFeatureProviderImpl implements BiometricsFeatureProvider {
+
+    private final BiometricsSafetySourceIssueController mController;
+
+    public BiometricsFeatureProviderImpl(@NonNull Context context) {
+        this(context, new BiometricsSafetySourceIssueController(context));
+    }
+
+    @VisibleForTesting
+    public BiometricsFeatureProviderImpl(@NonNull Context context,
+            @NonNull BiometricsSafetySourceIssueController controller) {
+        mController = controller;
+    }
+
     @Nullable
     @Override
     public SafetySourceIssue getSafetySourceIssue(@NonNull String sourceId) {
-        return null;
+        if (!Flags.biometricsNudge()) {
+            return null;
+        }
+        return mController.getSafetySourceIssue(sourceId);
     }
 
     @Override
-    public void notifySafetyIssueActionLaunched() {}
+    public void notifySafetyIssueActionLaunched() {
+    }
 
     @Nullable
     @Override

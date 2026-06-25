@@ -36,6 +36,7 @@ import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment;
 import com.android.settingslib.RestrictedLockUtils;
+import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.transition.SettingsTransitionHelper;
 
 /**
@@ -110,11 +111,39 @@ public class ScreenLockPreferenceDetailsUtils {
                 userId).getMostImportantEnforcingAdmin();
     }
 
+
     /**
      * Returns whether the lock pattern is secure.
      */
     public boolean isLockPatternSecure() {
-        return mLockPatternUtils != null && mLockPatternUtils.isSecure(mUserId);
+        return isLockPatternSecure(mUserId);
+    }
+
+    /**
+     * Returns whether the lock pattern is secure for the given user.
+     */
+    public boolean isLockPatternSecure(int userId) {
+        return mLockPatternUtils != null && mLockPatternUtils.isSecure(userId);
+    }
+
+    /**
+     * Returns whether the lock screen is unrestricted by admin for the given user.
+     */
+    public boolean isLockScreenUnrestrictedByAdmin(int userId) {
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
+            return getPasswordQualityManagedEnforcingAdmin(userId) == null;
+        } else {
+            final RestrictedLockUtils.EnforcedAdmin admin =
+                    RestrictedLockUtilsInternal.checkIfPasswordQualityIsSet(mContext, userId);
+            return !isPasswordQualityManaged(userId, admin);
+        }
+    }
+
+    /**
+     * Returns whether the user is eligible for the "No Screen Lock" safety issue.
+     */
+    public boolean isEligibleForScreenLockSafetyIssue(int userId) {
+        return isLockScreenUnrestrictedByAdmin(userId) && !isLockPatternSecure(userId);
     }
 
     /**
