@@ -258,6 +258,13 @@
     <!-- Material theme for the pages containing TabLayout and ViewPager -->
     <style name="Theme.TabTheme" parent="@style/Theme.MaterialComponents.DayNight">
         <item name="colorPrimary">@*android:color/edge_effect_device_default_light</item>
+        <item name="android:theme" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@style/Theme.TabTheme.FocusRings</item>
+    </style>
+
+    <style name="Theme.TabTheme.FocusRings" parent="@style/Theme.MaterialComponents.DayNight.FocusRings">
+        <item name="focusRingsOuterStrokeColor">@color/settingslib_materialColorSecondary</item>
+        <item name="focusRingsInnerStrokeColor">@color/settingslib_materialColorOnSecondary</item>
+        <item name="focusRingsRadius">@dimen/settingslib_expressive_radius_full</item>
     </style>
 
     <style name="Theme.CollapsingToolbar.Settings" parent="@style/Theme.MaterialComponents.DayNight">
