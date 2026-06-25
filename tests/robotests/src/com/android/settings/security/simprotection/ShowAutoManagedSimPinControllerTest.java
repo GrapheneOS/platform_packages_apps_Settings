@@ -38,6 +38,8 @@ import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
+import com.android.settings.security.simprotection.model.ShowAutoManagedSimPinViewModel;
+
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -56,6 +58,7 @@ public class ShowAutoManagedSimPinControllerTest {
     @Mock private TelephonyManager mTelephonyManager;
     @Mock private SubscriptionManager mSubscriptionManager;
     @Mock private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
+    @Mock private ShowAutoManagedSimPinViewModel mViewModel;
     private Context mContext;
     private final int mSubscriptionId = 1234;
 
@@ -68,8 +71,8 @@ public class ShowAutoManagedSimPinControllerTest {
 
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
-        when(mContext.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE)).thenReturn(
-                mSubscriptionManager);
+        when(mContext.getSystemService(Context.TELEPHONY_SUBSCRIPTION_SERVICE))
+                .thenReturn(mSubscriptionManager);
 
         SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder();
         builder.setId(mSubscriptionId);
@@ -92,6 +95,8 @@ public class ShowAutoManagedSimPinControllerTest {
 
         mController = new ShowAutoManagedSimPinController(mContext, "key");
         mController.init(0, null);
+
+        ReflectionHelpers.setField(mController, "mViewModel", mViewModel);
     }
 
     @Test
@@ -132,13 +137,14 @@ public class ShowAutoManagedSimPinControllerTest {
 
         mController.showPinDialog(newSubId);
 
-        // Verify the authentication dialog is triggered
-        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(
-                callbackCaptor.capture());
+        verify(mViewModel).startFlow();
+        ReflectionHelpers.callInstanceMethod(mController, "showAuthenticationDialog");
 
-        // Trigger authentication success and verify that it proceeds using the new sub ID
+        verify(mAutoManagedSimPinHelper)
+                .showAuthenticationPromptForCallback(callbackCaptor.capture());
+        // Trigger authentication success and verify that the Controller loops back to the ViewModel
         callbackCaptor.getValue().onAuthenticationSucceeded(null);
-        verify(mTelephonyManager).createForSubscriptionId(newSubId);
+        verify(mViewModel).handleAuthenticationSuccess(newSubId);
     }
 
     @Test
@@ -148,6 +154,9 @@ public class ShowAutoManagedSimPinControllerTest {
         int invalidSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
 
         mController.showPinDialog(invalidSubId);
+
+        verify(mViewModel).startFlow();
+        ReflectionHelpers.callInstanceMethod(mController, "showAuthenticationDialog");
 
         // Verify that the helper is not called for invalid subscription IDs
         verify(mAutoManagedSimPinHelper, never()).showAuthenticationPromptForCallback(any());

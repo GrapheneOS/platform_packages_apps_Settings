@@ -83,4 +83,7 @@ public abstract sealed class ActionRequest {
             return mGeneratedPin;
         }
     }
+
+    /** Action to indicate failure in fetching the platform-managed PIN. */
+    public static final class ShowFetchPinErrorDialog extends ActionRequest {}
 }
