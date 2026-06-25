@@ -32,6 +32,7 @@ import androidx.preference.Preference;
 import androidx.preference.SwitchPreferenceCompat;
 
 import com.android.settings.R;
+import com.android.settings.bluetooth.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
@@ -67,7 +68,7 @@ public abstract class HearingDeviceAudioRoutingBaseSwitchPreferenceController ex
         this(context, preferenceKey,
                 new HearingAidAudioRoutingHelper(context),
                 Executors.newSingleThreadExecutor(),
-                LocalBluetoothManager.getInstance(context, /* onInitCallback= */ null));
+                Utils.getLocalBtManager(context));
     }
 
     @VisibleForTesting
