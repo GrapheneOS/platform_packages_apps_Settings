@@ -34,12 +34,18 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.any
 import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.anyString
 import org.mockito.Mock
 import org.mockito.Mockito.`when`
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.spy
 import org.mockito.MockitoAnnotations
+import java.time.Clock
+import java.time.Duration
+import java.time.Instant
+import java.time.ZoneId
 
 @RunWith(AndroidJUnit4::class)
 class BiometricsSafetySourceIssueControllerTest {
@@ -54,13 +60,22 @@ class BiometricsSafetySourceIssueControllerTest {
     @Mock
     private lateinit var userManager: UserManager
     @Mock
+    private lateinit var userContext: Context
+    @Mock
     private lateinit var screenLockPreferenceDetailsUtils: ScreenLockPreferenceDetailsUtils
+    @Mock
+    private lateinit var clock: Clock
 
     private lateinit var controller: BiometricsSafetySourceIssueController
+
+    private var currentTime = 1000000000000L // fixed epoch millis for test isolation
 
     @Before
     fun setUp() {
         MockitoAnnotations.initMocks(this)
+
+        `when`(clock.instant()).thenAnswer { Instant.ofEpochMilli(currentTime) }
+        `when`(clock.zone).thenReturn(ZoneId.systemDefault())
 
         context = spy(ApplicationProvider.getApplicationContext<Context>())
 
@@ -70,8 +85,22 @@ class BiometricsSafetySourceIssueControllerTest {
         doReturn(faceManager).`when`(context).getSystemService(Context.FACE_SERVICE)
         doReturn(userManager).`when`(context).getSystemService(Context.USER_SERVICE)
 
+        // Use doReturn for spy context stubbing
+        doReturn(userContext).`when`(context).createContextAsUser(any(), anyInt())
+
+        `when`(userContext.getSharedPreferences(anyString(), anyInt())).thenAnswer { invocation ->
+            context.getSharedPreferences(
+                invocation.getArgument(0) as String,
+                invocation.getArgument(1) as Int
+            )
+        }
+
+        // Clear SharedPreferences to ensure test isolation using the spy context
+        context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+            .edit().clear().commit()
+
         `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt())).thenReturn(false)
-        controller = BiometricsSafetySourceIssueController(context, screenLockPreferenceDetailsUtils)
+        controller = BiometricsSafetySourceIssueController(context, screenLockPreferenceDetailsUtils, clock)
     }
 
     private fun setupHardware(fingerprint: Boolean, face: Boolean) {
@@ -258,11 +287,103 @@ class BiometricsSafetySourceIssueControllerTest {
     }
 
     @Test
-    fun getIssue_eligibleForScreenLockSafetyIssue_returnsNull() {
+    fun getIssue_dismissedWithin30Days_returnsActiveIssue() {
         setupHardware(true, true)
         setupEnrollment(false, false)
-        // Mock that the user IS eligible for screen lock safety issue (e.g. no screen lock)
-        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt())).thenReturn(true)
+
+        // Simulate dismissal 10 days ago (snooze active)
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        val dismissTime = currentTime - Duration.ofDays(10).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime).apply()
+
+        // Call should return the active issue (not null) to let SC manage state
+        val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
+        assertThat(issue).isNotNull()
+
+        // Preference should remain intact
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(dismissTime)
+    }
+
+    @Test
+    fun isSnoozeExpired_snoozeActive_returnsFalseAndKeepsPref() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        val dismissTime = currentTime - Duration.ofDays(10).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime).apply()
+
+        val expired = controller.isSnoozeExpired()
+
+        assertThat(expired).isFalse()
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(dismissTime)
+    }
+
+    @Test
+    fun isSnoozeExpired_snoozeExpired_returnsTrueAndKeepsPref() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        val dismissTime = currentTime - Duration.ofDays(31).toMillis()
+        prefs.edit().putLong("last_dismiss_time", dismissTime).apply()
+
+        val expired = controller.isSnoozeExpired()
+
+        assertThat(expired).isTrue()
+        // Pure query: preference should remain intact!
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(dismissTime)
+    }
+
+    @Test
+    fun clearSnoozeState_clearsPreference() {
+        val prefs = context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+        prefs.edit().putLong("last_dismiss_time", currentTime).apply()
+
+        controller.clearSnoozeState()
+
+        assertThat(prefs.getLong("last_dismiss_time", 0L)).isEqualTo(0L)
+    }
+
+    @Test
+    fun isSnoozeExpired_notDismissed_returnsFalse() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+
+        val expired = controller.isSnoozeExpired()
+
+        assertThat(expired).isFalse()
+    }
+
+    @Test
+    fun handleDismiss_writesTimestampToSharedPreferences() {
+        val userId = Process.myUserHandle().identifier
+
+        // Verify initially empty
+        val initialTime = context.getSharedPreferences(
+            "BiometricSafetyIssue",
+            Context.MODE_PRIVATE
+        )
+            .getLong("last_dismiss_time", 0L)
+        assertThat(initialTime).isEqualTo(0L)
+
+        // Trigger dismiss passing our mock clock!
+        BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
+
+        // Verify exact mock timestamp is written!
+        val dismissTime = context.getSharedPreferences(
+            "BiometricSafetyIssue",
+            Context.MODE_PRIVATE
+        )
+            .getLong("last_dismiss_time", 0L)
+        assertThat(dismissTime).isEqualTo(currentTime)
+    }
+
+    @Test
+    fun getIssue_workProfile_returnsNull() {
+        setupHardware(true, true)
+        setupEnrollment(false, false)
+        `when`(userManager.isManagedProfile(anyInt())).thenReturn(true)
 
         assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
             .isNull()
@@ -271,10 +392,10 @@ class BiometricsSafetySourceIssueControllerTest {
     }
 
     @Test
-    fun getIssue_workProfile_returnsNull() {
+    fun getIssue_eligibleForScreenLockSafetyIssue_returnsNull() {
         setupHardware(true, true)
         setupEnrollment(false, false)
-        `when`(userManager.isManagedProfile(anyInt())).thenReturn(true)
+        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt())).thenReturn(true)
 
         assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
             .isNull()

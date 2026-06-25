@@ -23,14 +23,19 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.PendingIntent;
 import android.app.admin.DevicePolicyManager;
+import android.safetycenter.SafetySourceIssue;
+import com.android.settings.biometrics.BiometricsFeatureProvider;
 import android.app.supervision.SupervisionManager;
 import android.content.ComponentName;
 import android.content.Context;
@@ -415,6 +420,103 @@ public class FingerprintSafetySourceTest {
         SafetySourceStatus safetySourceStatus = captor.getValue().getStatus();
         assertThat(safetySourceStatus.getSeverityLevel()).isEqualTo(
                 SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED);
+    }
+
+    @Test
+    @RequiresFlagsEnabled({Flags.FLAG_BIOMETRICS_ONBOARDING_EDUCATION, Flags.FLAG_BIOMETRICS_NUDGE})
+    public void setSafetySourceData_nudgeOn_userSecure_proactivelyClearsSnooze() {
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+        // Mock fingerprint to be enrolled so that BiometricUtils.isBiometricsSecure returns true
+        // (secure user)
+        when(mFingerprintManager.hasEnrolledFingerprints(anyInt())).thenReturn(true);
+
+        // Mock provider to return null issue (user is secure)
+        BiometricsFeatureProvider provider =
+                FakeFeatureFactory.setupForTest().mBiometricsFeatureProvider;
+        when(provider.getSafetySourceIssue(
+                FingerprintSafetySource.SAFETY_SOURCE_ID)).thenReturn(null);
+
+        FingerprintSafetySource.setSafetySourceData(
+                mApplicationContext, EVENT_SOURCE_STATE_CHANGED);
+
+        // Verify we proactively clear the snooze state!
+        verify(provider).clearSnoozeState();
+    }
+
+    @Test
+    @RequiresFlagsEnabled({Flags.FLAG_BIOMETRICS_ONBOARDING_EDUCATION, Flags.FLAG_BIOMETRICS_NUDGE})
+    public void setSafetySourceData_nudgeOn_userInsecure_snoozeActive_continuesSendingIssue() {
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+
+        // Mock provider to return an active issue (must contain at least 1 action)
+        BiometricsFeatureProvider provider =
+                FakeFeatureFactory.setupForTest().mBiometricsFeatureProvider;
+        PendingIntent pendingIntent = PendingIntent.getActivity(mApplicationContext, 0,
+                new Intent(), PendingIntent.FLAG_IMMUTABLE);
+        SafetySourceIssue.Action action = new SafetySourceIssue.Action.Builder(
+                "action_id", "label", pendingIntent).build();
+        SafetySourceIssue issue = new SafetySourceIssue.Builder("id", "title", "summary",
+                SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION, "type")
+                .addAction(action)
+                .build();
+        when(provider.getSafetySourceIssue(
+                FingerprintSafetySource.SAFETY_SOURCE_ID)).thenReturn(issue);
+
+        // Mock snooze is active (not expired)
+        when(provider.isSnoozeExpired()).thenReturn(false);
+
+        FingerprintSafetySource.setSafetySourceData(
+                mApplicationContext, EVENT_SOURCE_STATE_CHANGED);
+
+        // Verify we do NOT clear snooze or call reset, but we still send the active issue
+        verify(provider, never()).clearSnoozeState();
+        ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
+        verify(mSafetyCenterManagerWrapper).setSafetySourceData(any(),
+                eq(FingerprintSafetySource.SAFETY_SOURCE_ID), captor.capture(), any());
+        assertThat(captor.getValue().getIssues()).contains(issue);
+    }
+
+    @Test
+    @RequiresFlagsEnabled({Flags.FLAG_BIOMETRICS_ONBOARDING_EDUCATION, Flags.FLAG_BIOMETRICS_NUDGE})
+    public void setSafetySourceData_nudgeOn_userInsecure_snoozeExpired_clearsSnoozeAndResetsSC() {
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mFingerprintManager.isHardwareDetected()).thenReturn(true);
+
+        // Mock provider to return an active issue (must contain at least 1 action)
+        BiometricsFeatureProvider provider =
+                FakeFeatureFactory.setupForTest().mBiometricsFeatureProvider;
+        PendingIntent pendingIntent = PendingIntent.getActivity(mApplicationContext, 0,
+                new Intent(), PendingIntent.FLAG_IMMUTABLE);
+        SafetySourceIssue.Action action = new SafetySourceIssue.Action.Builder(
+                "action_id", "label", pendingIntent).build();
+        SafetySourceIssue issue = new SafetySourceIssue.Builder("id", "title", "summary",
+                SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION, "type")
+                .addAction(action)
+                .build();
+        when(provider.getSafetySourceIssue(
+                FingerprintSafetySource.SAFETY_SOURCE_ID)).thenReturn(issue);
+
+        // Mock snooze is expired
+        when(provider.isSnoozeExpired()).thenReturn(true);
+
+        FingerprintSafetySource.setSafetySourceData(
+                mApplicationContext, EVENT_SOURCE_STATE_CHANGED);
+
+        // Verify we clear the snooze state!
+        verify(provider).clearSnoozeState();
+
+        // Verify we send a null data package FIRST to reset Safety Center memory
+        verify(mSafetyCenterManagerWrapper).setSafetySourceData(any(),
+                eq(FingerprintSafetySource.SAFETY_SOURCE_ID), eq(null), any());
+
+        // Verify we still fall through and send the active issue
+        // (total 2 calls to setSafetySourceData)
+        ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
+        verify(mSafetyCenterManagerWrapper, times(2)).setSafetySourceData(any(),
+                eq(FingerprintSafetySource.SAFETY_SOURCE_ID), captor.capture(), any());
+        assertThat(captor.getValue().getIssues()).contains(issue);
     }
 
     private void assertSafetySourceDisabledDataSetWithSingularSummary(String expectedTitleResName,

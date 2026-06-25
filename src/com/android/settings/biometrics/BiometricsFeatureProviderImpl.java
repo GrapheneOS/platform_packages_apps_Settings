@@ -53,6 +53,22 @@ public class BiometricsFeatureProviderImpl implements BiometricsFeatureProvider 
     }
 
     @Override
+    public boolean isSnoozeExpired() {
+        if (!Flags.biometricsNudge()) {
+            return false;
+        }
+        return mController.isSnoozeExpired();
+    }
+
+    @Override
+    public void clearSnoozeState() {
+        if (!Flags.biometricsNudge()) {
+            return;
+        }
+        mController.clearSnoozeState();
+    }
+
+    @Override
     public void notifySafetyIssueActionLaunched() {
     }
 

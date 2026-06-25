@@ -33,6 +33,8 @@ import android.hardware.biometrics.BiometricManager;
 import android.hardware.biometrics.SensorProperties;
 import android.hardware.face.FaceManager;
 import android.hardware.face.FaceSensorPropertiesInternal;
+import android.hardware.fingerprint.FingerprintManager;
+import com.android.settings.Utils;
 import android.os.Bundle;
 import android.os.storage.StorageManager;
 import android.text.BidiFormatter;
@@ -539,6 +541,31 @@ public class BiometricUtils {
 
         return ssb.toString();
     }
+
+    public static boolean isBiometricsSecure(Context context, int userId) {
+        boolean isFpSupported = Utils.hasFingerprintHardware(context);
+        boolean isFaceSupported = Utils.hasFaceHardware(context);
+
+        // If the device doesn't support biometrics at all, they are exempt (secure).
+        if (!isFpSupported && !isFaceSupported) {
+            return true;
+        }
+
+        // If at least one is supported, they are secure if they have enrolled
+        // ANY supported biometric.
+        return hasFingerprintEnrolled(context, userId) || hasFaceEnrolled(context, userId);
+    }
+
+    private static boolean hasFingerprintEnrolled(Context context, int userId) {
+        FingerprintManager fingerprintManager = Utils.getFingerprintManagerOrNull(context);
+        return fingerprintManager != null && fingerprintManager.hasEnrolledFingerprints(userId);
+    }
+
+    private static boolean hasFaceEnrolled(Context context, int userId) {
+        FaceManager faceManager = Utils.getFaceManagerOrNull(context);
+        return faceManager != null && faceManager.hasEnrolledTemplates(userId);
+    }
+
 
     /**
      * Check if device is using Expressive Style theme.

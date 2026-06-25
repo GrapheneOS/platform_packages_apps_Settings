@@ -29,6 +29,22 @@ public interface BiometricsFeatureProvider {
     @Nullable
     SafetySourceIssue getSafetySourceIssue(@NonNull String sourceId);
 
+    /**
+     * Returns whether the safety warning snooze (suppression) period has expired.
+     *
+     * @return {@code true} if the warning was dismissed and the snooze period has expired;
+     *         {@code false} otherwise.
+     */
+    default boolean isSnoozeExpired() {
+        return false;
+    }
+
+    /**
+     * Clears the snooze (dismissal) state, forcing the warning to resurface if the enrollment
+     * conditions are met.
+     */
+    default void clearSnoozeState() {}
+
     /** Notifies that the action of an issue is launched */
     void notifySafetyIssueActionLaunched();
 
