@@ -203,6 +203,7 @@ open class SupervisionDashboardScreen :
             if (!Flags.enableSupervisionSettingsUiUpdates()) {
                 supervisionManager?.unregisterSupervisionListener(supervisionListener)
             }
+            this.supervisionClient = null
             this.lifeCycleContext = null
             this.supervisionManager = null
         }

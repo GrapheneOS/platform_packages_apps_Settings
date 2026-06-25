@@ -76,6 +76,13 @@ class SupervisionDashboardFragment : CatalystFragment() {
         }
     }
 
+    override fun onDestroy() {
+        super.onDestroy()
+        supervisionClient?.close()
+        this.supervisionClient = null
+        this.supervisionManager = null
+    }
+
     @VisibleForTesting(otherwise = VisibleForTesting.PROTECTED)
     public override fun refreshDashboardTiles(tag: String) {
         super.refreshDashboardTiles(tag)
@@ -138,7 +145,7 @@ class SupervisionDashboardFragment : CatalystFragment() {
             }
         }
 
-        private fun updatePreferenceDataSummary(preference: Preference, data: PreferenceData) {
+    private fun updatePreferenceDataSummary(preference: Preference, data: PreferenceData) {
         val newSummary = data.summary
         if (newSummary != null) {
             val contentDescription = data.summaryContentDescription
