@@ -39,10 +39,15 @@ import android.content.pm.PackageManager;
 import android.content.pm.PackageManager.NameNotFoundException;
 import android.os.IBinder;
 import android.os.RemoteException;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
+import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowActivityManager;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -72,6 +77,9 @@ public class PasswordUtilsTest {
     private IBinder mActivityToken;
 
     private Context mContext;
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Before
     public void setUp() {
@@ -162,17 +170,35 @@ public class PasswordUtilsTest {
     }
 
     @Test
-    public void shouldSkipLockSelectionDialog_hasPcFeature_returnsTrue() {
+    @DisableFlags(Flags.FLAG_SKIP_LOCK_SELECTION_DIALOG)
+    public void shouldSkipLockSelectionDialog_hasPcFeature_flagDisabled_returnsTrue() {
         when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PC)).thenReturn(true);
 
         assertThat(shouldSkipLockSelectionDialog(mContext)).isTrue();
     }
 
     @Test
-    public void shouldSkipLockSelectionDialog_noPcFeature_returnsFalse() {
+    @DisableFlags(Flags.FLAG_SKIP_LOCK_SELECTION_DIALOG)
+    public void shouldSkipLockSelectionDialog_noPcFeature_flagDisabled_returnsFalse() {
         when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PC)).thenReturn(false);
 
         assertThat(shouldSkipLockSelectionDialog(mContext)).isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SKIP_LOCK_SELECTION_DIALOG)
+    public void shouldSkipLockSelectionDialog_hasPcFeature_flagEnabled_returnsTrue() {
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PC)).thenReturn(true);
+
+        assertThat(shouldSkipLockSelectionDialog(mContext)).isTrue();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SKIP_LOCK_SELECTION_DIALOG)
+    public void shouldSkipLockSelectionDialog_noPcFeature_flagEnabled_returnsTrue() {
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PC)).thenReturn(false);
+
+        assertThat(shouldSkipLockSelectionDialog(mContext)).isTrue();
     }
 
     @Test

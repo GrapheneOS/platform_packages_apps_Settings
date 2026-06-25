@@ -123,3 +123,13 @@ flag {
     description: "Enable Bluetooth device filtering to show only relevant devices for manual pairing."
     bug: "517596349"
 }
+
+flag {
+    name: "skip_lock_selection_dialog"
+    namespace: "biometrics_framework"
+    description: "Feature flag to skip lock selection dialog when only two options are available"
+    bug: "525728319"
+    metadata {
+        purpose: PURPOSE_BUGFIX
+    }
+}
