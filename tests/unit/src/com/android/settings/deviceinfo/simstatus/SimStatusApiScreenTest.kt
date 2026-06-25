@@ -291,6 +291,21 @@ class SimStatusApiScreenTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q4)
+    fun getPhoneNumber_nullSubscriptionInfo_returnsEmptyString() {
+        mockSubscriptionManager.stub {
+            on { getActiveSubscriptionInfoForSimSlotIndex(0) } doReturn null
+        }
+
+        val result =
+            tester.get<String>(
+                SimStatusApiScreen.KEY_PHONE_NUMBER,
+                Parameters(SimStatusApiScreen.PARAM_SLOT_INDEX to SLOT_INDEX),
+            )
+        assertThat(result).isEmpty()
+    }
+
+    @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun getMobileNetworkState_connected_returnsConnectedValue() {
         mockTelephonyManagerForSub.stub {

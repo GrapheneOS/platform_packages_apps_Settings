@@ -297,6 +297,28 @@ public class ProfileSelectFragmentTest {
                 ProfileSelectFragment.ProfileType.PRIVATE);
     }
 
+    @Test
+    public void testGetFragments_ignoresUnsupportedUser() {
+        // Add a user that is not full, not managed, and not private
+        mUserManager.addProfile(new UserInfo(12, "unsupported", null, 0, "unsupported_type"));
+
+        Fragment[] fragments = ProfileSelectFragment.getFragments(
+                mContext,
+                null /* bundle */,
+                TestProfileSelectFragment::new,
+                TestProfileSelectFragment::new,
+                TestProfileSelectFragment::new,
+                new ProfileSelectFragment.PrivateSpaceInfoProvider() {
+                    @Override
+                    public boolean isPrivateSpaceLocked(Context context) {
+                        return false;
+                    }
+                });
+
+        // Verifies that unsupported users do not generate a fragment
+        assertThat(fragments).isEmpty();
+    }
+
     public static class TestProfileSelectFragment extends ProfileSelectFragment {
 
         @Override

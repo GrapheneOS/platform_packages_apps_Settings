@@ -45,12 +45,6 @@
     <PreferenceCategory
         android:title="@string/system_icons_category">
 
-        <SwitchPreferenceCompat
-            android:key="status_bar_agent_icon"
-            android:title="@string/status_bar_agent_icon_title"
-            android:summary="@string/status_bar_agent_icon_summary"
-            settings:controller="com.android.settings.notification.StatusBarAgentIconPreferenceController" />
-
         <com.android.settingslib.RestrictedSwitchPreference
             android:key="mute_icon"
             android:title="@string/mute_icon_title_status_bar"
@@ -69,6 +63,16 @@
             android:summary="@string/battery_percentage_summary_status_bar"
             settings:controller="com.android.settings.display.BatteryPercentagePreferenceController" />
 
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/digital_assistant_category">
+
+        <SwitchPreferenceCompat
+            android:key="status_bar_agent_icon"
+            android:title="@string/status_bar_agent_icon_title"
+            android:summary="@string/status_bar_agent_icon_summary"
+            settings:controller="com.android.settings.notification.StatusBarAgentIconPreferenceController" />
     </PreferenceCategory>
 
 </PreferenceScreen>

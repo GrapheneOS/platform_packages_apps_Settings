@@ -80,12 +80,16 @@ public final class LockScreenSafetySource {
         final boolean lockScreenAllowedByAdmin = isLockScreenAllowedByAdmin(context,
                 screenLockPreferenceDetailsUtils);
         final boolean isLockPatternSecure = screenLockPreferenceDetailsUtils.isLockPatternSecure();
-        final int severityLevel =
-                lockScreenAllowedByAdmin
-                        ? isLockPatternSecure
-                                ? SafetySourceData.SEVERITY_LEVEL_INFORMATION
-                                : SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION
-                        : SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED;
+        final int severityLevel;
+        if (!lockScreenAllowedByAdmin) {
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED;
+        } else if (isLockPatternSecure) {
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_INFORMATION;
+        } else if (Flags.biometricsNudge()) {
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_CRITICAL_WARNING;
+        } else {
+            severityLevel = SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION;
+        }
 
         final SafetySourceStatus status =
                 new SafetySourceStatus.Builder(
@@ -163,12 +167,23 @@ public final class LockScreenSafetySource {
             Context context, PendingIntent pendingIntent) {
         boolean isPatternSupported = !context.getResources().getBoolean(
                 R.bool.config_hide_pattern_security_option);
-        String notificationText = context.getString(isPatternSupported
-                ? R.string.no_screen_lock_issue_notification_text
-                : R.string.no_screen_lock_issue_notification_text_without_pattern);
-        String issueSummary = context.getString(isPatternSupported
-                ? R.string.no_screen_lock_issue_summary
-                : R.string.no_screen_lock_issue_summary_without_pattern);
+        final int summaryResId;
+        final int notificationTextResId;
+        if (Flags.biometricsNudge()) {
+            summaryResId = isPatternSupported
+                    ? R.string.no_screen_lock_issue_summary_elevated_severity
+                    : R.string.no_screen_lock_issue_summary_without_pattern_elevated_severity;
+            notificationTextResId = summaryResId;
+        } else {
+            summaryResId = isPatternSupported
+                    ? R.string.no_screen_lock_issue_summary
+                    : R.string.no_screen_lock_issue_summary_without_pattern;
+            notificationTextResId = isPatternSupported
+                    ? R.string.no_screen_lock_issue_notification_text
+                    : R.string.no_screen_lock_issue_notification_text_without_pattern;
+        }
+        String notificationText = context.getString(notificationTextResId);
+        String issueSummary = context.getString(summaryResId);
 
         final SafetySourceIssue.Action action =
                 new SafetySourceIssue.Action.Builder(
@@ -182,11 +197,14 @@ public final class LockScreenSafetySource {
                                 context.getString(R.string.no_screen_lock_issue_notification_title),
                                 notificationText)
                         .build();
+        int severity = Flags.biometricsNudge()
+                ? SafetySourceData.SEVERITY_LEVEL_CRITICAL_WARNING
+                : SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION;
         return new SafetySourceIssue.Builder(
                         NO_SCREEN_LOCK_ISSUE_ID,
                         context.getString(R.string.no_screen_lock_issue_title),
                         issueSummary,
-                        SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION,
+                        severity,
                         NO_SCREEN_LOCK_ISSUE_TYPE_ID)
                 .setIssueCategory(SafetySourceIssue.ISSUE_CATEGORY_DEVICE)
                 .addAction(action)

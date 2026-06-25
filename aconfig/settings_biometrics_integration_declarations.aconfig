@@ -54,3 +54,10 @@ flag {
       purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+  name: "biometrics_nudge"
+  namespace: "biometrics_integration"
+  description: "This flag controls the AOSP biometrics nudge features, including lockscreen severity elevation, individual face/fingerprint safety warning issues, and notifications."
+  bug: "512295748"
+}

@@ -1658,6 +1658,10 @@
     <string name="no_screen_lock_issue_summary">For added security, set a PIN, pattern, or password for this device.</string>
     <!-- Summary of the issue card in Safety Center when no screen lock is set and pattern is unsupported [CHAR LIMIT=NONE] -->
     <string name="no_screen_lock_issue_summary_without_pattern">For added security, set a PIN or password for this device.</string>
+    <!-- Summary of the issue card in Safety Center when no screen lock is set, under biometrics nudge [CHAR LIMIT=NONE] -->
+    <string name="no_screen_lock_issue_summary_elevated_severity">For your security, set a PIN, pattern, or password for this device.</string>
+    <!-- Summary of the issue card in Safety Center when no screen lock is set and pattern is unsupported, under biometrics nudge [CHAR LIMIT=NONE] -->
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity">For your security, set a PIN or password for this device.</string>
     <!-- Action label for the issue card in Safety Center when no screen lock is set [CHAR LIMIT=50] -->
     <string name="no_screen_lock_issue_action_label">Set screen lock</string>
     <!-- Title of the notification shown by Safety Center when no screen lock is set. This notification is shown in the notification shade, outside of the main Safety Center UI. [CHAR LIMIT=50] -->
@@ -9639,6 +9643,9 @@
 
     <!-- Summary for Status Bar entry in Notification settings [CHAR LIMIT=NONE] -->
     <string name="status_bar_settings_summary">Control system and notification icons on status bar</string>
+
+    <!-- Header for digital assistant section in Status Bar Settings [CHAR LIMIT=30] -->
+    <string name="digital_assistant_category">Digital assistant</string>
 
     <!-- Title for the Agent Icon toggle in Status Bar settings [CHAR LIMIT=60] -->
     <string name="status_bar_agent_icon_title">Show assistant agent in status bar</string>

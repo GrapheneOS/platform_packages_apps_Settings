@@ -160,6 +160,76 @@ class SoundWorkProfileSoundsApiScreenTest {
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun get_workUsePersonalSounds_currentUserIsManagedProfile_returnsValueFromSettings() {
+        val workUserId = 10
+        setUpWorkProfile(workUserId)
+
+        val screen = SoundWorkProfileSoundsApiScreen()
+        val preference = screen.preferences.first { it.key == "work_use_personal_sounds" } as ApiPreference<Boolean, Boolean>
+        val opContext = ApiOperationContext(
+            context = context,
+            apiContext = SettingsApiContext(context),
+            userId = workUserId,
+            userHandle = UserHandle.of(workUserId),
+            parameters = ValidatedKeyParameters.EMPTY
+        )
+
+        Settings.Secure.putIntForUser(
+            context.contentResolver,
+            Settings.Secure.SYNC_PARENT_SOUNDS,
+            1,
+            workUserId
+        )
+        assertThat(runBlocking { preference.get.execute(opContext) }).isTrue()
+
+        Settings.Secure.putIntForUser(
+            context.contentResolver,
+            Settings.Secure.SYNC_PARENT_SOUNDS,
+            0,
+            workUserId
+        )
+        assertThat(runBlocking { preference.get.execute(opContext) }).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
+    fun set_workUsePersonalSounds_currentUserIsManagedProfile_updatesSettings() {
+        val workUserId = 10
+        setUpWorkProfile(workUserId)
+
+        val screen = SoundWorkProfileSoundsApiScreen()
+        val preference = screen.preferences.first { it.key == "work_use_personal_sounds" } as ApiPreference<Boolean, Boolean>
+        val opContext = ApiOperationContext(
+            context = context,
+            apiContext = SettingsApiContext(context),
+            userId = workUserId,
+            userHandle = UserHandle.of(workUserId),
+            parameters = ValidatedKeyParameters.EMPTY
+        )
+
+        runBlocking { preference.set!!.execute(opContext, true) }
+        assertThat(
+            Settings.Secure.getIntForUser(
+                context.contentResolver,
+                Settings.Secure.SYNC_PARENT_SOUNDS,
+                0,
+                workUserId
+            )
+        ).isEqualTo(1)
+
+        runBlocking { preference.set!!.execute(opContext, false) }
+        assertThat(
+            Settings.Secure.getIntForUser(
+                context.contentResolver,
+                Settings.Secure.SYNC_PARENT_SOUNDS,
+                0,
+                workUserId
+            )
+        ).isEqualTo(0)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun workUsePersonalSounds_warning_onlyWhenTurningOn() {
         val screen = SoundWorkProfileSoundsApiScreen()
         val preference =

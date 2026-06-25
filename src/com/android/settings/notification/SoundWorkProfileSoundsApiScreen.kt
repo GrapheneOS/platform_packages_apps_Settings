@@ -34,6 +34,7 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.reusable.Ha
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
+// TODO(b/526968872): This should be a general screen for all profile types.
 @ProvidePreferenceScreen(SoundWorkProfileSoundsApiScreen.KEY)
 class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
     key = KEY,
@@ -111,6 +112,10 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
     }
 
     private fun getManagedProfileId(context: Context, userId: Int): Int {
+        if (UserManager.get(context).isManagedProfile(userId)) {
+            return userId
+        }
+
         return Utils.getManagedProfileId(
             context.getSystemService(UserManager::class.java),
             userId

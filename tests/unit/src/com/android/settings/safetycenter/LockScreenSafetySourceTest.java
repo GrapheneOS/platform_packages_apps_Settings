@@ -35,6 +35,8 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.res.Resources;
 import android.os.UserHandle;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.annotations.RequiresFlagsDisabled;
 import android.platform.test.annotations.RequiresFlagsEnabled;
 import android.platform.test.flag.junit.CheckFlagsRule;
@@ -240,7 +242,8 @@ public class LockScreenSafetySourceTest {
     }
 
     @Test
-    public void setSafetySourceData_whenPwdQualIsNotMan_whenLockPattIsNotSec_setStatusLevelRec() {
+    @DisableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    public void setSafetySourceData_pwdQualNotMan_lockNotSecure_flagOff_setStatusLevelRec() {
         whenScreenLockIsEnabled();
         when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
         when(mScreenLockPreferenceDetailsUtils.isLockPatternSecure()).thenReturn(false);
@@ -261,6 +264,31 @@ public class LockScreenSafetySourceTest {
 
         assertThat(safetySourceStatus.getSeverityLevel())
                 .isEqualTo(SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION);
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    public void setSafetySourceData_pwdQualNotMan_lockNotSecure_flagOn_setStatusLevelCritical() {
+        whenScreenLockIsEnabled();
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mScreenLockPreferenceDetailsUtils.isLockPatternSecure()).thenReturn(false);
+        setPasswordQualityManaged(false);
+
+        LockScreenSafetySource.setSafetySourceData(
+                mApplicationContext, mScreenLockPreferenceDetailsUtils, EVENT_SOURCE_STATE_CHANGED);
+
+        ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
+        verify(mSafetyCenterManagerWrapper)
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        captor.capture(),
+                        any());
+        SafetySourceData safetySourceData = captor.getValue();
+        SafetySourceStatus safetySourceStatus = safetySourceData.getStatus();
+
+        assertThat(safetySourceStatus.getSeverityLevel())
+                .isEqualTo(SafetySourceData.SEVERITY_LEVEL_CRITICAL_WARNING);
     }
 
     @Test
@@ -334,7 +362,8 @@ public class LockScreenSafetySourceTest {
     }
 
     @Test
-    public void setSafetySourceData_whenPwdQualIsNotMan_whenLockPattIsNotSec_setsIssue() {
+    @DisableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    public void setSafetySourceData_pwdQualNotMan_lockNotSecure_flagOff_setsIssue() {
         whenScreenLockIsEnabled();
         setConfigHidePatternSecurityOptionEnabled(false);
         when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
@@ -398,6 +427,70 @@ public class LockScreenSafetySourceTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    public void setSafetySourceData_pwdQualNotMan_lockNotSecure_flagOn_setsIssue() {
+        whenScreenLockIsEnabled();
+        setConfigHidePatternSecurityOptionEnabled(false);
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mScreenLockPreferenceDetailsUtils.isLockPatternSecure()).thenReturn(false);
+        setPasswordQualityManaged(false);
+
+        LockScreenSafetySource.setSafetySourceData(
+                mApplicationContext, mScreenLockPreferenceDetailsUtils, EVENT_SOURCE_STATE_CHANGED);
+
+        ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
+        verify(mSafetyCenterManagerWrapper)
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        captor.capture(),
+                        any());
+        SafetySourceData safetySourceData = captor.getValue();
+
+        assertThat(safetySourceData.getIssues()).hasSize(1);
+        SafetySourceIssue issue = safetySourceData.getIssues().get(0);
+        assertThat(issue.getId()).isEqualTo(LockScreenSafetySource.NO_SCREEN_LOCK_ISSUE_ID);
+        assertThat(issue.getTitle().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext, "no_screen_lock_issue_title"));
+        assertThat(issue.getSummary().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext,
+                                "no_screen_lock_issue_summary_elevated_severity"));
+        assertThat(issue.getSeverityLevel())
+                .isEqualTo(SafetySourceData.SEVERITY_LEVEL_CRITICAL_WARNING);
+        assertThat(issue.getIssueTypeId())
+                .isEqualTo(LockScreenSafetySource.NO_SCREEN_LOCK_ISSUE_TYPE_ID);
+        assertThat(issue.getIssueCategory()).isEqualTo(SafetySourceIssue.ISSUE_CATEGORY_DEVICE);
+        assertThat(issue.getCustomNotification().getTitle().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext, "no_screen_lock_issue_notification_title"));
+        assertThat(issue.getCustomNotification().getText().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext,
+                                "no_screen_lock_issue_summary_elevated_severity"));
+        assertThat(issue.getActions()).hasSize(1);
+        SafetySourceIssue.Action action = issue.getActions().get(0);
+        assertThat(action.getId()).isEqualTo(LockScreenSafetySource.SET_SCREEN_LOCK_ACTION_ID);
+        assertThat(action.getLabel().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext, "no_screen_lock_issue_action_label"));
+        assertThat(action.getPendingIntent().getIntent().getAction())
+                .isEqualTo(FAKE_ACTION_OPEN_SUB_SETTING);
+        assertThat(action.getPendingIntent().getIntent().getStringExtra(EXTRA_DESTINATION))
+                .isEqualTo(FAKE_CHOOSE_LOCK_GENERIC_FRAGMENT);
+        assertThat(action.getPendingIntent().getIntent().getBooleanExtra(
+                LockSettingsOnboardingHelper.EXTRA_KEY_FROM_SAFETY_ISSUE, false))
+                .isTrue();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
     public void setSafetySourceData_whensLockPattIsNotSec_patternUnsupported_setsIssue() {
         whenScreenLockIsEnabled();
         setConfigHidePatternSecurityOptionEnabled(true);
@@ -429,6 +522,8 @@ public class LockScreenSafetySourceTest {
                         ResourcesUtils.getResourcesString(
                                 mApplicationContext,
                                 "no_screen_lock_issue_summary_without_pattern"));
+        assertThat(issue.getSeverityLevel())
+                .isEqualTo(SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION);
         assertThat(issue.getCustomNotification().getTitle().toString())
                 .isEqualTo(
                         ResourcesUtils.getResourcesString(
@@ -438,6 +533,54 @@ public class LockScreenSafetySourceTest {
                         ResourcesUtils.getResourcesString(
                                 mApplicationContext,
                                 "no_screen_lock_issue_notification_text_without_pattern"));
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    public void setSafetySourceData_lockPattNotSec_patternUnsupported_nudgeOn_setsElevatedIssue() {
+        whenScreenLockIsEnabled();
+        setConfigHidePatternSecurityOptionEnabled(true);
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mScreenLockPreferenceDetailsUtils.isLockPatternSecure()).thenReturn(false);
+        setPasswordQualityManaged(false);
+
+        LockScreenSafetySource.setSafetySourceData(
+                mApplicationContext,
+                mScreenLockPreferenceDetailsUtils,
+                EVENT_SOURCE_STATE_CHANGED);
+
+        ArgumentCaptor<SafetySourceData> captor = ArgumentCaptor.forClass(SafetySourceData.class);
+        verify(mSafetyCenterManagerWrapper)
+                .setSafetySourceData(
+                        any(),
+                        eq(LockScreenSafetySource.SAFETY_SOURCE_ID),
+                        captor.capture(),
+                        any());
+        SafetySourceData safetySourceData = captor.getValue();
+
+        assertThat(safetySourceData.getIssues()).hasSize(1);
+        SafetySourceIssue issue = safetySourceData.getIssues().get(0);
+        assertThat(issue.getId()).isEqualTo(LockScreenSafetySource.NO_SCREEN_LOCK_ISSUE_ID);
+        assertThat(issue.getTitle().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext, "no_screen_lock_issue_title"));
+        assertThat(issue.getSummary().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext,
+                                "no_screen_lock_issue_summary_without_pattern_elevated_severity"));
+        assertThat(issue.getSeverityLevel())
+                .isEqualTo(SafetySourceData.SEVERITY_LEVEL_CRITICAL_WARNING);
+        assertThat(issue.getCustomNotification().getTitle().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext, "no_screen_lock_issue_notification_title"));
+        assertThat(issue.getCustomNotification().getText().toString())
+                .isEqualTo(
+                        ResourcesUtils.getResourcesString(
+                                mApplicationContext,
+                                "no_screen_lock_issue_summary_without_pattern_elevated_severity"));
     }
 
     @Test
