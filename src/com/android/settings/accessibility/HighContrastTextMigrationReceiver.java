@@ -26,6 +26,7 @@ import android.app.Notification;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
+import android.app.settings.SettingsEnums;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
@@ -35,8 +36,8 @@ import android.util.Log;
 
 import androidx.annotation.NonNull;
 
-import com.android.modules.expresslog.Counter;
 import com.android.settings.R;
+import com.android.settings.overlay.FeatureFactory;
 
 import com.google.common.annotations.VisibleForTesting;
 
@@ -56,7 +57,8 @@ public class HighContrastTextMigrationReceiver extends BroadcastReceiver {
     @VisibleForTesting
     static final String ACTION_OPEN_SETTINGS =
             "com.android.settings.accessibility.ACTION_OPEN_HIGH_CONTRAST_TEXT_SETTINGS";
-    private static final String ACTION_NOTIFICATION_DISMISSED =
+    @VisibleForTesting
+    static final String ACTION_NOTIFICATION_DISMISSED =
             "com.android.settings.accessibility.ACTION_HIGH_CONTRAST_TEXT_NOTIFICATION_DISMISSED";
     @VisibleForTesting
     static final int NOTIFICATION_ID = R.string.accessibility_notification_high_contrast_text_title;
@@ -85,7 +87,10 @@ public class HighContrastTextMigrationReceiver extends BroadcastReceiver {
 
             context.getSystemService(NotificationManager.class).cancel(NOTIFICATION_ID);
         } else if (ACTION_NOTIFICATION_DISMISSED.equals(intent.getAction())) {
-            Counter.logIncrement("accessibility.value_hct_notification_dismissed");
+            FeatureFactory.getFeatureFactory().getMetricsFeatureProvider().action(
+                    context,
+                    SettingsEnums.ACTION_HIGH_CONTRAST_TEXT_MIGRATION_NOTIFICATION_DISMISSED,
+                    context.getPackageName());
         } else if (ACTION_RESTORED.equals(intent.getAction())) {
             Log.i(TAG, "HCT attempted to be restored from backup; showing notification for userId: "
                     + context.getUserId());
@@ -180,7 +185,10 @@ public class HighContrastTextMigrationReceiver extends BroadcastReceiver {
                 NotificationManager.IMPORTANCE_LOW);
         notificationManager.createNotificationChannel(notificationChannel);
         notificationManager.notify(NOTIFICATION_ID, notificationBuilder.build());
-        Counter.logIncrement("accessibility.value_hct_notification_posted");
+        FeatureFactory.getFeatureFactory().getMetricsFeatureProvider().action(
+                context,
+                SettingsEnums.ACTION_HIGH_CONTRAST_TEXT_MIGRATION_NOTIFICATION_POSTED,
+                context.getPackageName());
     }
 
     private Intent createHighContrastTextSettingsIntent(Context context) {

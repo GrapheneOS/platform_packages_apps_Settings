@@ -22,9 +22,14 @@ import static com.android.settings.accessibility.AccessibilityUtil.State.ON;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.verify;
+
 import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
+import android.os.Bundle;
 import android.provider.Settings;
 
 import androidx.annotation.NonNull;
@@ -38,6 +43,7 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionScreen;
+import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.SettingsStoreRule;
 import com.android.settingslib.datastore.SettingsSecureStore;
 
@@ -182,6 +188,25 @@ public class ToggleDaltonizerPreferenceFragmentTest extends
 
         assertThat(mFragment.getPreferenceScreenBindingKey(mContext))
                 .isEqualTo(ColorCorrectionScreen.KEY);
+    }
+
+    @Test
+    public void launchedFromNotification_logsOpenedSettingsMetric() {
+        FakeFeatureFactory featureFactory = FakeFeatureFactory.setupForTest();
+        Bundle bundle = new Bundle();
+        bundle.putInt(ToggleDaltonizerPreferenceFragment.EXTRA_LAUNCHED_FROM,
+                ToggleDaltonizerPreferenceFragment.EntryPoint.COLOR_CORRECTION_NOTIFICATION);
+
+        mFragScenario = FragmentScenario.launch(
+                ToggleDaltonizerPreferenceFragment.class,
+                bundle,
+                androidx.appcompat.R.style.Theme_AppCompat,
+                (FragmentFactory) null).moveToState(Lifecycle.State.RESUMED);
+
+        verify(featureFactory.metricsFeatureProvider).action(
+                any(Context.class),
+                eq(SettingsEnums.ACTION_COLOR_CORRECTION_MIGRATION_NOTIFICATION_OPENED_SETTINGS),
+                eq(mContext.getPackageName()));
     }
 
     @NonNull

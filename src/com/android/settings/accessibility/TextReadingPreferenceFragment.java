@@ -33,7 +33,6 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceGroupAdapter;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.android.modules.expresslog.Counter;
 import com.android.settings.R;
 import com.android.settings.accessibility.textreading.ui.FocusTarget;
 import com.android.settings.accessibility.textreading.ui.FocusTargetViewModel;
@@ -44,6 +43,7 @@ import com.android.settings.accessibility.textreading.ui.TextReadingScreenInAnyt
 import com.android.settings.accessibility.textreading.ui.TextReadingScreenInSuw;
 import com.android.settings.accessibility.textreading.ui.TextReadingScreenOnAccessibility;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.overlay.FeatureFactory;
 
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -95,7 +95,10 @@ public class TextReadingPreferenceFragment extends DashboardFragment {
         if (mEntryPoint == EntryPoint.HIGH_CONTRAST_TEXT_NOTIFICATION
                 // Only log this counter during the first launch, not during activity refresh
                 && savedInstanceState == null) {
-            Counter.logIncrement("accessibility.value_hct_notification_opened_settings");
+            FeatureFactory.getFeatureFactory().getMetricsFeatureProvider().action(
+                    getContext(),
+                    SettingsEnums.ACTION_HIGH_CONTRAST_TEXT_MIGRATION_NOTIFICATION_OPENED_SETTINGS,
+                    getContext().getPackageName());
         }
     }
 
