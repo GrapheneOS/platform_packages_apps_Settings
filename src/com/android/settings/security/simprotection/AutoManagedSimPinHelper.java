@@ -217,8 +217,8 @@ public class AutoManagedSimPinHelper {
     }
 
     /** Gets the display name for the given subscription, and includes fallback logic if empty. */
-    public static CharSequence getSubscriptionName(
-            Context context, @Nullable SubscriptionInfo info, int slotIndex) {
+    public CharSequence getSubscriptionName(
+            @Nullable SubscriptionInfo info, int slotIndex) {
         if (info != null) {
             // 1. Try getDisplayName
             CharSequence displayName = info.getDisplayName();
@@ -234,7 +234,16 @@ public class AutoManagedSimPinHelper {
         }
 
         // 3. Fallback title if info is null, or both names are unavailable
-        return context.getString(R.string.sim_editor_title, slotIndex + 1);
+        return mContext.getString(R.string.sim_editor_title, slotIndex + 1);
+    }
+
+    /**
+     * Returns the phone number associated with the subscription.
+     * @param subId the Subscription ID.
+     * @return the phone number.
+     */
+    public String getPhoneNumber(int subId) {
+        return mSubscriptionManager.getPhoneNumber(subId);
     }
 
     /**

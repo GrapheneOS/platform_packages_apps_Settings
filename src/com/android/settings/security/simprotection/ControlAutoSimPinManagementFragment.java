@@ -147,7 +147,7 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
         if (subscriptionManager != null) {
             SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
             category.setTitle(
-                    AutoManagedSimPinHelper.getSubscriptionName(getContext(), info, mSlotIndex));
+                    mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex));
         }
     }
 }

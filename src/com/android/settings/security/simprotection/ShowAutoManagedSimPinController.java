@@ -152,7 +152,7 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
     private String getCarrierName() {
         SubscriptionInfo info = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
         CharSequence displayName =
-                AutoManagedSimPinHelper.getSubscriptionName(mContext, info, mSlotIndex);
+                mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex);
         return displayName != null ? displayName.toString() : "";
     }
 
