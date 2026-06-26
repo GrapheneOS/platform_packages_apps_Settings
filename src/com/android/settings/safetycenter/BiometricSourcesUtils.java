@@ -75,6 +75,9 @@ public final class BiometricSourcesUtils {
                 enabled && hasEnrolled
                         ? SafetySourceData.SEVERITY_LEVEL_INFORMATION
                         : SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED;
+        if (safetySourceIssue != null) {
+            severityLevel = safetySourceIssue.getSeverityLevel();
+        }
 
         SafetySourceStatus status =
                 new SafetySourceStatus.Builder(title, summary, severityLevel)
