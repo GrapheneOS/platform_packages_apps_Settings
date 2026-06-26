@@ -47,6 +47,11 @@ public class VibrateStatusBarPreferenceController extends TogglePreferenceContro
         if (!Flags.statusBarSettings()) {
             return CONDITIONALLY_UNAVAILABLE;
         }
+        boolean showSetting = mContext.getResources().getBoolean(
+                R.bool.config_statusbar_ringer_icon_supported);
+        if (!showSetting) {
+            return UNSUPPORTED_ON_DEVICE;
+        }
         return mHasVibrator ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
     }
 

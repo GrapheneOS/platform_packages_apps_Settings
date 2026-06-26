@@ -16,24 +16,38 @@
 
 package com.android.settings.notification;
 
+import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
+import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
+
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.res.Resources;
+import android.os.Vibrator;
+import android.os.VibratorManager;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.settings.R;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
@@ -49,9 +63,12 @@ public class VibrateStatusBarPreferenceControllerTest {
     private ShadowDevicePolicyManager mShadowDpm;
     private static final String KEY = "status_bar_vibrate_icon";
 
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Before
     public void setUp() {
-        mContext = ApplicationProvider.getApplicationContext();
+        mContext = spy(ApplicationProvider.getApplicationContext());
         mDpm = mContext.getSystemService(DevicePolicyManager.class);
         mShadowDpm = ShadowDevicePolicyManager.getShadow();
 
@@ -110,6 +127,63 @@ public class VibrateStatusBarPreferenceControllerTest {
         mController.updateState(pref);
 
         verify(pref).setDisabledByAdmin((EnforcedAdmin) null);
+    }
+
+    @Test
+    @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
+    public void getAvailabilityStatus_flagOff_conditionallyUnavailable() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
+    public void getAvailabilityStatus_flagOn_configTrue_hasVibrator_available() {
+        Resources resources = spy(mContext.getResources());
+        when(mContext.getResources()).thenReturn(resources);
+        when(resources.getBoolean(R.bool.config_statusbar_ringer_icon_supported))
+                .thenReturn(true);
+
+        VibratorManager vibratorManager = mock(VibratorManager.class);
+        Vibrator vibrator = mock(Vibrator.class);
+        when(vibrator.hasVibrator()).thenReturn(true);
+        when(vibratorManager.getDefaultVibrator()).thenReturn(vibrator);
+        when(mContext.getSystemService(VibratorManager.class)).thenReturn(vibratorManager);
+
+        VibrateStatusBarPreferenceController controller =
+                new VibrateStatusBarPreferenceController(mContext, KEY);
+
+        assertThat(controller.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
+    public void getAvailabilityStatus_flagOn_configTrue_noVibrator_conditionallyUnavailable() {
+        Resources resources = spy(mContext.getResources());
+        when(mContext.getResources()).thenReturn(resources);
+        when(resources.getBoolean(R.bool.config_statusbar_ringer_icon_supported))
+                .thenReturn(true);
+
+        VibratorManager vibratorManager = mock(VibratorManager.class);
+        Vibrator vibrator = mock(Vibrator.class);
+        when(vibrator.hasVibrator()).thenReturn(false);
+        when(vibratorManager.getDefaultVibrator()).thenReturn(vibrator);
+        when(mContext.getSystemService(VibratorManager.class)).thenReturn(vibratorManager);
+
+        VibrateStatusBarPreferenceController controller =
+                new VibrateStatusBarPreferenceController(mContext, KEY);
+
+        assertThat(controller.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    @EnableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
+    public void getAvailabilityStatus_flagOn_configFalse_unsupported() {
+        Resources resources = spy(mContext.getResources());
+        when(mContext.getResources()).thenReturn(resources);
+        when(resources.getBoolean(R.bool.config_statusbar_ringer_icon_supported))
+                .thenReturn(false);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
     }
 }
 
