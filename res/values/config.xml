@@ -1149,4 +1149,7 @@
     <!-- The feedback category tag for the device feedback reporter. -->
     <string name="config_feedback_category_tag" translatable="false"></string>
 
+    <!-- Whether to show option to remove animations in Setup Wizard. Disabled by default. -->
+    <bool name="config_enable_remove_animations_in_setup_wizard">false</bool>
+
 </resources>
