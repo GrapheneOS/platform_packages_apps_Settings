@@ -30,6 +30,7 @@ import com.android.settings.accessibility.colorcorrection.ui.IntensityPreference
 import com.android.settings.accessibility.colorcorrection.ui.IntensityPreference.Companion.SATURATION_MAX
 import com.android.settings.accessibility.colorcorrection.ui.IntensityPreference.Companion.SATURATION_MIN
 import com.android.settings.testutils.SettingsStoreRule
+import com.android.settings.testutils.inflateViewHolder
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.ReadWritePermit
@@ -37,6 +38,8 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.createAndBindWidget
 import com.android.settingslib.widget.SliderPreference
+import com.android.settingslib.widget.preference.slider.R as SettingsLibSliderR
+import com.google.android.material.slider.Slider
 import com.google.common.truth.Truth.assertThat
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -136,24 +139,51 @@ class IntensityPreferenceTest {
     fun setSliderPosition_min_settingsUpdated() {
         val widget = preference.createAndBindWidget<SliderPreference>(context)
         widget.value = SATURATION_MIN
+        preference.bind(widget, preference)
+        val viewHolder = widget.inflateViewHolder()
+        val slider = viewHolder.findViewById(SettingsLibSliderR.id.slider) as Slider
 
         assertThat(
                 SettingsSecureStore.get(context)
                     .getInt(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
             )
             .isEqualTo(SATURATION_MIN)
+        // SATURATION_MIN is 1 out of 10, which corresponds to 10% intensity.
+        assertThat(slider.stateDescription).isEqualTo("10%")
     }
 
     @Test
     fun setSliderPosition_max_settingsUpdated() {
         val widget = preference.createAndBindWidget<SliderPreference>(context)
         widget.value = SATURATION_MAX
+        preference.bind(widget, preference)
+        val viewHolder = widget.inflateViewHolder()
+        val slider = viewHolder.findViewById(SettingsLibSliderR.id.slider) as Slider
 
         assertThat(
                 SettingsSecureStore.get(context)
                     .getInt(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL)
             )
             .isEqualTo(SATURATION_MAX)
+        // SATURATION_MAX is 10 out of 10, which corresponds to 100% intensity.
+        assertThat(slider.stateDescription).isEqualTo("100%")
+    }
+
+    @Test
+    fun getIncrementStep_returnsOne() {
+        assertThat(preference.getIncrementStep(context)).isEqualTo(1)
+    }
+
+    @Test
+    fun bind_midLevel_verifyStateDescription() {
+        SettingsSecureStore.get(context)
+            .setInt(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_SATURATION_LEVEL, 3)
+        val widget = preference.createAndBindWidget<SliderPreference>(context)
+        val viewHolder = widget.inflateViewHolder()
+        val slider = viewHolder.findViewById(SettingsLibSliderR.id.slider) as Slider
+
+        // Level 3 out of 10 corresponds to 30% intensity.
+        assertThat(slider.stateDescription).isEqualTo("30%")
     }
 
     @Test
