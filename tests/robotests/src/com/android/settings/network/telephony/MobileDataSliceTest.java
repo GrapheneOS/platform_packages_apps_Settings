@@ -218,4 +218,19 @@ public class MobileDataSliceTest {
         assertThat(mobileData).isNotNull();
         verify(mListBuilder, never()).addRow(any());
     }
+
+    @Test
+    public void getSlice_isSettingsIntelligence_doesNotCallGetSummary() {
+        android.content.pm.PackageManager packageManager =
+                org.mockito.Mockito.mock(android.content.pm.PackageManager.class);
+        doReturn(packageManager).when(mContext).getPackageManager();
+        String siPackage = mContext.getString(R.string.config_settingsintelligence_package_name);
+        int callingUid = android.os.Binder.getCallingUid();
+        when(packageManager.getPackagesForUid(callingUid)).thenReturn(new String[]{siPackage});
+
+        Slice mobileData = mMobileDataSlice.getSlice();
+
+        assertThat(mobileData).isNotNull();
+        verify(mSubscriptionManager, never()).getActiveSubscriptionInfo(anyInt());
+    }
 }
