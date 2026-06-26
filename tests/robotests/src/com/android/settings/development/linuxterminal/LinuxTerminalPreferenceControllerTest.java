@@ -30,9 +30,11 @@ import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.eq;
 
 import android.content.Context;
+import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.PackageManager.NameNotFoundException;
+import android.os.Bundle;
 import android.os.storage.StorageManager;
 import android.system.virtualmachine.VirtualMachineManager;
 
@@ -53,6 +55,7 @@ public class LinuxTerminalPreferenceControllerTest {
     @Mock private StorageManager mStorageManager;
     @Mock private VirtualMachineManager mVirtualMachineManager;
     @Mock private PackageInfo mPackageInfo;
+    private ApplicationInfo mApplicationInfo;
 
     private LinuxTerminalPreferenceController mController;
 
@@ -65,6 +68,12 @@ public class LinuxTerminalPreferenceControllerTest {
         doReturn(mPackageInfo)
                 .when(mPackageManager)
                 .getPackageInfo(eq(TERMINAL_PACKAGE_NAME), anyInt());
+
+        mApplicationInfo = new ApplicationInfo();
+        mApplicationInfo.metaData = new Bundle();
+        doReturn(mApplicationInfo)
+                .when(mPackageManager)
+                .getApplicationInfo(eq(TERMINAL_PACKAGE_NAME), anyInt());
 
         doReturn(mStorageManager).when(mContext).getSystemService(StorageManager.class);
         doReturn(STORAGE_MIN_BYTES).when(mStorageManager).getPrimaryStorageSize();
@@ -125,6 +134,24 @@ public class LinuxTerminalPreferenceControllerTest {
         mController = createController(mContext);
 
         assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
+    public void isAvailable_whenPackageExistsAndEnabledByDefault_returnsFalse() throws Exception {
+        mApplicationInfo.metaData.putBoolean(
+                "com.android.virtualization.terminal.ENABLED_BY_DEFAULT", true);
+        mController = createController(mContext);
+
+        assertThat(mController.isAvailable()).isFalse();
+    }
+
+    @Test
+    public void isAvailable_whenPackageExistsAndNotEnabledByDefault_returnsTrue() throws Exception {
+        mApplicationInfo.metaData.putBoolean(
+                "com.android.virtualization.terminal.ENABLED_BY_DEFAULT", false);
+        mController = createController(mContext);
+
+        assertThat(mController.isAvailable()).isTrue();
     }
 
     private LinuxTerminalPreferenceController createController(Context context) {
