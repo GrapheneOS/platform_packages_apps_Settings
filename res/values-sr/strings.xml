@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"метрички, империјални, температура, висина, тежина, удаљеност, целзијус, фаренхајт, фунте, килограми, kg, миља, километар, инчи, центиметри, метри, јединица"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"цифра, цифре, број, бројеви, систем нумерисања"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"недеља, понедељак, уторак, среда, четвртак, петак, субота, први дан"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"језик, локално, регион"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Регионална подешавања"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Изаберите подешавања јединица и бројева"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Омогућите апликацијама да сазнају ваша регионална подешавања како би могле да персонализују ваш доживљај."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Подесите откључавање екрана"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Да бисте побољшали безбедност, подесите PIN, шаблон или лозинку за овај уређај"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Да бисте побољшали безбедност, подесите PIN или лозинку за овај уређај."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Подеси откључавање екрана"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Подесите откључавање екрана"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Да бисте побољшали безбедност, подесите PIN, шаблон или лозинку за овај уређај"</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Подешавања откључавања екрана"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Опције откључавања екрана"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Опције откључавања екрана"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Подеси PIN"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Подеси лозинку"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Подеси шаблон"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Откључавање које се аутоматски потврђује"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Откључава се аутоматски ако унесете PIN са 6 или више цифара. То је мало мање поуздано него да додирнете Enter да бисте потврдили."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Аутоматски потврди тачан PIN"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Нисмо успели да укључимо закључавање SIM-а"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"Важи"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Откажи"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Сачувај PIN у Менаџеру лозинки"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Подешавања заштите SIM-а"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Захтевај PIN за SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Захтевај PIN за eSIM"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM је сада заштићен"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM је заштићен PIN-ом <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPIN можете да видите у сваком тренутку у подешавањима заштите SIM-а."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Преузимање PIN-а није успело"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN за <xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nНе делите овај PIN ни са ким."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Захтевај PIN ради коришћења телефона"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-ом за SIM управља Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Захтевај PIN за коришћење телефона"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Побољшајте контраст текста"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Оивичен текст је заменио текст високог контраста. Можете да га укључите у делу <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Отворите <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Корекција боја је ажурирана"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Прегледајте подешавања корекције боја"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Прикажи"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Оивичен текст"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Додајте црну или белу позадину око текста да бисте повећали контраст"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Аутоматски ажурирај увелич. екрана"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Пречице за приступачност"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Дугме Приступачност, пречица за тастере за јачину звука"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Прикажи у Брзим подешавањима"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Прилагођава приказ боја како би се помогло особама са потешкоћама у разликовању боја"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Типови корекција"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Корекција боја прилагођава боје на екрану како би вам помогла да лакше разликујете нијансе. Ова функција је намењена особама које имају потешкоћа са разликовањем боја и није предвиђена за опште побољшање приказа на екрану."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Пример имејла"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Добро јутро! Овде је &lt;a href=&gt;дељени документ&lt;/a&gt; за пројекат. Прегледајте &lt;font color=red&gt;хитне ставке&lt;/font&gt; означене црвеном бојом и &lt;font color=green&gt;довршене ставке&lt;/font&gt; означене зеленом бојом."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Црвено-зелено, делимично слепило за зелену"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Црвено-зелена (деутераномалија)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Црвено-зелено, делимично слепило за црвену"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Црвено-зелена (протаномалија)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Плаво-жуто"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Плаво-жута (тританомалија)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Сивило"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Сивило"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Интензитет"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Интензитет"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Није доступно за режим сивила или када је онемогућена корекција боја"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Прилагођавајте док вам пробне слике не буду јасне"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Деутераномалија"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Раздвојите преклапајуће зелене, црвене и браон нијансе"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Протаномалија"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Појачајте бледе црвене нијансе и раздвојте их од зелених"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Тританомалија"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Раздвојите преклапајуће плаве, зелене и жуте нијансе"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Уклања све боје"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Додатно затамњено"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Додатно затамни екран"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Пречица за додатно затамњење"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Управљајте помоћу вештачке интелигенције"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Статусна трака"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Иконе системских контрола и обавештења на статусној траци"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Прикажи помоћног агента на статусној траци"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Дозволите помоћном агенту да приказује напредак задатака и ажурирања на статусној траци"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Све"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Сертификат Play заштите"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Сертификовано"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Није сертификовано"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Овај уређај је прошао тестирање компатибилности са Android-ом и може безбедно да покреће апликације са Google-а и из Play продавнице.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Уређај нема сертификат Play заштите и можда нема заштиту од безбедносних претњи.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Сазнајте више о сертификату Play заштите"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Број верзије"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Широко дистрибуирана"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Није много коришћено"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Верзију Android-а на уређају користи много других уређаја. Већа је вероватноћа да су широко дистрибуиране верзије безбедне.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Вашу конкретну верзију Android-а не дели много уређаја. То може да буде због недавних ажурирања софтвера, прилагођеног софтвера или старије верзије на уређају. Ажурирајте уређај да бисте одржавали Android верзију ажурном.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Сазнајте више о заступљености верзије"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Покретачки програм"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Закључан"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Откључан"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Закључан покретачки програм омогућава да се на овом уређају учита само званични, потписани оперативни систем.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Откључан покретачки програм омогућава инсталирање незваничних верзија оперативних система, што заобилази безбедносне провере које се користе током покретања.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Сазнајте више о покретачком програму"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Статус покретања"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Верификовано"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"Стање верификованог покретања означава званични и непромењени оперативни систем који спречава неовлашћене промене његових подешавања.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Самопотписан"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"Стање покретања са самопотписивањем означава оперативни систем који је потписан прилагођеним кључем, а не званичним кључем произвођача. То је типично за прилагођени софтвер који сте инсталирали, али може да представља ризик ако га нисте лично овластили.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Неверификовано"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Неверификовано стање покретања указује на то да је покретачки програм уређаја откључан. Откључан покретачки програм омогућава да се системски софтвер мења и излаже податке већем ризику од безбедносних претњи.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Није успело"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Неуспешно стање покретања указује на то да је софтвер уређаја промењен или да је неко унео неовлашћене измене. Уређај можда неће моћи нормално да се покрене ни да безбедно заштити податке.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Сазнајте више о статусима покретања"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Верификујте помоћу другог уређаја"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Хеш верификованог покретања"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Аутентичност верзије Android-а можете додатно да проверите помоћу другог поузданог уређаја."</string>
@@ -5811,8 +5778,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Тражи откључавање за Брза подешавања"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Да бисте спречили неовлашћене промене, морате да откључате уређај како бисте користили WiFi, Bluetooth, мобилне податке и режим рада у авиону."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Користите текст да бисте комуницирали током позива"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6295,12 +6261,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Није омогућена ниједна продавница апликација"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Филтери продавнице апликација за садржај нису доступни јер на овом уређају није омогућена ниједна продавница апликација. Да бисте подесили филтере садржаја, поново омогућите продавнице апликација у одељку Подешавања &gt; Апликације"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Ограничења апликација"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Подешена су ограничења апликација"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Ништа"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Блокирајте апликације и подесите ограничења"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Име"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Недавно инсталирано"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Време проведено данас"</string>
@@ -6313,19 +6276,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволи апликацију"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Блокирано"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ова апликација је сада блокирана на овом уређају. Не може да се види или користи."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Без временског ограничења"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Подеси временско ограничење (сс:мм)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Ако блокирате ову апликацију, Android и друге апликације можда више неће радити исправно. Имајте на уму да не можете да избришете ову апликацију јер је била унапред инсталирана на овом уређају. Ако је блокирате, искључићете ову апликацију и сакрићете је на уређају."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Блокирај апликацију"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Откажи"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Детаљи о апликацији"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Промене ових подешавања апликације се примењују само на овај уређај"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Филтери веб-садржаја"</string>
@@ -6518,36 +6479,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Све"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Закључано"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Није закључано"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Брзо закључајте апликације да бисте спречили неовлашћени приступ"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Закључавање апликација штити апликације помоћу PIN-а"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Закључавање апликација штити апликације помоћу шаблона"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Закључавање апликација штити апликације помоћу лозинке"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Закључавање апликације штити апликације помоћу откључавања отиском прста или PIN-а"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Закључавање апликација штити апликације помоћу откључавања отиском прста или шаблона"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Закључавање апликација штити апликације помоћу откључавања отиском прста или лозинке"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Закључавање апликација штити апликације помоћу откључавања лицем или PIN-а"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Закључавање апликација штити апликације помоћу откључавања лицем или шаблона"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Закључавање апликација штити апликације помоћу откључавања лицем или лозинке"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Закључавање апликација штити апликације помоћу откључавања отиском прста, откључавања лицем или PIN-а"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Закључавање апликација штити апликације помоћу откључавања отиском прста, откључавања лицем или шаблона"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Закључавање апликација штити апликације помоћу откључавања отиском прста, откључавања лицем или лозинке"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Закључавање апликација штити апликације помоћу биометријских података или откључавања екрана"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Подешавања закључавања апликација"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Безбедност SIM-а"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Можете да затражите PIN за откључавање SIM-а када га уклоните са овог уређаја"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Назад, Почетак, Недавно."</string>

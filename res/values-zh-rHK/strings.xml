@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"公制, 英制, 溫度, 高度, 重量, 距離, 攝氏, 華氏, 磅, 公斤, kg, 英里, 公里, 吋, 厘米, 米, 單位"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"數位, 數字, 號碼系統"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"星期日, 星期一, 星期二, 星期三, 星期四, 星期五, 星期六, 第一日"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"語言, 本地, 地區"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"地區偏好設定"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"設定單位及數字偏好設定"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"讓應用程式存取地區偏好設定，為你提供個人化體驗。"</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"設定螢幕鎖定"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"為加強安全，建議你為此裝置設定 PIN、解鎖圖案或密碼。"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"為加強安全，請為此裝置設定 PIN 或密碼。"</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"設定螢幕鎖定"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"設定螢幕鎖定"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"為加強安全，建議你為此裝置設定 PIN、解鎖圖案或密碼。"</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"螢幕鎖定設定"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"螢幕鎖定選項"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"螢幕鎖定選項"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"改為設定 PIN"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"改為設定密碼"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"改為設定圖案"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"自動確認解鎖"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"輸入正確的 PIN (至少 6 位數) 就會自動解鎖。安全性較輕按 Enter 鍵確認 PIN 為低。"</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"自動確認正確 PIN"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"無法開啟 SIM 卡鎖定功能"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"確定"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"取消"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"將 PIN 儲存至密碼管理工具"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM 卡保護設定"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"需要 SIM 卡 PIN"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"需要 eSIM 卡 PIN"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"你的 SIM 卡現已受保護"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM 卡目前受 PIN「<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>」保護。\n\n你可隨時在 SIM 卡保護設定中查看 PIN。"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"無法取得 PIN"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM 卡 PIN"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN：<xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\n請勿與任何人分享此 PIN。"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"需要 PIN 才能使用手機"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM 卡 PIN 由 Android 管理"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"需要 PIN 才能使用手機"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"提升文字對比度"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"文字加外框功能已取代高對比文字，你可前往「<xliff:g id="SETTINGS">%1$s</xliff:g>」開啟此功能。"</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"前往「<xliff:g id="SETTINGS">%1$s</xliff:g>」"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"色彩校正功能已更新"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"查看色彩校正設定"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"查看"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"為文字加上外框"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"在文字周圍加上黑色或白色背景，以提升對比度"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"自動更新螢幕放大設定"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"無障礙功能捷徑"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"無障礙功能按鈕、音量鍵快速鍵"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"在「快速設定」中顯示"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"調整顏色顯示方式，協助色覺辨認障礙使用者"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"修正類型"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"色彩校正功能會修改螢幕顏色，協助你區分不同色調。此功能專為色弱人士而設，不適用於一般用途的螢幕強化。"</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"電郵範例"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"早晨！這是項目的 &lt;a href=&gt;共用文件&lt;/a&gt;。請查看標示為紅色的&lt;font color=red&gt;緊急項目&lt;/font&gt;，以及標示為綠色的&lt;font color=green&gt;已完成項目&lt;/font&gt;。"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"紅綠，綠色弱"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"紅綠不分 (綠色弱視)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"紅綠，紅色弱"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"紅綠不分 (紅色弱視)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"藍黃不分"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"藍黃不分 (藍色弱視)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"灰階螢幕"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"灰階"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"強度"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"強度"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"使用灰階螢幕模式或停用色彩校正時無法調整"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"調整至範例圖片看起來清晰為止"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"綠色弱視"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"分開重疊的綠色、紅色和啡色"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"紅色弱視"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"調亮暗紅色，並與綠色分隔開"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"藍色弱視"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"分開重疊的藍色、綠色和黃色"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"移除所有顏色"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"超暗"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"使用超暗螢幕"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"超暗功能捷徑"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"使用 AI 管理"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"狀態列"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"控制狀態列上的系統和通知圖示"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"在狀態列顯示數碼助理代理程式"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"允許數碼助理代理程式在狀態列顯示工作進度和更新"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"全部"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect 認證"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"已認證"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"未認證"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"此裝置已通過 Android 兼容性測試，可安全執行 Google 和「Play 商店」的應用程式。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"你的裝置未經 Play Protect 認證，可能無法防範安全威脅。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"進一步瞭解 Play Protect 認證"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"版本號碼"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"已廣泛發佈"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"非廣泛使用"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"很多其他裝置也使用你裝置的 Android 版本。廣泛發佈的版本較有可能安全。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"使用你特定 Android 版本的裝置不多，可能是因為裝置近期更新了軟件、使用自訂軟件或使用較舊版本所致。請更新裝置，以確保 Android 版本為最新。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"進一步瞭解版本普及度"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"啟動程式"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已鎖定"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解鎖"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"鎖定啟動程式可確保此裝置只會載入官方並已簽署的作業系統。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"啟動程式解鎖後，裝置便可安裝非官方版本的作業系統，繞過啟動時使用的安全檢查。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"進一步瞭解啟動程式"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"開機狀態"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"已驗證"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"開機狀態顯示為已驗證即表示官方作業系統未經修改，有助防止未經授權變更設定。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"自簽"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"開機狀態顯示為自簽即表示作業系統已使用自訂金鑰而非官方製造商的金鑰簽署。這是你安裝的自訂軟件的典型情況，但如果你沒有親自授權，可能會帶來風險。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"未經驗證"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"開機狀態顯示為未驗證即表示裝置的啟動程式已解鎖。解鎖啟動程式會允許修改系統軟件，並增加資料受安全威脅的風險。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"失敗"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"開機狀態顯示為失敗即表示裝置軟件已遭修改或干擾。你的裝置可能無法正常啟動或安全地保護你的資料。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"進一步瞭解開機狀態"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"使用另一部裝置驗證"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"驗證開機雜湊"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"你可以使用信任的第二部裝置查核 Android 版本是否為正版。"</string>
@@ -5810,8 +5777,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"需要解鎖才能使用「快速設定」"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"為防止未經授權的變更，你必須解鎖裝置才能使用 Wi-Fi、藍牙、流動數據和飛行模式。"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"在通話期間使用短訊通訊"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"未啟用任何應用程式商店"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"由於此裝置未啟用任何應用程式商店，因此無法設定應用程式商店的內容篩選器。如要設定，請前往「設定」&gt; [應用程式] 重新啟用應用程式商店"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"應用程式時限"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"已設定應用程式時限"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"無"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"封鎖應用程式和設定時限"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"名稱"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近安裝"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"今日使用時間"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"允許應用程式"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"已封鎖"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"這個應用程式已在此裝置上封鎖，因此無法查看或使用。"</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"沒有時限"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"設定時間限制 (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"如你封鎖此應用程式，Android 和其他應用程式可能無法正常運作。請謹記，由於此應用程式已預先安裝至你的裝置，因此無法刪除。封鎖後，你便可在裝置上關閉並隱藏此應用程式。"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"封鎖應用程式"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"取消"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"應用程式詳細資料"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"對這些應用程式設定所作的變更，只會套用至此裝置"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"網絡內容篩選器"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"全部"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"已鎖定"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"未鎖定"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"快速鎖定應用程式，防止未經授權存取"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"應用程式鎖定功能透過 PIN 保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"應用程式鎖定功能透過圖案保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"應用程式鎖定功能透過密碼保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"應用程式鎖定功能透過「指紋解鎖」或 PIN 保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"應用程式鎖定功能透過「指紋解鎖」或圖案保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"應用程式鎖定功能透過「指紋解鎖」或密碼保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"應用程式鎖定功能透過「面孔解鎖」或 PIN 保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"應用程式鎖定功能透過「面孔解鎖」或圖案保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"應用程式鎖定功能透過「面孔解鎖」或密碼保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"應用程式鎖定功能透過「指紋解鎖」、「面孔解鎖」或 PIN 保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"應用程式鎖定功能透過「指紋解鎖」、「面孔解鎖」或圖案保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"應用程式鎖定功能透過「指紋解鎖」、「面孔解鎖」或密碼保護你的應用程式"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"應用程式鎖定功能透過生物識別資料或螢幕鎖定憑證保護你的應用程式"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"應用程式鎖定設定"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM 卡安全性"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"你可設定從此裝置移除 SIM 卡時，須輸入 PIN 才能解鎖 SIM 卡"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"返回、主畫面、最近使用。"</string>

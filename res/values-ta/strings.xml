@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"அளவீடு, இம்பீரியல், வெப்பநிலை, உயரம், எடை, தொலைவு, செல்சியஸ், ஃபாரன்ஹீட், பவுண்டுகள், கிலோகிராம், கிகி, மைல், கிலோமீட்டர், அங்குலம், சென்டிமீட்டர், மீட்டர், யூனிட்"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"இலக்கம், இலக்கங்கள், எண், எண்கள், எண்ணிடுதல் அமைப்பு"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"ஞாயிறு, திங்கள், செவ்வாய், புதன், வியாழன், வெள்ளி, சனி, முதல் நாள்"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"மொழி, இடம், பிராந்தியம்"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"பிராந்தியத்திற்கேற்ற விருப்பங்கள்"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"யூனிட்கள் மற்றும் எண் விருப்பத்தேர்வுகளை அமைக்கலாம்"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"உங்கள் பிராந்தியத்திற்கேற்ற விருப்பங்களை ஆப்ஸுக்குத் தெரிவியுங்கள். இதனால் உங்கள் அனுபவத்தை ஆப்ஸால் பிரத்தியேகமாக்க முடியும்."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"திரைப் பூட்டை அமையுங்கள்"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்(PIN), பேட்டர்ன் அல்லது கடவுச்சொல்லை அமையுங்கள்."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்னையோ கடவுச்சொல்லையோ அமையுங்கள்."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"திரைப் பூட்டை அமை"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"திரைப் பூட்டை அமைத்தல்"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின், பேட்டர்ன் அல்லது கடவுச்சொல்லை அமைக்கலாம்."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"திரைப் பூட்டு அமைப்புகள்"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"திரைப் பூட்டு விருப்பங்கள்"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"திரைப் பூட்டு விருப்பங்கள்"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"இதற்கு மாறாக பின்னை அமைக்கலாம்"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"இதற்கு மாறாக கடவுச்சொல்லை அமைக்கலாம்"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"இதற்கு மாறாக பேட்டர்னை அமைக்கலாம்"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"தானாக உறுதிப்படுத்தி அன்லாக் செய்தல்"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"6 அல்லது அதற்கு மேற்பட்ட இலக்கங்களுடைய சரியான பின்னை உள்ளிட்டால் தானாக அன்லாக் ஆகும். உறுதிப்படுத்த Enter பட்டனைத் தட்டுவதை விட இது சற்று குறைந்த பாதுகாப்புடையதாகும்."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"சரியான பின்னைத் தானாக உறுதிப்படுத்தும்"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"சிம் பூட்டை ஆன் செய்ய முடியவில்லை"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"சரி"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ரத்துசெய்"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"பின்னைக் கடவுச்சொல் நிர்வாகியில் சேமி"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"சிம் பாதுகாப்பு அமைப்புகள்"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"சிம் பின் தேவை"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM பின் தேவை"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"உங்கள் சிம் இப்போது பாதுகாப்பாக உள்ளது"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"உங்கள் சிம் <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> பின் மூலம் பாதுகாக்கப்படுகிறது.\n\nசிம் பாதுகாப்பு அமைப்புகளில் எப்போது வேண்டுமானாலும் பின்னைப் பார்க்கலாம்."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"பின்னைப் பெற முடியவில்லை"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> சிம் பின்"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"பின்: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nஇந்தப் பின்னை யாருடனும் பகிர வேண்டாம்."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android மூலம் சிம் பின் நிர்வகிக்கப்படுகிறது"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"மொபைலைப் பயன்படுத்த பின் தேவை"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"வார்த்தைகளின் ஒளி மாறுபாட்டை மேம்படுத்துங்கள்"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"அதிக ஒளி மாறுபாடுடைய வார்த்தைகளை அவுட்லைன் வார்த்தைகள் மாற்றிவிட்டன. <xliff:g id="SETTINGS">%1$s</xliff:g> என்பதற்குச் சென்று அதை ஆன் செய்யலாம்."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g>க்குச் செல்"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"கலர் கரெக்‌ஷன் புதுப்பிக்கப்பட்டுள்ளது"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"கலர் கரெக்‌ஷன் அமைப்புகளைச் சரிபாருங்கள்"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"சரிபாருங்கள்"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"அவுட்லைன் வார்த்தை"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"வண்ண மாறுபாட்டை அதிகரிக்க, வார்த்தைகளைச் சுற்றி கருப்பு அல்லது வெள்ளை பின்னணியைச் சேர்க்கும்"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"திரை உருப்பெருக்கத்தைத் தானாகப் புதுப்பி"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"மாற்றுத்திறன் வசதி ஷார்ட்கட்கள்"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"மாற்றுத்திறன் பட்டன், ஒலியளவு பட்டன்கள் ஷார்ட்கட்"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"விரைவு அமைப்புகளில் காட்டு"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"நிறப்பார்வைக் குறைபாடுகள் உள்ளவர்களுக்கு உதவும் வகையில், நிறங்கள் காட்டப்படும் விதத்தைச் சரிசெய்யும்"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"கரெக்‌ஷன் வகைகள்"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"வெவ்வேறு நிறங்களை வேறுபடுத்திக் காட்ட உதவும் வகையில், திரையின் நிறங்களைக் கலர் கரெக்‌ஷன் மாற்றும். இந்த அம்சம் நிறப்பார்வைக் குறைபாடுகள் உள்ளவர்களுக்காக வடிவமைக்கப்பட்டுள்ளது. இது பொதுவான நோக்கங்களுக்காகக் காட்சித் தரத்தை மேம்படுத்தும் அம்சம் அல்ல."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"சாம்பிள் ஈமெயில்"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"காலை வணக்கம்! புராஜெக்ட்டுக்கான &lt;a href=&gt;பகிரப்பட்ட ஆவணம்&lt;/a&gt; இதோ. சிவப்பு நிறத்தில் குறிக்கப்பட்டுள்ள &lt;font color=red&gt;அவசரமானவற்றையும்&lt;/font&gt;, பச்சை நிறத்தில் குறிக்கப்பட்டுள்ள &lt;font color=green&gt;நிறைவுசெய்யப்பட்டவற்றையும்&lt;/font&gt; சரிபாருங்கள்."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"சிவப்பு-பச்சை, பச்சை நிறக்குறைபாடு"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"சிவப்பு-பச்சை (டியூடெரனோமலி)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"சிவப்பு-பச்சை, சிவப்பு நிறக்குறைபாடு"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"சிவப்பு-பச்சை (புரோடனோமலி)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"நீலம்-மஞ்சள்"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"நீலம்-மஞ்சள் (டிரைடெனோமலி)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"கிரே ஸ்கேல்"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"கிரேஸ்கேல்"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"வண்ணத்தின் அடர்த்தி"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"ஒளிச்செறிவு"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"கிரேஸ்கேல் பயன்முறையில் அல்லது கலர் கரெக்‌ஷன் முடக்கப்பட்டுள்ளபோது கிடைக்காது"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"சாம்பிள் படங்கள் தெளிவாகத் தெரியும் வரை சரிசெய்யலாம்"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"டியூட்டரானோமலி"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"ஒன்றோடு ஒன்று கலந்திருக்கும் பச்சை, சிவப்பு மற்றும் பிரவுன் நிறங்களை வேறுபடுத்திக் காட்டலாம்"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"பிரோடனோமலி"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"மங்கலான சிவப்பு நிறங்களைப் பிரகாசமாக்கி, அவற்றைப் பச்சை நிறங்களிலிருந்து வேறுபடுத்திக் காட்டும்"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"ட்ரைடானோமலி"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"ஒன்றோடு ஒன்று கலந்திருக்கும் நீலம், பச்சை மற்றும் மஞ்சள் நிறங்களை வேறுபடுத்திக் காட்டும்"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"அனைத்து நிறங்களையும் அகற்றும்"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"மிகக் குறைவான வெளிச்சம்"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"திரையின் வெளிச்சத்தை மிகவும் குறை"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"மிகக் குறைவான வெளிச்சத்திற்கான ஷார்ட்கட்"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI மூலம் நிர்வகித்தல்"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"நிலைப் பட்டி"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"நிலைப் பட்டியில் சிஸ்டம் மற்றும் அறிவிப்பு ஐகான்களைக் கட்டுப்படுத்தலாம்"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"நிலைப் பட்டியில் அசிஸ்டண்ட் ஏஜெண்ட்டைக் காட்டுதல்"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"நிலைப் பட்டியில் பணியின் செயல்நிலையையும் அறிவிப்புகளையும் காட்ட அசிஸ்டண்ட் ஏஜெண்ட்டை அனுமதிக்கும்"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"அனைத்தும்"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect சான்றிதழ்"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"சான்றளிக்கப்பட்டது"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"சான்றளிக்கப்படவில்லை"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"இந்தச் சாதனம் Android இணக்கத்தன்மைப் பரிசோதனையில் தேர்ச்சிபெற்றுள்ளது, இதனால் Google, Play Store ஆகியவற்றில் இருந்து ஆப்ஸைப் பாதுகாப்பாக இயக்க முடியும்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"உங்கள் சாதனம் Play Protect சான்றளிக்கப்படவில்லை. இதனால் பாதுகாப்பு அச்சுறுத்தல்களில் இருந்து இது பாதுகாக்கப்படாமல் போகலாம்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Play Protect சான்றிதழ் பற்றி மேலும் தெரிந்துகொள்ளுங்கள்"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"பதிப்பு எண்"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"அதிகம் விநியோகிக்கப்பட்டது"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"அதிகம் பயன்படுத்தப்படாதது"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"உங்கள் சாதனத்தில் உள்ள Android பதிப்பை ஏராளமான சாதனங்கள் பயன்படுத்துகின்றன. ஏராளமானோர் பயன்படுத்தும் பதிப்புகள் பாதுகாப்பானவையாக இருக்க அதிக வாய்ப்புள்ளது.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"உங்கள் குறிப்பிட்ட Android பதிப்பை சில சாதனங்களே பயன்படுத்துகின்றன. சமீபத்திய மென்பொருள் புதுப்பிப்புகள், பிரத்தியேக மென்பொருள் அல்லது உங்கள் சாதனத்தில் உள்ள பழைய பதிப்பு காரணமாக இது ஏற்பட்டிருக்கக்கூடும். உங்கள் Android பதிப்பைச் சமீபத்தியதாக வைத்திருக்க உங்கள் சாதனத்தைப் புதுப்பியுங்கள்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"பதிப்பின் பயன்பாட்டு நிலை பற்றி மேலும் தெரிந்துகொள்ளுங்கள்"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"பூட்லோடர்"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"லாக் செய்யப்பட்டுள்ளது"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"அன்லாக் செய்யப்பட்டுள்ளது"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"கையொப்பமிடப்பட்ட அதிகாரப்பூர்வ ஆப்ரேட்டிங் சிஸ்டத்தை மட்டுமே இந்தச் சாதனத்தில் ஏற்ற முடியும் என்பதை பூட்டப்பட்ட பூட்லோடர் உறுதிசெய்கிறது.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"அன்லாக் செய்யப்பட்ட பூட்லோடர் மூலம் அதிகாரப்பூர்வமற்ற ஆப்ரேட்டிங் சிஸ்டம் பதிப்புகள் நிறுவப்படலாம். இது சாதனத் தொடக்கத்தின்போது பயன்படுத்தப்படும் பாதுகாப்புச் சரிபார்ப்புகளைத் தவிர்க்கும்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"பூட்லோடர் பற்றி மேலும் தெரிந்துகொள்ளுங்கள்"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"தொடக்க நிலை"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"சரிபார்க்கப்பட்டது"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"சரிபார்க்கப்பட்ட தொடக்க நிலை என்பது அதிகாரப்பூர்வமான, மாற்றியமைக்கப்படாத ஆப்ரேட்டிங் சிஸ்டத்தைக் குறிக்கிறது. இது அதன் அமைப்புகளில், அங்கீகரிக்கப்படாத மாற்றங்கள் செய்யப்படுவதைத் தடுக்க உதவுகிறது.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"சுய கையொப்பம்"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"சுய கையொப்பத் தொடக்க நிலை என்பது அதிகாரப்பூர்வ உற்பத்தியாளரின் குறியீட்டிற்குப் பதிலாக பிரத்தியேகக் குறியீடு மூலம் கையொப்பமிடப்பட்ட ஆப்ரேட்டிங் சிஸ்டத்தைக் குறிக்கிறது. நீங்கள் நிறுவிய பிரத்தியேக மென்பொருளுக்கு இது வழக்கமானதாக இருந்தாலும், தனிப்பட்ட முறையில் இதை அங்கீகரிக்கவில்லை என்றால் ஆபத்தை ஏற்படுத்தலாம்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"சரிபார்க்கப்படாதது"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"சரிபார்க்கப்படாத தொடக்க நிலை என்பது உங்கள் சாதனத்தின் பூட்லோடர் அன்லாக் செய்யப்பட்டுள்ளதைக் குறிக்கிறது. சிஸ்டம் சாஃப்ட்வேரை மாற்ற, அன்லாக் செய்யப்பட்ட பூட்லோடர் அனுமதிக்கிறது. இது பாதுகாப்பு அச்சுறுத்தல்களால் உங்கள் தரவை அதிக ஆபத்திற்கு உள்ளாக்கும்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"தோல்வியடைந்தது"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"சாதனத்தின் தொடக்கம் தோல்வியடைந்தால் உங்கள் சாதன மென்பொருள் மாற்றியமைக்கப்பட்டுள்ளது அல்லது சேதப்படுத்தப்பட்டுள்ளது என்று அர்த்தம். உங்கள் சாதனத்தால் வழக்கம்போல் தொடங்க முடியாமல் போகலாம் அல்லது உங்கள் தரவைப் பாதுகாக்க முடியாமல் போகலாம்.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"தொடக்க நிலைகள் பற்றி மேலும் தெரிந்துகொள்ளுங்கள்"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"வேறொரு சாதனம் மூலம் சரிபாருங்கள்"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"சரிபார்க்கப்பட்ட தொடக்கத்தின் ஹேஷ்"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"நம்பகமான இரண்டாவது சாதனத்தைப் பயன்படுத்தி உங்கள் Android பதிப்பின் உண்மைத்தன்மையைச் சரிபார்க்கலாம்."</string>
@@ -5810,8 +5777,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"விரைவு அமைப்புகளுக்கு அன்லாக் செய்ய வேண்டும்"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"அங்கீகரிக்கப்படாத மாற்றங்களைத் தடுக்க வைஃபை, புளூடூத், மொபைல் டேட்டா, விமான மோட் ஆகியவற்றை நீங்கள் பயன்படுத்துவதற்கு உங்கள் சாதனத்தை அன்லாக் செய்ய வேண்டும்."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"அழைப்பின்போது திரையில் வார்த்தைகள் மூலம் உரையாடலாம்"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ஆப்ஸ்டோர்கள் ஆன் செய்யப்படவில்லை"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"இந்தச் சாதனத்தில் ஆப்ஸ்டோர்கள் ஆன் செய்யப்படாததால் உள்ளடக்கத்திற்கான ஆப்ஸ்டோர் ஃபில்டர்கள் கிடைக்கவில்லை. உள்ளடக்க ஃபில்டர்களை அமைக்க, அமைப்புகள் &gt; ஆப்ஸ் என்பதற்குச் சென்று ஆப்ஸ்டோர்களை மீண்டும் ஆன் செய்யுங்கள்"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ஆப்ஸ் வரம்புகள்"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"ஆப்ஸ் வரம்புகள் அமைக்கப்பட்டன"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"ஏதுமில்லை"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"ஆப்ஸைத் தடுக்கலாம், வரம்புகளை அமைக்கலாம்"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"பெயர்"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"சமீபத்தில் நிறுவப்பட்டவை"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"இன்று செலவிட்ட நேரம்"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ஆப்ஸை அனுமதித்தல்"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"தடுக்கப்பட்டுள்ளது"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"இந்த ஆப்ஸ் இப்போது இந்தச் சாதனத்தில் தடுக்கப்பட்டுள்ளது. அதைப் பார்க்கவோ பயன்படுத்தவோ முடியாது."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"நேர வரம்பு வேண்டாம்"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"நேர வரம்பை அமையுங்கள் (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"இந்த ஆப்ஸைத் தடுத்தால், Android மற்றும் பிற ஆப்ஸ் சரியாகச் செயல்படாமல் போகக்கூடும். இந்தச் சாதனத்தில் முன் நிறுவப்பட்டிருப்பதால் இந்த ஆப்ஸை நீக்க முடியாது என்பதை நினைவில் கொள்ளவும். தடுப்பதன் மூலம் இந்த ஆப்ஸ் ஆஃப் செய்யப்பட்டு சாதனத்தில் மறைக்கப்படும்."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ஆப்ஸைத் தடு"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ரத்துசெய்"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ஆப்ஸ் விவரங்கள்"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"இந்த ஆப்ஸ் அமைப்புகளில் செய்யப்படும் மாற்றங்கள் இந்தச் சாதனத்திற்கு மட்டுமே பொருந்தும்"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"அனைத்தும்"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"பூட்டப்பட்டுள்ளது"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"பூட்டப்படவில்லை"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"உங்கள் ஆப்ஸை அங்கீகாரமின்றி அணுகுவதில் இருந்து விரைவாகப் பூட்டுங்கள்"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"பின் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"பேட்டர்ன் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"கடவுச்சொல் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"கைரேகை அன்லாக் அல்லது பின் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"கைரேகை அன்லாக் அல்லது பேட்டர்ன் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"கைரேகை அன்லாக் அல்லது கடவுச்சொல் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"முகம் காட்டித் திறத்தல் அல்லது பின் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"முகம் காட்டித் திறத்தல் அல்லது பேட்டர்ன் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"முகம் காட்டித் திறத்தல் அல்லது கடவுச்சொல் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"கைரேகை அன்லாக், முகம் காட்டித் திறத்தல் அல்லது பின் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"கைரேகை அன்லாக், முகம் காட்டித் திறத்தல் அல்லது பேட்டர்ன் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"கைரேகை அன்லாக், முகம் காட்டித் திறத்தல் அல்லது கடவுச்சொல் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"பயோமெட்ரிக்ஸ் அல்லது ஸ்கிரீன் லாக் மூலம் ஆப்ஸ் பூட்டு உங்கள் ஆப்ஸைப் பாதுகாக்கிறது"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"ஆப்ஸ் பூட்டு அமைப்புகள்"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"சிம் பாதுகாப்பு"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"இந்தச் சாதனத்தில் இருந்து சிம் அகற்றப்படும்போது, சிம்மை அன்லாக் செய்ய பின்னை அமைக்கலாம்"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"பின்செல், முகப்பு, சமீபத்தியவை."</string>
