@@ -64,7 +64,7 @@ public class BatterySaverScheduleSliderController implements OnPreferenceChangeL
         mSliderPreference.setSliderIncrement(1);
         mSliderPreference.setTickVisible(false);
         mSliderPreference.setHapticFeedbackMode(HAPTIC_FEEDBACK_MODE_ON_TICKS);
-        mSliderPreference.setUpdatesContinuously(true);
+        mSliderPreference.setUpdatesContinuously(false);
         mSliderPreference.setOnPreferenceChangeListener(this);
     }
 
