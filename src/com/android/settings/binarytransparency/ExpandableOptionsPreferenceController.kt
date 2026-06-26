@@ -17,8 +17,6 @@
 package com.android.settings.binarytransparency
 
 import android.content.Context
-import android.content.Intent
-import android.net.Uri
 import android.text.SpannableString
 import android.text.Spanned
 import android.text.style.URLSpan
@@ -31,6 +29,7 @@ import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceScreen
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController
+import com.android.settings.widget.LinkifySummaryPreference
 import com.android.settingslib.widget.ExpandablePreference
 import kotlinx.coroutines.launch
 
@@ -206,14 +205,13 @@ class ExpandableOptionsPreferenceController(context: Context, key: String) :
                 existingGroup.icon = context.getDrawable(data.iconResId)
                 if (existingExpl != null) {
                     existingExpl.summary = getExplanationSummary(data)
+                    existingExpl.isSelectable = false
                 } else {
-                    val learnMoreIntent = Intent(Intent.ACTION_VIEW)
-                    learnMoreIntent.data = Uri.parse(data.learnMoreUrl)
                     existingGroup.addPreference(
-                        Preference(context).apply {
+                        LinkifySummaryPreference(context).apply {
                             key = explanationKey
                             summary = getExplanationSummary(data)
-                            intent = learnMoreIntent
+                            isSelectable = false
                         }
                     )
                 }
