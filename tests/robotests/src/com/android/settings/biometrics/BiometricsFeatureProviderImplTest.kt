@@ -78,4 +78,41 @@ class BiometricsFeatureProviderImplTest {
         assertThat(result).isEqualTo(safetySourceIssue)
         verify(controller).getSafetySourceIssue(sourceId)
     }
+
+    @Test
+    @DisableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    fun isSnoozeExpired_flagOff_returnsFalseWithoutCallingController() {
+        val result = provider.isSnoozeExpired()
+
+        assertThat(result).isFalse()
+        verify(controller, never()).isSnoozeExpired()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    fun isSnoozeExpired_flagOn_returnsControllerResult() {
+        `when`(controller.isSnoozeExpired()).thenReturn(true)
+
+        val result = provider.isSnoozeExpired()
+
+        assertThat(result).isTrue()
+        verify(controller).isSnoozeExpired()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    fun clearSnoozeState_flagOff_doesNotCallController() {
+        provider.clearSnoozeState()
+
+        verify(controller, never()).clearSnoozeState()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_BIOMETRICS_NUDGE)
+    fun clearSnoozeState_flagOn_callsController() {
+        provider.clearSnoozeState()
+
+        verify(controller).clearSnoozeState()
+    }
 }
+

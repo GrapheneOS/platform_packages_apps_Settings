@@ -18,6 +18,7 @@ package com.android.settings.biometrics
 
 import android.app.PendingIntent
 import android.content.Context
+import android.content.Intent
 import android.hardware.face.FaceManager
 import android.hardware.fingerprint.FingerprintManager
 import android.os.Bundle
@@ -38,13 +39,17 @@ import com.android.settings.safetycenter.FaceSafetySource
 import com.android.settings.safetycenter.FingerprintSafetySource
 import com.android.settings.security.ScreenLockPreferenceDetailsUtils
 import androidx.annotation.Keep
+import java.time.Clock
+import java.time.Duration
+import java.time.Instant
 
 /** Controller to manage safety issues related to biometric enrollment. */
 @Keep
 open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
     private val context: Context,
     private val screenLockPreferenceDetailsUtils: ScreenLockPreferenceDetailsUtils =
-        ScreenLockPreferenceDetailsUtils(context)
+        ScreenLockPreferenceDetailsUtils(context),
+    private val clock: Clock = Clock.systemDefaultZone()
 ) {
 
     /** Returns a [SafetySourceIssue] for biometrics if enrollment is needed. */
@@ -74,17 +79,60 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
 
         val biometricNavigationUtils = BiometricNavigationUtils(userId)
 
+        val onDismissPendingIntent = PendingIntent.getBroadcast(
+            context,
+            userId, // Use userId as request code to prevent cross-user overwrite
+            Intent(context, BiometricsSafetyReceiver::class.java)
+                .setAction(BiometricsSafetyReceiver.ACTION_DISMISS_BIOMETRICS_WARNING)
+                .putExtra(Intent.EXTRA_USER_ID, userId),
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+        )
+
         return when {
             supportFaceAndFingerprint && hasNeitherFaceNorFingerprintEnrolled(userId) && fromFingerprintSource -> {
-                getCombinedBiometricIssue(userId, biometricNavigationUtils)
+                getCombinedBiometricIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
             }
             supportFingerprintOnly && hasNoFingerprintEnrolled(userId) && fromFingerprintSource -> {
-                getFingerprintOnlyIssue(userId, biometricNavigationUtils)
+                getFingerprintOnlyIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
             }
             supportFaceOnly && hasNoFaceEnrolled(userId) && fromFaceSource -> {
-                getFaceOnlyIssue(userId, biometricNavigationUtils)
+                getFaceOnlyIssue(userId, biometricNavigationUtils, onDismissPendingIntent)
             }
             else -> null
+        }
+    }
+
+    /** Returns whether the safety warning snooze period has expired. */
+    open fun isSnoozeExpired(): Boolean {
+        val userHandle = Process.myUserHandle()
+        val userId = userHandle.identifier
+
+        val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+        val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
+        val lastDismissMillis = prefs.getLong(KEY_LAST_DISMISS_TIME, 0L)
+
+        if (lastDismissMillis > 0) {
+            val lastDismissTime = Instant.ofEpochMilli(lastDismissMillis)
+            val now = Instant.now(clock)
+            val timePassed = Duration.between(lastDismissTime, now)
+
+            if (timePassed >= SNOOZE_DURATION) {
+                return true
+            }
+        }
+        return false
+    }
+
+    /** Clears the snooze (dismissal) state. */
+    open fun clearSnoozeState() {
+        val userHandle = Process.myUserHandle()
+        val userId = userHandle.identifier
+
+        val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+        val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
+        if (prefs.contains(KEY_LAST_DISMISS_TIME)) {
+            Log.d(TAG, "Clearing snooze state for user $userId.")
+            prefs.edit().remove(KEY_LAST_DISMISS_TIME).apply()
         }
     }
 
@@ -120,7 +168,8 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         subTitle: String,
         notificationTitle: String,
         notificationText: String,
-        actions: List<SafetySourceIssue.Action>
+        actions: List<SafetySourceIssue.Action>,
+        onDismissPendingIntent: PendingIntent
     ): SafetySourceIssue {
         val customNotification = SafetySourceIssue.Notification.Builder(
             notificationTitle,
@@ -137,6 +186,7 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             .setIssueCategory(SafetySourceIssue.ISSUE_CATEGORY_DEVICE)
             .setCustomNotification(customNotification)
             .setIssueActionability(SafetySourceIssue.ISSUE_ACTIONABILITY_MANUAL)
+            .setOnDismissPendingIntent(onDismissPendingIntent)
 
         actions.forEach { builder.addAction(it) }
         return builder.build()
@@ -144,7 +194,8 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
 
     private fun getCombinedBiometricIssue(
         userId: Int,
-        biometricNavigationUtils: BiometricNavigationUtils
+        biometricNavigationUtils: BiometricNavigationUtils,
+        onDismissPendingIntent: PendingIntent
     ): SafetySourceIssue {
         val issueTitle = context.getString(
             R.string.biometric_safety_issue_enroll_fingerprint_face_title
@@ -186,13 +237,15 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             subTitle = issueSubTitle,
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(faceAction, fpAction)
+            actions = listOf(faceAction, fpAction),
+            onDismissPendingIntent = onDismissPendingIntent
         )
     }
 
     private fun getFingerprintOnlyIssue(
         userId: Int,
-        biometricNavigationUtils: BiometricNavigationUtils
+        biometricNavigationUtils: BiometricNavigationUtils,
+        onDismissPendingIntent: PendingIntent
     ): SafetySourceIssue {
         val issueTitle = context.getString(
             R.string.biometric_safety_issue_enroll_fingerprint_title
@@ -222,13 +275,15 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             subTitle = issueSubTitle,
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(action)
+            actions = listOf(action),
+            onDismissPendingIntent = onDismissPendingIntent
         )
     }
 
     private fun getFaceOnlyIssue(
         userId: Int,
-        biometricNavigationUtils: BiometricNavigationUtils
+        biometricNavigationUtils: BiometricNavigationUtils,
+        onDismissPendingIntent: PendingIntent
     ): SafetySourceIssue {
         val issueTitle = context.getString(
             R.string.biometric_safety_issue_enroll_face_title
@@ -258,7 +313,8 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             subTitle = issueSubTitle,
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(action)
+            actions = listOf(action),
+            onDismissPendingIntent = onDismissPendingIntent
         )
     }
 
@@ -317,5 +373,19 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         const val EXTRA_LAUNCH_FROM_SAFETY_SOURCE = "launch_from_safety_source_issue"
         const val ACTION_SET_FACE_UNLOCK = "SetFaceUnlockActionId"
         const val ACTION_SET_FINGERPRINT_UNLOCK = "SetFingerprintUnlockActionId"
+        private const val SHARED_PREFERENCE_NAME = "BiometricSafetyIssue"
+        private const val KEY_LAST_DISMISS_TIME = "last_dismiss_time"
+        private val SNOOZE_DURATION = Duration.ofDays(30)
+
+        /** Handles the dismissal of the biometric safety issue. */
+        @JvmStatic
+        @JvmOverloads
+        fun handleDismiss(context: Context, userId: Int, clock: Clock = Clock.systemDefaultZone()) {
+            Log.d(TAG, "handleDismiss for user $userId")
+            val userContext = context.createContextAsUser(UserHandle.of(userId), 0)
+            val prefs = userContext.getSharedPreferences(SHARED_PREFERENCE_NAME, Context.MODE_PRIVATE)
+            val now = Instant.now(clock).toEpochMilli()
+            prefs.edit().putLong(KEY_LAST_DISMISS_TIME, now).commit()
+        }
     }
 }
