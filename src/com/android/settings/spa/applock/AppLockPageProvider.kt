@@ -24,7 +24,6 @@ import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricPrompt
 import android.os.Bundle
 import android.os.CancellationSignal
-import android.os.UserHandle
 import android.util.Log
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -94,9 +93,7 @@ fun AppLockListPage() {
     val context = LocalContext.current
     val keyguardManager =
         remember(context) { context.getSystemService(KeyguardManager::class.java) }
-    val isDeviceSecure = remember {
-        keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
-    }
+    val isDeviceSecure = remember { keyguardManager?.isDeviceSecure(context.userId) ?: false }
     val isAuthedState by AppLockAuthTracker.isAuthedFlow.collectAsState()
     val isAuthed = !isDeviceSecure || isAuthedState
 
@@ -109,7 +106,7 @@ fun AppLockListPage() {
 
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_START) {
-                val secure = keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
+                val secure = keyguardManager?.isDeviceSecure(context.userId) ?: false
                 if (!secure) {
                     Log.d(TAG_LIST_PAGE, "Device is insecure, finishing SPA page")
                     activity?.finish()

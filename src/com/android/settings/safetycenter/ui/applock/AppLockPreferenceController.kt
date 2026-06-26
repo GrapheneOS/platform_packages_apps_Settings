@@ -20,7 +20,6 @@ import android.app.admin.DevicePolicyManager
 import android.app.supervision.SupervisionManager
 import android.content.Context
 import android.content.pm.PackageManager
-import android.os.UserHandle
 import android.os.UserManager
 import com.android.settings.core.BasePreferenceController
 
@@ -62,7 +61,7 @@ class AppLockPreferenceController(context: Context, preferenceKey: String) :
             if (um?.isProfile ?: false) return DISABLED_FOR_USER
             if (dpm?.isDeviceManaged ?: false) return DISABLED_FOR_USER
             if (dpm?.isOrganizationOwnedDeviceWithManagedProfile ?: false) return DISABLED_FOR_USER
-            if (sm?.isSupervisionEnabledForUser(UserHandle.myUserId()) ?: false) {
+            if (sm?.isSupervisionEnabledForUser(context.userId) ?: false) {
                 return DISABLED_FOR_USER
             }
 
