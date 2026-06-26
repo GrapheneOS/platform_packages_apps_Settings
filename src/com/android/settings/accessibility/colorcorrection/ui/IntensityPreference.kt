@@ -38,6 +38,7 @@ import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.widget.SliderPreference
 import com.android.settingslib.widget.SliderPreferenceBinding
+import java.text.NumberFormat
 import kotlin.time.Duration.Companion.milliseconds
 
 /** A preference that allows the user to adjust the intensity of color correction. */
@@ -138,13 +139,18 @@ class IntensityPreference(context: Context) :
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
-        preference as SliderPreference
-        preference.updatesContinuously = true
+        val sliderPreference = preference as SliderPreference
+        sliderPreference.updatesContinuously = true
+        sliderPreference.setSliderStateDescription(
+            formatStateDescription(sliderPreference.context, sliderPreference.value)
+        )
     }
 
     override fun getMinValue(context: Context): Int = SATURATION_MIN
 
     override fun getMaxValue(context: Context): Int = SATURATION_MAX
+
+    override fun getIncrementStep(context: Context): Int = 1
 
     override fun onStart(context: PreferenceLifecycleContext) {
         debounceCommitController =
@@ -172,6 +178,7 @@ class IntensityPreference(context: Context) :
                 observer,
                 HandlerExecutor.main,
             )
+            dataStore.addObserver(KEY, observer, HandlerExecutor.main)
         }
     }
 
@@ -179,6 +186,7 @@ class IntensityPreference(context: Context) :
         settingsKeyedObserver?.let { observer ->
             dataStore.removeObserver(SETTING_KEY_COLOR_CORRECTION_MODE, observer)
             dataStore.removeObserver(SETTING_KEY_COLOR_CORRECTION_ENABLED, observer)
+            dataStore.removeObserver(KEY, observer)
         }
         settingsKeyedObserver = null
         debounceCommitController?.cancelPendingCommit()
@@ -187,6 +195,17 @@ class IntensityPreference(context: Context) :
 
     override val sensitivityLevel: Int
         get() = SensitivityLevel.NO_SENSITIVITY
+
+    private var percentFormat: NumberFormat? = null
+
+    private fun formatStateDescription(context: Context, sliderValue: Int): CharSequence {
+        val percentage = sliderValue / 10f
+        if (percentFormat == null) {
+            percentFormat =
+                NumberFormat.getPercentInstance(context.resources.configuration.locales.get(0))
+        }
+        return percentFormat!!.format(percentage.toDouble())
+    }
 
     companion object {
         private const val CONDITION_DESCRIPTION =
