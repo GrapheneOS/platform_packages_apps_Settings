@@ -81,7 +81,8 @@ class SettingsPreferenceServiceRoboTest {
         snm.setZenModeConfig(config)
         context.sendStickyBroadcast(batteryIntent)
         // Verify real production screens are successfully registered
-        assertThat(PreferenceScreenRegistry.preferenceScreenMetadataFactories.size).isGreaterThan(0)
+        assertThat(PreferenceScreenRegistry.apiPreferenceScreenFactories.size).isGreaterThan(0)
+        assertThat(PreferenceScreenRegistry.uiPreferenceScreenFactories.size).isGreaterThan(0)
 
         val controller = Robolectric.buildService(SettingsPreferenceService::class.java)
         service = controller.create().get()
