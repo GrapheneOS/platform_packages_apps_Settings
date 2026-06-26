@@ -16,9 +16,14 @@
 
 package com.android.settings.notification
 
+import android.app.admin.DevicePolicyIdentifiers
 import android.app.admin.DevicePolicyManager
+import android.app.admin.DpcAuthority
+import android.app.admin.EnforcingAdmin
+import android.app.admin.PolicyEnforcementInfo
 import android.content.ComponentName
 import android.content.Context
+import android.content.ContextWrapper
 import android.os.UserHandle
 import android.os.Vibrator
 import android.platform.test.annotations.DisableFlags
@@ -37,6 +42,8 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.kotlin.any
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.whenever
 import org.robolectric.Shadows.shadowOf
@@ -47,16 +54,40 @@ import org.robolectric.shadows.ShadowVibrator
 class SoundApiScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
-    private val context: Context = ApplicationProvider.getApplicationContext()
-    private val tester = ApiTester(SoundApiScreen())
+    private lateinit var context: Context
+    private lateinit var tester: ApiTester
     private lateinit var dpm: DevicePolicyManager
 
     @Before
     fun setUp() {
-        Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 0)
+        val appContext = ApplicationProvider.getApplicationContext<Context>()
         dpm = mock()
-        val app = context as android.app.Application
-        shadowOf(app).setSystemService(Context.DEVICE_POLICY_SERVICE, dpm)
+        whenever(dpm.getEnforcingAdminsForPolicy(any<String>(), anyInt()))
+            .thenReturn(PolicyEnforcementInfo(emptyList()))
+        context =
+            object : ContextWrapper(appContext) {
+                override fun getSystemService(name: String): Any? {
+                    if (Context.DEVICE_POLICY_SERVICE == name) {
+                        return dpm
+                    }
+                    return super.getSystemService(name)
+                }
+
+                override fun createContextAsUser(user: UserHandle, flags: Int): Context {
+                    return object : ContextWrapper(appContext) {
+                        override fun getUserId(): Int = user.identifier
+
+                        override fun getSystemService(name: String): Any? {
+                            if (Context.DEVICE_POLICY_SERVICE == name) {
+                                return dpm
+                            }
+                            return super.getSystemService(name)
+                        }
+                    }
+                }
+            }
+        Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 0)
+        tester = ApiTester(SoundApiScreen(), context)
     }
 
     @Test
@@ -130,11 +161,20 @@ class SoundApiScreenTest {
         shadowOf(vibrator).setHasVibrator(true)
 
         val adminComponent = ComponentName("com.android.test", "TestAdminReceiver")
-        whenever(dpm.getDeviceOwnerComponentOnAnyUser()).thenReturn(adminComponent)
-        whenever(dpm.getDeviceOwnerUser()).thenReturn(UserHandle.of(0))
-        whenever(dpm.isLockTaskPermitted(context.packageName)).thenReturn(true)
-        whenever(dpm.getLockTaskFeatures(null)).thenReturn(0) // Disable system info
+        val enforcingAdmin =
+            EnforcingAdmin(
+                adminComponent.packageName,
+                DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(0),
+                adminComponent,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        whenever(dpm.getEnforcingAdminsForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, 0))
+            .thenReturn(info)
+        whenever(dpm.getLockTaskFeatures(adminComponent)).thenReturn(0) // Disable system info
 
-        assertFailsWith<EnterpriseRestrictionException> { tester.get<Boolean>("prf_vibrate_icon_enabled") }
+        assertFailsWith<EnterpriseRestrictionException> {
+            tester.get<Boolean>("prf_vibrate_icon_enabled")
+        }
     }
 }

@@ -18,6 +18,7 @@ package com.android.settings.notification;
 
 import android.app.Flags;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
 import android.content.Context;
 import android.os.Vibrator;
 import android.os.VibratorManager;
@@ -28,7 +29,6 @@ import androidx.preference.Preference;
 import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.core.TogglePreferenceController;
-import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 public class VibrateStatusBarPreferenceController extends TogglePreferenceController {
@@ -75,14 +75,14 @@ public class VibrateStatusBarPreferenceController extends TogglePreferenceContro
         super.updateState(preference);
         if (preference instanceof RestrictedSwitchPreference) {
             RestrictedSwitchPreference restrictedPref = (RestrictedSwitchPreference) preference;
-            EnforcedAdmin admin = Utils
+            EnforcingAdmin admin = Utils
                     .checkIfLockTaskFeatureDisabled(mContext,
                             DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO,
                             mContext.getUserId());
             if (admin != null) {
                 restrictedPref.setDisabledByAdmin(admin);
             } else {
-                restrictedPref.setDisabledByAdmin((EnforcedAdmin) null);
+                restrictedPref.setDisabledByAdmin((EnforcingAdmin) null);
                 restrictedPref.setSummary(R.string.vibrate_icon_summary_status_bar);
             }
         }

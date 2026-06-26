@@ -28,10 +28,15 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.content.res.Resources;
+import android.os.UserHandle;
 import android.os.Vibrator;
 import android.os.VibratorManager;
 import android.platform.test.annotations.DisableFlags;
@@ -43,7 +48,6 @@ import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
-import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 import org.junit.Before;
@@ -52,6 +56,8 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
+
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowDevicePolicyManager.class})
@@ -68,8 +74,19 @@ public class VibrateStatusBarPreferenceControllerTest {
 
     @Before
     public void setUp() {
-        mContext = spy(ApplicationProvider.getApplicationContext());
-        mDpm = mContext.getSystemService(DevicePolicyManager.class);
+        Context baseContext = ApplicationProvider.getApplicationContext();
+        mContext = spy(new ContextWrapper(baseContext) {
+            @Override
+            public Context createContextAsUser(UserHandle user, int flags) {
+                return new ContextWrapper(getBaseContext()) {
+                    @Override
+                    public int getUserId() {
+                        return user.getIdentifier();
+                    }
+                };
+            }
+        });
+        mDpm = baseContext.getSystemService(DevicePolicyManager.class);
         mShadowDpm = ShadowDevicePolicyManager.getShadow();
 
         mController = new VibrateStatusBarPreferenceController(mContext, KEY);
@@ -105,28 +122,40 @@ public class VibrateStatusBarPreferenceControllerTest {
     public void updateState_restricted_disablesPreference() {
         RestrictedSwitchPreference pref = mock(RestrictedSwitchPreference.class);
         ComponentName componentName = new ComponentName("test", "test");
-        mShadowDpm.setDeviceOwner(componentName);
-        mShadowDpm.setDeviceOwnerComponentOnAnyUser(componentName);
-        mShadowDpm.setDeviceOwnerUserId(10);
-        mDpm.setLockTaskFeatures(componentName, 0); // Disable all features
+        EnforcingAdmin enforcingAdmin = new EnforcingAdmin(
+                componentName.getPackageName(),
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(10),
+                componentName
+        );
+        PolicyEnforcementInfo info = new PolicyEnforcementInfo(List.of(enforcingAdmin));
+        mShadowDpm.setPolicyEnforcementInfoForPolicy(
+                DevicePolicyIdentifiers.LOCK_TASK_POLICY, info);
+        mDpm.setLockTaskFeatures(null, 0); // Disable all features
 
         mController.updateState(pref);
 
-        verify(pref).setDisabledByAdmin(any(EnforcedAdmin.class));
+        verify(pref).setDisabledByAdmin(any(EnforcingAdmin.class));
     }
 
     @Test
     public void updateState_notRestricted_clearsRestriction() {
         RestrictedSwitchPreference pref = mock(RestrictedSwitchPreference.class);
         ComponentName componentName = new ComponentName("test", "test");
-        mShadowDpm.setDeviceOwner(componentName);
-        mShadowDpm.setDeviceOwnerComponentOnAnyUser(componentName);
-        mShadowDpm.setDeviceOwnerUserId(10);
-        mDpm.setLockTaskFeatures(componentName, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO);
+        EnforcingAdmin enforcingAdmin = new EnforcingAdmin(
+                componentName.getPackageName(),
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(10),
+                componentName
+        );
+        PolicyEnforcementInfo info = new PolicyEnforcementInfo(List.of(enforcingAdmin));
+        mShadowDpm.setPolicyEnforcementInfoForPolicy(
+                DevicePolicyIdentifiers.LOCK_TASK_POLICY, info);
+        mDpm.setLockTaskFeatures(null, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO);
 
         mController.updateState(pref);
 
-        verify(pref).setDisabledByAdmin((EnforcedAdmin) null);
+        verify(pref).setDisabledByAdmin((EnforcingAdmin) null);
     }
 
     @Test
