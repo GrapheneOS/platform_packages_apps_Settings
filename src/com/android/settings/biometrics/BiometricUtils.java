@@ -208,12 +208,11 @@ public class BiometricUtils {
     public static Intent getChooseLockIntent(@NonNull Context context,
             @NonNull Intent activityIntent) {
         if (WizardManagerHelper.isAnySetupWizard(activityIntent)) {
-            // Default to PIN lock in setup wizard
             Intent intent = new Intent(context, SetupChooseLockGeneric.class);
             if (StorageManager.isFileEncrypted()) {
                 intent.putExtra(
                         LockPatternUtils.PASSWORD_TYPE_KEY,
-                        DevicePolicyManager.PASSWORD_QUALITY_NUMERIC);
+                        getDefaultPasswordQuality(context));
                 intent.putExtra(ChooseLockGeneric.ChooseLockGenericFragment
                         .EXTRA_SHOW_OPTIONS_BUTTON, true);
             }
@@ -233,12 +232,11 @@ public class BiometricUtils {
     public static Intent getChooseLockIntent(@NonNull Context context,
             boolean isSuw, @NonNull Bundle suwExtras) {
         if (isSuw) {
-            // Default to PIN lock in setup wizard
             Intent intent = new Intent(context, SetupChooseLockGeneric.class);
             if (StorageManager.isFileEncrypted()) {
                 intent.putExtra(
                         LockPatternUtils.PASSWORD_TYPE_KEY,
-                        DevicePolicyManager.PASSWORD_QUALITY_NUMERIC);
+                        getDefaultPasswordQuality(context));
                 intent.putExtra(ChooseLockGeneric.ChooseLockGenericFragment
                         .EXTRA_SHOW_OPTIONS_BUTTON, true);
             }
@@ -247,6 +245,12 @@ public class BiometricUtils {
         } else {
             return new Intent(context, ChooseLockGeneric.class);
         }
+    }
+
+    private static int getDefaultPasswordQuality(@NonNull Context context) {
+        boolean isDesktop = context.getPackageManager().hasSystemFeature(FEATURE_PC);
+        return isDesktop ? DevicePolicyManager.PASSWORD_QUALITY_ALPHANUMERIC
+                         : DevicePolicyManager.PASSWORD_QUALITY_NUMERIC;
     }
 
     /**
