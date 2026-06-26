@@ -139,11 +139,15 @@ class PackageInfoPresenter(
         logAction(SettingsEnums.ACTION_SETTINGS_DISABLE_APP)
         requireAuthAndExecute {
             coroutineScope.launch(Dispatchers.IO) {
-                userPackageManager.setApplicationEnabledSetting(
-                    packageName,
-                    PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER,
-                    0,
-                )
+                try {
+                    userPackageManager.setApplicationEnabledSetting(
+                        packageName,
+                        PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER,
+                        0,
+                    )
+                } catch (e: SecurityException) {
+                    Log.e(TAG, "Failed to disable package: $packageName", e)
+                }
             }
         }
     }

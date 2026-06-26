@@ -25,19 +25,18 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import com.android.settings.R
 import com.android.settings.Utils
-import com.android.settings.utils.HsuUtils
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settings.utils.HsuUtils
+import com.android.settingslib.Utils as SettingsLibUtils
 import com.android.settingslib.spa.widget.button.ActionButton
 import com.android.settingslib.spa.widget.dialog.AlertDialogButton
 import com.android.settingslib.spa.widget.dialog.rememberAlertDialogPresenter
 import com.android.settingslib.spaprivileged.framework.common.devicePolicyManager
 import com.android.settingslib.spaprivileged.framework.common.userManager
 import com.android.settingslib.spaprivileged.model.app.isDisabledUntilUsed
-import com.android.settingslib.Utils as SettingsLibUtils
+import com.android.settingslib.spaprivileged.model.app.userId
 
-class AppDisableButton(
-    private val packageInfoPresenter: PackageInfoPresenter,
-) {
+class AppDisableButton(private val packageInfoPresenter: PackageInfoPresenter) {
     private val context = packageInfoPresenter.context
     private val appButtonRepository = AppButtonRepository(context)
     private val resources = context.resources
@@ -59,34 +58,36 @@ class AppDisableButton(
         }
     }
 
-    /**
-     * Gets whether a package can be disabled.
-     */
-    private fun ApplicationInfo.canBeDisabled(): Boolean = when {
-        // Try to prevent the user from bricking their phone by not allowing disabling of apps
-        // signed with the system certificate.
-        isSignedWithPlatformKey -> false
+    /** Gets whether a package can be disabled. */
+    private fun ApplicationInfo.canBeDisabled(): Boolean =
+        when {
+            // Don't allow changing protected packages.
+            packageManager.isPackageStateProtected(packageName, userId) -> false
 
-        // system/vendor resource overlays can never be disabled.
-        isResourceOverlay -> false
+            // Try to prevent the user from bricking their phone by not allowing disabling of apps
+            // signed with the system certificate.
+            isSignedWithPlatformKey -> false
 
-        packageName in applicationFeatureProvider.keepEnabledPackages -> false
+            // system/vendor resource overlays can never be disabled.
+            isResourceOverlay -> false
 
-        // Home launcher apps need special handling. In system ones we don't risk downgrading
-        // because that can interfere with home-key resolution.
-        packageName in appButtonRepository.getHomePackageInfo().homePackages -> false
+            packageName in applicationFeatureProvider.keepEnabledPackages -> false
 
-        SettingsLibUtils.isEssentialPackage(resources, packageManager, packageName) -> false
+            // Home launcher apps need special handling. In system ones we don't risk downgrading
+            // because that can interfere with home-key resolution.
+            packageName in appButtonRepository.getHomePackageInfo().homePackages -> false
 
-        // We don't allow disabling DO/PO on *any* users if it's a system app, because
-        // "disabling" is actually "downgrade to the system version + disable", and "downgrade"
-        // will clear data on all users.
-        Utils.isProfileOrDeviceOwner(userManager, devicePolicyManager, packageName) -> false
+            SettingsLibUtils.isEssentialPackage(resources, packageManager, packageName) -> false
 
-        appButtonRepository.isDisallowControl(this) -> false
+            // We don't allow disabling DO/PO on *any* users if it's a system app, because
+            // "disabling" is actually "downgrade to the system version + disable", and "downgrade"
+            // will clear data on all users.
+            Utils.isProfileOrDeviceOwner(userManager, devicePolicyManager, packageName) -> false
 
-        else -> true
-    }
+            appButtonRepository.isDisallowControl(this) -> false
+
+            else -> true
+        }
 
     @Composable
     private fun disableButton(app: ApplicationInfo): ActionButton {
@@ -104,34 +105,42 @@ class AppDisableButton(
         }
     }
 
-    private fun enableButton() = ActionButton(
-        text = context.getString(R.string.enable_text),
-        imageVector = Icons.Outlined.ArrowCircleDown,
-    ) { packageInfoPresenter.enable() }
+    private fun enableButton() =
+        ActionButton(
+            text = context.getString(R.string.enable_text),
+            imageVector = Icons.Outlined.ArrowCircleDown,
+        ) {
+            packageInfoPresenter.enable()
+        }
 
     @Composable
-    private fun confirmDialogPresenter(app: ApplicationInfo) = rememberAlertDialogPresenter(
-        confirmButton = AlertDialogButton(
-            text = stringResource(R.string.app_disable_dlg_positive),
-            onClick = packageInfoPresenter::disable,
-        ),
-        dismissButton = AlertDialogButton(stringResource(R.string.cancel)),
-        // If it's an HSU app, show a specific warning title and message to inform the admin
-        // that changes will affect all users.
-        title = if (android.multiuser.Flags.hsuAppManagement() &&
-            HsuUtils.isHsuApp(context, app)) {
-            stringResource(R.string.hsu_app_warning_dialog_title)
-        } else {
-            null
-        },
-        text = {
-            Text(
-                stringResource(
-                    if (android.multiuser.Flags.hsuAppManagement() && HsuUtils.isHsuApp(context, app))
-                        R.string.hsu_app_warning_dialog_message
-                    else R.string.app_disable_dlg_text
+    private fun confirmDialogPresenter(app: ApplicationInfo) =
+        rememberAlertDialogPresenter(
+            confirmButton =
+                AlertDialogButton(
+                    text = stringResource(R.string.app_disable_dlg_positive),
+                    onClick = packageInfoPresenter::disable,
+                ),
+            dismissButton = AlertDialogButton(stringResource(R.string.cancel)),
+            // If it's an HSU app, show a specific warning title and message to inform the admin
+            // that changes will affect all users.
+            title =
+                if (android.multiuser.Flags.hsuAppManagement() && HsuUtils.isHsuApp(context, app)) {
+                    stringResource(R.string.hsu_app_warning_dialog_title)
+                } else {
+                    null
+                },
+            text = {
+                Text(
+                    stringResource(
+                        if (
+                            android.multiuser.Flags.hsuAppManagement() &&
+                                HsuUtils.isHsuApp(context, app)
+                        )
+                            R.string.hsu_app_warning_dialog_message
+                        else R.string.app_disable_dlg_text
+                    )
                 )
-            )
-        },
-    )
+            },
+        )
 }
