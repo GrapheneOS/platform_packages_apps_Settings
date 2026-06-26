@@ -157,7 +157,7 @@ open class FeatureFactoryImpl : FeatureFactory() {
     }
 
     override val biometricsFeatureProvider: BiometricsFeatureProvider by lazy {
-        BiometricsFeatureProviderImpl()
+        BiometricsFeatureProviderImpl(appContext)
     }
 
     override val faceFeatureProvider: FaceFeatureProvider by lazy {

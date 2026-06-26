@@ -26,6 +26,8 @@ import android.safetycenter.SafetySourceData;
 import android.safetycenter.SafetySourceIssue;
 import android.safetycenter.SafetySourceStatus;
 
+import androidx.annotation.Nullable;
+
 import com.android.settings.Utils;
 
 /** Static helpers for setting SafetyCenter data for biometric safety sources. */
@@ -70,11 +72,14 @@ public final class BiometricSourcesUtils {
             boolean enabled,
             boolean hasEnrolled,
             SafetyEvent safetyEvent,
-            SafetySourceIssue safetySourceIssue) {
+            @Nullable SafetySourceIssue safetySourceIssue) {
         int severityLevel =
                 enabled && hasEnrolled
                         ? SafetySourceData.SEVERITY_LEVEL_INFORMATION
                         : SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED;
+        if (safetySourceIssue != null) {
+            severityLevel = safetySourceIssue.getSeverityLevel();
+        }
 
         SafetySourceStatus status =
                 new SafetySourceStatus.Builder(title, summary, severityLevel)

@@ -27,10 +27,13 @@ import android.os.Process;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.safetycenter.SafetyEvent;
+import android.safetycenter.SafetySourceIssue;
 
 import com.android.settings.Utils;
 import com.android.settings.biometrics.BiometricEnrollActivity;
 import com.android.settings.biometrics.BiometricNavigationUtils;
+import com.android.settings.biometrics.BiometricsFeatureProvider;
+import com.android.settings.biometrics.BiometricUtils;
 import com.android.settings.biometrics.fingerprint.FingerprintStatusUtils;
 import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
@@ -53,6 +56,31 @@ public final class FingerprintSafetySource {
             return;
         }
 
+        UserHandle userHandle = Process.myUserHandle();
+        int userId = userHandle.getIdentifier();
+
+        BiometricsFeatureProvider provider = FeatureFactory.getFeatureFactory()
+                    .getBiometricsFeatureProvider();
+        SafetySourceIssue safetySourceIssue = provider.getSafetySourceIssue(SAFETY_SOURCE_ID);
+        if (Flags.biometricsNudge()) {
+            // Proactively clear any existing snooze timestamp if the user is now secure.
+            // This ensures that if the user later unenrolls/deletes their biometrics
+            // (becoming insecure again), the warning card will resurface immediately
+            // instead of being suppressed by an older snooze.
+            if (BiometricUtils.isBiometricsSecure(context, userId)) {
+                provider.clearSnoozeState();
+            }
+
+            // To resurface a dismissed/snoozed warning in Safety Center, we must first
+            // clear the previous dismissal state. We achieve this by sending a null data
+            // package first to reset Safety Center's state for this source, and then
+            // falling through to immediately push the active warning data.
+            if (safetySourceIssue != null && provider.isSnoozeExpired()) {
+                provider.clearSnoozeState();
+                sendNullData(context, safetyEvent);
+            }
+        }
+
         // Handle private profile case
         UserManager userManager = UserManager.get(context);
         if (userManager.isPrivateProfile()) {
@@ -62,8 +90,6 @@ public final class FingerprintSafetySource {
             return;
         }
 
-        UserHandle userHandle = Process.myUserHandle();
-        int userId = userHandle.getIdentifier();
         FingerprintManager fingerprintManager = Utils.getFingerprintManagerOrNull(context);
         FingerprintStatusUtils fingerprintStatusUtils =
                 new FingerprintStatusUtils(context, fingerprintManager, userId);
@@ -108,8 +134,7 @@ public final class FingerprintSafetySource {
                     !isFingerprintDisabledByAdmin,
                     fingerprintStatusUtils.hasEnrolled(),
                     safetyEvent,
-                    FeatureFactory.getFeatureFactory().getBiometricsFeatureProvider()
-                            .getSafetySourceIssue(SAFETY_SOURCE_ID));
+                    safetySourceIssue);
             return;
         }
 

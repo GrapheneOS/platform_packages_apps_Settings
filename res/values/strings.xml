@@ -1671,6 +1671,32 @@
     <!-- Summary/body text of the notification shown by Safety Center when no screen lock is set and pattern is unsupported. This notification is shown in the notification shade, outside of the main Safety Center UI. [CHAR LIMIT=NONE] -->
     <string name="no_screen_lock_issue_notification_text_without_pattern">For added security, set a PIN or password for this device.</string>
 
+    <!-- Biometrics Safety Nudge Strings -->
+    <!-- Title of the biometric safety issue card in Safety Center when both face and fingerprint are supported but neither is enrolled [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title">Set Face or Fingerprint</string>
+    <!-- Subtitle and Notification text of the biometric safety issue when both face and fingerprint are supported but neither is enrolled [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text">For your security, set a Face or Fingerprint to unlock this device</string>
+    <!-- Action label to set up Face Unlock in combined biometrics issue [CHAR LIMIT=50] -->
+    <string name="biometric_safety_issue_setup_face_action_title">Set Face Unlock</string>
+    <!-- Action label to set up Fingerprint Unlock in combined biometrics issue [CHAR LIMIT=50] -->
+    <string name="biometric_safety_issue_setup_fingerprint_action_title">Set Fingerprint Unlock</string>
+    <!-- Notification title when both face and fingerprint are supported but neither is enrolled [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title">Set a Face or Fingerprint Unlock</string>
+
+    <!-- Title of the biometric safety issue card and notification when only fingerprint is supported/needed and not enrolled [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_enroll_fingerprint_title">Set up Fingerprint Unlock</string>
+    <!-- Subtitle and Notification text when only fingerprint is supported/needed and not enrolled [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_enroll_fingerprint_text">For your security, set a Fingerprint to unlock this device</string>
+
+    <!-- Title of the biometric safety issue card and notification when only face is supported/needed and not enrolled [CHAR LIMIT=80] -->
+    <string name="biometric_safety_issue_enroll_face_title">Set up unlocking with face</string>
+    <!-- Subtitle and Notification text when only face is supported/needed and not enrolled [CHAR LIMIT=NONE] -->
+    <string name="biometric_safety_issue_enroll_face_text">For your security, set a Face to unlock this device</string>
+
+    <!-- Generic Action label to set up biometrics [CHAR LIMIT=50] -->
+    <string name="biometric_safety_issue_setup_action_title">Set up</string>
+
+
     <!-- Unlock Picker Settings -->
     <skip />
 
@@ -16164,4 +16190,9 @@
     <string name="button_order_option_back_home_recents">Back, Home, Recents.</string>
     <string name="button_order_option_recents_home_back">Recents, Home, Back.</string>
     <!-- 3 Button Order Options end -->
+
+    <!-- Title for the banner shown when screen lock is missing on SIM protection page [CHAR LIMIT=50] -->
+    <string name="sim_protection_screen_lock_missing_title">Automatic unlock unavailable</string>
+    <!-- Summary for the banner shown when screen lock is missing on SIM protection page [CHAR LIMIT=NONE] -->
+    <string name="sim_protection_screen_lock_missing_summary">A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM.</string>
 </resources>

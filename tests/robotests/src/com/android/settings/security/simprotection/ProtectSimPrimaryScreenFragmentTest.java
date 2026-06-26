@@ -30,10 +30,12 @@ import static androidx.test.espresso.matcher.ViewMatchers.withText;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.robolectric.Shadows.shadowOf;
+
 import android.app.Application;
 import android.app.KeyguardManager;
-import android.hardware.biometrics.BiometricPrompt;
-import android.os.OutcomeReceiver;
+import android.app.settings.SettingsEnums;
+import android.content.Intent;
 import android.os.PersistableBundle;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -52,9 +54,6 @@ import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settingslib.core.AbstractPreferenceController;
 
-import com.google.common.util.concurrent.Futures;
-import com.google.common.util.concurrent.ListenableFuture;
-
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Rule;
@@ -62,26 +61,21 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
-import org.robolectric.annotation.Implementation;
-import org.robolectric.annotation.Implements;
-import org.robolectric.annotation.RealObject;
 import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowCarrierConfigManager;
 import org.robolectric.shadows.ShadowKeyguardManager;
 import org.robolectric.shadows.ShadowLooper;
 import org.robolectric.shadows.ShadowSubscriptionManager;
-import org.robolectric.shadows.ShadowTelephonyManager;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.concurrent.Executor;
 import java.util.function.Consumer;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(
         shadows = {
-            ProtectSimPrimaryScreenFragmentTest.ShadowAutoManagedSimPinHelper.class,
-            ProtectSimPrimaryScreenFragmentTest.CustomShadowTelephonyManager.class,
+            ShadowAutoManagedSimPinHelper.class,
+            CustomShadowTelephonyManager.class,
         })
 public class ProtectSimPrimaryScreenFragmentTest {
 
@@ -89,6 +83,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
     private static final String KEY_MANUAL_ONLY_TOGGLE = "sim_pin_manual_management_only_toggle_0";
 
     private static final String UNUSED_PIN = "0000";
+
+    private static final String SCREEN_LOCK_INTENT_EXTRA =
+            "com.android.settings.password.ChooseLockGeneric$ChooseLockGenericFragment";
 
     @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
@@ -189,6 +186,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ true);
                     onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
                 });
     }
 
@@ -197,7 +196,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
         android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
-    public void initialState_noScreenLock_manualManagementEnabled_showsCorrectPreferences() {
+    public void initialState_noScreenLock_showsCorrectPreferences() {
         mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
         mShadowKeyguardManager.setIsDeviceSecure(false);
 
@@ -205,11 +204,20 @@ public class ProtectSimPrimaryScreenFragmentTest {
                 fragment -> {
                     assertToggleVisibility(
                             fragment,
-                            /* expectMainToggle= */ true,
-                            /* expectManualOnlyToggle= */ false);
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_protection_screen_lock_missing_summary))
+                            .check(matches(isDisplayed()));
+                    onView(withText(
+                                R.string.security_settings_fingerprint_enroll_setup_screen_lock))
+                            .check(matches(isDisplayed()));
+
                     onView(withText(R.string.sim_auto_pin_management_toggle))
                             .check(matches(isDisplayed()));
-                    assertMainToggle(fragment, /* expectedState= */ false);
+                    assertManualOnlyToggle(fragment, /* expectedState= */ false);
                     onView(withText(R.string.sim_pin_change)).check(doesNotExist());
                 });
     }
@@ -234,6 +242,8 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ true);
                     onView(withText(R.string.sim_pin_change)).check(doesNotExist());
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
                 });
     }
 
@@ -255,6 +265,62 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ false);
                     onView(withText(R.string.sim_pin_change)).check(doesNotExist());
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void initialState_noScreenLock_eSim_hidesBannerAndShowsManualToggle() {
+        mShadowKeyguardManager.setIsDeviceSecure(false);
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ true); // eSIM
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+
+                    // Verify banner is not displayed
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void bannerButton_clicks_launchesScreenLockSetup() {
+        mShadowKeyguardManager.setIsDeviceSecure(false);
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false); // Physical SIM
+
+        launchFragment(
+                fragment -> {
+                    // Verify banner is displayed
+                    onView(withText(R.string.sim_protection_screen_lock_missing_title))
+                            .check(matches(isDisplayed()));
+
+                    // Click the "Set up screen lock" button on the banner
+                    onView(withText(
+                                R.string.security_settings_fingerprint_enroll_setup_screen_lock))
+                            .check(matches(isDisplayed()))
+                            .perform(click());
+
+                    // Verify the correct intent was launched via ScreenLockPreferenceDetailsUtils
+                    Application application = ApplicationProvider.getApplicationContext();
+                    Intent intent = shadowOf(application).getNextStartedActivity();
+                    assertThat(intent).isNotNull();
+                    assertThat(intent.getStringExtra(":settings:show_fragment"))
+                            .isEqualTo(SCREEN_LOCK_INTENT_EXTRA);
+                    assertThat(intent.getIntExtra(":settings:source_metrics", -1))
+                            .isEqualTo(SettingsEnums.AUTOMATIC_SIM_PIN_MANAGEMENT);
                 });
     }
 
@@ -704,105 +770,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
         @Override
         public <T extends Preference> T findPreference(CharSequence key) {
             return super.findPreference(key);
-        }
-    }
-
-    @Implements(value = TelephonyManager.class)
-    public static class CustomShadowTelephonyManager extends ShadowTelephonyManager {
-        public static boolean sIccLockEnabled = false;
-        public static int sEnrollmentStatus =
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-        public static int sIccLockResultCode = PinResult.PIN_RESULT_TYPE_SUCCESS;
-        public static int sIccLockAttemptsRemaining = 3;
-        public static String sPlatformManagedPin;
-
-        @RealObject TelephonyManager mRealTelephonyManager;
-
-        @Implementation
-        protected TelephonyManager createForSubscriptionId(int subId) {
-            return mRealTelephonyManager;
-        }
-
-        @Implementation
-        protected int getSimAutoPinManagementEnrollmentStatus() {
-            return sEnrollmentStatus;
-        }
-
-        @Implementation
-        protected void enrollSimInAutoPinManagement(
-                String pin, Executor executor, OutcomeReceiver<String, ?> receiver) {
-            sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
-            setIccLockEnabled(true, pin);
-            if (executor != null && receiver != null) {
-                executor.execute(() -> receiver.onResult(sPlatformManagedPin));
-            }
-        }
-
-        @Implementation
-        protected void unenrollSimFromAutoPinManagement(
-                Executor executor, OutcomeReceiver<Void, ?> receiver) {
-            sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-            setIccLockEnabled(false, UNUSED_PIN);
-            if (executor != null && receiver != null) {
-                executor.execute(() -> receiver.onResult(null));
-            }
-        }
-
-        @Implementation
-        protected boolean isIccLockEnabled() {
-            return sIccLockEnabled;
-        }
-
-        @Implementation
-        protected PinResult setIccLockEnabled(boolean enable, String pin) {
-            PinResult result = new PinResult(sIccLockResultCode, sIccLockAttemptsRemaining);
-            if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
-                sIccLockEnabled = enable;
-            }
-            return result;
-        }
-
-        public static void reset() {
-            sIccLockEnabled = false;
-            sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-            sIccLockResultCode = PinResult.PIN_RESULT_TYPE_SUCCESS;
-            sIccLockAttemptsRemaining = 3;
-            sPlatformManagedPin = null;
-        }
-    }
-
-    @Implements(AutoManagedSimPinHelper.class)
-    public static class ShadowAutoManagedSimPinHelper {
-        public static BiometricPrompt.AuthenticationCallback sAuthCallback;
-        public static int sActiveSimCount = 1;
-
-        public static void reset() {
-            sAuthCallback = null;
-            sActiveSimCount = 1;
-        }
-
-        @Implementation
-        public int getSubscriptionIdForSlot(int slotIndex) {
-            if (slotIndex < sActiveSimCount) {
-                return slotIndex + 1;
-            }
-            return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
-        }
-
-        @Implementation
-        public void showAuthenticationPromptForCallback(
-                BiometricPrompt.AuthenticationCallback callback) {
-            sAuthCallback = callback;
-        }
-
-        @Implementation
-        public ListenableFuture<PinResult> setIccLockState(String pin, boolean enabled, int subId) {
-            TelephonyManager tm =
-                    ApplicationProvider.getApplicationContext()
-                            .getSystemService(TelephonyManager.class);
-
-            PinResult result = tm.setIccLockEnabled(enabled, pin);
-            return Futures.immediateFuture(result);
         }
     }
 }

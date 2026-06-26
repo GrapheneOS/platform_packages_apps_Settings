@@ -16,7 +16,10 @@
 
 package com.android.settings.fuelgauge.batterysaver;
 
+import static com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSliderController.KEY_BATTERY_SAVER_SEEK_BAR;
 import static com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSliderController.LEVEL_UNIT_SCALE;
+import static com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSliderController.MAX_SEEKBAR_VALUE;
+import static com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSliderController.MIN_SEEKBAR_VALUE;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -60,6 +63,17 @@ public class BatterySaverScheduleSliderControllerTest {
         mContext = RuntimeEnvironment.application;
         mController = new BatterySaverScheduleSliderController(mContext);
         mController.mSliderPreference = spy(mController.mSliderPreference);
+    }
+
+    @Test
+    public void verifyInitValue() {
+        assertThat(mController.mSliderPreference.getLayoutResource())
+                .isEqualTo(new SliderPreference(mContext).getLayoutResource());
+        assertThat(mController.mSliderPreference.getOnPreferenceChangeListener()).isNotNull();
+        assertThat(mController.mSliderPreference.getMax()).isEqualTo(MAX_SEEKBAR_VALUE);
+        assertThat(mController.mSliderPreference.getMin()).isEqualTo(MIN_SEEKBAR_VALUE);
+        assertThat(mController.mSliderPreference.getKey()).isEqualTo(KEY_BATTERY_SAVER_SEEK_BAR);
+        assertThat(mController.mSliderPreference.getUpdatesContinuously()).isFalse();
     }
 
     @Test

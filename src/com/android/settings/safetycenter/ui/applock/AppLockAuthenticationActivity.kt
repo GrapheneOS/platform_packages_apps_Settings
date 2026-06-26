@@ -22,7 +22,6 @@ import android.hardware.biometrics.BiometricPrompt
 import android.os.Build
 import android.os.Bundle
 import android.os.CancellationSignal
-import android.os.UserHandle
 import android.util.Log
 import androidx.fragment.app.FragmentActivity
 import com.android.settings.core.SubSettingLauncher
@@ -42,7 +41,7 @@ class AppLockAuthenticationActivity : FragmentActivity() {
             return
         }
         val keyguardManager = getSystemService(KeyguardManager::class.java)
-        if (keyguardManager.isDeviceSecure(UserHandle.myUserId())) {
+        if (keyguardManager.isDeviceSecure(userId)) {
             if (DEBUG) Log.d(TAG, "Device secure, showing biometric prompt")
             showBiometricPrompt()
         } else {

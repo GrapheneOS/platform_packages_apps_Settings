@@ -48,6 +48,7 @@ import androidx.test.core.app.ApplicationProvider;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
 import com.android.compatibility.common.util.BlockingBroadcastReceiver;
+import com.android.compatibility.common.util.PollingCheck;
 import com.android.settings.privatespace.PrivateSpaceMaintainer.ErrorDeletingPrivateSpace;
 
 import org.junit.After;
@@ -514,7 +515,7 @@ public class PrivateSpaceMaintainerTest {
             Objects.requireNonNull(mContext.getSystemService(UserManager.class))
                     .removeUser(privateSpaceUserHandle);
 
-            receiver.awaitForBroadcastOrFail(TimeUnit.SECONDS.toMillis(10));
+            receiver.awaitForBroadcastOrFail(TimeUnit.SECONDS.toMillis(30));
 
             // Poll until the profile is fully removed from UserManager
             waitForCondition(() -> !privateSpaceMaintainer.doesPrivateSpaceExist());
@@ -543,11 +544,8 @@ public class PrivateSpaceMaintainerTest {
         receiver.unregister();
     }
 
-    /** Polls the condition until it is true every 0.5 second for up to 25 seconds. */
+    /** Polls the condition until it is true for up to 25 seconds. */
     private void waitForCondition(Callable<Boolean> condition) throws Exception {
-        long timeout = System.currentTimeMillis() + Duration.ofSeconds(25).toMillis();
-        while (!condition.call() && System.currentTimeMillis() < timeout) {
-            Thread.sleep(500);
-        }
+        PollingCheck.check("Condition not met", 25000, () -> condition.call());
     }
 }

@@ -103,7 +103,7 @@ open class AppLockRepository(
         packageMonitor?.register(
             context.applicationContext,
             context.mainLooper,
-            UserHandle.of(UserHandle.myUserId()),
+            UserHandle.of(context.userId),
             false,
         )
     }

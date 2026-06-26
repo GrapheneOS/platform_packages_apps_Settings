@@ -16,6 +16,7 @@
 
 package com.android.settings.accessibility;
 
+import android.annotation.IntDef;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
@@ -27,11 +28,30 @@ import androidx.annotation.Nullable;
 import com.android.settings.R;
 import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionScreen;
 import com.android.settings.dashboard.DashboardFragment;
+import com.android.settings.overlay.FeatureFactory;
+
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
 
 /** Settings for daltonizer. */
 public class ToggleDaltonizerPreferenceFragment extends DashboardFragment {
 
     private static final String TAG = "ToggleDaltonizerPreferenceFragment";
+
+    public static final String EXTRA_LAUNCHED_FROM = "extra_launched_from";
+
+    /**
+     * The entry point which launches the {@link ToggleDaltonizerPreferenceFragment}.
+     */
+    @Retention(RetentionPolicy.SOURCE)
+    @IntDef({
+            EntryPoint.UNKNOWN_ENTRY,
+            EntryPoint.COLOR_CORRECTION_NOTIFICATION,
+    })
+    public @interface EntryPoint {
+        int UNKNOWN_ENTRY = 0;
+        int COLOR_CORRECTION_NOTIFICATION = 1;
+    }
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
@@ -40,6 +60,16 @@ public class ToggleDaltonizerPreferenceFragment extends DashboardFragment {
         if (rootView != null) {
             rootView.setAccessibilityPaneTitle(getString(com.android.settingslib.R
                     .string.accessibility_display_daltonizer_preference_title));
+        }
+        final Bundle arguments = getArguments();
+        if (arguments != null
+                && arguments.getInt(EXTRA_LAUNCHED_FROM, EntryPoint.UNKNOWN_ENTRY)
+                        == EntryPoint.COLOR_CORRECTION_NOTIFICATION
+                && savedInstanceState == null) {
+            FeatureFactory.getFeatureFactory().getMetricsFeatureProvider().action(
+                    getContext(),
+                    SettingsEnums.ACTION_COLOR_CORRECTION_MIGRATION_NOTIFICATION_OPENED_SETTINGS,
+                    getContext().getPackageName());
         }
     }
 

@@ -38,10 +38,11 @@ import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.shared.dialogs.AccessibilityServiceWarningDialogFragment
 import com.android.settings.accessibility.shortcuts.EditShortcutsPreferenceFragment
 import com.android.settings.core.PreferenceScreenMixin
+import com.android.settingslib.metadata.PreferenceScreenMetadataFactory
+import com.android.settingslib.metadata.FixedArrayMap
 import com.android.settings.testutils.AccessibilityTestUtils
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
-import com.android.settingslib.metadata.FixedArrayMap
 import com.android.settingslib.metadata.PreferenceScreenRegistry
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.preference.PreferenceFragment
@@ -362,10 +363,11 @@ class A11yServiceShortcutPreferenceTest {
     }
 
     private fun setupTestData(serviceInfo: AccessibilityServiceInfo) {
-        PreferenceScreenRegistry.preferenceScreenMetadataFactories =
-            FixedArrayMap(1) {
-                it.put(FakePreferenceScreen.KEY) { FakePreferenceScreen(serviceInfo) }
-            }
+        val factories = FixedArrayMap<String, PreferenceScreenMetadataFactory>(1) { map ->
+            map.put(FakePreferenceScreen.KEY) { FakePreferenceScreen(serviceInfo) }
+        }
+        PreferenceScreenRegistry.apiPreferenceScreenFactories = factories
+        PreferenceScreenRegistry.uiPreferenceScreenFactories = factories
     }
 
     private fun clickDialogButton(buttonId: Int) {

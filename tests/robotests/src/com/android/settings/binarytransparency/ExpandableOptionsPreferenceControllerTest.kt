@@ -24,6 +24,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.core.BasePreferenceController.AVAILABLE
+import com.android.settings.widget.LinkifySummaryPreference
 import com.android.settingslib.widget.ExpandablePreference
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -119,6 +120,8 @@ class ExpandableOptionsPreferenceControllerTest {
                     context.getString(R.string.abt_official_certified_android_build_learn_more),
                 )
             )
+        assertThat(nestedPref?.isSelectable).isFalse()
+        assertThat(nestedPref).isInstanceOf(LinkifySummaryPreference::class.java)
 
         val buildPrevalencePreference =
             preferenceCategory.findPreference<ExpandablePreference>(

@@ -19,6 +19,7 @@ package com.android.settings.development.linuxterminal;
 import static android.system.virtualmachine.VirtualMachineManager.CAPABILITY_NON_PROTECTED_VM;
 
 import android.content.Context;
+import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.os.Process;
 import android.os.storage.StorageManager;
@@ -47,6 +48,8 @@ public class LinuxTerminalPreferenceController extends DeveloperOptionsPreferenc
     static final long STORAGE_MIN_BYTES = DataUnit.GIGABYTES.toBytes(16); // 16_000_000_000
 
     private static final String LINUX_TERMINAL_KEY = "linux_terminal";
+    private static final String METADATA_KEY_ENABLED_BY_DEFAULT =
+            "com.android.virtualization.terminal.ENABLED_BY_DEFAULT";
 
     @Nullable private final String mTerminalPackageName;
     private final boolean mIsDeviceCapable;
@@ -73,10 +76,27 @@ public class LinuxTerminalPreferenceController extends DeveloperOptionsPreferenc
     // Avoid lazy initialization because this may be called before displayPreference().
     @Override
     public boolean isAvailable() {
+        // If the terminal app is enabled by default, there is no need to expose the option.
+        return isCapable() && !isEnabledByDefault();
+    }
+
+    private boolean isCapable() {
         // Check build flag RELEASE_AVF_SUPPORT_CUSTOM_VM_WITH_PARAVIRTUALIZED_DEVICES indirectly
         // by checking whether the terminal app is installed.
         // TODO(b/343795511): Add explicitly check for the flag when it's accessible from Java code.
         return mTerminalPackageName != null && mIsDeviceCapable;
+    }
+
+    private boolean isEnabledByDefault() {
+        try {
+            PackageManager pm = mContext.getPackageManager();
+            ApplicationInfo appInfo = pm.getApplicationInfo(
+                    mTerminalPackageName, PackageManager.GET_META_DATA);
+            return appInfo != null && appInfo.metaData != null && appInfo.metaData.getBoolean(
+                    METADATA_KEY_ENABLED_BY_DEFAULT, false);
+        } catch (PackageManager.NameNotFoundException e) {
+            return false;
+        }
     }
 
     @Override

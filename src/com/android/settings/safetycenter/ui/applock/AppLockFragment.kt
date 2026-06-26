@@ -26,7 +26,6 @@ import android.hardware.biometrics.BiometricPrompt
 import android.os.Build
 import android.os.Bundle
 import android.os.CancellationSignal
-import android.os.UserHandle
 import android.provider.Settings
 import android.text.Spannable
 import android.text.SpannableString
@@ -87,7 +86,7 @@ class AppLockFragment : DashboardFragment() {
         }
 
     private val isDeviceSecure: Boolean
-        get() = keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
+        get() = keyguardManager?.isDeviceSecure(requireContext().userId) ?: false
 
     private val isChangingConfig: Boolean
         get() = activity?.isChangingConfigurations ?: false
@@ -123,6 +122,11 @@ class AppLockFragment : DashboardFragment() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        if (!AppLockPreferenceController.isAvailable(requireContext())) {
+            Log.w(TAG, "App Lock is not available, finishing")
+            activity?.finish()
+            return
+        }
         if (savedInstanceState != null) {
             if (savedInstanceState.getBoolean(KEY_IS_AUTHED, false)) {
                 AppLockAuthTracker.isAuthed = true
@@ -138,7 +142,7 @@ class AppLockFragment : DashboardFragment() {
         // Mark the feature as discovered upon a direct visit to the settings page.
         // This prevents future promotion cards from appearing in Safety Center or Launcher.
         val context = requireContext()
-        val userId = UserHandle.myUserId()
+        val userId = context.userId
         AppLockSafetySource.setAppLockSettingsDiscovered(context, userId)
     }
 
@@ -381,7 +385,7 @@ class AppLockFragment : DashboardFragment() {
     private fun updateIntroPreference() {
         val pref = introPreference ?: return
         val context = requireContext()
-        pref.title = getAuthMethodsString(context, UserHandle.myUserId())
+        pref.title = getAuthMethodsString(context, context.userId)
     }
 
     private fun getAuthMethodsString(context: Context, userId: Int): String {

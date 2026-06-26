@@ -27,9 +27,11 @@ import com.android.settingslib.metadata.CatalystFlagProviderFactory
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceScreenMetadata.Companion.EXTRA_LAUNCH_SCREEN
 import com.android.settingslib.preference.PreferenceScreenCreator
+import com.android.settingslib.metadata.HighlightMenuKeyProvider
 
 /** Mixin for settings preference screen. */
-interface PreferenceScreenMixin : PreferenceScreenCreator, Instrumentable {
+@Deprecated("This is the legacy way of declaring a screen. Use the modern API-first way via PreferencesApiScreen instead.")
+interface PreferenceScreenMixin : PreferenceScreenCreator, Instrumentable, HighlightMenuKeyProvider {
 
     override val indexable
         get() = false
@@ -50,8 +52,5 @@ interface PreferenceScreenMixin : PreferenceScreenCreator, Instrumentable {
         }
     }
 
-    /**
-     * A string resource indicates the menu item that should be highlighted on settings home menu.
-     */
-    @get:StringRes val highlightMenuKey: Int
+    @get:StringRes override val highlightMenuKey: Int
 }

@@ -22,7 +22,6 @@ import android.app.KeyguardManager
 import android.content.Context
 import android.content.Intent
 import android.os.Build
-import android.os.UserHandle
 import android.util.Log
 import androidx.activity.result.ActivityResultLauncher
 import androidx.annotation.MainThread
@@ -86,7 +85,7 @@ constructor(
     private val keyguardManager by lazy { mContext.getSystemService(KeyguardManager::class.java) }
 
     private val isDeviceSecure: Boolean
-        get() = keyguardManager?.isDeviceSecure(UserHandle.myUserId()) ?: false
+        get() = keyguardManager?.isDeviceSecure(mContext.userId) ?: false
 
     // Map of preference key ([APP_LOCK_PREFIX] + packageName) to preference. The key is defined by
     // getAppLockPreferenceKey() method.

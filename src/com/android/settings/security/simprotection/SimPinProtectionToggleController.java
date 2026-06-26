@@ -199,18 +199,14 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
                 if (success) {
                     setPreferenceState(true);
                 } else {
-                    setPreferenceState(
-                            false,
-                            mContext.getString(R.string.sim_pin_enable_failed));
+                    setPreferenceState(false, mContext.getString(R.string.sim_pin_enable_failed));
                 }
             }
             case TURNING_OFF_MANUAL -> {
                 if (success) {
                     setPreferenceState(false);
                 } else {
-                    setPreferenceState(
-                            true,
-                            mContext.getString(R.string.sim_pin_disable_failed));
+                    setPreferenceState(true, mContext.getString(R.string.sim_pin_disable_failed));
                 }
             }
             case TURNING_ON_AUTOMATIC -> {
@@ -312,11 +308,15 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         boolean isEmbeddedSim = subInfo != null && subInfo.isEmbedded();
 
         boolean isAutoPinAllowed = mAutoManagedSimPinHelper.isAutoPinAllowed(mSubId);
+        boolean isDeviceSecure = isDeviceSecure();
 
         // Manual PIN management only available: Show this preference as available but not
         // the other one.
         if (getPreferenceKey().startsWith(MANUAL_PIN_ONLY_KEY)
-                && (!Flags.enableAutoSimPinUi() || !isAutoPinAllowed || isEmbeddedSim)) {
+                && (!Flags.enableAutoSimPinUi()
+                        || !isAutoPinAllowed
+                        || isEmbeddedSim
+                        || !isDeviceSecure)) {
             return AVAILABLE;
         }
 
@@ -325,7 +325,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         if (getPreferenceKey().startsWith(AUTO_PIN_KEY)
                 && Flags.enableAutoSimPinUi()
                 && isAutoPinAllowed
-                && !isEmbeddedSim) {
+                && !isEmbeddedSim
+                && isDeviceSecure) {
             return AVAILABLE;
         }
 
@@ -430,8 +431,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     private void showGeneratedPinDialog(String generatedPin) {
         if (mFragment != null && generatedPin != null) {
             String title = mContext.getString(R.string.sim_display_platform_managed_pin);
-            String message = mContext.getString(
-                    R.string.sim_platform_managed_pin_value, generatedPin);
+            String message =
+                    mContext.getString(R.string.sim_platform_managed_pin_value, generatedPin);
             DisplaySimPinDialogFragment df =
                     DisplaySimPinDialogFragment.newInstance(title, message, generatedPin, mSubId);
             df.showNow(mFragment.getChildFragmentManager(), "PinShow");

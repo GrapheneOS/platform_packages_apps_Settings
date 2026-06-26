@@ -16,204 +16,1333 @@
 
 package com.android.settings.security.simprotection;
 
+import static androidx.test.espresso.Espresso.onView;
+import static androidx.test.espresso.action.ViewActions.click;
+import static androidx.test.espresso.action.ViewActions.replaceText;
+import static androidx.test.espresso.assertion.ViewAssertions.doesNotExist;
+import static androidx.test.espresso.assertion.ViewAssertions.matches;
+import static androidx.test.espresso.matcher.RootMatchers.isDialog;
+import static androidx.test.espresso.matcher.ViewMatchers.isDisplayed;
+import static androidx.test.espresso.matcher.ViewMatchers.isEnabled;
+import static androidx.test.espresso.matcher.ViewMatchers.isNotEnabled;
+import static androidx.test.espresso.matcher.ViewMatchers.withId;
+import static androidx.test.espresso.matcher.ViewMatchers.withSubstring;
+import static androidx.test.espresso.matcher.ViewMatchers.withText;
+
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.anyInt;
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.doNothing;
-import static org.mockito.Mockito.doReturn;
-import static org.mockito.Mockito.never;
-import static org.mockito.Mockito.spy;
-import static org.mockito.Mockito.verify;
-import static org.mockito.Mockito.when;
-import static org.mockito.Mockito.mock;
-
+import android.app.Application;
 import android.app.KeyguardManager;
-import android.content.Context;
-import android.os.Bundle;
-import android.provider.Settings;
+import android.hardware.biometrics.BiometricPrompt;
+import android.os.PersistableBundle;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+import android.telephony.CarrierConfigManager;
+import android.telephony.PinResult;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
 import androidx.fragment.app.Fragment;
+import androidx.fragment.app.testing.FragmentScenario;
+import androidx.preference.Preference;
+import androidx.preference.SwitchPreferenceCompat;
+import androidx.test.core.app.ApplicationProvider;
 
-import com.android.settings.network.SubscriptionUtil;
+import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settingslib.core.AbstractPreferenceController;
+import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
 import org.junit.After;
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.mockito.Mock;
-import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
-import org.robolectric.util.ReflectionHelpers;
-
-import com.android.settingslib.core.instrumentation.VisibilityLoggerMixin;
+import org.robolectric.shadow.api.Shadow;
+import org.robolectric.shadows.ShadowCarrierConfigManager;
+import org.robolectric.shadows.ShadowKeyguardManager;
+import org.robolectric.shadows.ShadowLooper;
+import org.robolectric.shadows.ShadowSubscriptionManager;
+import org.robolectric.shadows.ShadowToast;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.Consumer;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = {
-        com.android.settings.testutils.shadow.ShadowFragment.class,
-})
+@Config(
+        shadows = {
+            ShadowAutoManagedSimPinHelper.class,
+            CustomShadowTelephonyManager.class,
+            ShadowThreadUtils.class,
+        },
+        // Configure a taller viewport to prevent preference virtualization/scroll issues in
+        // RecyclerView.
+        // This ensures all preference views are instantiated and laid out for Espresso assertions.
+        qualifiers = "w411dp-h1024dp")
 public class ControlAutoSimPinManagementFragmentTest {
 
-    private TestFragment mFragment;
-    private Context mContext;
-    private FakeFeatureFactory mFeatureFactory;
+    private static final String KEY_MAIN_TOGGLE = "sim_pin_auto_management_toggle_inner";
+    private static final String KEY_AUTO_RADIO = "sim_protection_mode_automatic_key";
+    private static final String KEY_MANUAL_RADIO = "sim_protection_mode_manual_key";
+    private static final String KEY_CHANGE_PIN = "change_manually_managed_sim_pin";
+    private static final String KEY_VIEW_PIN = "show_platform_managed_sim_pin_key";
 
-    @Mock
-    private TelephonyManager mTelephonyManager;
-    @Mock
-    private SubscriptionManager mSubscriptionManager;
-    @Mock
-    private KeyguardManager mKeyguardManager;
+    private static final String UNUSED_PIN = "0000";
 
-    @Mock
-    private ShowAutoManagedSimPinController mShowAutoManagedSimPinController;
-    @Mock
-    private ManualSimProtectionModePreferenceController
-            mManualSimProtectionModePreferenceController;
-    @Mock
-    private AutomaticSimProtectionModePreferenceController
-            mAutomaticSimProtectionModePreferenceController;
-    @Mock
-    private ChangeSimPinPreferenceController mChangeSimPinPreferenceController;
-    @Mock
-    private SimPinProtectionToggleController mSimPinProtectionToggleController;
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
+    private ShadowSubscriptionManager mShadowSubscriptionManager;
+    private ShadowKeyguardManager mShadowKeyguardManager;
+    private ShadowCarrierConfigManager mShadowCarrierConfigManager;
+    private CustomShadowTelephonyManager mShadowTelephonyManager;
 
     @Before
     public void setUp() {
-        MockitoAnnotations.initMocks(this);
-        mContext = spy(RuntimeEnvironment.application);
-        mFragment = spy(new TestFragment());
-        mFeatureFactory = FakeFeatureFactory.setupForTest();
-        when(mFeatureFactory.dashboardFeatureProvider
-                .getTilesForCategory(any()))
-                .thenReturn(null);
+        Application application = ApplicationProvider.getApplicationContext();
 
-        when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
-        when(mContext.getSystemService(SubscriptionManager.class)).thenReturn(mSubscriptionManager);
-        when(mContext.getSystemService(KeyguardManager.class)).thenReturn(mKeyguardManager);
-        when(mTelephonyManager.createForSubscriptionId(anyInt())).thenReturn(mTelephonyManager);
-        when(mKeyguardManager.isDeviceSecure()).thenReturn(true);
+        KeyguardManager keyguardManager = application.getSystemService(KeyguardManager.class);
+        mShadowKeyguardManager = Shadow.extract(keyguardManager);
+        mShadowKeyguardManager.setIsDeviceSecure(true);
 
-        SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder();
-        builder.setDisplayName("Test");
-        builder.setCarrierName("fake carrier name");
-        builder.setId(1234);
-        builder.setSimSlotIndex(0);
-        builder.setEmbedded(false);
-        SubscriptionInfo subscriptionInfo = builder.build();
-        List<SubscriptionInfo> subscriptionInfoList = new ArrayList<>();
-        subscriptionInfoList.add(subscriptionInfo);
+        SubscriptionManager subscriptionManager =
+                application.getSystemService(SubscriptionManager.class);
+        mShadowSubscriptionManager = Shadow.extract(subscriptionManager);
 
-        when(mSubscriptionManager.getAvailableSubscriptionInfoList())
-                .thenReturn(subscriptionInfoList);
-        when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt()))
-                .thenReturn(subscriptionInfo);
-        when(mSubscriptionManager.getActiveSubscriptionInfoList())
-                .thenReturn(subscriptionInfoList);
-        when(mSubscriptionManager.getActiveSubscriptionInfoForSimSlotIndex(anyInt()))
-                .thenReturn(subscriptionInfo);
+        CarrierConfigManager carrierConfigManager =
+                application.getSystemService(CarrierConfigManager.class);
+        mShadowCarrierConfigManager = Shadow.extract(carrierConfigManager);
 
-        SubscriptionUtil.setActiveSubscriptionsForTesting(subscriptionInfoList);
-        SubscriptionUtil.setAvailableSubscriptionsForTesting(subscriptionInfoList);
+        TelephonyManager telephonyManager = application.getSystemService(TelephonyManager.class);
+        mShadowTelephonyManager = Shadow.extract(telephonyManager);
 
-        ReflectionHelpers.setField(
-                mFragment, "mVisibilityLoggerMixin", mock(VisibilityLoggerMixin.class));
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
 
-        doReturn(mContext).when(mFragment).getContext();
+        PersistableBundle bundle = new PersistableBundle();
+        bundle.putBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL, false);
+        setCarrierConfigForSubIds(bundle);
 
-        doReturn(mShowAutoManagedSimPinController).when(mFragment)
-                .use(ShowAutoManagedSimPinController.class);
-        doReturn(mManualSimProtectionModePreferenceController).when(mFragment)
-                .use(ManualSimProtectionModePreferenceController.class);
-        doReturn(mAutomaticSimProtectionModePreferenceController).when(mFragment)
-                .use(AutomaticSimProtectionModePreferenceController.class);
-        doReturn(mChangeSimPinPreferenceController).when(mFragment)
-                .use(ChangeSimPinPreferenceController.class);
-        doReturn(mSimPinProtectionToggleController).when(mFragment)
-                .use(SimPinProtectionToggleController.class);
-
-        mFragment.onAttach(mContext);
+        FakeFeatureFactory.setupForTest();
     }
 
     @After
     public void tearDown() {
-        SubscriptionUtil.setActiveSubscriptionsForTesting(null);
-        SubscriptionUtil.setAvailableSubscriptionsForTesting(null);
+        ShadowAutoManagedSimPinHelper.reset();
+        CustomShadowTelephonyManager.reset();
+    }
+
+    // ==========================================
+    // Suite 1: Initial States & UI Rendering
+    // ==========================================
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void initialState_simProtectionOff_showsCorrectPreferences() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    onView(withText(R.string.sim_auto_pin_management_toggle))
+                            .check(matches(isDisplayed()));
+                    assertMainToggleChecked(fragment, false);
+
+                    // When main toggle is off, other preferences should be hidden
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(doesNotExist());
+                    onView(withText(R.string.sim_pin_protection_mode_manual)).check(doesNotExist());
+                    onView(withText(R.string.sim_pin_change)).check(doesNotExist());
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(doesNotExist());
+                });
     }
 
     @Test
-    public void onCreate_hasShowPinDialogExtraAndValidSubId_showsPinDialog() {
-        int subId = 123;
-        Bundle args = new Bundle();
-        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
-        args.putInt(Settings.EXTRA_SUB_ID, subId);
-        mFragment.setArguments(args);
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void initialState_automaticModeOn_showsCorrectPreferences() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
 
-        mFragment.onCreate(null);
+        launchFragment(
+                fragment -> {
+                    onView(withText(R.string.sim_auto_pin_management_toggle))
+                            .check(matches(isDisplayed()));
+                    assertMainToggleChecked(fragment, true);
 
-        verify(mShowAutoManagedSimPinController).showPinDialog(subId);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isEnabled()));
+
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, false);
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isEnabled()));
+
+                    // View PIN is visible and enabled
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isEnabled()));
+
+                    // Change PIN is visible but disabled
+                    onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_change)).check(matches(isNotEnabled()));
+                });
     }
 
     @Test
-    public void onCreate_hasShowPinDialogExtraButInvalidSubId_doesNotShowPinDialog() {
-        Bundle args = new Bundle();
-        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
-        mFragment.setArguments(args);
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void initialState_manualModeOn_showsCorrectPreferences() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
 
-        mFragment.onCreate(null);
+        launchFragment(
+                fragment -> {
+                    onView(withText(R.string.sim_auto_pin_management_toggle))
+                            .check(matches(isDisplayed()));
+                    assertMainToggleChecked(fragment, true);
 
-        verify(mShowAutoManagedSimPinController, never()).showPinDialog(anyInt());
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, false);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isEnabled()));
+
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isEnabled()));
+
+                    // View PIN is visible but disabled
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isNotEnabled()));
+
+                    // Change PIN is visible and enabled
+                    onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_change)).check(matches(isEnabled()));
+                });
+    }
+
+    // ==========================================
+    // Suite 2: "View SIM PIN" Behavior
+    // ==========================================
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void viewSimPin_biometricSuccess_showsPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        launchFragment(
+                fragment -> {
+                    // Trigger click
+                    clickPreference(fragment, KEY_VIEW_PIN);
+
+                    // Simulate biometric success
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify dialog is shown with PIN
+                    onView(withId(R.id.dialog_title))
+                            .inRoot(isDialog())
+                            .check(matches(withText("SIM 1 SIM PIN")));
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+                });
     }
 
     @Test
-    public void onCreate_noShowPinDialogExtra_doesNotShowPinDialog() {
-        Bundle args = new Bundle();
-        args.putInt(Settings.EXTRA_SUB_ID, 123);
-        mFragment.setArguments(args);
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void viewSimPin_biometricFail_doesNotShowPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
 
-        mFragment.onCreate(null);
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_VIEW_PIN);
 
-        verify(mShowAutoManagedSimPinController, never()).showPinDialog(anyInt());
+                    // Simulate biometric fail
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
+                            BiometricPrompt.BIOMETRIC_ERROR_USER_CANCELED, "Cancelled");
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify dialog is NOT shown
+                    Fragment dialog =
+                            fragment.getChildFragmentManager().findFragmentByTag("PinShow");
+                    assertThat(dialog).isNull();
+                });
     }
 
     @Test
-    public void onCreate_nullArguments_doesNotCrash() {
-        mFragment.setArguments(null);
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void viewSimPin_telephonyError_showsFailureDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sGetPinException =
+                new TelephonyManager.SimAutoPinManagementException(
+                        TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED,
+                        TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_INVALID_SIM);
 
-        mFragment.onCreate(null);
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_VIEW_PIN);
 
-        verify(mShowAutoManagedSimPinController, never()).showPinDialog(anyInt());
+                    // Simulate biometric success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify dialog shows failure message
+                    onView(withId(R.id.dialog_title))
+                            .inRoot(isDialog())
+                            .check(matches(withText("SIM 1 SIM PIN")));
+                    onView(withText(R.string.sim_platform_managed_pin_failure))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                });
+    }
+
+    // ==========================================
+    // Suite 3: "Change SIM PIN" Flow
+    // ==========================================
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void changeSimPin_successFlow() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_CHANGE_PIN);
+
+                    // 1. Enter current PIN
+                    onView(withText(R.string.sim_pin_change))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // 2. Enter new PIN
+                    onView(withText(R.string.provide_new_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // 3. Confirm new PIN
+                    onView(withText(R.string.confirm_new_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify success toast
+                    assertThat(ShadowToast.getTextOfLatestToast())
+                            .isEqualTo(
+                                    ApplicationProvider.getApplicationContext()
+                                            .getString(R.string.sim_change_succeeded));
+                });
     }
 
     @Test
-    public void onCreate_savedInstanceStateNotNull_doesNotShowPinDialog() {
-        int subId = 123;
-        Bundle args = new Bundle();
-        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
-        args.putInt(Settings.EXTRA_SUB_ID, subId);
-        mFragment.setArguments(args);
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void changeSimPin_invalidCurrentPinFormat_showsHint() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
 
-        Bundle savedInstanceState = new Bundle();
-        mFragment.onCreate(savedInstanceState);
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_CHANGE_PIN);
 
-        verify(mShowAutoManagedSimPinController, never()).showPinDialog(anyInt());
+                    // Enter invalid format (too short)
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("12"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Should display invalid PIN hint and remain on current PIN step
+                    onView(withText(R.string.sim_invalid_pin_hint))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_change))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                });
     }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void changeSimPin_incorrectCurrentPin_showsAttemptsRemaining() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        // Mock wrong PIN error on change
+        CustomShadowTelephonyManager.sIccLockResultCode = PinResult.PIN_RESULT_TYPE_INCORRECT;
+        CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_CHANGE_PIN);
+
+                    // Enter current -> new -> confirm
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Reverts back to Enter Current PIN, displaying incorrect PIN warning with
+                    // attempts remaining
+                    onView(withText(R.string.sim_pin_change))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void changeSimPin_incorrectCurrentPinNoAttempts_dismissesDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        // Mock wrong PIN error on change, 0 attempts remaining
+        CustomShadowTelephonyManager.sIccLockResultCode = PinResult.PIN_RESULT_TYPE_INCORRECT;
+        CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 0;
+
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_CHANGE_PIN);
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Dialog should dismiss immediately because SIM is blocked
+                    Fragment dialog =
+                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                    assertThat(dialog).isNull();
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void changeSimPin_newPinMismatch_showsMismatchError() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_CHANGE_PIN);
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Mismatched confirmation
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("3333"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Remains on Confirm step showing mismatch hint
+                    onView(withText(R.string.confirm_new_sim_pin_after_mismatch))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.confirm_new_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void changeSimPin_cancelDialog_doesNotChangeState() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_CHANGE_PIN);
+
+                    // Cancel dialog
+                    onView(withText(com.android.internal.R.string.cancel))
+                            .inRoot(isDialog())
+                            .perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Dialog dismissed, state remains manual mode
+                    onView(withId(R.id.current_sim_pin)).check(doesNotExist());
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                });
+    }
+
+    // ==========================================
+    // Suite 4: Switching Modes (Transitions)
+    // ==========================================
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchAutomaticToManual_success() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickManualRadio(fragment);
+
+                    // Prompt biometric -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify unenrollment called and current PIN prompt shown
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+
+                    // Enter PIN to enable manual lock
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert radio state changed to manual
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, false);
+                    // Assert preferences and radio buttons remain visible
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isNotEnabled()));
+                    onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_change)).check(matches(isEnabled()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchAutomaticToManual_biometricFail_doesNotChangeState() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickManualRadio(fragment);
+
+                    // Prompt biometric -> Fail
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
+                            BiometricPrompt.BIOMETRIC_ERROR_CANCELED, "Canceled");
+                    ShadowLooper.idleMainLooper();
+
+                    // State remains Automatic
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, false);
+
+                    // Verify no PIN dialog is shown on biometric failure
+                    Fragment dialog =
+                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                    assertThat(dialog).isNull();
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchManualToAutomatic_success() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    // Prompt biometric -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Prompt current PIN to disable manual lock
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify enrollment succeeded and displays the generated PIN dialog
+                    onView(withText(R.string.sim_display_platform_managed_pin))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Dismiss dialog
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert radio state changed to automatic
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, false);
+                    // Assert preferences and radio buttons remain visible
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_display_platform_managed_pin_title))
+                            .check(matches(isEnabled()));
+                    onView(withText(R.string.sim_pin_change)).check(matches(isDisplayed()));
+                    onView(withText(R.string.sim_pin_change)).check(matches(isNotEnabled()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchManualToAutomatic_biometricFail_doesNotChangeState() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    // Prompt biometric -> Fail
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
+                            BiometricPrompt.BIOMETRIC_ERROR_CANCELED, "Canceled");
+                    ShadowLooper.idleMainLooper();
+
+                    // State remains Manual
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, false);
+
+                    // Verify no PIN dialog is shown on biometric failure
+                    Fragment dialog =
+                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                    assertThat(dialog).isNull();
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchAutomaticToManual_wrongPin_showsIncorrectPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    clickManualRadio(fragment);
+
+                    // Prompt biometric -> Success
+                    // This will make unenrollment succeed automatically (success by default).
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Now prompt current PIN to enable manual lock.
+                    // Initially mock wrong PIN (attempts remaining = 2).
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_INCORRECT;
+                    CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222")); // wrong PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify incorrect PIN warning with attempts remaining is shown
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Now enter correct PIN
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_SUCCESS;
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111")); // correct PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify radio state changed to manual
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, false);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI,
+        android.security.Flags.FLAG_SIM_PIN_AUTO_MANAGEMENT_ADDITIONS
+    })
+    public void switchManualToAutomatic_wrongPin_showsIncorrectPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    // Prompt biometric -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Prompt current PIN to disable manual lock.
+                    // Initially mock wrong PIN (attempts remaining = 2).
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_INCORRECT;
+                    CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222")); // wrong PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify incorrect PIN warning with attempts remaining is shown
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Now enter correct PIN
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_SUCCESS;
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111")); // correct PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify generated PIN dialog is shown
+                    onView(withText(R.string.sim_display_platform_managed_pin))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Dismiss dialog
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert radio state changed to automatic
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, false);
+                });
+    }
+
+    // ==========================================
+    // Suite 5: Switching Main Toggle State (On / Off)
+    // ==========================================
+
+    // --- A. Switching Main Toggle OFF ---
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOffFromAutomatic_success() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, false);
+
+                    // Prompt biometric -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify main toggle is unchecked, and other elements are hidden
+                    assertMainToggleChecked(fragment, false);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(doesNotExist());
+                    onView(withText(R.string.sim_pin_protection_mode_manual)).check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOffFromAutomatic_biometricFail_doesNotChangeState() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, false);
+
+                    // Prompt biometric -> Fail
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
+                            BiometricPrompt.BIOMETRIC_ERROR_CANCELED, "Canceled");
+                    ShadowLooper.idleMainLooper();
+
+                    // Toggle remains checked
+                    assertMainToggleChecked(fragment, true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOffFromManual_success() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, false);
+
+                    // Prompt current PIN to disable manual lock
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Toggle turns off, sub-preferences hidden
+                    assertMainToggleChecked(fragment, false);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(doesNotExist());
+                });
+    }
+
+    // --- B. Switching Main Toggle ON (Off -> On) ---
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOn_toAutomaticMode_success() {
+        // SIM protection is off
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, true);
+
+                    // Biometric Prompt -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Prompt PIN entry
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify generated PIN dialog
+                    onView(withText(R.string.sim_display_platform_managed_pin))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+
+                    // Dismiss dialog
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert Main Toggle is checked and switches to automatic mode by default
+                    assertMainToggleChecked(fragment, true);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOn_toManualMode_success() {
+        // SIM protection is off, but we force manual only (e.g. carrier restrict or eSIM)
+        forceManualOnlyFlow();
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, true);
+
+                    // Prompt PIN entry directly (no biometrics needed for manual-only)
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert Main Toggle is checked and switches to manual mode
+                    assertMainToggleChecked(fragment, true);
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOn_toAutomaticMode_biometricFail_doesNotChangeState() {
+        // SIM protection is off
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, true);
+
+                    // Prompt biometric -> Fail
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
+                            BiometricPrompt.BIOMETRIC_ERROR_CANCELED, "Canceled");
+                    ShadowLooper.idleMainLooper();
+
+                    // Toggle remains unchecked (reverts to off)
+                    assertMainToggleChecked(fragment, false);
+
+                    // Verify no PIN dialog is shown on biometric failure
+                    Fragment dialog =
+                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
+                    assertThat(dialog).isNull();
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI,
+        android.security.Flags.FLAG_SIM_PIN_AUTO_MANAGEMENT_ADDITIONS
+    })
+    public void toggleOn_toAutomaticMode_wrongPin_showsIncorrectPinDialog() {
+        // SIM protection is off
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, true);
+
+                    // Biometric Prompt -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Prompt PIN entry.
+                    // Initially mock wrong PIN during enrollment (attempts remaining = 2).
+                    CustomShadowTelephonyManager.sEnrollException =
+                            new TelephonyManager.SimAutoPinManagementException(
+                                    TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN, 2);
+
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222")); // wrong PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify incorrect PIN warning with attempts remaining is shown
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Now enter correct PIN (clear enrollment exception)
+                    CustomShadowTelephonyManager.sEnrollException = null;
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111")); // correct PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify generated PIN dialog
+                    onView(withText(R.string.sim_display_platform_managed_pin))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+
+                    // Dismiss dialog
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert Main Toggle is checked and switches to automatic mode by default
+                    assertMainToggleChecked(fragment, true);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOn_toManualMode_wrongPin_showsIncorrectPinDialog() {
+        // SIM protection is off, but we force manual only (e.g. carrier restrict or eSIM)
+        forceManualOnlyFlow();
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, true);
+
+                    // Prompt PIN entry.
+                    // Initially mock wrong PIN (attempts remaining = 2).
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_INCORRECT;
+                    CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222")); // wrong PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify incorrect PIN warning with attempts remaining is shown
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Now enter correct PIN
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_SUCCESS;
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111")); // correct PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert Main Toggle is checked and switches to manual mode
+                    assertMainToggleChecked(fragment, true);
+                    onView(withText(R.string.sim_pin_protection_mode_manual))
+                            .check(matches(isDisplayed()));
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleOffFromManual_wrongPin_showsIncorrectPinDialog() {
+        // SIM protection is on, Manual Mode
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    setMainToggle(fragment, false);
+
+                    // Prompt PIN entry to disable.
+                    // Initially mock wrong PIN (attempts remaining = 2).
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_INCORRECT;
+                    CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("2222")); // wrong PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify incorrect PIN warning with attempts remaining is shown
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Now enter correct PIN
+                    CustomShadowTelephonyManager.sIccLockResultCode =
+                            PinResult.PIN_RESULT_TYPE_SUCCESS;
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111")); // correct PIN
+                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Verify main toggle is unchecked, and other elements are hidden
+                    assertMainToggleChecked(fragment, false);
+                    onView(withText(R.string.sim_pin_protection_mode_automatic))
+                            .check(doesNotExist());
+                    onView(withText(R.string.sim_pin_protection_mode_manual)).check(doesNotExist());
+                });
+    }
+
+    // ==========================================
+    // Helper Methods
+    // ==========================================
+
+    private void launchFragment(Consumer<TestFragment> testBlock) {
+        FragmentScenario<TestFragment> scenario =
+                FragmentScenario.launchInContainer(
+                        TestFragment.class, null, R.style.Theme_Settings);
+
+        scenario.onFragment(
+                fragment -> {
+                    ShadowLooper.idleMainLooper();
+                    testBlock.accept(fragment);
+                });
+    }
+
+    private void setupActiveSimCards(int count, boolean isEmbedded) {
+        ShadowAutoManagedSimPinHelper.sActiveSimCount = count;
+        List<SubscriptionInfo> subs = new ArrayList<>();
+
+        for (int i = 0; i < count; i++) {
+            SubscriptionInfo info =
+                    ShadowSubscriptionManager.SubscriptionInfoBuilder.newBuilder()
+                            .setSimSlotIndex(i)
+                            .setId(i + 1)
+                            .setIsEmbedded(isEmbedded)
+                            .setDisplayName("SIM " + (i + 1))
+                            .buildSubscriptionInfo();
+            subs.add(info);
+        }
+
+        mShadowSubscriptionManager.setActiveSubscriptionInfoList(subs);
+        mShadowSubscriptionManager.setAvailableSubscriptionInfoList(subs);
+        mShadowSubscriptionManager.setAllSubscriptionInfoList(subs);
+    }
+
+    private void setCarrierConfigForSubIds(PersistableBundle bundle) {
+        for (int i = 0; i <= 10; i++) {
+            mShadowCarrierConfigManager.setConfigForSubId(i, bundle);
+        }
+    }
+
+    private void forceManualOnlyFlow() {
+        PersistableBundle bundle = new PersistableBundle();
+        bundle.putBoolean(CarrierConfigManager.KEY_HIDE_AUTOMATIC_SIM_PIN_MANAGEMENT_BOOL, true);
+        setCarrierConfigForSubIds(bundle);
+
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+    }
+
+    private void assertRadioButtonChecked(TestFragment fragment, String key, boolean checked) {
+        SelectorWithWidgetPreference pref = fragment.findPreference(key);
+        assertThat(pref).isNotNull();
+        assertThat(pref.isChecked()).isEqualTo(checked);
+    }
+
+    private void assertMainToggleChecked(TestFragment fragment, boolean expected) {
+        SwitchPreferenceCompat mainToggle = fragment.findPreference(KEY_MAIN_TOGGLE);
+        assertThat(mainToggle).isNotNull();
+        assertThat(mainToggle.isChecked()).isEqualTo(expected);
+    }
+
+    private void setMainToggle(TestFragment fragment, boolean newState) {
+        fragment.use(SimPinProtectionToggleController.class).setChecked(newState);
+        ShadowLooper.idleMainLooper();
+    }
+
+    private void clickManualRadio(TestFragment fragment) {
+        ManualSimProtectionModePreferenceController controller =
+                fragment.use(ManualSimProtectionModePreferenceController.class);
+        SelectorWithWidgetPreference pref = fragment.findPreference(KEY_MANUAL_RADIO);
+        controller.onRadioButtonClicked(pref);
+        ShadowLooper.idleMainLooper();
+    }
+
+    private void clickAutomaticRadio(TestFragment fragment) {
+        AutomaticSimProtectionModePreferenceController controller =
+                fragment.use(AutomaticSimProtectionModePreferenceController.class);
+        SelectorWithWidgetPreference pref = fragment.findPreference(KEY_AUTO_RADIO);
+        controller.onRadioButtonClicked(pref);
+        ShadowLooper.idleMainLooper();
+    }
+
+    private void clickPreference(TestFragment fragment, String key) {
+        Preference pref = fragment.findPreference(key);
+        if (key.equals(KEY_VIEW_PIN)) {
+            fragment.use(ShowAutoManagedSimPinController.class).onPreferenceClick(pref);
+        } else if (key.equals(KEY_CHANGE_PIN)) {
+            fragment.use(ChangeSimPinPreferenceController.class).onPreferenceClick(pref);
+        }
+        ShadowLooper.idleMainLooper();
+    }
+
+    // ==========================================
+    // Inner Test Classes
+    // ==========================================
 
     public static class TestFragment extends ControlAutoSimPinManagementFragment {
         @Override
         public <T extends AbstractPreferenceController> T use(Class<T> clazz) {
             return super.use(clazz);
+        }
+
+        @Override
+        public <T extends Preference> T findPreference(CharSequence key) {
+            return super.findPreference(key);
         }
     }
 }
