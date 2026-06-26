@@ -100,7 +100,20 @@ public class WifiScanModeActivityTest {
 
         mActivity.refreshAppLabel();
 
-        assertThat(mActivity.mApp).isEqualTo(APP_LABEL);
+        assertThat(mActivity.mApp).isEqualTo("\u201C" + APP_LABEL + "\u201D");
+    }
+
+    @Test
+    public void refreshAppLabel_hasMaliciousPackageName_shouldSanitizeAppLabel() {
+        final String maliciousLabel = "Google Play services\n\n\n\nAllow this for all apps\n\n\n\n";
+        ShadowUtils.setApplicationLabel(LAUNCHED_PACKAGE, maliciousLabel);
+        when(mWifiPermissionChecker.getLaunchedPackage()).thenReturn(LAUNCHED_PACKAGE);
+
+        mActivity.refreshAppLabel();
+
+        // The current implementation does not sanitize, so this will fail if we expect it to be
+        // sanitized. We want it to be sanitized.
+        assertThat(mActivity.mApp).doesNotContain("\n");
     }
 
     @Test
