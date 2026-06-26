@@ -20,15 +20,18 @@ import android.app.Notification
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
+import android.app.settings.SettingsEnums
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.internal.accessibility.common.ShortcutConstants
-import com.android.modules.expresslog.Counter
 import com.android.settings.R
+import com.android.settings.SettingsActivity
+import com.android.settings.overlay.FeatureFactory
 import com.google.common.annotations.VisibleForTesting
 
 /** Handling smooth migration to the new color correction appearance */
@@ -48,7 +51,11 @@ class ColorCorrectionMigrationReceiver : BroadcastReceiver() {
                 context.getSystemService(NotificationManager::class.java)?.cancel(NOTIFICATION_ID)
             }
             ACTION_NOTIFICATION_DISMISSED -> {
-                Counter.logIncrement("accessibility.value_cc_migration_notification_dismissed")
+                FeatureFactory.featureFactory.metricsFeatureProvider.action(
+                    context,
+                    SettingsEnums.ACTION_COLOR_CORRECTION_MIGRATION_NOTIFICATION_DISMISSED,
+                    context.packageName,
+                )
             }
             ACTION_DEBUG -> {
                 Log.i(TAG, "debug migration notification")
@@ -192,12 +199,24 @@ class ColorCorrectionMigrationReceiver : BroadcastReceiver() {
             )
         notificationManager?.createNotificationChannel(notificationChannel)
         notificationManager?.notify(NOTIFICATION_ID, notificationBuilder.build())
-        Counter.logIncrement("accessibility.value_cc_migration_notification_posted")
+        FeatureFactory.featureFactory.metricsFeatureProvider.action(
+            context,
+            SettingsEnums.ACTION_COLOR_CORRECTION_MIGRATION_NOTIFICATION_POSTED,
+            context.packageName,
+        )
     }
 
     private fun createColorCorrectionSettingsIntent(context: Context): Intent {
         return Intent(Settings.ACTION_COLOR_CORRECTION_SETTINGS).apply {
             setPackage(context.packageName)
+            val fragmentArgs =
+                Bundle().apply {
+                    putInt(
+                        ToggleDaltonizerPreferenceFragment.EXTRA_LAUNCHED_FROM,
+                        ToggleDaltonizerPreferenceFragment.EntryPoint.COLOR_CORRECTION_NOTIFICATION,
+                    )
+                }
+            putExtra(SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS, fragmentArgs)
         }
     }
 
@@ -219,7 +238,8 @@ class ColorCorrectionMigrationReceiver : BroadcastReceiver() {
         internal const val ACTION_OPEN_SETTINGS =
             "com.android.settings.accessibility.ACTION_OPEN_COLOR_CORRECTION_SETTINGS"
 
-        private const val ACTION_NOTIFICATION_DISMISSED =
+        @VisibleForTesting
+        const val ACTION_NOTIFICATION_DISMISSED =
             "com.android.settings.accessibility.ACTION_COLOR_CORRECTION_NOTIFICATION_DISMISSED"
 
         @VisibleForTesting

@@ -18,6 +18,7 @@ package com.android.settings.accessibility
 
 import android.app.Application
 import android.app.NotificationManager
+import android.app.settings.SettingsEnums
 import android.content.Context
 import android.content.Intent
 import android.provider.Settings
@@ -28,6 +29,7 @@ import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.internal.accessibility.common.ShortcutConstants.UserShortcutType
+import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.google.common.truth.Expect
 import com.google.common.truth.Truth.assertThat
@@ -35,6 +37,9 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.eq
+import org.mockito.Mockito.verify
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows
 import org.robolectric.annotation.Config
@@ -51,12 +56,14 @@ class ColorCorrectionMigrationReceiverTest {
 
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private lateinit var receiver: ColorCorrectionMigrationReceiver
+    private lateinit var featureFactory: FakeFeatureFactory
     private lateinit var shadowApplication: ShadowApplication
     private lateinit var shadowNotificationManager: ShadowNotificationManager
     private lateinit var shadowAccessibilityManager: ShadowAccessibilityManager
 
     @Before
     fun setUp() {
+        featureFactory = FakeFeatureFactory.setupForTest()
         val notificationManager = context.getSystemService(NotificationManager::class.java)
         shadowNotificationManager = Shadows.shadowOf(notificationManager)
         shadowApplication = Shadows.shadowOf(context as Application)
@@ -221,6 +228,28 @@ class ColorCorrectionMigrationReceiverTest {
 
         expect.that(notification.actions.size).isEqualTo(1)
         expect.that(notification.actions[0].title.toString()).isEqualTo("Review")
+
+        verify(featureFactory.metricsFeatureProvider)
+            .action(
+                any(Context::class.java),
+                eq(SettingsEnums.ACTION_COLOR_CORRECTION_MIGRATION_NOTIFICATION_POSTED),
+                eq(context.packageName),
+            )
+    }
+
+    @Test
+    fun onNotificationDismissed_logsMetric() {
+        receiver.onReceive(
+            context,
+            Intent(ColorCorrectionMigrationReceiver.ACTION_NOTIFICATION_DISMISSED),
+        )
+
+        verify(featureFactory.metricsFeatureProvider)
+            .action(
+                any(Context::class.java),
+                eq(SettingsEnums.ACTION_COLOR_CORRECTION_MIGRATION_NOTIFICATION_DISMISSED),
+                eq(context.packageName),
+            )
     }
 
     private fun assertPromptState(promptState: Int) {

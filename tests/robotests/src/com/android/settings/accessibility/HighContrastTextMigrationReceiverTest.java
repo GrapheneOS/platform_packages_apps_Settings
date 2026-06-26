@@ -19,8 +19,8 @@ import static com.android.settings.SettingsActivity.EXTRA_FRAGMENT_ARG_KEY;
 import static com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT_ARGUMENTS;
 import static com.android.settings.accessibility.AccessibilityUtil.State.OFF;
 import static com.android.settings.accessibility.AccessibilityUtil.State.ON;
-import static com.android.settings.accessibility.HighContrastTextMigrationReceiver.ACTION_RESTORED;
 import static com.android.settings.accessibility.HighContrastTextMigrationReceiver.ACTION_OPEN_SETTINGS;
+import static com.android.settings.accessibility.HighContrastTextMigrationReceiver.ACTION_RESTORED;
 import static com.android.settings.accessibility.HighContrastTextMigrationReceiver.NOTIFICATION_CHANNEL;
 import static com.android.settings.accessibility.HighContrastTextMigrationReceiver.NOTIFICATION_ID;
 import static com.android.settings.accessibility.HighContrastTextMigrationReceiver.PromptState.PROMPT_SHOWN;
@@ -29,9 +29,14 @@ import static com.android.settings.accessibility.HighContrastTextMigrationReceiv
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.verify;
+
 import android.app.Application;
 import android.app.Notification;
 import android.app.NotificationManager;
+import android.app.settings.SettingsEnums;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
@@ -44,6 +49,7 @@ import android.provider.Settings;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.Utils;
+import com.android.settings.testutils.FakeFeatureFactory;
 
 import com.google.common.truth.Expect;
 
@@ -69,11 +75,13 @@ public class HighContrastTextMigrationReceiverTest {
     public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     private final Context mContext = ApplicationProvider.getApplicationContext();
     private HighContrastTextMigrationReceiver mReceiver;
+    private FakeFeatureFactory mFeatureFactory;
     private ShadowApplication mShadowApplication;
     private ShadowNotificationManager mShadowNotificationManager;
 
     @Before
     public void setUp() {
+        mFeatureFactory = FakeFeatureFactory.setupForTest();
         NotificationManager notificationManager =
                 mContext.getSystemService(NotificationManager.class);
         mShadowNotificationManager = Shadows.shadowOf(notificationManager);
@@ -218,6 +226,22 @@ public class HighContrastTextMigrationReceiverTest {
 
         expect.that(notification.actions.length).isEqualTo(1);
         expect.that(notification.actions[0].title.toString()).isEqualTo("Go to Settings");
+
+        verify(mFeatureFactory.metricsFeatureProvider).action(
+                any(Context.class),
+                eq(SettingsEnums.ACTION_HIGH_CONTRAST_TEXT_MIGRATION_NOTIFICATION_POSTED),
+                eq(mContext.getPackageName()));
+    }
+
+    @Test
+    public void onNotificationDismissed_logsMetric() {
+        Intent intent = new Intent(HighContrastTextMigrationReceiver.ACTION_NOTIFICATION_DISMISSED);
+        mReceiver.onReceive(mContext, intent);
+
+        verify(mFeatureFactory.metricsFeatureProvider).action(
+                any(Context.class),
+                eq(SettingsEnums.ACTION_HIGH_CONTRAST_TEXT_MIGRATION_NOTIFICATION_DISMISSED),
+                eq(mContext.getPackageName()));
     }
 
     private void assertPromptStateAndHctState(

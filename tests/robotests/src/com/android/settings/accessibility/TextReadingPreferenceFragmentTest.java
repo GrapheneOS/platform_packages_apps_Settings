@@ -21,10 +21,17 @@ import static com.android.settingslib.metadata.PreferenceScreenBindingKeyProvide
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
+import static org.mockito.Mockito.verify;
+
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.os.Bundle;
 
+import androidx.fragment.app.FragmentFactory;
+import androidx.fragment.app.testing.FragmentScenario;
+import androidx.lifecycle.Lifecycle;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.accessibility.TextReadingPreferenceFragment.EntryPoint;
@@ -33,6 +40,7 @@ import com.android.settings.accessibility.textreading.ui.TextReadingScreenFromNo
 import com.android.settings.accessibility.textreading.ui.TextReadingScreenInAnythingElse;
 import com.android.settings.accessibility.textreading.ui.TextReadingScreenInSuw;
 import com.android.settings.accessibility.textreading.ui.TextReadingScreenOnAccessibility;
+import com.android.settings.testutils.FakeFeatureFactory;
 
 import com.google.testing.junit.testparameterinjector.TestParameters;
 
@@ -101,5 +109,30 @@ public class TextReadingPreferenceFragmentTest {
         mFragment.setArguments(bundle);
 
         assertThat(mFragment.getPreferenceScreenBindingKey(mContext)).isEqualTo(expectedScreenKey);
+    }
+
+    @Test
+    public void launchedFromNotification_logsOpenedSettingsMetric() {
+        FakeFeatureFactory featureFactory = FakeFeatureFactory.setupForTest();
+        Bundle bundle = new Bundle();
+        bundle.putInt(EXTRA_LAUNCHED_FROM, EntryPoint.HIGH_CONTRAST_TEXT_NOTIFICATION);
+
+        FragmentScenario.launch(
+                TestTextReadingPreferenceFragment.class,
+                bundle,
+                androidx.appcompat.R.style.Theme_AppCompat,
+                (FragmentFactory) null).moveToState(Lifecycle.State.RESUMED);
+
+        verify(featureFactory.metricsFeatureProvider).action(
+                any(Context.class),
+                eq(SettingsEnums.ACTION_HIGH_CONTRAST_TEXT_MIGRATION_NOTIFICATION_OPENED_SETTINGS),
+                eq(mContext.getPackageName()));
+    }
+
+    public static class TestTextReadingPreferenceFragment extends TextReadingPreferenceFragment {
+        @Override
+        public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+            // Do nothing in Robolectric test to avoid inflating complex display sliders
+        }
     }
 }
