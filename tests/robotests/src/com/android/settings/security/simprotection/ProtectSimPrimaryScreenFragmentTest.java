@@ -32,8 +32,6 @@ import static com.google.common.truth.Truth.assertThat;
 
 import android.app.Application;
 import android.app.KeyguardManager;
-import android.hardware.biometrics.BiometricPrompt;
-import android.os.OutcomeReceiver;
 import android.os.PersistableBundle;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -52,9 +50,6 @@ import com.android.settings.R;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settingslib.core.AbstractPreferenceController;
 
-import com.google.common.util.concurrent.Futures;
-import com.google.common.util.concurrent.ListenableFuture;
-
 import org.junit.After;
 import org.junit.Before;
 import org.junit.Rule;
@@ -62,26 +57,21 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
-import org.robolectric.annotation.Implementation;
-import org.robolectric.annotation.Implements;
-import org.robolectric.annotation.RealObject;
 import org.robolectric.shadow.api.Shadow;
 import org.robolectric.shadows.ShadowCarrierConfigManager;
 import org.robolectric.shadows.ShadowKeyguardManager;
 import org.robolectric.shadows.ShadowLooper;
 import org.robolectric.shadows.ShadowSubscriptionManager;
-import org.robolectric.shadows.ShadowTelephonyManager;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.concurrent.Executor;
 import java.util.function.Consumer;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(
         shadows = {
-            ProtectSimPrimaryScreenFragmentTest.ShadowAutoManagedSimPinHelper.class,
-            ProtectSimPrimaryScreenFragmentTest.CustomShadowTelephonyManager.class,
+            ShadowAutoManagedSimPinHelper.class,
+            CustomShadowTelephonyManager.class,
         })
 public class ProtectSimPrimaryScreenFragmentTest {
 
@@ -704,105 +694,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
         @Override
         public <T extends Preference> T findPreference(CharSequence key) {
             return super.findPreference(key);
-        }
-    }
-
-    @Implements(value = TelephonyManager.class)
-    public static class CustomShadowTelephonyManager extends ShadowTelephonyManager {
-        public static boolean sIccLockEnabled = false;
-        public static int sEnrollmentStatus =
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-        public static int sIccLockResultCode = PinResult.PIN_RESULT_TYPE_SUCCESS;
-        public static int sIccLockAttemptsRemaining = 3;
-        public static String sPlatformManagedPin;
-
-        @RealObject TelephonyManager mRealTelephonyManager;
-
-        @Implementation
-        protected TelephonyManager createForSubscriptionId(int subId) {
-            return mRealTelephonyManager;
-        }
-
-        @Implementation
-        protected int getSimAutoPinManagementEnrollmentStatus() {
-            return sEnrollmentStatus;
-        }
-
-        @Implementation
-        protected void enrollSimInAutoPinManagement(
-                String pin, Executor executor, OutcomeReceiver<String, ?> receiver) {
-            sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
-            setIccLockEnabled(true, pin);
-            if (executor != null && receiver != null) {
-                executor.execute(() -> receiver.onResult(sPlatformManagedPin));
-            }
-        }
-
-        @Implementation
-        protected void unenrollSimFromAutoPinManagement(
-                Executor executor, OutcomeReceiver<Void, ?> receiver) {
-            sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-            setIccLockEnabled(false, UNUSED_PIN);
-            if (executor != null && receiver != null) {
-                executor.execute(() -> receiver.onResult(null));
-            }
-        }
-
-        @Implementation
-        protected boolean isIccLockEnabled() {
-            return sIccLockEnabled;
-        }
-
-        @Implementation
-        protected PinResult setIccLockEnabled(boolean enable, String pin) {
-            PinResult result = new PinResult(sIccLockResultCode, sIccLockAttemptsRemaining);
-            if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
-                sIccLockEnabled = enable;
-            }
-            return result;
-        }
-
-        public static void reset() {
-            sIccLockEnabled = false;
-            sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-            sIccLockResultCode = PinResult.PIN_RESULT_TYPE_SUCCESS;
-            sIccLockAttemptsRemaining = 3;
-            sPlatformManagedPin = null;
-        }
-    }
-
-    @Implements(AutoManagedSimPinHelper.class)
-    public static class ShadowAutoManagedSimPinHelper {
-        public static BiometricPrompt.AuthenticationCallback sAuthCallback;
-        public static int sActiveSimCount = 1;
-
-        public static void reset() {
-            sAuthCallback = null;
-            sActiveSimCount = 1;
-        }
-
-        @Implementation
-        public int getSubscriptionIdForSlot(int slotIndex) {
-            if (slotIndex < sActiveSimCount) {
-                return slotIndex + 1;
-            }
-            return SubscriptionManager.INVALID_SUBSCRIPTION_ID;
-        }
-
-        @Implementation
-        public void showAuthenticationPromptForCallback(
-                BiometricPrompt.AuthenticationCallback callback) {
-            sAuthCallback = callback;
-        }
-
-        @Implementation
-        public ListenableFuture<PinResult> setIccLockState(String pin, boolean enabled, int subId) {
-            TelephonyManager tm =
-                    ApplicationProvider.getApplicationContext()
-                            .getSystemService(TelephonyManager.class);
-
-            PinResult result = tm.setIccLockEnabled(enabled, pin);
-            return Futures.immediateFuture(result);
         }
     }
 }
