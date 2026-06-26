@@ -162,4 +162,25 @@ class AppLockPageProviderTest {
 
         assertThat(AppLockAuthTracker.isAuthed).isTrue()
     }
+
+    @Test
+    fun appLockListPage_usesContextUserIdForDeviceSecureCheck() {
+        val expectedUserId = 10
+        // Mock the context to return a specific user ID
+        doReturn(expectedUserId).whenever(context).userId
+
+        // Configure the mock to return true by default, but false for the expected user ID.
+        // This ensures the test only passes if the component queries with the correct user ID.
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+        whenever(mockKeyguardManager.isDeviceSecure(expectedUserId)).thenReturn(false)
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+        composeTestRule.waitForIdle()
+
+        // Verifies that the device secure check correctly uses the context's user ID
+        // by asserting the observable outcome (activity finishes when the device is insecure).
+        assertThat(realActivity.isFinishing).isTrue()
+    }
 }
