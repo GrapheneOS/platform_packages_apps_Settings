@@ -84,6 +84,7 @@ class SatelliteSettingIconDrawable(
         // --- SignalDrawable Sizing and Positioning ---
         val signalBottom = bounds.top + textBaselineY.roundToInt()
         val signalTop = signalBottom - signalHeight
+        signalDrawable.setTint(defaultColor)
         if (layoutDirection == LayoutDirection.RTL) {
             val signalLeft = contentStartX
             val signalRight = signalLeft + signalWidth
@@ -108,6 +109,7 @@ class SatelliteSettingIconDrawable(
             canvas.drawText(satText, contentStartX, textBaselineY, textPaint)
         }
         // --- Draw SignalDrawable ---
+
         signalDrawable.draw(canvas)
     }
 
