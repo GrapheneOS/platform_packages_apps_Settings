@@ -104,6 +104,7 @@ android_library {
         "SettingsLibActivityEmbedding",
         "SettingsLibService",
         "aconfig_settings_flags_lib",
+        "aconfig_settingslib_flags_java_lib",
         "accessibility_settings_flags_lib",
         "contextualcards",
         "development_settings_flag_lib",

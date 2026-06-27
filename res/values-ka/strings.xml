@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"მეტრიკა, იმპერიული, ტემპერატურა, სიმაღლე, წონა, მანძილი, ცელსიუსი, ფარენჰაიტი, ფუნტი, კილოგრამი, კგ, მილი, კილომეტრი, დუიმი, სანტიმეტრი, მეტრი, ერთეული"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"ციფრი, ციფრები, რიცხვი, რიცხვები, ნუმერაციის სისტემა"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"კვირა, ორშაბათი, სამშაბათი, ოთხშაბათი, ხუთშაბათი, პარასკევი, შაბათი, პირველი დღე"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"ენა, ლოკალიზაცია, რეგიონი"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"რეგიონული პარამეტრები"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"რაოდენობის და საზომი ერთეულების პარამეტრების დაყენება"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"აცნობეთ აპებს თქვენი რეგიონული პარამეტრების შესახებ, რათა მათ თქვენი გამოცდილების პერსონალიზება შეძლოს."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"დააყენეთ ეკრანის საკეტი"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"უსაფრთხოებისთვის დააყენეთ PIN-კოდი, ნიმუში ან პაროლი."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"დამატებითი უსაფრთხოებისთვის ამ მოწყობილობაზე დააყენეთ PIN-კოდი ან პაროლი."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"ეკრანის დაბლოკვის დაყენება"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"დააყენეთ ეკრანის დაბლოკვა"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"დამატებითი უსაფრთხოებისთვის ამ მოწყობილობაზე დააყენეთ PIN-კოდი, ნიმუში ან პაროლი."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"ეკრანის დაბლოკვის პარამეტრები"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"ეკრანის დაბლოკვის ვარიანტები"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"ეკრანის დაბლოკვის ვარიანტები"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"PIN-კოდის დაყენება"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"პაროლის დაყენება"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"ნიმუშის დაყენება"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"განბლოკვის ავტომატურად დადასტურება"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"მინიმუმ 6-ნიშნა სწორი PIN-კოდის შეყვანისას ავტომატური განბლოკვა. ეს შედარებით ნაკლებად უსაფრთხო მეთოდია, ვიდრე Enter-ის მეშვეობით დადასტურება."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"სწორი PIN-კოდის ავტომატური დადასტურება"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM-ის ჩაკეტვის ჩართვა ვერ ხერხდება"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"კარგი"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"გაუქმება"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN-კოდის შენახვა პაროლების მმართველში"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM-ის დაცვის პარამეტრები"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM-ის PIN-კოდის მოთხოვნა"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM-ის PIN-კოდის მოთხოვნა"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"თქვენი SIM ახლა დაცულია"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"თქვენი SIM დაცულია PIN-კოდით <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPIN-კოდის ნახვა ნებისმიერ დროს შეგიძლიათ SIM-ის დაცვის პარამეტრებში."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN-კოდის მიღება ვერ მოხერხდა"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM-ის PIN-კოდი:"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN-კოდი: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nარავის გაუზიაროთ ეს PIN-კოდი."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ტელეფონზე წვდომისთვის PIN-კოდის მოთხოვნა"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-ის PIN-კოდს მართავს Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ტელეფონზე წვდომისთვის PIN-კოდის მოთხოვნა"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"ტექსტის კონტრასტის გაუმჯობესება"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"კონტურულმა ტექსტმა ჩაანაცვლა კონტრასტული ტექსტი. მისი ჩართვა შეგიძლიათ აქ: <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g>-ზე გადასვლა"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"ფერთა კორექცია განახლდა"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"მიმოიხილეთ ფერთა კორექციის პარამეტრები"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"მიმოხილვა"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"ტექსტის გამოკვეთა"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"კონტრასტის გაზრდის მიზნით ტექსტის ირგვლივ შავი ან თეთრი ფონის დამატება"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"ეკრანის მასშტაბის ავტომატური განახლება"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"მარტივი წვდომის მალსახმობები"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"მარტივი წვდომის ღილაკი, ხმის კლავიშების მალსახმ."</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"სწრაფ პარამეტრებში ჩვენება"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"აყენებს ფერების ჩვენების ისეთ რეჟიმს, რომელიც ეხმარება ფერთა აღქმის დარღვევის მქონე ადამიანებს"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"შესწორების ტიპები"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"ფერთა კორექცია ცვლის ეკრანის ფერებს, რათა დაგეხმაროთ სხვადასხვა ტონალობის გარჩევაში. ეს ფუნქცია შექმნილია ფერების აღქმის დარღვევის მქონე ადამიანებისთვის და არ არის განკუთვნილი ჩვენების ზოგადი გაუმჯობესებისთვის."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"ელფოსტის ნიმუში"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"დილა მშვიდობის! აქ არის &lt;a href=&gt;გაზიარებული დოკუმენტი&lt;/a&gt; პროექტისთვის. მიმოიხილეთ წითლად მონიშნული &lt;font color=red&gt;გადაუდებელი ერთეულები&lt;/font&gt; და მწვანედ მონიშნული &lt;font color=green&gt;დასრულებული ერთეულები&lt;/font&gt;."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"წითელ-მწვანე, მწვანე სუსტი"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"წითელ-მწვანე (დეიტერანომალია)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"წითელ-მწვანე, წითელი სუსტი"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"წითელ-მწვანე (პროტანომალია)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"ლურჯი-ყვითელი"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"ლურჯ-ყვითელი (ტრიტანომალია)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"ნაცრისფერი ტონები"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"ნაცრისფერი ტონები"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"ინტენსივობა"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"ინტენსივობა"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"მიუწვდომელია ნაცრისფერი ტონების რეჟიმისთვის ან ფერთა კორექციის გათიშვისას"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"დაარეგულირეთ, სანამ ნიმუშის სურათები თქვენთვის მკაფიო არ იქნება"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"დეიტერანომალია"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"გამოყავით ერთმანეთზე გადაფარული მწვანე, წითელი და ყავისფერი ფერები"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"პროტანომალია"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"გაამკვეთრეთ ჩაბნელებული წითელი და გამოყავით ისინი მწვანეებისგან"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"ტრიტანომალია"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"გამოყავით ერთმანეთზე გადაფარული ლურჯი, მწვანე და ყვითელი ფერები"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"ყველა ფერის ამოშლა"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"დამატებითი დაბინდვა"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"ეკრანის დამატებით დაბინდვა"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"დამატებითი დაბინდვის მალსახმობი"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"ხელოვნური ინტელექტით მართვა"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"სტატუსის ზოლი"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"სისტემის და შეტყობინებების ხატულების მართვა სტატუსის ზოლში"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"ასისტენტის აგენტის ჩვენება სტატუსის ზოლში"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"მიეცით ასისტენტის აგენტს უფლება, სტატუსის ზოლში გამოაჩინოს ამოცანის მიმდინარეობა და განახლებები"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"ყველა"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect სერტიფიკაცია"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"სერტიფიცირებული"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"არ არის სერტიფიცირებული"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"ამ მოწყობილობამ გაიარა Android-ის თავსებადობის ტესტირება და მასზე შესაძლებელია Google-ისა და Play Store-ის აპების უსაფრთხოდ გაშვება.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"თქვენი მოწყობილობა არ არის Play Protect სერტიფიცირებული და შეიძლება არ ჰქონდეს დაცვა უსაფრთხოების საფრთხეებისგან.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"შეიტყვეთ მეტი Play Protect-ის სერტიფიკაციის შესახებ"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ვერსიის ნომერი"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ფართოდ გავრცელებული"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"არ არის ფართოდ გამოყენებული"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"თქვენს მოწყობილობაზე არსებული Android-ის ვერსია გამოიყენება სხვა მრავალი მოწყობილობის მიერ. ფართოდ გავრცელებული ვერსიები უფრო მეტად უსაფრთხოა.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"თქვენი Android-ის კონკრეტული ვერსია არ არის გავრცელებული ბევრ მოწყობილობაზე. ამის მიზეზი შეიძლება იყოს პროგრამული უზრუნველყოფის ბოლო განახლებები, მორგებული პროგრამული უზრუნველყოფა ან თქვენს მოწყობილობაზე არსებული ძველი ვერსია. განაახლეთ თქვენი მოწყობილობა, რომ Android-ის ვერსია განახლებული გქონდეთ.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"შეიტყვეთ მეტი ვერსიის გავრცელების შესახებ"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ჩამტვირთავი"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"დაბლოკილი"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"განბლოკილი"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"დაბლოკილი ჩამტვირთავი უზრუნველყოფს, რომ ამ მოწყობილობაზე მხოლოდ ოფიციალური, დამოწმებული ოპერაციული სისტემის ჩატვირთვა იყოს შესაძლებელი.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"განბლოკილი ჩამტვირთავი საშუალებას იძლევა, დაინსტალირდეს ოპერაციული სისტემების არაოფიციალური ვერსიები, რაც გვერდს უვლის გაშვებისას გამოყენებულ უსაფრთხოების შემოწმებებს.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"შეიტყვეთ მეტი ჩამტვირთავის შესახებ"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"ჩატვირთვა"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"დადასტურებული"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"დადასტურებული ჩატვირთვა მიუთითებს ოფიციალურ და უცვლელ ოპერაციულ სისტემაზე, რაც მის პარამეტრებში არაავტორიზებული ცვლილებების თავიდან აცილებას უწყობს ხელს.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"თვითდამოწმებული"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"თვითდამოწმებული ჩატვირთვა მიუთითებს ოპერაციულ სისტემაზე, რომელიც ხელმოწერილია მორგებული გასაღებით და არა მწარმოებლის ოფიციალური გასაღებით. ეს დამახასიათბელია თქვენ მიერ დაინსტალირებული მორგებული პროგრამული უზრუნველყოფისთვის, მაგრამ შეიძლება საფრთხეს წარმოადგენდეს, თუ პირადად არ განახორციელეთ ავტორიზაცია.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"დაუდასტურებელი"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"დაუდასტურებელი ჩატვირთვა მიუთითებს, რომ თქვენი მოწყობილობის ჩამტვირთავი განბლოკილია. განბლოკილი ჩამტვირთავი საშუალებას აძლევს სისტემურ პროგრამულ უზრუნველყოფას, შეიცვალოს და თქვენს მონაცემები დააყენოს მაღალი რისკის ქვეშ უსაფრთხოების კუთხით.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"ვერ შესრულდა"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"ჩატვირთვის წარუმატებლობა მიუთითებს, რომ განხორციელდა თქვენი მოწყობილობის პროგრამული უზრუნველყოფის შეცვლა ან ხელყოფა. თქვენი მოწყობილობა შეიძლება ნორმალურად არ ჩაირთოს ან თქვენი მონაცემები უსაფრთხოდ არ დაიცვას.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"შეიტყვეთ მეტი ჩატვირთვის მდგომარეობების შესახებ"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"დადასტურება სხვა მოწყობილობის საშუალებით"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"დადასტურებული ჩატვირთვის ჰეში"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"შეგიძლიათ გადაამოწმოთ, არის თუ არა თქვენი Android-ის ვერსია ავთენტური, ამისთვის გამოიყენეთ მეორე სანდო მოწყობილობა."</string>
@@ -6293,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"აპების მაღაზიები არ არის ჩართული"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"კონტენტისთვის აპების მაღაზიის ფილტრები მიუწვდომელია, რადგან ამ მოწყობილობაზე აპების მაღაზიები არ არის ჩართული. კონტენტის ფილტრების დასაყენებლად ხელახლა ჩართეთ აპების მაღაზიები: პარამეტრები და აპები"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"აპის ლიმიტები"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"აპის ლიმიტები დაყენებულია"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"არცერთი"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"აპების დაბლოკვა და ლიმიტების დაწესება"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"სახელი"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ბოლოს დაყენებული"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"დღეს გატარებული დრო"</string>
@@ -6311,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"აპის დაშვება"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"დაბლოკილი"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ეს აპი ახლა დაბლოკილია ამ მოწყობილობაზე. მისი ნახვა ან გამოყენება შეუძლებელია."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"არ გააჩნია დროის ლიმიტი"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"დროის ლიმიტის დაყენება (სთ:წთ)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ამ აპის დაბლოკვის შემთხვევაში, Android-ის სისტემამ და სხვა აპებმა შეიძლება დანიშნულებისამებრ აღარ იმუშაონ. გაითვალისწინეთ, რომ ამ აპს ვერ წაშლით, რადგან ის ამ მოწყობილობაზე წინასწარ იყო ინსტალირებული. დაბლოკვით თქვენ გამორთავთ ამ აპს და დამალავთ მას თქვენს მოწყობილობაზე."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"აპის დაბლოკვა"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"გაუქმება"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"აპის შესახებ"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ამ აპის პარამეტრების ცვლილებები მხოლოდ ამ მოწყობილობაზე გავრცელდება"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ვებკონტენტის ფილტრები"</string>
@@ -6516,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"ყველა"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"ჩაკეტილი"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"არ არის ჩაკეტილი"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"სწრაფად ჩაკეტეთ თქვენი აპები არაავტორიზებული წვდომისგან დასაცავად"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"აპის ჩაკეტვა უზრუნველყოფს თქვენი აპების უსაფრთხოებას PIN-კოდის მეშვეობით"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"აპის ჩაკეტვა იცავს თქვენს აპებს თქვენი ნიმუშით"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"აპის ჩაკეტვა უზრუნველყოფს თქვენი აპების დაცვას პაროლით"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"აპის ჩაკეტვა იცავს თქვენს აპებს თითის ანაბეჭდით განბლოკვით ან თქვენი PIN-კოდით"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"აპის ჩაკეტვა იცავს თქვენს აპებს თითის ანაბეჭდით განბლოკვით ან თქვენი ნიმუშით"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"აპის ჩაკეტვა იცავს თქვენს აპებს თითის ანაბეჭდით განბლოკვით ან თქვენი პაროლით"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"აპის ჩაკეტვა იცავს თქვენს აპებს სახით განბლოკვით ან თქვენი PIN-კოდით"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"აპის ჩაკეტვა იცავს თქვენს აპებს სახით განბლოკვით ან თქვენი ნიმუშით"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"აპის ჩაკეტვა იცავს თქვენს აპებს სახით განბლოკვით ან თქვენი პაროლით"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"აპის ჩაკეტვა იცავს თქვენს აპებს თითის ანაბეჭდით განბლოკვით, სახით განბლოკვით ან თქვენი PIN-კოდით"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"აპის ჩაკეტვა უზრუნველყოფს თქვენი აპების უსაფრთხოებას თითის ანაბეჭდით განბლოკვის, სახით განბლოკვის ან თქვენი ნიმუშის მეშვეობით"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"აპის ჩაკეტვა უზრუნველყოფს თქვენი აპების უსაფრთხოებას თითის ანაბეჭდით განბლოკვით, სახით განბლოკვით ან თქვენი პაროლით"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"აპის ჩაკეტვა იცავს თქვენს აპებს ბიომეტრიული მონაცემებით ან ეკრანის დაბლოკვით"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"აპის ჩაკეტვის პარამეტრები"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM-ის უსაფრთხოება"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"შეგიძლიათ, მოითხოვოთ PIN-კოდი თქვენი SIM-ის განბლოკვისთვის, როდესაც ის ამოღებულია ამ მოწყობილობიდან"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"უკან, მთავარი, ბოლოდროინდელი."</string>

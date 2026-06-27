@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"metriskā, imperiālā, temperatūra, augums, svars, attālums, Celsija skala, Fārenheita skala, mārciņas, kilogrami, kg, jūdze, kilometrs, collas, centimetri, metri, mērvienība"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"cipars, cipari, skaitlis, skaitļi, numerācijas sistēma"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"svētdiena, pirmdiena, otrdiena, trešdiena, ceturtdiena, piektdiena, sestdiena, pirmā diena"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"valoda, vietējā, reģions"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Reģionālās preferences"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Iestatiet vienību un skaitļu preferences."</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Atklājiet lietotnēm savas reģionālās preferences, lai lietotnes varētu personalizēt jums pieejamās iespējas."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Iestatiet ekrāna bloķēšanu"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Papildu drošībai iestatiet šajā ierīcē PIN, kombināciju vai paroli."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Papildu drošībai iestatiet šajā ierīcē PIN vai paroli."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Iestatīt ekrāna bloķēšanu"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Iestatiet ekrāna bloķēšanu"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Papildu drošībai iestatiet šajā ierīcē PIN, kombināciju vai paroli."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Ekrāna bloķēšanas iestatījumi"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Ekrāna bloķēšanas opcijas"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Ekrāna bloķēšanas opcijas"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Tā vietā iestatīt PIN kodu"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Tā vietā iestatīt paroli"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Tā vietā iestatīt kombināciju"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Atbloķēt, izmantojot automātisko apstiprināšanu"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Var automātiski atbloķēt ierīci, ja jūs ievadāt pareizu PIN, kura garums ir vismaz 6 cipari. Tas ir mazliet mazāk droši nekā apstiprināt, pieskaroties ievadīšanas pogai."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Automātiski apstiprināt pareizo PIN"</string>
@@ -1535,10 +1535,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Jūsu SIM karte tagad ir aizsargāta"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Jūsu SIM karte ir aizsargāta ar PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPIN jebkurā laikā varat skatīt SIM kartes aizsardzības iestatījumos."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Neizdevās iegūt PIN."</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> SIM kartes PIN kods"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNeizpaudiet šo PIN kodu citām personām."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Lai izmantotu tālruni, ir nepieciešams PIN"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM kartes PIN pārvalda Android."</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Lai varētu izmantot tālruni, ir nepieciešams PIN."</string>
@@ -4032,6 +4030,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Pārvaldība, izmantojot MI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusa josla"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Pārvaldiet sistēmas un paziņojumu ikonas statusa joslā."</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Rādīt asistenta aģentu statusa joslā"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Atļaut asistenta aģentam rādīt uzdevuma izpildes norisi un jaunumus statusa joslā"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Visi"</string>
@@ -4512,45 +4512,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect sertifikācija"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Sertificēts"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nav sertificēts"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Šī ierīce ir izturējusi Android saderības testēšanu, un tajā var droši izmantot Google lietotnes un lietotnes no Play veikala.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Jūsu ierīce nav Play Protect sertificēta ierīce, un tai var trūkt aizsardzības pret drošības apdraudējumiem.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Uzzināt vairāk par Play Protect sertifikāciju"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Būvējuma numurs"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Plaši izplatīts"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Netiek plaši izmantots"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Jūsu ierīcē izmantotā Android versija tiek izmantota daudzās citās ierīcēs. Plaši izplatīti būvējumi visbiežāk ir droši.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Jūsu konkrētā Android versija netiek izmantota daudzās ierīcēs. Tā iemesls varētu būt neseni programmatūras atjauninājumi, pielāgota programmatūra vai vecāka versija jūsu ierīcē. Atjauniniet ierīci, lai izmantotu jaunāko Android versiju.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Uzzināt vairāk par būvējuma izplatību"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Operētājsistēmu ielādes rīks"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Bloķēts"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Atbloķēts"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Bloķēts operētājsistēmu ielādes rīks nodrošina, ka šajā ierīcē var ielādēt tikai oficiālu, parakstītu operētājsistēmu.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Atbloķēts operētājsistēmu ielādes rīks ļauj instalēt neoficiālas operētājsistēmu versijas, tādējādi apejot palaišanas laikā veiktās drošības pārbaudes.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Uzzināt vairāk par operētājsistēmu ielādes rīku"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Palaišanas statuss"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Verificēta"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"Tas nozīmē, ka operētājsistēma ir oficiāla un nav modificēta, un tādējādi ir novērsta iespēja, ka tās iestatījumos ir ieviestas neatļautas izmaiņas.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Pašparakstīta"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"Palaišanas stāvoklis “Pašparakstīta” norāda, ka operētājsistēma ir parakstīta, izmantojot pielāgotu atslēgu, nevis oficiālo ražotāja atslēgu. Tas ir raksturīgi instalētai pielāgotai programmatūrai, taču var radīt riskus, ja to personīgi neatļāvāt.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Nepārbaudīta"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Palaišanas stāvoklis “Nepārbaudīta” norāda, ka ierīces operētājsistēmu ielādes rīks ir atbloķēts. Atbloķēts operētājsistēmu ielādes rīks ļauj modificēt sistēmas programmatūru un pakļauj jūsu datus lielākam drošības apdraudējumu riskam.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Neizdevās"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Palaišanas stāvoklis “Neizdevās” norāda, ka jūsu ierīces programmatūra ir mainīta vai pārveidota. Iespējams, ierīci nevarēs normāli palaist vai droši aizsargāt jūsu datus.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Uzzināt vairāk par palaišanas stāvokļiem"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verificēšana, izmantojot citu ierīci"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verificētas palaišanas jaucējvērtība"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Varat pārbaudīt, vai jūsu Android versija ir autentiska, izmantojot uzticamu otro ierīci."</string>
@@ -5811,8 +5797,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Pieprasīt atbloķēšanu, lai varētu izmantot ātros iestatījumus"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Lai novērstu nesankcionētas izmaiņas, jums ir jāatbloķē ierīce, lai varētu izmantot Wi-Fi, Bluetooth, mobilos datus un lidojuma režīmu."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Izmantojiet tekstu saziņai zvana laikā"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6295,12 +6280,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Nav iespējots neviens lietotņu veikals"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Lietotņu veikalu satura filtri nav pieejami, jo šajā ierīcē nav iespējots neviens lietotņu veikals. Lai iestatītu satura filtrus, atkārtoti iespējojiet lietotņu veikalus sadaļā Iestatījumi &gt; Lietotnes."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Lietotņu ierobežojumi"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Ir iestatīti lietotņu ierobežojumi"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Nav"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Bloķējiet lietotnes un iestatiet ierobežojumus"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nosaukums"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nesen instalētās"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Izmantošanas laiks šodien"</string>
@@ -6313,6 +6295,8 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Atļaut lietotni"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Bloķēta"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Šī lietotne tagad ir bloķēta šajā ierīcē. To nevar redzēt vai izmantot."</string>
     <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
     <skip />
@@ -6324,8 +6308,7 @@
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Bloķēt lietotni"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Atcelt"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Lietotnes informācija"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Šo lietotnes iestatījumu izmaiņas attiecas tikai uz šo ierīci"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Tīmekļa satura filtri"</string>
@@ -6518,36 +6501,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Visas"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Bloķētas"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Nav bloķētas"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Ātri bloķējiet lietotnes, lai novērstu nesankcionētu piekļuvi."</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot PIN"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot kombināciju."</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot paroli."</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju ar pirksta nospiedumu vai PIN kodu."</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju ar pirksta nospiedumu vai kombināciju."</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju ar pirksta nospiedumu vai paroli."</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju pēc sejas vai PIN kodu."</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju pēc sejas vai kombināciju."</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju pēc sejas vai paroli."</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju ar pirksta nospiedumu, autorizāciju pēc sejas vai PIN kodu."</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju ar pirksta nospiedumu, autorizāciju pēc sejas vai kombināciju."</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot autorizāciju ar pirksta nospiedumu, autorizāciju pēc sejas vai paroli."</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Lietotņu bloķēšana aizsargā jūsu lietotnes, izmantojot biometrijas datus vai ekrāna bloķēšanas metodi."</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Lietotņu bloķēšanas iestatījumi"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM kartes drošība"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Varat pieprasīt PIN, lai atbloķētu SIM karti, kad tā ir izņemta no šīs ierīces."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atpakaļ, Sākums, Nesenie."</string>

@@ -747,6 +747,8 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Set a screen lock"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"For added security, set a PIN, pattern, or password for this device."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"For added security, set a PIN or password for this device."</string>
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"For your security, set a PIN, pattern, or password for this device."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"For your security, set a PIN or password for this device."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Set screen lock"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Set a screen lock"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"For added security, set a PIN, pattern, or password for this device."</string>
@@ -4007,6 +4009,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Manage with AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Status bar"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Control system and notification icons on status bar"</string>
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digital assistant"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Show assistant agent in status bar"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Allow assistant agent to display task progress and updates in the status bar"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"All"</string>
@@ -6261,14 +6264,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Recently installed"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Time spent today"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blocked (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"With limits (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"All apps"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# hr}other{# hr}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Allow app"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blocked"</string>
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Time’s up"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"This app is now blocked on this device. It can’t be seen or used."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Set time limit (HH:MM)"</string>
@@ -6278,8 +6281,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancel"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App details"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Changes to these app settings apply only to this device"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"System apps are always available &amp; cannot have time limits or be blocked"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Web content filters"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Website filters, Block sites, Browser filters, Block explicit sites, Filter sites, Block search results, Filter explicit search results, content restrictions"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>

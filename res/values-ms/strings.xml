@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"metrik, imperial, suhu, ketinggian, berat, jarak, celsius, fahrenheit, paun, kilogram, kg, batu, kilometer, inci, sentimeter, meter, unit"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"digit, nombor, sistem penomboran"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"ahad, isnin, selasa, rabu, khamis, jumaat, sabtu, hari pertama"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"bahasa, setempat, rantau"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Tetapan wilayah"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Tetapkan pilihan unit dan nombor"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Beritahu apl tetapan wilayah anda supaya apl boleh memeribadikan pengalaman anda."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Tetapkan kunci skrin"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Untuk keselamatan tambahan, tetapkan PIN, corak atau kata laluan untuk peranti ini."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Untuk keselamatan tambahan, tetapkan PIN atau kata laluan untuk peranti ini."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Tetapkan kunci skrin"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Tetapkan kunci skrin"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Untuk keselamatan tambahan, tetapkan PIN, corak atau kata laluan untuk peranti ini."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Tetapan kunci skrin"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Pilihan kunci skrin"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Pilihan kunci skrin"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Tetapkan PIN"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Tetapkan kata laluan"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Tetapkan corak"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Buka kunci pengesahan automatik"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Buka kunci secara automatik jika anda memasukkan PIN 6 digit atau lebih dengan betul. Ciri ini kurang selamat berbanding dengan mengetik Enter untuk membuat pengesahan."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Pengesahan PIN yang betul secara automatik"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Tidak dapat menghidupkan kunci SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Batal"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Simpan PIN pada pengurus kata laluan"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Tetapan perlindungan SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Memerlukan PIN SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Memerlukan PIN eSIM"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Kini SIM anda dilindungi"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM anda dilindungi dengan PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nAnda boleh melihat PIN pada bila-bila masa dalam tetapan perlindungan SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Gagal mendapatkan PIN"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN SIM <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nJangan kongsi PIN ini dengan sesiapa."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Memerlukan PIN untuk menggunakan telefon"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN SIM diurus oleh Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Memerlukan PIN untuk menggunakan telefon"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Tingkatkan kontras teks"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Teks rangka telah menggantikan teks kontras tinggi. Anda boleh menghidupkan ciri ini dalam <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Akses <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Pembetulan warna telah dikemaskinikan"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Semak tetapan pembetulan warna anda"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Semak"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Teks rangka"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Tambahkan latar berwarna hitam atau putih di sekeliling teks untuk meningkatkan kontras"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Auto kemas kini pembesaran skrin"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Pintasan kebolehaksesan"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Butang kebolehaksesan, pintasan kekunci kelantangan"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Tunjukkan dalam Tetapan Pantas"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Melaraskan cara warna dipaparkan untuk membantu kekurangan penglihatan warna"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Jenis pembetulan"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Pembetulan warna mengubah suai warna skrin untuk membantu anda membezakan antara rona yang berbeza. Ciri ini direka bentuk untuk orang yang mengalami kekurangan penglihatan warna dan tidak bertujuan untuk peningkatan paparan tujuan umum."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"E-mel Sampel"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Selamat pagi! Yang berikut ialah &lt;a href=&gt;dokumen yang dikongsi&lt;/a&gt; untuk projek tersebut. Sila semak &lt;font color=red&gt;item penting&lt;/font&gt; yang ditandai dengan warna merah dan &lt;font color=green&gt;item yang telah dilengkapkan&lt;/font&gt; dengan warna hijau."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Merah-hijau, hijau lemah"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Merah-hijau (Deuteranomali)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Merah-hijau, merah lemah"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Merah-hijau (Protanomali)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Biru-kuning"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Biru-kuning (Tritanomali)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Skala kelabu"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Skala kelabu"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Keamatan"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Keamatan"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Tidak tersedia untuk mod skala kelabu atau apabila pembetulan warna dilumpuhkan"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Laraskan sehingga imej sampel kelihatan jelas kepada anda"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomali"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Asingkan warna hijau, merah dan coklat yang bertindih"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomali"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Mencerahkan warna merah yang malap dan memisahkan warna merah tersebut daripada warna hijau"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomali"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Asingkan warna biru, hijau dan kuning yang bertindih"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Alih keluar semua warna"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Amat malap"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Jadikan skrin amat malap"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Pintasan amat malap"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Urus dengan AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Bar status"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kawal ikon sistem dan pemberitahuan pada bar status"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Tunjukkan ejen pembantu dalam bar status"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Benarkan ejen pembantu memaparkan kemajuan dan kemaskinian tugas dalam bar status"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Semua"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"pensijilan Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Diperakui"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Tidak diperakui"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Peranti ini lulus ujian keserasian Android dan boleh menjalankan apl daripada Google dan Play Store dengan selamat.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Peranti anda tidak diperakui Play Protect dan mungkin kurang perlindungan daripada ancaman keselamatan.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Ketahui perihal pensijilan Play Protect dengan lebih lanjut"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Nombor binaan"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Diedarkan secara meluas"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Tidak digunakan secara meluas"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Versi Android pada peranti anda digunakan oleh banyak peranti lain. Binaan yang diedarkan secara meluas lebih berkemungkinan selamat.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Versi Android khusus anda tidak dikongsi oleh banyak peranti. Hal ini mungkin disebabkan oleh kemaskinian perisian terbaharu, perisian tersuai atau versi yang lebih lama pada peranti anda. Kemas kinikan peranti anda untuk memastikan versi Android anda terkini.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Ketahui perihal kelaziman binaan dengan lebih lanjut"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Pemuat but"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Dikunci"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Tidak berkunci"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Pemuat but yang dikunci memastikan bahawa hanya sistem pengendalian rasmi yang ditandatangani boleh dimuatkan pada peranti ini.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Pemuat but yang tidak berkunci membolehkan versi sistem pengendalian yang tidak rasmi dipasang, yang memintas semakan keselamatan yang digunakan semasa permulaan.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Ketahui perihal pemuat but dengan lebih lanjut"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Keadaan but"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Disahkan"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"Keadaan but disahkan menunjukkan sistem pengendalian rasmi dan tidak diubah suai yang membantu untuk menghalang perubahan yang tidak dibenarkan pada tetapan sistem pengendalian tersebut.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Ditandatangani sendiri"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"Keadaan but ditandatangani sendiri menunjukkan sistem pengendalian yang telah ditandatangani dengan kunci tersuai dan bukannya kunci pengilang rasmi. Hal ini biasa untuk perisian tersuai yang telah anda pasang tetapi mungkin menimbulkan risiko jika anda tidak memberikan kebenaran secara peribadi.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Tidak Disahkan"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Keadaan but yang tidak disahkan mencadangkan bahawa pemuat but peranti anda tidak berkunci. Pemuat but yang tidak berkunci membolehkan perisian sistem diubah suai dan meletakkan data anda pada risiko yang lebih tinggi daripada ancaman keselamatan.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Gagal"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Keadaan but yang gagal mencadangkan bahawa perisian peranti anda telah diubah suai atau diganggu. Peranti anda mungkin tidak dapat dimulakan secara normal atau melindungi data anda dengan selamat.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Ketahui perihal keadaan but dengan lebih lanjut"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Sahkan dengan peranti yang lain"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Cincangan but disahkan"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Anda boleh menyemak semula sama ada versi Android anda adalah asli atau tidak dengan menggunakan peranti kedua yang dipercayai."</string>
@@ -6293,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Tiada gedung apl didayakan"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Penapis gedung apl untuk kandungan tidak tersedia kerana tiada gedung apl didayakan pada peranti ini. Untuk menetapkan penapis kandungan, dayakan semula gedung apl dalam Tetapan &gt; Apl"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Had apl"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Had penggunaan apl ditetapkan"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Tiada"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Sekat apl &amp; tetapkan had"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nama"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Dipasang baru-baru ini"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Masa yang diluangkan hari ini"</string>
@@ -6311,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Benarkan apl"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Disekat"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Apl ini kini disekat pada peranti ini. Apl ini tidak dapat dilihat atau digunakan."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Tiada had masa"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Tetapkan had masa (JJ:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Jika anda menyekat apl ini, Android dan apl lain mungkin tidak berfungsi seperti yang sepatutnya lagi. Jangan lupa, anda tidak boleh memadamkan apl ini kerana apl diprapasang pada peranti anda. Dengan menyekat apl, anda mematikan dan menyembunyikan apl ini pada peranti anda."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Sekat apl"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Batal"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Butiran apl"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Perubahan pada tetapan apl ini hanya digunakan pada peranti ini"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Penapis kandungan web"</string>
@@ -6516,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Semua"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Dikunci"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Tidak dikunci"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Kunci apl anda dengan pantas daripada akses yang tidak dibenarkan"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Kunci apl melindungi apl anda dengan PIN anda"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Kunci apl melindungi apl anda dengan corak anda"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Kunci apl melindungi apl anda dengan kata laluan anda"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Kunci apl melindungi apl anda dengan Buka Kunci Cap Jari atau PIN anda"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Kunci apl melindungi apl anda dengan Buka Kunci Cap Jari atau corak anda"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Kunci apl melindungi apl anda dengan Buka Kunci Cap Jari atau kata laluan anda"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Kunci apl melindungi apl anda dengan Buka Kunci Wajah atau PIN anda"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Kunci apl melindungi apl anda dengan Buka Kunci Wajah atau corak anda"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Kunci apl melindungi apl anda dengan Buka Kunci Wajah atau kata laluan anda"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Kunci apl melindungi apl anda dengan Buka Kunci Cap Jari, Buka Kunci Wajah atau PIN anda"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Kunci apl melindungi apl anda dengan Buka Kunci Cap Jari, Buka Kunci Wajah atau corak anda"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Kunci apl melindungi apl anda dengan Buka Kunci Cap Jari, Buka Kunci Wajah atau kata laluan anda"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Kunci apl melindungi apl anda dengan biometrik atau kunci skrin anda"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Tetapan kunci apl"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Keselamatan SIM"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Anda boleh memerlukan PIN untuk membuka kunci SIM anda apabila SIM dialih keluar daripada peranti ini"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Kembali, Skrin Utama, Terbaharu."</string>

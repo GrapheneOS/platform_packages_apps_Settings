@@ -24,11 +24,11 @@ import android.provider.Settings
 import android.telephony.SubscriptionManager
 import android.util.Log
 import androidx.annotation.DrawableRes
-import com.android.internal.hidden_from_bootclasspath.com.android.settingslib.flags.Flags.newStatusBarIcons
 import com.android.settings.R
 import com.android.settings.network.telephony.DataSubscriptionRepository
 import com.android.settings.wifi.WifiSummaryRepository
 import com.android.settings.wifi.repository.WifiRepository
+import com.android.settingslib.flags.Flags.newStatusBarIcons
 import com.android.settingslib.net.SignalStrengthUtil.shouldInflateSignalStrength
 import com.android.settingslib.spaprivileged.settingsprovider.settingsGlobalBooleanFlow
 import com.android.settingslib.wifi.WifiUtils.Companion.getInternetIconResource
@@ -103,7 +103,8 @@ class InternetPreferenceRepository(
                 summary = summary,
                 iconResId =
                     if (newStatusBarIcons()) {
-                        if (shouldInflateSignalStrength(
+                        if (
+                            shouldInflateSignalStrength(
                                 context,
                                 SubscriptionManager.getDefaultDataSubscriptionId(),
                             )

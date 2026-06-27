@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"Metrisch, angloamerikanisch, Temperatur, Größe, Gewicht, Distanz, Celsius, Fahrenheit, Pfund, Kilogramm, kg, Meile, Kilometer, Zoll, Zentimeter, Meter, Einheit"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"Ziffer, Ziffern, Zahl, Zahlen, Nummer, Nummern, Zahlensystem"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"Sonntag, Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, erster Tag"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"Sprache, Ort, Region"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Regionale Einstellungen"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Einstellungen für Einheiten und Zahlen festlegen"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Wenn du Apps deine regionalen Einstellungen mitteilst, können ihre Dienste für dich personalisiert werden."</string>
@@ -467,7 +466,7 @@
     <string name="setup_fingerprint_enroll_skip_after_adding_lock_text" msgid="2412645723804450304">"Die Einrichtung des Fingerabdrucks dauert nur wenige Minuten. Wenn du sie jetzt überspringst, kannst du sie später über die Einstellungen nachholen."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_message_setup" msgid="6255210343107484206">"Wenn du dieses Symbol siehst, kannst du deinen Fingerabdruck zur Authentifizierung verwenden, beispielsweise zur Anmeldung in Apps oder um Käufe zu autorisieren"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_1" msgid="4360262371633254407">"Hinweis"</string>
-    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"So gehts"</string>
+    <string name="security_settings_fingerprint_v2_enroll_introduction_footer_title_2" msgid="2580899232734177771">"Funktionsweise"</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_2" msgid="5909924864816776516">"Die Funktion „Entsperrung per Fingerabdruck“ erstellt ein eindeutiges Modell deines Fingerabdrucks, mit dem deine Identität bestätigt werden kann. Bei der Einrichtung legst du deinen Finger dazu immer wieder anders auf. Mit diesen Aufnahmen wird dann das Fingerabdruckmodell erstellt."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_consent_2" msgid="3493356605815124807">"Die Funktion „Entsperrung per Fingerabdruck“ erstellt ein eindeutiges Modell des Fingerabdrucks deines Kindes, mit dem seine Identität bestätigt werden kann. Bei der Einrichtung legt es seinen Finger dazu immer wieder anders auf. Mit diesen Aufnahmen wird dann das Fingerabdruckmodell erstellt."</string>
     <string name="security_settings_fingerprint_v2_enroll_introduction_footer_message_6" msgid="5314031490467481499">"Die besten Ergebnisse erzielst du mit einem Displayschutz, der „Made for Google“-zertifiziert ist. Bei anderen Displayschutzfolien wird dein Fingerabdruck möglicherweise nicht erkannt."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Displaysperre einrichten"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Für mehr Sicherheit kannst du eine PIN, ein Muster oder ein Passwort einrichten."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Für mehr Sicherheit kannst du eine PIN oder ein Passwort für dieses Gerät einrichten."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Displaysperre einrichten"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Displaysperre einrichten"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Für mehr Sicherheit kannst du eine PIN, ein Muster oder ein Passwort einrichten."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Einstellungen für die Displaysperre"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Optionen für die Displaysperre"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Optionen für die Displaysperre"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Stattdessen PIN festlegen"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Stattdessen Passwort festlegen"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Stattdessen Muster festlegen"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Entsperren mit automatischer Bestätigung"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Der Bildschirm wird automatisch entsperrt, wenn du eine korrekte PIN mit 6 oder mehr Ziffern eingibst. Diese Option ist etwas weniger sicher, als wenn du zum Bestätigen auf „Eingabe“ tippst."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Korrekte PIN automatisch bestätigen"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM-Lock kann nicht aktiviert werden"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"Ok"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Abbrechen"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN im Passwortmanager speichern"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Einstellungen für den SIM-Schutz"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM-PIN erforderlich"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM-PIN erforderlich"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Deine SIM ist jetzt geschützt"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Deine SIM ist mit der PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> geschützt.\n\nDu kannst die PIN jederzeit in den Einstellungen für den SIM-Schutz ansehen."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"PIN konnte nicht abgerufen werden"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"SIM-PIN von <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nGib diesen PIN an niemanden weiter."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Smartphone kann nur mit PIN genutzt werden"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM-PIN von Android verwaltet"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Smartphone kann nur mit PIN genutzt werden"</string>
@@ -2461,7 +2458,7 @@
     <string name="bt_hci_snoop_log_filtered_mode_disabled_summary" msgid="8824952559433361848">"Den Bluetooth HCI-Snoop-Protokollmodus zum Ändern dieser Option auf „Filter aktiviert“ setzen"</string>
     <string name="talkback_title" msgid="8756080454514251327">"TalkBack"</string>
     <string name="talkback_summary" msgid="5820927220378864281">"Der Screenreader ist in erster Linie für Blinde und Menschen mit eingeschränktem Sehvermögen bestimmt"</string>
-    <string name="select_to_speak_summary" msgid="1995285446766920925">"Auf dem Bildschirm auf Elemente tippen, damit sie vorgelesen werden"</string>
+    <string name="select_to_speak_summary" msgid="1995285446766920925">"Du kannst auf dem Bildschirm auf Elemente tippen, damit sie vorgelesen werden"</string>
     <string name="accessibility_captioning_title" msgid="4561871958958925225">"Untertitel-Einstellungen"</string>
     <string name="accessibility_captioning_about_title" msgid="3542171637334191563">"Über die Einstellungen für Untertitel"</string>
     <string name="accessibility_captioning_footer_learn_more_content_description" msgid="5730040700677017706">"Weitere Informationen zu den Einstellungen für Untertitel"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Textkontrast verbessern"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Die Funktion „Text mit hohem Kontrast“ wurde durch „Text mit Kontur“ ersetzt. Du kannst die neue Funktion in den <xliff:g id="SETTINGS">%1$s</xliff:g> aktivieren."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Zu den <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Die Farbkorrektur wurde aktualisiert"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Einstellungen für die Farbkorrektur überprüfen"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Überprüfen"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Text mit Kontur"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Text für mehr Kontrast schwarz oder weiß hinterlegen"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Vergrößerung automatisch aktualisieren"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Kurzbefehle für Bedienungshilfen"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Button „Bedienungshilfen“, Kurzbefehl für die Lautstärketasten"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"In Schnelleinstellungen anzeigen"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Passt die Farbdarstellung zur Unterstützung bei Farbsehschwächen an"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Korrekturtypen"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Die Farbkorrektur ändert die Bildschirmfarben, damit du verschiedene Farbtöne besser unterscheiden kannst. Diese Funktion wurde speziell für Personen mit einer Farbsehschwäche entwickelt und ist nicht für die allgemeine Optimierung der Bildschirmanzeige gedacht."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Beispiel-E-Mail"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Guten Morgen! Hier ist das &lt;a href=&gt;freigegebene Dokument&lt;/a&gt; für das Projekt. Bitte überprüfe die rot markierten &lt;font color=red&gt;dringenden Punkte&lt;/font&gt; und die grün markierten &lt;font color=green&gt;erledigten Punkte&lt;/font&gt;."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Rot-Grün-Sehschwäche, Grün-Sehschwäche"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Rot-Grün (Deuteranomalie)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Rot-Grün-Sehschwäche, Rot-Sehschwäche"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Rot-Grün (Protanomalie)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Blau-Gelb-Sehschwäche"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Blau-Gelb (Tritanomalie)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Graustufen"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Graustufen"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intensität"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Intensität"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Nicht verfügbar im Modus „Graustufen“ oder wenn die Funktion „Farbkorrektur“ deaktiviert ist"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Passe die Einstellung an, bis die Beispielbilder für dich klar erkennbar sind"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomalie"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Überlappende Grün-, Rot- und Brauntöne voneinander abgrenzen"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalie"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Dunkle Rottöne aufhellen und von Grüntönen abheben"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalie"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Überlappende Blau-, Grün- und Gelbtöne voneinander abgrenzen"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Alle Farben entfernen"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Extradunkel"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Option „Extradunkel“ aktivieren"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Kurzbefehl für Option „Extradunkel“"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Mit KI verwalten"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusleiste"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"System- und Benachrichtigungssymbole in der Statusleiste verwalten"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Als Assistent fungierenden KI-Agenten in Statusleiste anzeigen"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Als Assistent fungierendem KI-Agenten erlauben, Aufgabenfortschritt und ‑aktualisierungen in der Statusleiste anzuzeigen"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect-Zertifizierung"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Zertifiziert"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Nicht zertifiziert"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Dieses Gerät hat die Android-Kompatibilitätsprüfung bestanden und kann Apps von Google und aus dem Google Play Store sicher ausführen.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Dein Gerät ist nicht Play Protect-zertifiziert und möglicherweise nicht vor Sicherheitsbedrohungen geschützt.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Weitere Informationen zur Play Protect-Zertifizierung"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Build-Nummer"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Weit verbreitet"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nicht weit verbreitet"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Auf deinem Gerät ist eine gängige Android-Version installiert. Weit verbreitete Builds sind in der Regel sicherer.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Auf deinem Gerät ist keine gängige Android-Version installiert. Dies kann an kürzlich durchgeführten Softwareupdates, benutzerdefinierter Software oder einer älteren Version auf deinem Gerät liegen. Aktualisiere dein Gerät, damit deine Android-Version auf dem neuesten Stand ist.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Weitere Informationen zur Build-Verbreitung"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Gesperrt"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Entsperrt"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Ein gesperrter Bootloader sorgt dafür, dass auf diesem Gerät nur das offizielle, signierte Betriebssystem geladen werden kann.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Ein entsperrter Bootloader ermöglicht die Installation inoffizieller Versionen von Betriebssystemen, wodurch die beim Start verwendeten Sicherheitsprüfungen umgangen werden.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Weitere Informationen zum Bootloader"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Status des Bootmodus"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Mit Verifikation"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"Der Bootmodus-Status „Mit Verifikation“ zeigt an, dass es sich um eine offizielle, unveränderte Version des Betriebssystems handelt. Dies trägt dazu bei, unbefugte Änderungen an den Einstellungen zu verhindern.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Mit Eigensignatur"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"Der Bootmodus-Status „Mit Eigensignatur“ weist auf ein Betriebssystem hin, das mit einem benutzerdefinierten Schlüssel und nicht mit dem offiziellen Schlüssel des Herstellers signiert wurde. Dies ist typisch für benutzerdefinierte Software, die du installiert hast, kann aber Risiken bergen, wenn du sie nicht selbst autorisiert hast.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Ohne Verifikation"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Der Bootmodus-Status „Ohne Verifikation“ deutet darauf hin, dass der Bootloader deines Geräts entsperrt ist. Wenn der Bootloader entsperrt ist, kann die Systemsoftware geändert werden und für deine Daten besteht ein höheres Sicherheitsrisiko.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Fehlgeschlagen"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Der Bootmodus-Status „Fehlgeschlagen“ deutet darauf hin, dass die Gerätesoftware geändert oder manipuliert wurde. Dein Gerät startet möglicherweise nicht normal oder kann deine Daten nicht zuverlässig schützen.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Weitere Informationen zu Bootmodus-Status"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Mit anderem Gerät verifizieren"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Verified-Boot-Hash"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Du kannst mit einem vertrauenswürdigen Zweitgerät überprüfen, ob deine Android-Version authentisch ist."</string>
@@ -5810,8 +5777,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Entsperren für Schnelleinstellungen erforderlich"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Um unbefugte Änderungen zu verhindern, entsperre dein Gerät für die Nutzung von WLAN, Bluetooth, mobilen Daten und dem Flugmodus."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Während eines Anrufs Nachrichten senden und empfangen"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Keine App-Shops aktiviert"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"App-Shop-Filter für Inhalte sind nicht verfügbar, weil auf diesem Gerät keine App-Shops aktiviert sind. Wenn du Inhaltsfilter festlegen möchtest, aktiviere App-Shops in den Einstellungen unter „Apps“."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"App-Limits"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"App-Limits festgelegt"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Keine"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Apps blockieren und Limits festlegen"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Name"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Kürzlich installiert"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Heute in der App verbrachte Zeit"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"App zulassen"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blockiert"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Diese App ist jetzt auf diesem Gerät blockiert. Sie kann weder verwendet noch gesehen werden."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Kein Zeitlimit"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Zeitlimit festlegen (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Wenn du diese App blockierst, funktionieren Android und andere Apps möglicherweise nicht mehr ordnungsgemäß. Beachte hierbei, dass du diese App nicht löschen kannst, weil sie auf diesem Gerät vorinstalliert war. Durch die Blockierung schaltest du diese App ab und blendest sie auf deinem Gerät aus."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"App blockieren"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Abbrechen"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App-Details"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Änderungen an diesen App-Einstellungen gelten nur für dieses Gerät"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filter für Webinhalte"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Alle"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Gesperrt"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Nicht gesperrt"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Apps schnell sperren, um unbefugten Zugriff zu verhindern"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Die App-Sperre schützt deine Apps mit deiner PIN"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Die App-Sperre schützt deine Apps mit deinem Muster"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Die App-Sperre schützt deine Apps mit deinem Passwort"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Die App-Sperre schützt deine Apps mit der Entsperrung per Fingerabdruck oder deiner PIN"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Die App-Sperre schützt deine Apps mit der Entsperrung per Fingerabdruck oder deinem Muster"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Die App-Sperre schützt deine Apps mit der Entsperrung per Fingerabdruck oder deinem Passwort"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Die App-Sperre schützt deine Apps mit der Entsperrung per Gesichtserkennung oder deiner PIN"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Die App-Sperre schützt deine Apps mit der Entsperrung per Gesichtserkennung oder deinem Muster"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Die App-Sperre schützt deine Apps mit der Entsperrung per Gesichtserkennung oder deinem Passwort"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Die App-Sperre schützt deine Apps mit der Entsperrung per Fingerabdruck oder Gesichtserkennung oder deiner PIN"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Die App-Sperre schützt deine Apps mit der Entsperrung per Fingerabdruck oder Gesichtserkennung oder deinem Muster"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Die App-Sperre schützt deine Apps mit der Entsperrung per Fingerabdruck oder Gesichtserkennung oder deinem Passwort"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Die App-Sperre schützt deine Apps mit deinen biometrischen Daten oder der Displaysperre"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Einstellungen für die App-Sperre"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM-Sicherheit"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Du kannst festlegen, dass zum Entsperren deiner SIM eine PIN erforderlich ist, wenn sie in ein anderes Gerät eingesetzt wird"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Zurück, Startseite, Zuletzt verwendet."</string>
