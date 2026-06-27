@@ -23,14 +23,16 @@ import android.hardware.fingerprint.FingerprintManager
 import android.os.Process
 import android.os.UserManager
 import android.safetycenter.SafetySourceData
-import android.safetycenter.SafetySourceIssue
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.settings.R
 import com.android.settings.safetycenter.FaceSafetySource
 import com.android.settings.safetycenter.FingerprintSafetySource
 import com.android.settings.security.ScreenLockPreferenceDetailsUtils
 import com.google.common.truth.Truth.assertThat
+import java.time.Clock
+import java.time.Duration
+import java.time.Instant
+import java.time.ZoneId
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -38,33 +40,22 @@ import org.mockito.ArgumentMatchers.any
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.ArgumentMatchers.anyString
 import org.mockito.Mock
-import org.mockito.Mockito.`when`
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.spy
+import org.mockito.Mockito.`when`
 import org.mockito.MockitoAnnotations
-import java.time.Clock
-import java.time.Duration
-import java.time.Instant
-import java.time.ZoneId
 
 @RunWith(AndroidJUnit4::class)
 class BiometricsSafetySourceIssueControllerTest {
 
     private lateinit var context: Context
-    @Mock
-    private lateinit var packageManager: PackageManager
-    @Mock
-    private lateinit var fingerprintManager: FingerprintManager
-    @Mock
-    private lateinit var faceManager: FaceManager
-    @Mock
-    private lateinit var userManager: UserManager
-    @Mock
-    private lateinit var userContext: Context
-    @Mock
-    private lateinit var screenLockPreferenceDetailsUtils: ScreenLockPreferenceDetailsUtils
-    @Mock
-    private lateinit var clock: Clock
+    @Mock private lateinit var packageManager: PackageManager
+    @Mock private lateinit var fingerprintManager: FingerprintManager
+    @Mock private lateinit var faceManager: FaceManager
+    @Mock private lateinit var userManager: UserManager
+    @Mock private lateinit var userContext: Context
+    @Mock private lateinit var screenLockPreferenceDetailsUtils: ScreenLockPreferenceDetailsUtils
+    @Mock private lateinit var clock: Clock
 
     private lateinit var controller: BiometricsSafetySourceIssueController
 
@@ -91,16 +82,21 @@ class BiometricsSafetySourceIssueControllerTest {
         `when`(userContext.getSharedPreferences(anyString(), anyInt())).thenAnswer { invocation ->
             context.getSharedPreferences(
                 invocation.getArgument(0) as String,
-                invocation.getArgument(1) as Int
+                invocation.getArgument(1) as Int,
             )
         }
 
         // Clear SharedPreferences to ensure test isolation using the spy context
-        context.getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
-            .edit().clear().commit()
+        context
+            .getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+            .edit()
+            .clear()
+            .commit()
 
-        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt())).thenReturn(false)
-        controller = BiometricsSafetySourceIssueController(context, screenLockPreferenceDetailsUtils, clock)
+        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt()))
+            .thenReturn(false)
+        controller =
+            BiometricsSafetySourceIssueController(context, screenLockPreferenceDetailsUtils, clock)
     }
 
     private fun setupHardware(fingerprint: Boolean, face: Boolean) {
@@ -124,8 +120,7 @@ class BiometricsSafetySourceIssueControllerTest {
 
         assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
             .isNull()
-        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID))
-            .isNull()
+        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)).isNull()
     }
 
     @Test
@@ -133,32 +128,19 @@ class BiometricsSafetySourceIssueControllerTest {
         setupHardware(true, true)
         setupEnrollment(false, false)
 
-        val expectedTitle = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_face_title
-        )
-        val expectedSummary = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_face_text
-        )
-        val expectedFaceLabel = context.getString(
-            R.string.biometric_safety_issue_setup_face_action_title
-        )
-        val expectedFpLabel = context.getString(
-            R.string.biometric_safety_issue_setup_fingerprint_action_title
-        )
-        val expectedNotifTitle = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_face_notification_title
-        )
-        val expectedNotifText = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_face_text
-        )
+        val expectedTitle = "Set Face or Fingerprint"
+        val expectedSummary = "For your security, set a Face or Fingerprint to unlock this device"
+        val expectedFaceLabel = "Set Face Unlock"
+        val expectedFpLabel = "Set Fingerprint Unlock"
+        val expectedNotifTitle = "Set a Face or Fingerprint Unlock"
+        val expectedNotifText = "For your security, set a Face or Fingerprint to unlock this device"
 
         val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
 
         assertThat(issue).isNotNull()
         assertThat(issue!!.id)
             .isEqualTo(BiometricsSafetySourceIssueController.BIOMETRIC_UNLOCK_ISSUE_ID)
-        assertThat(issue.severityLevel)
-            .isEqualTo(SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION)
+        assertThat(issue.severityLevel).isEqualTo(SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION)
 
         // Title and Subtitle
         assertThat(issue.title.toString()).isEqualTo(expectedTitle)
@@ -190,8 +172,7 @@ class BiometricsSafetySourceIssueControllerTest {
 
         // Tier 2 routing: Face source should return null when both are missing
         // (Fingerprint handles it)
-        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID))
-            .isNull()
+        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)).isNull()
     }
 
     @Test
@@ -199,18 +180,10 @@ class BiometricsSafetySourceIssueControllerTest {
         setupHardware(true, false) // only fingerprint
         setupEnrollment(false, false)
 
-        val expectedTitle = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_title
-        )
-        val expectedSummary = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_text
-        )
-        val expectedLabel = context.getString(
-            R.string.biometric_safety_issue_setup_action_title
-        )
-        val expectedNotifTitle = context.getString(
-            R.string.biometric_safety_issue_enroll_fingerprint_title
-        )
+        val expectedTitle = "Set up Fingerprint Unlock"
+        val expectedSummary = "For your security, set a Fingerprint to unlock this device"
+        val expectedLabel = "Set up"
+        val expectedNotifTitle = "Set up Fingerprint Unlock"
 
         val issue = controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID)
 
@@ -245,18 +218,10 @@ class BiometricsSafetySourceIssueControllerTest {
         setupHardware(false, true) // only face
         setupEnrollment(false, false)
 
-        val expectedTitle = context.getString(
-            R.string.biometric_safety_issue_enroll_face_title
-        )
-        val expectedSummary = context.getString(
-            R.string.biometric_safety_issue_enroll_face_text
-        )
-        val expectedLabel = context.getString(
-            R.string.biometric_safety_issue_setup_action_title
-        )
-        val expectedNotifTitle = context.getString(
-            R.string.biometric_safety_issue_enroll_face_title
-        )
+        val expectedTitle = "Set up unlocking with face"
+        val expectedSummary = "For your security, set a Face to unlock this device"
+        val expectedLabel = "Set up"
+        val expectedNotifTitle = "Set up unlocking with face"
 
         val issue = controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)
 
@@ -360,22 +325,20 @@ class BiometricsSafetySourceIssueControllerTest {
         val userId = Process.myUserHandle().identifier
 
         // Verify initially empty
-        val initialTime = context.getSharedPreferences(
-            "BiometricSafetyIssue",
-            Context.MODE_PRIVATE
-        )
-            .getLong("last_dismiss_time", 0L)
+        val initialTime =
+            context
+                .getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+                .getLong("last_dismiss_time", 0L)
         assertThat(initialTime).isEqualTo(0L)
 
         // Trigger dismiss passing our mock clock!
         BiometricsSafetySourceIssueController.handleDismiss(context, userId, clock)
 
         // Verify exact mock timestamp is written!
-        val dismissTime = context.getSharedPreferences(
-            "BiometricSafetyIssue",
-            Context.MODE_PRIVATE
-        )
-            .getLong("last_dismiss_time", 0L)
+        val dismissTime =
+            context
+                .getSharedPreferences("BiometricSafetyIssue", Context.MODE_PRIVATE)
+                .getLong("last_dismiss_time", 0L)
         assertThat(dismissTime).isEqualTo(currentTime)
     }
 
@@ -387,19 +350,18 @@ class BiometricsSafetySourceIssueControllerTest {
 
         assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
             .isNull()
-        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID))
-            .isNull()
+        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)).isNull()
     }
 
     @Test
     fun getIssue_eligibleForScreenLockSafetyIssue_returnsNull() {
         setupHardware(true, true)
         setupEnrollment(false, false)
-        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt())).thenReturn(true)
+        `when`(screenLockPreferenceDetailsUtils.isEligibleForScreenLockSafetyIssue(anyInt()))
+            .thenReturn(true)
 
         assertThat(controller.getSafetySourceIssue(FingerprintSafetySource.SAFETY_SOURCE_ID))
             .isNull()
-        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID))
-            .isNull()
+        assertThat(controller.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)).isNull()
     }
 }
