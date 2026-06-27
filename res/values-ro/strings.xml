@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"unitate de măsură, imperială, temperatură, înălțime, greutate, distanță, celsius, fahrenheit, livre, kilograme, kg, milă, kilometru, inci, centimetri, metri, unitate"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"cifră, cifre, număr, numere, sistem de numerotare"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"duminică, luni, marți, miercuri, joi, vineri, sâmbătă, prima zi"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"limbă, locală, regiune"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Preferințe regionale"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Setează preferințele pentru unități și cifre"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Setează preferințele regionale pentru ca aplicațiile să-ți poată personaliza experiența."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Setează o blocare a ecranului"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Pentru securitate sporită, setează un PIN, un model sau o parolă pentru acest dispozitiv."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Pentru securitate sporită, setează un PIN sau o parolă pentru acest dispozitiv."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Setează blocarea ecranului"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Setează o blocare a ecranului"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Pentru securitate sporită, setează un PIN, un model sau o parolă pentru acest dispozitiv."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Setările blocării ecranului"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Opțiuni de blocare a ecranului"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Opțiuni de blocare a ecranului"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Setează un PIN"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Setează o parolă"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Setează un model"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Deblocare prin confirmare automată"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Deblochează automat la introducerea codului PIN corect de minimum șase cifre. Această opțiune este mai puțin sigură decât dacă atingi Enter pentru a confirma."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Confirmă automat codul PIN corect"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Nu se poate activa restricționarea cartelei SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Anulează"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Salvează PIN-ul în managerul de parole"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Setări de protecție a cardului SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Solicită codul PIN pentru SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Solicită codul PIN pentru eSIM"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"SIM-ul este acum protejat"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"SIM-ul este protejat cu codul PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nPoți vedea oricând codul PIN în setările de protecție a SIM-ului."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Nu s-a putut prelua codul PIN"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"Codul PIN pentru cardul SIM <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNu trimite nimănui acest PIN."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Necesită un cod PIN pentru a folosi telefonul."</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-ul SIM-ului este gestionat de Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Necesită un cod PIN pentru a folosi telefonul"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Îmbunătățește contrastul textului"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Textul cu contur a înlocuit textul cu contrast ridicat. Îl poți activa în <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Accesează <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Corecția culorii a fost actualizată"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Examinează setările pentru corecția culorii"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Examinează"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Text cu contur"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Adaugă un fundal alb sau negru în jurul textului pentru a spori contrastul"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Actualiz. automat mărirea ecranului"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Comenzi rapide pentru accesibilitate"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Butonul de accesibilitate, comanda rapidă pentru butoanele de volum"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Afișează în Setări rapide"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Ajustează modul în care se afișează culorile pentru a ajuta persoanele cu deficiențe de percepție a culorilor"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Tipuri de corecție"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Corecția culorii schimbă culorile ecranului pentru a facilita distingerea nuanțelor diferite. Această funcție este concepută pentru persoanele cu deficiențe de percepție a culorilor și nu este destinată îmbunătățirii generale a ecranului."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Exemplu de e-mail"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Bună dimineața! Iată &lt;a href=&gt;documentul trimis&lt;/a&gt; pentru proiect. Examinează &lt;font color=red&gt;elementele urgente&lt;/font&gt; marcate cu roșu și &lt;font color=green&gt;elementele finalizate&lt;/font&gt; cu verde."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Roșu-verde, verde pal"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Roșu-verde (deuteranomalie)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Roșu-verde, roșu pal"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Roșu-verde (protanomalie)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Albastru-galben"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Albastru-galben (tritanomalie)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Tonuri de gri"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Tonuri de gri"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intensitate"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Intensitate"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Indisponibil pentru modul Tonuri de gri sau când corecția culorii este dezactivată"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Ajustează până când exemplele de imagine par clare"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Deuteranomalie"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Separă zonele verzi, roșii și maro care se suprapun"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalie"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Crește luminozitatea nuanțelor de roșu întunecate și separă-le de nuanțele verzi"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalie"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Separă zonele albastre, verzi și galbene care se suprapun"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Elimină toate culorile"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Luminozitate redusă suplimentar"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Redu suplimentar luminozitatea"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Comandă rapidă pentru luminozitate redusă suplimentar"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gestionează cu AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Bară de stare"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlează pictogramele de sistem și de notificare din bara de stare"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Afișează agentul asistent în bara de stare"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Permite agentului asistent să afișeze progresul activităților și actualizări în bara de stare"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Toate"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificare Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificată"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Necertificată"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Acest dispozitiv a trecut testele de compatibilitate cu Android și poate rula în siguranță aplicații de la Google și din Magazinul Play.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Dispozitivul nu este certificat de Play Protect și poate să nu fie protejat împotriva amenințărilor de securitate.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Află mai multe despre certificarea Play Protect"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Numărul versiunii"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribuită pe scară largă"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nu este folosită pe scară largă"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Versiunea Android de pe dispozitiv este folosită de multe alte dispozitive. Versiunile distribuite pe scară largă au șanse mai mari să fie sigure.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Versiunea ta specifică de Android nu este folosită de multe dispozitive. Motivul ar putea fi actualizările recente de software, software-ul personalizat sau o versiune mai veche de pe dispozitiv. Actualizează dispozitivul pentru a menține versiunea Android actualizată.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Află mai multe despre prevalența versiunilor"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Blocat"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Deblocat"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Un bootloader blocat asigură faptul că numai sistemul de operare oficial, semnat, se poate încărca pe acest dispozitiv.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Un bootloader deblocat permite instalarea versiunilor neoficiale ale sistemelor de operare, care ocolesc verificările de securitate folosite la pornire.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Află mai multe despre bootloader"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Starea de pornire"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Confirmată"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"O stare de pornire verificată indică un sistem de operare oficial și nemodificat, care ajută la prevenirea modificărilor neautorizate ale setărilor.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autosemnată"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"O stare de pornire autosemnată indică un sistem de operare care a fost semnat cu o cheie personalizată, nu cu cheia oficială a producătorului. Acest lucru este tipic pentru software-ul personalizat pe care l-ai instalat, dar poate prezenta riscuri dacă nu l-ai autorizat personal.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Neconfirmată"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"O stare de pornire neverificată sugerează că bootloaderul dispozitivului este deblocat. Un bootloader deblocat permite modificarea software-ului de sistem și expune datele la un risc mai mare de amenințări de securitate.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nereușită"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"O stare de pornire nereușită sugerează că software-ul dispozitivului a fost modificat sau manipulat. Dispozitivul poate să nu pornească normal sau să nu-ți protejeze datele în siguranță.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Află mai multe despre stările de pornire"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Confirmă cu alt dispozitiv"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valoare hash pentru pornirea verificată"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Poți să verifici dacă versiunea Android este autentică folosind un al doilea dispozitiv de încredere."</string>
@@ -5811,8 +5778,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Solicită deblocarea pentru Setările rapide"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Pentru a preveni modificările neautorizate, trebuie să deblochezi dispozitivul pentru a folosi Wi-Fi, Bluetooth, Date mobile și Modul avion."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Folosește textul ca să comunici în timpul unui apel"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6295,12 +6261,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Nu sunt activate magazine de aplicații"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Filtrele pentru conținut din magazinul de aplicații nu sunt disponibile deoarece nu au fost activate magazine de aplicații pe acest dispozitiv. Pentru a seta filtre de conținut, reactivează magazinele de aplicații în Setări &gt; Aplicații"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limitele pentru aplicații"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Limitele pentru aplicații: setate"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Niciuna"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Blochează aplicații și setează limite"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nume"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Instalate recent"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Timp petrecut azi"</string>
@@ -6313,19 +6276,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Permite folosirea aplicației"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blocată"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Aplicația este acum blocată pe acest dispozitiv. Nu poate fi văzută sau folosită."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Nu are limită de timp"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Setează limita de timp (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Dacă blochezi această aplicație, este posibil ca Android și alte aplicații să nu mai funcționeze corespunzător. Reține că nu poți șterge aplicația, deoarece a fost preinstalată pe dispozitiv. Dacă alegi să o blochezi, oprești această aplicație și o ascunzi pe dispozitiv."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blochează aplicația"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Anulează"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Detaliile aplicației"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Modificările acestor setări ale aplicației se aplică numai pe acest dispozitiv"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre de conținut web"</string>
@@ -6518,36 +6479,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Toate"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Blocate"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Neblocate"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Blochează rapid aplicațiile împotriva accesului neautorizat"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Blocarea aplicației îți securizează aplicațiile cu PIN-ul"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Blocarea aplicației îți securizează aplicațiile cu modelul"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Blocarea aplicației îți securizează aplicațiile cu parola"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Blocarea aplicațiilor îți securizează aplicațiile cu Deblocarea cu amprentă sau cu PIN-ul"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Blocarea aplicației îți securizează aplicațiile cu Deblocarea cu amprentă sau cu modelul"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Blocarea aplicației îți securizează aplicațiile cu Deblocarea cu amprentă sau cu parola"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Blocarea aplicațiilor îți securizează aplicațiile cu Deblocarea facială sau cu PIN-ul"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Blocarea aplicațiilor îți protejează aplicațiile cu Deblocarea facială sau cu modelul"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Blocarea aplicațiilor îți protejează aplicațiile cu Deblocarea facială sau cu parola"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Blocarea aplicațiilor îți securizează aplicațiile cu Deblocarea cu amprenta, Deblocarea facială sau cu PIN-ul"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Blocarea aplicațiilor îți protejează aplicațiile cu Deblocarea cu amprentă, Deblocarea facială sau modelul"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Blocarea aplicațiilor îți protejează aplicațiile cu Deblocarea cu amprenta, Deblocarea facială sau parola"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Blocarea aplicației îți securizează aplicațiile cu datele biometrice sau blocarea ecranului"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Setări pentru blocarea aplicației"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Securitatea SIM-ului"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Poți să soliciți un PIN pentru a debloca SIM-ul când este scos din acest dispozitiv"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Înapoi, Ecran de pornire, Recente."</string>

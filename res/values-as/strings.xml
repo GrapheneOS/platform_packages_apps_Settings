@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"মেট্ৰিক, ইম্পেৰিয়েল, তাপমান, উচ্চতা, ওজন, দূৰত্ব, চেলছিয়াছ, ফাৰেনহাইট, পাউণ্ড, কিলোগ্ৰাম, কেজি, মাইল, কিলোমিটাৰ, ইঞ্চি, ছেণ্টিমিটাৰ, মিটাৰ, একক"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"অংক, অংকবোৰ, সংখ্যা, সংখ্যাবোৰ, সংখ্যা প্ৰণালী"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"দেওবাৰ, সোমবাৰ, মংগলবাৰ, বুধবাৰ, বৃহস্পতিবাৰ, শুক্ৰবাৰ, শনিবাৰ, প্ৰথম দিন"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"ভাষা, স্থানীয়, অঞ্চল"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"আঞ্চলিক অগ্ৰাধিকাৰ"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"একক আৰু সংখ্যাৰ অগ্ৰাধিকাৰ ছেট কৰক"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"এপ্‌সমূহক আপোনাৰ আঞ্চলিক অগ্ৰাধিকাৰসমূহ জানিবলৈ দিয়ক যাতে সেইবোৰে আপোনাৰ অভিজ্ঞতা ব্যক্তিগতকৰণ কৰিব পাৰে।"</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"এটা স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"অতিৰিক্ত সুৰক্ষাৰ বাবে এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"অতিৰিক্ত সুৰক্ষাৰ বাবে, এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"এটা স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"অতিৰিক্ত সুৰক্ষাৰ বাবে এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"স্ক্ৰীন লকৰ ছেটিং"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"স্ক্ৰীন লক সম্পৰ্কীয় বিকল্প"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"স্ক্ৰীন লক সম্পৰ্কীয় বিকল্প"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"তাৰ পৰিৱৰ্তে এটা পিন ছেট কৰক"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"তাৰ পৰিৱৰ্তে এটা পাছৱৰ্ড ছেট কৰক"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"তাৰ পৰিৱৰ্তে এটা আৰ্হি ছেট কৰক"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"আনলক কৰাটো স্বয়ংক্ৰিয়ভাৱে নিশ্চিত কৰক"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"আপুনি ৬ টা অথবা তাতকৈ অধিক অংকৰ সঠিক পিন ইনপুট কৰি স্বয়ংক্ৰিয়ভাৱে আনলক কৰক। নিশ্চিত কৰিবলৈ এণ্টাৰ টিপাতকৈ এইটো অলপ কম সুৰক্ষিত।"</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"সঠিক পিনটো স্বয়ংক্ৰিয়ভাৱে নিশ্চিত কৰক"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"ছিম লক অন কৰিব নোৱাৰি"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ঠিক আছে"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"বাতিল কৰক"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Password Managerত পিন ছেভ কৰক"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"ছিমৰ সুৰক্ষাৰ ছেটিং"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"ছিম পিনৰ প্ৰয়োজন"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ই-ছিমৰ পিনৰ প্ৰয়োজন"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"আপোনাৰ ছিমখন এতিয়া সুৰক্ষিত"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"আপোনাৰ ছিমখন পিন <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>ৰ দ্বাৰা সুৰক্ষিত।\n\nআপুনি যিকোনো সময়তে ছিমৰ সুৰক্ষাৰ ছেটিঙত পিনটো চাব পাৰে।"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"পিন লাভ কৰিব পৰা নগ’ল"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> ছিমৰ পিন"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"পিন: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nকাৰোৰে সৈতে এই পিনটো শ্বেয়াৰ নকৰিব।"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ফ’ন ব্যৱহাৰ কৰিবলৈ পিনৰ আৱশ্যক"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Androidএ ছিমৰ পিন পৰিচালনা কৰিছে"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ফ’ন ব্যৱহাৰ কৰিবলৈ পিনৰ আৱশ্যক"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"পাঠৰ কনট্ৰাষ্ট উন্নত কৰক"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"ৰূপৰেখাৰ পাঠে উচ্চ কনট্ৰাষ্টৰ পাঠৰ ঠাই লৈছে। আপুনি সেয়া <xliff:g id="SETTINGS">%1$s</xliff:g>ত অন কৰিব পাৰে।"</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g>লৈ যাওক"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"ৰং শুধৰণী কৰা কাৰ্য আপডে’ট কৰা হৈছে"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"আপোনাৰ ৰং শুধৰণীৰ ছেটিং পৰ্যালোচনা কৰক"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"পৰ্যালোচনা কৰক"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"পাঠৰ ৰূপৰেখা যোগ দিয়ক"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"কনট্ৰাষ্ট বঢ়াবলৈ পাঠটো চাৰিওফালে ক’লা অথবা বগা পটভূমি যোগ দিয়ক"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"স্ক্ৰীনৰ বিবৰ্ধন স্বয়ংক্ৰিয়ভাৱে আপডে’ট কৰক"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"সাধ্য সুবিধাৰ শ্বৰ্টকাট"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"সাধ্য-সুবিধা বুটাম, ভলিউম কীৰ শ্বৰ্টকাট"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"ক্ষিপ্ৰ ছেটিঙত দেখুৱাওক"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"ৰঙৰ দৃষ্টিশক্তিৰ সমস্যা থকা লোকক সহায় কৰিবলৈ ৰং কেনেকৈ প্ৰদৰ্শিত হয় সেয়া মিলায়"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"সংশোধনৰ প্ৰকাৰ"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"ৰং শুধৰণী কৰা কাৰ্যই বিভিন্ন ৰঙৰ মাজত পাৰ্থক্য নিৰূপণ কৰাত সহায় কৰিবলৈ স্ক্ৰীনৰ ৰং সংশোধন কৰে। এই সুবিধাটো ৰঙৰ দৃষ্টিশক্তিৰ সমস্যা থকা লোকসকলৰ বাবে ডিজাইন কৰা হৈছে আৰু ইয়াক সাধাৰণ উদ্দেশ্যৰ ডিছপ্লে’ৰ উন্নতিৰ বাবে ব্যৱহাৰ কৰিবলৈ লোৱা হোৱা নাই।"</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"নমুনা ইমেইল"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"সুপ্ৰভাত! প্ৰ’জেক্টটোৰ বাবে ইয়াত &lt;a href=&gt;শ্বেয়াৰ কৰা নথি&lt;/a&gt;খন আছে। অনুগ্ৰহ কৰি ৰঙা ৰঙৰে চিহ্নিত &lt;font color=red&gt;জৰুৰী বস্তু&lt;/font&gt; আৰু সেউজীয়া ৰঙৰে চিহ্নিত &lt;font color=green&gt;সম্পূৰ্ণ কৰা বস্তু&lt;/font&gt; পৰ্যালোচনা কৰক।"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ৰঙা-সেউজীয়া, সেউজীয়া দুৰ্বল"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ৰঙা-সেউজীয়া (ডিউটাৰএন’মেলী)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ৰঙা-সেউজীয়া, ৰঙা দুৰ্বল"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"ৰঙা-সেউজীয়া (প্ৰ’টান’মেলী)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"নীলা-হালধীয়া"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"নীলা-হালধীয়া (ট্ৰাইটান’মেলী)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"গ্ৰে’স্কে’ল"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"গ্ৰে’স্কে’ল"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"তীব্ৰতা"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"তীব্ৰতা"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"গ্ৰে’স্কে’ল ম\'ডৰ বাবে বা ৰং শুধৰণী অক্ষম কৰি থোৱা থাকিলে উপলব্ধ নহয়"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"নমুনা প্ৰতিচ্ছবিসমূহ আপোনাৰ বাবে স্পষ্ট নোহোৱালৈকে মিলাওক"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"ডিউটাৰএন\'মেলী"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"ওপৰা-ওপৰি হোৱা সেউজীয়া, ৰঙা আৰু মুগা ৰং পৃথক কৰক"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"প্ৰ’টানোমালি"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"নিষ্প্ৰভ ৰঙা ৰঙবোৰ উজ্জ্বল কৰক আৰু সেইবোৰক সেউজীয়াৰ পৰা পৃথক কৰক"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"ট্ৰাইটান\'মেলী"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"ওপৰা-ওপৰি হোৱা নীলা, সেউজীয়া আৰু হালধীয়া ৰং পৃথক কৰক"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"আটাইবোৰ ৰং আঁতৰাওক"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"অতিৰিক্তভাৱে পোহৰ কমোৱাৰ সুবিধা"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"স্ক্ৰীনৰ উজ্জ্বলতা অতিৰিক্তভাৱে হ্ৰাস কৰক"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"অতিৰিক্তভাৱে পোহৰ কমোৱাৰ সুবিধাটোৰ শ্বৰ্টকাট"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AIৰ জৰিয়তে পৰিচালনা কৰক"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"স্থিতি দণ্ড"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"স্থিতি দণ্ডত ছিষ্টেম আৰু জাননীৰ চিহ্ন নিয়ন্ত্ৰণ কৰক"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"স্থিতি দণ্ডত সহায়ক এজেণ্ট দেখুৱাওক"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"সহায়ক এজেণ্টটোক স্থিতি দণ্ডত কাৰ্যৰ অগ্ৰগতি আৰু আপডে’ট দেখুৱাবলৈ অনুমতি দিয়ক"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"আটাইবোৰ"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protectৰ প্ৰমাণপত্ৰ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"প্ৰমাণীকৃত"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"প্ৰমাণীকৃত নহয়"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"এই ডিভাইচটোৱে Androidৰ সুসংগত পৰীক্ষা পাছ কৰিছে আৰু ই Google আৰু Play Storeৰ পৰা এপ্‌সমূহ সুৰক্ষিতভাৱে চলাব পাৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"আপোনাৰ ডিভাইচটো Play Protectৰ দ্বাৰা প্ৰমাণীকৃত নহয় আৰু এইটো সুৰক্ষা সম্পৰ্কীয় ভাবুকিৰ ক্ষেত্ৰত কম সুৰক্ষিত হ’ব পাৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Play Protectৰ প্ৰমাণপত্ৰৰ বিষয়ে অধিক জানক"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"বিল্ডৰ নম্বৰ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"ব্যাপকভাৱে বিতৰণ কৰা"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ব্যাপকভাৱে ব্যৱহাৰ কৰা নহয়"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"আপোনাৰ ডিভাইচত থকা Androidৰ সংস্কৰণটো অন্য ডিভাইচে বহুতো ব্যৱহাৰ কৰে। ব্যাপকভাৱে বিতৰণ কৰা বিল্ডসমূহ সুৰক্ষিত হোৱাৰ সম্ভাৱনা অধিক।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"আপোনাৰ নিৰ্দিষ্ট Androidৰ সংস্কৰণটো বহুতো ডিভাইচে শ্বেয়াৰ কৰা নাই। শেহতীয়া ছফ্টৱেৰ আপডে’ট, কাষ্টম ছফ্টৱেৰ বা আপোনাৰ ডিভাইচত থকা পুৰণি কোনো সংস্কৰণৰ বাবে এয়া হ’ব পাৰে। আপোনাৰ Androidৰ সংস্কৰণ আপ টু ডে’ট কৰি ৰাখিবলৈ আপোনাৰ ডিভাইচটো আপডে’ট কৰক।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"বিল্ডৰ প্ৰচলনৰ বিষয়ে অধিক জানক"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"বুটল’ডাৰ"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"লক কৰা আছে"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"আনলক কৰা আছে"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"এটা লক কৰা বুটল’ডাৰে এই ডিভাইচটোত কেৱল আনুষ্ঠানিক, স্বাক্ষৰিত অপাৰেটিং ছিষ্টেমহে ল’ড কৰিব পাৰি বুলি নিশ্চিত কৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"এটা আনলক কৰা বুটল’ডাৰে অপাৰেটিং ছিষ্টেমৰ অনানুষ্ঠানিক সংস্কৰণসমূহ ইনষ্টল কৰিবলৈ দিয়ে, যিয়ে ষ্টাৰ্টআপৰ সময়ত ব্যৱহাৰ কৰা সুৰক্ষা পৰীক্ষাসমূহ বাইপাছ কৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"বুটল’ডাৰৰ বিষয়ে অধিক জানক"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"বুটৰ স্থিতি"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"সত্যাপন কৰা হৈছে"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"এটা নিৰাপদ বুটৰ স্থিতিয়ে এটা আনুষ্ঠানিক আৰু অসংশোধিত অপাৰেটিং ছিষ্টেমক সূচিত কৰে, যিয়ে ইয়াৰ ছেটিঙত কৰা যিকোনো কৰ্তৃত্ববিহীৱ সালসলনি প্ৰতিৰোধ কৰাত সহায় কৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"নিজেই স্বাক্ষৰ কৰা"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"স্বয়ং-স্বাক্ষৰিত বুটৰ স্থিতিয়ে এনে এক অপাৰেটিং ছিষ্টেমক সূচিত কৰে, যিটো আনুষ্ঠানিক নিৰ্মাতাৰ কীৰ পৰিৱৰ্তে এটা কাষ্টম কীৰ জৰিয়তে স্বাক্ষৰ কৰা হৈছে। এইটো আপুনি ইনষ্টল কৰা কাষ্টম ছফ্টৱেৰৰ বাবে সাধাৰণ হ’লেও, আপুনি ব্যক্তিগতভাৱে ইয়াক কৰ্তৃত্ব প্ৰদান নকৰিলে ই বিপদাশংকা সৃষ্টি কৰিব পাৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"সত্যাপন নকৰা"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"এটা অনিৰাপদ বুটৰ স্থিতিৰ পৰা আপোনাৰ ডিভাইচৰ বুটল’ডাৰ আনলক কৰা হৈছে বুলি বুজিব পাৰি। এটা আনলক কৰা বুটল’ডাৰে ছিষ্টেম ছফ্টৱেৰ সংশোধন কৰিবলৈ দিয়ে আৰু সুৰক্ষা সম্পৰ্কীয় ভাবুকিৰ ক্ষেত্ৰত আপোনাৰ ডেটাৰ বিপদাশংকা বৃদ্ধি কৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"বিফল হৈছে"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"বুট কৰিব নোৱৰা স্থিতিটোৱে আপোনাৰ ডিভাইচৰ ছফ্টৱেৰ সংশোধন কৰা বা সেইটোৰ সৈতে খেলিমেলি কৰা হৈছে বুলি সূচায়। আপোনাৰ ডিভাইচটো সাধাৰণভাৱে ষ্টাৰ্ট নহ’ব পাৰে বা আপোনাৰ ডেটা সুৰক্ষিত নকৰিবও পাৰে।\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"বুট কৰাৰ স্থিতিৰ বিষয়ে অধিক জানক"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"অন্য এটা ডিভাইচৰ জৰিয়তে সত্যাপন কৰক"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"নিৰাপদ বুটৰ হেশ্ব"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"আপুনি এটা বিশ্বাসযোগ্য দ্বিতীয় ডিভাইচ ব্যৱহাৰ কৰি আপোনাৰ Androidৰ সংস্কৰণটো প্ৰকৃত হয়নে নহয় সেয়া পুনৰ পৰীক্ষা কৰিব পাৰে।"</string>
@@ -5810,8 +5777,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"ক্ষিপ্ৰ ছেটিঙৰ বাবে আনলক কৰাৰ আৱশ্যক"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"অননুমোদিত সালসলনি প্ৰতিৰোধ কৰিবলৈ, আপুনি ৱাই-ফাই, ব্লুটুথ, ম’বাইল ডেটা আৰু এয়াৰপ্লেন ম\'ড ব্যৱহাৰ কৰিবলৈ আপোনাৰ ডিভাইচটো আনলক কৰিবই লাগিব।"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"কল কৰি থকাৰ সময়ত যোগাযোগৰ বাবে পাঠ ব্যৱহাৰ কৰক"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"কোনো এপ্‌ ষ্ট’ৰ সক্ষম কৰা হোৱা নাই"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"সমলৰ বাবে এপ্‌ ষ্ট’ৰৰ ফিল্টাৰসমূহ উপলব্ধ নহয় কাৰণ এই ডিভাইচত কোনো এপ্‌ ষ্ট’ৰ সক্ষম কৰা হোৱা নাই। সমলৰ ফিল্টাৰ ছেট কৰিবলৈ, ছেটিং &gt; এপ্‌সমূহলৈ গৈ এপ্‌ ষ্ট’ৰসমূহ পুনৰ সক্ষম কৰক"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"এপৰ সীমা"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"এপৰ সীমা ছেট কৰা আছে"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"নাই"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"এপ্‌ অৱৰোধ কৰক আৰু সীমা ছেট কৰক"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"নাম"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"শেহতীয়াকৈ ইনষ্টল কৰা"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"আজি অতিবাহিত কৰা সময়"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"এপ্‌টোক অনুমতি দিয়ক"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"অৱৰোধিত"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"এই এপ্‌টো এতিয়া এই ডিভাইচটোত অৱৰোধ কৰা হৈছে। এইটো চাব বা ব্যৱহাৰ কৰিব নোৱাৰি।"</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"কোনো সময় সীমা নাই"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"সময় সীমা ছেট কৰক (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"আপুনি যদি এই এপ্‌টো অৱৰোধ কৰে, তেন্তে Android আৰু অন্য এপ্‌সমূহে বিচৰা ধৰণে দৰে কাম নকৰিবও পাৰে। মনত ৰাখিব, আপুনি এই এপ্‌টো মচিব নোৱাৰে কাৰণ এইটো এই ডিভাইচটোত আগৰেপৰা ইনষ্টল কৰি থোৱা আছে। অৱৰোধ কৰি আপুনি এই এপ্‌টো অফ কৰে আৰু ইয়াক আপোনাৰ ডিভাইচৰ পৰা লুকুৱায়।"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"এপ্‌টো অৱৰোধ কৰক"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"বাতিল কৰক"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"এপৰ সবিশেষ"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"কেৱল এই ডিভাইচটোৰ ক্ষেত্ৰতহে এই এপ্‌টোৰ ছেটিঙত কৰা সালসলনিসমূহ প্ৰযোজ্য"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ৱেব সমলৰ ফিল্টাৰ"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"আটাইবোৰ"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"লক কৰা আছে"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"লক কৰা নাই"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"কৰ্তৃত্ববিহীন এক্সেছৰ পৰা আপোনাৰ এপ্‌সমূহ ক্ষিপ্ৰতাৰে লক কৰক"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"এপ্‌ লকৰ সুবিধাটোৱে আপোনাৰ এপ্‌সমূহ আপোনাৰ পিনৰ সহায়ত সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"এপ্‌ লকৰ সুবিধাটোৱে আপোনাৰ এপ্‌সমূহ আপোনাৰ আৰ্হিৰ সহায়ত সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"এপ্‌ লকৰ সুবিধাটোৱে আপোনাৰ এপ্‌সমূহ আপোনাৰ পাছৱৰ্ডৰ সহায়ত সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"এপ্‌ লকৰ সুবিধাটোৱে ফিংগাৰপ্ৰিণ্ট আনলক বা আপোনাৰ পিনৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"এপ্‌ লকৰ সুবিধাটোৱে ফিংগাৰপ্ৰিণ্ট আনলক বা আপোনাৰ আৰ্হিৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"এপ্‌ লকৰ সুবিধাটোৱে ফিংগাৰপ্ৰিণ্ট আনলক বা আপোনাৰ পাছৱৰ্ডৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"এপ্‌ লকৰ সুবিধাটোৱে ফে’চ আনলক বা আপোনাৰ পিনৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"এপ্‌ লকৰ সুবিধাটোৱে ফে’চ আনলক বা আপোনাৰ আৰ্হিৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"এপ্‌ লকৰ সুবিধাটোৱে ফে’চ আনলক বা আপোনাৰ পাছৱৰ্ডৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"এপ্‌ লকৰ সুবিধাটোৱে ফিংগাৰপ্ৰিণ্ট আনলক, ফে’চ আনলক বা আপোনাৰ পিনৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"এপ্‌ লকৰ সুবিধাটোৱে ফিংগাৰপ্ৰিণ্ট আনলক, ফে’চ আনলক বা আপোনাৰ আৰ্হিৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"এপ্‌ লকৰ সুবিধাটোৱে ফিংগাৰপ্ৰিণ্ট আনলক, ফে’চ আনলক বা আপোনাৰ পাছৱৰ্ডৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"এপ্‌ লকৰ সুবিধাটোৱেআপোনাৰ বায়’মেট্ৰিক বা স্ক্ৰীন লকৰ সহায়ত আপোনাৰ এপ্‌সমূহ সুৰক্ষিত কৰে"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"এপ্‌ লকৰ ছেটিং"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"ছিমৰ সুৰক্ষা"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"এই ডিভাইচটোৰ পৰা আপোনাৰ ছিমখন আঁতৰালে সেইখন আনলক কৰিবলৈ আপোনাক এটা পিনৰ আৱশ্যক হ’ব পাৰে"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"উভতি যাওক, গৃহপৃষ্ঠা, শেহতীয়া।"</string>

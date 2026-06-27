@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"മെട്രിക്ക്, ഇംപീരിയൽ, താപനില, ഉയരം, ഭാരം, ദൂരം, സെൽഷ്യസ്, ഫാരൻഹീറ്റ്, പൗണ്ട്, കിലോഗ്രാം, കി.ഗ്രാം, കിലോമീറ്റർ, ഇഞ്ച്, സെന്റിമീറ്റർ, മീറ്റർ, യൂണിറ്റ്"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"അക്കം, അക്കങ്ങൾ, നമ്പർ, നമ്പറുകൾ, നമ്പറിംഗ് സിസ്റ്റം"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"ഞാായറാഴ്‌ച, തിങ്കളാഴ്‌ച, ചൊവ്വാഴ്‌ച, ബുധനാഴ്‌ച, വ്യാഴാഴ്‌ച, വെള്ളിയാഴ്‌ച, ശനിയാഴ്‌ച, ഞായറാഴ്‌ച,ആദ്യ ദിവസം"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"ഭാഷ, നാട്, പ്രദേശം"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"പ്രാദേശിക മുൻഗണനകൾ"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"യൂണിറ്റ്, നമ്പർ മുൻഗണനകൾ സജ്ജീകരിക്കുക"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"നിങ്ങളുടെ പ്രാദേശിക മുൻഗണനകൾ ആപ്പുകളെ അറിയിക്കുന്നതിലൂടെ അവയ്ക്ക് നിങ്ങളുടെ അനുഭവം വ്യക്തിപരമാക്കാനാകും."</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"ഒരു സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാറ്റേണോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"ഒരു സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാറ്റേണോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"സ്‌ക്രീൻ ലോക്ക് ക്രമീകരണം"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"സ്‌ക്രീൻ ലോക്ക് ഓപ്ഷനുകള്‍"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"സ്‌ക്രീൻ ലോക്ക് ഓപ്ഷനുകള്‍"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"പകരം ഒരു പിൻ സജ്ജീകരിക്കുക"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"പകരം ഒരു പാസ്‌വേഡ് സജ്ജീകരിക്കുക"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"പകരം ഒരു പാറ്റേൺ സജ്ജീകരിക്കുക"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"അൺലോക്ക് ചെയ്തു എന്ന് സ്വയമേവ സ്ഥിരീകരിക്കുക"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"നിങ്ങൾ 6 അക്കങ്ങളോ അതിൽ കൂടുതലോ ഉള്ള ശരിയായ പിൻ നൽകിയാൽ സ്വയമേവ അൺലോക്ക് ചെയ്യുന്നു. സ്ഥിരീകരിക്കാൻ Enter ടാപ്പ് ചെയ്യുന്നത്ര സുരക്ഷിതമായിരിക്കില്ല ഇത്."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"ശരിയായ പിൻ സ്വയമേവ സ്ഥിരീകരിക്കുക"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"സിം ലോക്ക് ഓണാക്കാനാകുന്നില്ല"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ശരി"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"റദ്ദാക്കുക"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Password Manager-ൽ പിൻ സംരക്ഷിക്കുക"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"സിം പരിരക്ഷാ ക്രമീകരണം"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"സിം പിൻ ആവശ്യമാണ്"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"ഇ-സിം പിൻ ആവശ്യമാണ്"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"സിം ഇപ്പോൾ പരിരക്ഷിച്ചിരിക്കുന്നു"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"നിങ്ങളുടെ സിം <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> എന്ന പിൻ ഉപയോഗിച്ച് പരിരക്ഷിച്ചിരിക്കുന്നു.\n\nസിം പരിരക്ഷാ ക്രമീകരണത്തിൽ നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും പിൻ കാണാം."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"പിൻ നേടാനായില്ല"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> സിം പിൻ"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"പിൻ: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nഈ പിൻ ആരുമായും പങ്കിടരുത്."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ഫോൺ ഉപയോഗിക്കുന്നതിന് പിൻ ആവശ്യമാണ്"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android മാനേജ് ചെയ്യുന്ന സിം പിൻ"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ഫോൺ ഉപയോഗിക്കുന്നതിന് പിൻ ആവശ്യമാണ്"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"ദൃശ്യതീവ്രതയുള്ള ടെക്‌സ്റ്റ് മെച്ചപ്പെടുത്തുക"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"ഉയർന്ന ദൃശ്യതീവ്രതയുള്ള ടെക്സ്റ്റ് എന്ന ഫീച്ചറിന് പകരം ഔട്ട്ലൈൻ ടെക്സ്റ്റ് എന്ന ഫീച്ചർ ലഭ്യമാണ്. നിങ്ങൾക്ക് ഇത് <xliff:g id="SETTINGS">%1$s</xliff:g> എന്നതിൽ ഓണാക്കാനാകും."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g> എന്നതിലേക്ക് പോകുക"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"നിറം ശരിയാക്കൽ അപ്ഡേറ്റ് ചെയ്തു"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"നിങ്ങളുടെ നിറം ശരിയാക്കൽ ക്രമീകരണം അവലോകനം ചെയ്യുക"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"അവലോകനം ചെയ്യുക"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"ടെക്സ്റ്റ് ഔട്ട്ലെെൻ"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"ദൃശ്യതീവ്രത വർദ്ധിപ്പിക്കാൻ ടെക്സ്റ്റിന് ചുറ്റും കറുപ്പോ വെള്ളയോ പശ്ചാത്തലം ചേർക്കുക"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"സ്‌ക്രീൻ മാഗ്‌നിഫിക്കേഷൻ സ്വയമേവ അപ്‌ഡേറ്റ് ചെയ്യുക"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"ഉപയോഗസഹായി കുറുക്കുവഴികൾ"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"ഉപയോഗസഹായി ബട്ടൺ, വോളിയം കീ കുറുക്കുവഴികൾ"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"ദ്രുത്ര ക്രമീകരണങ്ങളിൽ ദൃശ്യമാക്കുക"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"വർണ്ണാന്ധതയുമായി ബന്ധപ്പെട്ട പ്രശ്നങ്ങൾ പരിഹരിക്കാൻ നിറങ്ങൾ പ്രദർശിപ്പിക്കുന്ന രീതി ക്രമീകരിക്കുന്നു"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"ശരിയാക്കൽ തരങ്ങൾ"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"വ്യത്യസ്ത നിറങ്ങൾ തമ്മിൽ വേർതിരിച്ചറിയാൻ സഹായിക്കുന്നതിന് \'നിറം ശരിയാക്കൽ,\' സ്ക്രീൻ നിറങ്ങൾ പരിഷ്‌ക്കരിക്കുന്നു. വർണ്ണാന്ധതയുള്ള ആളുകൾക്കായാണ് ഈ ഫീച്ചർ രൂപകൽപ്പന ചെയ്തിരിക്കുന്നത്, പൊതുവായ ഡിസ്പ്ലേ മെച്ചപ്പെടുത്തലിന് ഉദ്ദേശിച്ചുള്ളതല്ല ഇത്."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"സാമ്പിൾ ഇമെയിൽ"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"ഗുഡ് മോണിംഗ്! പ്രോജക്റ്റിനുള്ള &lt;a href=&gt;പങ്കിട്ട ഡോക്യുമെന്റ്&lt;/a&gt; ഇതാ. ചുവപ്പിൽ അടയാളപ്പെടുത്തിയിരിക്കുന്ന &lt;font color=red&gt;അടിയന്തര ഇനങ്ങളും&lt;/font&gt; പച്ചയിൽ അടയാളപ്പെടുത്തിയിരിക്കുന്ന &lt;font color=green&gt;പൂർത്തിയാക്കിയ ഇനങ്ങളും&lt;/font&gt; അവലോകനം ചെയ്യുക."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ചുവപ്പ്-പച്ച, പച്ച കാണാനാകില്ല"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ചുവപ്പ്-പച്ച (ഡ്യൂറ്ററനോമലി)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ചുവപ്പ്-പച്ച, ചുവപ്പ് കാണാനാകില്ല"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"ചുവപ്പ്-പച്ച (പ്രോട്ടനോമലി)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"നീല-മഞ്ഞ"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"നീല-മഞ്ഞ (ട്രൈറ്റനോമലി)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"ഗ്രേസ്‌കെയിൽ"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"ഗ്രേസ്കെയിൽ"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"തീവ്രത"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"തീവ്രത"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"ഗ്രേസ്‌കെയിൽ മോഡിലോ \'നിറം ശരിയാക്കൽ\' പ്രവർത്തനരഹിതമായിരിക്കുമ്പോഴോ ലഭ്യമല്ല"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"സാമ്പിൾ ചിത്രങ്ങൾ നിങ്ങൾക്ക് വ്യക്തമായി തോന്നുന്നത് വരെ ക്രമീകരിക്കുക"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"ചുവപ്പ്, പച്ച നിറങ്ങളോടുള്ള വർണ്ണാന്ധത"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"ഓവർലാപ്പ് ചെയ്യുന്ന പച്ച, ചുവപ്പ്, തവിട്ട് നിറങ്ങൾ വേർതിരിക്കുക"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"ചുവപ്പ്, പച്ച നിറങ്ങളോടുള്ള വർണ്ണാന്ധത"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"മങ്ങിയ ചുവപ്പുകൾ തെളിച്ചമുള്ളതാക്കി പച്ചകളിൽ നിന്ന് അവയെ വേർതിരിക്കുക"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"നീല, മഞ്ഞ നിറങ്ങളോടുള്ള വർണ്ണാന്ധത"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"ഓവർലാപ്പ് ചെയ്യുന്ന നീല, പച്ച, മഞ്ഞ നിറങ്ങൾ വേർതിരിക്കുക"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"എല്ലാ നിറവും നീക്കം ചെയ്യുക"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"കൂടുതൽ ഡിം ചെയ്യൽ"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"സ്‌ക്രീൻ കൂടുതൽ ഡിം ചെയ്യിക്കുക"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"കൂടുതൽ ഡിം ചെയ്യൽ കുറുക്കുവഴി"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI ഉപയോഗിച്ച് മാനേജ് ചെയ്യുക"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"സ്‌റ്റാറ്റസ് ബാർ"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"സ്റ്റാറ്റസ് ബാറിലെ സിസ്റ്റം, അറിയിപ്പ് ഐക്കണുകൾ നിയന്ത്രിക്കുക"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"സ്റ്റാറ്റസ് ബാറിൽ അസിസ്റ്റന്റ് ഏജന്റ് കാണിക്കുക"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"സ്റ്റാറ്റസ് ബാറിൽ ടാസ്‌ക് പുരോഗതിയും അപ്‌ഡേറ്റുകളും പ്രദർശിപ്പിക്കാൻ അസിസ്റ്റന്റ് ഏജന്റിനെ അനുവദിക്കുക"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"എല്ലാം"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play Protect സർട്ടിഫിക്കേഷൻ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"സാക്ഷ്യപ്പെടുത്തിയത്"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"അംഗീകൃതമല്ല"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"ഈ ഉപകരണം Android അനുയോജ്യതാ പരിശോധന പാസായി, ഇനി Google-ൽ നിന്നും Play Store-ൽ നിന്നുമുള്ള ആപ്പുകൾ സുരക്ഷിതമായി റൺ ചെയ്യാനാകും.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"നിങ്ങളുടെ ഉപകരണത്തിന് Play Protect സർട്ടിഫിക്കേഷനില്ലാത്തതിനാൽ സുരക്ഷാ ഭീഷണികളിൽ നിന്ന് പരിരക്ഷ ലഭിച്ചേക്കില്ല.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Play Protect സർട്ടിഫിക്കേഷനെ കുറിച്ച് കൂടുതലറിയുക"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"ബിൽഡ് നമ്പർ"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"വ്യാപകമായി വിതരണം ചെയ്തത്"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"വ്യാപകമായി ഉപയോഗിക്കുന്നില്ല"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"നിങ്ങളുടെ ഉപകരണത്തിലെ Android പതിപ്പ് മറ്റ് പല ഉപകരണങ്ങളും ഉപയോഗിക്കുന്നു. വ്യാപകമായി വിതരണം ചെയ്ടിട്ടുള്ള ബിൽഡുകൾ സുരക്ഷിതമാകാനുള്ള സാധ്യത കൂടുതലാണ്.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"നിങ്ങളുടെ നിർദ്ദിഷ്ട Android പതിപ്പ് പല ഉപകരണങ്ങളും പങ്കിടുന്നില്ല. അടുത്തിടെയുള്ള സോഫ്‌റ്റ്‌വെയർ അപ്‌ഡേറ്റുകൾ, ഇഷ്‌ടാനുസൃത സോഫ്‌റ്റ്‌വെയർ അല്ലെങ്കിൽ നിങ്ങളുടെ ഉപകരണത്തിലെ പഴയ പതിപ്പ് എന്നിവ കാരണമാകാം ഇത്. നിങ്ങളുടെ Android പതിപ്പ് അപ് ടു ഡേറ്റായി നിലനിർത്താൻ ഉപകരണം അപ്ഡേറ്റ് ചെയ്യുക.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"ബിൽഡ് പ്രിവലൻസിനെ കുറിച്ച് കൂടുതലറിയുക"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"ബൂട്ട് ലോഡർ"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ലോക്ക് ചെയ്തു"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"അൺലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"ലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, ഔദ്യോഗികവും ഒപ്പിട്ടതുമായ ഓപ്പറേറ്റിംഗ് സിസ്റ്റം മാത്രമേ ഈ ഉപകരണത്തിൽ ലോഡ് ചെയ്യാനാകൂ എന്ന് ഉറപ്പാക്കുന്നു.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"അൺലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, ഓപ്പറേറ്റിംഗ് സിസ്റ്റങ്ങളുടെ അനൗദ്യോഗിക പതിപ്പുകൾ ഇൻസ്റ്റാൾ ചെയ്യാൻ അനുവദിക്കുന്നു, ഇത് സ്റ്റാർട്ടപ്പ് ചെയ്യുന്ന സമയത്ത് ഉപയോഗിക്കുന്ന സുരക്ഷാ പരിശോധനകളെ മറികടക്കുന്നു.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"ബൂട്ട്‌ലോഡറിനെ കുറിച്ച് കൂടുതലറിയുക"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"ബൂട്ട് നില"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"പരിശോധിച്ചുറപ്പിച്ചത്"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് നില, ഔദ്യോഗികവും പരിഷ്‌ക്കരിക്കാത്തതുമായ ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തെ സൂചിപ്പിക്കുന്നു, ക്രമീകരണത്തിൽ അംഗീകൃതമല്ലാത്ത മാറ്റങ്ങൾ വരുത്തുന്നത് തടയാൻ ഇത് സഹായിക്കുന്നു.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"സ്വയം ഒപ്പിട്ടത്"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"ഔദ്യോഗിക നിർമ്മാതാവിന്റെ കീയ്ക്ക് പകരം ഒരു ഇഷ്‌ടാനുസൃത കീ ഉപയോഗിച്ച് ഒപ്പിട്ട ഓപ്പറേറ്റിംഗ് സിസ്റ്റമാണ് സ്വയം ഒപ്പിട്ട ബൂട്ട് നില സൂചിപ്പിക്കുന്നത്. നിങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്ത ഇഷ്‌ടാനുസൃത സോഫ്‌റ്റ്‌വെയറിന് ഇത് സാധാരണമാണ്, എന്നാൽ നിങ്ങൾ വ്യക്തിപരമായി അംഗീകരിച്ചില്ലെങ്കിൽ ഇത് അപകടസാധ്യതകൾ സൃഷ്ടിച്ചേക്കാം.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"സ്ഥിരീകരിക്കാത്തത്"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"പരിശോധിച്ചുറപ്പിക്കാത്ത ബൂട്ട് നില, നിങ്ങളുടെ ഉപകരണത്തിന്റെ ബൂട്ട് ലോഡർ അൺലോക്ക് ആണെന്നാണ് സൂചിപ്പിക്കുന്നത്. അൺലോക്ക് ചെയ്ത ബൂട്ട് ലോഡർ, സിസ്റ്റം സോഫ്‌റ്റ്‌വെയർ പരിഷ്‌കരിക്കാൻ അനുവദിക്കുകയും നിങ്ങളുടെ ഡാറ്റയ്ക്ക് സുരക്ഷാ ഭീഷണികളിൽ നിന്നുള്ള അപകടസാധ്യത വർദ്ധിപ്പിക്കുകയും ചെയ്യുന്നു.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"പരാജയപ്പെട്ടു"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"ബൂട്ട് ചെയ്യാൻ കഴിയാത്ത നില, നിങ്ങളുടെ ഉപകരണ സോഫ്‌റ്റ്‌വെയർ പരിഷ്കരിക്കുകയോ അതിൽ കൃത്രിമത്വം വരുത്തുകയോ ചെയ്തതായി സൂചിപ്പിക്കുന്നു. നിങ്ങളുടെ ഉപകരണം സാധാരണ രീതിയിൽ സ്റ്റാർട്ട് ചെയ്യാനോ അല്ലെങ്കിൽ ഡാറ്റ സുരക്ഷിതമായി പരിരക്ഷിക്കാനോ കഴിഞ്ഞേക്കില്ല.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"ബൂട്ട് നിലകളെ കുറിച്ച് കൂടുതലറിയുക"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"മറ്റൊരു ഉപകരണം ഉപയോഗിച്ച് പരിശോധിച്ചുറപ്പിക്കുക"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"പരിശോധിച്ചുറപ്പിച്ച ബൂട്ട് ഹാഷ്"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"വിശ്വസ്തമായ രണ്ടാമത്തെ ഉപകരണം ഉപയോഗിച്ച് നിങ്ങളുടെ Android പതിപ്പ് ആധികാരികമാണോ എന്ന് നിങ്ങൾക്ക് വീണ്ടും പരിശോധിക്കാം."</string>
@@ -5810,8 +5777,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"ദ്രുത ക്രമീകരണത്തിന് അൺലോക്ക് ചെയ്യേണ്ടതുണ്ട്"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"അനധികൃത മാറ്റങ്ങൾ തടയാൻ, വൈഫൈ, ബ്ലൂടൂത്ത്, മൊബൈൽ ഡാറ്റ, ഫ്ലൈറ്റ് മോഡ് എന്നിവ ഉപയോഗിക്കുന്നതിന് നിങ്ങളുടെ ഉപകരണം അൺലോക്ക് ചെയ്യണം."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"ഒരു കോളിനിടയിൽ ആശയവിനിമയം നടത്താൻ ടെക്സ്റ്റ് ഉപയോഗിക്കുക"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ആപ്പ് സ്റ്റോറുകളൊന്നും പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ല"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"ഈ ഉപകരണത്തിൽ ആപ്പ് സ്റ്റോറുകൾ പ്രവർത്തനക്ഷമമാക്കിയിട്ടില്ലാത്തതിനാൽ ഉള്ളടക്കത്തിനുള്ള ആപ്പ് സ്റ്റോർ ഫിൽട്ടറുകൾ ലഭ്യമല്ല. ഉള്ളടക്ക ഫിൽട്ടറുകൾ സജ്ജീകരിക്കാൻ, ക്രമീകരണം &gt; ആപ്പുകൾ എന്നതിൽ ആപ്പ് സ്റ്റോറുകൾ വീണ്ടും പ്രവർത്തനക്ഷമമാക്കുക"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"ആപ്പ് പരിധികൾ"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"ആപ്പ് പരിധികൾ സജ്ജീകരിച്ചു"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"ഒന്നുമില്ല"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"ആപ്പുകൾ തടയുക, പരിധി സജ്ജീകരിക്കുക"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"പേര്"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"അടുത്തിടെ അപ്ഡേറ്റ് ചെയ്‌തത്"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"ഇന്ന് ചെലവഴിച്ച സമയം"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ആപ്പ് അനുവദിക്കുക"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ഈ ഉപകരണത്തിൽ ഇപ്പോൾ ഈ ആപ്പ് ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു. അത് കാണാനോ ഉപയോഗിക്കാനോ കഴിയില്ല."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"സമയ പരിധിയില്ല"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"സമയ പരിധി സജ്ജീകരിക്കുക (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"നിങ്ങൾ ഈ ആപ്പ് ബ്ലോക്ക് ചെയ്‌താൽ, പിന്നീട് Android-ഉം മറ്റ് ആപ്പുകളും ഉദ്ദേശിച്ചത് പോലെ പ്രവർത്തിച്ചേക്കില്ല. ശ്രദ്ധിക്കുക, നിങ്ങളുടെ ഉപകരണത്തിൽ മുൻകൂട്ടി ഇൻസ്റ്റാൾ ചെയ്‌തതായതിനാൽ ഈ ആപ്പ് നിങ്ങൾക്ക് ഇല്ലാതാക്കാനാവില്ല. ബ്ലോക്ക് ചെയ്യുന്നത് വഴി, ഈ ആപ്പ് ഓഫാക്കി നിങ്ങൾക്കിത് ഉപകരണത്തിൽ മറച്ചു വയ്ക്കാം."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ആപ്പ് ബ്ലോക്ക് ചെയ്യൂ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"റദ്ദാക്കുക"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ആപ്പ് വിശദാംശങ്ങൾ"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ഈ ആപ്പ് ക്രമീകരണത്തിൽ വരുത്തുന്ന മാറ്റങ്ങൾ ഈ ഉപകരണത്തിന് മാത്രമേ ബാധകമാകൂ"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"വെബ് ഉള്ളടക്ക ഫിൽട്ടറുകൾ"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"എല്ലാം"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"ലോക്ക് ചെയ്തവ"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"ലോക്ക് ചെയ്യാത്തവ"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"അനധികൃത ആക്‌സസിൽ നിന്ന് നിങ്ങളുടെ ആപ്പുകൾ വേഗത്തിൽ ലോക്ക് ചെയ്യൂ"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"പിൻ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"പാറ്റേൺ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"പാസ്‌വേഡ് ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"ഫിംഗർപ്രിന്റ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പിൻ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"ഫിംഗർപ്രിന്റ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പാറ്റേൺ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"ഫിംഗർപ്രിന്റ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പാസ്‌വേഡ് ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"ഫെയ്‌സ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പിൻ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"ഫെയ്‌സ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പാറ്റേൺ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"ഫെയ്‌സ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പാസ്‌വേഡ് ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"ഫിംഗർപ്രിന്റ് അൺലോക്ക്, ഫെയ്‌സ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പിൻ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"ഫിംഗർപ്രിന്റ് അൺലോക്ക്, ഫെയ്‌സ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പാറ്റേൺ ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"ഫിംഗർപ്രിന്റ് അൺലോക്ക്, ഫെയ്‌സ് അൺലോക്ക് അല്ലെങ്കിൽ നിങ്ങളുടെ പാസ്‌വേഡ് ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"നിങ്ങളുടെ ബയോമെട്രിക്‌സ് അല്ലെങ്കിൽ സ്ക്രീൻ ലോക്ക് ഉപയോഗിച്ച് ആപ്പ് ലോക്ക് നിങ്ങളുടെ ആപ്പുകൾ സുരക്ഷിതമാക്കുന്നു"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"ആപ്പ് ലോക്ക് ക്രമീകരണം"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"സിം സുരക്ഷ"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ഈ ഉപകരണത്തിൽ നിന്ന് സിം നീക്കം ചെയ്ത ശേഷം അത് അൺലോക്ക് ചെയ്യുന്നതിന് ഒരു പിൻ ആവശ്യപ്പെടുന്ന തരത്തിൽ സജ്ജീകരിക്കാൻ നിങ്ങൾക്ക് കഴിയും"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"മടങ്ങുക, ഹോം, അടുത്തിടെ ഉപയോഗിച്ചവ."</string>

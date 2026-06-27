@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"μετρικό, βρετανικό, θερμοκρασία, ύψος, βάρος, απόσταση, κελσίου, φαρενάιτ, λίβρες, κιλά, kg, μίλι, χιλιόμετρο, ίντσες, εκατοστά, μέτρα, μονάδα"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"ψηφίο, ψηφία, αριθμός, αριθμοί, σύστημα αρίθμησης"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"κυριακή, δευτέρα, τρίτη, τετάρτη, πέμπτη, παρασκευή, σάββατο, πρώτη ημέρα"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"γλώσσα, τοπικές ρυθμίσεις, περιοχή"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"Προτιμήσεις περιοχής"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"Ορισμός προτιμήσεων μονάδων και αριθμών"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"Επιτρέψτε στις εφαρμογές να γνωρίζουν τις προτιμήσεις περιοχής, ώστε να εξατομικεύουν την εμπειρία σας"</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ορισμός κλειδώματος οθόνης"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Για πρόσθετη ασφάλεια, ορίστε PIN, μοτίβο ή κωδικό πρόσβασης για αυτή τη συσκευή."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Για πρόσθετη ασφάλεια, ορίστε PIN ή κωδικό πρόσβασης για αυτή τη συσκευή"</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ρύθμιση κλειδώματος οθόνης"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ορισμός κλειδώματος οθόνης"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Για πρόσθετη ασφάλεια, ορίστε PIN, μοτίβο ή κωδικό πρόσβασης για αυτή τη συσκευή."</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"Ρυθμίσεις κλειδώματος οθόνης"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"Επιλογές κλειδώματος οθόνης"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"Επιλογές κλειδώματος οθόνης"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"Ορισμός PIN"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"Ορισμός κωδικού πρόσβασης"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"Ορισμός μοτίβου"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"Αυτόματη επιβεβαίωση ξεκλειδώματος"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"Με την εισαγωγή ενός σωστού PIN που αποτελείται από έξι ή περισσότερα ψηφία θα γίνεται αυτόματο ξεκλείδωμα. Αυτή η μέθοδος είναι κάπως λιγότερο ασφαλής συγκριτικά με το πάτημα του πλήκτρου Enter για επιβεβαίωση."</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"Αυτόματη επιβεβαίωση σωστού PIN"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Δεν είναι δυνατή η ενεργοποίηση του κλειδώματος SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Ακύρωση"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Αποθήκευση PIN στη Διαχείριση κωδικών πρόσβασης"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Ρυθμίσεις προστασίας SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Απαιτείται PIN κάρτας SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Απαιτείται PIN κάρτας eSIM"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"Η κάρτα SIM σας προστατεύεται πλέον"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"Η SIM προστατεύεται με το PIN <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nΜπορείτε να δείτε το PIN ανά πάσα στιγμή στις ρυθμίσεις προστασίας SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Η λήψη του PIN απέτυχε"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"Αριθμός PIN της κάρτας SIM <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nΜην κοινοποιήσετε αυτό το PIN σε κανέναν."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Απαιτείται PIN για τη χρήση του τηλεφώνου"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN κάρτας SIM που διαχειρίζεται από το Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Απαιτείται PIN για τη χρήση του τηλεφώνου"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Βελτίωση αντίθεσης κειμένου"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Το περίγραμμα κειμένου έχει αντικαταστήσει το κείμενο υψηλής αντίθεσης. Μπορείτε να το ενεργοποιήσετε στις <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Μετάβαση στις <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Η διόρθωση χρωμάτων ενημερώθηκε"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Ελέγξτε τις ρυθμίσεις διόρθωσης χρωμάτων"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Έλεγχος"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Περίγραμμα κειμένου"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Προσθέστε ένα μαύρο ή ένα λευκό φόντο γύρω από το κείμενο για να αυξήσετε την αντίθεση"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Αυτόματη ενημέρωση μεγέθυνσης οθόν."</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Συντομεύσεις προσβασιμότητας"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Κουμπί προσβασ., συντόμευση κουμπιών έντασης ήχου"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Εμφάνιση στις Γρήγορες ρυθμίσεις"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Προσαρμόζει τον τρόπο εμφάνισης των χρωμάτων για να βοηθήσει σε περιπτώσεις χρωματικής ανεπάρκειας"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Τύποι διόρθωσης"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Η διόρθωση χρωμάτων τροποποιεί τα χρώματα της οθόνης, για να βοηθήσει στη διάκριση μεταξύ διαφορετικών αποχρώσεων. Αυτή η λειτουργία έχει σχεδιαστεί για άτομα με δυσκολία στην αντίληψη των χρωμάτων και δεν προορίζεται για τη βελτίωση της οθόνης γενικής χρήσης."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Δείγμα μηνύματος ηλεκτρονικού ταχυδρομείου"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Καλημέρα! Ακολουθεί το &lt;a href=&gt;κοινόχρηστο έγγραφο&lt;/a&gt; για το έργο. Ελέγξτε τα &lt;font color=red&gt;επείγοντα στοιχεία&lt;/font&gt; που επισημαίνονται με κόκκινο χρώμα και τα &lt;font color=green&gt;ολοκληρωμένα στοιχεία&lt;/font&gt; με πράσινο."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Κόκκινο-πράσινο, ασθενές πράσινο"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Κόκκινο-πράσινο (Δευτερανοπία)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Κόκκινο-πράσινο, ασθενές κόκκινο"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Κόκκινο-πράσινο (Πρωτανοπία)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Μπλε-κίτρινο"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Μπλε-κίτρινο (Τριτανοπία)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Κλίμακα του γκρι"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Κλίμακα του γκρι"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Ένταση"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Ένταση"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Δεν είναι διαθέσιμες για τη λειτουργία σε κλίμακα του γκρι ή όταν η διόρθωση χρωμάτων είναι απενεργοποιημένη"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Προσαρμόστε μέχρι να μπορείτε να διακρίνετε καθαρά τα δείγματα εικόνων"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Δευτερανοπία"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Διαχωρισμός επικαλυπτόμενων πράσινων, κόκκινων και καφέ χρωμάτων"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Πρωτανοπία"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Αύξηση φωτεινότητας των σκούρων κόκκινων και διαχωρισμός από τα πράσινα"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Τριτανοπία"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Διαχωρισμός επικαλυπτόμενων μπλε, πράσινων και κίτρινων χρωμάτων"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Κατάργηση όλων των χρωμάτων"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Επιπλέον μείωση φωτ."</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Επιπλέον μείωση φωτεινότητας της οθόνης"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Συντόμευση επιπλέον μείωσης φωτεινότητας"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Διαχείριση με AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Γραμμή κατάστασης"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Έλεγχος εικονιδίων συστήματος και ειδοποιήσεων στη γραμμή κατάστασης"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Εμφάνιση agent βοηθού στη γραμμή κατάστασης"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Να επιτρέπεται στο agent του Βοηθού να εμφανίζει την πρόοδο και τις ενημερώσεις των εργασιών στη γραμμή κατάστασης"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Όλα"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Πιστοποίηση Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Πιστοποιημένη"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"Μη πιστοποιημένη"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Αυτή η συσκευή πέρασε με επιτυχία τις δοκιμές συμβατότητας Android και μπορεί να εκτελεί με ασφάλεια εφαρμογές από την Google και το Play Store.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"Η συσκευή σας δεν διαθέτει πιστοποίηση Play Protect και ενδέχεται να μην προστατεύεται από απειλές ασφάλειας.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Μάθετε περισσότερα σχετικά με την πιστοποίηση Play Protect"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"Αριθμός έκδοσης"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Ευρέως διανεμημένη"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Δεν χρησιμοποιείται ευρέως"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Η έκδοση Android της συσκευής σας χρησιμοποιείται από πολλές ακόμα συσκευές. Οι ευρέως διαδεδομένες εκδόσεις είναι πιο πιθανό να είναι ασφαλείς.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Η συγκεκριμένη έκδοση Android που διαθέτετε δεν χρησιμοποιείται από πολλές συσκευές. Αυτό μπορεί να οφείλεται σε πρόσφατες ενημερώσεις λογισμικού, προσαρμοσμένο λογισμικό ή μια παλαιότερη έκδοση στη συσκευή σας. Ενημερώστε τη συσκευή σας για να διατηρήσετε ενημερωμένη την έκδοση Android.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Μάθετε περισσότερα σχετικά με την επικράτηση έκδοσης"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Πρόγραμμα φόρτωσης εκκίνησης"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Κλειδωμένo"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ξεκλειδωμένο"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Ένα κλειδωμένο πρόγραμμα φόρτωσης εκκίνησης διασφαλίζει ότι μόνο το επίσημο, υπογεγραμμένο λειτουργικό σύστημα μπορεί να φορτωθεί σε αυτή τη συσκευή.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Ένα ξεκλειδωμένο πρόγραμμα φόρτωσης εκκίνησης επιτρέπει την εγκατάσταση ανεπίσημων εκδόσεων λειτουργικών συστημάτων, γεγονός που παρακάμπτει τους ελέγχους ασφαλείας που πραγματοποιούνται κατά την εκκίνηση.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Μάθετε περισσότερα σχετικά με το πρόγραμμα φόρτωσης εκκίνησης"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Κατάσταση εκκίνησης"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Επαληθεύτηκε"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"Η κατάσταση επαληθευμένης εκκίνησης υποδεικνύει ένα επίσημο και μη τροποποιημένο λειτουργικό σύστημα, το οποίο συμβάλλει στην αποτροπή μη εξουσιοδοτημένων αλλαγών στις ρυθμίσεις του.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Αυτο-υπογεγραμμένη"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"Η αυτο-υπογεγραμμένη κατάσταση εκκίνησης υποδεικνύει ένα λειτουργικό σύστημα που έχει υπογραφεί με ένα προσαρμοσμένο κλειδί και όχι με το επίσημο κλειδί του κατασκευαστή. Αυτό είναι σύνηθες για προσαρμοσμένο λογισμικό που έχετε εγκαταστήσει εσείς, αλλά μπορεί να ενέχει κινδύνους αν δεν το έχετε εξουσιοδοτήσει προσωπικά.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Μη επιβεβαιωμένο"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Η μη επαληθευμένη κατάσταση εκκίνησης υποδηλώνει ότι το πρόγραμμα φόρτωσης εκκίνησης της συσκευής σας είναι ξεκλειδωμένο. Ένα ξεκλειδωμένο πρόγραμμα φόρτωσης εκκίνησης επιτρέπει την τροποποίηση του λογισμικού συστήματος και εκθέτει τα δεδομένα σας σε μεγαλύτερο κίνδυνο από απειλές ασφαλείας.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Αποτυχία"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Η αποτυχία κατάστασης εκκίνησης υποδηλώνει ότι το λογισμικό της συσκευής σας έχει τροποποιηθεί ή παραβιαστεί. Η συσκευή σας ενδέχεται να μην πραγματοποιεί εκκίνηση κανονικά ή να μην προστατεύει τα δεδομένα σας με ασφάλεια.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Μάθετε περισσότερα σχετικά με τις καταστάσεις εκκίνησης"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Επαλήθευση με άλλη συσκευή"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Κατακερματισμός επαληθευμένης εκκίνησης"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Μπορείτε να επαληθεύσετε αν έχετε αυθεντική έκδοση του Android, χρησιμοποιώντας μια αξιόπιστη δεύτερη συσκευή."</string>
@@ -5810,8 +5777,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Απαιτείται ξεκλείδωμα για τις Γρήγορες ρυθμίσεις"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Για να αποτρέψετε μη εξουσιοδοτημένες αλλαγές, πρέπει να ξεκλειδώσετε τη συσκευή σας για να χρησιμοποιήσετε το Wi-Fi, το Bluetooth, τα δεδομένα κινητής τηλεφωνίας και τη λειτουργία πτήσης."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Χρησιμοποιήστε κείμενο για να επικοινωνήσετε κατά τη διάρκεια μιας κλήσης"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Δεν έχουν ενεργοποιηθεί app store"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Τα φίλτρα app store για περιεχόμενο δεν είναι διαθέσιμα, επειδή δεν υπάρχουν ενεργοποιημένα app store σε αυτή τη συσκευή. Για να ορίσετε φίλτρα περιεχομένου, ενεργοποιήστε ξανά τα app store στις Ρυθμίσεις &gt; Εφαρμογές"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Όρια χρήσης εφαρμογών"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Τέθηκαν όρια χρήσης εφαρμογών"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Καμία"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Αποκλεισμός εφαρμογών και ρύθμιση ορίων"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Όνομα"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Εγκαταστάθηκε πρόσφατα"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Χρόνος που αφιερώθηκε σήμερα"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Να επιτρέπεται η εφαρμογή"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Αποκλείστηκε"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Αυτή η εφαρμογή έχει πλέον αποκλειστεί σε αυτή τη συσκευή. Δεν είναι δυνατή η προβολή ή η χρήση της."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Χωρίς χρονικό όριο"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Ορισμός χρονικού ορίου (ΩΩ:ΛΛ)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Εάν αποκλείσετε αυτή την εφαρμογή, η λειτουργία του Android και άλλων εφαρμογών ενδέχεται να μην είναι η αναμενόμενη. Λάβετε υπόψη ότι δεν είναι δυνατή η διαγραφή αυτής της εφαρμογής καθώς ήταν προεγκαταστημένη σε αυτή τη συσκευή. Με την απενεργοποίηση, αυτή η εφαρμογή θα πάψει να λειτουργεί και θα αποκρυφθεί στη συσκευή σας."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Αποκλεισμός εφαρμογής"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Ακύρωση"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Λεπτομέρειες εφαρμογής"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Οι αλλαγές σε αυτές τις ρυθμίσεις εφαρμογών ισχύουν μόνο για αυτή τη συσκευή"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Φίλτρα περιεχομένου ιστού"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"Όλες"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"Με κλείδωμα"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"Χωρίς κλείδωμα"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"Κλειδώστε γρήγορα τις εφαρμογές σας για να αποτρέψετε τη μη εξουσιοδοτημένη πρόσβαση"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το PIN σας"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το μοτίβο σας"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με τον κωδικό πρόσβασής σας"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με δακτυλικό αποτύπωμα ή με το PIN σας"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με δακτυλικό αποτύπωμα ή το μοτίβο σας"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με δακτυλικό αποτύπωμα ή με τον κωδικό πρόσβασής σας"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με το πρόσωπο ή με το PIN σας"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με το πρόσωπο ή με το μοτίβο σας"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με το πρόσωπο ή με τον κωδικό πρόσβασής σας"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Το Κλείδωμα εφαρμογής ασφαλίζει τις εφαρμογές με το Ξεκλείδωμα με δακτυλικό αποτύπωμα, το Ξεκλείδωμα με το πρόσωπο ή το PIN σας"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με δακτυλικό αποτύπωμα, το Ξεκλείδωμα με το πρόσωπο ή το μοτίβο σας"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με το Ξεκλείδωμα με δακτυλικό αποτύπωμα, το Ξεκλείδωμα με το πρόσωπο ή τον κωδικό πρόσβασής σας"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με τα βιομετρικά στοιχεία ή το κλείδωμα οθόνης σας"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Ρυθμίσεις κλειδώματος εφαρμογής"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Ασφάλεια SIM"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Μπορείτε να απαιτήσετε PIN για το ξεκλείδωμα της SIM όταν αφαιρείται από αυτή τη συσκευή"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Πίσω, Αρχική, Πρόσφατα."</string>

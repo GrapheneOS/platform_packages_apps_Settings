@@ -253,8 +253,7 @@
     <string name="keywords_measurement_system_page" msgid="403273002514842186">"መለኪያ፣ ኢምፔሪያል፣ የሙቀት መጠን፣ ቁመት፣ ክብደት፣ ርቀት፣ ሴልሺየስ፣ ፋራናይት፣ ፓውንዶች፣ ኪሎግራሞች፣ ኪግ፣ ማይል፣ ኪሎሜትር፣ ኢንቾች፣ ሴንቲሜትሮች፣ ሜትሮች፣ አሃድ"</string>
     <string name="keywords_numbering_system_page" msgid="4497257649451769188">"አኃዝ፣ አኃዞች፣ ቁጥር፣ ቁጥሮች፣ የቁጥር ሥርዓት"</string>
     <string name="keywords_first_day_of_week_page" msgid="8379890591218396233">"እሑድ፣ ሰኞ፣ ማክሰኞ፣ ረቡዕ፣ ሐሙስ፣ ዓርብ፣ ቅዳሜ፣ የመጀመሪያ ቀን"</string>
-    <!-- no translation found for keywords_language_and_region (1809001993836859349) -->
-    <skip />
+    <string name="keywords_language_and_region" msgid="1809001993836859349">"ቋንቋ፣ አካባቢያዊ፣ ክልል"</string>
     <string name="regional_preferences_title" msgid="4304567374498629528">"ክልላዊ ምርጫዎች"</string>
     <string name="regional_preferences_summary" msgid="1189876997389469650">"አሃዶች እና የቁጥር ምርጫዎችን ያቀናብሩ"</string>
     <string name="regional_preferences_main_page_sub_title" msgid="4237109940015254725">"መተግበሪያዎች ተሞክሮዎን ግላዊነት ማላበስ ይችሉ ዘንድ የእርስዎን ክልላዊ ምርጫዎች ያሳውቋቸው።"</string>
@@ -748,6 +747,10 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"የማያ ገጽ መቆለፊያን ያቀናብሩ"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"ለተጨማሪ ደህንነት ሲባል ለዚህ መሣሪያ ፒን፣ ሥርዓተ-ጥለት ወይም የይለፍ ቃል ያቀናብሩ።"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"ለተጨማሪ ደኅንነት፣ ለዚህ መሣሪያ ሰካ ወይም የይለፍ ቃል ያቀናብሩ።"</string>
+    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
+    <skip />
+    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
+    <skip />
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"የማያ ገጽ መቆለፊያውን አቀናብር"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"የማያ ገጽ መቆለፊያ ያቀናብሩ"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ለተጨማሪ ደህንነት ሲባል ለዚህ መሣሪያ ፒን፣ ሥርዓተ-ጥለት ወይም የይለፍ ቃል ያቀናብሩ።"</string>
@@ -766,12 +769,9 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"የማያ ገጽ መቆለፊያ ቅንብሮች"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"ማያ ገጽ መቆለፊያ አማራጮች"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"ማያ ገጽ መቆለፊያ አማራጮች"</string>
-    <!-- no translation found for setup_lock_settings_options_button_set_pin_instead (1262021829209910509) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_password_instead (4832838839359148851) -->
-    <skip />
-    <!-- no translation found for setup_lock_settings_options_button_set_pattern_instead (7483479171341630733) -->
-    <skip />
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"በምትኩ ፒን ያቀናብሩ"</string>
+    <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"በምትኩ የይለፍ ቃል ያቀናብሩ"</string>
+    <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"በምትኩ ሥርዓተ ጥለት ያቀናብሩ"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"ክፈትን በራስ ሰር ማረጋገጥ"</string>
     <string name="lock_screen_auto_pin_confirm_summary" msgid="9050818870806580819">"6 አሃዞች ወይም ከዚያ በላይ የሆኑ ትክክለኛ ፒኖችን ካስገቡ በራስ ሰር ይክፈቱ። ይህ ለማረጋገጥ አስገባ ላይ መታ ከማድረግ በመጠኑ ያነሰ አስተማማኝ ነው።"</string>
     <string name="auto_pin_confirm_user_message" msgid="6194556173488939314">"ትክክለኛ ፒንን በራስ ሰር ማረጋገጥ"</string>
@@ -1521,8 +1521,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"የሲም መቆለፊያን ማብራት አይቻልም"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"እሺ"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ይቅር"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"ፒንን ወደ የይለፍ ቃል አስተዳዳሪ ያስቀምጡ"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"የሲም ጥበቃ ቅንብሮች"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"የሲም ፒን ያስፈልጋል"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"የኢሲም ፒን ያስፈልጋል"</string>
@@ -1535,10 +1534,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"ሲምዎ አሁን የተጠበቀ ነው"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"ሲምዎ በፒን <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g> የተጠበቀ ነው።\n\nፒኑን በማንኛውም ጊዜ በሲም ጥበቃ ቅንብሮች ውስጥ ማየት ይችላሉ።"</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"ፒን ማግኘት አልተሳካም"</string>
-    <!-- no translation found for sim_view_platform_managed_pin_title (7449044626945965511) -->
-    <skip />
-    <!-- no translation found for sim_view_platform_managed_pin_value (6270178189032283303) -->
-    <skip />
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"<xliff:g id="CARRIER_NAME">%1$s</xliff:g> የሲም ፒን"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"ፒን፦ <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nይህን ፒን ለማንም አያጋሩ።"</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"ስልክ ለመጠቀም ፒን ይጠይቃል"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"በAndroid የሚተዳደር የሲም ፒን"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ስልክ ለመጠቀም ፒን ይጠይቃል"</string>
@@ -2616,12 +2613,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"የጽሑፍ ንጽጽርን ያሻሽሉ"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"ዝርዝር ጽሑፍ ከፍተኛ ድምቀት ጽሑፍን ተክቷል። <xliff:g id="SETTINGS">%1$s</xliff:g> ውስጥ ሊያበሩት ይችላሉ።"</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"ወደ <xliff:g id="SETTINGS">%1$s</xliff:g> ሂድ"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"የቀለም ማስተካከያ ተዘምኗል"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"የቀለም ማስተካከያ ቅንብሮችዎን ይገምግሙ"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"ይገምግሙ"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"የዝርዝር ጽሑፍ"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"ንፅፅርን ለመጨመር በጽሑፍ ዙሪያ ጥቁር ወይም ነጭ ዳራ ያክሉ"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"ማጉላትን በራስ-አዘምን"</string>
@@ -2818,45 +2812,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"የተደራሽነት አቋራጮች"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"የተደራሽነት አዝራር፣ የድምፅ መጠን ቁልፍ አቋራጭ"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"በፈጣን ቅንብሮች ውስጥ አሳይ"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"የቀለም ዕይታ ጉድለቶችን ለማገዝ ቀለሞች እንዴት እንደሚታዩ ያስተካክላል"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"የእርማት ዓይነቶች"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"የቀለም ማስተካከያ በተለያዩ ቀለሞች መካከል ለመለየት ለማገዝ የማያ ገጽ ቀለሞችን ይቀይራል። ይህ ባህሪ የቀለም ዕይታ ጉድለቶች ላለባቸው ሰዎች የተነደፈ ነው እና ለጠቅላላ ዓላማ ማሳያ ማሻሻያ የታሰበ አይደለም።"</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"የናሙና ኢሜይል"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"እንደምን አደሩ! ለፕሮጀክቱ &lt;a href=&gt;የተጋራው ሰነድ&lt;/a&gt; እነሆ። እባክዎ በቀይ ምልክት የተደረገባቸውን &lt;font color=red&gt;አስቸኳይ ንጥሎች&lt;/font&gt; እና በአረንጓዴ ምልክት የተደረገባቸውን &lt;font color=green&gt;የተጠናቀቁ ንጥሎች&lt;/font&gt; ይገምግሙ።"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ቀይ-አረንጓዴ፣ አረንጓዴ ደካማ"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ቀይ-አረንጓዴ (ዲዩራኖማሊ)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ቀይ-አረንጓዴ፣ ቀይ ደካማ"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"ቀይ-አረንጓዴ (ፕሮታኖማሊ)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"ሰማያዊ-ቢጫ"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"ሰማያዊ-ቢጫ (ትራይታኖማሊ)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"ግርጥነት"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"ግርጥነት"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"ጥንካሬ"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"ክብደት"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"ለግርጥነት ሁነታ ወይም የቀለም ማስተካከያ ሲሰናከል አይገኝም"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"የናሙና ምስሎቹ ለእርስዎ ግልፅ እስኪመስሉ ድረስ ያስተካክሉ"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"ዲውተራኖማሊ"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"ተደራራቢ አረንጓዴዎችን፣ ቀዮችን እና ቡናማዎችን ይለያዩ"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"ፕሮታኖማሊ"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"ደብዛዛ ቀዮችን ያብሩ እና ከአረንጓዴዎች ይለዩዋቸው"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"ትራይታኖማሊ"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"ተደራራቢ ሰማያዊዎችን፣ አረንጓዴዎችን እና ቢጫዎችን ይለያዩ"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"ሁሉንም ቀለም አስወግድ"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"ተጨማሪ ደብዛዛ"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"ማያ ተጨማሪ ደብዛዛ ያድርጉ"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"የተጨማሪ ደብዛዛ አቋራጭ"</string>
@@ -4032,6 +4011,8 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"በሰው ሠራሽ አስተውሎት ያስተዳድሩ"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"የሁኔታ አሞሌ"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"በሁኔታ አሞሌ ላይ የሥርዓት እና የማሳወቂያ አዶዎችን ይቆጣጠሩ"</string>
+    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
+    <skip />
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"የረዳት ወኪልን በሁኔታ አሞሌ ውስጥ አሳይ"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"የረዳት ወኪል የሁኔታ አሞሌ ውስጥ የተግባር ሂደት እና ዝማኔዎችን እንዲያሳይ ይፍቀዱ"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"ሁሉም"</string>
@@ -4512,45 +4493,31 @@
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play ጥቃት መከላከያ ማረጋገጫ"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"የዕውቅና ማረጋገጫ የተሰጠው"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"የዕውቅና ማረጋገጫ የለውም"</string>
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_positive (2328168329580048045) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_summary_explanation_negative (6776994406538129121) -->
-    <skip />
-    <!-- no translation found for abt_official_certified_android_build_learn_more (6482030276309961380) -->
-    <skip />
+    <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"ይህ መሣሪያ የAndroid ተኳዃኝነት ሙከራን አልፏል እና መተግበሪያዎችን ከGoogle እና ከPlay መደብር ደኀንነቱ በተጠበቀ ሁኔታ ማሄድ ይችላል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"መሣሪያዎ የPlay ጥቃት መከላከያ የዕውቅና ማረጋገጫ የተሰጠው አይደለም እና ከደኅንነት ስጋቶች ጥበቃ ሊጎድለው ይችላል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"ስለ Play ጥቃት መከላከያ ማረጋገጫ የበለጠ ይወቁ"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"የግንብ ቁጥር"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"በስፋት የተሰራጨ"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"በስፋት ጥቅም ላይ አይውልም"</string>
-    <!-- no translation found for abt_build_prevalence_summary_explanation_positive (5503752293178161937) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_summary_explanation_negative (4631710118252421765) -->
-    <skip />
-    <!-- no translation found for abt_build_prevalence_learn_more (852635587602271094) -->
-    <skip />
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"በመሣሪያዎ ላይ ያለው የandroid ሥሪት በብዙ ሌሎች መሣሪያዎች ጥቅም ላይ ይውላል። በስፋት የተሰራጩ ግንባታዎች ደኅንነታቸው የተጠበቀ የመሆን ዕድላቸው ከፍተኛ ነው።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"የእርስዎ የተወሰነ የAndroid ሥሪት በብዙ መሣሪያዎች አይጋራም። ይህ በቅርብ ጊዜ የሶፍትዌር ዝማኔዎች፣ ብጁ ሶፍትዌር ወይም በመሣሪያዎ ላይ ባለው የቆየ ሥሪት ምክንያት ሊሆን ይችላል። የAndroid ሥሪትዎን ወቅታዊ አድርጎ ለማቆየት መሣሪያዎን ያዘምኑ።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"ስለ ግንባታ መስፋፋት የበለጠ ይወቁ"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ተቆልፏል"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ተከፍቷል"</string>
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_positive (5644170251046812412) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_summary_explanation_negative (2822993381824494049) -->
-    <skip />
-    <!-- no translation found for abt_bootloader_locked_learn_more (6576973557472852068) -->
-    <skip />
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"የተቆለፈ bootloader በዚህ መሣሪያ ላይ መጫን የሚችለው ይፋዊ፣ የተፈረመበት ሥርዓተ ክወና ብቻ መሆኑን ያረጋግጣል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"የተከፈተ bootloader ይፋዊ ያልሆኑ የሥርዓተ ክወና ሥሪቶች እንዲጫኑ ይፈቅዳል፣ ይህም በጅማሬ ወቅት ጥቅም ላይ የሚውሉትን የደኅንነት ፍተሻዎች ያልፋል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"ስለ bootloader የበለጠ ይወቁ"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"የማስነሻ ሁኔታ"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"የተረጋገጠ"</string>
-    <!-- no translation found for abt_boot_state_verified_explanation (6617847364139469390) -->
-    <skip />
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"የተረጋገጠ የማስነሻ ሁኔታ በቅንብሮቹ ላይ ያልተፈቀዱ ለውጦችን ለመከላከል የሚያግዝ ይፋዊ እና ያልተሻሻለ ሥርዓተ ክወናን ያመለክታል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"በራስ-ሰር በመለያ ገቢ"</string>
-    <!-- no translation found for abt_boot_state_self_signed_explanation (5475252449723777608) -->
-    <skip />
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"በራስ የተፈረመ የማስነሻ ሁኔታ ከይፋዊ የአምራች ቁልፉ ይልቅ በብጁ ቁልፍ የተፈረመ ሥርዓተ ክወናን ያመለክታል። ይህ እርስዎ ለጫኑት ብጁ ሶፍትዌር የተለመደ ነው፣ ነገር ግን በግል ፈቃድ ካልሰጡት አደጋዎችን ሊያስከትል ይችላል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"ያልተረጋገጠ"</string>
-    <!-- no translation found for abt_boot_state_unverified_explanation (5556785965225403775) -->
-    <skip />
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"ያልተረጋገጠ የማስነሳት ሁኔታ የመሣሪያዎ bootloader የተከፈተ መሆኑን ይጠቁማል። የተከፈተ bootloader የሥርዓት ሶፍትዌሩን እንዲቀየር ያስችለዋል እና ውሂብዎን ለደኅንነት ስጋቶች የበለጠ አደጋ ላይ ይጥላል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"አልተሳካም"</string>
-    <!-- no translation found for abt_boot_state_failed_explanation (7457139704994074616) -->
-    <skip />
-    <!-- no translation found for abt_boot_state_learn_more (830110524053726258) -->
-    <skip />
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"ያልተሳካ የማስነሳት ሁኔታ የመሣሪያዎ ሶፍትዌር እንደተቀየረ ወይም እንደተነካካ ይጠቁማል። መሣሪያዎ በመደበኛነት ላይጀምር ወይም ውሂብዎን ደኅንነቱ በተጠበቀ መልኩ ላይጠብቅ ይችላል።\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"ስለ የማስነሻ ሁኔታዎች የበለጠ ይወቁ"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"በሌላ መሣሪያ ያረጋግጡ"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"የተረጋገጠ ማስነሳት ሃሽ"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"የታመነ ሁለተኛ መሣሪያ በመጠቀም የAndroid ሥሪትዎ ትክክለኛ መሆኑን በድጋሚ ማረጋገጥ ይችላሉ።"</string>
@@ -5810,8 +5777,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>፣ <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"ለፈጣን ቅንብሮች መክፈት ያስፈልጋል"</string>
-    <!-- no translation found for lockscreen_privacy_tiles_switch_summary (4977048475311445110) -->
-    <skip />
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"ያልተፈቀዱ ለውጦችን ለመከላከል Wi-Fi፣ ብሉቱዝ፣ የተንቀሳቃሽ ስልክ ውሂብ እና የአውሮፕላን ሁነታን ለመጠቀም መሣሪያዎን መክፈት አለብዎት።"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"በጥሪ ወቅት ለመገናኘት ጽሑፍ ይጠቀሙ"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6294,12 +6260,9 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"ምንም የመተግበሪያ መደብሮች አልነቁም"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"በዚህ መሣሪያ ላይ የነቁ የመተግበሪያ መደብሮች ስለሌሉ የመተግበሪያ መደብር ማጣሪያዎች ለይዘት አይገኙም። የይዘት ማጣሪያዎችን ለማቀናበር ቅንብሮች &gt; መተግበሪያዎች ውስጥ የመተግበሪያ መደብሮችን ዳግም ያንቁ"</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"የመተግበሪያ ገደቦች"</string>
-    <!-- no translation found for supervision_app_limits_summary_with_limits (2501380104548611136) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_no_limits (5577169670592233903) -->
-    <skip />
-    <!-- no translation found for supervision_app_limits_summary_supervision_disabled (4278252082683385033) -->
-    <skip />
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"የመተግበሪያ ገደቦች ተቀናብረዋል"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"ምንም"</string>
+    <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"መተግበሪያዎችን ያግዱ እና ገደቦችን ያቀናብሩ"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"ስም"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"በቅርቡ የተጫነ"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"ዛሬ የጠፋው ጊዜ"</string>
@@ -6312,19 +6275,17 @@
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g><xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"መተግበሪያውን ፍቀድ"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ታግዷል"</string>
+    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
+    <skip />
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ይህ መተግበሪያ አሁን በዚህ መሣሪያ ላይ ታግዷል። መታየት ወይም ጥቅም ላይ መዋል አይችልም።"</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"የጊዜ ገደብ የለም"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"የጊዜ ገደብ ያቀናብሩ (ሰሰ:ደደ)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ይህን መተግበሪያ ካገዱ Android እና ሌሎች መተግበሪያዎች ከእንግዲህ እንደተፈለገው ላይሠሩ ይችላሉ። ያስታውሱ፣ በዚህ መሣሪያ ላይ አስቀድሞ ተጭኖ ስለሚመጣ ይህን መተግበሪያ መሰረዝ አይችሉም። በማገድዎ፣ ይህን መተግበሪያ ያጠፉታል እና በእርስዎ መሣሪያ ላይ ይደብቁታል።"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"መተግበሪያን አግድ"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ይቅር"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"የመተግበሪያ ዝርዝሮች"</string>
-    <!-- no translation found for supervision_app_limit_editor_footer_title (8323748599222347714) -->
-    <skip />
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"በእነዚህ የመተግበሪያ ቅንብሮች ላይ የሚደረጉ ለውጦች የሚተገበሩት በዚህ መሣሪያ ላይ ብቻ ነው"</string>
     <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
     <skip />
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"የድር የይዘት ማጣሪያዎች"</string>
@@ -6517,36 +6478,21 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"ሁሉም"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"ተቆልፏል"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"አልተቆለፈም"</string>
-    <!-- no translation found for app_lock_settings_promo_card_title (4785014001767883098) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pin (1257583652243031903) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_pattern (6554056333573156718) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_password (3340335368932238252) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pin (813977363015222960) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_pattern (1244332508910312593) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_password (5456216086771401074) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pin (8449976070950904940) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_pattern (603544159169341969) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_face_password (5079773605500892352) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pin (6382040289841676545) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_pattern (6164743894232150015) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_fp_face_password (3263877296380108397) -->
-    <skip />
-    <!-- no translation found for app_lock_settings_promo_card_description_missing_lock (6858385596831530929) -->
-    <skip />
-    <!-- no translation found for app_lock_promo_card_action_label (972305205068039309) -->
-    <skip />
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"መተግበሪያዎችዎን ካልተፈቀደ መዳረሻ በፍጥነት ይቆልፉ"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በፒንዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በሥርዓተ ጥለትዎ ደኅንነት ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በይለፍ ቃልዎ ደህንነት ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በጣት አሻራ መክፈቻ ወይም በፒንዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በጣት አሻራ መክፈቻ ወይም በሥርዓተ ጥለትዎ ደኅንነት ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በጣት አሻራ መክፈቻ ወይም በይለፍ ቃልዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በመልክ መክፈቻ ወይም በፒንዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በመልክ መክፈት ወይም በሥርዓተ ጥለትዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በመልክ መክፈቻ ወይም በይለፍ ቃልዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በጣት አሻራ መክፈቻ፣ በመልክ መክፈቻ ወይም በፒንዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በጣት አሻራ መክፈቻ፣ በመልክ መክፈቻ ወይም በሥርዓተ ጥለትዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በጣት አሻራ መክፈቻ፣ በመልክ መክፈቻ ወይም በይለፍ ቃልዎ ይጠብቃል"</string>
+    <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"የመተግበሪያ መቆለፊያ መተግበሪያዎችዎን በእርስዎ ባዮሜትሪክስ ወይም በማያ ገጽ መቆለፊያዎ ደህንነት ይጠብቃል"</string>
+    <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"የመተግበሪያ መቆለፊያ ቅንብሮች"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"የሲም ደኅንነት"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ሲምዎ ከዚህ መሣሪያ ሲወገድ ለመክፈት ፒን መጠየቅ ይችላሉ"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ተመለስ፣ መነሻ፣ የቅርብ ጊዜዎች።"</string>
