@@ -20,6 +20,7 @@ import android.app.Activity
 import android.app.Application
 import android.app.KeyguardManager
 import android.content.Context
+import android.content.ContextWrapper
 import android.content.Intent
 import android.os.Build
 import android.util.Log
@@ -67,8 +68,7 @@ import java.util.concurrent.Executor
  * viewing the screen**. Toggling the App Lock state of an app (either by the user clicking the
  * switch or via background package monitor updates) changes its preference checked state but does
  * not trigger a re-sorting or rebuilding of the list immediately. Re-sorting only occurs when the
- * fragment is restarted (e.g., when navigating away and returning to the page) or on configuration
- * changes (such as screen rotations).
+ * fragment is restarted (e.g., when navigating away and returning to the page).
  */
 class AppLockMainAppListPreferenceController
 @JvmOverloads
@@ -109,6 +109,7 @@ constructor(
     private var permissionReviewLauncher: ActivityResultLauncher<Intent>? = null
     private val displayedApps = mutableListOf<ApplicationsState.AppEntry>()
     internal var pendingPackageToEnableAppLock: String? = null
+    internal var initialPackageOrder: List<String>? = null
 
     override fun getAvailabilityStatus(): Int = AVAILABLE_UNSEARCHABLE
 
@@ -145,7 +146,15 @@ constructor(
             Lifecycle.Event.ON_STOP -> {
                 logDebug("onStateChanged: ON_STOP")
                 unregisterPackageMonitor()
-                synchronized(displayedApps) { displayedApps.clear() }
+                var activityContext = mContext
+                while (activityContext is ContextWrapper && activityContext !is Activity) {
+                    activityContext = activityContext.baseContext
+                }
+                val activity = activityContext as? Activity
+                val isChangingConfig = activity?.isChangingConfigurations ?: false
+                if (!isChangingConfig) {
+                    synchronized(displayedApps) { displayedApps.clear() }
+                }
             }
             Lifecycle.Event.ON_DESTROY -> {
                 appPreferences.clear()
@@ -155,6 +164,11 @@ constructor(
             }
             else -> {}
         }
+    }
+
+    /** Returns the ordered list of package names currently displayed in the UI cache. */
+    fun getDisplayedPackageOrder(): List<String> {
+        return synchronized(displayedApps) { displayedApps.mapNotNull { it.info?.packageName } }
     }
 
     /**
@@ -248,6 +262,26 @@ constructor(
             return refreshDisplayedApps(apps)
         }
 
+        // If restoring from a configuration change (e.g., rotation), reconstruct displayedApps
+        // matching the exact pre-rotation order to maintain visual stability.
+        val restoredOrder = initialPackageOrder
+        if (restoredOrder != null && apps.isNotEmpty()) {
+            val appsByPackageName = apps.associateBy { it.info?.packageName }
+            val restoredApps =
+                restoredOrder
+                    .mapNotNull { appsByPackageName[it] }
+                    .filter { it.info?.isAppLockSupported == true }
+            if (restoredApps.isNotEmpty()) {
+                synchronized(displayedApps) {
+                    displayedApps.clear()
+                    displayedApps.addAll(restoredApps)
+                }
+                initialPackageOrder = null
+                return restoredApps
+            }
+            initialPackageOrder = null
+        }
+
         // Step 1: Load recently used apps stats to build a usage map
         val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
         recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
@@ -309,20 +343,25 @@ constructor(
     private fun displayAppsAndShowCategory(
         appsList: List<ApplicationsState.AppEntry>,
         totalAppCount: Int,
+        shouldSyncState: Boolean = false,
     ) {
         hideUi()
         if (!isDeviceSecure) {
             logDebug("displayAppsAndShowCategory: device is insecure, skipping display")
             return
         }
-        bindAppPreferences(appsList, totalAppCount)
+        bindAppPreferences(appsList, totalAppCount, shouldSyncState)
         val isEmpty = appsList.isEmpty()
         zeroStatePref?.isVisible = isEmpty
         appsCategory?.isVisible = !isEmpty
     }
 
     @MainThread
-    private fun bindAppPreferences(apps: List<ApplicationsState.AppEntry>, totalAppCount: Int) {
+    private fun bindAppPreferences(
+        apps: List<ApplicationsState.AppEntry>,
+        totalAppCount: Int,
+        shouldSyncState: Boolean = false,
+    ) {
         val category = appsCategory ?: return
 
         // Step 1: Remove obsolete preferences from the category or clear the category container if
@@ -352,7 +391,7 @@ constructor(
         // For preferences already in the category, addPreference() acts as an efficient no-op.
         var showAppsCount = 0
         for (app in apps) {
-            val pref = getOrCreateAppPreference(app, order = showAppsCount++)
+            val pref = getOrCreateAppPreference(app, order = showAppsCount++, shouldSyncState)
             category.addPreference(pref)
         }
 
@@ -378,6 +417,7 @@ constructor(
     private fun getOrCreateAppPreference(
         entry: ApplicationsState.AppEntry,
         order: Int,
+        shouldSyncState: Boolean = false,
     ): SwitchPreferenceCompat {
         val packageName = entry.info.packageName
         val key = getAppLockPreferenceKey(packageName)
@@ -387,7 +427,6 @@ constructor(
             pref =
                 SwitchPreferenceCompat(mContext).apply {
                     this.key = key
-                    this.title = entry.label
                     // Only initialize isChecked on first creation. Subsequent state changes are
                     // actively managed by PackageMonitor and onPermissionReviewResult.
                     this.isChecked = entry.info.isAppLockEnabled
@@ -396,9 +435,16 @@ constructor(
                     }
                 }
             appPreferences[key] = pref
+        } else if (shouldSyncState) {
+            // When returning to the page, synchronize the cached preference switch state
+            // with the actual system state to prevent displaying stale states.
+            if (pref.isChecked != entry.info.isAppLockEnabled) {
+                pref.isChecked = entry.info.isAppLockEnabled
+            }
         }
 
-        // Bind badged app icon.
+        // Bind app title and badged icon.
+        pref.title = entry.label
         pref.icon = Utils.getBadgedIcon(mContext, entry.info)
 
         // Update the visual order.
@@ -529,10 +575,11 @@ constructor(
                 return
             }
             backgroundExecutor.execute {
+                val isFreshLoad = synchronized(displayedApps) { displayedApps.isEmpty() }
                 val displayApps = loadAndFilterApps(apps ?: emptyList())
                 val totalAppCount = apps?.size ?: 0
                 ThreadUtils.postOnMainThread {
-                    displayAppsAndShowCategory(displayApps, totalAppCount)
+                    displayAppsAndShowCategory(displayApps, totalAppCount, isFreshLoad)
                 }
             }
         }

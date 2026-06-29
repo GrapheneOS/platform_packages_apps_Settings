@@ -27,6 +27,7 @@ import android.os.UserManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.loader.app.LoaderManager;
 import androidx.loader.content.Loader;
@@ -62,8 +63,10 @@ public class AppBatteryPreferenceController extends BasePreferenceController
     @VisibleForTesting
     BatteryUtils mBatteryUtils;
     @VisibleForTesting
+    @Nullable
     BatteryUsageStats mBatteryUsageStats;
     @VisibleForTesting
+    @Nullable
     UidBatteryConsumer mUidBatteryConsumer;
     @VisibleForTesting
     BatteryDiffEntry mBatteryDiffEntry;
@@ -269,6 +272,7 @@ public class AppBatteryPreferenceController extends BasePreferenceController
                 Log.e(TAG, "BatteryUsageStats.close() failed", e);
             } finally {
                 mBatteryUsageStats = null;
+                mUidBatteryConsumer = null;
             }
         }
     }

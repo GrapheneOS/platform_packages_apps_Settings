@@ -26,6 +26,7 @@ import android.util.Log;
 
 import androidx.annotation.Nullable;
 
+import com.android.settings.bluetooth.Utils;
 import com.android.settings.slices.SliceBackgroundWorker;
 import com.android.settingslib.bluetooth.BluetoothCallback;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
@@ -134,6 +135,9 @@ public class BluetoothUpdateWorker extends SliceBackgroundWorker implements Blue
                 sLocalBluetoothManager = getLocalBtManager();
                 Log.d(TAG, "LoadBtManagerHandler took " + (System.currentTimeMillis() - startTime)
                         + " ms");
+                if (mWorker != null) {
+                    mWorker.notifySliceChange();
+                }
             };
         }
 
@@ -141,13 +145,7 @@ public class BluetoothUpdateWorker extends SliceBackgroundWorker implements Blue
             if (sLocalBluetoothManager != null) {
                 return sLocalBluetoothManager;
             }
-            return LocalBluetoothManager.getInstance(mContext,
-                    (context, btManager) -> {
-                        if (mWorker != null) {
-                            // notify change if the worker is ready
-                            mWorker.notifySliceChange();
-                        }
-                    });
+            return Utils.getLocalBtManager(mContext);
         }
 
         private void startLoadingBtManager() {

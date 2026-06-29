@@ -121,10 +121,9 @@ class PrivacyControlsFragmentTest {
 
             onView(isRoot()).perform(swipeUp())
             if (
-                com.android.text.flags.Flags.splitShowPasswordsToTouchAndPhysical() &&
-                    CompatChanges.isChangeEnabled(
-                        ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL
-                    )
+                CompatChanges.isChangeEnabled(
+                    ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL
+                )
             ) {
                 onView(withText(mApplication.getString(R.string.show_secrets_touch_summary)))
                     .check(matches(isDisplayed()))

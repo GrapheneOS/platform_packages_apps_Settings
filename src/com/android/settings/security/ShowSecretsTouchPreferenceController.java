@@ -25,7 +25,6 @@ import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
-import com.android.text.flags.Flags;
 
 public class ShowSecretsTouchPreferenceController extends TogglePreferenceController {
 
@@ -43,8 +42,12 @@ public class ShowSecretsTouchPreferenceController extends TogglePreferenceContro
     @Override
     public boolean setChecked(boolean isChecked) {
         ShowSecretsSetting.setShouldShowTouchInput(mContext, isChecked);
-        // Also set the legacy setting for apps targeting older SDKs as this is/was closely
-        // related to what is now the touch setting.
+        // TODO(b/481616855): Also set the legacy setting for apps targeting older SDKs as this
+        // is/was closely related to what is now the touch setting. This legacy fallback and
+        // areSplitSettingsEnabled() should be removed once the AOSP minimum supported target SDK
+        // baseline (android.os.Build.VERSION.MIN_SUPPORTED_TARGET_SDK_INT /
+        // RELEASE_PLATFORM_MIN_SUPPORTED_TARGET_SDK_VERSION) moves past version 37
+        // (android.os.Build.VERSION_CODES.CINNAMON_BUN).
         Settings.System.putInt(
                 mContext.getContentResolver(),
                 Settings.System.TEXT_SHOW_PASSWORD,
@@ -64,9 +67,8 @@ public class ShowSecretsTouchPreferenceController extends TogglePreferenceContro
 
     @VisibleForTesting
     boolean areSplitSettingsEnabled() {
-        return Flags.splitShowPasswordsToTouchAndPhysical()
-                && CompatChanges.isChangeEnabled(
-                        ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL);
+        return CompatChanges.isChangeEnabled(
+                ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL);
     }
 
     @Override

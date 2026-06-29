@@ -13,7 +13,7 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Strings for Dialog yes button -->
     <string name="yes">"Yes"</string>
     <!-- Strings for Dialog no button -->
@@ -7706,10 +7706,11 @@
         the app <xliff:g id="app_name">%1$s</xliff:g> to perform the
         following operations:</string>
     <!-- Warning message about policies a SUPERVISION role holder can use -->
-    <string name="supervision_role_holder_warning">This device will be managed and monitored by
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent">This device will be managed and monitored by
         <xliff:g id="app_name" example="Example Supervisor">%1$s</xliff:g>.
         \n\n<xliff:g id="app_name" example="Example Supervisor">%1$s</xliff:g> will be able to
         manage parental controls settings, such as app blocking and content restrictions.</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent"><xliff:g id="app_name" example="Example Supervisor">%1$s</xliff:g> will help manage this device and have access to parental controls settings like app and device usage, app blocking, and content restrictions</string>
     <!-- Simplified device admin warning message [CHAR LIMIT=NONE]-->
     <string name="device_admin_warning_simplified">This device will be managed and monitored by
         <xliff:g id="app_name" example="Example Supervisor">%1$s</xliff:g>.</string>

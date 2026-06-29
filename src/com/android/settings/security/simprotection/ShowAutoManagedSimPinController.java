@@ -20,20 +20,23 @@ import static com.google.common.base.Preconditions.checkNotNull;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
-import android.os.OutcomeReceiver;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
-import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
+import androidx.lifecycle.LifecycleOwner;
+import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.security.simprotection.model.ActionRequest;
+import com.android.settings.security.simprotection.model.ShowAutoManagedSimPinViewModel;
+import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 
 /**
  * Controller for showing the automatically-generated SIM PIN. Ensures that the user is
@@ -45,7 +48,6 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
     // The tag used for the DialogFragment's showNow method.
     private static final String FRAGMENT_TAG = "PinShow";
 
-    private TelephonyManager mTelephonyManager;
     private SubscriptionManager mSubscriptionManager;
 
     private int mSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
@@ -57,10 +59,12 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
 
     private AutoManagedSimPinHelper mAutoManagedSimPinHelper;
 
+    @Nullable private String mRequestKey;
+    @Nullable private ShowAutoManagedSimPinViewModel mViewModel;
+
     public ShowAutoManagedSimPinController(
             @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
-        mTelephonyManager = context.getSystemService(TelephonyManager.class);
         mSubscriptionManager = context.getSystemService(SubscriptionManager.class);
         mAutoManagedSimPinHelper = new AutoManagedSimPinHelper(mContext);
     }
@@ -101,7 +105,9 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
 
     @Override
     public boolean onPreferenceClick(@NonNull Preference preference) {
-        showAuthenticationDialog();
+        if (mViewModel != null) {
+            mViewModel.startFlow();
+        }
         return true;
     }
 
@@ -110,15 +116,50 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
         mSlotIndex = slotIndex;
         mSubId = mAutoManagedSimPinHelper.getSubscriptionIdForSlot(slotIndex);
         mFragment = fragment;
+        mRequestKey = getClass().getSimpleName() + "_" + getPreferenceKey() + "_" + slotIndex;
     }
 
-    /**
-     * Shows the authentication dialog (and if successful, the PIN).
-     */
+    /** Obtains the view model for use, recommended to be called during onCreate. */
+    public void obtainViewModel() {
+        if (mFragment != null && mRequestKey != null) {
+            mViewModel =
+                    new ViewModelProvider(mFragment)
+                            .get(mRequestKey, ShowAutoManagedSimPinViewModel.class);
+        }
+    }
+
+    /** Attaches observers to the ViewModel state. Called from the Fragment's onViewCreated. */
+    public void setupObservers(LifecycleOwner viewLifecycleOwner) {
+        if (mViewModel == null) {
+            return;
+        }
+        mViewModel.getActionRequest().observe(viewLifecycleOwner, this::handleActionRequest);
+    }
+
+    private void handleActionRequest(@Nullable SimPinViewModelEvent<ActionRequest> event) {
+        if (event == null || mViewModel == null) {
+            return;
+        }
+        ActionRequest request = event.getContentIfNotHandled();
+        if (request == null) {
+            return;
+        }
+
+        switch (request) {
+            case ActionRequest.PromptBiometrics biometrics -> showAuthenticationDialog();
+            case ActionRequest.ShowGeneratedPin showGeneratedPin ->
+                    showPinDialogInternal(showGeneratedPin.getGeneratedPin());
+            case ActionRequest.ShowFetchPinErrorDialog error -> showPinDialogInternal(null);
+            default -> Log.e(TAG, "Unknown action request received");
+        }
+    }
+
+    /** Shows the authentication dialog (and if successful, the PIN). */
     public void showPinDialog(int subId) {
-        // TODO(b/496115785): Use setter when it's implemented.
         mSubId = subId;
-        showAuthenticationDialog();
+        if (mViewModel != null) {
+            mViewModel.startFlow();
+        }
     }
 
     private void showAuthenticationDialog() {
@@ -132,7 +173,9 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
                     public void onAuthenticationSucceeded(
                             BiometricPrompt.AuthenticationResult result) {
                         Log.d(TAG, "Authentication succeeded, asking for PIN.");
-                        getPlatformManagedPin();
+                        if (mViewModel != null) {
+                            mViewModel.handleAuthenticationSuccess(mSubId);
+                        }
                     }
 
                     @Override
@@ -156,46 +199,20 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
         return displayName != null ? displayName.toString() : "";
     }
 
-    private class GetAutoManagedPinReceiver
-            implements OutcomeReceiver<String, TelephonyManager.SimAutoPinManagementException> {
-        private GetAutoManagedPinReceiver() {}
-
-        @Override
-        public void onResult(String result) {
-            String title = mContext.getString(
-                    R.string.sim_view_platform_managed_pin_title, getCarrierName());
-            String message = mContext.getString(
-                    R.string.sim_view_platform_managed_pin_value, result);
-            DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(title, message, result, mSubId);
-
-            if (mFragment != null) {
-                df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
-            }
+    private void showPinDialogInternal(@Nullable String pin) {
+        if (mFragment == null) {
+            return;
         }
-
-        @Override
-        public void onError(@NonNull TelephonyManager.SimAutoPinManagementException error) {
-            Log.w(TAG, "Failure getting PIN: " + error);
-
-            String title = mContext.getString(
-                    R.string.sim_view_platform_managed_pin_title, getCarrierName());
-            String message = mContext.getString(R.string.sim_platform_managed_pin_failure);
-            DisplaySimPinDialogFragment df =
-                    DisplaySimPinDialogFragment.newInstance(
-                            title, message, /* pin= */ null, mSubId);
-            if (mFragment != null) {
-                df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
-            }
-
-            OutcomeReceiver.super.onError(error);
+        String title =
+                mContext.getString(R.string.sim_view_platform_managed_pin_title, getCarrierName());
+        String message;
+        if (pin != null) {
+            message = mContext.getString(R.string.sim_view_platform_managed_pin_value, pin);
+        } else {
+            message = mContext.getString(R.string.sim_platform_managed_pin_failure);
         }
-    }
-
-    private void getPlatformManagedPin() {
-        mTelephonyManager
-                .createForSubscriptionId(mSubId)
-                .getAutoManagedPinForSim(
-                        mContext.getMainExecutor(), new GetAutoManagedPinReceiver());
+        DisplaySimPinDialogFragment df =
+                DisplaySimPinDialogFragment.newInstance(title, message, pin, mSubId);
+        df.showNow(mFragment.getChildFragmentManager(), FRAGMENT_TAG);
     }
 }
