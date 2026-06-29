@@ -177,6 +177,9 @@ class AppLockFragment : DashboardFragment() {
             outState.putBoolean(KEY_IS_AUTHED, true)
         }
         savePendingPackageForAppListController(outState)
+        if (isChangingConfig) {
+            saveDisplayedPackageOrderForAppListController(outState)
+        }
     }
 
     override fun onStart() {
@@ -558,6 +561,8 @@ class AppLockFragment : DashboardFragment() {
         if (savedInstanceState != null) {
             controller?.pendingPackageToEnableAppLock =
                 savedInstanceState.getString(KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK)
+            controller?.initialPackageOrder =
+                savedInstanceState.getStringArrayList(KEY_DISPLAYED_PACKAGE_ORDER)
         }
     }
 
@@ -569,6 +574,17 @@ class AppLockFragment : DashboardFragment() {
         val controller = use(AppLockMainAppListPreferenceController::class.java)
         controller?.pendingPackageToEnableAppLock?.let {
             outState.putString(KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK, it)
+        }
+    }
+
+    /**
+     * Persists the currently displayed package order in the [outState] bundle, ensuring the visual
+     * order remains stable across configuration changes like screen rotation.
+     */
+    private fun saveDisplayedPackageOrderForAppListController(outState: Bundle) {
+        val controller = use(AppLockMainAppListPreferenceController::class.java)
+        controller?.getDisplayedPackageOrder()?.let {
+            outState.putStringArrayList(KEY_DISPLAYED_PACKAGE_ORDER, ArrayList(it))
         }
     }
 
@@ -616,6 +632,9 @@ class AppLockFragment : DashboardFragment() {
          */
         private const val KEY_PENDING_PACKAGE_TO_ENABLE_APP_LOCK =
             "pending_package_to_enable_app_lock"
+
+        /** Key used to persist the package order of the app list across configuration changes. */
+        private const val KEY_DISPLAYED_PACKAGE_ORDER = "displayed_package_order"
 
         @JvmField
         val SEARCH_INDEX_DATA_PROVIDER =
