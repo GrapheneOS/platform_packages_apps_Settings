@@ -17,7 +17,6 @@
 package com.android.settings.wifi.tether;
 
 import static android.app.admin.flags.Flags.policyStreamlining;
-import static android.app.admin.flags.Flags.policyStreamliningSubscriptions;
 import static android.app.admin.flags.Flags.policyStreamliningWifiTetheringMinimumSecurityLevel;
 
 import android.content.Context;
@@ -108,7 +107,6 @@ public class WifiTetherSecurityPreferenceController extends WifiTetherBasePrefer
         }
 
         if (policyStreamlining()
-                && policyStreamliningSubscriptions()
                 && policyStreamliningWifiTetheringMinimumSecurityLevel()) {
             for (Map.Entry<Integer, String> entry : mSecurityMap.entrySet()) {
                 int secType = entry.getKey();
