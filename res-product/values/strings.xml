@@ -1055,13 +1055,13 @@
     <!-- Body of dialog shown before user limits mobile data usage. [CHAR LIMIT=NONE] -->
     <string name="data_usage_limit_dialog_mobile" product="desktop">Your device will turn off mobile data once it reaches the limit you set.\n\nSince data usage is measured by your device, and your carrier may account for usage differently, consider setting a conservative limit.</string>
     <!-- User settings screen footer text [CHAR LIMIT=NONE] -->
-    <string name="user_settings_footer_text" product="device">Share your device by adding new users. Each user has a personal space on your device for custom Home screens, accounts, apps, settings, and more.</string>
+    <string name="user_settings_footer_text" product="device">Share your device by adding new users. Each user has a personal space on your device for custom home screens, accounts, apps, settings, and more.</string>
     <!-- User settings screen footer text [CHAR LIMIT=NONE] -->
-    <string name="user_settings_footer_text" product="tablet">Share your tablet by adding new users. Each user has a personal space on your tablet for custom Home screens, accounts, apps, settings, and more.</string>
+    <string name="user_settings_footer_text" product="tablet">Share your tablet by adding new users. Each user has a personal space on your tablet for custom home screens, accounts, apps, settings, and more.</string>
     <!-- User settings screen footer text [CHAR LIMIT=NONE] -->
-    <string name="user_settings_footer_text" product="default">Share your phone by adding new users. Each user has a personal space on your phone for custom Home screens, accounts, apps, settings, and more.</string>
+    <string name="user_settings_footer_text" product="default">Share your phone by adding new users. Each user has a personal space on your phone for custom home screens, accounts, apps, settings, and more.</string>
     <!-- User settings screen footer text [CHAR LIMIT=NONE] -->
-    <string name="user_settings_footer_text" product="desktop">Share your device by adding new users. Each user has a personal space on your device for custom Home screens, accounts, apps, settings, and more.</string>
+    <string name="user_settings_footer_text" product="desktop">Share your device by adding new users. Each user has a personal space on your device for custom home screens, accounts, apps, settings, and more.</string>
     <!-- Message to secondary users that only owner can manage users [CHAR LIMIT=none] -->
     <string name="user_cannot_manage_message" product="tablet">Only the tablet\u2019s owner can manage users.</string>
     <!-- Message to secondary users that only owner can manage users [CHAR LIMIT=none] -->
