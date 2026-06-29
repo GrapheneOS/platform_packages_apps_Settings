@@ -90,6 +90,7 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
         use(ManualSimProtectionModePreferenceController.class).obtainViewModel();
         use(AutomaticSimProtectionModePreferenceController.class).obtainViewModel();
         use(ChangeSimPinPreferenceController.class).obtainViewModel();
+        use(ShowAutoManagedSimPinController.class).obtainViewModel();
 
         updateSubscriptionTitle();
 
@@ -104,8 +105,10 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
             return;
         }
 
-        int subId = args.getInt(android.provider.Settings.EXTRA_SUB_ID,
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        int subId =
+                args.getInt(
+                        android.provider.Settings.EXTRA_SUB_ID,
+                        SubscriptionManager.INVALID_SUBSCRIPTION_ID);
         if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             return;
         }
@@ -123,6 +126,7 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
                 .setupObservers(getViewLifecycleOwner());
         use(AutomaticSimProtectionModePreferenceController.class)
                 .setupObservers(getViewLifecycleOwner());
+        use(ShowAutoManagedSimPinController.class).setupObservers(getViewLifecycleOwner());
     }
 
     @Override
