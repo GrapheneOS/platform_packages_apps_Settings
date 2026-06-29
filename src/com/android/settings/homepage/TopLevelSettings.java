@@ -33,6 +33,7 @@ import android.view.ViewGroup;
 import android.view.WindowInsets;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.fragment.app.Fragment;
 import androidx.preference.Preference;
@@ -294,15 +295,16 @@ public class TopLevelSettings extends DashboardFragment implements SplitLayoutLi
     }
 
     /** Highlight a preference with specified preference key */
-    public void setHighlightPreferenceKey(String prefKey) {
+    public void setHighlightPreferenceKey(@Nullable String prefKey) {
         SupportFeatureProvider supportFeatureProvider =
                 FeatureFactory.getFeatureFactory().getSupportFeatureProvider();
-        // Skip Support unless it is two-pane.
-        if (mHighlightMixin != null
-                && (!TextUtils.equals(prefKey, PREF_KEY_SUPPORT)
-                        || (supportFeatureProvider != null
-                                && supportFeatureProvider.isSupportTwoPane(getContext())))) {
-            mHighlightMixin.setHighlightPreferenceKey(prefKey);
+        if (mHighlightMixin != null) {
+            // Skip Support unless it is two-pane.
+            boolean shouldClearHighlight = TextUtils.equals(prefKey, PREF_KEY_SUPPORT)
+                    && (supportFeatureProvider == null
+                            || !supportFeatureProvider.isSupportTwoPane(getContext()));
+
+            mHighlightMixin.setHighlightPreferenceKey(shouldClearHighlight ? null : prefKey);
         }
     }
 
