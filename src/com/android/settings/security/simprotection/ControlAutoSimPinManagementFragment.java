@@ -69,6 +69,19 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
             mSlotIndex = args.getInt("slot_index", 0);
         }
 
+        getLifecycle()
+                .addObserver(
+                        new SimStateChangeObserver<>(
+                                context,
+                                /* stateSupplier= */ () ->
+                                        mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
+                                                mSlotIndex),
+                                /* onStateChangedAction= */ () -> {
+                                    if (getActivity() != null && !getActivity().isFinishing()) {
+                                        getActivity().finish();
+                                    }
+                                }));
+
         ManualSimProtectionModePreferenceController manualController =
                 use(ManualSimProtectionModePreferenceController.class);
         AutomaticSimProtectionModePreferenceController automaticController =
@@ -104,8 +117,10 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
             return;
         }
 
-        int subId = args.getInt(android.provider.Settings.EXTRA_SUB_ID,
-                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+        int subId =
+                args.getInt(
+                        android.provider.Settings.EXTRA_SUB_ID,
+                        SubscriptionManager.INVALID_SUBSCRIPTION_ID);
         if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             return;
         }

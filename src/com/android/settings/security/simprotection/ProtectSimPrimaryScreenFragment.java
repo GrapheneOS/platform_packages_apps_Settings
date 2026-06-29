@@ -33,6 +33,8 @@ import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.network.telephony.ConvertToEsimPreferenceController;
 
+import com.google.common.collect.ImmutableList;
+
 import java.util.List;
 
 /**
@@ -72,6 +74,22 @@ public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
         super.onAttach(context);
 
         mAutoManagedSimPinHelper = autoManagedSimPinHelper;
+
+        getLifecycle()
+                .addObserver(
+                        new SimStateChangeObserver<>(
+                                context,
+                                /* stateSupplier= */ () ->
+                                        ImmutableList.of(
+                                                mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
+                                                        0),
+                                                mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
+                                                        1)),
+                                /* onStateChangedAction= */ () -> {
+                                    if (getActivity() != null && !getActivity().isFinishing()) {
+                                        getActivity().finish();
+                                    }
+                                }));
 
         mControllers = useAll(SimPinProtectionToggleController.class);
         for (SimPinProtectionToggleController controller : mControllers) {
