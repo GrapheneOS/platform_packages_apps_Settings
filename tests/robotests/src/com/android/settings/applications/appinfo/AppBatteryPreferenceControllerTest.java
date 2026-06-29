@@ -222,4 +222,16 @@ public class AppBatteryPreferenceControllerTest {
 
         verify(mLoaderManager).destroyLoader(AppInfoDashboardFragment.LOADER_BATTERY_USAGE_STATS);
     }
+
+    @Test
+    public void onPause_shouldClearBatteryStatsAndUidBatteryConsumer() {
+        mController.mBatteryUsageStats = mBatteryUsageStats;
+        mController.mUidBatteryConsumer = mUidBatteryConsumer;
+        doReturn(mLoaderManager).when(mFragment).getLoaderManager();
+
+        mController.onPause();
+
+        assertThat(mController.mBatteryUsageStats).isNull();
+        assertThat(mController.mUidBatteryConsumer).isNull();
+    }
 }
