@@ -285,7 +285,7 @@ class IllustrationItemTest {
 
     @Test
     fun playLottieAnimationWithUri_verifyFailureListener() {
-        val imageUri = Uri.parse("content://test")
+        val imageUri = Uri.parse("content://test/lottie.json")
         rootView =
             setupMockLottieAnimationView<AnimatedVectorDrawable>(
                 context,
