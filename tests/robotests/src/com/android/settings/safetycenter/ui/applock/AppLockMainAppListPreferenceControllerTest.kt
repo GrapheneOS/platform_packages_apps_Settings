@@ -1095,8 +1095,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun displayApps_withInitialPackageOrderRestored_restoresExactPreRotationOrder() {
-        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
-        setupMockAppsABCDForSortingTest(capturedPrefs)
+        val capturedPrefs = setupMockAppsABCDForSortingTest()
 
         // Simulate re-sorting after rotation.
         val appD = assertNotNull(mAllMockApps.find { it.info.packageName == TEST_PKG_D })
@@ -1124,8 +1123,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun displayApps_withRestoredOrderUnmatchedApps_clearsInitialPackageOrderAndFallsBack() {
-        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
-        setupMockAppsABCDForSortingTest(capturedPrefs)
+        val capturedPrefs = setupMockAppsABCDForSortingTest()
 
         // Clear displayedApps cache by simulating leaving the page.
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
@@ -1293,8 +1291,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onStop_isChangingConfigurations_doesNotClearDisplayedAppsCache() {
-        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
-        setupMockAppsABCDForSortingTest(capturedPrefs)
+        val capturedPrefs = setupMockAppsABCDForSortingTest()
 
         // Stub the activity to simulate that it is undergoing a configuration change.
         doReturn(true).whenever(mContext as FragmentActivity).isChangingConfigurations
@@ -1326,8 +1323,7 @@ class AppLockMainAppListPreferenceControllerTest {
         wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_START)
         wrappedController.onStateChanged(lifecycleOwner, Lifecycle.Event.ON_RESUME)
 
-        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
-        setupMockAppsABCDForSortingTest(capturedPrefs)
+        val capturedPrefs = setupMockAppsABCDForSortingTest()
 
         // Stub the activity to simulate that it is undergoing a configuration change.
         doReturn(true).whenever(mContext as FragmentActivity).isChangingConfigurations
@@ -1343,8 +1339,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun onStop_notChangingConfigurations_clearsDisplayedAppsCache() {
-        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
-        setupMockAppsABCDForSortingTest(capturedPrefs)
+        val capturedPrefs = setupMockAppsABCDForSortingTest()
 
         doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
 
@@ -1355,8 +1350,7 @@ class AppLockMainAppListPreferenceControllerTest {
 
     @Test
     fun getDisplayedPackageOrder_returnsCorrectOrderedPackageNames() {
-        val capturedPrefs = mutableListOf<SwitchPreferenceCompat>()
-        setupMockAppsABCDForSortingTest(capturedPrefs)
+        val capturedPrefs = setupMockAppsABCDForSortingTest()
 
         // Verify getDisplayedPackageOrder returns the correct order matching the initial display.
         assertThat(mController.getDisplayedPackageOrder())
