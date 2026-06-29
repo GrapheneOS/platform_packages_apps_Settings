@@ -25,7 +25,6 @@ import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
 import com.android.settings.core.TogglePreferenceController;
-import com.android.text.flags.Flags;
 
 public class ShowPasswordPreferenceController extends TogglePreferenceController {
 
@@ -59,9 +58,8 @@ public class ShowPasswordPreferenceController extends TogglePreferenceController
 
     @VisibleForTesting
     boolean areSplitSettingsEnabled() {
-        return Flags.splitShowPasswordsToTouchAndPhysical()
-                && CompatChanges.isChangeEnabled(
-                        ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL);
+        return CompatChanges.isChangeEnabled(
+                ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL);
     }
 
     @Override
