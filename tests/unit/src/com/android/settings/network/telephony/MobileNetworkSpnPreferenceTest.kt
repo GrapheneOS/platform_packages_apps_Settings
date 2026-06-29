@@ -18,18 +18,30 @@ package com.android.settings.network.telephony
 
 import android.content.ContextWrapper
 import android.os.UserManager
+import android.telephony.SubscriptionInfo
+import android.telephony.SubscriptionManager
 import android.telephony.TelephonyManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.network.SubscriptionUtil
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.runBlocking
+import org.junit.After
 import org.junit.Before
 import org.junit.Test
+import org.mockito.kotlin.any
+import org.mockito.kotlin.argumentCaptor
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 
 class MobileNetworkSpnPreferenceTest {
     private val mockUserManager = mock<UserManager>()
     private val mockTelephonyManager = mock<TelephonyManager>()
+
+    private val mockSubscriptionManager = mock<SubscriptionManager>()
 
     private val context =
         object : ContextWrapper(ApplicationProvider.getApplicationContext()) {
@@ -39,6 +51,7 @@ class MobileNetworkSpnPreferenceTest {
                 when (name) {
                     getSystemServiceName(UserManager::class.java) -> mockUserManager
                     getSystemServiceName(TelephonyManager::class.java) -> mockTelephonyManager
+                    getSystemServiceName(SubscriptionManager::class.java) -> mockSubscriptionManager
                     else -> super.getSystemService(name)
                 }
         }
@@ -52,7 +65,12 @@ class MobileNetworkSpnPreferenceTest {
             on { isDataCapable } doReturn true
             on { isDeviceVoiceCapable } doReturn true
         }
-        preference = MobileNetworkSpnPreference(context, 0)
+        preference = MobileNetworkSpnPreference(context, SUB_ID)
+    }
+
+    @After
+    fun tearDown() {
+        SubscriptionUtil.setActiveSubscriptionsForTesting(null)
     }
 
     @Test
@@ -64,7 +82,7 @@ class MobileNetworkSpnPreferenceTest {
     fun isAvailable_isNotAdminUser_returnFalse() {
         mockUserManager.stub { on { isAdminUser } doReturn false }
 
-        preference = MobileNetworkSpnPreference(context, 0)
+        preference = MobileNetworkSpnPreference(context, SUB_ID)
 
         assertThat(preference.isAvailable(context)).isFalse()
     }
@@ -76,10 +94,80 @@ class MobileNetworkSpnPreferenceTest {
             on { isDeviceVoiceCapable } doReturn false
         }
 
-        preference = MobileNetworkSpnPreference(context, 0)
+        preference = MobileNetworkSpnPreference(context, SUB_ID)
 
         assertThat(preference.isAvailable(context)).isFalse()
     }
 
-    // ToDo: Add test cases for getSummary.
+    @Test
+    fun getSummary_returnsCarrierName() {
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID)
+                    setCarrierName(CARRIER_NAME)
+                }
+                .build()
+        SubscriptionUtil.setActiveSubscriptionsForTesting(listOf(subInfo))
+
+        preference = MobileNetworkSpnPreference(context, SUB_ID)
+
+        assertThat(preference.getSummary(context)).isEqualTo(CARRIER_NAME)
+    }
+
+    @Test
+    fun onStart_subscriptionChanged_notifiesChange() = runBlocking {
+        val subInfo1 =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID)
+                    setCarrierName(CARRIER_NAME)
+                }
+                .build()
+        val subInfo2 =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID)
+                    setCarrierName(NEW_CARRIER_NAME)
+                }
+                .build()
+
+        // Initial state
+        SubscriptionUtil.setActiveSubscriptionsForTesting(listOf(subInfo1))
+
+        preference = MobileNetworkSpnPreference(context, SUB_ID)
+        assertThat(preference.getSummary(context)).isEqualTo(CARRIER_NAME)
+
+        val testScope = this
+        val mockLifecycleContext =
+            mock<PreferenceLifecycleContext> { on { lifecycleScope } doReturn testScope }
+
+        // Capture the listener
+        val listenerCaptor = argumentCaptor<SubscriptionManager.OnSubscriptionsChangedListener>()
+        verify(mockSubscriptionManager)
+            .addOnSubscriptionsChangedListener(any(), listenerCaptor.capture())
+
+        // Start the preference
+        preference.onStart(mockLifecycleContext)
+
+        // Change the active subscriptions
+        SubscriptionUtil.setActiveSubscriptionsForTesting(listOf(subInfo2))
+
+        // Trigger the listener
+        listenerCaptor.firstValue.onSubscriptionsChanged()
+
+        // Wait for the flow to collect and process
+        delay(100)
+
+        assertThat(preference.getSummary(context)).isEqualTo(NEW_CARRIER_NAME)
+        verify(mockLifecycleContext).notifyPreferenceChange(MobileNetworkSpnPreference.KEY)
+
+        preference.onStop(mockLifecycleContext)
+    }
+
+    private companion object {
+        const val SUB_ID = 1
+        const val CARRIER_NAME = "Test Carrier"
+        const val NEW_CARRIER_NAME = "New Test Carrier"
+    }
 }
