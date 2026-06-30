@@ -19,6 +19,7 @@ package com.android.settings.safetycenter.ui.applock
 import android.app.Application
 import android.app.KeyguardManager
 import android.app.settings.SettingsEnums
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
@@ -55,7 +56,10 @@ import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
+import com.android.settings.SettingsActivity
 import com.android.settings.TestUtils
+import com.android.settings.biometrics.BiometricEnrollActivity
+import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment
 import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.SettingsShadowResources
@@ -526,6 +530,52 @@ class AppLockFragmentTest {
                     ),
                 )
             )
+        }
+    }
+
+    @Test
+    fun launch_deviceInsecure_missingLskfBannerPositiveClick_whenBiometricEnrollThrows_fallsBack() {
+        val biometricEnrollComponent =
+            ComponentName(application.packageName, BiometricEnrollActivity::class.java.name)
+        val originalBiometricEnrollEnabledState =
+            application.packageManager.getComponentEnabledSetting(biometricEnrollComponent)
+        shadowOf(application).checkActivities(true)
+        try {
+            shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+            ShadowAppLockAuthHelper.reset()
+
+            // Disable BiometricEnrollActivity to trigger ActivityNotFoundException in
+            // AppLockFragment.
+            application.packageManager.setComponentEnabledSetting(
+                biometricEnrollComponent,
+                PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                PackageManager.DONT_KILL_APP,
+            )
+
+            runTest { fragment ->
+                fragment.assertMissingLskfBanner(/* shown= */ true)
+
+                val buttonText =
+                    application.getString(R.string.app_lock_missing_lskf_banner_positive_button)
+                onView(withText(buttonText)).perform(click())
+
+                intended(
+                    allOf(
+                        hasExtra(
+                            SettingsActivity.EXTRA_SHOW_FRAGMENT,
+                            ChooseLockGenericFragment::class.java.name,
+                        ),
+                        hasExtra(ChooseLockGenericFragment.HIDE_INSECURE_OPTIONS, true),
+                    )
+                )
+            }
+        } finally {
+            application.packageManager.setComponentEnabledSetting(
+                biometricEnrollComponent,
+                originalBiometricEnrollEnabledState,
+                PackageManager.DONT_KILL_APP,
+            )
+            shadowOf(application).checkActivities(false)
         }
     }
 
