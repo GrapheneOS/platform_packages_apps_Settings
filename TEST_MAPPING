@@ -11,6 +11,9 @@
       "options": [
         {
           "include-filter": "com.android.settings.validation.SettingsApiGeneratorTest"
+        },
+        {
+          "include-filter": "com.android.settings.appfunctions.executors.CatalystStateProviderConfigTest"
         }
       ]
     },
