@@ -10,3 +10,10 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+  name: "connect_wireless_display"
+  namespace: "lse_desktop_experience"
+  description: "Settings for connecting wireless displays."
+  bug: "481983562"
+}
