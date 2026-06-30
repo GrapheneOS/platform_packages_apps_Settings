@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Táblagépe kikapcsolja a mobiladat-kapcsolatot, amint eléri a beállított korlátot.\n\nMivel az adatforgalmat a táblagép méri, és a szolgáltató mérései ettől eltérhetnek, érdemes lehet szigorúbb korlátot megadnia."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Telefonja kikapcsolja a mobiladat-kapcsolatot, amint eléri a beállított korlátot.\n\nMivel az adatforgalmat a telefon méri, és a szolgáltató mérései ettől eltérhetnek, érdemes lehet szigorúbb korlátot megadnia."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Eszköze kikapcsolja a mobiladat-kapcsolatot, amint eléri a beállított korlátot.\n\nMivel az adatforgalmat az eszköz méri, és a szolgáltató mérései ettől eltérhetnek, érdemes lehet szigorúbb korlátot megadnia."</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"Új felhasználók hozzáadásával megoszthatja eszközét. Minden felhasználó saját tárhelyet kap az eszközön az egyéni kezdőképernyők, fiókok, alkalmazások, beállítások és egyebek számára."</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"Új felhasználók hozzáadásával megoszthatja táblagépét. Minden felhasználó saját tárhelyet kap a táblagépen az egyéni kezdőképernyők, fiókok, alkalmazások, beállítások és egyebek számára."</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"Új felhasználók hozzáadásával megoszthatja telefonját. Minden felhasználó saját tárhelyet kap a telefonon az egyéni kezdőképernyők, fiókok, alkalmazások, beállítások és egyebek számára."</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"Új felhasználók hozzáadásával megoszthatja eszközét. Minden felhasználó saját tárhelyet kap az eszközön az egyéni kezdőképernyők, fiókok, alkalmazások, beállítások és egyebek számára."</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Csak a táblagép tulajdonosa kezelheti a felhasználókat."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Csak a telefon tulajdonosa kezelheti a felhasználókat."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Csak az eszköz tulajdonosa kezelheti a felhasználókat."</string>

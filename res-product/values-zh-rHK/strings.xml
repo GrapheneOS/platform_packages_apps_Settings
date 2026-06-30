@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"平板電腦的流動數據用量一達到設定的上限，便會關閉流動數據功能。\n\n由於此數據用量由你的平板電腦計算，而流動網絡供應商的用量計算方式可能不同，因此建議你設定較保守的上限。"</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"手機的流動數據用量一達到設定的上限，便會關閉流動數據功能。\n\n由於此數據用量由你的手機計算，而流動網絡供應商的用量計算方式可能不同，因此建議你設定較保守的上限。"</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"裝置的流動數據用量一達到設定的上限，便會關閉流動數據功能。\n\n由於此數據用量由你的裝置計算，而流動網絡供應商的用量計算方式可能不同，因此建議你設定較保守的上限。"</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"新增使用者即可分享你的裝置。每位使用者在你的裝置上都有個人空間，以自訂主畫面、帳戶、應用程式、設定等。"</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"如要共用平板電腦，請新增使用者。每位使用者在平板電腦上都有個人空間，可以自訂主畫面、帳戶、應用程式、設定等。"</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"你可以加入新的使用者，與他們共用這部手機。每位使用者都會擁有個人空間，並可在你的手機上自訂主畫面、帳戶、應用程式、設定等等。"</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"新增使用者即可分享你的裝置。每位使用者在你的裝置上都有個人空間，以自訂主畫面、帳戶、應用程式、設定等。"</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"只有平板電腦的擁有者可以管理使用者。"</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"只有手機的擁有者可以管理使用者。"</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"只有裝置的擁有者可以管理使用者。"</string>

@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Tableta va dezactiva datele mobile când se atinge limita specificată.\n\nDeoarece utilizarea datelor este măsurată de tabletă, iar operatorul poate contoriza în mod diferit utilizarea, îți recomandăm să stabilești o limită prudentă."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Telefonul va dezactiva datele mobile când se atinge limita specificată.\n\nDeoarece utilizarea datelor este măsurată de telefon, iar operatorul poate contoriza în mod diferit utilizarea, îți recomandăm să stabilești o limită prudentă."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Dispozitivul va dezactiva datele mobile când se atinge limita setată.\n\nDeoarece utilizarea datelor este contorizată de dispozitiv, iar operatorul poate contoriza în mod diferit utilizarea, îți recomandăm să stabilești o limită prudentă."</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"Permite accesul la dispozitiv prin adăugarea de utilizatori noi. Fiecare utilizator va avea propriul spațiu personalizabil pe dispozitiv pentru ecrane de pornire, conturi, aplicații, setări și multe altele."</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"Permite accesul la tabletă prin adăugarea de utilizatori noi. Fiecare utilizator va avea propriul spațiu personalizabil pe tabletă pentru ecrane de pornire, conturi, aplicații, setări și multe altele."</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"Permite accesul la telefon prin adăugarea de utilizatori noi. Fiecare utilizator va avea un spațiu personal pe telefon pentru ecrane de pornire, conturi, aplicații, setări și multe altele."</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"Permite accesul la dispozitiv prin adăugarea de utilizatori noi. Fiecare utilizator va avea propriul spațiu personalizabil pe dispozitiv pentru ecrane de pornire, conturi, aplicații, setări și multe altele."</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Numai proprietarul tabletei poate gestiona utilizatorii."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Numai proprietarul telefonului poate gestiona utilizatorii."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Numai proprietarul dispozitivului poate gestiona utilizatorii."</string>
