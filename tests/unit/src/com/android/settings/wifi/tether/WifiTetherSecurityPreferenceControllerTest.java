@@ -246,7 +246,6 @@ public class WifiTetherSecurityPreferenceControllerTest {
     @Test
     @EnableFlags({
         Flags.FLAG_POLICY_STREAMLINING,
-        Flags.FLAG_POLICY_STREAMLINING_SUBSCRIPTIONS,
         Flags.FLAG_POLICY_STREAMLINING_WIFI_TETHERING_MINIMUM_SECURITY_LEVEL
     })
     public void updateDisplay_withPolicyRestriction_shouldAddRestrictedItem() {
@@ -264,7 +263,6 @@ public class WifiTetherSecurityPreferenceControllerTest {
     @Test
     @EnableFlags({
         Flags.FLAG_POLICY_STREAMLINING,
-        Flags.FLAG_POLICY_STREAMLINING_SUBSCRIPTIONS,
         Flags.FLAG_POLICY_STREAMLINING_WIFI_TETHERING_MINIMUM_SECURITY_LEVEL
     })
     public void updateDisplay_withPolicyAny_shouldNotAddRestrictedItem() {

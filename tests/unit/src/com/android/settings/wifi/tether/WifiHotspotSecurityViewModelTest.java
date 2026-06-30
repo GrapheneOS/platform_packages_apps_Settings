@@ -259,7 +259,6 @@ public class WifiHotspotSecurityViewModelTest {
     @Test
     @EnableFlags({
         Flags.FLAG_POLICY_STREAMLINING,
-        Flags.FLAG_POLICY_STREAMLINING_SUBSCRIPTIONS,
         Flags.FLAG_POLICY_STREAMLINING_WIFI_TETHERING_MINIMUM_SECURITY_LEVEL
     })
     public void constructor_withPolicyRestriction_shouldSetEnforcedAdmin() {
