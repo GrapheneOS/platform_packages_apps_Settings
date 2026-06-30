@@ -31,8 +31,10 @@ import android.util.Log
 import androidx.annotation.VisibleForTesting
 import com.android.settings.R
 import com.android.settings.Utils
+import com.android.settings.biometrics.combination.CombinedBiometricStatusUtils
 import com.android.settings.biometrics.face.FaceStatusUtils
 import com.android.settings.biometrics.fingerprint.FingerprintStatusUtils
+import com.android.settings.safetycenter.BiometricSourcesUtils.REQUEST_CODE_COMBINED_BIOMETRIC_SETTING
 import com.android.settings.safetycenter.BiometricSourcesUtils.REQUEST_CODE_FACE_SETTING
 import com.android.settings.safetycenter.BiometricSourcesUtils.REQUEST_CODE_FINGERPRINT_SETTING
 import com.android.settings.safetycenter.FaceSafetySource
@@ -203,11 +205,8 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         val issueSubTitle = context.getString(
             R.string.biometric_safety_issue_enroll_fingerprint_face_text
         )
-        val faceActionTitle = context.getString(
-            R.string.biometric_safety_issue_setup_face_action_title
-        )
-        val fpActionTitle = context.getString(
-            R.string.biometric_safety_issue_setup_fingerprint_action_title
+        val actionTitle = context.getString(
+            R.string.biometric_safety_issue_setup_action_title
         )
         val notifTitle = context.getString(
             R.string.biometric_safety_issue_enroll_fingerprint_face_notification_title
@@ -216,20 +215,11 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             R.string.biometric_safety_issue_enroll_fingerprint_face_text
         )
 
-        // Action 1: Face Settings
-        val facePendingIntent = getFaceSettingsPendingIntent(userId, biometricNavigationUtils)
-        val faceAction = SafetySourceIssue.Action.Builder(
-            ACTION_SET_FACE_UNLOCK,
-            faceActionTitle,
-            facePendingIntent
-        ).build()
-
-        // Action 2: Fingerprint Settings
-        val fpPendingIntent = getFingerprintSettingsPendingIntent(userId, biometricNavigationUtils)
-        val fpAction = SafetySourceIssue.Action.Builder(
-            ACTION_SET_FINGERPRINT_UNLOCK,
-            fpActionTitle,
-            fpPendingIntent
+        val pendingIntent = getCombinedBiometricSettingsPendingIntent(userId, biometricNavigationUtils)
+        val action = SafetySourceIssue.Action.Builder(
+            ACTION_SET_BIOMETRIC_UNLOCK,
+            actionTitle,
+            pendingIntent
         ).build()
 
         return buildSafetySourceIssue(
@@ -237,10 +227,11 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
             subTitle = issueSubTitle,
             notificationTitle = notifTitle,
             notificationText = notifText,
-            actions = listOf(faceAction, fpAction),
+            actions = listOf(action),
             onDismissPendingIntent = onDismissPendingIntent
         )
     }
+
 
     private fun getFingerprintOnlyIssue(
         userId: Int,
@@ -364,6 +355,28 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         )
     }
 
+    private fun getCombinedBiometricSettingsPendingIntent(
+        userId: Int,
+        biometricNavigationUtils: BiometricNavigationUtils
+    ): PendingIntent {
+        val combinedStatusUtils = CombinedBiometricStatusUtils(context, userId)
+        val combinedAdmin = combinedStatusUtils.disablingAdmin
+        val intent = biometricNavigationUtils.getBiometricSettingsIntent(
+            context,
+            BiometricEnrollActivity::class.java.name,
+            combinedAdmin,
+            Bundle.EMPTY
+        ).apply {
+            putExtra(EXTRA_LAUNCH_FROM_SAFETY_SOURCE, true)
+        }
+        return PendingIntent.getActivity(
+            context,
+            REQUEST_CODE_COMBINED_BIOMETRIC_SETTING,
+            intent,
+            PendingIntent.FLAG_IMMUTABLE
+        )
+    }
+
     companion object {
         private const val TAG = "BiometricsIssueCtr"
 
@@ -371,6 +384,7 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         const val BIOMETRIC_UNLOCK_ISSUE_TYPE_ID = "BiometricUnlockIssueType"
 
         const val EXTRA_LAUNCH_FROM_SAFETY_SOURCE = "launch_from_safety_source_issue"
+        const val ACTION_SET_BIOMETRIC_UNLOCK = "SetBiometricUnlockActionId"
         const val ACTION_SET_FACE_UNLOCK = "SetFaceUnlockActionId"
         const val ACTION_SET_FINGERPRINT_UNLOCK = "SetFingerprintUnlockActionId"
         private const val SHARED_PREFERENCE_NAME = "BiometricSafetyIssue"
