@@ -644,9 +644,9 @@
     <string name="private_space_title" msgid="1752064212078238723">"निजी स्पेस"</string>
     <string name="private_space_summary" msgid="2274405892301976238">"निजी एपहरू लक गरिराख्नुहोस् र लुकाइराख्नुहोस्"</string>
     <string name="private_space_description" msgid="4059594203775816136">"निजी एपहरू तपाईंले लुकाउन वा लक गर्न सक्ने खालको छुट्टै स्पेसमा राख्नुहोस्"</string>
-    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"एड्मिनले निजी स्पेस बनाउने अनुमति दिनुभएको हुनु पर्छ र प्रोफाइल बनाउने सीमा पूरा भएको हुनु हुँदैन"</string>
+    <string name="private_space_authentication_precondition" msgid="5819811430104056727">"एड्मिनले निजी स्पेस बनाउने अनुमति दिएको हुनु पर्छ र प्रोफाइल बनाउने सीमा सकिएको हुनु हुँदैन"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"एड्मिनले निजी स्पेस बनाउने सुविधा अफ गर्नुभएको छ"</string>
-    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"निजी स्पेस बनाउने सीमा पूरा भएको छ"</string>
+    <string name="private_space_creation_limit_reached" msgid="4333086823150384942">"निजी स्पेस बनाउने सीमा सकिएको छ"</string>
     <string name="private_space_lock_title" msgid="7230836881433350526">"निजी स्पेसको लक"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"तपाईं आफूले आफ्नो डिभाइस अनलक गरे जसरी नै निजी स्पेस अनलक गर्न वा अर्कै लक छनौट गर्न सक्नुहुन्छ"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"डिभाइसको स्क्रिन लक प्रयोग गर्नुहोस्"</string>
@@ -747,14 +747,32 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"स्क्रिन लक सेट गर्नुहोस्"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"यो डिभाइस अझै सुरक्षित बनाउन यसमा PIN, प्याटर्न वा पासवर्ड सेट गर्नुहोस्।"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"यो डिभाइस अझै सुरक्षित बनाउन यसमा PIN वा पासवर्ड सेट गर्नुहोस्"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"तपाईंको सुरक्षाका लागि यो डिभाइसमा PIN, प्याटर्न वा पासवर्ड सेट गर्नुहोस्।"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"तपाईंको सुरक्षाका लागि यो डिभाइसमा PIN वा पासवर्ड सेट गर्नुहोस्।"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"स्क्रिन लक सेट गर्नुहोस्"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"स्क्रिन लक सेटअप गर्नुहोस्"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"यो डिभाइस अझै सुरक्षित बनाउन यसमा PIN, प्याटर्न वा पासवर्ड सेट गर्नुहोस्।"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"यो डिभाइस अझै सुरक्षित बनाउन यसमा PIN वा पासवर्ड सेट गर्नुहोस्"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"अनलक गर्न फिंगरप्रिन्ट हाल्नुहोस्"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"स्क्रिन लक छान्नुहोस्"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"स्क्रिन लक छनौट गर्नुहोस्"</string>
@@ -3279,7 +3297,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"यो डिभाइसको एड्मिन एप एक्टिभेट गर्नुहोस्"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"डिभाइसको प्रशासक"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"तपाईंले यो एड्मिन एप एक्टिभेट गर्नुभयो भने <xliff:g id="APP_NAME">%1$s</xliff:g> ले निम्न कार्य गर्ने अनुमति पाउने छ:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> ले यो डिभाइसको व्यवस्थापन तथा निगरानी गर्ने छ। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ले एप ब्लक गर्ने तथा कन्टेन्टसम्बन्धी प्रतिबन्धहरू जस्ता अभिभावकीय नियन्त्रणसँग सम्बन्धित सेटिङ व्यवस्थापन गर्न सक्ने छ।"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> ले यो डिभाइसको व्यवस्थापन तथा निगरानी गर्ने छ। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ले एप ब्लक गर्ने तथा कन्टेन्टसम्बन्धी प्रतिबन्धहरू जस्ता अभिभावकीय नियन्त्रणसँग सम्बन्धित सेटिङ व्यवस्थापन गर्न सक्ने छ।"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> ले यस डिभाइसको व्यवस्थापन तथा अनुगमन गर्ने छ।"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"यो एड्मिन एप सक्रिय छ र <xliff:g id="APP_NAME">%1$s</xliff:g> लाई  निम्न कार्यहरू गर्न दिन्छ:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"प्रोफाइल प्रबन्धक सक्रिय गर्नुहुन्छ?"</string>
@@ -4011,8 +4031,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI प्रयोग गरेर व्यवस्थापन गर्नुहोस्"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"स्ट्याटस बार"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"स्ट्याटस बारमा सिस्टम तथा नोटिफिकेसनका आइकनहरू नियन्त्रण गर्नुहोस्"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"डिजिटल एसिस्टेन्ट"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"स्ट्याटस बारमा एसिस्टेन्ट एजेन्ट देखाउनुहोस्"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"एसिस्टेन्ट एजेन्टलाई स्ट्याटस बारमा कार्यको प्रगति र अपडेटहरू देखाउने अनुमति दिनुहोस्"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"सबै"</string>
@@ -4025,7 +4044,7 @@
     <string name="system_icons_category" msgid="6383912646003882949">"सिस्टमका आइकनहरू"</string>
     <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"ब्याट्रीको स्तर देखाउनुहोस्"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"म्युट गर्नुहोस्"</string>
-    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"डिभाइस म्यूट गरिएका बेला देखाउनुहोस्"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"डिभाइस म्युट गरिएका बेला देखाउनुहोस्"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"भाइब्रेट"</string>
     <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"डिभाइस भाइब्रेसन मोडमा सेट गरिएका बेला देखाउनुहोस्"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"नोटिफिकेसनका सारांश"</string>
@@ -6267,16 +6286,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"हालसालै इन्स्टल गरिएको"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"आज बिताएको समय"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ब्लक गरिएका (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"सीमा तोकिएका (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"सबै एपहरू"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# मिनेट}other{# मिनेट}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# घण्टा}other{# घण्टा}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"एपलाई अनुमति दिनुहोस्"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ब्लक गरिएको"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"समय सकियो"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"यस एप अहिले यो डिभाइसमा ब्लक गरिएको छ। यसलाई हेर्न वा प्रयोग गर्न मिल्दैन।"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"समयसीमा तोकिएको छैन"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"समय सीमा (HH:MM) सेट गर्नुहोस्"</string>
@@ -6286,8 +6303,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"रद्द गर्नुहोस्"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"एपका विवरणहरू"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"एपसम्बन्धी यी सेटिङमा गरिएका परिवर्तन यो डिभाइसमा मात्र लागू हुन्छन्"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"सिस्टम एपहरू सधैँ उपलब्ध हुन्छन् र ती एपहरू चलाउने समयसीमा तोक्न वा ती एपहरू ब्लक गर्न मिल्दैन"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब कन्टेन्टसम्बन्धी फिल्टरहरू"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइटसम्बन्धी फिल्टरहरू, साइटहरू ब्लक गर्नुहोस्, ब्राउजरसम्बन्धी फिल्टरहरू, अश्लील साइटहरू ब्लक गर्नुहोस्, साइटहरू फिल्टर गर्नुहोस्, खोज परिणामहरू ब्लक गर्नुहोस्, अश्लील खोज परिणामहरू फिल्टर गर्नुहोस्, कन्टेन्टसम्बन्धी प्रतिबन्धहरू"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइटहरू"</string>
@@ -6470,7 +6486,7 @@
     <string name="app_lock_missing_lskf_banner_summary" msgid="8104384138191036279">"एप लक सेटअप गर्नुअघि सर्वप्रथम आफ्नो डिभाइसमा PIN, प्याटर्न वा पासवर्ड हाल्नुहोस्"</string>
     <string name="app_lock_missing_lskf_banner_positive_button" msgid="8863414747375637166">"स्क्रिन लक हाल्नुहोस्"</string>
     <string name="app_lock_promote_biometrics_banner_title" msgid="4816000744430698211">"फिंगरप्रिन्ट वा फेस अनलक हाल्नुहोस्"</string>
-    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"आफ्ना लक गरिएका एपहरू सुरक्षित र छिटो तरिकाले एक्सेस गर्नुहोस्"</string>
+    <string name="app_lock_promote_biometrics_banner_summary" msgid="1174491068221709630">"आफ्ना लक गरिएका एपहरू छिटो र सुरक्षित तरिकाले एक्सेस गर्नुहोस्"</string>
     <string name="app_lock_promote_biometrics_banner_positive_button" msgid="1758667398604485207">"हाल्नुहोस्"</string>
     <string name="app_lock_promote_biometrics_banner_negative_button" msgid="8970939361183707737">"पर्दैन, धन्यवाद"</string>
     <string name="app_lock_sort_locked_at_top" msgid="8012212103465704956">"सिरानमा लक गरिएको छ"</string>
@@ -6497,4 +6513,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"तपाईं यो डिभाइसबाट आफ्नो SIM कार्ड निकालिएका खण्डमा उक्त SIM कार्ड अनलक गर्न PIN हाल्नु पर्ने बनाउन सक्नुहुन्छ"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"पछाडि, होम, हालसालैका।"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हालसालैका, होम, पछाडि।"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

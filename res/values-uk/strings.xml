@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Налаштуйте блокування екрана"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Для додаткового захисту встановіть PIN-код, ключ або пароль на цьому пристрої."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Для додаткового захисту встановіть PIN-код або пароль на цьому пристрої."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Додати відбиток пальця для розблокування"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Блокування екрана"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Виберіть спосіб розблокування екрана"</string>
@@ -2608,7 +2628,7 @@
     <string name="accessibility_button_low_label" msgid="4193015407828927741">"Прозора"</string>
     <string name="accessibility_button_high_label" msgid="9138077512008190896">"Непрозора"</string>
     <string name="accessibility_button_disabled_button_mode_summary" msgid="1978174613270619492">"Недоступно в режимі кнопок панелі навігації."</string>
-    <string name="accessibility_toggle_high_text_contrast_preference_title" msgid="1830189632458752698">"Висококонтрастний текст"</string>
+    <string name="accessibility_toggle_high_text_contrast_preference_title" msgid="1830189632458752698">"Контрастний текст"</string>
     <string name="accessibility_toggle_high_text_contrast_preference_summary" msgid="5286411556836346180">"Змініть колір тексту на чорний або білий. Це максимально підвищує контраст із фоном."</string>
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Покращити контраст тексту"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Висококонтрастний текст замінено на текст із контуром. Щоб увімкнути його, перейдіть у <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Активувати додаток адміністратора пристрою"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Адміністратор пристрою"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Якщо ви активуєте цей додаток адміністратора, додаток <xliff:g id="APP_NAME">%1$s</xliff:g> зможе виконувати вказані нижче дії."</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Цей пристрій керуватиметься й відстежуватиметься додатком <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> зможе керувати налаштуваннями батьківського контролю, зокрема блокувати додатки й обмежувати доступ до контенту."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Цей пристрій керуватиметься й відстежуватиметься додатком <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> зможе керувати налаштуваннями батьківського контролю, зокрема блокувати додатки й обмежувати доступ до контенту."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Цей пристрій керуватиметься й відстежуватиметься додатком <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Цей додаток адміністратора активний і дозволяє додатку <xliff:g id="APP_NAME">%1$s</xliff:g> виконувати вказані нижче дії."</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Активувати менеджер профілів?"</string>
@@ -6269,16 +6291,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Нещодавно встановлено"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Час використання сьогодні"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Заблоковані (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"З обмеженнями (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Усі додатки"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# хв}one{# хв}few{# хв}many{# хв}other{# хв}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# год}one{# год}few{# год}many{# год}other{# год}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Дозволити додаток"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Заблоковано"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Ліміт вичерпано"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Цей додаток тепер заблоковано на цьому пристрої. Його не можна побачити й використовувати."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Немає обмежень за часом"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Установити обмеження за часом (ГГ:ХХ)"</string>
@@ -6288,8 +6308,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Скасувати"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Про додаток"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Зміни в налаштуваннях цього додатка застосовуються лише на цьому пристрої"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Системні додатки завжди доступні. Їх не можна заблокувати або обмежити за часом використання."</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Фільтри вебконтенту"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Фільтри вебсайтів, блокувати сайти, фільтри вебпереглядача, блокувати сайти з відвертим контентом, фільтрувати сайти, блокувати результати пошуку, блокувати результати пошуку з відвертим контентом, обмеження контенту"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Вебсайти"</string>
@@ -6499,4 +6518,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Ви можете налаштувати запит PIN-коду для розблокування SIM-карти після її вилучення із цього пристрою"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"\"Назад\", \"Головний екран\", \"Нещодавні\"."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"\"Нещодавні\", \"Головний екран\", \"Назад\"."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

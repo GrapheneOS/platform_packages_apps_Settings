@@ -753,6 +753,16 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Set a screen lock"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"For added security, set a PIN, pattern, or password for this device."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"For added security, set a PIN or password for this device."</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Set Face or Fingerprint"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"For your security, set a Face or Fingerprint to unlock this device"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Set Face Unlock"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Set Fingerprint Unlock"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Set a Face or Fingerprint Unlock"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Set up Fingerprint Unlock"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"For your security, set a Fingerprint to unlock this device"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Set up unlocking with face"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"For your security, set a Face to unlock this device"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Set up"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Add fingerprint to unlock"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Choose screen lock"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Choose a screen lock"</string>
@@ -3277,7 +3287,8 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Activate this device admin app"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Device admin"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Activating this admin app will allow the app <xliff:g id="APP_NAME">%1$s</xliff:g> to perform the following operations:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"This device will be managed and monitored by <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> will be able to manage parental controls settings, such as app blocking and content restrictions."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"This device will be managed and monitored by <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> will be able to manage parental controls settings, such as app blocking and content restrictions."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> will help manage this device and have access to parental controls settings like app and device usage, app blocking, and content restrictions"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"This device will be managed and monitored by <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"This admin app is active and allows the app <xliff:g id="APP_NAME">%1$s</xliff:g> to perform the following operations:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Activate Profile Manager?"</string>
@@ -6491,4 +6502,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"You can require a PIN to unlock your SIM when it’s removed from this device"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Back, Home, Recents."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
 </resources>

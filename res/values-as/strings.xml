@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"এটা স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"অতিৰিক্ত সুৰক্ষাৰ বাবে এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"অতিৰিক্ত সুৰক্ষাৰ বাবে, এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"আনলক কৰিবলৈ ফিংগাৰপ্ৰিণ্ট যোগ কৰক"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"স্ক্ৰীন লক বাছনি কৰক"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"এটা স্ক্ৰীন লক বাছনি কৰক"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"এই ডিভাইচ এডমিন এপ্‌টো সক্ৰিয় কৰক"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"ডিভাইচৰ প্ৰশাসক"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"এই এপ্‌টো সক্ৰিয় কৰিলে ই <xliff:g id="APP_NAME">%1$s</xliff:g> তলৰ কামবিলাক কৰিবলৈ সক্ষম হ\'ব:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"এই ডিভাইচটো <xliff:g id="APP_NAME_0">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>এ এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং পৰিচালনা কৰিব পাৰিব।"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"এই ডিভাইচটো <xliff:g id="APP_NAME_0">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>এ এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং পৰিচালনা কৰিব পাৰিব।"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"এই ডিভাইচটো <xliff:g id="APP_NAME">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব।"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"এই প্ৰশাসক এপ্‌টো সক্ৰিয় হৈ আছে আৰু ই <xliff:g id="APP_NAME">%1$s</xliff:g> এপক নিম্নলিখিত কাৰ্যকলাপসমূহ কৰিবলৈ দিয়ে:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"প্ৰ\'ফাইল পৰিচালকক সক্ৰিয় কৰেনে?"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"শেহতীয়াকৈ ইনষ্টল কৰা"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"আজি অতিবাহিত কৰা সময়"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"অৱৰোধিত (<xliff:g id="COUNT">%1$d</xliff:g> টা)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"সীমাসহ (<xliff:g id="COUNT">%1$d</xliff:g> টা)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"আটাইবোৰ এপ্"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# মিনিট}one{# মিনিট}other{# মিনিট}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ঘণ্টা}one{# ঘণ্টা}other{# ঘণ্টা}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"এপ্‌টোক অনুমতি দিয়ক"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"অৱৰোধিত"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"সময় শেষ হৈছে"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"এই এপ্‌টো এতিয়া এই ডিভাইচটোত অৱৰোধ কৰা হৈছে। এইটো চাব বা ব্যৱহাৰ কৰিব নোৱাৰি।"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"কোনো সময় সীমা নাই"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"সময় সীমা ছেট কৰক (HH:MM)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"বাতিল কৰক"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"এপৰ সবিশেষ"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"কেৱল এই ডিভাইচটোৰ ক্ষেত্ৰতহে এই এপ্‌টোৰ ছেটিঙত কৰা সালসলনিসমূহ প্ৰযোজ্য"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"ছিষ্টেম এপ্‌সমূহ সদায়েই উপলব্ধ আৰু সেইসমূহৰ সময়সীমা নাথাকে বা সেইসমূহ অৱৰোধ কৰিব নোৱাৰি"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ৱেব সমলৰ ফিল্টাৰ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ৱেবছাইটৰ ফিল্টাৰ, ছাইট অৱৰোধ কৰক, ব্ৰাউজাৰৰ ফিল্টাৰ, অশ্লীল ছাইট অৱৰোধ কৰক, ছাইট ফিল্টাৰ কৰক, সন্ধানৰ ফলাফল অৱৰোধ কৰক, অশ্লীল সন্ধানৰ ফলাফল ফিল্টাৰ কৰক, সমলৰ সীমাবদ্ধতা"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ৱেবছাইট"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"এই ডিভাইচটোৰ পৰা আপোনাৰ ছিমখন আঁতৰালে সেইখন আনলক কৰিবলৈ আপোনাক এটা পিনৰ আৱশ্যক হ’ব পাৰে"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"উভতি যাওক, গৃহপৃষ্ঠা, শেহতীয়া।"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"শেহতীয়া, গৃহপৃষ্ঠা, উভতি যাওক।"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

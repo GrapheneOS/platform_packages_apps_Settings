@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"ตั้งค่าการล็อกหน้าจอ"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ตั้งค่า PIN, รูปแบบ หรือรหัสผ่านสำหรับอุปกรณ์นี้เพื่อให้ปลอดภัยยิ่งขึ้น"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ตั้งค่า PIN หรือรหัสผ่านสำหรับอุปกรณ์เครื่องนี้เพื่อเพิ่มความปลอดภัย"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"เพิ่มลายนิ้วมือเพื่อปลดล็อก"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"เลือกการล็อกหน้าจอ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"เลือกการล็อกหน้าจอ"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"เปิดใช้งานแอปผู้ดูแลอุปกรณ์นี้"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"ผู้ดูแลระบบอุปกรณ์"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"การเปิดใช้งานแอปผู้ดูแลนี้จะอนุญาตให้แอป <xliff:g id="APP_NAME">%1$s</xliff:g> ทำงานต่างๆ ต่อไปนี้"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> จะเป็นผู้จัดการและตรวจสอบอุปกรณ์นี้ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> จะจัดการการตั้งค่าการควบคุมโดยผู้ปกครองได้ เช่น การบล็อกแอปและการจำกัดเนื้อหา"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> จะเป็นผู้จัดการและตรวจสอบอุปกรณ์นี้ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> จะจัดการการตั้งค่าการควบคุมโดยผู้ปกครองได้ เช่น การบล็อกแอปและการจำกัดเนื้อหา"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> จะเป็นผู้จัดการและตรวจสอบอุปกรณ์นี้"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"แอปผู้ดูแลระบบนี้ทำงานอยู่และอนุญาตให้แอป <xliff:g id="APP_NAME">%1$s</xliff:g> ทำงานต่างๆ ต่อไปนี้"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"เปิดใช้งานโปรแกรมจัดการโปรไฟล์ไหม"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ติดตั้งล่าสุด"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"เวลาที่ใช้ในวันนี้"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ถูกบล็อก (<xliff:g id="COUNT">%1$d</xliff:g> รายการ)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"จำกัดการใช้ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"แอปทั้งหมด"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# นาที}other{# นาที}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ชม.}other{# ชม.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"อนุญาตแอป"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ถูกบล็อก"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"หมดเวลา"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ตอนนี้แอปถูกบล็อกในอุปกรณ์นี้แล้ว ไม่สามารถดูหรือใช้งานได้"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ไม่มีการจำกัดเวลา"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"ตั้งค่าการจำกัดเวลา (HH:MM)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ยกเลิก"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"รายละเอียดแอป"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"การเปลี่ยนแปลงการตั้งค่าแอปเหล่านี้จะมีผลกับอุปกรณ์นี้เท่านั้น"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"แอประบบพร้อมใช้งานเสมอ และไม่สามารถจำกัดเวลาหรือบล็อกได้"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ตัวกรองเนื้อหาเว็บ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ตัวกรองเว็บไซต์ ปิดกั้นไซต์ ตัวกรองเบราว์เซอร์ ปิดกั้นเว็บไซต์ที่อาจไม่เหมาะสม กรองเว็บไซต์ ปิดกั้นผลการค้นหา กรองผลการค้นหาที่อาจไม่เหมาะสม การจำกัดเนื้อหา"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"เว็บไซต์"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"คุณสามารถกำหนดให้ต้องใช้ PIN เพื่อปลดล็อกซิมเมื่อนำออกจากอุปกรณ์นี้"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ย้อนกลับ หน้าแรก ล่าสุด"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ล่าสุด หน้าแรก ย้อนกลับ"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

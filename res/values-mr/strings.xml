@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"स्क्रीन लॉक सेट करा"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"अतिरिक्त सुरक्षेसाठी, या डिव्हाइसकरिता पिन, पॅटर्न किंवा पासवर्ड सेट करा."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"अतिरिक्त सुरक्षेसाठी, या डिव्हाइसकरिता पिन किंवा पासवर्ड सेट करा."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"अनलॉक करण्यासाठी फिंगरप्रिंट जोडा"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"स्क्रीन लॉक निवडा"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"स्क्रीन लॉक निवडा"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"हे डिव्हाइस अ‍ॅडमिन अ‍ॅप अ‍ॅक्टिव्हेट करा"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"डिव्हाइस ॲडमिन"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"हे ॲडमिन अ‍ॅप ॲक्टिव्हेट केल्याने ते <xliff:g id="APP_NAME">%1$s</xliff:g> अ‍ॅपला पुढील ऑपरेशन करण्याची अनुमती देईल:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"या डिव्हाइसचे व्यवस्थापन आणि नियंत्रण <xliff:g id="APP_NAME_0">%1$s</xliff:g> कडून केले जाईल. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> हे अ‍ॅप ब्लॉकिंग आणि आशयासंबंधी निर्बंध यांसारखी पालक नियंत्रणे सेटिंग्ज व्यवस्थापित करू शकतील."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"या डिव्हाइसचे व्यवस्थापन आणि नियंत्रण <xliff:g id="APP_NAME_0">%1$s</xliff:g> कडून केले जाईल. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> हे अ‍ॅप ब्लॉकिंग आणि आशयासंबंधी निर्बंध यांसारखी पालक नियंत्रणे सेटिंग्ज व्यवस्थापित करू शकतील."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"या डिव्हाइसचे व्यवस्थापन आणि नियंत्रण <xliff:g id="APP_NAME">%1$s</xliff:g> कडून केले जाईल."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"हे अ‍ॅडमिन अ‍ॅप सक्रिय आहे आणि ते <xliff:g id="APP_NAME">%1$s</xliff:g> अ‍ॅपला पुढील ऑपरेशन करण्याची अनुमती देते:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"प्रोफाईल व्‍यवस्‍थापक सक्रिय करायचे?"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"अलीकडे इंस्टॉल केलेली"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"आज घालवलेला वेळ"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ब्लॉक केलेली (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"मर्यादा असलेली (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"सर्व अ‍ॅप्स"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# मिनिट}other{# मिनिटे}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# तास}other{# तास}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"अ‍ॅपला अनुमती द्या"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ब्लॉक केले"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"वेळ संपली"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"हे अ‍ॅप आता या डिव्हाइसवर ब्लॉक केले आहे. ते पाहता किंवा वापरता येणार नाही."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"वेळेची मर्यादा नाही"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"वेळेची मर्यादा सेट करा (तास:मिनिटे)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"रद्द करा"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"अ‍ॅपचे तपशील"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"या अ‍ॅप सेटिंग्जमधील बदल फक्त या डिव्हाइसला लागू होतात"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"सिस्टीम अ‍ॅप्स नेहमी उपलब्ध असतात आणि त्यांना वेळेच्या मर्यादा असू शकत नाहीत किंवा ती ब्लॉक केली जाऊ शकत नाहीत"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"वेब आशय फिल्टर"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"वेबसाइट फिल्टर, साइट ब्लॉक करणे, ब्राउझर फिल्टर, भडक साइट ब्लॉक करणे, साइट फिल्टर करणे, शोध परिणाम ब्लॉक करणे, भडक शोध परिणाम फिल्टर करणे, आशयासंबंधी निर्बंध"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"वेबसाइट"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"या डिव्हाइसवरून तुमचे सिम काढून टाकले जाते, तेव्हा ते अनलॉक करण्यासाठी तुम्हाला पिनची आवश्यकता असू शकते"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"मागे जा, होम, अलीकडील."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"अलीकडील, होम, मागे जा."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>
