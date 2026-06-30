@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Pasiekus nustatytą apribojimą planšetiniame kompiuteryje bus išjungti mobiliojo ryšio duomenys.\n\nKadangi sunaudoti duomenys skaičiuojami pagal planšetinį kompiuterį ir operatorius gali apskaičiuoti kitaip, apsvarstykite galimybę nustatyti mažesnį apribojimą."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Pasiekus nustatytą apribojimą telefone bus išjungti mobiliojo ryšio duomenys.\n\nKadangi sunaudoti duomenys skaičiuojami pagal telefoną ir operatorius gali apskaičiuoti kitaip, apsvarstykite galimybę nustatyti mažesnį apribojimą."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Pasiekus nustatytą apribojimą įrenginyje bus išjungti mobiliojo ryšio duomenys.\n\nKadangi sunaudoti duomenys skaičiuojami pagal įrenginį ir operatorius gali apskaičiuoti kitaip, apsvarstykite galimybę nustatyti mažesnį apribojimą."</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"Bendrai naudokite įrenginį pridėję naujų naudotojų. Kiekvienam naudotojui įrenginyje sukuriama asmeninė erdvė, kurioje rodomi tinkinti pagrindiniai ekranai, paskyros, programos, nustatymai ir daugiau."</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"Bendrai naudokite planšetinį kompiuterį pridėję naujų naudotojų. Kiekvienam naudotojui įrenginyje sukuriama asmeninė erdvė, kurioje rodomi tinkinti pagrindiniai ekranai, paskyros, programos, nustatymai ir daugiau."</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"Bendrai naudokite telefoną pridėję naujų naudotojų. Kiekvienam naudotojui įrenginyje sukuriama asmeninė erdvė, kurioje rodomi tinkinti pagrindiniai ekranai, paskyros, programos, nustatymai ir daugiau."</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"Bendrai naudokite įrenginį pridėję naujų naudotojų. Kiekvienam naudotojui įrenginyje sukuriama asmeninė erdvė, kurioje rodomi tinkinti pagrindiniai ekranai, paskyros, programos, nustatymai ir daugiau."</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Tik planšetinio kompiuterio savininkas gali tvarkyti naudotojus."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Tik telefono savininkas gali tvarkyti naudotojus."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Tik įrenginio savininkas gali tvarkyti naudotojus."</string>

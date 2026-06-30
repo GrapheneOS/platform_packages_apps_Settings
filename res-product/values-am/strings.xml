@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"ጡባዊዎ አንዴ ያዘጋጁት የውሂብ ገደብ ላይ ሲደርስ የተንቀሳቃሽ ስልክ ውሂቡን ያጠፋዋል።\n\nየውሂብ አጠቃቀም የሚለካው በስልክዎ፣ እና የአገልግሎት አቅራቢዎ አጠቃቀም በተለየ መልኩ ሊቆጥር የሚችል እንደመሆኑ መጠን ቆጠብ ያለ ገደብ ማዘጋጀቱን ያስቡበት።"</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"ስልክዎ አንዴ ያዘጋጁት የውሂብ ገደብ ላይ ሲደርስ የተንቀሳቃሽ ስልክ ውሂቡን ያጠፋዋል።\n\nየውሂብ አጠቃቀም የሚለካው በስልክዎ፣ እና የአገልግሎት አቅራቢዎ አጠቃቀም በተለየ መልኩ ሊቆጥር የሚችል እንደመሆኑ መጠን ቆጠብ ያለ ገደብ ማዘጋጀቱን ያስቡበት።"</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"መሣሪያዎ አንዴ ያቀናበሩት የውሂብ ገደብ ላይ ሲደርስ የተንቀሳቃሽ ስልክ ውሂብን ያጠፋል።\n\nየውሂብ አጠቃቀም የሚለካው በመሣሪያዎ፣ እና የአገልግሎት አቅራቢዎ አጠቃቀም በተለየ መልኩ ሊቆጥር ስለሚችል ቆጠብ ያለ ገደብ ማቀናበርን ከግምት ውስጥ ያስገቡ።"</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"አዲስ ተጠቃሚዎችን በማከል መሣሪያዎን ያጋሩ። እያንዳንዱ ተጠቃሚ በመሣሪያዎ ላይ ለመነሻ ገጾች፣ ለመለያዎች፣ ለመተግበሪያዎች፣ ለቅንብሮች እና ለተጨማሪ ነገሮች የግል ቦታ አለው።"</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"አዲስ ተጠቃሚዎችን በማከል ጡባዊዎን ያጋሩ። እያንዳንዱ ተጠቃሚ በጡባዊዎ ላይ ለመነሻ ገጾች፣ ለመለያዎች፣ ለመተግበሪያዎች፣ ለቅንብሮች እና ለተጨማሪ ነገሮች የግል ቦታ አለው።"</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"አዲስ ተጠቃሚዎችን በማከል ስልክዎን ያጋሩ። እያንዳንዱ ተጠቃሚ በስልክዎ ላይ ለመነሻ ገጾች፣ ለመለያዎች፣ ለመተግበሪያዎች፣ ለቅንብሮች እና ለተጨማሪ ነገሮች የግል ቦታ አለው።"</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"አዲስ ተጠቃሚዎችን በማከል መሣሪያዎን ያጋሩ። እያንዳንዱ ተጠቃሚ በመሣሪያዎ ላይ ለመነሻ ገጾች፣ ለመለያዎች፣ ለመተግበሪያዎች፣ ለቅንብሮች እና ለተጨማሪ ነገሮች የግል ቦታ አለው።"</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"የጡባዊው ባለቤት ብቻ ነው ተጠቃሚዎችን ማስተዳደር የሚችለው።"</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"የስልኩ ባለቤት ብቻ ነው ተጠቃሚዎችን ማስተዳደር የሚችለው።"</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"የመሣሪያው ባለቤት ብቻ ነው ተጠቃሚዎችን ማስተዳደር የሚችለው።"</string>

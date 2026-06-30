@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"タブレットで設定した上限に達した場合に、モバイルデータを OFF にします。\n\nデータ使用量はタブレットで測定された値であり、携帯通信会社側の値とは異なることがあるため、上限は余裕をもって設定することをおすすめします。"</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"スマートフォンで設定した上限に達した場合に、モバイルデータを OFF にします。\n\nデータ使用量はスマートフォンで測定された値であり、携帯通信会社側の値とは異なることがあるため、上限は余裕をもって設定することをおすすめします。"</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"デバイスで設定した上限に達した場合に、モバイルデータを OFF にします。\n\nデータ使用量はデバイスで測定された値であり、携帯通信会社側の値とは異なることがあるため、上限は余裕をもって設定することをおすすめします。"</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"新しいユーザーを追加してデバイスを共有できます。デバイス上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"新しいユーザーを追加してタブレットを共有できます。タブレット上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"新しいユーザーを追加してスマートフォンを共有できます。スマートフォン上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"新しいユーザーを追加してデバイスを共有できます。デバイス上にユーザーごとのスペースが作られ、ホーム画面、アカウント、アプリ、設定などをカスタマイズできます。"</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"ユーザーを管理できるのはタブレットの所有者のみです。"</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"ユーザーを管理できるのはモバイルデバイスの所有者のみです。"</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"ユーザーを管理できるのはデバイスの所有者のみです。"</string>
