@@ -344,6 +344,8 @@ public class ChooseLockPassword extends SettingsActivity {
                     R.string.private_space_choose_your_pin_header, // private space pin
                     R.string.supervision_choose_your_pin_header, // supervision pin
                     R.string.supervision_choose_your_new_pin_header, // supervision reset
+                    0, // alphaMessage
+                    0, // numericMessage
                     R.string.lock_settings_picker_biometrics_added_security_message,
                     R.string.lock_settings_picker_biometrics_added_security_message,
                     0,
@@ -366,6 +368,8 @@ public class ChooseLockPassword extends SettingsActivity {
                     R.string.lockpassword_reenter_your_pin_header,
                     R.string.supervision_confirm_your_pin_header,
                     R.string.supervision_confirm_your_pin_header,
+                    R.string.lockpassword_enter_password_to_continue, // alphaMessage
+                    R.string.lockpassword_enter_pin_to_continue, // numericMessage
                     0,
                     0,
                     R.string.lockpassword_reenter_your_pin_header,
@@ -388,6 +392,8 @@ public class ChooseLockPassword extends SettingsActivity {
                     R.string.lockpassword_confirm_pins_dont_match,
                     R.string.lockpassword_confirm_pins_dont_match,
                     R.string.lockpassword_confirm_pins_dont_match,
+                    0, // alphaMessage
+                    0, // numericMessage
                     0,
                     0,
                     0,
@@ -409,6 +415,8 @@ public class ChooseLockPassword extends SettingsActivity {
                     int hintInNumericForPrivateProfile,
                     int hintInNumericForSupervisingProfile,
                     int hintInNumericForSupervisingProfileReset,
+                    int messageInAlpha,
+                    int messageInNumeric,
                     int messageInAlphaForBiometrics,
                     int messageInNumericForBiometrics,
                     int messageInNumericForSupervisingProfile,
@@ -432,6 +440,9 @@ public class ChooseLockPassword extends SettingsActivity {
                 this.numericHintForSupervisingProfile = hintInNumericForSupervisingProfile;
                 this.numericHintForSupervisingProfileReset =
                         hintInNumericForSupervisingProfileReset;
+
+                this.alphaMessage = messageInAlpha;
+                this.numericMessage = messageInNumeric;
 
                 this.alphaMessageForBiometrics = messageInAlphaForBiometrics;
                 this.numericMessageForBiometrics = messageInNumericForBiometrics;
@@ -467,9 +478,11 @@ public class ChooseLockPassword extends SettingsActivity {
             public final int numericHintForBiometrics;
 
             // Password description
+            public final int alphaMessage;
             public final int alphaMessageForBiometrics;
 
             // PIN description
+            public final int numericMessage;
             public final int numericMessageForBiometrics;
             public final int numericMessageForSupervisingProfile;
 
@@ -531,7 +544,7 @@ public class ChooseLockPassword extends SettingsActivity {
                         // fall through
 
                     default:
-                        return 0;
+                        return isAlpha ? alphaMessage : numericMessage;
                 }
             }
         }
@@ -1174,10 +1187,14 @@ public class ChooseLockPassword extends SettingsActivity {
 
             int message = mUiStage.getMessage(mIsAlphaMode, getStageType(), mProfileType);
             if (message != 0) {
-                mMessage.setVisibility(View.VISIBLE);
-                mMessage.setText(message);
+                mLayout.setDescriptionText(message);
+                mMessage.setVisibility(View.GONE);
             } else {
-                mMessage.setVisibility(View.INVISIBLE);
+                TextView layoutDescription = mLayout.getDescriptionTextView();
+                if (layoutDescription != null) {
+                    layoutDescription.setVisibility(View.GONE);
+                }
+                mMessage.setVisibility(View.GONE);
             }
 
             setNextText(mUiStage.buttonText);
