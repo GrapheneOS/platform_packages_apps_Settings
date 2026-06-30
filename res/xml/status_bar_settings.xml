@@ -43,7 +43,9 @@
     </PreferenceCategory>
 
     <PreferenceCategory
-        android:title="@string/system_icons_category">
+        android:title="@string/system_icons_category"
+        android:featureFlag="android.app.status_bar_settings"
+        >
 
         <com.android.settingslib.RestrictedSwitchPreference
             android:key="mute_icon"
@@ -66,7 +68,9 @@
     </PreferenceCategory>
 
     <PreferenceCategory
-        android:title="@string/digital_assistant_category">
+        android:title="@string/digital_assistant_category"
+        android:featureFlag="android.app.status_bar_agent_icon"
+    >
 
         <SwitchPreferenceCompat
             android:key="status_bar_agent_icon"
