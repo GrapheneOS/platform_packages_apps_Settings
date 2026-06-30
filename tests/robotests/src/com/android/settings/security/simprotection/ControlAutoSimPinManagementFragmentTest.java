@@ -34,6 +34,7 @@ import static com.google.common.truth.Truth.assertThat;
 import android.app.Application;
 import android.app.KeyguardManager;
 import android.hardware.biometrics.BiometricPrompt;
+import android.os.Bundle;
 import android.os.PersistableBundle;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -1235,14 +1236,62 @@ public class ControlAutoSimPinManagementFragmentTest {
                 });
     }
 
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void simStateChange_monitoredSlot_finishesActivity() {
+        Bundle args = new Bundle();
+        args.putInt("slot_index", 1);
+        setupActiveSimCards(/* count= */ 2, /* isEmbedded= */ false);
+
+        launchFragment(
+                args,
+                fragment -> {
+                    // Change active SIMs to 1 (removes slot 1, changing its subId to INVALID)
+                    setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
+
+                    ShadowLooper.idleMainLooper();
+
+                    assertThat(fragment.getActivity().isFinishing()).isTrue();
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void simStateChange_otherSlot_doesNotFinishActivity() {
+        Bundle args = new Bundle();
+        args.putInt("slot_index", 0);
+        setupActiveSimCards(/* count= */ 2, /* isEmbedded= */ false);
+
+        launchFragment(
+                args,
+                fragment -> {
+                    // Change active SIMs to 1 (removes slot 1, slot 0 remains subId 1)
+                    setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
+
+                    ShadowLooper.idleMainLooper();
+
+                    assertThat(fragment.getActivity().isFinishing()).isFalse();
+                });
+    }
+
     // ==========================================
     // Helper Methods
     // ==========================================
 
     private void launchFragment(Consumer<TestFragment> testBlock) {
+        launchFragment(null, testBlock);
+    }
+
+    private void launchFragment(Bundle args, Consumer<TestFragment> testBlock) {
         FragmentScenario<TestFragment> scenario =
                 FragmentScenario.launchInContainer(
-                        TestFragment.class, null, R.style.Theme_Settings);
+                        TestFragment.class, args, R.style.Theme_Settings);
 
         scenario.onFragment(
                 fragment -> {

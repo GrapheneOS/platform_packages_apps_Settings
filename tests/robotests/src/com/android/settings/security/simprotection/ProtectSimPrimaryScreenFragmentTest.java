@@ -673,6 +673,23 @@ public class ProtectSimPrimaryScreenFragmentTest {
                 });
     }
 
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void simStateChange_finishesActivity() {
+        launchFragment(
+                fragment -> {
+                    // Simulate SIM removal (change active SIM count from 1 to 0)
+                    setupActiveSimCards(/* count= */ 0, /* isEmbedded= */ false);
+
+                    ShadowLooper.idleMainLooper();
+
+                    assertThat(fragment.getActivity().isFinishing()).isTrue();
+                });
+    }
+
     private SimPinProtectionToggleController getController(TestFragment fragment, String key) {
         return fragment.useAll(SimPinProtectionToggleController.class).stream()
                 .filter(c -> c.getPreferenceKey().equals(key))

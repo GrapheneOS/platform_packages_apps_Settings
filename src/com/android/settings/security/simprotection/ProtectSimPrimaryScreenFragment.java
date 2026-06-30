@@ -33,6 +33,8 @@ import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.network.telephony.ConvertToEsimPreferenceController;
 
+import com.google.common.collect.ImmutableList;
+
 import java.util.List;
 
 /**
@@ -72,6 +74,18 @@ public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
         super.onAttach(context);
 
         mAutoManagedSimPinHelper = autoManagedSimPinHelper;
+
+        getLifecycle()
+                .addObserver(
+                        new SimStateChangeObserver<>(
+                                context,
+                                /* stateSupplier= */ () ->
+                                        ImmutableList.of(
+                                                mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
+                                                        0),
+                                                mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
+                                                        1)),
+                                /* onStateChangedAction= */ this::finishActivityIfAlive));
 
         mControllers = useAll(SimPinProtectionToggleController.class);
         for (SimPinProtectionToggleController controller : mControllers) {
@@ -134,6 +148,14 @@ public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
     public void onCreate(Bundle bundle) {
         super.onCreate(bundle);
 
+        if (mAutoManagedSimPinHelper.getSubscriptionIdForSlot(0)
+                        == SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                && mAutoManagedSimPinHelper.getSubscriptionIdForSlot(1)
+                        == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            finishActivityIfAlive();
+            return;
+        }
+
         for (SimPinProtectionToggleController controller : mControllers) {
             controller.obtainViewModel();
         }
@@ -179,5 +201,11 @@ public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
         category.setTitle(
                 AutoManagedSimPinHelper.getSubscriptionName(getContext(), info, slotIndex));
         category.setVisible(true);
+    }
+
+    private void finishActivityIfAlive() {
+        if (getActivity() != null && !getActivity().isFinishing()) {
+            getActivity().finish();
+        }
     }
 }
