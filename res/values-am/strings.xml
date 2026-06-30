@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"የማያ ገጽ መቆለፊያ ያቀናብሩ"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ለተጨማሪ ደህንነት ሲባል ለዚህ መሣሪያ ፒን፣ ሥርዓተ-ጥለት ወይም የይለፍ ቃል ያቀናብሩ።"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ለተጨማሪ ደኅንነት፣ ለዚህ መሣሪያ ሰካ ወይም የይለፍ ቃል ያቀናብሩ።"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"ለመክፈት የጣት አሻራን ያክሉ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"ማሳያ ቆልፍ ምረጥ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"የማያ ገጽ መቆለፊያን ይምረጡ"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"የዚህ መሣሪያ አስተዳዳሪ መተግበሪያን አግብር"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"የመሣሪያ አስተዳዳሪ"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ይህን የአስተዳዳሪ መተግበሪያ ማግበር የ<xliff:g id="APP_NAME">%1$s</xliff:g> መተግበሪያው የሚከተሉትን ክንውኖች እንዲያከናውን ያስችለዋል፦"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"ይህ መሣሪያ በ<xliff:g id="APP_NAME_0">%1$s</xliff:g> ይቀናበራል እና ክትትል ይደረግበታል። \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> እንደ የመተግበሪያ ማገድ እና የይዘት ገደቦች ያሉ የወላጅ መቆጣጠሪያዎች ቅንብሮችን ማስተዳደር ይችላሉ።"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ይህ መሣሪያ በ<xliff:g id="APP_NAME_0">%1$s</xliff:g> ይቀናበራል እና ክትትል ይደረግበታል። \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> እንደ የመተግበሪያ ማገድ እና የይዘት ገደቦች ያሉ የወላጅ መቆጣጠሪያዎች ቅንብሮችን ማስተዳደር ይችላሉ።"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ይህ መሣሪያ በ<xliff:g id="APP_NAME">%1$s</xliff:g> ይቀናበራል እና ክትትል ይደረግበታል።"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ይህ የአስተዳዳሪ መተግበሪያ ገቢር ሲሆን መተግበሪያ <xliff:g id="APP_NAME">%1$s</xliff:g> የሚከተሉትን ክወናዎች እንዲያከናውን ያስችለዋል፦"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"የመገለጫ አቀናባሪ ገቢር ይሁን?"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"በቅርቡ የተጫነ"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"ዛሬ የጠፋው ጊዜ"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"የታገዱ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ከገደቦች ጋር (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ሁሉም መተግበሪያዎች"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# ደቂቃ}one{# ደቂቃ}other{# ደቂቃ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ሰዓት}one{# ሰዓ}other{# ሰዓ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g><xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"መተግበሪያውን ፍቀድ"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ታግዷል"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"ጊዜው አብቅቷል"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ይህ መተግበሪያ አሁን በዚህ መሣሪያ ላይ ታግዷል። መታየት ወይም ጥቅም ላይ መዋል አይችልም።"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"የጊዜ ገደብ የለም"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"የጊዜ ገደብ ያቀናብሩ (ሰሰ:ደደ)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ይቅር"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"የመተግበሪያ ዝርዝሮች"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"በእነዚህ የመተግበሪያ ቅንብሮች ላይ የሚደረጉ ለውጦች የሚተገበሩት በዚህ መሣሪያ ላይ ብቻ ነው"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"የሥርዓት መተግበሪያዎች ሁልጊዜ ይገኛሉ እና የጊዜ ገደቦች ሊኖራቸው ወይም ሊታገዱ አይችሉም"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"የድር የይዘት ማጣሪያዎች"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"የድር ጣቢያ ማጣሪያዎች፣ ጣቢያዎች አግድ፣ የአሳሽ ማጣሪያዎች፣ ግልፅ ጣቢያዎችን አግድ፣ ጣቢያዎችን አጣራ፣ የፍለጋ ውጤቶችን አግድ፣ ግልፅ የፍለጋ ውጤቶችን አጣራ፣ የይዘት ገደቦች"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ድር ጣቢያዎች"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ሲምዎ ከዚህ መሣሪያ ሲወገድ ለመክፈት ፒን መጠየቅ ይችላሉ"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ተመለስ፣ መነሻ፣ የቅርብ ጊዜዎች።"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"የቅርብ ጊዜዎቹ፣ መነሻ፣ ተመለስ።"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

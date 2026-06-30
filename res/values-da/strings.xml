@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Konfigurer en skærmlås"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Beskyt denne enhed bedre ved at konfigurere en pinkode, et mønster eller en adgangskode."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Beskyt denne enhed bedre ved at konfigurere en pinkode eller en adgangskode."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Tilføj fingeraftryk for at låse op"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Vælg skærmlås"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Vælg en skærmlås"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Aktivér denne app til enhedsadministration"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Enhedsadministrator"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Hvis denne administratorapp aktiveres, får appen <xliff:g id="APP_NAME">%1$s</xliff:g> tilladelse til at foretage følgende handlinger:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Denne enhed administreres og overvåges af <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kan administrere indstillinger for børnesikring, f.eks. blokering af apps og indholdsbegrænsninger."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Denne enhed administreres og overvåges af <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kan administrere indstillinger for børnesikring, f.eks. blokering af apps og indholdsbegrænsninger."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Denne enhed administreres og overvåges af <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Denne administratorapp er aktiv og giver appen <xliff:g id="APP_NAME">%1$s</xliff:g> tilladelse til at udføre følgende handlinger:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Vil du aktivere Profiladministrator?"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Installeret for nylig"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Tidsforbrug i dag"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokeret (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Med grænser (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Alle apps"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min.}one{# min}other{# min.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# t.}one{# hr}other{# t.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> og <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Tillad appen"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blokeret"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Tiden er gået"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Denne app er nu blokeret på denne enhed. Du kan ikke se eller bruge den."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Ingen tidsgrænse"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Angiv tidsgrænse (TT:MM)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Annuller"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Appoplysninger"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Ændringer af disse appindstillinger gælder kun for denne enhed"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Systemapps er altid tilgængelige og kan ikke have tidsgrænser eller blokeres"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Indholdsfiltre til webindhold"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Websitefiltre, blokere websites, browserfiltre, blokere eksplicitte websites, filtrere websites, blokere søgeresultater, filtrere eksplicitte søgeresultater, indholdsbegrænsninger"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Websites"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Du kan kræve en pinkode for at låse dit SIM-kort op, når det fjernes fra denne enhed"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Tilbage, Hjem, Seneste."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Seneste, Hjem, Tilbage."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

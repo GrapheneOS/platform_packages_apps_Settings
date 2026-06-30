@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Nastavite zaklepanje zaslona"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Za večjo varnost nastavite kodo PIN, vzorec ali geslo za to napravo."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Za večjo varnost nastavite kodo PIN ali geslo za to napravo."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Dodajanje prstnega odtisa za odklepanje"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Izberite zaklepanje zaslona"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Izberite zaklepanje zaslona"</string>
@@ -1521,8 +1541,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Zaklepanja kartice SIM ni mogoče vklopiti"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"V redu"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Prekliči"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Shranjevanje kode PIN v upravitelja gesel"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Nastavitve zaščite kartice SIM"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"Zahtevaj kodo PIN za kartico SIM"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"Zahtevaj kodo PIN za kartico e-SIM"</string>
@@ -2614,12 +2633,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Izboljšanje kontrasta besedila"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Funkcija Visokokontrastno besedilo je bila zamenjana s funkcijo Obrobljeno besedilo. Vklopite jo lahko tukaj: <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Odpri <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"Popravljanje barv je posodobljeno"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Pregled nastavitve popravljanja barv"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Pregled"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Obrobljeno besedilo"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"Okrog besedila dodajte črno ali belo ozadje, da povečate kontrast"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"Samodejno posodobi povečavo zaslona"</string>
@@ -2816,45 +2832,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"Bližnjice za dostopnost"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"Gumb za dostopnost, bližnjica gumbov za glasnost"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"Prikaži v »Hitrih nastavitvah«"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Prilagodi prikaz barv za pomoč osebam z motnjami barvnega vida"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"Vrste popravkov"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"Popravljanje barv spremeni barve zaslona za lažje razlikovanje med različnimi odtenki. Ta funkcija je zasnovana za osebe z motnjami barvnega vida in ni namenjena splošnemu izboljšanju prikaza."</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Vzorčno e-poštno sporočilo"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Dobro jutro! Tukaj je &lt;a href=&gt;deljeni dokument&lt;/a&gt; za projekt. Preglejte &lt;font color=red&gt;nujne elemente&lt;/font&gt;, označene z rdečo, in &lt;font color=green&gt;dokončane elemente&lt;/font&gt;, označene z zeleno."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Rdeča in zelena, šibka zelena"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Rdeča-zelena (devteranomalija)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Rdeča in zelena, šibka rdeča"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"Rdeča-zelena (protanomalija)"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"Modra in rumena"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"Modra-rumena (tritanomalija)"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"Sivine"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"Sivine"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"Intenzivnost"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"Intenzivnost"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"Ni na voljo v načinu sivin ali pri onemogočenem popravljanju barv"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"Prilagajajte, dokler se vam vzorčne slike ne zdijo jasne"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"Devteranomalija"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"Ločevanje prekrivajočih se zelenih, rdečih in rjavih barv"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"Protanomalija"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"Posvetlite temno rdeče odtenke in jih ločite od zelenih"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"Tritanomalija"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"Ločene prekrivajoče se modre, zelene in rumene barve"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"Odstrani vso barvo"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"Zelo zatemnjen zaslon"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"Zelo zatemni zaslon"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"Bližnjica za zelo zatemnjen zaslon"</string>
@@ -3298,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Aktiviraj to skrbniško aplikacijo naprave"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Skrbnik naprave"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Če aktivirate to skrbniško aplikacijo, boste aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g> omogočili izvajanje teh dejanj:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"To napravo bo upravljala in nadzirala aplikacija <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\nAplikacija <xliff:g id="APP_NAME_1">%1$s</xliff:g> bo lahko upravljala nastavitve starševskega nadzora, kot sta blokiranje aplikacij in omejitve vsebine."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"To napravo bo upravljala in nadzirala aplikacija <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\nAplikacija <xliff:g id="APP_NAME_1">%1$s</xliff:g> bo lahko upravljala nastavitve starševskega nadzora, kot sta blokiranje aplikacij in omejitve vsebine."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"To napravo bo upravljala in nadzirala aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ta skrbniška aplikacija je aktivna in aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g> omogoča izvajanje teh dejanj:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Želite aktivirati Upravitelja profilov?"</string>
@@ -6288,30 +6291,24 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedavno nameščeno"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Danes porabljen čas"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokirano (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"Z omejitvami (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Vse aplikacije"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}one{# min}two{# min}few{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}one{# h}two{# h}few{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Dovoli aplikacijo"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blokirano"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Čas je potekel"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Ta aplikacija je zdaj blokirana v tej napravi. Ni na voljo za ogled ali uporabo."</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Brez časovne omejitve"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Nastavitev časovne omejitve (HH:MM)"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Če blokirate to aplikacijo, Android in druge aplikacije morda ne bodo več delovali, kot bi morali. Upoštevajte, da te aplikacije ni mogoče izbrisati, ker je bila vnaprej nameščena v tej napravi. Če jo blokirate, jo boste izklopili in skrili v napravi."</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Blokiraj aplikacijo"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Prekliči"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Podrobnosti o aplikaciji"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Spremembe teh nastavitev aplikacij veljajo samo za to napravo"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Sistemske aplikacije so vedno na voljo in zanje ni mogoče nastaviti časovnih omejitev ali jih blokirati"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtri spletne vsebine"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"filtri spletnih mest, blokiranje spletnih mest, filtri v brskalniku, blokiranje eksplicitnih spletnih mest, filtriranje spletnih mest, blokiranje rezultatov iskanja, filtriranje eksplicitnih rezultatov iskanja, omejitve vsebine"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Spletna mesta"</string>
@@ -6521,4 +6518,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Za odklepanje kartice SIM po njeni odstranitvi iz te naprave lahko zahtevate kodo PIN"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Pomik nazaj, Pomik za začetni zaslon, Nedavni elementi."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedavni elementi, Pomik za začetni zaslon, Pomik nazaj."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

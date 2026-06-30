@@ -747,14 +747,32 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"កំណត់​ការចាក់​សោអេក្រង់"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"ដើម្បីទទួលបានសុវត្ថិភាពបន្ថែម សូមកំណត់​កូដ PIN, លំនាំ ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"ដើម្បីទទួលបានសុវត្ថិភាពបន្ថែម សូមកំណត់​កូដ PIN ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"ដើម្បីសុវត្ថិភាពរបស់អ្នក សូមកំណត់​កូដ PIN, លំនាំ ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"ដើម្បីសុវត្ថិភាពរបស់អ្នក សូមកំណត់កូដ PIN ឬពាក្យសម្ងាត់សម្រាប់ឧបករណ៍នេះ។"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"កំណត់ការចាក់សោអេក្រង់"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"កំណត់​ការចាក់​សោអេក្រង់"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ដើម្បីទទួលបានសុវត្ថិភាពបន្ថែម សូមកំណត់​កូដ PIN, លំនាំ ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ដើម្បីទទួលបានសុវត្ថិភាពបន្ថែម សូមកំណត់​កូដ PIN ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"បញ្ចូល​ស្នាម​ម្រាមដៃ​ដើម្បី​ដោះសោ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"ជ្រើស​រើសការ​ចាក់សោ​អេក្រង់"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"ជ្រើសរើសការចាក់សោអេក្រង់"</string>
@@ -3279,7 +3297,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"បើកដំណើរការ​កម្មវិធី​អ្នក​គ្រប់គ្រង​ឧបករណ៍​នេះ"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"អ្នកគ្រប់គ្រងឧបករណ៍"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ការបើក​ដំណើរការ​កម្មវិធី​អ្នកគ្រប់គ្រង​នេះ​នឹងអនុញ្ញាតឲ្យកម្មវិធី <xliff:g id="APP_NAME">%1$s</xliff:g> ធ្វើប្រតិបត្តិការដូចខាងក្រោម៖"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"ឧបករណ៍​នេះ​នឹងត្រូវបាន​គ្រប់គ្រង និង​តាមដានដោយ <xliff:g id="APP_NAME_0">%1$s</xliff:g>។ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> នឹងអាចគ្រប់គ្រងការកំណត់ការគ្រប់គ្រងដោយមាតាបិតា ដូចជាការទប់ស្កាត់កម្មវិធី និងការរឹតបន្តឹង​ខ្លឹមសារជាដើម។"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ឧបករណ៍​នេះ​នឹងត្រូវបាន​គ្រប់គ្រង និង​តាមដានដោយ <xliff:g id="APP_NAME_0">%1$s</xliff:g>។ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> នឹងអាចគ្រប់គ្រងការកំណត់ការគ្រប់គ្រងដោយមាតាបិតា ដូចជាការទប់ស្កាត់កម្មវិធី និងការរឹតបន្តឹង​ខ្លឹមសារជាដើម។"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ឧបករណ៍​នេះ​នឹង​ស្ថិតក្រោមការគ្រប់គ្រង និង​ការពិនិត្យតាមដាន​ដោយ <xliff:g id="APP_NAME">%1$s</xliff:g>។"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"កម្មវិធីអ្នក​គ្រប់គ្រង​នេះ​កំពុងដំណើរការ និងអនុញ្ញាតឲ្យកម្មវិធី <xliff:g id="APP_NAME">%1$s</xliff:g> ធ្វើប្រតិបត្តិការដូចខាងក្រោម៖"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"ឲ្យកម្មវិធីគ្រប់គ្រងប្រវត្តិរូបសកម្ម?"</string>
@@ -4011,8 +4031,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"គ្រប់គ្រងដោយប្រើ AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"របារ​ស្ថានភាព"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"គ្រប់គ្រងរូបតំណាងប្រព័ន្ធ និងការជូនដំណឹងនៅលើរបារ​ស្ថានភាព"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"ជំនួយការឌីជីថល"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"បង្ហាញភ្នាក់ងារជាជំនួយការនៅក្នុងរបារស្ថានភាព"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"អនុញ្ញាតឱ្យភ្នាក់ងារជាជំនួយការបង្ហាញដំណើរការ និងព័ត៌មានថ្មីៗអំពីកិច្ចការនៅក្នុងរបារ​ស្ថានភាព"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"ទាំងអស់"</string>
@@ -6267,16 +6286,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"បាន​ដំឡើង​ថ្មីៗ"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"រយៈពេល​ដែល​បានចំណាយ​នៅថ្ងៃនេះ"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"បាន​ទប់ស្កាត់ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"មានរយៈពេលកំណត់ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"កម្មវិធី​ទាំងអស់"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# ន}other{# ន}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ម៉}other{# ម៉}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"អនុញ្ញាត​កម្មវិធី"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"បាន​ទប់ស្កាត់"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"អស់ម៉ោង"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ឥឡូវនេះ កម្មវិធីនេះត្រូវបាន​ទប់ស្កាត់នៅលើឧបករណ៍នេះ។ មិនអាចមើលឃើញ ឬប្រើកម្មវិធីនេះបានទេ។"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"គ្មានរយៈពេល​កំណត់"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"ដាក់រយៈពេលកំណត់ (HH:MM)"</string>
@@ -6286,8 +6303,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"បោះបង់"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ព័ត៌មានលម្អិត​អំពីកម្មវិធី"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ការផ្លាស់ប្ដូរចំពោះការកំណត់កម្មវិធីទាំងនេះអនុវត្តចំពោះតែឧបករណ៍នេះប៉ុណ្ណោះ"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"កម្មវិធីប្រព័ន្ធអាចប្រើបានជានិច្ច និងមិនអាចមានរយៈពេលកំណត់ ឬត្រូវបានទប់ស្កាត់ទេ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"តម្រងខ្លឹមសារលើបណ្ដាញ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"តម្រងគេហទំព័រ, ទប់ស្កាត់គេហទំព័រ, តម្រងកម្មវិធីរុករកតាមអ៊ីនធឺណិត, ទប់ស្កាត់គេហទំព័រស្ដែងជ្រុល, ត្រងគេហទំព័រ, ទប់ស្កាត់លទ្ធផលស្វែងរក, ត្រងលទ្ធផលស្វែងរកស្ដែងជ្រុល, ការរឹតបន្តឹង​ខ្លឹមសារ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"គេហទំព័រ"</string>
@@ -6497,4 +6513,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"អ្នកអាចតម្រូវឱ្យមានកូដ PIN ដើម្បីដោះសោស៊ីមរបស់អ្នក នៅពេលដកវាចេញពីឧបករណ៍នេះ"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ថយក្រោយ ទំព័រដើម ថ្មីៗ។"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ថ្មីៗ ទំព័រដើម ថយក្រោយ។"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>
