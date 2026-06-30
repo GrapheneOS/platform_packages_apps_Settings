@@ -46,14 +46,8 @@ public class WifiSliceItem {
     private boolean mIsInstantHotspotNetwork;
     private int mInstantHotspotDeviceType;
 
-    // These values must be kept within [WifiEntry.WIFI_LEVEL_MIN, WifiEntry.WIFI_LEVEL_MAX]
-    private static final int[] WIFI_CONNECTION_STRENGTH = {
-            R.string.accessibility_no_wifi,
-            R.string.accessibility_wifi_one_bar,
-            R.string.accessibility_wifi_two_bars,
-            R.string.accessibility_wifi_three_bars,
-            R.string.accessibility_wifi_signal_full
-    };
+    private static final int[] WIFI_CONNECTION_STRENGTH =
+            com.android.settingslib.AccessibilityContentDescriptions.WIFI_CONNECTION_STRENGTH;
 
     public WifiSliceItem(Context context, WifiEntry wifiEntry) {
         mContext = context;
