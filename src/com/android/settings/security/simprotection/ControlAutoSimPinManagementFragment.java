@@ -76,11 +76,7 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
                                 /* stateSupplier= */ () ->
                                         mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
                                                 mSlotIndex),
-                                /* onStateChangedAction= */ () -> {
-                                    if (getActivity() != null && !getActivity().isFinishing()) {
-                                        getActivity().finish();
-                                    }
-                                }));
+                                /* onStateChangedAction= */ this::finishActivityIfAlive));
 
         ManualSimProtectionModePreferenceController manualController =
                 use(ManualSimProtectionModePreferenceController.class);
@@ -99,6 +95,13 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     @Override
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+
+        if (mAutoManagedSimPinHelper.getSubscriptionIdForSlot(mSlotIndex)
+                == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            finishActivityIfAlive();
+            return;
+        }
+
         use(SimPinProtectionToggleController.class).obtainViewModel();
         use(ManualSimProtectionModePreferenceController.class).obtainViewModel();
         use(AutomaticSimProtectionModePreferenceController.class).obtainViewModel();
@@ -163,6 +166,12 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
             SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
             category.setTitle(
                     AutoManagedSimPinHelper.getSubscriptionName(getContext(), info, mSlotIndex));
+        }
+    }
+
+    private void finishActivityIfAlive() {
+        if (getActivity() != null && !getActivity().isFinishing()) {
+            getActivity().finish();
         }
     }
 }
