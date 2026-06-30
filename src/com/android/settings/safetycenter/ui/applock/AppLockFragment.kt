@@ -188,7 +188,7 @@ class AppLockFragment : DashboardFragment() {
         super.onStart()
         // Secure the host activity against screenshot capture in the Recents screen while this
         // sensitive fragment is active and visible. This is restored in onStop.
-        activity?.setRecentsScreenshotEnabled(false)
+        activity?.let { AppLockActivityHelper.setupRecentsPrivacy(it) }
         logDebug("onStart: isSecure=$isDeviceSecure, isAuthed=${AppLockAuthTracker.isAuthed}")
 
         if (isDeviceSecure) {
@@ -230,12 +230,7 @@ class AppLockFragment : DashboardFragment() {
             // is still visible. Recents preview protection is handled separately via
             // setRecentsScreenshotEnabled.
             setContentVisible(false)
-            // Restore the screenshot capability for the host activity so other shared fragments
-            // aren't affected. Ideally, we would restore it to the original value, but the Activity
-            // API doesn't provide a getter to read the current state. We assume the default state
-            // is true (framework default), and that any other shared fragment requiring this
-            // capability to be disabled will manage it in its own lifecycle.
-            activity?.setRecentsScreenshotEnabled(true)
+            activity?.let { AppLockActivityHelper.restoreRecentsPrivacy(it) }
         }
     }
 
