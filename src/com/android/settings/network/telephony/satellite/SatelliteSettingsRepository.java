@@ -20,11 +20,15 @@ import static android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT
 import static android.telephony.CarrierConfigManager.KEY_SATELLITE_ESOS_SUPPORTED_BOOL;
 
 import android.annotation.Nullable;
+import androidx.annotation.NonNull;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.telephony.SubscriptionManager;
 import android.telephony.satellite.SatelliteManager;
+import android.telephony.satellite.SatelliteModemStateCallback;
 import android.util.Log;
+
+import java.util.concurrent.Executor;
 
 import com.android.settings.overlay.FeatureFactory;
 
@@ -146,5 +150,42 @@ public class SatelliteSettingsRepository {
                 PackageManager.FEATURE_TELEPHONY_SATELLITE);
         Log.d(TAG, "isSatelliteHardwareSupported: " + res);
         return res;
+    }
+
+    /**
+     * Helper method to check if the modem state indicates satellite is enabled or
+     * being enabled.
+     */
+    public boolean isSatelliteEnabledOrBeingEnabled(int state) {
+        boolean enabled = state != SatelliteManager.SATELLITE_MODEM_STATE_OFF
+                && state != SatelliteManager.SATELLITE_MODEM_STATE_UNAVAILABLE
+                && state != SatelliteManager.SATELLITE_MODEM_STATE_UNKNOWN;
+        Log.d(TAG, "isSatelliteEnabledOrBeingEnabled: state=" + state + ", enabled=" + enabled);
+        return enabled;
+    }
+
+    /** Register for modem state changed via SatelliteManager. */
+    public void registerForModemStateChanged(
+            @NonNull Executor executor, @NonNull SatelliteModemStateCallback callback) {
+        SatelliteManager sm = getSatelliteManager();
+        if (sm != null) {
+            try {
+                sm.registerForModemStateChanged(executor, callback);
+            } catch (IllegalStateException e) {
+                Log.e(TAG, "registerForModemStateChanged: IllegalStateException", e);
+            }
+        }
+    }
+
+    /** Unregister for modem state changed via SatelliteManager. */
+    public void unregisterForModemStateChanged(@NonNull SatelliteModemStateCallback callback) {
+        SatelliteManager sm = getSatelliteManager();
+        if (sm != null) {
+            try {
+                sm.unregisterForModemStateChanged(callback);
+            } catch (IllegalStateException e) {
+                Log.e(TAG, "unregisterForModemStateChanged: IllegalStateException", e);
+            }
+        }
     }
 }

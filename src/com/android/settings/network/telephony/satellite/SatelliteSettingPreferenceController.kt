@@ -23,8 +23,10 @@ import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMA
 import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_HYBRID
 import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_MANUAL
 import android.telephony.SubscriptionManager
+import android.telephony.satellite.SatelliteModemStateCallback
 import android.util.Log
 import android.widget.Toast
+import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
@@ -51,14 +53,23 @@ constructor(
     context: Context,
     key: String,
     private val satelliteRepository: SatelliteRepository = SatelliteRepository(context),
-) : TelephonyBasePreferenceController(context, key), Preference.OnPreferenceChangeListener {
+) : TelephonyBasePreferenceController(context, key), Preference.OnPreferenceChangeListener, DefaultLifecycleObserver {
 
     private var preference: SatellitePreference? = null
     private var satelliteToggleClient: SatelliteToggleClient? = null
 
     private var carrierRoamingNtnConnectedType = CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC
     private var isSatelliteEnabled = false
+    private var isSatelliteEnabledOrBeingEnabled = false
     private var viewScope: CoroutineScope? = null
+
+    private val satelliteModemStateCallback = SatelliteModemStateCallback { state ->
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        isSatelliteEnabledOrBeingEnabled = repository.isSatelliteEnabledOrBeingEnabled(state)
+        Log.d(TAG, "satelliteModemStateCallback: state=$state, isSatelliteEnabledOrBeingEnabled=$isSatelliteEnabledOrBeingEnabled")
+        updateSwitchEnablement()
+    }
 
     @VisibleForTesting
     constructor(
@@ -95,10 +106,22 @@ constructor(
         viewScope = viewLifecycleOwner.lifecycleScope
     }
 
+    override fun onStart(owner: LifecycleOwner) {
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        repository.registerForModemStateChanged(mContext.mainExecutor, satelliteModemStateCallback)
+    }
+
+    override fun onStop(owner: LifecycleOwner) {
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        repository.unregisterForModemStateChanged(satelliteModemStateCallback)
+        super.onStop(owner)
+    }
+
     override fun getAvailabilityStatus(subId: Int): Int {
         val repository =
             FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
-
         val isHardwareSupported = repository.isSatelliteHardwareSupported()
         val isCarrierSupported = repository.isSatelliteAttachSupported(subId)
         Log.d(TAG, "getAvailabilityStatus: subId=$subId, isHardwareSupported=$isHardwareSupported," +
@@ -219,7 +242,7 @@ constructor(
                 satelliteToggleClient?.requestEnabled(isChecked, carrierRoamingNtnConnectedType)
                     ?: false
 
-            pref.setSwitchEnabled(true)
+            updateSwitchEnablement()
             Log.d(TAG, "onPreferenceChange: framework requestEnabled($isChecked) result: $success")
 
             if (!success) {
@@ -254,12 +277,20 @@ constructor(
                     if (satPref.isChecked != isSatelliteEnabled) {
                         satPref.isChecked = isSatelliteEnabled
                     }
-                    satPref.setSwitchEnabled(true)
+                    updateSwitchEnablement()
                 }
                 Log.d(TAG, "Current satellite state for subId $mSubId: $isSatelliteEnabled")
             } else {
                 Log.e(TAG, "Failed to request enabled state for subId $mSubId")
             }
+        }
+    }
+
+    private fun updateSwitchEnablement() {
+        if (isSatelliteEnabledOrBeingEnabled) {
+            preference?.setSwitchEnabled(false)
+        } else {
+            preference?.setSwitchEnabled(true)
         }
     }
 

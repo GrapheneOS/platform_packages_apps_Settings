@@ -22,6 +22,7 @@ import android.os.PersistableBundle
 import android.telephony.CarrierConfigManager
 import android.telephony.SubscriptionManager
 import android.telephony.satellite.SatelliteManager
+import android.telephony.satellite.SatelliteModemStateCallback
 import android.util.Log
 import android.widget.Toast
 import androidx.lifecycle.DefaultLifecycleObserver
@@ -46,8 +47,17 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
     private var switchPreference: MainSwitchPreference? = null
     private var satelliteToggleClient: SatelliteToggleClient? = null
     private var isSatelliteEnabled = false
+    private var isSatelliteEnabledOrBeingEnabled = false
     private var connectType = CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMATIC
     private var viewScope: CoroutineScope? = null
+
+    private val satelliteModemStateCallback = SatelliteModemStateCallback { state ->
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        isSatelliteEnabledOrBeingEnabled = repository.isSatelliteEnabledOrBeingEnabled(state)
+        Log.d(TAG, "satelliteModemStateCallback: state=$state, isSatelliteEnabledOrBeingEnabled=$isSatelliteEnabledOrBeingEnabled")
+        updateSwitchEnablement()
+    }
 
     @VisibleForTesting
     constructor(context: Context, key: String, client: SatelliteToggleClient) : this(context, key) {
@@ -56,6 +66,16 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
 
     override fun onStart(owner: LifecycleOwner) {
         viewScope = owner.lifecycleScope
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        repository.registerForModemStateChanged(mContext.mainExecutor, satelliteModemStateCallback)
+    }
+
+    override fun onStop(owner: LifecycleOwner) {
+        val repository =
+            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
+        repository.unregisterForModemStateChanged(satelliteModemStateCallback)
+        super.onStop(owner)
     }
 
     fun init(subId: Int, satelliteManager: SatelliteManager?) {
@@ -137,7 +157,7 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
             val success = satelliteToggleClient?.requestEnabled(isChecked, connectType) ?: false
             Log.d(TAG, "setChecked: framework requestEnabled($isChecked) result: $success")
 
-            switchPreference?.isEnabled = true
+            updateSwitchEnablement()
 
             if (!success) {
                 Log.e(TAG, "Failed to set enabled=$isChecked")
@@ -192,7 +212,7 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
                     if (it.isChecked != isSatelliteEnabled) {
                         it.isChecked = isSatelliteEnabled
                     }
-                    it.isEnabled = true
+                    updateSwitchEnablement()
                 }
                 Log.d(TAG, "Current satellite state for subId $mSubId: $isSatelliteEnabled")
             } else {
@@ -200,6 +220,14 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
                 // We keep the switch enabled to allow the user to try toggling it again (manual
                 // retry)
             }
+        }
+    }
+
+    private fun updateSwitchEnablement() {
+        if (isSatelliteEnabledOrBeingEnabled) {
+            switchPreference?.isEnabled = false
+        } else {
+            switchPreference?.isEnabled = true
         }
     }
 

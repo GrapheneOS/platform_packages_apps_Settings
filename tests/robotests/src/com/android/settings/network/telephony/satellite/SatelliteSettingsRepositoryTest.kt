@@ -22,6 +22,7 @@ import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_AUTOMA
 import android.telephony.CarrierConfigManager.CARRIER_ROAMING_NTN_CONNECT_UNKNOWN
 import android.telephony.SubscriptionManager
 import android.telephony.satellite.SatelliteManager
+import android.telephony.satellite.SatelliteModemStateCallback
 import androidx.test.core.app.ApplicationProvider
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -32,12 +33,14 @@ import org.mockito.ArgumentMatchers.anyString
 import org.mockito.Mock
 import org.mockito.Mockito.`when`
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.verify
 import org.mockito.junit.MockitoJUnit
 import org.mockito.junit.MockitoRule
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowContextImpl
 import org.robolectric.shadows.ShadowPackageManager
+import java.util.concurrent.Executor
 
 @RunWith(RobolectricTestRunner::class)
 class SatelliteSettingsRepositoryTest {
@@ -133,5 +136,44 @@ class SatelliteSettingsRepositoryTest {
     @Test
     fun isSatelliteConnectivityUiEnabled_default_returnsFalse() {
         assertThat(repository.isSatelliteConnectivityUiEnabled()).isFalse()
+    }
+
+    @Test
+    fun isSatelliteEnabledOrBeingEnabled_modemStateOff_returnsFalse() {
+        val state = SatelliteManager.SATELLITE_MODEM_STATE_OFF
+        assertThat(repository.isSatelliteEnabledOrBeingEnabled(state)).isFalse()
+    }
+
+    @Test
+    fun isSatelliteEnabledOrBeingEnabled_modemStateUnavailable_returnsFalse() {
+        val state = SatelliteManager.SATELLITE_MODEM_STATE_UNAVAILABLE
+        assertThat(repository.isSatelliteEnabledOrBeingEnabled(state)).isFalse()
+    }
+
+    @Test
+    fun isSatelliteEnabledOrBeingEnabled_modemStateUnknown_returnsFalse() {
+        val state = SatelliteManager.SATELLITE_MODEM_STATE_UNKNOWN
+        assertThat(repository.isSatelliteEnabledOrBeingEnabled(state)).isFalse()
+    }
+
+    @Test
+    fun isSatelliteEnabledOrBeingEnabled_modemStateConnected_returnsTrue() {
+        val state = SatelliteManager.SATELLITE_MODEM_STATE_CONNECTED
+        assertThat(repository.isSatelliteEnabledOrBeingEnabled(state)).isTrue()
+    }
+
+    @Test
+    fun registerForModemStateChanged_callsManager() {
+        val mockCallback = mock(SatelliteModemStateCallback::class.java)
+        val mockExecutor = mock(Executor::class.java)
+        repository.registerForModemStateChanged(mockExecutor, mockCallback)
+        verify(mockSatelliteManager).registerForModemStateChanged(mockExecutor, mockCallback)
+    }
+
+    @Test
+    fun unregisterForModemStateChanged_callsManager() {
+        val mockCallback = mock(SatelliteModemStateCallback::class.java)
+        repository.unregisterForModemStateChanged(mockCallback)
+        verify(mockSatelliteManager).unregisterForModemStateChanged(mockCallback)
     }
 }
