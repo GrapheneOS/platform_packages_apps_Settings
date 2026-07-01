@@ -37,7 +37,12 @@ public class MuteIconPreferenceController extends TogglePreferenceController {
 
     @Override
     public int getAvailabilityStatus() {
-        return Flags.statusBarSettings() ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
+        if (!Flags.statusBarSettings()) {
+            return CONDITIONALLY_UNAVAILABLE;
+        }
+        boolean showSetting = mContext.getResources().getBoolean(
+                R.bool.config_statusbar_ringer_icon_supported);
+        return showSetting ? AVAILABLE : UNSUPPORTED_ON_DEVICE;
     }
 
     @Override

@@ -19,6 +19,9 @@
     <!-- If false, MIN is displayed. If true, MSID is displayed. -->
     <bool name="config_msid_enable" translatable="false">false</bool>
 
+    <!-- Whether to show the ringer status bar icon toggles (vibrate and mute) in settings. -->
+    <bool name="config_statusbar_ringer_icon_supported" translatable="false">true</bool>
+
     <string name="additional_system_update" translatable="false"></string>
     <string name="additional_system_update_menu" translatable="false"></string>
 
