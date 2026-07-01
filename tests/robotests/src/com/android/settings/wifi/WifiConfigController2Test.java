@@ -1461,6 +1461,7 @@ public class WifiConfigController2Test {
 
         assertThat(endIconView.getAccessibilityDelegate())
                 .isInstanceOf(WifiConfigController2.PasswordToggleIconAccessibilityDelegate.class);
+        assertThat(passwordLayout.getEndIconContentDescription()).isNull();
     }
 
     @Test
@@ -1487,6 +1488,15 @@ public class WifiConfigController2Test {
         reset(mockInfo);
         when(checkableHost.isChecked()).thenReturn(false);
         delegate.onInitializeAccessibilityNodeInfo(mockHost, mockInfo);
+
+        verify(mockInfo).setContentDescription(showPassword);
+        verify(mockInfo).setStateDescription("");
+        verify(mockInfo).setText(null);
+
+        // Verify behavior when the host view does not implement Checkable
+        reset(mockInfo);
+        View nonCheckableHost = mock(View.class);
+        delegate.onInitializeAccessibilityNodeInfo(nonCheckableHost, mockInfo);
 
         verify(mockInfo).setContentDescription(showPassword);
         verify(mockInfo).setStateDescription("");
