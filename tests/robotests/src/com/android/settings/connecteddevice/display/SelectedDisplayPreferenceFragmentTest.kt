@@ -23,6 +23,7 @@ import android.app.Application
 import android.app.TaskStackListener
 import android.content.Context
 import android.hardware.display.DisplayManager
+import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
@@ -46,6 +47,7 @@ import com.android.settings.connecteddevice.display.SelectedDisplayPreferenceFra
 import com.android.settings.testutils.InstantTaskExecutorRule
 import com.android.settingslib.RestrictedSwitchPreference
 import com.android.window.flags.Flags.FLAG_ENABLE_USER_PREFERRED_HDR_MODE
+import com.android.window.flags.Flags.FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertNull
 import org.junit.Assert.assertFalse
@@ -478,6 +480,102 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
                 Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY,
             )
         assertThat(valueAfterToggleOff).isEqualTo(0)
+    }
+
+    @Test
+    @DisableFlags(FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY)
+    fun testExternalDisplaySelected_flagDisabled_navbarModePreferenceNotShown() {
+        fragment = initFragment()
+        val display = mDisplays.first { it.id == EXTERNAL_DISPLAY_ID }
+        viewModel.updateSelectedDisplay(display.id)
+
+        val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
+        val subCategory =
+            category.findPreference<PreferenceCategory>(
+                PrefInfo.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY.key
+            )
+        assertNull(subCategory)
+    }
+
+    @Test
+    @EnableFlags(FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY)
+    fun testExternalDisplaySelected_flagEnabled_navbarModePreferenceShown() {
+        fragment = initFragment()
+        val display = mDisplays.first { it.id == EXTERNAL_DISPLAY_ID }
+        viewModel.updateSelectedDisplay(display.id)
+
+        val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
+        val subCategory =
+            category.findPreference<PreferenceCategory>(
+                PrefInfo.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY.key
+            )!!
+        assertThat(subCategory.isVisible).isTrue()
+
+        val modePref = subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_MODE.key)!!
+        assertThat(modePref.isVisible).isTrue()
+
+        // By default, the list options (Never, Always, Auto) should not be visible initially
+        val neverPref = subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_NEVER.key)!!
+        val alwaysPref =
+            subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_ALWAYS.key)!!
+        val autoPref = subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_AUTO.key)!!
+        assertThat(neverPref.isVisible).isFalse()
+        assertThat(alwaysPref.isVisible).isFalse()
+        assertThat(autoPref.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY)
+    fun testExternalDisplaySelected_flagEnabled_expandCollapseAndSelectNavbarMode() {
+        fragment = initFragment()
+        val display = mDisplays.first { it.id == EXTERNAL_DISPLAY_ID }
+        viewModel.updateSelectedDisplay(display.id)
+
+        val category = mPreferenceScreen.getPreference(0) as PreferenceCategory
+        val subCategory =
+            category.findPreference<PreferenceCategory>(
+                PrefInfo.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY.key
+            )!!
+        val modePref = subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_MODE.key)!!
+
+        // Action: Tap the main preference to expand it
+        modePref.onPreferenceClickListener!!.onPreferenceClick(modePref)
+
+        // Verification: The sub-preferences (Never, Always, Auto) should now be visible!
+        val neverPref = subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_NEVER.key)!!
+        val alwaysPref =
+            subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_ALWAYS.key)!!
+        val autoPref = subCategory.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_AUTO.key)!!
+        assertThat(neverPref.isVisible).isTrue()
+        assertThat(alwaysPref.isVisible).isTrue()
+        assertThat(autoPref.isVisible).isTrue()
+
+        // Action: Click Never and verify value written to Settings.Secure
+        neverPref.onPreferenceClickListener!!.onPreferenceClick(neverPref)
+        var modeValue =
+            Settings.Secure.getInt(
+                application.contentResolver,
+                Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+            )
+        assertThat(modeValue).isEqualTo(2) // Never
+
+        // Action: Click Always and verify value
+        alwaysPref.onPreferenceClickListener!!.onPreferenceClick(alwaysPref)
+        modeValue =
+            Settings.Secure.getInt(
+                application.contentResolver,
+                Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+            )
+        assertThat(modeValue).isEqualTo(1) // Always
+
+        // Action: Click Auto and verify value
+        autoPref.onPreferenceClickListener!!.onPreferenceClick(autoPref)
+        modeValue =
+            Settings.Secure.getInt(
+                application.contentResolver,
+                Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+            )
+        assertThat(modeValue).isEqualTo(0) // Auto
     }
 
     private fun setMirroringMode(enable: Boolean) {
