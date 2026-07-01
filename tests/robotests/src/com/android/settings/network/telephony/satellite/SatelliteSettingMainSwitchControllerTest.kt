@@ -23,6 +23,7 @@ import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.telephony.CarrierConfigManager
 import android.telephony.satellite.SatelliteManager
+import android.telephony.satellite.SatelliteModemStateCallback
 import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.preference.PreferenceManager
 import androidx.preference.PreferenceScreen
@@ -37,8 +38,10 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
+import org.mockito.Mockito.any
 import org.mockito.Mockito.anyBoolean
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.eq
@@ -51,6 +54,7 @@ import org.mockito.junit.MockitoRule
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowContextImpl
+import java.util.concurrent.Executor
 import java.util.Collections
 
 @RunWith(RobolectricTestRunner::class)
@@ -296,5 +300,64 @@ class SatelliteSettingMainSwitchControllerTest {
 
     companion object {
         private const val SUB_ID = 1
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun onStart_registersModemStateCallback() {
+        controller.init(SUB_ID, null)
+        controller.onStart(testLifecycleOwner)
+
+        verify(mockSatelliteSettingsRepository).registerForModemStateChanged(any(), any())
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun onStop_unregistersModemStateCallback() {
+        controller.init(SUB_ID, null)
+        controller.onStart(testLifecycleOwner)
+        controller.onStop(testLifecycleOwner)
+
+        verify(mockSatelliteSettingsRepository).unregisterForModemStateChanged(any())
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun modemStateCallback_satelliteActive_disablesSwitch() {
+        val callbackCaptor = ArgumentCaptor.forClass(SatelliteModemStateCallback::class.java)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEnabledOrBeingEnabled(anyInt()))
+            .thenReturn(true)
+
+        controller.displayPreference(preferenceScreen)
+        controller.init(SUB_ID, null)
+        controller.onStart(testLifecycleOwner)
+
+        verify(mockSatelliteSettingsRepository)
+            .registerForModemStateChanged(any(), callbackCaptor.capture())
+
+        callbackCaptor.value.onSatelliteModemStateChanged(7)
+
+        assertThat(switchPreference.isEnabled).isFalse()
+    }
+
+    @Test
+    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun modemStateCallback_satelliteInactive_enablesSwitch() {
+        val callbackCaptor = ArgumentCaptor.forClass(SatelliteModemStateCallback::class.java)
+        `when`(mockSatelliteSettingsRepository.isSatelliteEnabledOrBeingEnabled(anyInt()))
+            .thenReturn(false)
+
+        controller.displayPreference(preferenceScreen)
+        controller.init(SUB_ID, null)
+        controller.onStart(testLifecycleOwner)
+
+        switchPreference.isEnabled = false
+
+        verify(mockSatelliteSettingsRepository)
+            .registerForModemStateChanged(any(), callbackCaptor.capture())
+
+        callbackCaptor.value.onSatelliteModemStateChanged(4)
+
+        assertThat(switchPreference.isEnabled).isTrue()
     }
 }

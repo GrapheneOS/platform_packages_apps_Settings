@@ -776,7 +776,7 @@ class DisplayTopologyPreferenceController(
     companion object {
 
         private fun DisplayTopology.getLogicalDensityForDisplay(displayId: Int): Int {
-            val displayNode = DisplayTopology.findDisplay(displayId, this.root)
+            val displayNode = findDisplay(displayId)
             return displayNode?.logicalDensity ?: DisplayMetrics.DENSITY_DEFAULT
         }
 

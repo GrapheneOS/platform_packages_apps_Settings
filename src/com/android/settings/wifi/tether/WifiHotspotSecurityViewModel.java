@@ -17,7 +17,6 @@
 package com.android.settings.wifi.tether;
 
 import static android.app.admin.flags.Flags.policyStreamlining;
-import static android.app.admin.flags.Flags.policyStreamliningSubscriptions;
 import static android.app.admin.flags.Flags.policyStreamliningWifiTetheringMinimumSecurityLevel;
 import static android.net.wifi.SoftApConfiguration.SECURITY_TYPE_OPEN;
 import static android.net.wifi.SoftApConfiguration.SECURITY_TYPE_WPA2_PSK;
@@ -76,7 +75,6 @@ public class WifiHotspotSecurityViewModel extends AndroidViewModel {
         mViewItemMap.put(SECURITY_TYPE_OPEN, new ViewItem(KEY_SECURITY_NONE));
 
         if (policyStreamlining()
-                && policyStreamliningSubscriptions()
                 && policyStreamliningWifiTetheringMinimumSecurityLevel()) {
             for (Map.Entry<Integer, ViewItem> entry : mViewItemMap.entrySet()) {
                 entry.getValue().mEnforcedAdmin =
