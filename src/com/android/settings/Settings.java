@@ -467,6 +467,7 @@ public class Settings extends SettingsActivity {
     public static class AppMemoryUsageActivity extends SettingsActivity { /* empty */ }
     public static class OverlaySettingsActivity extends SettingsActivity { /* empty */ }
     public static class ManageExternalStorageActivity extends SettingsActivity { /* empty */ }
+    public static class ManageAssistantAudioActivity extends SettingsActivity { /* empty */ }
     public static class AppManageExternalStorageActivity extends SettingsActivity { /* empty */ }
     public static class MediaManagementAppsActivity extends SettingsActivity { /* empty */ }
     public static class AppMediaManagementAppsActivity extends SettingsActivity { /* empty */ }
