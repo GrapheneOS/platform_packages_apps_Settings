@@ -54,6 +54,9 @@
     },
     {
       "name": "SettingsPerfTests"
+    },
+    {
+      "name": "bedstead-settings-test"
     }
   ]
 }
