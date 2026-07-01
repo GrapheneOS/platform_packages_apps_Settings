@@ -122,12 +122,10 @@ constructor(
     override fun getAvailabilityStatus(subId: Int): Int {
         val repository =
             FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
-        val isHardwareSupported = repository.isSatelliteHardwareSupported()
         val isCarrierSupported = repository.isSatelliteAttachSupported(subId)
-        Log.d(TAG, "getAvailabilityStatus: subId=$subId, isHardwareSupported=$isHardwareSupported," +
-          " isCarrierSupported=$isCarrierSupported")
+        Log.d(TAG, "getAvailabilityStatus: subId=$subId, isCarrierSupported=$isCarrierSupported")
 
-        if (!isHardwareSupported || !isCarrierSupported) {
+        if (!isCarrierSupported) {
             return UNSUPPORTED_ON_DEVICE
         }
 
@@ -319,8 +317,7 @@ constructor(
                     FeatureFactory.featureFactory.telephonyFeatureProvider
                         .satelliteSettingsRepository
 
-                if (!repository.isSatelliteHardwareSupported() ||
-                    !repository.isSatelliteAttachSupported(subId)) {
+                if (!repository.isSatelliteAttachSupported(subId)) {
                     return@runBlocking false
                 }
 

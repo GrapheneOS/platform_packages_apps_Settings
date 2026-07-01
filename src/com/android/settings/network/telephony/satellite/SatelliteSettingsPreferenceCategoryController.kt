@@ -38,8 +38,7 @@ class SatelliteSettingsPreferenceCategoryController(context: Context, key: Strin
         val repository =
             FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
 
-        if (!repository.isSatelliteHardwareSupported() ||
-            !repository.isSatelliteAttachSupported(subId)) {
+        if (!repository.isSatelliteAttachSupported(subId)) {
             return UNSUPPORTED_ON_DEVICE
         }
 
@@ -52,10 +51,6 @@ class SatelliteSettingsPreferenceCategoryController(context: Context, key: Strin
 
         val repository =
             FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
-        if (!repository.isSatelliteHardwareSupported()) {
-            preferenceCategory?.isVisible = false
-            return
-        }
         val isSupported = repository.isSatelliteAttachSupported(mSubId)
         Log.d(TAG, "displayPreference: subId=$mSubId, isSupported=$isSupported")
 

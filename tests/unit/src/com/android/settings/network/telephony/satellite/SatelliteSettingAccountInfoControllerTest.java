@@ -101,7 +101,6 @@ public class SatelliteSettingAccountInfoControllerTest {
         }
         mContext = spy(ApplicationProvider.getApplicationContext());
         doReturn(mPackageManager).when(mContext).getPackageManager();
-        when(mSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true);
 
         mFakeFeatureFactory = FakeFeatureFactory.setupForTest();
         when(mFakeFeatureFactory.mTelephonyFeatureProvider.getSatelliteSettingsRepository())
@@ -118,13 +117,6 @@ public class SatelliteSettingAccountInfoControllerTest {
                 PREF_KEY_CATEGORY_YOUR_SATELLITE_PLAN);
         when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
         when(mTelephonyManager.getSimOperatorName(TEST_SUB_ID)).thenReturn(TEST_OPERATOR_NAME);
-    }
-
-    @Test
-    public void getAvailabilityStatus_hardwareFeatureMissing_returnsUnsupported() {
-        when(mSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false);
-
-        assertThat(mController.getAvailabilityStatus(TEST_SUB_ID)).isEqualTo(UNSUPPORTED_ON_DEVICE);
     }
 
     @Test

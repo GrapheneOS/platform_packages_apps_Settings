@@ -174,6 +174,7 @@ class SatelliteStateRepositoryTest {
             // Trigger the listener by updating the subscription info list
             shadowSubscriptionManager.setActiveSubscriptionInfoList(emptyList())
             advanceUntilIdle()
+            ShadowLooper.shadowMainLooper().idle()
 
             assertThat(values.last()).isEqualTo(2)
         }

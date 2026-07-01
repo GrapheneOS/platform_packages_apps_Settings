@@ -96,7 +96,6 @@ class SatelliteSettingPreferenceControllerTest {
 
         mockContext = spy(appProviderContext)
         doReturn(mockPm).whenever(mockContext).packageManager
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
         doReturn(null).whenever(mockContext).getSystemService(SatelliteManager::class.java)
 
         FeatureFactory.setFactory(mockContext, mockFeatureFactory)
@@ -376,18 +375,9 @@ class SatelliteSettingPreferenceControllerTest {
     }
 
     @Test
-    fun getAvailabilityStatus_hardwareFeatureMissing_returnsUnsupported() {
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false)
-
-        assertThat(controller.getAvailabilityStatus(TEST_SUB_ID))
-            .isEqualTo(com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE)
-    }
-
-    @Test
     fun getAvailabilityStatus_uiDisabled_returnsAvailable() {
         whenever(mockSatelliteSettingsRepository.isSatelliteConnectivityUiEnabled())
             .thenReturn(false)
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
 
         controller.initialize(TEST_SUB_ID)
         assertThat(controller.getAvailabilityStatus(TEST_SUB_ID))
@@ -398,7 +388,6 @@ class SatelliteSettingPreferenceControllerTest {
     fun searchItem_uiDisabled_returnsResult() {
         whenever(mockSatelliteSettingsRepository.isSatelliteConnectivityUiEnabled())
             .thenReturn(false)
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
 
         val searchItem = SatelliteSettingPreferenceController.Companion
             .SatelliteConnectivitySearchItem(mockContext)
