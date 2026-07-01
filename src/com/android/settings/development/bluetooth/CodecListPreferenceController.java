@@ -37,6 +37,7 @@ import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 import java.util.Map;
+import java.util.Optional;
 import java.util.TreeMap;
 
 /** List preference controller to set the Bluetooth A2DP codec */
@@ -49,6 +50,7 @@ public class CodecListPreferenceController extends AbstractBluetoothPreferenceCo
     @Nullable private final Callback mCallback;
     @Nullable protected final A2dpConfigStore mA2dpConfigStore;
     @Nullable protected ListPreference mListPreference;
+    private Optional<Boolean> mIsHDAudioEnabled = Optional.empty();
 
     public CodecListPreferenceController(
             @NonNull Context context,
@@ -178,13 +180,28 @@ public class CodecListPreferenceController extends AbstractBluetoothPreferenceCo
     }
 
     @Override
+    public void onBluetoothCodecUpdated() {
+        mIsHDAudioEnabled = Optional.empty();
+        super.onBluetoothCodecUpdated();
+    }
+
+    @Override
     public void onBluetoothServiceConnected(@NonNull BluetoothA2dp bluetoothA2dp) {
         super.onBluetoothServiceConnected(bluetoothA2dp);
+        mIsHDAudioEnabled = Optional.empty();
         initConfigStore();
     }
 
+    @Override
+    public void onBluetoothServiceDisconnected() {
+        super.onBluetoothServiceDisconnected();
+        mIsHDAudioEnabled = Optional.empty();
+    }
+
+    @Override
     public void onHDAudioEnabled(boolean enabled) {
         Log.d(TAG, "onHDAudioEnabled: enabled=" + enabled);
+        mIsHDAudioEnabled = Optional.of(enabled);
         if (mListPreference == null) {
             Log.e(TAG, "onHDAudioEnabled: List preference is null");
             return;
@@ -321,6 +338,9 @@ public class CodecListPreferenceController extends AbstractBluetoothPreferenceCo
 
     @VisibleForTesting
     boolean isHDAudioEnabled() {
+        if (mIsHDAudioEnabled.isPresent()) {
+            return mIsHDAudioEnabled.get();
+        }
         final BluetoothA2dp bluetoothA2dp = mBluetoothA2dp;
         if (bluetoothA2dp == null) {
             Log.e(TAG, "isHDAudioEnabled: Unable to get codec status. BluetoothA2dp is null.");

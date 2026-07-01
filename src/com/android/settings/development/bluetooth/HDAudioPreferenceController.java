@@ -17,8 +17,12 @@
 package com.android.settings.development.bluetooth;
 
 import android.bluetooth.BluetoothA2dp;
+import android.bluetooth.BluetoothCodecStatus;
 import android.bluetooth.BluetoothDevice;
 import android.content.Context;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
 import android.util.Log;
 
 import androidx.annotation.Nullable;
@@ -33,8 +37,12 @@ public class HDAudioPreferenceController extends AbstractBluetoothPreferenceCont
 
     private static final String KEY = "bluetooth_hd_audio_settings";
     private static final String TAG = "BtHDAudioCtr";
+    private static final long DEBOUNCE_INTERVAL_MS = 1000;
 
     @Nullable private final Callback mCallback;
+    private final Handler mHandler = new Handler(Looper.getMainLooper());
+    private long mLastClickTime = -DEBOUNCE_INTERVAL_MS;
+    @Nullable private Runnable mDebounceRunnable = null;
 
     public HDAudioPreferenceController(
             Context context,
@@ -49,6 +57,8 @@ public class HDAudioPreferenceController extends AbstractBluetoothPreferenceCont
     public void updateState(Preference preference) {
         final BluetoothA2dp bluetoothA2dp = mBluetoothA2dp;
         if (bluetoothA2dp == null) {
+            mHandler.removeCallbacksAndMessages(null);
+            mDebounceRunnable = null;
             mPreference.setEnabled(false);
             return;
         }
@@ -58,6 +68,27 @@ public class HDAudioPreferenceController extends AbstractBluetoothPreferenceCont
             mPreference.setEnabled(false);
             return;
         }
+
+        if (mDebounceRunnable != null) {
+            mPreference.setEnabled(false);
+            return;
+        }
+
+        final long timeSinceLastClick = SystemClock.elapsedRealtime() - mLastClickTime;
+        if (timeSinceLastClick < DEBOUNCE_INTERVAL_MS) {
+            mPreference.setEnabled(false);
+            final long delay = DEBOUNCE_INTERVAL_MS - timeSinceLastClick;
+            mDebounceRunnable =
+                    () -> {
+                        mDebounceRunnable = null;
+                        if (mPreference != null) {
+                            updateState(mPreference);
+                        }
+                    };
+            mHandler.postDelayed(mDebounceRunnable, delay);
+            return;
+        }
+
         final boolean supported =
                 (bluetoothA2dp.isOptionalCodecsSupported(activeDevice)
                         == BluetoothA2dp.OPTIONAL_CODECS_SUPPORTED);
@@ -92,6 +123,7 @@ public class HDAudioPreferenceController extends AbstractBluetoothPreferenceCont
             mPreference.setEnabled(false);
             return true;
         }
+        mLastClickTime = SystemClock.elapsedRealtime();
         bluetoothA2dp.setOptionalCodecsEnabled(activeDevice, prefValue);
         if (enabled) {
             bluetoothA2dp.enableOptionalCodecs(activeDevice);
@@ -99,7 +131,24 @@ public class HDAudioPreferenceController extends AbstractBluetoothPreferenceCont
             bluetoothA2dp.disableOptionalCodecs(activeDevice);
         }
         mCallback.onBluetoothHDAudioEnabled(enabled);
-        preference.setEnabled(false);
+        BluetoothCodecStatus codecStatus = bluetoothA2dp.getCodecStatus(activeDevice);
+        boolean isCurrentCodecMandatory =
+                codecStatus != null
+                        && codecStatus.getCodecConfig() != null
+                        && codecStatus.getCodecConfig().isMandatoryCodec();
+        // Disable the preference during codec reconfiguration to prevent double clicks.
+        // The preference will be re-enabled once the codec configuration updates.
+        // If the active codec is already SBC, we keep it enabled since the transition is a no-op.
+        if (enabled || !isCurrentCodecMandatory) {
+            preference.setEnabled(false);
+        }
         return true;
+    }
+
+    @Override
+    public void onDestroy() {
+        super.onDestroy();
+        mHandler.removeCallbacksAndMessages(null);
+        mDebounceRunnable = null;
     }
 }

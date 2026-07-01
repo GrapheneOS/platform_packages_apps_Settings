@@ -22,8 +22,12 @@ import android.content.pm.PackageManager
 import android.content.pm.UserInfo
 import android.content.pm.UserProperties
 import android.graphics.drawable.Drawable
+import android.multiuser.Flags
 import android.os.UserHandle
 import android.os.UserManager
+import android.platform.test.annotations.DisableFlags
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.platform.LocalContext
@@ -57,6 +61,8 @@ import org.mockito.kotlin.stub
 @RunWith(AndroidJUnit4::class)
 class AllAppListTest {
     @get:Rule val composeTestRule = createComposeRule()
+
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Rule
     @JvmField
@@ -237,8 +243,65 @@ class AllAppListTest {
     }
 
     @Test
-    fun listModelGetSummary_notInstalled() {
-        if (android.multiuser.Flags.dontShowOtherUsersAppsToAdmin()) return
+    @EnableFlags(Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
+    fun listModelGetSummary_notInstalled_multipleAdminEnabled_dontShowOtherUsersAppsToAdmin() {
+        mockIsMultipleAdminEnabled(true)
+        val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
+        val notInstalledApp = ApplicationInfo().apply { packageName = PACKAGE_NAME }
+
+        lateinit var summary: () -> String
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            }
+        }
+
+        assertThat(summary()).isEqualTo(SUMMARY)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
+    fun listModelGetSummary_notInstalled_multipleAdminEnabled_showOtherUsersAppsToAdmin() {
+        mockIsMultipleAdminEnabled(true)
+        val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
+        val notInstalledApp = ApplicationInfo().apply { packageName = PACKAGE_NAME }
+
+        lateinit var summary: () -> String
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            }
+        }
+
+        assertThat(summary())
+            .isEqualTo("$SUMMARY${System.lineSeparator()}Not installed for this user")
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
+    fun listModelGetSummary_notInstalled_multipleAdminDisabled_dontShowOtherUsersAppsToAdmin() {
+        mockIsMultipleAdminEnabled(false)
+        val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
+        val notInstalledApp = ApplicationInfo().apply { packageName = PACKAGE_NAME }
+
+        lateinit var summary: () -> String
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                summary =
+                    listModel.getSummary(option = 0, record = AppRecordWithSize(app = notInstalledApp))
+            }
+        }
+
+        assertThat(summary())
+            .isEqualTo("$SUMMARY${System.lineSeparator()}Not installed for this user")
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DONT_SHOW_OTHER_USERS_APPS_TO_ADMIN)
+    fun listModelGetSummary_notInstalled_multipleAdminDisabled_showOtherUsersAppsToAdmin() {
+        mockIsMultipleAdminEnabled(false)
         val listModel = AllAppListModel(context) { stateOf(SUMMARY) }
         val notInstalledApp = ApplicationInfo().apply { packageName = PACKAGE_NAME }
 

@@ -130,8 +130,7 @@ class BiometricsSafetySourceIssueControllerTest {
 
         val expectedTitle = "Set Face or Fingerprint"
         val expectedSummary = "For your security, set a Face or Fingerprint to unlock this device"
-        val expectedFaceLabel = "Set Face Unlock"
-        val expectedFpLabel = "Set Fingerprint Unlock"
+        val expectedLabel = "Set up"
         val expectedNotifTitle = "Set a Face or Fingerprint Unlock"
         val expectedNotifText = "For your security, set a Face or Fingerprint to unlock this device"
 
@@ -146,18 +145,13 @@ class BiometricsSafetySourceIssueControllerTest {
         assertThat(issue.title.toString()).isEqualTo(expectedTitle)
         assertThat(issue.summary.toString()).isEqualTo(expectedSummary)
 
-        // Combined case should have 2 actions: Face and Fingerprint
-        assertThat(issue.actions).hasSize(2)
+        // Combined case should have 1 action: Biometric Setup
+        assertThat(issue.actions).hasSize(1)
 
-        val action1 = issue.actions[0]
-        assertThat(action1.id)
-            .isEqualTo(BiometricsSafetySourceIssueController.ACTION_SET_FACE_UNLOCK)
-        assertThat(action1.label.toString()).isEqualTo(expectedFaceLabel)
-
-        val action2 = issue.actions[1]
-        assertThat(action2.id)
-            .isEqualTo(BiometricsSafetySourceIssueController.ACTION_SET_FINGERPRINT_UNLOCK)
-        assertThat(action2.label.toString()).isEqualTo(expectedFpLabel)
+        val action = issue.actions[0]
+        assertThat(action.id)
+            .isEqualTo(BiometricsSafetySourceIssueController.ACTION_SET_BIOMETRIC_UNLOCK)
+        assertThat(action.label.toString()).isEqualTo(expectedLabel)
 
         // Notification
         assertThat(issue.customNotification).isNotNull()

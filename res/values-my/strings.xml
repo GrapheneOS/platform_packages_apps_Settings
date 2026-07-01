@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"စခရင်လော့ခ် သတ်မှတ်ရန်"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"လုံခြုံရေးတိုးမြှင့်ရန် ဤစက်ပစ္စည်းအတွက် ပင်နံပါတ်၊ ပုံဖော်ခြင်း (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"လုံခြုံရေးတိုးမြှင့်ရန် ဤစက်ပစ္စည်းတွင် ပင်နံပါတ် (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"လော့ခ်ဖွင့်ရန် လက်ဗွေကို ထည့်ပါ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"စခရင်လော့ခ် ရွေးပါ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"စခရင်လော့ခ် ရွေးပါ"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"ဤစက်စီမံအက်ပ်ကို စတင်ရန်"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"စက်ပစ္စည်း စီမံခန့်ခွဲသူ"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ဤစီမံအက်ပ်ကို စတင်ခြင်းဖြင့် <xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်အား အောက်ပါတို့ကို ဆောင်ရွက်ခွင့် ပြုသည်−"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME_0">%1$s</xliff:g> က စီမံ၍ စောင့်ကြည့်သွားမည်။ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> သည် အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့ မိဘအထိန်းအချုပ် ဆက်တင်များကို စီမံနိုင်မည်။"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME_0">%1$s</xliff:g> က စီမံ၍ စောင့်ကြည့်သွားမည်။ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> သည် အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့ မိဘအထိန်းအချုပ် ဆက်တင်များကို စီမံနိုင်မည်။"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME">%1$s</xliff:g> က စီမံ၍ ကြီးကြပ်သွားပါမည်။"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ဤစီမံအက်ပ်သည် ပွင့်နေပြီး <xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်အား အောက်ပါတို့ကို ဆောင်ရွက်ခွင့် ပြုသည်−"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"ပရိုဖိုင် မန်နေဂျာကို စဖွင့်ပေးရမလား?"</string>
@@ -5918,7 +5940,7 @@
     <string name="request_manage_bluetooth_permission_dont_allow" msgid="8798061333407581300">"ခွင့်မပြုပါ"</string>
     <string name="virtual_device_connected" msgid="6082030549955977794">"ချိတ်ဆက်ထားသည်"</string>
     <string name="virtual_device_disconnected" msgid="4148915248176291618">"ချိတ်ဆက်မထားပါ"</string>
-    <string name="virtual_device_unknown" msgid="3592486476918448088">"အမျိုးအမည်မသိ ကိရိယာ"</string>
+    <string name="virtual_device_unknown" msgid="3592486476918448088">"အမျိုးအမည်မသိ စက်"</string>
     <string name="virtual_device_details_title" msgid="2298529342462505596">"စက်အသေးစိတ်"</string>
     <string name="virtual_device_forget_dialog_title" msgid="4589091802540229362">"<xliff:g id="DEVICE_NAME">%1$s</xliff:g> ကို မေ့ပစ်မလား။"</string>
     <string name="virtual_device_forget_dialog_confirm_button" msgid="2700888112027110344">"မေ့ပစ်ရန်"</string>
@@ -6268,16 +6290,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"မကြာသေးမီက ထည့်သွင်းထားသည်များ"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"ယနေ့အသုံးပြုချိန်"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ပိတ်ထားသည်များ (<xliff:g id="COUNT">%1$d</xliff:g> ခု)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ကန့်သတ်ချက်ရှိသည်များ (<xliff:g id="COUNT">%1$d</xliff:g> ခု)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"အက်ပ်အားလုံး"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# မိနစ်}other{# မိနစ်}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# နာရီ}other{# နာရီ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"အက်ပ်ကို ခွင့်ပြုရန်"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ပိတ်ထားသည်"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"အချိန်ပြည့်ပြီ"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ဤစက်တွင် ဤအက်ပ်ကို ယခုပိတ်ထားသည်။ ၎င်းကို ကြည့်၍မရပါ (သို့) သုံး၍မရပါ။"</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"အချိန်ကန့်သတ်ချက် မရှိပါ"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"အချိန်ကန့်သတ်ချက် သတ်မှတ်ရန် (HH:MM)"</string>
@@ -6287,8 +6307,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"မလုပ်တော့"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"အက်ပ်အသေးစိတ်"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ဤအက်ပ်ဆက်တင်များ၏ ပြောင်းလဲမှုများသည် ဤစက်တွင်သာ သက်ရောက်ပါမည်"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"စနစ်အက်ပ်များကို အမြဲရနိုင်ပြီး အချိန်ကန့်သတ်ချက်များ သတ်မှတ်၍မရပါ (သို့) ပိတ်ထား၍မရပါ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ဝဘ်အကြောင်းအရာဖီလ်တာ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ဝဘ်ဆိုက်ဖီလ်တာ၊ ဝဘ်ဆိုက်များပိတ်ထားရန်၊ ဘရောင်ဇာဖီလ်တာများ၊ မဖွယ်မရာဝဘ်ဆိုက်များ ပိတ်ထားရန်၊ ဝဘ်ဆိုက်များကို စစ်ထုတ်ရန်၊ ရှာဖွေမှုရလဒ်များ ပိတ်ထားရန်၊ မဖွယ်မရာ ရှာဖွေမှုရလဒ်များကို စစ်ထုတ်ရန်၊ အကြောင်းအရာ ကန့်သတ်ချက်များ"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ဝဘ်ဆိုက်"</string>
@@ -6498,4 +6517,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"သင့်ဆင်းမ်ကတ်ကို ဤစက်မှ ဖယ်ရှားလိုက်ပါက ၎င်းကို လော့ခ်ဖွင့်ရန်အတွက် ပင်နံပါတ်လိုအပ်အောင် သတ်မှတ်နိုင်သည်"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"နောက်သို့၊ ပင်မ၊ လတ်တလော။"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"လတ်တလော၊ ပင်မ၊ နောက်သို့။"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

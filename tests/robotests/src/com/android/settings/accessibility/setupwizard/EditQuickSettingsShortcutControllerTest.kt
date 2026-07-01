@@ -18,33 +18,34 @@ package com.android.settings.accessibility.setupwizard
 
 import android.content.ComponentName
 import android.content.Context
-import android.os.UserHandle
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.setupwizard.items.IllustrationCheckBoxItem
 import com.android.settings.testutils.AccessibilityTestUtils
-import com.android.settings.testutils.AccessibilityTestUtils.setupMockAccessibilityManager
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.spy
-import org.mockito.kotlin.stub
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import org.robolectric.shadow.api.Shadow
 
 /** Tests for [EditQuickSettingsShortcutController]. */
+@Config(shadows = [ShadowAccessibilityManager::class])
 @RunWith(RobolectricTestRunner::class)
 class EditQuickSettingsShortcutControllerTest {
 
     @get:Rule val settingsStoreRule = SettingsStoreRule()
     private val appContext: Context = spy(value = ApplicationProvider.getApplicationContext())
-    private val a11yManager: AccessibilityManager = setupMockAccessibilityManager(appContext)
+    private val shadowA11yManager: ShadowAccessibilityManager =
+        Shadow.extract(appContext.getSystemService(AccessibilityManager::class.java))
     private val item = IllustrationCheckBoxItem()
 
     @Before
@@ -88,9 +89,7 @@ class EditQuickSettingsShortcutControllerTest {
 
     @Test
     fun bindData_targetHasNoTile_hidesItem() {
-        a11yManager.stub {
-            on { getA11yFeatureToTileMap(UserHandle.myUserId()) } doReturn emptyMap()
-        }
+        shadowA11yManager.setA11yFeatureToTileMap(emptyMap())
         val controller = createController(setOf(TARGET_FLATTEN))
 
         controller.bindData(item)
@@ -106,11 +105,8 @@ class EditQuickSettingsShortcutControllerTest {
                 TARGET,
                 /* isAlwaysOnService= */ false,
             )
-        a11yManager.stub {
-            on { getA11yFeatureToTileMap(UserHandle.myUserId()) } doReturn
-                mapOf(TARGET to TARGET_TILE)
-            on { getInstalledAccessibilityServiceList() } doReturn listOf(mockStandardA11yService)
-        }
+        shadowA11yManager.setA11yFeatureToTileMap(mapOf(TARGET to TARGET_TILE))
+        shadowA11yManager.setInstalledAccessibilityServiceList(listOf(mockStandardA11yService))
         val controller = createController(setOf(TARGET_FLATTEN))
 
         controller.bindData(item)
@@ -126,11 +122,8 @@ class EditQuickSettingsShortcutControllerTest {
                 TARGET,
                 /* isAlwaysOnService= */ true,
             )
-        a11yManager.stub {
-            on { getA11yFeatureToTileMap(UserHandle.myUserId()) } doReturn
-                mapOf(TARGET to TARGET_TILE)
-            on { getInstalledAccessibilityServiceList() } doReturn listOf(mockAlwaysOnA11yService)
-        }
+        shadowA11yManager.setA11yFeatureToTileMap(mapOf(TARGET to TARGET_TILE))
+        shadowA11yManager.setInstalledAccessibilityServiceList(listOf(mockAlwaysOnA11yService))
         val controller = createController(setOf(TARGET_FLATTEN))
 
         controller.bindData(item)
@@ -152,12 +145,12 @@ class EditQuickSettingsShortcutControllerTest {
                 TARGET2,
                 /* isAlwaysOnService= */ true,
             )
-        a11yManager.stub {
-            on { getA11yFeatureToTileMap(UserHandle.myUserId()) } doReturn
-                mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE)
-            on { getInstalledAccessibilityServiceList() } doReturn
-                listOf(mockAlwaysOnA11yService, mockAlwaysOnA11yService2)
-        }
+        shadowA11yManager.setA11yFeatureToTileMap(
+            mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE)
+        )
+        shadowA11yManager.setInstalledAccessibilityServiceList(
+            listOf(mockAlwaysOnA11yService, mockAlwaysOnA11yService2)
+        )
         val controller = createController(setOf(TARGET2_FLATTEN))
 
         controller.bindData(item)
@@ -180,12 +173,12 @@ class EditQuickSettingsShortcutControllerTest {
                 /* isAlwaysOnService= */ false,
             )
 
-        a11yManager.stub {
-            on { getA11yFeatureToTileMap(UserHandle.myUserId()) } doReturn
-                mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE)
-            on { getInstalledAccessibilityServiceList() } doReturn
-                listOf(mockAlwaysOnA11yService, mockStandardA11yService)
-        }
+        shadowA11yManager.setA11yFeatureToTileMap(
+            mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE)
+        )
+        shadowA11yManager.setInstalledAccessibilityServiceList(
+            listOf(mockAlwaysOnA11yService, mockStandardA11yService)
+        )
         val controller = createController(setOf(TARGET_FLATTEN, TARGET2_FLATTEN))
 
         controller.bindData(item)

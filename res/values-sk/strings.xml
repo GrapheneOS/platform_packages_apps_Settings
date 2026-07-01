@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Nastavte zámku obrazovky"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Zvýšte si zabezpečenie tak, že pre toto zariadenie nastavíte PIN, vzor alebo heslo."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Pre zvýšenie zabezpečenia nastavte pre toto zariadenie PIN alebo heslo."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Odomknutie vyžaduje pridanie odtlačku prsta"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Vyberte zámku obrazovky"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Vyberte zámku obrazovky"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Aktivovať túto aplikáciu na správu zariadenia"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Správca zariadenia"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Aktiváciou tejto aplikácie na správu zariadenia umožníte aplikácii <xliff:g id="APP_NAME">%1$s</xliff:g> vykonávať nasledujúce operácie:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Toto zariadenie bude spravovať a monitorovať aplikácia <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> bude môcť spravovať nastavenia rodičovskej kontroly, napríklad blokovanie aplikácií a obmedzenia obsahu."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Toto zariadenie bude spravovať a monitorovať aplikácia <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> bude môcť spravovať nastavenia rodičovskej kontroly, napríklad blokovanie aplikácií a obmedzenia obsahu."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Toto zariadenie bude spravovať a monitorovať aplikácia <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Aplikácia na správu zariadenia je aktívna a umožňuje aplikácii <xliff:g id="APP_NAME">%1$s</xliff:g> vykonávať nasledujúce operácie:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Aktivovať aplikáciu Správca profilu?"</string>
@@ -6269,16 +6291,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"Nedávno nainštalované"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"Dnešný čas používania"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"Blokované (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"S obmedzeniami (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"Všetky aplikácie"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# min}few{# min}many{# min}other{# min}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# h}few{# h}many{# h}other{# h}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"Povoliť aplikáciu"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"Blokovaná"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"Čas vypršal"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"Táto aplikácia je teraz v tomto zariadení blokovaná. Nedá sa zobraziť ani použiť."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Bez časového limitu"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Nastaviť časový limit (HH:MM)"</string>
@@ -6288,8 +6308,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Zrušiť"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Podrobnosti o aplikácii"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Zmeny týchto nastavení aplikácií sa vzťahujú iba na toto zariadenie"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Systémové aplikácie sú vždy k dispozícii a nemôžu mať časové limity ani byť blokované"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"Filtre webového obsahu"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"Filtre webov, blokovať weby, filtre prehliadača, blokovať explicitné weby, filtrovať weby, blokovať výsledky vyhľadávania, filtrovať explicitné výsledky vyhľadávania, obmedzenia obsahu"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"Weby"</string>
@@ -6499,4 +6518,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Môžete vyžadovať PIN na odomknutie SIM karty, keď ju z tohto zariadenia vyberiete"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Späť, Plocha, Nedávne."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedávne, Plocha, Späť."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

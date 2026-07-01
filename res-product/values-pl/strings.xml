@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Po osiągnięciu ustawionego przez Ciebie limitu tablet wyłączy mobilną transmisję danych.\n\nTablet może obliczać ilość przesłanych danych inaczej niż operator sieci komórkowej, więc pomyśl o ustawieniu niższego, bezpiecznego limitu."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Po osiągnięciu ustawionego przez Ciebie limitu telefon wyłączy mobilną transmisję danych.\n\nTelefon może obliczać ilość przesłanych danych inaczej niż operator sieci komórkowej, więc pomyśl o ustawieniu niższego, bezpiecznego limitu."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Po osiągnięciu ustawionego przez Ciebie limitu urządzenie wyłączy mobilną transmisję danych.\n\nOperator telefonii komórkowej może obliczać ilość przesłanych danych inaczej niż to urządzenie, więc pomyśl o ustawieniu niższego, bezpiecznego limitu."</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"Udostępnij swoje urządzenie, dodając nowych użytkowników. Każdy użytkownik ma na urządzeniu własny obszar, gdzie zapisywane są m.in. niestandardowe ekrany główne, konta, aplikacje i ustawienia."</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"Udostępnij swój tablet, dodając nowych użytkowników. Każdy użytkownik ma na tablecie przeznaczoną dla niego przestrzeń, gdzie zapisywane są m.in. spersonalizowane ekrany główne, oddzielne konta, aplikacje i ustawienia."</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"Dodaj nowych użytkowników, aby dzielić się swoim telefonem z innymi. Każdy użytkownik ma na telefonie własny obszar, gdzie zapisywane są m.in. jego własne ekrany główne, konta, aplikacje i ustawienia."</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"Udostępnij swoje urządzenie, dodając nowych użytkowników. Każdy użytkownik ma na urządzeniu własny obszar, gdzie zapisywane są m.in. niestandardowe ekrany główne, konta, aplikacje i ustawienia."</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Użytkownikami może zarządzać tylko właściciel tabletu."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Użytkownikami może zarządzać tylko właściciel telefonu."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Użytkownikami może zarządzać tylko właściciel urządzenia."</string>

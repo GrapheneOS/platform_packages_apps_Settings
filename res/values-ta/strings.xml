@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"திரைப் பூட்டை அமைத்தல்"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின், பேட்டர்ன் அல்லது கடவுச்சொல்லை அமைக்கலாம்."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்னையோ கடவுச்சொல்லையோ அமையுங்கள்."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"அன்லாக் செய்வதற்கான கைரேகையைச் சேர்க்கவும்"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"திரைப் பூட்டைத் தேர்வுசெய்யவும்"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"திரைப் பூட்டைத் தேர்வுசெய்க"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"இந்தச் சாதன நிர்வாகி ஆப்ஸைச் செயல்படுத்து"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"சாதன நிர்வாகி"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"இந்த நிர்வாகி ஆப்ஸைச் செயல்படுத்தினால், பின்வரும் செயல்பாடுகளைச் செய்ய <xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் அனுமதிக்கப்படும்:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"இந்தச் சாதனத்தை <xliff:g id="APP_NAME_0">%1$s</xliff:g> ஆப்ஸ் நிர்வகிக்கும், கண்காணிக்கும். \n\nஆப்ஸைத் தடுத்தல், உள்ளடக்கக் கட்டுப்பாடுகள் போன்ற பெற்றோர் கட்டுப்பாடுகள் அமைப்புகளை <xliff:g id="APP_NAME_1">%1$s</xliff:g> ஆப்ஸால் நிர்வகிக்க முடியும்."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"இந்தச் சாதனத்தை <xliff:g id="APP_NAME_0">%1$s</xliff:g> ஆப்ஸ் நிர்வகிக்கும், கண்காணிக்கும். \n\nஆப்ஸைத் தடுத்தல், உள்ளடக்கக் கட்டுப்பாடுகள் போன்ற பெற்றோர் கட்டுப்பாடுகள் அமைப்புகளை <xliff:g id="APP_NAME_1">%1$s</xliff:g> ஆப்ஸால் நிர்வகிக்க முடியும்."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் இந்தச் சாதனத்தை நிர்வகிக்கும், கண்காணிக்கும்."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"இந்த நிர்வாகி ஆப்ஸ் செயலில் உள்ளது, அத்துடன் பின்வரும் செயல்பாடுகளைச் செய்ய <xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் அனுமதிக்கும்:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"சுயவிவர நிர்வாகியை இயக்கவா?"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"சமீபத்தில் நிறுவப்பட்டவை"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"இன்று செலவிட்ட நேரம்"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"தடுக்கப்பட்டவை (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"நேர வரம்பிடப்பட்டவை (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"அனைத்து ஆப்ஸும்"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# நிமி}other{# நிமி}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ம.நே.}other{# ம.நே.}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ஆப்ஸை அனுமதித்தல்"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"தடுக்கப்பட்டுள்ளது"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"நேரம் முடிந்தது"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"இந்த ஆப்ஸ் இப்போது இந்தச் சாதனத்தில் தடுக்கப்பட்டுள்ளது. அதைப் பார்க்கவோ பயன்படுத்தவோ முடியாது."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"நேர வரம்பு வேண்டாம்"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"நேர வரம்பை அமையுங்கள் (HH:MM)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ரத்துசெய்"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ஆப்ஸ் விவரங்கள்"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"இந்த ஆப்ஸ் அமைப்புகளில் செய்யப்படும் மாற்றங்கள் இந்தச் சாதனத்திற்கு மட்டுமே பொருந்தும்"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"சிஸ்டம் ஆப்ஸ் எப்போதும் கிடைக்கும், அவற்றுக்கு நேர வரம்புகள் கிடையாது அல்லது அவற்றைத் தடுக்க முடியாது"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"இணைய உள்ளடக்க ஃபில்டர்கள்"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"இணையதள ஃபில்டர்கள், தளங்களைத் தடுத்தல், பிரவுசர் ஃபில்டர்கள், வெளிப்படையான தளங்களைத் தடுத்தல், தளங்களை ஃபில்டர் செய்தல், தேடல் முடிவுகளைத் தடுத்தல், வெளிப்படையான தேடல் முடிவுகளை ஃபில்டர் செய்தல், உள்ளடக்கக் கட்டுப்பாடுகள்"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"இணையதளங்கள்"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"இந்தச் சாதனத்தில் இருந்து சிம் அகற்றப்படும்போது, சிம்மை அன்லாக் செய்ய பின்னை அமைக்கலாம்"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"பின்செல், முகப்பு, சமீபத்தியவை."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"சமீபத்தியவை, முகப்பு, பின்செல்."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

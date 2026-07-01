@@ -547,10 +547,14 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"ජංගම දත්ත ඔබ සැකසූ සීමාවට ළඟා වූ විට ඔබගේ ටැබ්ලටය එය ක්‍රියාවිරහිත කරයි.\n\nඔබගේ දුරකථනයෙන් දත්ත භාවිතය ගණනය කරණු ලැබේ සහ භාවිතය වෙනස් වීම සඳහා ඔබගේ වාහක ගිණුම, මධ්‍යස්ථ සීමාවක් සැකසීමට සලකන්න."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"ජංගම දත්ත ඔබ සැකසූ සීමාවට ළඟා වූ විට ඔබගේ දුරකථනය එය ක්‍රියාවිරහිත කරයි.\n\nඔබගේ දුරකථනයෙන් දත්ත භාවිතය ගණනය කරණු ලැබේ සහ භාවිතය වෙනස් වීම සඳහා ඔබගේ වාහක ගිණුම, මධ්‍යස්ථ සීමාවක් සැකසීමට සලකන්න."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"ජංගම දත්ත ඔබ සැකසූ සීමාවට ළඟා වූ විට ඔබේ උපාංගය එය ක්‍රියාවිරහිත කරයි.\n\nඔබේ උපාංගයෙන් දත්ත භාවිතය ගණනය කරන අතර ඔබේ වාහක ගිණුම සඳහා වෙනස් ආකාරයට ගිණුම්ගත කළ හැකි බැවින්, මධ්‍යස්ථ සීමාවක් සැකසීමට සලකන්න."</string>
-    <string name="user_settings_footer_text" product="device" msgid="8543171604218174424">"නව පරිශීලකයින් එක් කිරීමෙන් ඔබේ උපාංගය බෙදා ගන්න. සෑම පරිශීලකයෙකුටම අභිරුචි මුල් පිටු, තිර, ගිණුම්, යෙදුම්, සැකසීම් සහ තවත් දේ සඳහා ඔබේ උපාංගයේ පෞද්ගලික ඉඩක් ඇත."</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="4749331578207116797">"නව පරිශීලකයින් එක් කිරීමෙන් ඔබේ් ටැබ්ලට උපාංගය බෙදා ගන්න. සෑම පරිශීලකයෙකුටම අභිරුචි මුල් පිටු, තිර, ගිණුම්, යෙදුම්, සැකසීම් සහ තවත් දේ සඳහා ඔබේ ටැබ්ලට් උපාංගයේ පෞද්ගලික ඉඩක් ඇත."</string>
-    <string name="user_settings_footer_text" product="default" msgid="5440172971747221370">"නව පරිශීලකයින් එක් කිරීමෙන් ඔබේ දුරකථනය බෙදා ගන්න. සෑම පරිශීලකයෙකුටම අභිරුචි මුල් පිටු, තිර, ගිණුම්, යෙදුම්, සැකසීම් සහ තවත් දේ සඳහා ඔබේ දුරකථනයේ පෞද්ගලික ඉඩක් ඇත."</string>
-    <string name="user_settings_footer_text" product="desktop" msgid="8543171604218174424">"නව පරිශීලකයින් එක් කිරීමෙන් ඔබේ උපාංගය බෙදා ගන්න. සෑම පරිශීලකයෙකුටම අභිරුචි මුල් පිටු, තිර, ගිණුම්, යෙදුම්, සැකසීම් සහ තවත් දේ සඳහා ඔබේ උපාංගයේ පෞද්ගලික ඉඩක් ඇත."</string>
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
+    <skip />
+    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
+    <skip />
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"ටැබ්ලටයේ හිමිකරුට පමණක් පරිශීලකයින් කළමනාකරණය කළ හැක."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"දුරකථනයේ හිමිකරුට පමණක් පරිශීලකයින් කළමනාකරණය කළ හැක."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"උපාංගයේ හිමිකරුට පමණක් පරිශීලකයින් කළමනාකරණය කළ හැකිය."</string>

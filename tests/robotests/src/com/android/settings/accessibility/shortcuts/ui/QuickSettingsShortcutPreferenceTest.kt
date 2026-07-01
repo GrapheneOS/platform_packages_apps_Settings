@@ -19,18 +19,16 @@ package com.android.settings.accessibility.shortcuts.ui
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
-import android.os.UserHandle
 import android.view.accessibility.AccessibilityManager
-import android.view.accessibility.AccessibilityManager.TouchExplorationStateChangeListener
 import androidx.fragment.app.FragmentActivity
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
 import com.android.settings.accessibility.shortcuts.ShortcutOptionPreference as ShortcutOptionWidget
 import com.android.settings.testutils.AccessibilityTestUtils
-import com.android.settings.testutils.AccessibilityTestUtils.setupMockAccessibilityManager
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settings.testutils.shadow.SettingsShadowResources
+import com.android.settings.testutils.shadow.ShadowAccessibilityManager
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.preference.createAndBindWidget
@@ -43,24 +41,27 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.kotlin.any
-import org.mockito.kotlin.argumentCaptor
+import org.mockito.kotlin.clearInvocations
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.spy
+import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadow.api.Shadow
 import org.robolectric.util.ReflectionHelpers
 
-@Config(shadows = [SettingsShadowResources::class])
+@Config(shadows = [SettingsShadowResources::class, ShadowAccessibilityManager::class])
 @RunWith(RobolectricTestParameterInjector::class)
 class QuickSettingsShortcutPreferenceTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
     private lateinit var appContext: Context
     private lateinit var preference: QuickSettingsShortcutPreference
     private var activityScenario: ActivityScenario<FragmentActivity>? = null
+    private lateinit var shadowA11yManager: ShadowAccessibilityManager
     private lateinit var a11yManager: AccessibilityManager
 
     @Before
@@ -70,7 +71,9 @@ class QuickSettingsShortcutPreferenceTest {
             true,
         )
         appContext = spy(value = ApplicationProvider.getApplicationContext())
-        a11yManager = setupMockAccessibilityManager(appContext)
+        a11yManager = spy(appContext.getSystemService(AccessibilityManager::class.java))
+        shadowA11yManager =
+            Shadow.extract(appContext.getSystemService(AccessibilityManager::class.java))
         preference = QuickSettingsShortcutPreference(appContext, setOf(TARGET_FLATTEN))
     }
 
@@ -118,7 +121,7 @@ class QuickSettingsShortcutPreferenceTest {
                 expectedNumFingers,
                 R.string.accessibility_shortcut_edit_dialog_summary_quick_settings,
             )
-        enableTouchExploration(touchExplorationEnabled, context)
+        shadowA11yManager.setTouchExplorationEnabled(touchExplorationEnabled)
 
         assertThat(preference.getSummary(context).toString()).isEqualTo(expectedSummary)
     }
@@ -142,7 +145,7 @@ class QuickSettingsShortcutPreferenceTest {
                 expectedNumFingers,
                 R.string.accessibility_shortcut_edit_dialog_summary_quick_settings_suw,
             )
-        enableTouchExploration(touchExplorationEnabled, context)
+        shadowA11yManager.setTouchExplorationEnabled(touchExplorationEnabled)
 
         assertThat(preference.getSummary(context).toString()).isEqualTo(expectedSummary)
     }
@@ -159,7 +162,7 @@ class QuickSettingsShortcutPreferenceTest {
 
     @Test
     fun isAvailable_targetHasNoTile_returnsFalse() {
-        whenever(a11yManager.getA11yFeatureToTileMap(UserHandle.myUserId())).thenReturn(emptyMap())
+        shadowA11yManager.setA11yFeatureToTileMap(emptyMap())
 
         assertThat(preference.isAvailable(appContext)).isFalse()
     }
@@ -172,12 +175,8 @@ class QuickSettingsShortcutPreferenceTest {
                 TARGET,
                 /* isAlwaysOnService= */ false,
             )
-        whenever(a11yManager.getA11yFeatureToTileMap(UserHandle.myUserId()))
-            .thenReturn(mapOf(TARGET to TARGET_TILE))
-
-        // setup target as a standard a11y service
-        whenever(a11yManager.getInstalledAccessibilityServiceList())
-            .thenReturn(listOf(mockStandardA11yService))
+        shadowA11yManager.setA11yFeatureToTileMap(mapOf(TARGET to TARGET_TILE))
+        shadowA11yManager.setInstalledAccessibilityServiceList(listOf(mockStandardA11yService))
 
         assertThat(preference.isAvailable(appContext)).isFalse()
     }
@@ -190,12 +189,8 @@ class QuickSettingsShortcutPreferenceTest {
                 TARGET,
                 /* isAlwaysOnService= */ true,
             )
-        whenever(a11yManager.getA11yFeatureToTileMap(UserHandle.myUserId()))
-            .thenReturn(mapOf(TARGET to TARGET_TILE))
-
-        // setup target as a always-on a11y service
-        whenever(a11yManager.getInstalledAccessibilityServiceList())
-            .thenReturn(listOf(mockAlwaysOnA11yService))
+        shadowA11yManager.setA11yFeatureToTileMap(mapOf(TARGET to TARGET_TILE))
+        shadowA11yManager.setInstalledAccessibilityServiceList(listOf(mockAlwaysOnA11yService))
 
         assertThat(preference.isAvailable(appContext)).isTrue()
     }
@@ -216,12 +211,12 @@ class QuickSettingsShortcutPreferenceTest {
                 TARGET2,
                 /* isAlwaysOnService= */ true,
             )
-        whenever(a11yManager.getA11yFeatureToTileMap(UserHandle.myUserId()))
-            .thenReturn(mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE))
-
-        // setup target as a always-on a11y service
-        whenever(a11yManager.getInstalledAccessibilityServiceList())
-            .thenReturn(listOf(mockAlwaysOnA11yService, mockAlwaysOnA11yService2))
+        shadowA11yManager.setA11yFeatureToTileMap(
+            mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE)
+        )
+        shadowA11yManager.setInstalledAccessibilityServiceList(
+            listOf(mockAlwaysOnA11yService, mockAlwaysOnA11yService2)
+        )
 
         assertThat(preference.isAvailable(appContext)).isTrue()
     }
@@ -242,12 +237,12 @@ class QuickSettingsShortcutPreferenceTest {
                 TARGET2,
                 /* isAlwaysOnService= */ false,
             )
-        whenever(a11yManager.getA11yFeatureToTileMap(UserHandle.myUserId()))
-            .thenReturn(mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE))
-
-        // setup target as a always-on a11y service
-        whenever(a11yManager.getInstalledAccessibilityServiceList())
-            .thenReturn(listOf(mockAlwaysOnA11yService, mockStandardA11yService))
+        shadowA11yManager.setA11yFeatureToTileMap(
+            mapOf(TARGET to TARGET_TILE, TARGET2 to TARGET2_TILE)
+        )
+        shadowA11yManager.setInstalledAccessibilityServiceList(
+            listOf(mockAlwaysOnA11yService, mockStandardA11yService)
+        )
 
         assertThat(preference.isAvailable(appContext)).isFalse()
     }
@@ -259,8 +254,7 @@ class QuickSettingsShortcutPreferenceTest {
             .thenReturn(a11yManager)
 
         preference.onCreate(lifecycleContext)
-
-        verify(a11yManager).addTouchExplorationStateChangeListener(any())
+        testTouchExplorationListener(lifecycleContext, true)
     }
 
     @Test
@@ -268,7 +262,6 @@ class QuickSettingsShortcutPreferenceTest {
         val lifecycleContext = getPreferenceLifecycleContext()
         whenever(lifecycleContext.getSystemService(AccessibilityManager::class.java))
             .thenReturn(a11yManager)
-        val argumentCaptor = argumentCaptor<TouchExplorationStateChangeListener>()
 
         preference.run {
             onCreate(lifecycleContext)
@@ -276,27 +269,17 @@ class QuickSettingsShortcutPreferenceTest {
         }
 
         assertThat(SettingsSecureStore.get(appContext).hasAnyObserver()).isFalse()
-        verify(a11yManager).addTouchExplorationStateChangeListener(argumentCaptor.capture())
-        verify(a11yManager).removeTouchExplorationStateChangeListener(argumentCaptor.lastValue)
+        testTouchExplorationListener(lifecycleContext, false)
     }
 
-    @Test
-    fun touchExplorationListener_onChange_notifiesPreferenceChange() {
-        val lifecycleContext = getPreferenceLifecycleContext()
-        whenever(lifecycleContext.getSystemService(AccessibilityManager::class.java))
-            .thenReturn(a11yManager)
-        val argumentCaptor = argumentCaptor<TouchExplorationStateChangeListener>()
-        preference.onCreate(lifecycleContext)
-        verify(a11yManager).addTouchExplorationStateChangeListener(argumentCaptor.capture())
-
-        argumentCaptor.firstValue.onTouchExplorationStateChanged(/* enabled= */ true)
-
-        verify(lifecycleContext).notifyPreferenceChange(preference.key)
-    }
-
-    private fun enableTouchExploration(enable: Boolean, context: Context) {
-        val am: AccessibilityManager = setupMockAccessibilityManager(context)
-        whenever(am.isTouchExplorationEnabled).thenReturn(enable)
+    private fun testTouchExplorationListener(
+        lifecycleContext: PreferenceLifecycleContext,
+        expected: Boolean,
+    ) {
+        clearInvocations(lifecycleContext)
+        shadowA11yManager.setTouchExplorationEnabled(true)
+        val mode = if (expected) times(1) else never()
+        verify(lifecycleContext, mode).notifyPreferenceChange(preference.key)
     }
 
     private fun getPreferenceLifecycleContext(): PreferenceLifecycleContext {

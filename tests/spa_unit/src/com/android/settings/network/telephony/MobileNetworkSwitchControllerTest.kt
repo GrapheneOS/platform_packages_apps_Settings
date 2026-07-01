@@ -54,7 +54,7 @@ class MobileNetworkSwitchControllerTest {
     private val mockSubscriptionRepository =
         mock<SubscriptionRepository> {
             on { getSelectableSubscriptionInfoList() } doReturn listOf(SubInfo)
-            on { isSubscriptionEnabledFlow(SUB_ID) } doReturn flowOf(false)
+            on { areUiccApplicationsEnabledFlow(SUB_ID) } doReturn flowOf(false)
         }
 
     private val mockSubscriptionActivationRepository =

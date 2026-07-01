@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"画面ロックを設定"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"セキュリティ強化にはこのデバイスの PIN、パターン、またはパスワードを設定してください。"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"セキュリティを強化するために、このデバイスの PIN またはパスワードを設定してください。"</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"ロック解除に使う指紋を追加"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"画面ロックを選択"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"画面ロックを選択"</string>
@@ -1521,8 +1541,7 @@
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM ロックを ON にできません"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"キャンセル"</string>
-    <!-- no translation found for sim_save_platform_managed_pin (8905283809747840214) -->
-    <skip />
+    <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"PIN をパスワード マネージャーに保存"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM の保護の設定"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"SIM PIN を必要とする"</string>
     <string name="esim_pin_management_toggle" msgid="2694134456650623225">"eSIM PIN を必要とする"</string>
@@ -2614,12 +2633,9 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"テキストのコントラストを向上させる"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"高コントラスト テキストはアウトライン テキストに置き換えられました。<xliff:g id="SETTINGS">%1$s</xliff:g>で ON にできます。"</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"<xliff:g id="SETTINGS">%1$s</xliff:g>に移動"</string>
-    <!-- no translation found for accessibility_notification_color_correction_title (1536017003107716033) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_body (1186038459881583868) -->
-    <skip />
-    <!-- no translation found for accessibility_notification_color_correction_action_review (2099087389173517704) -->
-    <skip />
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"色補正を更新しました"</string>
+    <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"色補正の設定を確認してください"</string>
+    <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"確認"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"アウトライン テキスト"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_summary" msgid="8200408691846666900">"テキストの背景色を黒または白にして、コントラストが際立つようにします"</string>
     <string name="accessibility_toggle_screen_magnification_auto_update_preference_title" msgid="4987009529235165664">"画面の拡大を自動更新"</string>
@@ -2723,7 +2739,7 @@
     <string name="accessibility_ring_vibration_title" msgid="4689811297654320885">"着信時のバイブレーション"</string>
     <string name="accessibility_notification_vibration_title" msgid="6205679908785776478">"通知時のバイブレーション"</string>
     <string name="accessibility_touch_vibration_title" msgid="533931451319110741">"タッチ フィードバック"</string>
-    <string name="accessibility_service_primary_switch_title" msgid="437610853412159406">"<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>を使用"</string>
+    <string name="accessibility_service_primary_switch_title" msgid="437610853412159406">"<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g> を使用"</string>
     <string name="accessibility_service_primary_open_title" msgid="8655108684769091154">"<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>を開く"</string>
     <string name="accessibility_service_auto_added_qs_tooltip_content" msgid="2941824314912928072">"「<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>」をクイック設定に追加しました。下にスワイプすると、いつでも ON と OFF を切り替えられます。"</string>
     <string name="accessibility_service_qs_tooltip_content" msgid="6002493441414967868">"画面の上部からクイック設定に「<xliff:g id="ACCESSIBILITY_APP_NAME">%1$s</xliff:g>」を追加することもできます"</string>
@@ -2816,45 +2832,30 @@
     <string name="accessibility_shortcuts_settings_title" msgid="974740249671825145">"ユーザー補助機能のショートカット"</string>
     <string name="accessibility_shortcuts_settings_subtext" msgid="3870836550836457943">"ユーザー補助機能ボタン、音量ボタンのショートカット"</string>
     <string name="enable_quick_setting" msgid="6648073323202243604">"クイック設定に表示"</string>
-    <!-- no translation found for color_correction_main_switch_summary (1701659341179678156) -->
-    <skip />
-    <!-- no translation found for color_correction_type_title (4441249620682402155) -->
-    <skip />
-    <!-- no translation found for color_correction_footer_description (3958869461309708701) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_title (6625837873194392807) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_email_body (4185793422688088293) -->
-    <skip />
+    <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"色覚特性に合わせて色の表示方法を調整します"</string>
+    <string name="color_correction_type_title" msgid="4441249620682402155">"補正の種類"</string>
+    <string name="color_correction_footer_description" msgid="3958869461309708701">"色補正では、画面の色を変更して、さまざまな色合いを区別しやすくします。この機能は色覚障がいのあるユーザーを対象としており、汎用的な表示の改善を目的としたものではありません。"</string>
+    <string name="color_correction_preview_email_title" msgid="6625837873194392807">"サンプルメール"</string>
+    <string name="color_correction_preview_email_body" msgid="4185793422688088293">"おはようございます。プロジェクトの&lt;a href=&gt;共有ドキュメント&lt;/a&gt;はこちらです。赤でマークされた&lt;font color=red&gt;緊急の項目&lt;/font&gt;と、緑でマークされた&lt;font color=green&gt;完了済みの項目&lt;/font&gt;を確認してください。"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"赤 - 緑、緑色弱"</string>
-    <!-- no translation found for color_correction_deuteranomaly_title (2988876188146733340) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"赤 - 緑（第二色弱）"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"赤 - 緑、赤色弱"</string>
-    <!-- no translation found for color_correction_protanomaly_title (4783885935448610093) -->
-    <skip />
+    <string name="color_correction_protanomaly_title" msgid="4783885935448610093">"赤 - 緑（第一色弱）"</string>
     <string name="daltonizer_mode_tritanomaly_title" msgid="2278786218762602022">"青 / 黄"</string>
-    <!-- no translation found for color_correction_tritanomaly_title (6769512157930788078) -->
-    <skip />
+    <string name="color_correction_tritanomaly_title" msgid="6769512157930788078">"青 - 黄（第三色弱）"</string>
     <string name="daltonizer_mode_grayscale_title" msgid="152005391387952588">"グレースケール"</string>
-    <!-- no translation found for color_correction_grayscale_title (7288252755238497898) -->
-    <skip />
+    <string name="color_correction_grayscale_title" msgid="7288252755238497898">"グレースケール"</string>
     <string name="daltonizer_saturation_title" msgid="2999486412114963068">"強さ"</string>
-    <!-- no translation found for color_correction_saturation_title (9206186519469360203) -->
-    <skip />
+    <string name="color_correction_saturation_title" msgid="9206186519469360203">"強さ"</string>
     <string name="daltonizer_saturation_unavailable_summary" msgid="8319753055567798775">"グレースケール モード選択時、または色補正が無効に設定されているときは使用できません"</string>
-    <!-- no translation found for color_correction_saturation_summary (2752944999786557187) -->
-    <skip />
+    <string name="color_correction_saturation_summary" msgid="2752944999786557187">"サンプル画像が鮮明に見えるように調整してください"</string>
     <string name="daltonizer_mode_deuteranomaly_summary" msgid="391621040826073327">"第二色弱"</string>
-    <!-- no translation found for color_correction_deuteranomaly_summary (7326255995969581916) -->
-    <skip />
+    <string name="color_correction_deuteranomaly_summary" msgid="7326255995969581916">"重なり合う緑、赤、茶色を分離します"</string>
     <string name="daltonizer_mode_protanomaly_summary" msgid="877971556622350648">"第一色弱"</string>
-    <!-- no translation found for color_correction_protanomaly_summary (4148826634585649924) -->
-    <skip />
+    <string name="color_correction_protanomaly_summary" msgid="4148826634585649924">"暗い赤を明るくし、緑色と分離します"</string>
     <string name="daltonizer_mode_tritanomaly_summary" msgid="2428218320118180070">"第三色弱"</string>
-    <!-- no translation found for color_correction_tritanomaly_summary (2791971725081589145) -->
-    <skip />
-    <!-- no translation found for color_correction_grayscale_summary (5896613192123512654) -->
-    <skip />
+    <string name="color_correction_tritanomaly_summary" msgid="2791971725081589145">"重なり合う青、緑、黄色を分離します"</string>
+    <string name="color_correction_grayscale_summary" msgid="5896613192123512654">"すべての色を削除"</string>
     <string name="reduce_bright_colors_preference_title" msgid="2249314004651574997">"さらに輝度を下げる"</string>
     <string name="reduce_bright_colors_switch_title" msgid="1751678397884065312">"画面の輝度をさらに下げる"</string>
     <string name="reduce_bright_colors_shortcut_title" msgid="495648157059202745">"さらに輝度を下げる機能のショートカット"</string>
@@ -3298,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"このデバイス管理アプリを有効にする"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"デバイス管理"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"この管理アプリを有効にすると、アプリ（<xliff:g id="APP_NAME">%1$s</xliff:g>）に次の操作を許可することになります:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"このデバイスは <xliff:g id="APP_NAME_0">%1$s</xliff:g> によって管理および監視されます。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> は、アプリのブロックやコンテンツの制限など、保護者による使用制限の設定を管理できます。"</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"このデバイスは <xliff:g id="APP_NAME_0">%1$s</xliff:g> によって管理および監視されます。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> は、アプリのブロックやコンテンツの制限など、保護者による使用制限の設定を管理できます。"</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"このデバイスは <xliff:g id="APP_NAME">%1$s</xliff:g> によって管理および監視されます。"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"この管理アプリは有効で、アプリ（<xliff:g id="APP_NAME">%1$s</xliff:g>）に次の操作を許可します:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"プロファイルマネージャを有効にしますか？"</string>
@@ -6287,30 +6290,24 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"最近インストールされたアプリ"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"今日の利用時間"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ブロック中（<xliff:g id="COUNT">%1$d</xliff:g>）"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"制限あり（<xliff:g id="COUNT">%1$d</xliff:g>）"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"すべてのアプリ"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# 分}other{# 分}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# 時間}other{# 時間}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"アプリを許可"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ブロック中"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"時間切れです"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"このアプリは、このデバイスではブロックされました。表示も使用もできません。"</string>
-    <!-- no translation found for supervision_app_limit_editor_no_limit_title (8894858746036966014) -->
-    <skip />
-    <!-- no translation found for supervision_app_limit_editor_set_limit_title (720811373925213437) -->
-    <skip />
-    <!-- no translation found for supervision_time_picker_separator (7291431906117668574) -->
-    <skip />
+    <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"時間制限なし"</string>
+    <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"制限時間の設定（HH:MM）"</string>
+    <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
     <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"このアプリをブロックすると、Android などの他のアプリが正しく動作しなくなる恐れがあります。このアプリはこのデバイスにプリインストールされているため削除できません。ブロックするには、このアプリを OFF にし、デバイスにアプリが表示されないようにします。"</string>
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"アプリをブロック"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"キャンセル"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"アプリの詳細"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"これらのアプリの設定に対する変更は、このデバイスにのみ適用されます"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"システムアプリは常に利用可能で、利用時間の上限を設定したりブロックしたりすることはできません"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ウェブ コンテンツ フィルタ"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ウェブサイト フィルタ, サイトのブロック, ブラウザ フィルタ, 露骨な表現を含むサイトのブロック, サイトのフィルタ, 検索結果のブロック, 露骨な表現を含む検索結果のフィルタ, コンテンツの制限"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ウェブサイト"</string>
@@ -6520,4 +6517,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"このデバイスから SIM を取り外したときに、SIM のロック解除に PIN を要求するように設定できます"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"[戻る]、[ホーム]、[最近]。"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"[最近]、[ホーム]、[戻る]。"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

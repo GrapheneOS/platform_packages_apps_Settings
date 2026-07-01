@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"화면 잠금 설정"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"보안 강화를 위해 기기의 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"보안 강화를 위해 기기에 PIN 또는 비밀번호를 설정하세요."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"잠금 해제에 사용할 지문 추가"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"화면 잠금 선택"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"화면 잠금 선택"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"이 기기 관리자 앱 활성화"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"기기 관리자"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"이 관리자 앱을 활성화하면 <xliff:g id="APP_NAME">%1$s</xliff:g> 앱에서 다음 작업을 처리할 수 있습니다."</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"이 기기는 <xliff:g id="APP_NAME_0">%1$s</xliff:g>에서 관리하고 모니터링합니다. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>님이 앱 차단 및 콘텐츠 제한과 같은 자녀 보호 기능 설정을 관리할 수 있게 됩니다."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"이 기기는 <xliff:g id="APP_NAME_0">%1$s</xliff:g>에서 관리하고 모니터링합니다. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>님이 앱 차단 및 콘텐츠 제한과 같은 자녀 보호 기능 설정을 관리할 수 있게 됩니다."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"이 기기는 <xliff:g id="APP_NAME">%1$s</xliff:g>에서 관리하고 모니터링합니다."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"이 관리자 앱은 활성 상태로, <xliff:g id="APP_NAME">%1$s</xliff:g> 앱에서 다음 작업을 처리할 수 있도록 합니다."</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"프로필 관리자를 활성화하시겠습니까?"</string>
@@ -6267,16 +6289,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"최근 설치됨"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"오늘 사용 시간"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"차단된 앱(<xliff:g id="COUNT">%1$d</xliff:g>개)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"제한된 앱(<xliff:g id="COUNT">%1$d</xliff:g>개)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"모든 앱"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{#분}other{#분}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{#시간}other{#시간}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"앱 허용"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"차단됨"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"사용 시간 만료"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"이제 이 기기에서 이 앱이 차단되었습니다. 앱이 표시되거나 사용될 수 없습니다."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"시간 제한 없음"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"시간 제한 설정(HH:MM)"</string>
@@ -6286,8 +6306,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"취소"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"앱 세부정보"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"이 앱 설정의 변경사항은 이 기기에만 적용됩니다"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"시스템 앱은 항상 사용할 수 있으며 시간 제한을 설정하거나 차단할 수 없습니다."</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"웹 콘텐츠 필터"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"웹사이트 필터, 사이트 차단, 브라우저 필터, 선정적인 사이트 차단, 사이트 필터링, 검색 결과 차단, 선정적인 검색 결과 필터링, 콘텐츠 제한"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"웹사이트"</string>
@@ -6497,4 +6516,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"이 기기에서 SIM이 분리되었을 때 SIM을 잠금 해제하려면 PIN 입력을 요구하도록 설정할 수 있습니다"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"뒤로, 홈, 최근 항목"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"최근 항목, 홈, 뒤로"</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

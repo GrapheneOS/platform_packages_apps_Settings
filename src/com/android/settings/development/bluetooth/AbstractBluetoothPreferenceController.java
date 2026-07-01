@@ -79,6 +79,15 @@ public abstract class AbstractBluetoothPreferenceController
         mBluetoothA2dp = null;
     }
 
+    /**
+     * Callback method to notify preferences when the HD audio(optional codec) state is changed.
+     *
+     * @param enabled Is {@code true} when the setting is enabled.
+     */
+    public void onHDAudioEnabled(boolean enabled) {
+        // No-op by default
+    }
+
     /** Callback interface for this class to manipulate data from controller. */
     public interface Callback {
         /** Callback method to notify preferences when the Bluetooth A2DP config is changed. */

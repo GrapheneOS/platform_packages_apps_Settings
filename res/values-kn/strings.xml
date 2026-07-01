@@ -755,6 +755,26 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಅನ್ನು ಸೆಟ್ ಮಾಡಿ"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ಹೆಚ್ಚಿನ ಭದ್ರತೆಗಾಗಿ, ಈ ಸಾಧನಕ್ಕೆ ಪಿನ್, ಪ್ಯಾಟರ್ನ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಒಂದನ್ನು ಸೆಟ್ ಮಾಡಿ."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ಹೆಚ್ಚಿನ ಭದ್ರತೆಗಾಗಿ, ಈ ಸಾಧನಕ್ಕೆ ಪಿನ್‌, ಪ್ಯಾಟರ್ನ್‌ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್‌ ಅನ್ನು ಸೆಟ್‌ ಮಾಡಿ."</string>
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
+    <skip />
+    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
+    <skip />
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಸೇರಿಸಿ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಆಯ್ಕೆಮಾಡಿ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"ಸ್ಕ್ರೀನ್ ಲಾಕ್ ಆಯ್ಕೆಮಾಡಿ"</string>
@@ -3279,7 +3299,9 @@
     <string name="add_device_admin" msgid="6252128813507932519">"ಈ ಸಾಧನ ನಿರ್ವಹಣೆ ಆ್ಯಪ್ ಸಕ್ರಿಯಗೊಳಿಸಿ"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"ಸಾಧನದ ನಿರ್ವಾಹಕರು"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ಈ ನಿರ್ವಹಣಾ ಆ್ಯಪ್‌ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿದರೆ, ಈ ಕೆಳಗಿನ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಮಾಡಲು <xliff:g id="APP_NAME">%1$s</xliff:g> ಗೆ ಅನುಮತಿಸಲಾಗುತ್ತದೆ:"</string>
-    <string name="supervision_role_holder_warning" msgid="167724047638694522">"ಈ ಸಾಧನವನ್ನು <xliff:g id="APP_NAME_0">%1$s</xliff:g> ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುತ್ತದೆ. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ಆ್ಯಪ್ ನಿರ್ಬಂಧಿಸುವಿಕೆ ಮತ್ತು ಕಂಟೆಂಟ್ ನಿರ್ಬಂಧಗಳಂತಹ ಪೋಷಕ ನಿಯಂತ್ರಣಗಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ಈ ಸಾಧನವನ್ನು <xliff:g id="APP_NAME_0">%1$s</xliff:g> ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುತ್ತದೆ. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ಆ್ಯಪ್ ನಿರ್ಬಂಧಿಸುವಿಕೆ ಮತ್ತು ಕಂಟೆಂಟ್ ನಿರ್ಬಂಧಗಳಂತಹ ಪೋಷಕ ನಿಯಂತ್ರಣಗಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಸಾಧ್ಯವಾಗುತ್ತದೆ."</string>
+    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
+    <skip />
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ಈ ಸಾಧನವನ್ನು <xliff:g id="APP_NAME">%1$s</xliff:g> ನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುತ್ತದೆ."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ಈ ನಿರ್ವಹಣಾ ಆ್ಯಪ್‌ ಸಕ್ರಿಯವಾಗಿದೆ ಮತ್ತು ಈ ಕೆಳಗಿನ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಮಾಡಲು <xliff:g id="APP_NAME">%1$s</xliff:g> ಗೆ ಅನುಮತಿ ನೀಡುತ್ತದೆ:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"ಪ್ರೊಫೈಲ್ ನಿರ್ವಾಹಕವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?"</string>
@@ -6268,16 +6290,14 @@
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"ಈಚೆಗೆ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿರುವುದು"</string>
     <string name="supervision_manage_all_apps_sort_by_time_spent_today" msgid="7283583173722765202">"ಇಂದು ಕಳೆದ ಸಮಯ"</string>
     <string name="supervision_manage_all_apps_filter_by_blocked" msgid="306862308135330408">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
-    <!-- no translation found for supervision_manage_all_apps_filter_by_limits (2131863550846160145) -->
-    <skip />
+    <string name="supervision_manage_all_apps_filter_by_limits" msgid="2131863550846160145">"ಮಿತಿಗಳೊಂದಿಗೆ (<xliff:g id="COUNT">%1$d</xliff:g>)"</string>
     <string name="supervision_manage_all_apps_filter_all_apps" msgid="1868486498640660711">"ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳು"</string>
     <string name="supervision_app_limit_usage_summary_minutes" msgid="751012514710752381">"{count,plural, =1{# ನಿಮಿಷ}one{# ನಿಮಿಷ}other{# ನಿಮಿಷ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours" msgid="825175284867274901">"{count,plural, =1{# ಗಂ}one{# ಗಂ}other{# ಗಂ}}"</string>
     <string name="supervision_app_limit_usage_summary_hours_minutes" msgid="5164740824921995299">"<xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g>⁠"</string>
     <string name="supervision_app_limit_editor_allow_switch_title" msgid="132965818506032374">"ಆ್ಯಪ್‌ಗೆ ಅನುಮತಿ ನೀಡಿ"</string>
     <string name="supervision_app_limits_blocked_app_summary" msgid="5791813045031024569">"ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ"</string>
-    <!-- no translation found for supervision_app_limit_time_limit_reached_summary (1674211344244996796) -->
-    <skip />
+    <string name="supervision_app_limit_time_limit_reached_summary" msgid="1674211344244996796">"ಸಮಯ ಮುಗಿದಿದೆ"</string>
     <string name="supervision_app_limit_editor_app_blocked_text" msgid="6734026228129006357">"ಈ ಆ್ಯಪ್ ಅನ್ನು ಈಗ ಈ ಸಾಧನದಲ್ಲಿ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ. ಇದನ್ನು ನೋಡಲು ಅಥವಾ ಬಳಸಲು ಸಾಧ್ಯವಿಲ್ಲ."</string>
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"ಯಾವುದೇ ಸಮಯ ಮಿತಿಯಿಲ್ಲ"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"ಸಮಯದ ಮಿತಿಯನ್ನು ಸೆಟ್ ಮಾಡಿ (HH:MM)"</string>
@@ -6287,8 +6307,7 @@
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ರದ್ದುಮಾಡಿ"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ಆ್ಯಪ್‌ ವಿವರಗಳು"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ಈ ಆ್ಯಪ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಗೆ ಮಾಡಿದ ಬದಲಾವಣೆಗಳು ಈ ಸಾಧನಕ್ಕೆ ಮಾತ್ರ ಅನ್ವಯಿಸುತ್ತವೆ"</string>
-    <!-- no translation found for supervision_app_limit_editor_restricted_app_footer_title (5435416943194344854) -->
-    <skip />
+    <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"ಸಿಸ್ಟಂ ಆ್ಯಪ್‌ಗಳು ಯಾವಾಗಲೂ ಲಭ್ಯವಿರುತ್ತವೆ; ಸಮಯದ ಮಿತಿಗಳನ್ನು ಹೊಂದಿರುವುದಿಲ್ಲ ಅಥವಾ ನಿರ್ಬಂಧಿಸಲಾಗುವುದಿಲ್ಲ"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"ವೆಬ್ ಕಂಟೆಂಟ್ ಫಿಲ್ಟರ್‌ಗಳು"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"ವೆಬ್‌ಸೈಟ್ ಫಿಲ್ಟರ್‌ಗಳು, ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಬ್ರೌಸರ್ ಫಿಲ್ಟರ್‌ಗಳು, ಅಶ್ಲೀಲ ಸೈಟ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಸೈಟ್‌ಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ನಿರ್ಬಂಧಿಸಿ, ಅಶ್ಲೀಲ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳನ್ನು ಫಿಲ್ಟರ್ ಮಾಡಿ, ಕಂಟೆಂಟ್ ನಿರ್ಬಂಧಗಳು"</string>
     <string name="supervision_web_content_filters_browser_title" msgid="8737341514264129889">"ವೆಬ್‌ಸೈಟ್‌ಗಳು"</string>
@@ -6498,4 +6517,8 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ನಿಮ್ಮ SIM ಅನ್ನು ಈ ಸಾಧನದಿಂದ ತೆಗೆದುಹಾಕಿದಾಗ ಅದನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲು ನೀವು ಪಿನ್ ಅನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸಬಹುದು"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ಹಿಂದಕ್ಕೆ, ಹೋಮ್, ಇತ್ತೀಚಿನವು."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ಇತ್ತೀಚಿನವುಗಳು, ಹೋಮ್, ಹಿಂದೆ."</string>
+    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
+    <skip />
+    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
+    <skip />
 </resources>

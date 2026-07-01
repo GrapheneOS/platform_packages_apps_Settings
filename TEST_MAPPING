@@ -11,6 +11,9 @@
       "options": [
         {
           "include-filter": "com.android.settings.validation.SettingsApiGeneratorTest"
+        },
+        {
+          "include-filter": "com.android.settings.appfunctions.executors.CatalystStateProviderConfigTest"
         }
       ]
     },
@@ -51,6 +54,9 @@
     },
     {
       "name": "SettingsPerfTests"
+    },
+    {
+      "name": "bedstead-settings-test"
     }
   ]
 }
