@@ -133,8 +133,14 @@ class SubscriptionRepository(private val context: Context) {
                 val subInfo =
                     subscriptionManager.availableSubscriptionInfoList?.firstOrNull { subInfo ->
                         subInfo.subscriptionId == subId
-                    }
-                subInfo?.areUiccApplicationsEnabled() ?: false
+                    } ?: return@map false
+
+                val isActive = subInfo.simSlotIndex != SubscriptionManager.INVALID_SIM_SLOT_INDEX
+                if (subInfo.isEmbedded || !subscriptionManager.canDisablePhysicalSubscription()) {
+                    isActive
+                } else {
+                    isActive && subInfo.areUiccApplicationsEnabled()
+                }
             }
             .distinctUntilChanged()
             .conflate()

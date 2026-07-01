@@ -306,11 +306,13 @@ class SubscriptionRepositoryTest {
             SubscriptionInfo.Builder()
                 .apply {
                     setId(SUB_ID_IN_SLOT_0)
+                    setSimSlotIndex(SIM_SLOT_INDEX_0)
                     setUiccApplicationsEnabled(true)
                 }
                 .build()
         mockSubscriptionManager.stub {
             on { getAvailableSubscriptionInfoList() } doReturn listOf(subInfo)
+            on { canDisablePhysicalSubscription() } doReturn true
         }
 
         val isEnabled =
@@ -325,7 +327,49 @@ class SubscriptionRepositoryTest {
             SubscriptionInfo.Builder()
                 .apply {
                     setId(SUB_ID_IN_SLOT_0)
+                    setSimSlotIndex(SIM_SLOT_INDEX_0)
                     setUiccApplicationsEnabled(false)
+                }
+                .build()
+        mockSubscriptionManager.stub {
+            on { getAvailableSubscriptionInfoList() } doReturn listOf(subInfo)
+            on { canDisablePhysicalSubscription() } doReturn true
+        }
+
+        val isEnabled =
+            repository.areUiccApplicationsEnabledFlow(SUB_ID_IN_SLOT_0).firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isFalse()
+    }
+
+    @Test
+    fun areUiccApplicationsEnabledFlow_embeddedAndEnabled() = runBlocking {
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_IN_SLOT_0)
+                    setEmbedded(true)
+                    setSimSlotIndex(SIM_SLOT_INDEX_0)
+                }
+                .build()
+        mockSubscriptionManager.stub {
+            on { getAvailableSubscriptionInfoList() } doReturn listOf(subInfo)
+        }
+
+        val isEnabled =
+            repository.areUiccApplicationsEnabledFlow(SUB_ID_IN_SLOT_0).firstWithTimeoutOrNull()
+
+        assertThat(isEnabled).isTrue()
+    }
+
+    @Test
+    fun areUiccApplicationsEnabledFlow_embeddedAndDisabled() = runBlocking {
+        val subInfo =
+            SubscriptionInfo.Builder()
+                .apply {
+                    setId(SUB_ID_IN_SLOT_0)
+                    setEmbedded(true)
+                    setSimSlotIndex(SubscriptionManager.INVALID_SIM_SLOT_INDEX)
                 }
                 .build()
         mockSubscriptionManager.stub {

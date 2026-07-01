@@ -54,7 +54,7 @@ constructor(
         val context = LocalContext.current
         if (remember { !context.isVisible() }) return
         val checked by
-            remember { subscriptionRepository.isSubscriptionEnabledFlow(subId) }
+            remember { subscriptionRepository.areUiccApplicationsEnabledFlow(subId) }
                 .collectAsStateWithLifecycle(initialValue = null)
         val changeable by
             remember { subscriptionActivationRepository.isActivationChangeableFlow() }
