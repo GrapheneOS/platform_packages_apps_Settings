@@ -68,7 +68,7 @@ class NetworkSelectRepositoryTest {
 
     private val mockSatelliteManager =
         mock<SatelliteManager> {
-            on { getSatellitePlmnsForCarrier(anyInt()) } doReturn SatellitePlmns
+            on { getAllSatellitePlmns() } doReturn SatellitePlmns
         }
 
     private var mockCarrierConfigManager = mock<CarrierConfigManager>()
