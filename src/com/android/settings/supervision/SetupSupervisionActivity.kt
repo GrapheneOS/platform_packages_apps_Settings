@@ -33,6 +33,7 @@ import android.os.Bundle
 import android.os.UserHandle
 import android.os.UserManager
 import android.os.UserManager.USER_TYPE_PROFILE_SUPERVISING
+import android.text.Layout
 import android.util.Log
 import android.view.MenuItem
 import android.view.View
@@ -62,6 +63,7 @@ import com.google.android.material.button.MaterialButton
 import com.google.android.setupcompat.template.FooterBarMixin
 import com.google.android.setupcompat.template.FooterButton
 import com.google.android.setupdesign.GlifLayout
+import com.google.android.setupdesign.template.HeaderMixin
 import com.google.android.setupdesign.util.ThemeHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -168,6 +170,10 @@ class SetupSupervisionActivity : FragmentActivity() {
         iconDrawable.mutate()
         iconDrawable.setTintList(layout?.getPrimaryColor())
         layout?.setIcon(iconDrawable)
+        layout
+            ?.getMixin(HeaderMixin::class.java)
+            ?.textView
+            ?.setHyphenationFrequency(Layout.HYPHENATION_FREQUENCY_NONE)
 
         if (Flags.fixSupervisionSetupBackButtonStyle()) {
             layout
