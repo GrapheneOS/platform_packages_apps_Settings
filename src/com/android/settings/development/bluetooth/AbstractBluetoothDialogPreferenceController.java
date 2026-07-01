@@ -208,13 +208,6 @@ public abstract class AbstractBluetoothDialogPreferenceController
         return null;
     }
 
-    /**
-     * Method to notify controller when the HD audio(optional codec) state is changed.
-     *
-     * @param enabled Is {@code true} when the setting is enabled.
-     */
-    public void onHDAudioEnabled(boolean enabled) {}
-
     static int getHighestSampleRate(BluetoothCodecConfig config) {
         if (config == null) {
             Log.d(TAG, "Unable to get highest sample rate. Config is empty");
