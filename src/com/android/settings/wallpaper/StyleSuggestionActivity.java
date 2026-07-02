@@ -16,7 +16,10 @@
 
 package com.android.settings.wallpaper;
 
+import android.app.ThemeManager;
 import android.content.Context;
+import android.content.res.Flags;
+import android.content.theming.ThemeSettings;
 import android.provider.Settings;
 import android.text.TextUtils;
 
@@ -30,12 +33,27 @@ public class StyleSuggestionActivity extends StyleSuggestionActivityBase {
             return true;
         }
 
-        final String currentTheme = Settings.Secure.getStringForUser(context.getContentResolver(),
-                Settings.Secure.THEME_CUSTOMIZATION_OVERLAY_PACKAGES, context.getUserId());
-        if (TextUtils.isEmpty(currentTheme)) {
-            // Empty value means the user has not visited the styles tab yet
-            return false;
+        if (Flags.migrateToThemeService()) {
+            ThemeManager themeManager = context.getSystemService(ThemeManager.class);
+            if (themeManager != null) {
+                ThemeSettings settings = themeManager.getThemeSettings();
+                if (settings == null) {
+                    // Null means no theme settings have been set yet
+                    return false;
+                }
+                return true;
+            }
+            return true;
+        } else {
+            final String currentTheme = Settings.Secure.getStringForUser(
+                    context.getContentResolver(),
+                    Settings.Secure.THEME_CUSTOMIZATION_OVERLAY_PACKAGES,
+                    context.getUserId());
+            if (TextUtils.isEmpty(currentTheme)) {
+                // Empty value means the user has not visited the styles tab yet
+                return false;
+            }
+            return true;
         }
-        return true;
     }
 }

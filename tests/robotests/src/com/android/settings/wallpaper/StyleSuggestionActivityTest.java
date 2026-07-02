@@ -20,14 +20,18 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.when;
 
+import android.app.ThemeManager;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.res.Resources;
+import android.content.theming.ThemeSettings;
+import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.Settings;
 
 import com.android.settings.testutils.shadow.ShadowSecureSettings;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
@@ -38,18 +42,26 @@ import org.robolectric.annotation.Config;
 @RunWith(RobolectricTestRunner.class)
 public class StyleSuggestionActivityTest {
 
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+
     @Mock
     private Context mContext;
     @Mock
     private Resources mResources;
     @Mock
     private ContentResolver mContentResolver;
+    @Mock
+    private ThemeManager mThemeManager;
+    @Mock
+    private ThemeSettings mThemeSettings;
 
     @Before
     public void setUp() {
         MockitoAnnotations.initMocks(this);
         when(mContext.getResources()).thenReturn(mResources);
         when(mContext.getContentResolver()).thenReturn(mContentResolver);
+        when(mContext.getSystemService(ThemeManager.class)).thenReturn(mThemeManager);
     }
 
     @Test
@@ -60,8 +72,39 @@ public class StyleSuggestionActivityTest {
     }
 
     @Test
+    public void isSuggestionComplete_flagEnabled_themeManagerNull_shouldReturnTrue() {
+        mSetFlagsRule.enableFlags(android.content.res.Flags.FLAG_MIGRATE_TO_THEME_SERVICE);
+        when(mResources.getBoolean(com.android.internal.R.bool.config_enableWallpaperService))
+                .thenReturn(true);
+        when(mContext.getSystemService(ThemeManager.class)).thenReturn(null);
+
+        assertThat(StyleSuggestionActivity.isSuggestionComplete(mContext)).isTrue();
+    }
+
+    @Test
+    public void isSuggestionComplete_flagEnabled_themeSettingsNull_shouldReturnFalse() {
+        mSetFlagsRule.enableFlags(android.content.res.Flags.FLAG_MIGRATE_TO_THEME_SERVICE);
+        when(mResources.getBoolean(com.android.internal.R.bool.config_enableWallpaperService))
+                .thenReturn(true);
+        when(mThemeManager.getThemeSettings()).thenReturn(null);
+
+        assertThat(StyleSuggestionActivity.isSuggestionComplete(mContext)).isFalse();
+    }
+
+    @Test
+    public void isSuggestionComplete_flagEnabled_themeSettingsNonNull_shouldReturnTrue() {
+        mSetFlagsRule.enableFlags(android.content.res.Flags.FLAG_MIGRATE_TO_THEME_SERVICE);
+        when(mResources.getBoolean(com.android.internal.R.bool.config_enableWallpaperService))
+                .thenReturn(true);
+        when(mThemeManager.getThemeSettings()).thenReturn(mThemeSettings);
+
+        assertThat(StyleSuggestionActivity.isSuggestionComplete(mContext)).isTrue();
+    }
+
+    @Test
     @Config(shadows = ShadowSecureSettings.class)
-    public void hasStyleSet_yes_shouldReturnTrue() {
+    public void isSuggestionComplete_flagDisabled_hasStyleSet_shouldReturnTrue() {
+        mSetFlagsRule.disableFlags(android.content.res.Flags.FLAG_MIGRATE_TO_THEME_SERVICE);
         when(mResources.getBoolean(com.android.internal.R.bool.config_enableWallpaperService))
                 .thenReturn(true);
 
@@ -72,7 +115,8 @@ public class StyleSuggestionActivityTest {
 
     @Test
     @Config(shadows = ShadowSecureSettings.class)
-    public void hasStyleSet_no_shouldReturnFalse() {
+    public void isSuggestionComplete_flagDisabled_noStyleSet_shouldReturnFalse() {
+        mSetFlagsRule.disableFlags(android.content.res.Flags.FLAG_MIGRATE_TO_THEME_SERVICE);
         when(mResources.getBoolean(com.android.internal.R.bool.config_enableWallpaperService))
                 .thenReturn(true);
 
