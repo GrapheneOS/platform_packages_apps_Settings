@@ -68,6 +68,7 @@ import java.util.Calendar;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -1266,6 +1267,7 @@ public final class DataProcessor {
             Log.w(TAG, "batteryEntryList is null or empty in convertToBatteryHistEntry()");
             return null;
         }
+        final Map<String, String> internMap = new HashMap<>();
         return batteryEntryList.stream()
                 .filter(
                         entry -> {
@@ -1275,7 +1277,8 @@ public final class DataProcessor {
                                     || (entry.getConsumedPower() == 0
                                             && (foregroundMs != 0 || backgroundMs != 0));
                         })
-                .map(entry -> ConvertUtils.convertToBatteryHistEntry(entry, batteryUsageStats))
+                .map(entry -> ConvertUtils.convertToBatteryHistEntry(
+                        entry, batteryUsageStats, internMap))
                 .collect(Collectors.toList());
     }
 

@@ -52,6 +52,7 @@ import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -595,6 +596,89 @@ public final class ConvertUtilsTest {
         final AppUsageEvent appUsageEvent = ConvertUtils.convertToAppUsageEvent(cursor);
 
         assertThat(appUsageEvent.getType()).isEqualTo(AppUsageEventType.UNKNOWN);
+    }
+
+    @Test
+    public void convertToAppUsageEvent_withInternMap_deduplicatesStrings() {
+        final MatrixCursor cursor1 =
+                new MatrixCursor(
+                        new String[] {
+                            AppUsageEventEntity.KEY_UID,
+                            AppUsageEventEntity.KEY_USER_ID,
+                            AppUsageEventEntity.KEY_PACKAGE_NAME,
+                            AppUsageEventEntity.KEY_TIMESTAMP,
+                            AppUsageEventEntity.KEY_APP_USAGE_EVENT_TYPE,
+                            AppUsageEventEntity.KEY_TASK_ROOT_PACKAGE_NAME,
+                            AppUsageEventEntity.KEY_INSTANCE_ID
+                        });
+        final String pkgName = new String("com.android.settings");
+        final String taskRootPkgName = new String("com.android.settings");
+        cursor1.addRow(
+                new Object[] {
+                    101L,
+                    1001L,
+                    pkgName,
+                    10001L,
+                    AppUsageEventType.DEVICE_SHUTDOWN.getNumber(),
+                    taskRootPkgName,
+                    100001L
+                });
+        cursor1.moveToFirst();
+
+        final Map<String, String> internMap = new HashMap<>();
+        final AppUsageEvent appUsageEvent1 =
+                ConvertUtils.convertToAppUsageEvent(cursor1, internMap);
+
+        final MatrixCursor cursor2 =
+                new MatrixCursor(
+                        new String[] {
+                            AppUsageEventEntity.KEY_UID,
+                            AppUsageEventEntity.KEY_USER_ID,
+                            AppUsageEventEntity.KEY_PACKAGE_NAME,
+                            AppUsageEventEntity.KEY_TIMESTAMP,
+                            AppUsageEventEntity.KEY_APP_USAGE_EVENT_TYPE,
+                            AppUsageEventEntity.KEY_TASK_ROOT_PACKAGE_NAME,
+                            AppUsageEventEntity.KEY_INSTANCE_ID
+                        });
+        final String pkgName2 = new String("com.android.settings");
+        final String taskRootPkgName2 = new String("com.android.settings");
+        cursor2.addRow(
+                new Object[] {
+                    102L,
+                    1002L,
+                    pkgName2,
+                    10002L,
+                    AppUsageEventType.DEVICE_SHUTDOWN.getNumber(),
+                    taskRootPkgName2,
+                    100002L
+                });
+        cursor2.moveToFirst();
+
+        final AppUsageEvent appUsageEvent2 =
+                ConvertUtils.convertToAppUsageEvent(cursor2, internMap);
+
+        assertThat(appUsageEvent2.getPackageName())
+                .isSameInstanceAs(appUsageEvent1.getPackageName());
+        assertThat(appUsageEvent2.getTaskRootPackageName())
+                .isSameInstanceAs(appUsageEvent1.getTaskRootPackageName());
+        assertThat(appUsageEvent1.getTaskRootPackageName())
+                .isSameInstanceAs(appUsageEvent1.getPackageName());
+    }
+
+    @Test
+    public void getInternedString_returnsInternedInstances() {
+        final Map<String, String> internMap = new HashMap<>();
+        final String s1 = new String("test");
+        final String s2 = new String("test");
+
+        assertThat(s1).isNotSameInstanceAs(s2);
+
+        final String interned1 = ConvertUtils.getInternedString(s1, internMap);
+        final String interned2 = ConvertUtils.getInternedString(s2, internMap);
+
+        assertThat(interned1).isSameInstanceAs(s1);
+        assertThat(interned2).isSameInstanceAs(s1);
+        assertThat(interned2).isNotSameInstanceAs(s2);
     }
 
     @Test

@@ -20,6 +20,10 @@ import android.database.Cursor;
 import android.os.BatteryConsumer;
 import android.util.Log;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import java.util.Map;
+
 /** A container class to carry data from {@link ContentValues}. */
 public class BatteryHistEntry {
     private static final boolean DEBUG = false;
@@ -67,18 +71,78 @@ public class BatteryHistEntry {
     private String mKey = null;
     private boolean mIsValidEntry = true;
 
-    public BatteryHistEntry(ContentValues values) {
-        mUid = getLong(values, KEY_UID);
-        mUserId = getLong(values, KEY_USER_ID);
-        mPackageName = getString(values, KEY_PACKAGE_NAME);
-        mTimestamp = getLong(values, KEY_TIMESTAMP);
-        mConsumerType = getInteger(values, KEY_CONSUMER_TYPE);
-        final BatteryInformation batteryInformation =
-                ConvertUtils.getBatteryInformation(values, KEY_BATTERY_INFORMATION);
-        mAppLabel = batteryInformation.getAppLabel();
+    public BatteryHistEntry(@NonNull ContentValues values) {
+        this(values, null);
+    }
+
+    public BatteryHistEntry(
+            @NonNull ContentValues values, @Nullable Map<String, String> internMap) {
+        this(values, internMap, new boolean[] {true});
+    }
+
+    private BatteryHistEntry(
+            @NonNull ContentValues values,
+            @Nullable Map<String, String> internMap,
+            @NonNull boolean[] isValid) {
+        this(
+                getLong(values, KEY_UID, isValid),
+                getLong(values, KEY_USER_ID, isValid),
+                nullSafeIntern(getString(values, KEY_PACKAGE_NAME, isValid), internMap),
+                getLong(values, KEY_TIMESTAMP, isValid),
+                getInteger(values, KEY_CONSUMER_TYPE, isValid),
+                ConvertUtils.getBatteryInformation(values, KEY_BATTERY_INFORMATION),
+                isValid,
+                internMap);
+    }
+
+    public BatteryHistEntry(@NonNull Cursor cursor) {
+        this(cursor, null);
+    }
+
+    public BatteryHistEntry(
+            @NonNull Cursor cursor, @Nullable Map<String, String> internMap) {
+        this(cursor, internMap, new boolean[] {true});
+    }
+
+    private BatteryHistEntry(
+            @NonNull Cursor cursor,
+            @Nullable Map<String, String> internMap,
+            @NonNull boolean[] isValid) {
+        this(
+                getLong(cursor, KEY_UID, isValid),
+                getLong(cursor, KEY_USER_ID, isValid),
+                nullSafeIntern(getString(cursor, KEY_PACKAGE_NAME, isValid), internMap),
+                getLong(cursor, KEY_TIMESTAMP, isValid),
+                getInteger(cursor, KEY_CONSUMER_TYPE, isValid),
+                ConvertUtils.getBatteryInformation(cursor, KEY_BATTERY_INFORMATION),
+                isValid,
+                internMap);
+    }
+
+    private BatteryHistEntry(
+            long uid,
+            long userId,
+            @NonNull String packageName,
+            long timestamp,
+            int consumerType,
+            @NonNull BatteryInformation batteryInformation,
+            @NonNull boolean[] isValid,
+            @Nullable Map<String, String> internMap) {
+        mUid = uid;
+        mUserId = userId;
+        mPackageName = packageName;
+        mTimestamp = timestamp;
+        mConsumerType = consumerType;
+        mIsValidEntry = isValid[0];
+
+        final String appLabel =
+                ConvertUtils.getInternedString(batteryInformation.getAppLabel(), internMap);
+        mAppLabel = appLabel != null ? appLabel : "";
         mIsHidden = batteryInformation.getIsHidden();
         mBootTimestamp = batteryInformation.getBootTimestamp();
-        mZoneId = batteryInformation.getZoneId();
+        final String zoneId =
+                ConvertUtils.getInternedString(batteryInformation.getZoneId(), internMap);
+        mZoneId = zoneId != null ? zoneId : "";
         mTotalPower = batteryInformation.getTotalPower();
         mConsumePower = batteryInformation.getConsumePower();
         mForegroundUsageConsumePower = batteryInformation.getForegroundUsageConsumePower();
@@ -97,34 +161,11 @@ public class BatteryHistEntry {
         mBatteryHealth = deviceBatteryState.getBatteryHealth();
     }
 
-    public BatteryHistEntry(Cursor cursor) {
-        mUid = getLong(cursor, KEY_UID);
-        mUserId = getLong(cursor, KEY_USER_ID);
-        mPackageName = getString(cursor, KEY_PACKAGE_NAME);
-        mTimestamp = getLong(cursor, KEY_TIMESTAMP);
-        mConsumerType = getInteger(cursor, KEY_CONSUMER_TYPE);
-        final BatteryInformation batteryInformation =
-                ConvertUtils.getBatteryInformation(cursor, KEY_BATTERY_INFORMATION);
-        mAppLabel = batteryInformation.getAppLabel();
-        mIsHidden = batteryInformation.getIsHidden();
-        mBootTimestamp = batteryInformation.getBootTimestamp();
-        mZoneId = batteryInformation.getZoneId();
-        mTotalPower = batteryInformation.getTotalPower();
-        mConsumePower = batteryInformation.getConsumePower();
-        mForegroundUsageConsumePower = batteryInformation.getForegroundUsageConsumePower();
-        mForegroundServiceUsageConsumePower =
-                batteryInformation.getForegroundServiceUsageConsumePower();
-        mBackgroundUsageConsumePower = batteryInformation.getBackgroundUsageConsumePower();
-        mCachedUsageConsumePower = batteryInformation.getCachedUsageConsumePower();
-        mPercentOfTotal = batteryInformation.getPercentOfTotal();
-        mForegroundUsageTimeInMs = batteryInformation.getForegroundUsageTimeInMs();
-        mForegroundServiceUsageTimeInMs = batteryInformation.getForegroundServiceUsageTimeInMs();
-        mBackgroundUsageTimeInMs = batteryInformation.getBackgroundUsageTimeInMs();
-        mDrainType = batteryInformation.getDrainType();
-        final DeviceBatteryState deviceBatteryState = batteryInformation.getDeviceBatteryState();
-        mBatteryLevel = deviceBatteryState.getBatteryLevel();
-        mBatteryStatus = deviceBatteryState.getBatteryStatus();
-        mBatteryHealth = deviceBatteryState.getBatteryHealth();
+    @NonNull
+    private static String nullSafeIntern(
+            @Nullable String s, @Nullable Map<String, String> internMap) {
+        final String interned = ConvertUtils.getInternedString(s, internMap);
+        return interned != null ? interned : "";
     }
 
     private BatteryHistEntry(
@@ -232,54 +273,54 @@ public class BatteryHistEntry {
                 .toString();
     }
 
-    private int getInteger(ContentValues values, String key) {
+    private static int getInteger(ContentValues values, String key, boolean[] isValid) {
         if (values != null && values.containsKey(key)) {
             return values.getAsInteger(key);
         }
-        mIsValidEntry = false;
+        isValid[0] = false;
         return 0;
     }
 
-    private int getInteger(Cursor cursor, String key) {
+    private static int getInteger(Cursor cursor, String key, boolean[] isValid) {
         final int columnIndex = cursor.getColumnIndex(key);
         if (columnIndex >= 0) {
             return cursor.getInt(columnIndex);
         }
-        mIsValidEntry = false;
+        isValid[0] = false;
         return 0;
     }
 
-    private long getLong(ContentValues values, String key) {
+    private static long getLong(ContentValues values, String key, boolean[] isValid) {
         if (values != null && values.containsKey(key)) {
             return values.getAsLong(key);
         }
-        mIsValidEntry = false;
+        isValid[0] = false;
         return 0L;
     }
 
-    private long getLong(Cursor cursor, String key) {
+    private static long getLong(Cursor cursor, String key, boolean[] isValid) {
         final int columnIndex = cursor.getColumnIndex(key);
         if (columnIndex >= 0) {
             return cursor.getLong(columnIndex);
         }
-        mIsValidEntry = false;
+        isValid[0] = false;
         return 0L;
     }
 
-    private String getString(ContentValues values, String key) {
+    private static String getString(ContentValues values, String key, boolean[] isValid) {
         if (values != null && values.containsKey(key)) {
             return values.getAsString(key);
         }
-        mIsValidEntry = false;
+        isValid[0] = false;
         return null;
     }
 
-    private String getString(Cursor cursor, String key) {
+    private static String getString(Cursor cursor, String key, boolean[] isValid) {
         final int columnIndex = cursor.getColumnIndex(key);
         if (columnIndex >= 0) {
             return cursor.getString(columnIndex);
         }
-        mIsValidEntry = false;
+        isValid[0] = false;
         return null;
     }
 
@@ -381,5 +422,4 @@ public class BatteryHistEntry {
 
     private static double interpolate(double v1, double v2, double ratio) {
         return v1 + ratio * (v2 - v1);
-    }
-}
+    }}
