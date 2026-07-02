@@ -79,6 +79,16 @@ flag {
 }
 
 flag {
+  name: "add_auracast_mic_qs_tile"
+  namespace: "cross_device_experiences"
+  description: "Add the Voicecast (Auracast mic) Quick Settings Tile"
+  bug: "512325762"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+  }
+}
+
+flag {
   name: "show_user_selection_device_type_pairing_dialog"
   namespace: "cross_device_experiences"
   description: "Show a device type dialog during the pairing flow."
