@@ -61,7 +61,6 @@ class SatelliteSettingAboutContentControllerTest {
             .thenReturn(mockTelephonySettingsRepository)
         whenever(telephonyFeatureProvider.satelliteSettingsRepository)
             .thenReturn(mockSatelliteSettingsRepository)
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
 
         whenever(mockTelephonySettingsRepository.getSimOperatorName(TEST_SUB_ID))
             .thenReturn(TEST_SIM_OPERATOR_NAME)
@@ -94,14 +93,6 @@ class SatelliteSettingAboutContentControllerTest {
                     TEST_SIM_OPERATOR_NAME,
                 )
             )
-    }
-
-    @Test
-    fun getAvailabilityStatus_hardwareFeatureMissing_returnsUnsupported() {
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false)
-
-        assertThat(controller.getAvailabilityStatus(TEST_SUB_ID))
-            .isEqualTo(com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
 
     private companion object {

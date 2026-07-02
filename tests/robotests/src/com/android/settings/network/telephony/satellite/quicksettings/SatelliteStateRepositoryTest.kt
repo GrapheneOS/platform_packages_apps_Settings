@@ -172,6 +172,7 @@ class SatelliteStateRepositoryTest {
 
             setActiveSubscription(2)
             advanceUntilIdle()
+            ShadowLooper.shadowMainLooper().idle()
 
             assertThat(values.last()).isEqualTo(2)
         }

@@ -96,16 +96,15 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
         val repository =
             FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
 
-        val isHardwareSupported = repository.isSatelliteHardwareSupported()
         val isUiEnabled = repository.isSatelliteConnectivityUiEnabled()
         val isCarrierSupported = repository.isSatelliteAttachSupported(subId)
 
         Log.d(
             TAG,
-            "getAvailabilityStatus: subId=$subId, isHardwareSupported=$isHardwareSupported, " +
+            "getAvailabilityStatus: subId=$subId, " +
               "isUiEnabled=$isUiEnabled, isCarrierSupported=$isCarrierSupported")
 
-        if (!isHardwareSupported || !isUiEnabled || !isCarrierSupported) {
+        if (!isUiEnabled || !isCarrierSupported) {
             return UNSUPPORTED_ON_DEVICE
         }
 

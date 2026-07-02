@@ -54,8 +54,6 @@ class SatelliteSettingsPreferenceCategoryControllerTest {
     fun setUp() {
         mockContext = spy(appProviderContext)
         doReturn(mockPackageManager).whenever(mockContext).packageManager
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
-
         FeatureFactory.setFactory(mockContext, mockFeatureFactory)
         whenever(mockFeatureFactory.telephonyFeatureProvider).thenReturn(mockTelephonyFeatureProvider)
         whenever(mockTelephonyFeatureProvider.satelliteSettingsRepository)
@@ -129,15 +127,6 @@ class SatelliteSettingsPreferenceCategoryControllerTest {
         val status = controller.getAvailabilityStatus(TEST_SUB_ID)
 
         assertThat(status).isEqualTo(AVAILABLE)
-    }
-
-    @Test
-    fun getAvailabilityStatus_hardwareFeatureMissing_returnsUnsupported() {
-        whenever(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false)
-
-        val status = controller.getAvailabilityStatus(TEST_SUB_ID)
-
-        assertThat(status).isEqualTo(UNSUPPORTED_ON_DEVICE)
     }
 
     companion object {
