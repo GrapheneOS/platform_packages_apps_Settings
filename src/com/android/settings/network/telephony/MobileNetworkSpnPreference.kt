@@ -33,10 +33,22 @@ import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.PreferenceSummaryProvider
 import com.android.settingslib.metadata.SensitivityLevel
 
+import com.android.settingslib.metadata.PreferenceLifecycleContext
+import com.android.settingslib.metadata.PreferenceLifecycleProvider
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.onEach
+
 // LINT.IfChange
 @SuppressLint("MissingPermission")
 class MobileNetworkSpnPreference(private val context: Context, private val subId: Int) :
-    PersistentPreference<String>, PreferenceMetadata, PreferenceSummaryProvider, PreferenceAvailabilityProvider {
+    PersistentPreference<String>,
+    PreferenceMetadata,
+    PreferenceSummaryProvider,
+    PreferenceAvailabilityProvider,
+    PreferenceLifecycleProvider {
 
     override val availabilityDescription = "The user must be an admin user, the device must be mobile data capable or voice capable, and the subscription id must be valid."
 
@@ -45,6 +57,26 @@ class MobileNetworkSpnPreference(private val context: Context, private val subId
             (Utils.isMobileDataCapable(context) || Utils.isVoiceCapable(context)) &&
             (Flags.isDualSimOnboardingEnabled() && SubscriptionManager.isValidSubscriptionId(subId))
     private var carrierName = getCarrierName()
+    private var job: Job? = null
+
+    override fun onStart(context: PreferenceLifecycleContext) {
+        super.onStart(context)
+        job = this.context.subscriptionsChangedFlow()
+            .onEach {
+                val newCarrierName = getCarrierName()
+                if (carrierName != newCarrierName) {
+                    carrierName = newCarrierName
+                    context.notifyPreferenceChange(KEY)
+                }
+            }
+            .launchIn(context.lifecycleScope)
+    }
+
+    override fun onStop(context: PreferenceLifecycleContext) {
+        super.onStop(context)
+        job?.cancel()
+        job = null
+    }
 
     override fun getAvailabilityStability() = PreconditionStability.UNSTABLE
 
