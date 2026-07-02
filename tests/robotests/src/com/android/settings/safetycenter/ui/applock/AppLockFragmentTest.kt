@@ -16,6 +16,7 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.Activity
 import android.app.ActivityClient
 import android.app.ActivityManager.TaskDescription
 import android.app.Application
@@ -89,13 +90,17 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyBoolean
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
 import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.never
+import org.mockito.Mockito.spy
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
+import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.Shadows.shadowOf
@@ -1169,6 +1174,50 @@ class AppLockFragmentTest {
     }
 
     @Test
+    fun onPermissionReviewResult_withPackageName_enablesAppLock() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        val spyPackageManager = spy(application.packageManager)
+        doReturn(true).whenever(spyPackageManager).setPackageAppLockEnabled(any(), anyBoolean())
+        ReflectionHelpers.setField(application.baseContext, "mPackageManager", spyPackageManager)
+
+        runTestPreAuthed { fragment ->
+            val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
+            assertNotNull(controller)
+            controller?.pendingAppLockEnablement =
+                PendingAppLockEnablement(TEST_PACKAGE_NAME, TEST_PACKAGE_NAME)
+
+            val resultIntent =
+                Intent().apply { putExtra(Intent.EXTRA_PACKAGE_NAME, TEST_PACKAGE_NAME) }
+            fragment.onPermissionReviewResult(Activity.RESULT_OK, resultIntent)
+
+            assertThat(controller?.pendingAppLockEnablement).isNull()
+            verify(spyPackageManager).setPackageAppLockEnabled(TEST_PACKAGE_NAME, true)
+        }
+    }
+
+    @Test
+    fun onPermissionReviewResult_emptyPackageName_delegatesNullToController() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), true)
+        val spyPackageManager = spy(application.packageManager)
+        doReturn(true).whenever(spyPackageManager).setPackageAppLockEnabled(any(), anyBoolean())
+        ReflectionHelpers.setField(application.baseContext, "mPackageManager", spyPackageManager)
+
+        runTestPreAuthed { fragment ->
+            val controller = fragment.use(AppLockMainAppListPreferenceController::class.java)
+            assertNotNull(controller)
+            controller?.pendingAppLockEnablement =
+                PendingAppLockEnablement(TEST_PACKAGE_NAME, TEST_PACKAGE_NAME)
+
+            val resultIntentWithEmptyPkg =
+                Intent().apply { putExtra(Intent.EXTRA_PACKAGE_NAME, "") }
+            fragment.onPermissionReviewResult(Activity.RESULT_CANCELED, resultIntentWithEmptyPkg)
+
+            assertThat(controller?.pendingAppLockEnablement).isNull()
+            verify(spyPackageManager, never()).setPackageAppLockEnabled(any(), anyBoolean())
+        }
+    }
+
+    @Test
     fun clickPrivateSpaceButton_launchesPromoDialog() {
         AppLockTestHelper.setPrivateSpaceSupported(application, true)
         runTest { fragment ->
@@ -1436,5 +1485,9 @@ class AppLockFragmentTest {
             credentialType = LockPatternUtils.CREDENTIAL_TYPE_NONE,
             expectedStringResId = R.string.app_lock_intro_auth_missing_lock,
         ),
+    }
+
+    companion object {
+        private const val TEST_PACKAGE_NAME = "com.test.target.app"
     }
 }
