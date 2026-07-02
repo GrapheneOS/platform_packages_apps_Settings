@@ -16,11 +16,8 @@
 
 package com.android.settings.safetycenter.ui.applock
 
-import android.app.admin.DevicePolicyManager
-import android.app.supervision.SupervisionManager
 import android.content.Context
-import android.content.pm.PackageManager
-import android.os.UserManager
+import android.security.applock.AppLockManager
 import com.android.settings.core.BasePreferenceController
 
 /** Controller that manages the visibility and availability of the App Lock settings page. */
@@ -41,27 +38,12 @@ class AppLockPreferenceController(context: Context, preferenceKey: String) :
                 return CONDITIONALLY_UNAVAILABLE
             }
 
-            val pm = context.packageManager
-            val isUnsupportedFormFactor =
-                pm.hasSystemFeature(PackageManager.FEATURE_WATCH) ||
-                    pm.hasSystemFeature(PackageManager.FEATURE_AUTOMOTIVE) ||
-                    pm.hasSystemFeature(PackageManager.FEATURE_LEANBACK)
-
-            val isDeviceSupportedForAppLock =
-                context.resources.getBoolean(com.android.internal.R.bool.config_enableAppLock)
-
-            if (isUnsupportedFormFactor || !isDeviceSupportedForAppLock) {
+            val appLockManager = context.getSystemService(AppLockManager::class.java)
+            if (appLockManager == null || !appLockManager.isAppLockSupportedForDevice()) {
                 return UNSUPPORTED_ON_DEVICE
             }
 
-            val um = context.getSystemService(UserManager::class.java)
-            val dpm = context.getSystemService(DevicePolicyManager::class.java)
-            val sm = context.getSystemService(SupervisionManager::class.java)
-
-            if (um?.isProfile ?: false) return DISABLED_FOR_USER
-            if (dpm?.isDeviceManaged ?: false) return DISABLED_FOR_USER
-            if (dpm?.isOrganizationOwnedDeviceWithManagedProfile ?: false) return DISABLED_FOR_USER
-            if (sm?.isSupervisionEnabledForUser(context.userId) ?: false) {
+            if (!appLockManager.isAppLockSupportedForUser(context.userId)) {
                 return DISABLED_FOR_USER
             }
 
