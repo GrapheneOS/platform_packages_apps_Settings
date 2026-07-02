@@ -46,7 +46,6 @@ import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [GameControllerFragment]. */
 @RunWith(AndroidJUnit4::class)
-@EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
 @SuppressLint("MissingPermission")
 @Config(shadows = [ShadowInputManager::class, ShadowAlertDialogCompat::class])
 class GameControllerFragmentTest {

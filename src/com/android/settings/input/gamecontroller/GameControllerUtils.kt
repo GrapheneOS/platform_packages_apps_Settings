@@ -103,9 +103,6 @@ object GameControllerUtils {
      * name and then by descriptor.
      */
     fun getGameControllers(context: Context): List<ControllerDevice> {
-        if (!com.android.hardware.input.Flags.controllerRemapping()) {
-            return emptyList()
-        }
         val inputManager = context.getSystemService(InputManager::class.java) ?: return emptyList()
         val bluetoothManager =
             context.getSystemService(BluetoothManager::class.java) ?: return emptyList()

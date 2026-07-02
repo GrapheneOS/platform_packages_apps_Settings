@@ -24,10 +24,6 @@ class GameControllerSettingsController(context: Context, key: String) :
     InputDeviceSettingsController(context, key) {
 
     override fun getAvailabilityStatus(): Int {
-        if (!com.android.hardware.input.Flags.controllerRemapping()) {
-            return UNSUPPORTED_ON_DEVICE
-        }
-
         val controllers = GameControllerUtils.getGameControllers(mContext)
 
         return if (controllers.isEmpty()) {
