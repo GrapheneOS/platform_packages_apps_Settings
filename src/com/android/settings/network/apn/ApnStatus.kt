@@ -23,7 +23,6 @@ import android.os.Bundle
 import android.provider.Telephony
 import android.telephony.CarrierConfigManager
 import android.util.Log
-import com.android.internal.telephony.flags.Flags
 import com.android.settings.R
 import com.android.settings.network.apn.ApnTypes.getPreSelectedApnType
 import com.android.settings.network.apn.ApnTypes.getReadOnlyApnTypes
@@ -281,9 +280,6 @@ fun validateMMSC(validEnabled: Boolean, mmsc: String, context: Context): String?
 }
 
 fun containsDisallowedApnName(apnData: ApnData): Boolean {
-    if (!Flags.enableCarrierConfigApnStringRestriction()) {
-        return false
-    }
     val disallowedApns = apnData.customizedConfig.disallowedApnStrings
     val apn = apnData.apn
     if (disallowedApns.isNullOrEmpty() || apn.isEmpty()) return false

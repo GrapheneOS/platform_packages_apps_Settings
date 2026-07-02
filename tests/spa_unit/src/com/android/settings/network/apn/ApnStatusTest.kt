@@ -18,17 +18,12 @@ package com.android.settings.network.apn
 
 import android.content.Context
 import android.os.PersistableBundle
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Telephony
 import android.telephony.CarrierConfigManager
 import android.telephony.TelephonyManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import com.android.internal.telephony.flags.Flags
 import com.google.common.truth.Truth.assertThat
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
@@ -38,8 +33,6 @@ import org.mockito.kotlin.whenever
 @RunWith(AndroidJUnit4::class)
 class ApnStatusTest {
     private val apnData = ApnData(subId = 1)
-
-    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val configManager =
         mock<CarrierConfigManager> {
@@ -81,7 +74,6 @@ class ApnStatusTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_CARRIER_CONFIG_APN_STRING_RESTRICTION)
     fun validateApnDataForDisallowedApn_test() {
         var apnData = ApnData(subId = 1, apn = "au5gtrg.au-net.ne.jp")
         apnData =
@@ -90,14 +82,12 @@ class ApnStatusTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_CARRIER_CONFIG_APN_STRING_RESTRICTION)
     fun validateApnDataForAllowedApn_test() {
         val apnData = ApnData(apn = "airtelgprs.com")
         assertThat(containsDisallowedApnName(apnData)).isFalse()
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_CARRIER_CONFIG_APN_STRING_RESTRICTION)
     fun validateApnForDisallowedApn_nullArray_test() {
         val p = PersistableBundle()
         p.putBoolean(CarrierConfigManager.KEY_ALLOW_ADDING_APNS_BOOL, true)
@@ -123,7 +113,6 @@ class ApnStatusTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_CARRIER_CONFIG_APN_STRING_RESTRICTION)
     fun validateApnForDisallowedApn_emptyArray_test() {
         val p = PersistableBundle()
         p.putBoolean(CarrierConfigManager.KEY_ALLOW_ADDING_APNS_BOOL, true)
@@ -149,13 +138,6 @@ class ApnStatusTest {
         var apnData = ApnData(subId = 1, apn = "au5gtrg.au-net.ne.jp")
         apnData =
             apnData.copy(customizedConfig = getCarrierCustomizedConfig(apnData, configManager))
-        assertThat(containsDisallowedApnName(apnData)).isFalse()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ENABLE_CARRIER_CONFIG_APN_STRING_RESTRICTION)
-    fun validateApnDataForDisabledFlag_test() {
-        val apnData = ApnData(apn = "au5gtrg.au-net.ne.jp")
         assertThat(containsDisallowedApnName(apnData)).isFalse()
     }
 
