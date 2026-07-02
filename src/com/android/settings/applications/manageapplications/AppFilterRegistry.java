@@ -21,6 +21,7 @@ import androidx.annotation.IntDef;
 import com.android.settings.R;
 import com.android.settings.applications.AppStateAlarmsAndRemindersBridge;
 import com.android.settings.applications.AppStateAppBatteryUsageBridge;
+import com.android.settings.applications.AppStateAssistantAudioBridge;
 import com.android.settings.applications.AppStateClonedAppsBridge;
 import com.android.settings.applications.AppStateInstallAppsBridge;
 import com.android.settings.applications.AppStateLocaleBridge;
@@ -69,6 +70,7 @@ public class AppFilterRegistry {
                 FILTER_APPS_CLONE,
                 FILTER_APPS_NFC_TAG,
                 FILTER_APPS_TURN_SCREEN_ON,
+                FILTER_APPS_MANAGE_ASSISTANT_AUDIO,
             })
     @interface FilterType {}
 
@@ -101,8 +103,9 @@ public class AppFilterRegistry {
     public static final int FILTER_APPS_CLONE = 25;
     public static final int FILTER_APPS_NFC_TAG = 26;
     public static final int FILTER_APPS_TURN_SCREEN_ON = 27;
-    private static final int NUM_FILTER_ENTRIES = 28;
-    // Next id: 28. If you add an entry here, please change NUM_FILTER_ENTRIES.
+    public static final int FILTER_APPS_MANAGE_ASSISTANT_AUDIO = 28;
+    private static final int NUM_FILTER_ENTRIES = 29;
+    // Next id: 29. If you add an entry here, please change NUM_FILTER_ENTRIES.
 
     private static AppFilterRegistry sRegistry;
 
@@ -280,6 +283,11 @@ public class AppFilterRegistry {
                 AppStateTurnScreenOnBridge.FILTER_TURN_SCREEN_ON_APPS,
                 FILTER_APPS_TURN_SCREEN_ON,
                 com.android.settingslib.R.string.turn_screen_on_title);
+
+        mFilters[FILTER_APPS_MANAGE_ASSISTANT_AUDIO] = new AppFilterItem(
+                AppStateAssistantAudioBridge.FILTER_MANAGE_ASSISTANT_AUDIO,
+                FILTER_APPS_MANAGE_ASSISTANT_AUDIO,
+                R.string.manage_assistant_audio_title);
     }
 
     public static AppFilterRegistry getInstance() {
@@ -324,6 +332,8 @@ public class AppFilterRegistry {
                 return FILTER_APPS_NFC_TAG;
             case ManageApplications.LIST_TYPE_TURN_SCREEN_ON:
                 return FILTER_APPS_TURN_SCREEN_ON;
+            case ManageApplications.LIST_TYPE_MANAGE_ASSISTANT_AUDIO:
+                return FILTER_APPS_MANAGE_ASSISTANT_AUDIO;
             default:
                 return FILTER_APPS_ALL;
         }

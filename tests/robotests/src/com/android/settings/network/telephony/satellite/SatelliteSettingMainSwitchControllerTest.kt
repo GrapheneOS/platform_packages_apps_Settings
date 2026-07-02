@@ -92,7 +92,6 @@ class SatelliteSettingMainSwitchControllerTest {
             Shadow.extract((context as android.app.Application).baseContext) as ShadowContextImpl
         val mockSystemUpdateManager = org.mockito.Mockito.mock(SystemUpdateManager::class.java)
         shadowContext.setSystemService(Context.SYSTEM_UPDATE_SERVICE, mockSystemUpdateManager)
-        `when`(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(true)
 
         controller =
             SatelliteSettingMainSwitchController(
@@ -276,16 +275,6 @@ class SatelliteSettingMainSwitchControllerTest {
         // It should eventually revert to false
         assertThat(controller.isChecked).isFalse()
         verify(switchPreference, times(2)).isChecked = false // once init, once revert
-    }
-
-    @Test
-    @EnableFlags(FLAG_ENABLE_SATELLITE_TOGGLE)
-    fun getAvailabilityStatus_hardwareFeatureMissing_isUnsupported() {
-        `when`(mockSatelliteSettingsRepository.isSatelliteHardwareSupported()).thenReturn(false)
-        controller.init(SUB_ID, null)
-
-        assertThat(controller.getAvailabilityStatus(SUB_ID))
-            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
 
     @Test

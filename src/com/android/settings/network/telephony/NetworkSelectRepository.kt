@@ -197,7 +197,7 @@ open class NetworkSelectRepository(private val context: Context, private val sub
             )
 
         return if (shouldFilter) {
-            satelliteManager.getSatellitePlmnsForCarrier(subId)
+            satelliteManager.getAllSatellitePlmns()
         } else {
             emptyList()
         }

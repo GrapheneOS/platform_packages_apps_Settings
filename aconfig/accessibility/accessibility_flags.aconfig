@@ -35,6 +35,16 @@ flag {
 }
 
 flag {
+  name: "enable_display_size_slider_state_description"
+  namespace: "accessibility"
+  description: "Enables descriptive state announcement for Display Size slider in TalkBack."
+  bug: "440211217"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+    }
+}
+
+flag {
     name: "enable_edt_app_exceptions"
     namespace: "accessibility"
     description: "Allow users to opt-out selected apps from Expanded Dark Theme."

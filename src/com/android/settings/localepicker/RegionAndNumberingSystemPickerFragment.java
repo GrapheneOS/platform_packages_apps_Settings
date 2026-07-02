@@ -47,8 +47,6 @@ import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.core.AbstractPreferenceController;
 import com.android.settingslib.widget.TopIntroPreference;
 
-import com.google.android.material.appbar.AppBarLayout;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -99,7 +97,6 @@ public class RegionAndNumberingSystemPickerFragment extends DashboardFragment im
     private List<LocaleStore.LocaleInfo> mLocaleOptions;
     @SuppressWarnings("NullAway")
     private List<LocaleStore.LocaleInfo> mOriginalLocaleInfos;
-    private AppBarLayout mAppBarLayout;
     private RecyclerView mRecyclerView;
     private Activity mActivity;
     private boolean mExpandSearch;
@@ -142,14 +139,6 @@ public class RegionAndNumberingSystemPickerFragment extends DashboardFragment im
         mOriginalLocaleInfos = mSystemLocaleAllListPreferenceController != null
                 ? mSystemLocaleAllListPreferenceController.getSupportedLocaleList()
                 : mAppLocaleAllListPreferenceController.getSupportedLocaleList();
-    }
-
-    @Override
-    public @NonNull View onCreateView(@NonNull LayoutInflater inflater,
-            @NonNull ViewGroup container, @NonNull Bundle savedInstanceState) {
-        mAppBarLayout = mActivity.findViewById(R.id.app_bar);
-        mAppBarLayout.setExpanded(false /*expanded*/, false /*animate*/);
-        return super.onCreateView(inflater, container, savedInstanceState);
     }
 
     @Override
@@ -311,8 +300,6 @@ public class RegionAndNumberingSystemPickerFragment extends DashboardFragment im
 
     @Override
     public boolean onMenuItemActionExpand(@NonNull MenuItem item) {
-        // To prevent a large space on tool bar.
-        mAppBarLayout.setExpanded(false /*expanded*/, false /*animate*/);
         // To prevent user can expand the collapsing tool bar view.
         ViewCompat.setNestedScrollingEnabled(mRecyclerView, false);
         return true;
@@ -320,8 +307,6 @@ public class RegionAndNumberingSystemPickerFragment extends DashboardFragment im
 
     @Override
     public boolean onMenuItemActionCollapse(@NonNull MenuItem item) {
-        // We keep the collapsed status after user cancel the search function.
-        mAppBarLayout.setExpanded(false /*expanded*/, false /*animate*/);
         ViewCompat.setNestedScrollingEnabled(mRecyclerView, true);
         return true;
     }

@@ -199,7 +199,7 @@ public class ProtectSimPrimaryScreenFragment extends DashboardFragment {
         SubscriptionInfo info = subscriptionManager.getActiveSubscriptionInfo(subId);
 
         category.setTitle(
-                AutoManagedSimPinHelper.getSubscriptionName(getContext(), info, slotIndex));
+                mAutoManagedSimPinHelper.getSubscriptionName(info, slotIndex));
         category.setVisible(true);
     }
 

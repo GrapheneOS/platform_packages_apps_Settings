@@ -85,6 +85,33 @@ class DisplaySizeDataStore(
         setInt(key = "reset", value = null)
     }
 
+    /**
+     * Gets the density ratio at the given progress level relative to the default density.
+     *
+     * @return The density ratio relative to the default density.
+     */
+    fun getDensityRatio(index: Int): Float {
+        val data = _displaySizeData.value
+        val selectedDensity = data.values.getOrNull(index) ?: return 1f
+        val defaultDensity = data.defaultValue
+
+        if (defaultDensity <= 0) {
+            // Avoid division by zero and return a fallback.
+            return 1f
+        }
+
+        return selectedDensity.toFloat() / defaultDensity
+    }
+
+    /**
+     * Gets the density at the given progress level as a percentage of the default density.
+     *
+     * @return The density as a percentage of the default density.
+     */
+    fun getDensityPercentage(index: Int): Float {
+        return getDensityRatio(index) * 100f
+    }
+
     private fun loadDisplaySize(): DisplaySize {
         val currentIndex = displayDensityUtils.currentIndex
         val values = displayDensityUtils.values

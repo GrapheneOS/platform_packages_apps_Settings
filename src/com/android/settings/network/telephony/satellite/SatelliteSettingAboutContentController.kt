@@ -44,11 +44,6 @@ class SatelliteSettingAboutContentController(context: Context, key: String) :
     }
 
     override fun getAvailabilityStatus(subId: Int): Int {
-        val repository =
-            FeatureFactory.featureFactory.telephonyFeatureProvider.satelliteSettingsRepository
-        if (!repository.isSatelliteHardwareSupported()) {
-            return UNSUPPORTED_ON_DEVICE
-        }
         return AVAILABLE
     }
 
