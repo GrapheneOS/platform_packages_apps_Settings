@@ -162,7 +162,7 @@ class SatelliteStateRepositoryTest {
     @Test
     fun activeSubIdFlow_whenSubscriptionChanges_emitsNewSubId() =
         testScope.runTest {
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(1)
+            setActiveSubscription(1)
             repository = createRepository(backgroundScope)
             val values = mutableListOf<Int>()
             repository.activeSubIdFlow.onEach { values.add(it) }.launchIn(backgroundScope)
@@ -170,9 +170,7 @@ class SatelliteStateRepositoryTest {
 
             assertThat(values.last()).isEqualTo(1)
 
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(2)
-            // Trigger the listener by updating the subscription info list
-            shadowSubscriptionManager.setActiveSubscriptionInfoList(emptyList())
+            setActiveSubscription(2)
             advanceUntilIdle()
 
             assertThat(values.last()).isEqualTo(2)
@@ -182,7 +180,7 @@ class SatelliteStateRepositoryTest {
     fun satelliteStatus_whenCarrierEligibleAndNoTerrestrial_returnsAvailable() =
         testScope.runTest {
             val subId = 1
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
+            setActiveSubscription(subId)
             setCarrierSupported(subId, true)
             repository = createRepository(backgroundScope)
             val values = mutableListOf<SatelliteStatus>()
@@ -221,7 +219,7 @@ class SatelliteStateRepositoryTest {
     fun satelliteStatus_whenCarrierEligibleButCellularAvailable_returnsNotAvailable() =
         testScope.runTest {
             val subId = 1
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
+            setActiveSubscription(subId)
             setCarrierSupported(subId, true)
             repository = createRepository(backgroundScope)
             val values = mutableListOf<SatelliteStatus>()
@@ -260,7 +258,7 @@ class SatelliteStateRepositoryTest {
     fun satelliteStatus_whenActive_overridesAvailable() =
         testScope.runTest {
             val subId = 1
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
+            setActiveSubscription(subId)
             setCarrierSupported(subId, true)
             repository = createRepository(backgroundScope)
             val values = mutableListOf<SatelliteStatus>()
@@ -288,7 +286,7 @@ class SatelliteStateRepositoryTest {
     fun satelliteStatus_whenLteNtnSupported_returnsNotAvailable() =
         testScope.runTest {
             val subId = 1
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
+            setActiveSubscription(subId)
             setCarrierSupported(subId, true)
             repository = createRepository(backgroundScope, isLteNtnSupported = true)
             val values = mutableListOf<SatelliteStatus>()
@@ -377,7 +375,8 @@ class SatelliteStateRepositoryTest {
         testScope.runTest {
             repository = createRepository(backgroundScope)
 
-            val mode = repository.getSatelliteDataSupportMode(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+            val mode =
+                repository.getSatelliteDataSupportMode(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
             assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_UNKNOWN)
         }
 
@@ -460,6 +459,12 @@ class SatelliteStateRepositoryTest {
         return captor.value
     }
 
+    private fun setActiveSubscription(subId: Int) {
+        ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
+        shadowSubscriptionManager.setActiveSubscriptionInfoList(emptyList())
+        ShadowLooper.idleMainLooper()
+    }
+
     private fun setCellularAvailable(available: Boolean) {
         val captor = ArgumentCaptor.forClass(TelephonyCallback::class.java)
         verify(telephonyManager, atLeastOnce()).registerTelephonyCallback(any(), captor.capture())
@@ -477,6 +482,7 @@ class SatelliteStateRepositoryTest {
         doReturn(false).`when`(serviceState).isUsingNonTerrestrialNetwork
 
         callback?.onServiceStateChanged(serviceState)
+        ShadowLooper.idleMainLooper()
     }
 
     private fun setInternetConnected(connected: Boolean) {
@@ -489,5 +495,6 @@ class SatelliteStateRepositoryTest {
         } else {
             callback.onLost(network)
         }
+        ShadowLooper.idleMainLooper()
     }
 }
