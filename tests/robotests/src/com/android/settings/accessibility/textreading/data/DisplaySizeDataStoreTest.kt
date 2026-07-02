@@ -166,6 +166,96 @@ class DisplaySizeDataStoreTest {
             .isEqualTo(dataStore.getInt("display_size"))
     }
 
+    @Test
+    fun getDensityRatio_validIndex_returnsCorrectRatio() {
+        setupMockDisplayDensityUtils(
+            currentIndex = 1,
+            values = intArrayOf(356, 420, 483),
+            defaultDensity = 420,
+        )
+        val dataStore = DisplaySizeDataStore(context, mockDisplayDensityUtils)
+
+        // Verifies correct ratio calculation for valid indices
+        // 356 / 420 = 0.847619...
+        assertThat(dataStore.getDensityRatio(0)).isWithin(0.001f).of(0.8476f)
+        // 420 / 420 = 1.0
+        assertThat(dataStore.getDensityRatio(1)).isEqualTo(1f)
+        // 483 / 420 = 1.15
+        assertThat(dataStore.getDensityRatio(2)).isWithin(0.001f).of(1.15f)
+    }
+
+    @Test
+    fun getDensityRatio_invalidIndex_returnsDefaultRatio() {
+        setupMockDisplayDensityUtils(
+            currentIndex = 1,
+            values = intArrayOf(356, 420, 483),
+            defaultDensity = 420,
+        )
+        val dataStore = DisplaySizeDataStore(context, mockDisplayDensityUtils)
+
+        // Verifies fallback behavior for out-of-bounds indices
+        assertThat(dataStore.getDensityRatio(-1)).isEqualTo(1f)
+        assertThat(dataStore.getDensityRatio(3)).isEqualTo(1f)
+    }
+
+    @Test
+    fun getDensityRatio_invalidDefaultDensity_returnsDefaultRatio() {
+        setupMockDisplayDensityUtils(
+            currentIndex = 1,
+            values = intArrayOf(356, 420, 483),
+            defaultDensity = 0,
+        )
+        val dataStore = DisplaySizeDataStore(context, mockDisplayDensityUtils)
+
+        // Verifies fallback behavior when default density is <= 0 to avoid division by zero
+        assertThat(dataStore.getDensityRatio(1)).isEqualTo(1f)
+    }
+
+    @Test
+    fun getDensityPercentage_validIndex_returnsCorrectPercentage() {
+        setupMockDisplayDensityUtils(
+            currentIndex = 1,
+            values = intArrayOf(356, 420, 483),
+            defaultDensity = 420,
+        )
+        val dataStore = DisplaySizeDataStore(context, mockDisplayDensityUtils)
+
+        // Verifies correct percentage calculation for valid indices
+        // 356 / 420 * 100 = 84.7619...
+        assertThat(dataStore.getDensityPercentage(0)).isWithin(0.01f).of(84.76f)
+        // 420 / 420 * 100 = 100.0
+        assertThat(dataStore.getDensityPercentage(1)).isEqualTo(100f)
+        // 483 / 420 * 100 = 115.0
+        assertThat(dataStore.getDensityPercentage(2)).isWithin(0.01f).of(115f)
+    }
+
+    @Test
+    fun getDensityPercentage_invalidIndex_returnsDefaultPercentage() {
+        setupMockDisplayDensityUtils(
+            currentIndex = 1,
+            values = intArrayOf(356, 420, 483),
+            defaultDensity = 420,
+        )
+        val dataStore = DisplaySizeDataStore(context, mockDisplayDensityUtils)
+
+        // Verifies fallback behavior for out-of-bounds indices
+        assertThat(dataStore.getDensityPercentage(-1)).isEqualTo(100f)
+        assertThat(dataStore.getDensityPercentage(3)).isEqualTo(100f)
+    }
+
+    @Test
+    fun getDensityPercentage_invalidDefaultDensity_returnsDefaultPercentage() {
+        setupMockDisplayDensityUtils(
+            currentIndex = 1,
+            values = intArrayOf(356, 420, 483),
+            defaultDensity = 0,
+        )
+        val dataStore = DisplaySizeDataStore(context, mockDisplayDensityUtils)
+
+        // Verifies fallback behavior when default density is <= 0 to avoid division by zero
+        assertThat(dataStore.getDensityPercentage(1)).isEqualTo(100f)
+    }
+
     private fun setupMockDisplayDensityUtils(
         currentIndex: Int,
         values: IntArray,

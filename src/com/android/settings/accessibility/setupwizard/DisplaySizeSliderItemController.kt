@@ -18,6 +18,7 @@ package com.android.settings.accessibility.setupwizard
 
 import android.app.settings.SettingsEnums
 import android.content.Context
+import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.TextReadingPreferenceFragment
 import com.android.settings.accessibility.setupwizard.items.SliderItem
 import com.android.settings.accessibility.textreading.data.DisplaySize
@@ -54,6 +55,12 @@ internal class DisplaySizeSliderItemController(
                     max = maxValue
                     sliderIncrement = getIncrementStep(context)
                     sliderValue = delegate.sizePreview.value.currentIndex
+                    if (Flags.enableDisplaySizeSliderStateDescription()) {
+                        sliderStateDescriptionProvider =
+                            SliderItem.SliderStateDescriptionProvider { index ->
+                                getSliderStateDescription(context, index)
+                            }
+                    }
                     extraChangeListener =
                         Slider.OnChangeListener { _, value, fromUser ->
                             val intValue = value.toInt()
