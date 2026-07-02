@@ -48,8 +48,6 @@ import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settingslib.core.AbstractPreferenceController;
 
-import com.google.android.material.appbar.AppBarLayout;
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -86,7 +84,6 @@ public class SystemLocalePickerFragment extends DashboardFragment implements
     private SystemLocaleAllListPreferenceController mSystemLocaleAllListPreferenceController;
     @Nullable
     private SystemLocaleSuggestedListPreferenceController mSuggestedListPreferenceController;
-    private AppBarLayout mAppBarLayout;
     private RecyclerView mRecyclerView;
     private Activity mActivity;
     private boolean mExpandSearch;
@@ -112,13 +109,6 @@ public class SystemLocalePickerFragment extends DashboardFragment implements
         Set<LocaleStore.LocaleInfo> localeList = systemLocaleCollector.getSupportedLocaleList(null,
                 false, false);
         mLocaleOptions = new ArrayList<>(localeList.size());
-    }
-
-    @Override
-    public @NonNull View onCreateView(@NonNull LayoutInflater inflater,
-            @NonNull ViewGroup container, @NonNull Bundle savedInstanceState) {
-        mAppBarLayout = mActivity.findViewById(R.id.app_bar);
-        return super.onCreateView(inflater, container, savedInstanceState);
     }
 
     @Override
@@ -281,8 +271,6 @@ public class SystemLocalePickerFragment extends DashboardFragment implements
 
     @Override
     public boolean onMenuItemActionExpand(@NonNull MenuItem item) {
-        // To prevent a large space on tool bar.
-        mAppBarLayout.setExpanded(false /*expanded*/, false /*animate*/);
         // To prevent user can expand the collapsing tool bar view.
         ViewCompat.setNestedScrollingEnabled(mRecyclerView, false);
         return true;
@@ -290,8 +278,6 @@ public class SystemLocalePickerFragment extends DashboardFragment implements
 
     @Override
     public boolean onMenuItemActionCollapse(@NonNull MenuItem item) {
-        // We keep the collapsed status after user cancel the search function.
-        mAppBarLayout.setExpanded(false /*expanded*/, false /*animate*/);
         ViewCompat.setNestedScrollingEnabled(mRecyclerView, true);
         return true;
     }
