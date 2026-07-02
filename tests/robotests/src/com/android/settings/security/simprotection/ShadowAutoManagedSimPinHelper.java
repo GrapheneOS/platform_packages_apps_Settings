@@ -37,11 +37,13 @@ import org.robolectric.annotation.Implements;
 public class ShadowAutoManagedSimPinHelper {
     public static BiometricPrompt.AuthenticationCallback sAuthCallback;
     public static int sActiveSimCount = 1;
+    public static String sPhoneNumber = "";
 
     /** Resets the static states of this shadow. */
     public static void reset() {
         sAuthCallback = null;
         sActiveSimCount = 1;
+        sPhoneNumber = "";
     }
 
     @Implementation
@@ -66,5 +68,10 @@ public class ShadowAutoManagedSimPinHelper {
 
         PinResult result = tm.setIccLockEnabled(enabled, pin);
         return Futures.immediateFuture(result);
+    }
+
+    @Implementation
+    protected String getPhoneNumber(int subId) {
+        return sPhoneNumber;
     }
 }
