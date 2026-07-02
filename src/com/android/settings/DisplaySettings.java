@@ -22,7 +22,6 @@ import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.preference.PreferenceFragmentCompat;
 
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.display.BrightnessLevelPreferenceController;
@@ -97,7 +96,7 @@ public class DisplaySettings extends DashboardFragment {
         controllers.add(new ThemePreferenceController(context));
         controllers.add(new BrightnessLevelPreferenceController(context, lifecycle));
 
-        if (DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)) {
+        if (DesktopSettingsUtils.shouldShowExternalDisplaySettings(context)) {
             controllers.add(new ExternalDisplayPreferenceController(context, lifecycle));
         }
         return controllers;
