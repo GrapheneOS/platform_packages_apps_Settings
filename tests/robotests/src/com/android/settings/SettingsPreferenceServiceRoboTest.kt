@@ -25,7 +25,9 @@ import android.os.OutcomeReceiver
 import android.service.notification.ZenModeConfig
 import android.service.settings.preferences.MetadataRequest
 import android.service.settings.preferences.MetadataResult
+import android.view.contentcapture.IContentCaptureManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.internal.os.IResultReceiver
 import com.android.settings.overlay.FeatureFactory
 import com.android.settings.overlay.FeatureFactoryImpl
 import com.android.settings.testutils.shadow.ShadowAccountManager
@@ -50,6 +52,7 @@ import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowLog
+import org.robolectric.shadows.ShadowServiceManager
 
 @RunWith(RobolectricTestRunner::class)
 @Config(
@@ -70,6 +73,26 @@ class SettingsPreferenceServiceRoboTest {
     fun setUp() {
         ShadowLog.stream = System.out
         context = ApplicationProvider.getApplicationContext()
+        // Mock ContentCaptureManager service to avoid 5-second delay in
+        // MoreSecurityPrivacyScreenApi
+        val mockContentCapture = Mockito.mock(IContentCaptureManager::class.java)
+        Mockito.doAnswer { invocation ->
+                val receiver = invocation.arguments[0] as IResultReceiver
+                try {
+                    receiver.send(0, null)
+                } catch (e: android.os.RemoteException) {
+                    // ignore
+                }
+                null
+            }
+            .`when`(mockContentCapture)
+            .getServiceSettingsActivity(Mockito.any())
+
+        ShadowServiceManager.addBinderService(
+            Context.CONTENT_CAPTURE_MANAGER_SERVICE,
+            IContentCaptureManager::class.java,
+            mockContentCapture,
+        )
         val testFactory = TestFeatureFactory()
         FeatureFactory.setFactory(context, testFactory)
         val snm =
