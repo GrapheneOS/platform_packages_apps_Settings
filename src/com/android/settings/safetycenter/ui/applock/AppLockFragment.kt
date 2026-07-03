@@ -38,8 +38,10 @@ import androidx.core.net.toUri
 import androidx.core.text.HtmlCompat
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
+import com.android.settings.core.SubSettingLauncher
 import com.android.settings.dashboard.DashboardFragment
 import com.android.settings.overlay.FeatureFactory
+import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment
 import com.android.settings.safetycenter.AppLockSafetySource
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.spa.applock.AppLockAuthTracker
@@ -316,7 +318,16 @@ class AppLockFragment : DashboardFragment() {
             try {
                 startActivity(enrollCredentialIntent)
             } catch (e: ActivityNotFoundException) {
-                Log.e(TAG, "Unable to start screen lock setup: $e")
+                Log.w(TAG, "No activity found for ACTION_BIOMETRIC_ENROLL, falling back to " +
+                        "ChooseLockGenericFragment", e)
+                val extras = Bundle().apply {
+                    putBoolean(ChooseLockGenericFragment.HIDE_INSECURE_OPTIONS, true)
+                }
+                SubSettingLauncher(requireContext())
+                    .setDestination(ChooseLockGenericFragment::class.java.name)
+                    .setSourceMetricsCategory(metricsCategory)
+                    .setExtras(extras)
+                    .launch()
             }
         }
         // Remove negative button if it was set by the promo banner state.
