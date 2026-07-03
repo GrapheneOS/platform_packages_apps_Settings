@@ -46,13 +46,14 @@ import com.android.settings.fuelgauge.batteryusage.BatteryUsageStatsLoader;
 import com.android.settingslib.applications.AppUtils;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 import com.android.settingslib.core.lifecycle.LifecycleObserver;
+import com.android.settingslib.core.lifecycle.events.OnDestroy;
 import com.android.settingslib.core.lifecycle.events.OnPause;
 import com.android.settingslib.core.lifecycle.events.OnResume;
 
 import java.util.List;
 
 public class AppBatteryPreferenceController extends BasePreferenceController
-        implements LifecycleObserver, OnResume, OnPause {
+        implements LifecycleObserver, OnResume, OnPause, OnDestroy {
 
     private static final String TAG = "AppBatteryPreferenceController";
     private static final String KEY_BATTERY = "battery";
@@ -166,6 +167,11 @@ public class AppBatteryPreferenceController extends BasePreferenceController
         mParent.getLoaderManager().destroyLoader(
                 AppInfoDashboardFragment.LOADER_BATTERY_USAGE_STATS);
         closeBatteryUsageStats();
+    }
+
+    @Override
+    public void onDestroy() {
+        BatteryDiffEntry.clearCache();
     }
 
     private void loadBatteryDiffEntries() {
