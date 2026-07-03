@@ -253,9 +253,16 @@ public class NetworkProviderWorker extends WifiScanWorker implements
     }
 
     class NetworkProviderTelephonyCallback extends TelephonyCallback implements
+            TelephonyCallback.ActiveDataSubscriptionIdListener,
             TelephonyCallback.DataConnectionStateListener,
             TelephonyCallback.DisplayInfoListener,
             TelephonyCallback.ServiceStateListener {
+        @Override
+        public void onActiveDataSubscriptionIdChanged(int subId) {
+            Log.d(TAG, "onActiveDataSubscriptionIdChanged subId=" + subId);
+            updateListener();
+        }
+
         @Override
         public void onServiceStateChanged(ServiceState state) {
             Log.d(TAG, "onServiceStateChanged voiceState=" + state.getState()
@@ -280,6 +287,10 @@ public class NetworkProviderWorker extends WifiScanWorker implements
 
     @VisibleForTesting
     int getDefaultDataSubscriptionId() {
+        int activeDataSubId = SubscriptionManager.getActiveDataSubscriptionId();
+        if (activeDataSubId != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+            return activeDataSubId;
+        }
         return SubscriptionManager.getDefaultDataSubscriptionId();
     }
 

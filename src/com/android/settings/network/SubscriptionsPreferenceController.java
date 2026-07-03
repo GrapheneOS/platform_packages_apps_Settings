@@ -83,8 +83,7 @@ import java.util.Set;
 public class SubscriptionsPreferenceController extends AbstractPreferenceController implements
         LifecycleObserver, SubscriptionsChangeListener.SubscriptionsChangeListenerClient,
         MobileDataEnabledListener.Client, DataConnectivityListener.Client,
-        SignalStrengthListener.Callback, TelephonyDisplayInfoListener.Callback,
-        TelephonyCallback.CarrierNetworkListener {
+        SignalStrengthListener.Callback, TelephonyDisplayInfoListener.Callback {
     private static final String TAG = "SubscriptionsPrefCntrlr";
 
     public static final String PREF_KEY_ACTIVE_MOBILE_CONNECTION = "active_mobile_connection";
@@ -98,6 +97,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
     private DataConnectivityListener mConnectivityListener;
     private SignalStrengthListener mSignalStrengthListener;
     private TelephonyDisplayInfoListener mTelephonyDisplayInfoListener;
+    private SubscriptionsTelephonyCallback mTelephonyCallback;
     private WifiPickerTrackerHelper mWifiPickerTrackerHelper;
     private final Observer<Integer> mUpdateObserver = i -> update();
     private final WifiManager mWifiManager;
@@ -166,6 +166,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
         mConnectivityListener = new DataConnectivityListener(context, this);
         mSignalStrengthListener = new SignalStrengthListener(context, this);
         mTelephonyDisplayInfoListener = new TelephonyDisplayInfoListener(context, this);
+        mTelephonyCallback = new SubscriptionsTelephonyCallback();
         lifecycle.addObserver(this);
         mSubsPrefCtrlInjector = createSubsPrefCtrlInjector();
         mConfig = mSubsPrefCtrlInjector.getConfig(mContext);
@@ -191,6 +192,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
         mConnectivityListener.start();
         mSignalStrengthListener.resume();
         mTelephonyDisplayInfoListener.resume();
+        mTelephonyManager.registerTelephonyCallback(mContext.getMainExecutor(), mTelephonyCallback);
         registerReceiver();
         if (mWifiPickerTrackerHelper != null) {
             mWifiPickerTrackerHelper.mWifiState.observeForever(mUpdateObserver);
@@ -206,6 +208,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
         mConnectivityListener.stop();
         mSignalStrengthListener.pause();
         mTelephonyDisplayInfoListener.pause();
+        mTelephonyManager.unregisterTelephonyCallback(mTelephonyCallback);
         unRegisterReceiver();
         if (mWifiPickerTrackerHelper != null) {
             mWifiPickerTrackerHelper.mWifiState.removeObserver(mUpdateObserver);
@@ -238,11 +241,38 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
             return;
         }
 
-        // Prefer using the currently active sub
-        SubscriptionInfo subInfoCandidate = mSubscriptionManager.getActiveSubscriptionInfo(
-                SubscriptionManager.getActiveDataSubscriptionId());
-        SubscriptionInfo subInfo = mSubscriptionManager.isSubscriptionVisible(subInfoCandidate)
-                ? subInfoCandidate : mSubscriptionManager.getDefaultDataSubscriptionInfo();
+        int activeDataSubId = mSubsPrefCtrlInjector.getActiveDataSubscriptionId();
+        int defaultDataSubId = mSubsPrefCtrlInjector.getDefaultDataSubscriptionId();
+        int autoSwitchNonDdsSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+        SubscriptionInfo activeSubInfo =
+                activeDataSubId != SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                        ? mSubscriptionManager.getActiveSubscriptionInfo(activeDataSubId)
+                        : null;
+        if (activeDataSubId != SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                && activeDataSubId != defaultDataSubId) {
+            if (activeSubInfo != null && !activeSubInfo.isOpportunistic()) {
+                autoSwitchNonDdsSubId = activeDataSubId;
+            }
+        }
+
+        // SIM Display Logic for Dual SIM Scenarios
+        // There are three case of two SIMs:
+        // 1. Standard: Displays the Active Data SIM only (DDS SIM is the same as active
+        //    data SIM)
+        // 2. Automatic data switching Enabled & Non-DDS is active data:
+        //    Displays DDS SIM and non-DDS SIM.
+        //    - DDS SIM: Displays "Poor connection."
+        //    - Non-DDS SIM: Displays "Temporarily connected."
+        // 3. CBRS SIMs set (Non-DDS CBRS SIM is active data):
+        //    Displays the Active Data SIM only
+        boolean useActiveDataSubId =
+                activeDataSubId != SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                        && autoSwitchNonDdsSubId
+                        == SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+        int targetSubId = useActiveDataSubId ? activeDataSubId : defaultDataSubId;
+        SubscriptionInfo subInfo = (targetSubId == activeDataSubId)
+                ? activeSubInfo
+                : mSubscriptionManager.getDefaultDataSubscriptionInfo();
         if (subInfo == null) {
             mPreferenceGroup.removeAll();
             return;
@@ -265,12 +295,17 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
             mSubsGearPref.setGearEnabled(false);
         }
 
+        boolean isShownAutoSwitch =
+                autoSwitchNonDdsSubId != SubscriptionManager.INVALID_SUBSCRIPTION_ID
+                        && subInfo.getSubscriptionId() == defaultDataSubId;
+
         mSubsGearPref.setTitle(SubscriptionUtil.getUniqueSubscriptionDisplayName(
                 subInfo, mContext));
         mSubsGearPref.setOrder(mStartOrder);
         mSubsGearPref.setKey(PREF_KEY_ACTIVE_MOBILE_CONNECTION);
-        mSubsGearPref.setSummary(getMobilePreferenceSummary(subInfo.getSubscriptionId()));
-        mSubsGearPref.setIcon(getIcon(subInfo.getSubscriptionId()));
+        mSubsGearPref.setSummary(getMobilePreferenceSummary(subInfo.getSubscriptionId(),
+                isShownAutoSwitch));
+        mSubsGearPref.setIcon(getIcon(subInfo.getSubscriptionId(), isShownAutoSwitch));
         mPreferenceGroup.addPreference(mSubsGearPref);
 
         final Set<Integer> activeDataSubIds = new ArraySet<>();
@@ -280,16 +315,10 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
         mUpdateListener.onChildrenUpdated();
     }
 
-    /** @return {@code true} if subId is the default data sub. **/
-    private boolean isDds(int subId) {
-        SubscriptionInfo info = mSubscriptionManager.getDefaultDataSubscriptionInfo();
-        return info != null && info.getSubscriptionId() == subId;
-    }
-
-    private CharSequence getMobilePreferenceSummary(int subId) {
+    @VisibleForTesting
+    CharSequence getMobilePreferenceSummary(int subId, boolean isShownAutoSwitch) {
         final TelephonyManager tmForSubId = mTelephonyManager.createForSubscriptionId(subId);
-        boolean isDds = isDds(subId);
-        if (!tmForSubId.isDataEnabled() && isDds) {
+        if (!tmForSubId.isDataEnabled() && !isShownAutoSwitch) {
             return mContext.getString(R.string.mobile_data_off_summary);
         }
         final ServiceState serviceState = tmForSubId.getServiceState();
@@ -306,7 +335,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
         String result = mSubsPrefCtrlInjector.getNetworkType(mContext, mConfig,
                 mTelephonyDisplayInfo, subId, isCarrierNetworkActive, mCarrierNetworkChangeMode);
         if (mSubsPrefCtrlInjector.isActiveCellularNetwork(mContext) || isCarrierNetworkActive) {
-            String connectionState = mContext.getString(isDds
+            String connectionState = mContext.getString(!isShownAutoSwitch
                     ? R.string.mobile_data_connection_active
                     : R.string.mobile_data_temp_connection_active);
             if (result.isEmpty()) {
@@ -323,7 +352,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
     }
 
     @VisibleForTesting
-    Drawable getIcon(int subId) {
+    Drawable getIcon(int subId, boolean isShownAutoSwitch) {
         final TelephonyManager tmForSubId = mTelephonyManager.createForSubscriptionId(subId);
         final SignalStrength strength = tmForSubId.getSignalStrength();
         int level = (strength == null) ? 0 : strength.getLevel();
@@ -356,7 +385,7 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
                 : (serviceState.getState() == ServiceState.STATE_IN_SERVICE);
         final boolean isDataEnabled = tmForSubId.isDataEnabled()
                 // non-Dds but auto data switch feature is enabled
-                || (!isDds(subId) && tmForSubId.isMobileDataPolicyEnabled(
+                || (isShownAutoSwitch && tmForSubId.isMobileDataPolicyEnabled(
                 TelephonyManager.MOBILE_DATA_POLICY_AUTO_DATA_SWITCH));
         Drawable icon;
         if (isDataInService || isVoiceInService || isCarrierNetworkActive) {
@@ -493,17 +522,36 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
     @Override
     public void onTelephonyDisplayInfoChanged(int subId,
             TelephonyDisplayInfo telephonyDisplayInfo) {
-        if (subId != mSubsPrefCtrlInjector.getDefaultDataSubscriptionId()) {
+        int activeDataSubId = mSubsPrefCtrlInjector.getActiveDataSubscriptionId();
+        int defaultDataSubId = mSubsPrefCtrlInjector.getDefaultDataSubscriptionId();
+        if (subId != activeDataSubId && subId != defaultDataSubId) {
             return;
         }
         mTelephonyDisplayInfo = telephonyDisplayInfo;
         update();
     }
 
-    @Override
     public void onCarrierNetworkChange(boolean active) {
         mCarrierNetworkChangeMode = active;
         update();
+    }
+
+    public void onActiveDataSubscriptionIdChanged(int subId) {
+        update();
+    }
+
+    private class SubscriptionsTelephonyCallback extends TelephonyCallback implements
+            TelephonyCallback.CarrierNetworkListener,
+            TelephonyCallback.ActiveDataSubscriptionIdListener {
+        @Override
+        public void onCarrierNetworkChange(boolean active) {
+            SubscriptionsPreferenceController.this.onCarrierNetworkChange(active);
+        }
+
+        @Override
+        public void onActiveDataSubscriptionIdChanged(int subId) {
+            SubscriptionsPreferenceController.this.onActiveDataSubscriptionIdChanged(subId);
+        }
     }
 
     /**
@@ -569,6 +617,13 @@ public class SubscriptionsPreferenceController extends AbstractPreferenceControl
          */
         public int getDefaultDataSubscriptionId() {
             return SubscriptionManager.getDefaultDataSubscriptionId();
+        }
+
+        /**
+         * Gets active data subscription ID.
+         */
+        public int getActiveDataSubscriptionId() {
+            return SubscriptionManager.getActiveDataSubscriptionId();
         }
 
         /**
