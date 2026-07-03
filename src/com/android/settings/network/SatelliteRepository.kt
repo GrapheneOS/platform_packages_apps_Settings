@@ -120,19 +120,42 @@ open class SatelliteRepository(private val context: Context) {
                                 ", isSessionStarted=$isSessionStarted",
                         )
                         completer.set(isSessionStarted)
-                        satelliteManager.unregisterForModemStateChanged(this)
+                        try {
+                            satelliteManager.unregisterForModemStateChanged(this)
+                        } catch (e: IllegalStateException) {
+                            Log.w(TAG, "IllegalStateException $e")
+                        }
                     }
                 }
 
-            var registerResult = SatelliteManager.SATELLITE_MODEM_STATE_UNKNOWN
+            completer.addCancellationListener({
+                try {
+                    satelliteManager.unregisterForModemStateChanged(callback)
+                } catch (e: IllegalStateException) {
+                    Log.w(TAG, "Error unregistering callback on cancellation: $e")
+                }
+            }, executor)
+
+            var registered = false
             try {
-                registerResult = satelliteManager.registerForModemStateChanged(executor, callback)
+                val registerResult = satelliteManager.registerForModemStateChanged(executor, callback)
+                if (registerResult == SatelliteManager.SATELLITE_RESULT_SUCCESS) {
+                    registered = true
+                } else {
+                    Log.w(TAG, "Failed to register callback: $registerResult")
+                    completer.set(false)
+                }
             } catch (e: IllegalStateException) {
                 Log.w(TAG, "IllegalStateException $e")
-            }
-            if (registerResult != SatelliteManager.SATELLITE_RESULT_SUCCESS) {
-                Log.w(TAG, "Failed to register for satellite modem state change: $registerResult")
                 completer.set(false)
+            } finally {
+                if (!registered) {
+                    try {
+                        satelliteManager.unregisterForModemStateChanged(callback)
+                    } catch (e: IllegalStateException) {
+                        Log.w(TAG, "Error cleaning up callback registration: $e")
+                    }
+                }
             }
             "requestIsSessionStarted"
         }
@@ -349,14 +372,19 @@ open class SatelliteRepository(private val context: Context) {
             this.isSessionStarted = isEnabled
         }
 
-        fun isSatelliteOn(context: Context, timeoutMs: Long = 2000): Boolean =
-            try {
-                SatelliteRepository(context)
-                    .requestIsSessionStarted(Executors.newSingleThreadExecutor())
-                    .get(timeoutMs, TimeUnit.MILLISECONDS)
+        fun isSatelliteOn(context: Context, timeoutMs: Long = 2000): Boolean {
+            val repository = SatelliteRepository(context)
+            val executor = Executors.newSingleThreadExecutor()
+            val future = repository.requestIsSessionStarted(executor)
+            return try {
+                future.get(timeoutMs, TimeUnit.MILLISECONDS)
             } catch (e: Exception) {
                 Log.e(TAG, "Error to get satellite status : $e")
+                future.cancel(true)
                 false
+            } finally {
+                executor.shutdown()
             }
+        }
     }
 }
