@@ -18,24 +18,35 @@ package com.android.settings.network.telephony
 
 import android.content.ContextWrapper
 import android.os.UserManager
+import android.telephony.RadioAccessFamily
 import android.telephony.SubscriptionInfo
 import android.telephony.SubscriptionManager
 import android.telephony.SubscriptionManager.INVALID_SUBSCRIPTION_ID
 import android.telephony.TelephonyManager
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.testutils.ResourcesUtils
 import com.google.common.truth.Truth.assertThat
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.TestScope
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import org.junit.Before
 import org.junit.Ignore
 import org.junit.Test
 import org.mockito.Mockito.anyInt
+import org.mockito.kotlin.any
+import org.mockito.kotlin.atLeastOnce
+import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
 import org.mockito.kotlin.stub
+import org.mockito.kotlin.verify
 
 class MobileNetworkDataTest {
     private val mockUserManager = mock<UserManager>()
@@ -57,7 +68,8 @@ class MobileNetworkDataTest {
         }
 
     private lateinit var mobileNetworkData: MobileNetworkData
-    private val testScope = TestScope(UnconfinedTestDispatcher())
+    private val testDispatcher = StandardTestDispatcher()
+    private val testScope = TestScope(testDispatcher)
 
     @Before
     fun setUp() {
@@ -153,6 +165,96 @@ class MobileNetworkDataTest {
         val expectedTitle = ResourcesUtils.getResourcesString(context, "imei_multi_sim", 1)
         assertThat(imeiInfoData.title).isEqualTo(expectedTitle)
         assertThat(imeiInfoData.imeiData?.imei).isEqualTo(IMEI_1)
+    }
+
+    @Test
+    fun setEnabledNetworkModeData_validInputs_setsAllowedNetworkTypes() =
+        runBlocking<Unit> {
+            val latch = CountDownLatch(1)
+            mockTelephonyManager.stub {
+                on { setAllowedNetworkTypesForReason(any(), any()) } doAnswer
+                    {
+                        latch.countDown()
+                        Unit
+                    }
+            }
+
+            mobileNetworkData = MobileNetworkData(context, testScope, 0)
+            val testLifecycleOwner = TestLifecycleOwner(Lifecycle.State.STARTED, testDispatcher)
+            val newPreferredNetworkMode = TelephonyManager.NETWORK_MODE_LTE_GSM_WCDMA
+
+            mobileNetworkData.setEnabledNetworkModeData(testLifecycleOwner, newPreferredNetworkMode)
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            val invoked = latch.await(1, TimeUnit.SECONDS)
+            assertThat(invoked).isTrue()
+
+            verify(mockTelephonyManager)
+                .setAllowedNetworkTypesForReason(
+                    eq(TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER),
+                    eq(RadioAccessFamily.getRafFromNetworkType(newPreferredNetworkMode).toLong()),
+                )
+        }
+
+    @Test
+    fun setEnabledNetworkModeData_validInputs_refreshesEnabledNetworkModeData() =
+        runBlocking<Unit> {
+            mobileNetworkData = MobileNetworkData(context, testScope, 0)
+
+            val reason = TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER
+            val refreshLatch = CountDownLatch(1)
+            mockTelephonyManager.stub {
+                on { getAllowedNetworkTypesForReason(eq(reason)) } doAnswer
+                    {
+                        refreshLatch.countDown()
+                        0L
+                    }
+            }
+
+            val testLifecycleOwner = TestLifecycleOwner(Lifecycle.State.STARTED, testDispatcher)
+            val newPreferredNetworkMode = TelephonyManager.NETWORK_MODE_LTE_GSM_WCDMA
+
+            mobileNetworkData.setEnabledNetworkModeData(testLifecycleOwner, newPreferredNetworkMode)
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            val refreshInvoked = refreshLatch.await(1, TimeUnit.SECONDS)
+            assertThat(refreshInvoked).isTrue()
+
+            verify(mockTelephonyManager, atLeastOnce())
+                .getAllowedNetworkTypesForReason(
+                    eq(TelephonyManager.ALLOWED_NETWORK_TYPES_REASON_USER)
+                )
+        }
+
+    @Test
+    fun setEnabledNetworkModeData_nullCoroutineScope_doesNothing() = runBlocking {
+        mobileNetworkData = MobileNetworkData(context, null, 0)
+        val testLifecycleOwner = TestLifecycleOwner(Lifecycle.State.STARTED)
+
+        mobileNetworkData.setEnabledNetworkModeData(
+            testLifecycleOwner,
+            TelephonyManager.NETWORK_MODE_LTE_GSM_WCDMA,
+        )
+        testDispatcher.scheduler.advanceUntilIdle()
+
+        verify(mockTelephonyManager, never()).setAllowedNetworkTypesForReason(any(), any())
+    }
+
+    @Test
+    fun setEnabledNetworkModeData_nullTelephonyManager_doesNothing() = runBlocking {
+        mobileNetworkData = MobileNetworkData(context, testScope, 0)
+
+        mockTelephonyManager.stub { on { createForSubscriptionId(anyInt()) } doReturn null }
+
+        val testLifecycleOwner = TestLifecycleOwner(Lifecycle.State.STARTED, testDispatcher)
+
+        mobileNetworkData.setEnabledNetworkModeData(
+            testLifecycleOwner,
+            TelephonyManager.NETWORK_MODE_LTE_GSM_WCDMA,
+        )
+        testDispatcher.scheduler.advanceUntilIdle()
+
+        verify(mockTelephonyManager, never()).setAllowedNetworkTypesForReason(any(), any())
     }
 
     companion object {
