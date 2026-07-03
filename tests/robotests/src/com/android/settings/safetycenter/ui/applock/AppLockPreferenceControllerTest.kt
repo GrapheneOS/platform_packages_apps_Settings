@@ -16,19 +16,15 @@
 
 package com.android.settings.safetycenter.ui.applock
 
-import android.app.supervision.SupervisionManager
-import android.content.ComponentName
+import android.app.Application
 import android.content.Context
-import android.content.pm.PackageManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.security.applock.AppLockManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.core.BasePreferenceController
-import com.android.settings.testutils.shadow.SettingsShadowResources
-import com.android.settings.testutils.shadow.ShadowDevicePolicyManager
-import com.android.settings.testutils.shadow.ShadowUserManager
 import com.android.settings.testutils.shadow.ShadowUtils
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
@@ -36,45 +32,32 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.Mockito.mock
+import org.mockito.Mockito.`when` as whenever
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
-import org.robolectric.shadow.api.Shadow
-import org.robolectric.shadows.ShadowSupervisionManager
 
 @RunWith(AndroidJUnit4::class)
-@Config(
-    shadows =
-        [
-            ShadowUtils::class,
-            ShadowDevicePolicyManager::class,
-            ShadowSupervisionManager::class,
-            ShadowUserManager::class,
-            SettingsShadowResources::class,
-        ]
-)
+@Config(shadows = [ShadowUtils::class])
 class AppLockPreferenceControllerTest {
 
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     private lateinit var context: Context
-    private lateinit var shadowDpm: ShadowDevicePolicyManager
-    private lateinit var shadowUm: ShadowUserManager
-    private lateinit var shadowSupervision: ShadowSupervisionManager
+    private lateinit var mockAppLockManager: AppLockManager
     private lateinit var controller: AppLockPreferenceController
 
     @Before
     fun setUp() {
         ShadowUtils.reset()
-        SettingsShadowResources.overrideResource(
-            com.android.internal.R.bool.config_enableAppLock,
-            true,
-        )
         context = ApplicationProvider.getApplicationContext()
-        shadowDpm = ShadowDevicePolicyManager.getShadow()
-        shadowUm = ShadowUserManager.getShadow()
-        shadowSupervision =
-            Shadow.extract(context.getSystemService(SupervisionManager::class.java))
-                as ShadowSupervisionManager
+        // TODO(b/507668866): Create a proper ShadowAppLockManager instead of manually
+        //  mocking it here.
+        mockAppLockManager = mock(AppLockManager::class.java)
+        shadowOf(context as Application)
+            .setSystemService(Context.APP_LOCK_SERVICE, mockAppLockManager)
+        whenever(mockAppLockManager.isAppLockSupportedForDevice()).thenReturn(true)
 
         controller = AppLockPreferenceController(context, PREF_KEY)
     }
@@ -105,8 +88,8 @@ class AppLockPreferenceControllerTest {
         android.security.Flags.FLAG_APP_LOCK_APIS,
         android.security.Flags.FLAG_APP_LOCK_CORE,
     )
-    fun availability_isWatch_returnsUnsupportedOnDevice() {
-        shadowOf(context.packageManager).setSystemFeature(PackageManager.FEATURE_WATCH, true)
+    fun availability_appLockNotSupportedOnDevice_returnsUnsupportedOnDevice() {
+        whenever(mockAppLockManager.isAppLockSupportedForDevice()).thenReturn(false)
 
         assertThat(controller.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
@@ -118,8 +101,8 @@ class AppLockPreferenceControllerTest {
         android.security.Flags.FLAG_APP_LOCK_APIS,
         android.security.Flags.FLAG_APP_LOCK_CORE,
     )
-    fun availability_isAutomotive_returnsUnsupportedOnDevice() {
-        shadowOf(context.packageManager).setSystemFeature(PackageManager.FEATURE_AUTOMOTIVE, true)
+    fun availability_appLockManagerNull_returnsUnsupportedOnDevice() {
+        shadowOf(context as Application).setSystemService(Context.APP_LOCK_SERVICE, null)
 
         assertThat(controller.availabilityStatus)
             .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
@@ -131,82 +114,8 @@ class AppLockPreferenceControllerTest {
         android.security.Flags.FLAG_APP_LOCK_APIS,
         android.security.Flags.FLAG_APP_LOCK_CORE,
     )
-    fun availability_isTv_returnsUnsupportedOnDevice() {
-        shadowOf(context.packageManager).setSystemFeature(PackageManager.FEATURE_LEANBACK, true)
-
-        assertThat(controller.availabilityStatus)
-            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
-        assertThat(AppLockPreferenceController.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(
-        android.security.Flags.FLAG_APP_LOCK_APIS,
-        android.security.Flags.FLAG_APP_LOCK_CORE,
-    )
-    fun availability_resourceConfigEnableAppLockDisabled_returnsUnsupportedOnDevice() {
-        SettingsShadowResources.overrideResource(
-            com.android.internal.R.bool.config_enableAppLock,
-            false,
-        )
-
-        assertThat(controller.availabilityStatus)
-            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
-        assertThat(AppLockPreferenceController.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(
-        android.security.Flags.FLAG_APP_LOCK_APIS,
-        android.security.Flags.FLAG_APP_LOCK_CORE,
-    )
-    fun availability_isProfileUser_returnsDisabledForUser() {
-        // Robolectric's ShadowUserManager.isProfile() checks the flags of the current context's
-        // user ID (default 0 in tests). To simulate running as a profile user without complex
-        // multi-user context switching (createContextAsUser) which is not cleanly supported in
-        // robotests, we overwrite User 0 in the shadow map with a UserInfo that has the profile
-        // flag.
-        shadowUm.addUser(0, "system_user", org.robolectric.shadows.ShadowUserManager.FLAG_PROFILE)
-
-        assertThat(controller.availabilityStatus)
-            .isEqualTo(BasePreferenceController.DISABLED_FOR_USER)
-        assertThat(AppLockPreferenceController.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(
-        android.security.Flags.FLAG_APP_LOCK_APIS,
-        android.security.Flags.FLAG_APP_LOCK_CORE,
-    )
-    fun availability_isEnterpriseDevice_returnsDisabledForUser() {
-        val admin = ComponentName("com.android.foo", "bar")
-        shadowDpm.setDeviceOwner(admin)
-
-        assertThat(controller.availabilityStatus)
-            .isEqualTo(BasePreferenceController.DISABLED_FOR_USER)
-        assertThat(AppLockPreferenceController.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(
-        android.security.Flags.FLAG_APP_LOCK_APIS,
-        android.security.Flags.FLAG_APP_LOCK_CORE,
-    )
-    fun availability_isOrganizationOwnedDeviceWithManagedProfile_returnsDisabledForUser() {
-        shadowDpm.setOrganizationOwnedDeviceWithManagedProfile(true)
-
-        assertThat(controller.availabilityStatus)
-            .isEqualTo(BasePreferenceController.DISABLED_FOR_USER)
-        assertThat(AppLockPreferenceController.isAvailable(context)).isFalse()
-    }
-
-    @Test
-    @EnableFlags(
-        android.security.Flags.FLAG_APP_LOCK_APIS,
-        android.security.Flags.FLAG_APP_LOCK_CORE,
-    )
-    fun availability_isSupervisedUser_returnsDisabledForUser() {
-        shadowSupervision.overrideSupervisionEnabled(true)
+    fun availability_appLockNotSupportedForUser_returnsDisabledForUser() {
+        whenever(mockAppLockManager.isAppLockSupportedForUser(anyInt())).thenReturn(false)
 
         assertThat(controller.availabilityStatus)
             .isEqualTo(BasePreferenceController.DISABLED_FOR_USER)
@@ -219,8 +128,7 @@ class AppLockPreferenceControllerTest {
         android.security.Flags.FLAG_APP_LOCK_CORE,
     )
     fun availability_supported_returnsAvailable() {
-        // shadowUm is false by default (non-profile)
-        shadowSupervision.overrideSupervisionEnabled(false)
+        whenever(mockAppLockManager.isAppLockSupportedForUser(anyInt())).thenReturn(true)
 
         assertThat(controller.availabilityStatus).isEqualTo(BasePreferenceController.AVAILABLE)
         assertThat(AppLockPreferenceController.isAvailable(context)).isTrue()

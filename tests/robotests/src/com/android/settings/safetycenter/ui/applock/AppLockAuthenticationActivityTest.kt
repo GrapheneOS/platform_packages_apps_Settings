@@ -16,6 +16,7 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.Application
 import android.app.KeyguardManager
 import android.content.Context
 import android.hardware.biometrics.BiometricPrompt
@@ -23,6 +24,7 @@ import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
+import android.security.applock.AppLockManager
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -38,7 +40,9 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.`when` as whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
@@ -53,6 +57,7 @@ class AppLockAuthenticationActivityTest {
     @get:Rule val intentsRule = IntentsRule()
 
     private lateinit var shadowKeyguardManager: ShadowKeyguardManager
+    private lateinit var mockAppLockManager: AppLockManager
 
     @Before
     fun setUp() {
@@ -60,6 +65,14 @@ class AppLockAuthenticationActivityTest {
         val keyguardManager = context.getSystemService(KeyguardManager::class.java)!!
         shadowKeyguardManager = shadowOf(keyguardManager)
         ShadowAppLockAuthHelper.reset()
+
+        // TODO(b/507668866): Create a proper ShadowAppLockManager instead of manually
+        //  mocking it here.
+        mockAppLockManager = mock(AppLockManager::class.java)
+        shadowOf(context as Application)
+            .setSystemService(Context.APP_LOCK_SERVICE, mockAppLockManager)
+        whenever(mockAppLockManager.isAppLockSupportedForDevice()).thenReturn(true)
+        whenever(mockAppLockManager.isAppLockSupportedForUser(anyInt())).thenReturn(true)
     }
 
     @After

@@ -19,10 +19,10 @@ package com.android.settings.safetycenter.ui.applock
 import android.app.Application
 import android.app.KeyguardManager
 import android.app.settings.SettingsEnums
+import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
-import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricEnrollmentStatus
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricPrompt
@@ -32,6 +32,7 @@ import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
+import android.security.applock.AppLockManager
 import android.text.Spannable
 import android.text.style.BulletSpan
 import android.view.View
@@ -55,7 +56,10 @@ import androidx.test.espresso.matcher.ViewMatchers.isDisplayed
 import androidx.test.espresso.matcher.ViewMatchers.withText
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
+import com.android.settings.SettingsActivity
 import com.android.settings.TestUtils
+import com.android.settings.biometrics.BiometricEnrollActivity
+import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment
 import com.android.settings.spa.applock.AppLockAuthTracker
 import com.android.settings.testutils.FakeFeatureFactory
 import com.android.settings.testutils.shadow.SettingsShadowResources
@@ -111,6 +115,7 @@ class AppLockFragmentTest {
     private lateinit var application: Application
     private lateinit var closeable: AutoCloseable
     private lateinit var shadowKeyguardManager: ShadowKeyguardManager
+    private lateinit var mockAppLockManager: AppLockManager
 
     @Before
     fun setUp() {
@@ -125,6 +130,13 @@ class AppLockFragmentTest {
         // TODO(b/507668866): Update with ShadowBiometricManager with getEnrollmentStatus
         // implemented
         shadowOf(application).setSystemService(Context.BIOMETRIC_SERVICE, biometricManager)
+
+        // TODO(b/507668866): Create a proper ShadowAppLockManager instead of manually
+        //  mocking it here.
+        mockAppLockManager = mock(AppLockManager::class.java)
+        shadowOf(application).setSystemService(Context.APP_LOCK_SERVICE, mockAppLockManager)
+        whenever(mockAppLockManager.isAppLockSupportedForDevice()).thenReturn(true)
+        whenever(mockAppLockManager.isAppLockSupportedForUser(anyInt())).thenReturn(true)
 
         val keyguardManager = application.getSystemService(KeyguardManager::class.java)!!
         shadowKeyguardManager = shadowOf(keyguardManager)
@@ -267,7 +279,24 @@ class AppLockFragmentTest {
         android.security.Flags.FLAG_APP_LOCK_CORE,
     )
     fun searchIndexProvider_isPageSearchEnabled_whenUnsupportedDevice_pageIndexExcluded() {
-        shadowOf(application.packageManager).setSystemFeature(PackageManager.FEATURE_WATCH, true)
+        whenever(mockAppLockManager.isAppLockSupportedForDevice()).thenReturn(false)
+
+        val indexProvider = AppLockFragment.SEARCH_INDEX_DATA_PROVIDER
+
+        val allXmlKeys = TestUtils.getAllXmlKeys(application, indexProvider)
+        val nonIndexableKeys = indexProvider.getNonIndexableKeys(application)
+        allXmlKeys.removeAll(nonIndexableKeys)
+
+        assertThat(allXmlKeys).isEmpty()
+    }
+
+    @Test
+    @EnableFlags(
+        android.security.Flags.FLAG_APP_LOCK_APIS,
+        android.security.Flags.FLAG_APP_LOCK_CORE,
+    )
+    fun searchIndexProvider_isPageSearchEnabled_whenUnsupportedUser_pageIndexExcluded() {
+        whenever(mockAppLockManager.isAppLockSupportedForUser(anyInt())).thenReturn(false)
 
         val indexProvider = AppLockFragment.SEARCH_INDEX_DATA_PROVIDER
 
@@ -526,6 +555,52 @@ class AppLockFragmentTest {
                     ),
                 )
             )
+        }
+    }
+
+    @Test
+    fun launch_deviceInsecure_missingLskfBannerPositiveClick_whenBiometricEnrollThrows_fallsBack() {
+        val biometricEnrollComponent =
+            ComponentName(application.packageName, BiometricEnrollActivity::class.java.name)
+        val originalBiometricEnrollEnabledState =
+            application.packageManager.getComponentEnabledSetting(biometricEnrollComponent)
+        shadowOf(application).checkActivities(true)
+        try {
+            shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), false)
+            ShadowAppLockAuthHelper.reset()
+
+            // Disable BiometricEnrollActivity to trigger ActivityNotFoundException in
+            // AppLockFragment.
+            application.packageManager.setComponentEnabledSetting(
+                biometricEnrollComponent,
+                PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                PackageManager.DONT_KILL_APP,
+            )
+
+            runTest { fragment ->
+                fragment.assertMissingLskfBanner(/* shown= */ true)
+
+                val buttonText =
+                    application.getString(R.string.app_lock_missing_lskf_banner_positive_button)
+                onView(withText(buttonText)).perform(click())
+
+                intended(
+                    allOf(
+                        hasExtra(
+                            SettingsActivity.EXTRA_SHOW_FRAGMENT,
+                            ChooseLockGenericFragment::class.java.name,
+                        ),
+                        hasExtra(ChooseLockGenericFragment.HIDE_INSECURE_OPTIONS, true),
+                    )
+                )
+            }
+        } finally {
+            application.packageManager.setComponentEnabledSetting(
+                biometricEnrollComponent,
+                originalBiometricEnrollEnabledState,
+                PackageManager.DONT_KILL_APP,
+            )
+            shadowOf(application).checkActivities(false)
         }
     }
 

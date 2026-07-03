@@ -118,7 +118,10 @@ class CatalystStateGetterExecutorTest {
                 as DeviceStateItemProviderExecutorResult
 
         assertThat(result.result).isNotNull()
-        assertThat(result.result?.deviceStateItem?.key).isEqualTo("parameterized_screen/key")
+        assertThat(result.result?.deviceStateItem?.key)
+            .isEqualTo("parameterized_screen/key:itemized[\"com.android.chrome\"]")
+        assertThat(result.result?.deviceStateItem?.purpose)
+            .isEqualTo("parameterized_screen/key:itemized[\"com.android.chrome\"]")
         assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("true")
     }
 
@@ -271,11 +274,17 @@ class CatalystStateGetterExecutorTest {
         assertThat(result).isNotNull()
         assertThat(result.items).hasSize(2)
 
-        val item1 = result.items.find { it.key == "parameterized_screen/key1" }
+        val item1 =
+            result.items.find {
+                it.key == "parameterized_screen/key1:itemized[\"com.android.chrome\"]"
+            }
         assertThat(item1).isNotNull()
         assertThat(item1?.jsonValue).isEqualTo("true")
 
-        val item2 = result.items.find { it.key == "parameterized_screen/key2" }
+        val item2 =
+            result.items.find {
+                it.key == "parameterized_screen/key2:itemized[\"com.android.youtube\"]"
+            }
         assertThat(item2).isNotNull()
         assertThat(item2?.jsonValue).isEqualTo("false")
     }
@@ -570,4 +579,107 @@ class CatalystStateGetterExecutorTest {
         // Should fall back to key because purpose resource ID is 0
         assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("unparameterized_screen/key")
     }
+
+    @Test
+    fun execute_unparameterizedScreenWithItemizationKeys_returnsUnitemizedKey() = runTest {
+        val proto =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setBooleanValue(true).build())
+                .build()
+
+        val coord =
+            PreferenceCoordinate("unparameterized_screen", keyParameters = null, key = "key")
+        val response =
+            PreferenceGetterResponse(
+                errors = emptyMap<PreferenceCoordinate, Int>(),
+                preferences = mapOf<PreferenceCoordinate, PreferenceProto>(coord to proto),
+            )
+        ShadowPreferenceServiceClient.mockGetterResponse = response
+
+        val innerDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyString("key", "unparameterized_screen/key")
+                .setPropertyString("itemizationKeys", "com.android.chrome")
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("getDeviceStateItemParams", innerDoc)
+                .build()
+
+        val result =
+            executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE, params)
+                as DeviceStateItemProviderExecutorResult
+
+        assertThat(result.result).isNotNull()
+        assertThat(result.result?.deviceStateItem?.key).isEqualTo("unparameterized_screen/key")
+        assertThat(result.result?.deviceStateItem?.purpose).isEqualTo("unparameterized_screen/key")
+        assertThat(result.result?.deviceStateItem?.jsonValue).isEqualTo("true")
+    }
+
+    @Test
+    fun execute_unparameterizedScreenWithItemizationKeys_batchGet_returnsUnitemizedKeys() =
+        runTest {
+            val proto1 =
+                PreferenceProto.newBuilder()
+                    .setValue(PreferenceValueProto.newBuilder().setBooleanValue(true).build())
+                    .build()
+            val proto2 =
+                PreferenceProto.newBuilder()
+                    .setValue(PreferenceValueProto.newBuilder().setBooleanValue(false).build())
+                    .build()
+
+            val coord1 =
+                PreferenceCoordinate("unparameterized_screen", keyParameters = null, key = "key1")
+            val coord2 =
+                PreferenceCoordinate("unparameterized_screen", keyParameters = null, key = "key2")
+
+            val response =
+                PreferenceGetterResponse(
+                    errors = emptyMap<PreferenceCoordinate, Int>(),
+                    preferences =
+                        mapOf<PreferenceCoordinate, PreferenceProto>(
+                            coord1 to proto1,
+                            coord2 to proto2,
+                        ),
+                )
+            ShadowPreferenceServiceClient.mockGetterResponse = response
+
+            val itemParam1 =
+                GenericDocument.Builder<GenericDocument.Builder<*>>(
+                        "namespace",
+                        "id1",
+                        "GetDeviceStateItemParams",
+                    )
+                    .setPropertyString("key", "unparameterized_screen/key1")
+                    .setPropertyString("itemizationKeys", "com.android.chrome")
+                    .build()
+            val itemParam2 =
+                GenericDocument.Builder<GenericDocument.Builder<*>>(
+                        "namespace",
+                        "id2",
+                        "GetDeviceStateItemParams",
+                    )
+                    .setPropertyString("key", "unparameterized_screen/key2")
+                    .setPropertyString("itemizationKeys", "com.android.youtube")
+                    .build()
+            val params =
+                GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                    .setPropertyDocument("getDeviceStateItemsParams", itemParam1, itemParam2)
+                    .build()
+
+            val result =
+                executor.execute(DeviceStateAppFunctionType.GET_DEVICE_STATE_ITEMS, params)
+                    as DeviceStateItemsProviderExecutorResult
+
+            assertThat(result).isNotNull()
+            assertThat(result.items).hasSize(2)
+
+            val item1 = result.items.find { it.key == "unparameterized_screen/key1" }
+            assertThat(item1).isNotNull()
+            assertThat(item1?.jsonValue).isEqualTo("true")
+
+            val item2 = result.items.find { it.key == "unparameterized_screen/key2" }
+            assertThat(item2).isNotNull()
+            assertThat(item2?.jsonValue).isEqualTo("false")
+        }
 }

@@ -16,14 +16,12 @@
 
 package com.android.settings.safetycenter
 
-import android.app.supervision.SupervisionManager
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricEnrollmentStatus
 import android.hardware.biometrics.BiometricManager
 import android.os.UserHandle
-import android.os.UserManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -32,6 +30,8 @@ import android.safetycenter.SafetyEvent
 import android.safetycenter.SafetyEvent.SAFETY_EVENT_TYPE_REFRESH_REQUESTED
 import android.safetycenter.SafetySourceData
 import android.security.Flags
+import android.security.applock.AppLockManager
+import android.security.applock.IAppLockManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.internal.widget.LockPatternUtils
 import com.google.common.truth.Truth.assertThat
@@ -58,12 +58,12 @@ class AppLockSafetySourceTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
     @Mock lateinit var safetyCenterManagerWrapper: SafetyCenterManagerWrapper
-    @Mock lateinit var userManager: UserManager
-    @Mock lateinit var supervisionManager: SupervisionManager
     @Mock lateinit var biometricManager: BiometricManager
     @Mock lateinit var lockPatternUtils: LockPatternUtils
     @Mock lateinit var context: Context
     @Mock lateinit var packageManager: PackageManager
+    @Mock lateinit var iAppLockManager: IAppLockManager
+    private lateinit var appLockManager: AppLockManager
 
     private val applicationContext: Context = ApplicationProvider.getApplicationContext()
     private val refreshSafetyEvent =
@@ -79,7 +79,6 @@ class AppLockSafetySourceTest {
         SafetyCenterManagerWrapper.sInstance = safetyCenterManagerWrapper
         whenever(safetyCenterManagerWrapper.isEnabled(any())).thenReturn(true)
         setupMockContext()
-        setupMockUser(isManaged = false, isSupervised = false)
         setupMockCredentials(credentialType = LockPatternUtils.CREDENTIAL_TYPE_PIN)
         originalAppLockDiscoveredState =
             Settings.Secure.getIntForUser(
@@ -98,10 +97,7 @@ class AppLockSafetySourceTest {
     }
 
     @Test
-    @DisableFlags(
-        android.security.Flags.FLAG_APP_LOCK_APIS,
-        android.security.Flags.FLAG_APP_LOCK_CORE,
-    )
+    @DisableFlags(Flags.FLAG_APP_LOCK_APIS, Flags.FLAG_APP_LOCK_CORE)
     fun refreshSafetySources_featureFlagsDisabled_setsNullData() {
         verifySetsSafetySourceDataToNull()
     }
@@ -116,16 +112,16 @@ class AppLockSafetySourceTest {
 
     @Test
     @EnableFlags(Flags.FLAG_APP_LOCK_APIS, Flags.FLAG_APP_LOCK_CORE)
-    fun refreshSafetySources_whenUserIsManaged_setsNullData() {
-        setupMockUser(isManaged = true)
+    fun refreshSafetySources_whenUnsupportedUser_setsNullData() {
+        whenever(iAppLockManager.isAppLockSupportedForUser(testUserId)).thenReturn(false)
 
         verifySetsSafetySourceDataToNull()
     }
 
     @Test
     @EnableFlags(Flags.FLAG_APP_LOCK_APIS, Flags.FLAG_APP_LOCK_CORE)
-    fun refreshSafetySources_whenUserIsSupervised_setsNullData() {
-        setupMockUser(isSupervised = true)
+    fun refreshSafetySources_whenUnsupportedDevice_setsNullData() {
+        whenever(iAppLockManager.isAppLockSupportedForDevice()).thenReturn(false)
 
         verifySetsSafetySourceDataToNull()
     }
@@ -220,24 +216,18 @@ class AppLockSafetySourceTest {
         whenever(context.user).thenReturn(UserHandle.of(testUserId))
         whenever(context.userId).thenReturn(testUserId)
 
-        whenever(context.getSystemServiceName(UserManager::class.java))
-            .thenReturn(Context.USER_SERVICE)
         whenever(context.getSystemServiceName(BiometricManager::class.java))
             .thenReturn(Context.BIOMETRIC_SERVICE)
-        whenever(context.getSystemServiceName(SupervisionManager::class.java))
-            .thenReturn(Context.SUPERVISION_SERVICE)
+        whenever(context.getSystemServiceName(AppLockManager::class.java))
+            .thenReturn(Context.APP_LOCK_SERVICE)
 
-        whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
         whenever(context.getSystemService(Context.BIOMETRIC_SERVICE)).thenReturn(biometricManager)
-        whenever(context.getSystemService(Context.SUPERVISION_SERVICE))
-            .thenReturn(supervisionManager)
-    }
-
-    private fun setupMockUser(isManaged: Boolean = false, isSupervised: Boolean = false) {
-        whenever(userManager.isManagedProfile(testUserId)).thenReturn(isManaged)
-        whenever(userManager.isProfile).thenReturn(isManaged)
-        whenever(supervisionManager.isSupervisionEnabledForUser(testUserId))
-            .thenReturn(isSupervised)
+        // TODO(b/507668866): Create a proper ShadowAppLockManager instead of manually
+        //  mocking it here.
+        appLockManager = AppLockManager(iAppLockManager)
+        whenever(context.getSystemService(Context.APP_LOCK_SERVICE)).thenReturn(appLockManager)
+        whenever(iAppLockManager.isAppLockSupportedForDevice()).thenReturn(true)
+        whenever(iAppLockManager.isAppLockSupportedForUser(any())).thenReturn(true)
     }
 
     private fun setupMockCredentials(

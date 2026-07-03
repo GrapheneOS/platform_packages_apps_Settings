@@ -27,6 +27,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.dx.mockito.inline.extended.ExtendedMockito
 import com.android.settings.Utils
 import com.android.settings.testutils.FakeFeatureFactory
+import com.android.settingslib.Utils as SettingsLibUtils
 import com.android.settingslib.spa.widget.button.ActionButton
 import com.android.settingslib.spaprivileged.framework.common.devicePolicyManager
 import com.android.settingslib.spaprivileged.framework.common.userManager
@@ -36,34 +37,29 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentMatchers.anyInt
+import org.mockito.ArgumentMatchers.eq
 import org.mockito.Mock
+import org.mockito.Mockito.`when` as whenever
 import org.mockito.MockitoSession
 import org.mockito.Spy
 import org.mockito.quality.Strictness
-import com.android.settingslib.Utils as SettingsLibUtils
-import org.mockito.Mockito.`when` as whenever
 
 @RunWith(AndroidJUnit4::class)
 class AppDisableButtonTest {
-    @get:Rule
-    val composeTestRule = createComposeRule()
+    @get:Rule val composeTestRule = createComposeRule()
 
     private lateinit var mockSession: MockitoSession
 
-    @Spy
-    private val context: Context = ApplicationProvider.getApplicationContext()
+    @Spy private val context: Context = ApplicationProvider.getApplicationContext()
 
-    @Mock
-    private lateinit var packageInfoPresenter: PackageInfoPresenter
+    @Mock private lateinit var packageInfoPresenter: PackageInfoPresenter
 
-    @Mock
-    private lateinit var packageManager: PackageManager
+    @Mock private lateinit var packageManager: PackageManager
 
-    @Mock
-    private lateinit var userManager: UserManager
+    @Mock private lateinit var userManager: UserManager
 
-    @Mock
-    private lateinit var devicePolicyManager: DevicePolicyManager
+    @Mock private lateinit var devicePolicyManager: DevicePolicyManager
 
     private val fakeFeatureFactory = FakeFeatureFactory()
     private val appFeatureProvider = fakeFeatureFactory.mockApplicationFeatureProvider
@@ -72,20 +68,22 @@ class AppDisableButtonTest {
 
     @Before
     fun setUp() {
-        mockSession = ExtendedMockito.mockitoSession()
-            .initMocks(this)
-            .mockStatic(SettingsLibUtils::class.java)
-            .mockStatic(Utils::class.java)
-            .strictness(Strictness.LENIENT)
-            .startMocking()
+        mockSession =
+            ExtendedMockito.mockitoSession()
+                .initMocks(this)
+                .mockStatic(SettingsLibUtils::class.java)
+                .mockStatic(Utils::class.java)
+                .strictness(Strictness.LENIENT)
+                .startMocking()
         whenever(packageInfoPresenter.context).thenReturn(context)
         whenever(context.packageManager).thenReturn(packageManager)
         whenever(context.userManager).thenReturn(userManager)
         whenever(context.devicePolicyManager).thenReturn(devicePolicyManager)
         whenever(appFeatureProvider.keepEnabledPackages).thenReturn(emptySet())
         whenever(
-            SettingsLibUtils.isEssentialPackage(context.resources, packageManager, PACKAGE_NAME)
-        ).thenReturn(false)
+                SettingsLibUtils.isEssentialPackage(context.resources, packageManager, PACKAGE_NAME)
+            )
+            .thenReturn(false)
         whenever(Utils.isProfileOrDeviceOwner(userManager, devicePolicyManager, PACKAGE_NAME))
             .thenReturn(false)
         appDisableButton = AppDisableButton(packageInfoPresenter)
@@ -131,8 +129,9 @@ class AppDisableButtonTest {
     @Test
     fun getActionButton_isEssentialPackage_cannotDisable() {
         whenever(
-            SettingsLibUtils.isEssentialPackage(context.resources, packageManager, PACKAGE_NAME)
-        ).thenReturn(true)
+                SettingsLibUtils.isEssentialPackage(context.resources, packageManager, PACKAGE_NAME)
+            )
+            .thenReturn(true)
         val app = enabledSystemApp()
 
         val actionButton = setDisableButton(app)
@@ -160,20 +159,31 @@ class AppDisableButtonTest {
         assertThat(actionButton.enabled).isTrue()
     }
 
+    @Test
+    fun getActionButton_isPackageStateProtected_cannotDisable() {
+        whenever(packageManager.isPackageStateProtected(eq(PACKAGE_NAME), anyInt()))
+            .thenReturn(true)
+        val app = enabledSystemApp()
+
+        val actionButton = setDisableButton(app)
+
+        assertThat(actionButton.enabled).isFalse()
+    }
+
     private fun setDisableButton(app: ApplicationInfo): ActionButton {
         lateinit var actionButton: ActionButton
-        composeTestRule.setContent {
-            actionButton = appDisableButton.getActionButton(app)!!
-        }
+        composeTestRule.setContent { actionButton = appDisableButton.getActionButton(app)!! }
         return actionButton
     }
 
     private fun enabledSystemApp(builder: ApplicationInfo.() -> Unit = {}) =
-        ApplicationInfo().apply {
-            packageName = PACKAGE_NAME
-            enabled = true
-            flags = ApplicationInfo.FLAG_SYSTEM
-        }.apply(builder)
+        ApplicationInfo()
+            .apply {
+                packageName = PACKAGE_NAME
+                enabled = true
+                flags = ApplicationInfo.FLAG_SYSTEM
+            }
+            .apply(builder)
 
     private companion object {
         const val PACKAGE_NAME = "package.name"

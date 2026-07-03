@@ -62,13 +62,14 @@ class PackageInfoPresenterTest {
 
     private lateinit var mockSession: MockitoSession
 
-    private val context: Context = spy(ApplicationProvider.getApplicationContext()) {
-        on { packageManager } doReturn mockPackageManager
-        on { activityManager } doReturn mockActivityManager
-        on { getSystemService(Context.KEYGUARD_SERVICE) } doReturn mockKeyguardManager
-        doNothing().whenever(mock).startActivityAsUser(any(), any())
-        mock.mockAsUser()
-    }
+    private val context: Context =
+        spy(ApplicationProvider.getApplicationContext()) {
+            on { packageManager } doReturn mockPackageManager
+            on { activityManager } doReturn mockActivityManager
+            on { getSystemService(Context.KEYGUARD_SERVICE) } doReturn mockKeyguardManager
+            doNothing().whenever(mock).startActivityAsUser(any(), any())
+            mock.mockAsUser()
+        }
 
     private val packageManagers = mock<IPackageManagers>()
 
@@ -82,11 +83,12 @@ class PackageInfoPresenterTest {
 
     @Before
     fun setUp() {
-        mockSession = ExtendedMockito.mockitoSession()
-            .initMocks(this)
-            .mockStatic(Utils::class.java)
-            .strictness(Strictness.LENIENT)
-            .startMocking()
+        mockSession =
+            ExtendedMockito.mockitoSession()
+                .initMocks(this)
+                .mockStatic(Utils::class.java)
+                .strictness(Strictness.LENIENT)
+                .startMocking()
         whenever(Utils.isProtectedPackage(context, PACKAGE_NAME)).thenReturn(false)
     }
 
@@ -98,9 +100,10 @@ class PackageInfoPresenterTest {
 
     @Test
     fun isInterestedAppChange_packageChanged_isInterested() {
-        val intent = Intent(Intent.ACTION_PACKAGE_CHANGED).apply {
-            data = Uri.parse("package:$PACKAGE_NAME")
-        }
+        val intent =
+            Intent(Intent.ACTION_PACKAGE_CHANGED).apply {
+                data = Uri.parse("package:$PACKAGE_NAME")
+            }
 
         val isInterestedAppChange = packageInfoPresenter.isInterestedAppChange(intent)
 
@@ -109,10 +112,11 @@ class PackageInfoPresenterTest {
 
     @Test
     fun isInterestedAppChange_fullyRemoved_notInterested() {
-        val intent = Intent(Intent.ACTION_PACKAGE_REMOVED).apply {
-            data = Uri.parse("package:$PACKAGE_NAME")
-            putExtra(Intent.EXTRA_DATA_REMOVED, true)
-        }
+        val intent =
+            Intent(Intent.ACTION_PACKAGE_REMOVED).apply {
+                data = Uri.parse("package:$PACKAGE_NAME")
+                putExtra(Intent.EXTRA_DATA_REMOVED, true)
+            }
 
         val isInterestedAppChange = packageInfoPresenter.isInterestedAppChange(intent)
 
@@ -121,10 +125,11 @@ class PackageInfoPresenterTest {
 
     @Test
     fun isInterestedAppChange_removedBeforeReplacing_notInterested() {
-        val intent = Intent(Intent.ACTION_PACKAGE_REMOVED).apply {
-            data = Uri.parse("package:$PACKAGE_NAME")
-            putExtra(Intent.EXTRA_REPLACING, true)
-        }
+        val intent =
+            Intent(Intent.ACTION_PACKAGE_REMOVED).apply {
+                data = Uri.parse("package:$PACKAGE_NAME")
+                putExtra(Intent.EXTRA_REPLACING, true)
+            }
 
         val isInterestedAppChange = packageInfoPresenter.isInterestedAppChange(intent)
 
@@ -133,10 +138,11 @@ class PackageInfoPresenterTest {
 
     @Test
     fun isInterestedAppChange_archived_interested() {
-        val intent = Intent(Intent.ACTION_PACKAGE_REMOVED).apply {
-            data = Uri.parse("package:$PACKAGE_NAME")
-            putExtra(Intent.EXTRA_ARCHIVAL, true)
-        }
+        val intent =
+            Intent(Intent.ACTION_PACKAGE_REMOVED).apply {
+                data = Uri.parse("package:$PACKAGE_NAME")
+                putExtra(Intent.EXTRA_ARCHIVAL, true)
+            }
 
         val isInterestedAppChange = packageInfoPresenter.isInterestedAppChange(intent)
 
@@ -149,9 +155,12 @@ class PackageInfoPresenterTest {
         delay(100)
 
         verifyAction(SettingsEnums.ACTION_SETTINGS_ENABLE_APP)
-        verify(mockPackageManager).setApplicationEnabledSetting(
-            PACKAGE_NAME, PackageManager.COMPONENT_ENABLED_STATE_DEFAULT, 0
-        )
+        verify(mockPackageManager)
+            .setApplicationEnabledSetting(
+                PACKAGE_NAME,
+                PackageManager.COMPONENT_ENABLED_STATE_DEFAULT,
+                0,
+            )
     }
 
     @Test
@@ -171,6 +180,23 @@ class PackageInfoPresenterTest {
         delay(100)
 
         verifyUserAuthenticated()
+        verifyDisablePackage()
+    }
+
+    @Test
+    fun disable_throwSecurityException_shouldNotCrash() = runBlocking {
+        whenever(
+                mockPackageManager.setApplicationEnabledSetting(
+                    PACKAGE_NAME,
+                    PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER,
+                    0,
+                )
+            )
+            .thenThrow(SecurityException("Cannot disable"))
+
+        packageInfoPresenter.disable()
+        delay(100)
+
         verifyDisablePackage()
     }
 
@@ -234,17 +260,20 @@ class PackageInfoPresenterTest {
 
     private fun verifyDisablePackage() {
         verifyAction(SettingsEnums.ACTION_SETTINGS_DISABLE_APP)
-        verify(mockPackageManager).setApplicationEnabledSetting(
-            PACKAGE_NAME, PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER, 0
-        )
+        verify(mockPackageManager)
+            .setApplicationEnabledSetting(
+                PACKAGE_NAME,
+                PackageManager.COMPONENT_ENABLED_STATE_DISABLED_USER,
+                0,
+            )
     }
 
     private fun verifyUninstallPackage() {
         verifyAction(SettingsEnums.ACTION_SETTINGS_UNINSTALL_APP)
 
-        val intent = argumentCaptor<Intent> {
-            verify(context).startActivityAsUser(capture(), any())
-        }.firstValue
+        val intent =
+            argumentCaptor<Intent> { verify(context).startActivityAsUser(capture(), any()) }
+                .firstValue
         with(intent) {
             assertThat(action).isEqualTo(Intent.ACTION_UNINSTALL_PACKAGE)
             assertThat(data?.schemeSpecificPart).isEqualTo(PACKAGE_NAME)
@@ -261,7 +290,7 @@ class PackageInfoPresenterTest {
         whenever(mockKeyguardManager.isKeyguardSecure).thenReturn(mockUserAuthentication())
     }
 
-    private fun mockUserAuthentication() : Boolean {
+    private fun mockUserAuthentication(): Boolean {
         isUserAuthenticated = true
         return false
     }

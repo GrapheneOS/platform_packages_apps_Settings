@@ -19,14 +19,19 @@ package com.android.settings.spa.applock
 import android.app.KeyguardManager
 import android.content.Context
 import android.os.UserManager
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import android.security.Flags
+import android.security.applock.AppLockManager
+import android.security.applock.IAppLockManager
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
@@ -43,12 +48,16 @@ import org.mockito.kotlin.spy
 import org.mockito.kotlin.whenever
 
 @RunWith(AndroidJUnit4::class)
+@EnableFlags(Flags.FLAG_APP_LOCK_APIS, Flags.FLAG_APP_LOCK_CORE)
 class AppLockPageProviderTest {
 
     @get:Rule val composeTestRule = createAndroidComposeRule<ComponentActivity>()
+    @get:Rule val setFlagsRule = SetFlagsRule()
 
     private val mockKeyguardManager = mock<KeyguardManager>()
     private val mockUserManager = mock<UserManager>()
+    private val mockIAppLockManager = mock<IAppLockManager>()
+    private val appLockManager = AppLockManager(mockIAppLockManager)
 
     private lateinit var realActivity: ComponentActivity
     private lateinit var context: Context
@@ -61,10 +70,15 @@ class AppLockPageProviderTest {
             .whenever(spyActivity)
             .getSystemService(KeyguardManager::class.java)
         doReturn(mockUserManager).whenever(spyActivity).getSystemService(UserManager::class.java)
+        // TODO(b/507668866): Create a proper ShadowAppLockManager instead of manually
+        //  mocking it here.
+        doReturn(appLockManager).whenever(spyActivity).getSystemService(AppLockManager::class.java)
         context = spyActivity
         AppLockAuthTracker.resetForTesting()
         // Default mock behaviors to prevent crashes during list model initialization
         whenever(mockUserManager.userProfiles).thenReturn(emptyList())
+        whenever(mockIAppLockManager.isAppLockSupportedForDevice()).thenReturn(true)
+        whenever(mockIAppLockManager.isAppLockSupportedForUser(any())).thenReturn(true)
     }
 
     @After
@@ -87,6 +101,30 @@ class AppLockPageProviderTest {
         composeTestRule.waitForIdle()
 
         // Verify that the activity is finished or finishing
+        assertThat(realActivity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun whenAppLockNotSupportedForDevice_finishesActivity() {
+        whenever(mockIAppLockManager.isAppLockSupportedForDevice()).thenReturn(false)
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+        composeTestRule.waitForIdle()
+
+        assertThat(realActivity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun whenAppLockNotSupportedForUser_finishesActivity() {
+        whenever(mockIAppLockManager.isAppLockSupportedForUser(any())).thenReturn(false)
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+        composeTestRule.waitForIdle()
+
         assertThat(realActivity.isFinishing).isTrue()
     }
 

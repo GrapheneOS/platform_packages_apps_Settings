@@ -53,6 +53,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
 import com.android.settings.safetycenter.ui.applock.AppLockAuthHelper
+import com.android.settings.safetycenter.ui.applock.AppLockPreferenceController
 import com.android.settingslib.spa.framework.common.SettingsPageProvider
 import com.android.settingslib.spaprivileged.template.app.AppListPage
 import kotlin.coroutines.resume
@@ -100,6 +101,13 @@ fun AppLockListPage() {
     val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner) {
         val activity = context.findActivity()
+
+        if (!AppLockPreferenceController.isAvailable(context)) {
+            Log.w(TAG_LIST_PAGE, "App Lock is not available, finishing SPA page")
+            activity?.finish()
+            return@DisposableEffect onDispose {}
+        }
+
         // Secure the host activity against screenshot capture in the Recents screen
         // while this sensitive SPA page is active.
         activity?.setRecentsScreenshotEnabled(false)

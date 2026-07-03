@@ -218,7 +218,14 @@ public final class ConvertUtils {
 
     /** Converts to {@link BatteryHistEntry} */
     public static BatteryHistEntry convertToBatteryHistEntry(
-            BatteryEntry entry, BatteryUsageStats batteryUsageStats) {
+            @NonNull BatteryEntry entry, @NonNull BatteryUsageStats batteryUsageStats) {
+        return convertToBatteryHistEntry(entry, batteryUsageStats, null);
+    }
+
+    /** Converts to {@link BatteryHistEntry} with interning map */
+    public static BatteryHistEntry convertToBatteryHistEntry(
+            @NonNull BatteryEntry entry, @NonNull BatteryUsageStats batteryUsageStats,
+            @Nullable Map<String, String> internMap) {
         return new BatteryHistEntry(
                 convertBatteryEntryToContentValues(
                         entry,
@@ -228,7 +235,8 @@ public final class ConvertUtils {
                         /* batteryHealth= */ 0,
                         /* bootTimestamp= */ 0,
                         /* timestamp= */ 0,
-                        /* isFullChargeStart= */ false));
+                        /* isFullChargeStart= */ false),
+                internMap);
     }
 
     /** Converts from {@link Event} to {@link AppUsageEvent} */
@@ -290,7 +298,13 @@ public final class ConvertUtils {
     }
 
     /** Converts from {@link Cursor} to {@link AppUsageEvent} */
-    public static AppUsageEvent convertToAppUsageEvent(final Cursor cursor) {
+    public static AppUsageEvent convertToAppUsageEvent(@NonNull final Cursor cursor) {
+        return convertToAppUsageEvent(cursor, null);
+    }
+
+    /** Converts from {@link Cursor} to {@link AppUsageEvent} with interning map */
+    public static AppUsageEvent convertToAppUsageEvent(
+            @NonNull final Cursor cursor, @Nullable Map<String, String> internMap) {
         final AppUsageEvent.Builder eventBuilder = AppUsageEvent.newBuilder();
         eventBuilder.setTimestamp(getLongFromCursor(cursor, AppUsageEventEntity.KEY_TIMESTAMP));
         final AppUsageEventType appUsageEventType =
@@ -298,12 +312,18 @@ public final class ConvertUtils {
                         getIntegerFromCursor(cursor, AppUsageEventEntity.KEY_APP_USAGE_EVENT_TYPE));
         eventBuilder.setType(
                 appUsageEventType != null ? appUsageEventType : AppUsageEventType.UNKNOWN);
+        final String packageName =
+                getStringFromCursor(cursor, AppUsageEventEntity.KEY_PACKAGE_NAME);
+        final String internedPackageName = getInternedString(packageName, internMap);
         eventBuilder.setPackageName(
-                getStringFromCursor(cursor, AppUsageEventEntity.KEY_PACKAGE_NAME));
+                internedPackageName != null ? internedPackageName : "");
         eventBuilder.setInstanceId(
                 getIntegerFromCursor(cursor, AppUsageEventEntity.KEY_INSTANCE_ID));
+        final String taskRootPackageName =
+                getStringFromCursor(cursor, AppUsageEventEntity.KEY_TASK_ROOT_PACKAGE_NAME);
+        final String internedTaskRoot = getInternedString(taskRootPackageName, internMap);
         eventBuilder.setTaskRootPackageName(
-                getStringFromCursor(cursor, AppUsageEventEntity.KEY_TASK_ROOT_PACKAGE_NAME));
+                internedTaskRoot != null ? internedTaskRoot : "");
         eventBuilder.setUserId(getLongFromCursor(cursor, AppUsageEventEntity.KEY_USER_ID));
         eventBuilder.setUid(getLongFromCursor(cursor, AppUsageEventEntity.KEY_UID));
         return eventBuilder.build();
@@ -712,8 +732,30 @@ public final class ConvertUtils {
     private static String getStringFromCursor(final Cursor cursor, final String key) {
         final int columnIndex = cursor.getColumnIndex(key);
         if (columnIndex >= 0) {
-            return cursor.getString(columnIndex);
+            final String value = cursor.getString(columnIndex);
+            return value != null ? value : "";
         }
         return "";
+    }
+
+    @Nullable
+    public static String getInternedString(
+            @Nullable String s, @Nullable Map<String, String> internMap) {
+        if (s == null) {
+            return null;
+        }
+        if (internMap == null) {
+            return s;
+        }
+        String interned = internMap.get(s);
+        if (interned == null) {
+            // The map acts as an intern table to deduplicate string instances.
+            // If the string is not in the map, we add it mapping to itself.
+            // Subsequent lookups for an equal string will return this first instance,
+            // allowing duplicate instances to be garbage collected.
+            internMap.put(s, s);
+            interned = s;
+        }
+        return interned;
     }
 }

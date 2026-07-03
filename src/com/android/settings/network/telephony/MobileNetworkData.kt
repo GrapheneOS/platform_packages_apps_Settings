@@ -94,6 +94,31 @@ open class MobileNetworkData(
         }
     }
 
+    /**
+     * Sets the enabled network mode data with the newly selected network mode. Updates the
+     * underlying hardware allowed network types, entries builder, and flushes the latest snapshot.
+     *
+     * @param lifecycleOwner The LifecycleOwner from the UI component to manage scoping.
+     * @param newPreferredNetworkMode The integer value of the newly selected network mode.
+     */
+    fun setEnabledNetworkModeData(
+        lifecycleOwner: androidx.lifecycle.LifecycleOwner,
+        newPreferredNetworkMode: Int,
+    ) {
+        coroutineScope?.launch {
+            withContext(Dispatchers.IO) {
+                context.telephonyManager(subId)?.let { manager ->
+                    try {
+                        manager.setAllowedNetworkTypes(lifecycleOwner, newPreferredNetworkMode)
+                        refreshEnabledNetworkModeData()
+                    } catch (e: Exception) {
+                        Log.e(TAG, "Failed to set allowed network types for subId=$subId", e)
+                    }
+                }
+            }
+        }
+    }
+
     private fun refreshEnabledNetworkModeData() {
         coroutineScope?.launch {
             withContext(Dispatchers.Default) {

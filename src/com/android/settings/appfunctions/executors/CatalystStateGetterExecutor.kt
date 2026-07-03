@@ -100,12 +100,19 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
                     preferenceDetailsMap.mapNotNull { (coord, details) ->
                         if (details != null) {
                             val fullKey = "${coord.screenKey}/${coord.key}"
+                            val paramValue = coord.getParamValue()
+                            val responseKey =
+                                if (paramValue != null) {
+                                    "$fullKey:itemized[\"$paramValue\"]"
+                                } else {
+                                    fullKey
+                                }
                             val errorPrefix = if (details.hasError) "Error: " else ""
                             val jsonValueString =
                                 settingsPreferenceValueToString(details.settingsPreferenceValue)
                             DeviceStateItem(
-                                key = fullKey,
-                                purpose = details.purpose ?: fullKey,
+                                key = responseKey,
+                                purpose = details.purpose ?: responseKey,
                                 jsonValue = "$errorPrefix$jsonValueString",
                             )
                         } else null
@@ -198,15 +205,18 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
             val itemizationKeys =
                 unparsedParams.getPropertyStringArray(ITEMIZATION_KEYS)?.toList() ?: emptyList()
 
+            val paramName = determineParamName(screenKey)
+            val paramValue =
+                if (paramName != null && itemizationKeys.isNotEmpty()) {
+                    itemizationKeys.joinToString(",")
+                } else {
+                    null
+                }
+
             val keyParameters =
-                if (itemizationKeys.isNotEmpty()) {
-                    val paramName = determineParamName(screenKey)
-                    if (paramName != null) {
-                        Log.d(TAG, "Determined paramName: $paramName for screen: $screenKey")
-                        KeyParameters(mapOf(paramName to itemizationKeys.joinToString(",")))
-                    } else {
-                        null
-                    }
+                if (paramValue != null && paramName != null) {
+                    Log.d(TAG, "Determined paramName: $paramName for screen: $screenKey")
+                    KeyParameters(mapOf(paramName to paramValue))
                 } else {
                     null
                 }
@@ -215,16 +225,27 @@ class CatalystStateGetterExecutor(private val context: Context) : DeviceStateExe
             requireNotNull(value) { "Key [$fullKey] not found" }
             val errorPrefix = if (value.hasError) "Error: " else ""
             val jsonValueString = settingsPreferenceValueToString(value.settingsPreferenceValue)
+            val responseKey =
+                if (paramValue != null) {
+                    "$fullKey:itemized[\"$paramValue\"]"
+                } else {
+                    fullKey
+                }
             val item =
                 DeviceStateItem(
-                    key = fullKey,
-                    purpose = value.purpose ?: fullKey,
+                    key = responseKey,
+                    purpose = value.purpose ?: responseKey,
                     jsonValue = "$errorPrefix$jsonValueString",
                 )
             val itemResponse = DeviceStateItemResponse(deviceStateItem = item)
 
             DeviceStateItemProviderExecutorResult(result = itemResponse)
         }
+
+    private fun PreferenceCoordinate.getParamValue(): String? {
+        // TODO(b/483316989): support multiple parameters
+        return keyParameters?.values?.values?.firstOrNull()
+    }
 
     companion object {
         const val ITEMIZATION_PLACEHOLDER = "\$itemization"
