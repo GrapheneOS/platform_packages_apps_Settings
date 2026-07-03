@@ -53,6 +53,7 @@ import java.time.Clock;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Calendar;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -212,9 +213,12 @@ public final class DatabaseUtils {
                         .appendQueryParameter(QUERY_KEY_USERID, queryUserIdString)
                         .build();
 
+        final Map<String, String> internMap = new HashMap<>();
         final List<AppUsageEvent> appUsageEventList =
                 loadListFromContentProvider(
-                        context, appUsageEventUri, ConvertUtils::convertToAppUsageEvent);
+                        context,
+                        appUsageEventUri,
+                        cursor -> ConvertUtils.convertToAppUsageEvent(cursor, internMap));
         Log.d(
                 TAG,
                 String.format(
@@ -355,9 +359,12 @@ public final class DatabaseUtils {
                         .appendQueryParameter(QUERY_KEY_TIMESTAMP_MS, Long.toString(queryTimestamp))
                         .build();
 
+        final Map<String, String> internMap = new HashMap<>();
         final List<BatteryHistEntry> batteryHistEntryList =
                 loadListFromContentProvider(
-                        context, batteryStateUri, cursor -> new BatteryHistEntry(cursor));
+                        context,
+                        batteryStateUri,
+                        cursor -> new BatteryHistEntry(cursor, internMap));
         final Map<Long, Map<String, BatteryHistEntry>> resultMap = new ArrayMap();
         for (final BatteryHistEntry entry : batteryHistEntryList) {
             final long timestamp = entry.mTimestamp;
