@@ -140,6 +140,13 @@ public class CodecListPreferenceController extends AbstractBluetoothPreferenceCo
             return;
         }
 
+        final BluetoothCodecType currentCodecType = currentCodecConfig.getExtendedCodecType();
+        if (currentCodecType == null) {
+            Log.e(TAG, "updateState: currentCodecType is null");
+            setupDefaultListPreference();
+            return;
+        }
+
         final Map<Long, String> codecMap = new TreeMap<>();
         final List<BluetoothCodecConfig> codecConfigs =
                 codecStatus.getCodecsSelectableCapabilities();
@@ -163,18 +170,12 @@ public class CodecListPreferenceController extends AbstractBluetoothPreferenceCo
 
         String selectedCodecId = null;
         String selectedLabel = null;
-        if (currentCodecConfig != null) {
-            BluetoothCodecType currentCodecType = currentCodecConfig.getExtendedCodecType();
-            if (codecMap.containsKey(currentCodecType.getCodecId())) {
-                selectedCodecId = String.valueOf(currentCodecType.getCodecId());
-                selectedLabel = currentCodecType.getCodecName();
-                Log.d(
-                        TAG,
-                        "updateState: Selecting codec: "
-                                + selectedLabel
-                                + ", id: "
-                                + selectedCodecId);
-            }
+        if (codecMap.containsKey(currentCodecType.getCodecId())) {
+            selectedCodecId = String.valueOf(currentCodecType.getCodecId());
+            selectedLabel = currentCodecType.getCodecName();
+            Log.d(
+                    TAG,
+                    "updateState: Selecting codec: " + selectedLabel + ", id: " + selectedCodecId);
         }
         setupListPreference(labels, codecIds, selectedLabel, selectedCodecId);
     }

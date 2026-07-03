@@ -425,6 +425,24 @@ public class CodecListPreferenceControllerTest {
     }
 
     @Test
+    public void updateState_whenCurrentCodecTypeIsNull_shouldSetDefaultPreference() {
+        BluetoothCodecConfig codecConfigWithNullType =
+                spy(new BluetoothCodecConfig.Builder().build());
+        when(codecConfigWithNullType.getExtendedCodecType()).thenReturn(null);
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(codecConfigWithNullType)
+                        .setCodecsSelectableCapabilities(mCodecConfigs)
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+        mController.updateState(mPreference);
+        assertThat(mPreference.getValue()).isNull();
+        assertThat(mPreference.getSummary()).isNull();
+        assertThat(mPreference.isEnabled()).isFalse();
+    }
+
+    @Test
     public void onHDAudioEnabled_whenListPreferenceIsNull_shouldNotCrash() {
         mController.mListPreference = null;
         mController.onHDAudioEnabled(true);
