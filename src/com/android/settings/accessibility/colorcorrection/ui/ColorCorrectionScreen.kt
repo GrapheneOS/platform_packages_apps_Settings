@@ -21,6 +21,7 @@ import android.content.Context
 import android.content.Intent
 import android.provider.Settings
 import android.provider.Settings.ACTION_COLOR_CORRECTION_SETTINGS
+import android.view.View
 import androidx.fragment.app.Fragment
 import androidx.viewpager.widget.ViewPager
 import com.android.graphics.surfaceflinger.flags.Flags
@@ -161,21 +162,17 @@ class ColorCorrectionScreen :
             val fragment = context.lifecycleOwner as? ToggleDaltonizerPreferenceFragment
             fragment?.let { frag ->
                 if (ColorCorrectionPreviewHelper.shouldUseStickyHeader(context)) {
-                    val headerView = frag.setPinnedHeaderView(R.layout.color_correction_preview)
-                    val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
-                    if (viewPager != null) {
-                        var controller = controllerRef?.get()
-                        if (controller == null || controller.viewPager != viewPager) {
-                            controller?.destroy()
-                            controller =
-                                ColorCorrectionPreviewHelper(context) { peeking ->
-                                        setPeeking(context, peeking)
-                                    }
-                                    .setup(headerView)
-                            controllerRef = WeakReference(controller)
-                        } else {
-                            controller.update()
-                        }
+                    val fragmentView = frag.view ?: return@let
+                    val existingPager = fragmentView.findViewById<ViewPager>(R.id.preview_pager)
+                    val controller = controllerRef?.get()
+                    if (existingPager == null) {
+                        val headerView = frag.setPinnedHeaderView(R.layout.color_correction_preview)
+                        setupPreviewController(context, headerView)
+                    } else if (controller == null || controller.viewPager != existingPager) {
+                        val headerView = (existingPager.parent as? View) ?: fragmentView
+                        setupPreviewController(context, headerView)
+                    } else {
+                        controller.update()
                     }
                 } else {
                     val inlinePref =
@@ -193,6 +190,18 @@ class ColorCorrectionScreen :
         if (Flags.improveColorCorrectionNonDesktop()) {
             setPeeking(context, false)
         }
+    }
+
+    private fun setupPreviewController(
+        context: Context,
+        headerView: View,
+    ): PreviewPagerController? {
+        controllerRef?.get()?.destroy()
+        val controller =
+            ColorCorrectionPreviewHelper(context) { peeking -> setPeeking(context, peeking) }
+                .setup(headerView)
+        controllerRef = WeakReference(controller)
+        return controller
     }
 
     /**

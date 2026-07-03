@@ -102,6 +102,30 @@ class ColorCorrectionPreviewHelperTest {
     }
 
     @Test
+    fun setup_adapterHasPageTitles_andViewsHaveContentDescription() {
+        helper.setup(headerView)
+        val adapter = viewPager.adapter!!
+
+        assertThat(adapter.getPageTitle(0))
+            .isEqualTo(context.getString(R.string.color_correction_preview_photo_title))
+        assertThat(adapter.getPageTitle(1))
+            .isEqualTo(context.getString(R.string.color_correction_preview_map_title))
+        assertThat(adapter.getPageTitle(2))
+            .isEqualTo(context.getString(R.string.color_correction_preview_email_title))
+
+        val photoView = adapter.instantiateItem(viewPager, 0) as View
+        val mapView = adapter.instantiateItem(viewPager, 1) as View
+        val emailView = adapter.instantiateItem(viewPager, 2) as View
+
+        assertThat(photoView.contentDescription)
+            .isEqualTo(context.getString(R.string.color_correction_preview_photo_title))
+        assertThat(mapView.contentDescription)
+            .isEqualTo(context.getString(R.string.color_correction_preview_map_title))
+        assertThat(emailView.contentDescription)
+            .isEqualTo(context.getString(R.string.color_correction_preview_email_title))
+    }
+
+    @Test
     fun setup_initialPageIsZero_leftButtonIsInvisible_rightButtonIsVisible() {
         helper.setup(headerView)
 
