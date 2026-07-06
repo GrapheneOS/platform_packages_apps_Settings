@@ -51,6 +51,7 @@ import com.android.settings.print.PrintRepository.PrintServiceDisplayInfo
 import com.android.settings.print.PrintSettingsFragment.EXTRA_CHECKED
 import com.android.settings.print.PrintSettingsFragment.EXTRA_SERVICE_COMPONENT_NAME
 import com.android.settings.print.PrintSettingsFragment.EXTRA_TITLE
+import com.android.settings.utils.DesktopSettingsUtils
 import com.android.settingslib.spa.framework.common.SettingsPageProvider
 import com.android.settingslib.spa.framework.compose.rememberContext
 import com.android.settingslib.spa.framework.compose.rememberDrawablePainter
@@ -70,8 +71,14 @@ object PrintSettingsPageProvider : SettingsPageProvider {
 
     @Composable
     override fun Page(arguments: Bundle?) {
-        RegularScaffold(title = stringResource(R.string.print_settings)) {
-            val context = LocalContext.current
+        val context = LocalContext.current
+        val titleResId =
+            if (DesktopSettingsUtils.shouldMovePrintSettingsToDeviceAccessories(context)) {
+                R.string.print_settings_accessories
+            } else {
+                R.string.print_settings
+            }
+        RegularScaffold(title = stringResource(titleResId)) {
             val printRepository = remember(context) { PrintRepository(context) }
             UserProfilePager { PrintServices(printRepository) }
         }
@@ -143,7 +150,7 @@ object PrintSettingsPageProvider : SettingsPageProvider {
                     bundleOf(
                         EXTRA_CHECKED to displayInfo.isEnabled,
                         EXTRA_TITLE to displayInfo.title,
-                        EXTRA_SERVICE_COMPONENT_NAME to displayInfo.componentName
+                        EXTRA_SERVICE_COMPONENT_NAME to displayInfo.componentName,
                     )
                 )
                 setSourceMetricsCategory(SettingsEnums.PRINT_SETTINGS)
@@ -155,7 +162,7 @@ object PrintSettingsPageProvider : SettingsPageProvider {
     fun AddPrintService(
         searchUriFlow: Flow<String> = rememberContext { context ->
             context.settingsSecureStringFlow(Settings.Secure.PRINT_SERVICE_SEARCH_URI)
-        },
+        }
     ) {
         val context = LocalContext.current
         val searchUri by searchUriFlow.collectAsStateWithLifecycle("")

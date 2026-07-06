@@ -53,9 +53,8 @@ class DeviceDashboardFragmentTest {
     @Test
     fun preferenceScreen_shouldBeInflated() {
         assertThat(fragment.preferenceScreen).isNotNull()
-        assertThat(fragment.preferenceScreen.title).isEqualTo(
-            fragment.context?.getString(R.string.device_dashboard_title)
-        )
+        assertThat(fragment.preferenceScreen.title)
+            .isEqualTo(fragment.context?.getString(R.string.device_dashboard_title))
     }
 
     @Test
@@ -68,8 +67,10 @@ class DeviceDashboardFragmentTest {
         val displayPreference = fragment.findPreference<Preference>("device_dashboard_display")
         assertThat(displayPreference).isNotNull()
         assertThat(displayPreference?.fragment).isEqualTo("com.android.settings.DisplaySettings")
-        assertThat(displayPreference?.title).isEqualTo(fragment.context?.getString(R.string.display_settings))
-        assertThat(displayPreference?.summary).isEqualTo(fragment.context?.getString(R.string.device_display_dashboard_summary))
+        assertThat(displayPreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.display_settings))
+        assertThat(displayPreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.device_display_dashboard_summary))
         val icon = displayPreference?.icon
         assertThat(Shadows.shadowOf(icon).createdFromResId)
             .isEqualTo(R.drawable.ic_settings_tv_displays)
@@ -79,9 +80,12 @@ class DeviceDashboardFragmentTest {
     fun soundPreference_shouldBeConfiguredCorrectly() {
         val soundPreference = fragment.findPreference<Preference>("device_dashboard_sound")
         assertThat(soundPreference).isNotNull()
-        assertThat(soundPreference?.fragment).isEqualTo("com.android.settings.notification.SoundSettings")
-        assertThat(soundPreference?.title).isEqualTo(fragment.context?.getString(R.string.sound_settings))
-        assertThat(soundPreference?.summary).isEqualTo(fragment.context?.getString(R.string.device_sound_dashboard_summary))
+        assertThat(soundPreference?.fragment)
+            .isEqualTo("com.android.settings.notification.SoundSettings")
+        assertThat(soundPreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.sound_settings))
+        assertThat(soundPreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.device_sound_dashboard_summary))
         val icon = soundPreference?.icon
         assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_mic)
     }
@@ -93,20 +97,27 @@ class DeviceDashboardFragmentTest {
 
         val keyboardPreference = fragment.findPreference<Preference>("keyboard_settings")
         assertThat(keyboardPreference).isNotNull()
-        assertThat(keyboardPreference?.fragment).isEqualTo("com.android.settings.inputmethod.KeyboardSettings")
-        assertThat(keyboardPreference?.title).isEqualTo(fragment.context?.getString(R.string.keyboard_settings))
-        assertThat(keyboardPreference?.summary).isEqualTo(fragment.context?.getString(R.string.device_keyboard_settings_summary))
+        assertThat(keyboardPreference?.fragment)
+            .isEqualTo("com.android.settings.inputmethod.KeyboardSettings")
+        assertThat(keyboardPreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.keyboard_settings))
+        assertThat(keyboardPreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.device_keyboard_settings_summary))
         val icon = keyboardPreference?.icon
-        assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_keyboards)
+        assertThat(Shadows.shadowOf(icon).createdFromResId)
+            .isEqualTo(R.drawable.ic_settings_keyboards)
     }
 
     @Test
     fun mousePreference_shouldBeConfiguredCorrectly() {
         val mousePreference = fragment.findPreference<Preference>("mouse_settings")
         assertThat(mousePreference).isNotNull()
-        assertThat(mousePreference?.fragment).isEqualTo("com.android.settings.inputmethod.MouseSettingFragment")
-        assertThat(mousePreference?.title).isEqualTo(fragment.context?.getString(R.string.mouse_settings))
-        assertThat(mousePreference?.summary).isEqualTo(fragment.context?.getString(R.string.device_mouse_settings_summary))
+        assertThat(mousePreference?.fragment)
+            .isEqualTo("com.android.settings.inputmethod.MouseSettingFragment")
+        assertThat(mousePreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.mouse_settings))
+        assertThat(mousePreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.device_mouse_settings_summary))
         val icon = mousePreference?.icon
         assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_mouse)
     }
@@ -115,29 +126,38 @@ class DeviceDashboardFragmentTest {
     fun trackpadPreference_shouldBeConfiguredCorrectly() {
         val trackpadPreference = fragment.findPreference<Preference>("trackpad_settings")
         assertThat(trackpadPreference).isNotNull()
-        assertThat(trackpadPreference?.fragment).isEqualTo("com.android.settings.inputmethod.TouchpadAndMouseSettings")
-        assertThat(trackpadPreference?.title).isEqualTo(fragment.context?.getString(R.string.trackpad_settings))
-        assertThat(trackpadPreference?.summary).isEqualTo(fragment.context?.getString(R.string.device_trackpad_settings_summary))
+        assertThat(trackpadPreference?.fragment)
+            .isEqualTo("com.android.settings.inputmethod.TouchpadAndMouseSettings")
+        assertThat(trackpadPreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.trackpad_settings))
+        assertThat(trackpadPreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.device_trackpad_settings_summary))
         val icon = trackpadPreference?.icon
-        assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_touchpad_mouse)
+        assertThat(Shadows.shadowOf(icon).createdFromResId)
+            .isEqualTo(R.drawable.ic_settings_touchpad_mouse)
     }
 
     @Test
     fun touchpadPreference_shouldBeConfiguredCorrectly() {
         val touchpadPreference = fragment.findPreference<Preference>("touchpad_settings")
         assertThat(touchpadPreference).isNotNull()
-        assertThat(touchpadPreference?.fragment).isEqualTo("com.android.settings.inputmethod.TouchpadSettingFragment")
-        assertThat(touchpadPreference?.title).isEqualTo(fragment.context?.getString(R.string.trackpad_settings))
-        assertThat(touchpadPreference?.summary).isEqualTo(fragment.context?.getString(R.string.device_trackpad_settings_summary))
+        assertThat(touchpadPreference?.fragment)
+            .isEqualTo("com.android.settings.inputmethod.TouchpadSettingFragment")
+        assertThat(touchpadPreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.trackpad_settings))
+        assertThat(touchpadPreference?.summary)
+            .isEqualTo(fragment.context?.getString(R.string.device_trackpad_settings_summary))
         val icon = touchpadPreference?.icon
-        assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_touchpad_mouse)
+        assertThat(Shadows.shadowOf(icon).createdFromResId)
+            .isEqualTo(R.drawable.ic_settings_touchpad_mouse)
     }
 
     @Test
     fun getXmlResourcesToIndex_enabled_returnsResId() {
         ShadowDesktopSettingsUtils.setShouldShow(true)
 
-        val result = DeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(context, true)
+        val result =
+            DeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(context, true)
 
         assertThat(result).hasSize(1)
         assertThat(result[0].xmlResId).isEqualTo(R.xml.device_dashboard_fragment)
@@ -147,7 +167,8 @@ class DeviceDashboardFragmentTest {
     fun getXmlResourcesToIndex_disabled_returnsEmpty() {
         ShadowDesktopSettingsUtils.setShouldShow(false)
 
-        val result = DeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(context, true)
+        val result =
+            DeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(context, true)
 
         assertThat(result).isEmpty()
     }
@@ -157,10 +178,12 @@ class DeviceDashboardFragmentTest {
         ShadowDesktopSettingsUtils.setShouldShow(true)
 
         val provider = DeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER
-        val result = ReflectionHelpers.callInstanceMethod<Boolean>(
-            provider, "isPageSearchEnabled",
-            ReflectionHelpers.ClassParameter(Context::class.java, context)
-        )
+        val result =
+            ReflectionHelpers.callInstanceMethod<Boolean>(
+                provider,
+                "isPageSearchEnabled",
+                ReflectionHelpers.ClassParameter(Context::class.java, context),
+            )
         assertThat(result).isTrue()
     }
 
@@ -169,10 +192,24 @@ class DeviceDashboardFragmentTest {
         ShadowDesktopSettingsUtils.setShouldShow(false)
 
         val provider = DeviceDashboardFragment.SEARCH_INDEX_DATA_PROVIDER
-        val result = ReflectionHelpers.callInstanceMethod<Boolean>(
-            provider, "isPageSearchEnabled",
-            ReflectionHelpers.ClassParameter(Context::class.java, context)
-        )
+        val result =
+            ReflectionHelpers.callInstanceMethod<Boolean>(
+                provider,
+                "isPageSearchEnabled",
+                ReflectionHelpers.ClassParameter(Context::class.java, context),
+            )
         assertThat(result).isFalse()
+    }
+
+    @Test
+    fun printPreference_shouldBeConfiguredCorrectly() {
+        val printPreference = fragment.findPreference<Preference>("device_dashboard_print")
+        assertThat(printPreference).isNotNull()
+        assertThat(printPreference?.fragment)
+            .isEqualTo("com.android.settings.print.PrintSettingsFragment")
+        assertThat(printPreference?.title)
+            .isEqualTo(fragment.context?.getString(R.string.print_settings_accessories))
+        val icon = printPreference?.icon
+        assertThat(Shadows.shadowOf(icon).createdFromResId).isEqualTo(R.drawable.ic_settings_print)
     }
 }
