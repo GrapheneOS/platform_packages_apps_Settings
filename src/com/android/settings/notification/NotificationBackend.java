@@ -176,7 +176,7 @@ public class NotificationBackend {
             boolean systemBlockable = !row.systemApp || (row.systemApp && row.banned);
             return systemBlockable && !row.lockedImportance;
         } catch (PackageManager.NameNotFoundException e) {
-            e.printStackTrace();
+            Log.e(TAG, "Package name not found", e);
         }
         return false;
     }
@@ -487,7 +487,7 @@ public class NotificationBackend {
             events = sUsageStatsManager.queryEventsForPackageForUser(
                     startTime, now, appRow.userId, appRow.pkg, context.getPackageName());
         } catch (RemoteException e) {
-            e.printStackTrace();
+            Log.e(TAG, "Error querying usage events", e);
         }
         recordAggregatedUsageEvents(events, appRow);
     }

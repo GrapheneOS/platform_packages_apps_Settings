@@ -26,6 +26,7 @@ import android.content.DialogInterface;
 import android.net.wifi.WifiManager;
 import android.os.Bundle;
 import android.text.Editable;
+import android.util.Log;
 import android.widget.EditText;
 
 import androidx.appcompat.app.AlertDialog;
@@ -141,8 +142,7 @@ public class WifiAPITest extends SettingsPreferenceFragment implements
                     try {
                         netid = Integer.parseInt(value.toString());
                     } catch (NumberFormatException e) {
-                        // Invalid netid
-                        e.printStackTrace();
+                        Log.e(TAG, "Invalid netid", e);
                         return;
                     }
                     mWifiManager.disableNetwork(netid);
@@ -167,8 +167,7 @@ public class WifiAPITest extends SettingsPreferenceFragment implements
                     try {
                         netid = Integer.parseInt(value.toString());
                     } catch (NumberFormatException e) {
-                        // Invalid netid
-                        e.printStackTrace();
+                        Log.e(TAG, "Invalid netid", e);
                         return;
                     }
                     mWifiManager.enableNetwork(netid, false);

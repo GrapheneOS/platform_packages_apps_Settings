@@ -28,6 +28,7 @@ import android.os.Bundle;
 import android.os.RemoteException;
 import android.os.ServiceManager;
 import android.util.ArraySet;
+import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
@@ -257,7 +258,7 @@ public class PlatformCompatDashboard extends DashboardFragment {
                         new CompatibilityChangeConfig(new ChangeConfig(enabled, disabled));
                 getPlatformCompat().setOverrides(overrides, mSelectedApp);
             } catch (RemoteException e) {
-                e.printStackTrace();
+                Log.e(TAG, "Error setting compatibility overrides", e);
                 return false;
             }
             return true;
