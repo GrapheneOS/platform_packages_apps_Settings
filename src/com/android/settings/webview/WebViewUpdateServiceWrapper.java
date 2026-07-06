@@ -21,9 +21,7 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.util.Log;
-import android.webkit.IWebViewUpdateService;
 import android.webkit.UserPackage;
-import android.webkit.WebViewFactory;
 import android.webkit.WebViewProviderInfo;
 import android.webkit.WebViewUpdateManager;
 import android.widget.Toast;
@@ -44,11 +42,7 @@ public class WebViewUpdateServiceWrapper {
      */
     public PackageInfo getCurrentWebViewPackage() {
         try {
-            if (android.webkit.Flags.updateServiceIpcWrapper()) {
-                return WebViewUpdateManager.getInstance().getCurrentWebViewPackage();
-            } else {
-                return WebViewFactory.getUpdateService().getCurrentWebViewPackage();
-            }
+            return WebViewUpdateManager.getInstance().getCurrentWebViewPackage();
         } catch (Exception e) {
             Log.e(TAG, e.toString());
         }
@@ -63,12 +57,8 @@ public class WebViewUpdateServiceWrapper {
     public List<ApplicationInfo> getValidWebViewApplicationInfos(Context context) {
         WebViewProviderInfo[] providers = new WebViewProviderInfo[0];
         try {
-            if (android.webkit.Flags.updateServiceIpcWrapper()) {
-                providers = context.getSystemService(WebViewUpdateManager.class)
-                        .getValidWebViewPackages();
-            } else {
-                providers = WebViewFactory.getUpdateService().getValidWebViewPackages();
-            }
+            providers = context.getSystemService(WebViewUpdateManager.class)
+                    .getValidWebViewPackages();
         } catch (Exception e) {
         }
         List<ApplicationInfo> pkgs = new ArrayList<>();
@@ -89,13 +79,8 @@ public class WebViewUpdateServiceWrapper {
      */
     public boolean setWebViewProvider(String packageName) {
         try {
-            if (android.webkit.Flags.updateServiceIpcWrapper()) {
-                return packageName.equals(
-                        WebViewUpdateManager.getInstance().changeProviderAndSetting(packageName));
-            } else {
-                return packageName.equals(
-                        WebViewFactory.getUpdateService().changeProviderAndSetting(packageName));
-            }
+            return packageName.equals(
+                    WebViewUpdateManager.getInstance().changeProviderAndSetting(packageName));
         } catch (Exception e) {
             Log.e(TAG, "Exception when trying to change provider to " + packageName, e);
         }
@@ -128,16 +113,9 @@ public class WebViewUpdateServiceWrapper {
     public String getDefaultWebViewPackageName() {
         WebViewProviderInfo provider = null;
         try {
-            if (android.webkit.Flags.updateServiceIpcWrapper()) {
-                WebViewUpdateManager manager = WebViewUpdateManager.getInstance();
-                if (manager != null) {
-                    provider = manager.getDefaultWebViewPackage();
-                }
-            } else {
-                IWebViewUpdateService service = WebViewFactory.getUpdateService();
-                if (service != null) {
-                    provider = service.getDefaultWebViewPackage();
-                }
+            WebViewUpdateManager manager = WebViewUpdateManager.getInstance();
+            if (manager != null) {
+                provider = manager.getDefaultWebViewPackage();
             }
         } catch (Exception e) {
             Log.e(TAG, "Exception when trying to fetch default WebView package Name", e);
