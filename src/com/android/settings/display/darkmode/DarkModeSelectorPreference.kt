@@ -22,7 +22,6 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.preference.Preference
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.spa.SpaActivity.Companion.startSpaActivity
 import com.android.settings.spa.accessibility.ForceDarkAppExceptionsPageProvider
 import com.android.settingslib.datastore.KeyValueStore
@@ -148,25 +147,23 @@ open class ExpandedDarkModeSelectorPreference(
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
-        if (Flags.enableEdtAppExceptions()) {
-            val selectorWithWidgetPreference = preference as SelectorWithWidgetPreference
-            selectorWithWidgetPreference.setExtraWidgetOnClickListener(this)
-            selectorWithWidgetPreference.setExtraWidgetContentDescription(
-                preference.context.getString(
-                    R.string.accessibility_expanded_dark_theme_exceptions_gear_content_description
-                )
+        val selectorWithWidgetPreference = preference as SelectorWithWidgetPreference
+        selectorWithWidgetPreference.setExtraWidgetOnClickListener(this)
+        selectorWithWidgetPreference.setExtraWidgetContentDescription(
+            preference.context.getString(
+                R.string.accessibility_expanded_dark_theme_exceptions_gear_content_description
             )
-            selectorWithWidgetPreference.setExtraWidgetOnBindConsumer({ widget ->
-                ViewCompat.replaceAccessibilityAction(
-                    widget,
-                    AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_CLICK,
-                    preference.context.getString(
-                        R.string.accessibility_expanded_dark_theme_exceptions_gear_hint
-                    ),
-                    null,
-                )
-            })
-        }
+        )
+        selectorWithWidgetPreference.setExtraWidgetOnBindConsumer({ widget ->
+            ViewCompat.replaceAccessibilityAction(
+                widget,
+                AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_CLICK,
+                preference.context.getString(
+                    R.string.accessibility_expanded_dark_theme_exceptions_gear_hint
+                ),
+                null,
+            )
+        })
     }
 
     override val sensitivityLevel: Int
