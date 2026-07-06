@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Nettbrettet slår av mobildata når det har nådd grensen du har angitt.\n\nSiden databruken måles av nettbrettet, og operatøren din kan beregne bruken annerledes, kan det være lurt å angi en konservativ grense."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Mobildata slås av når du har brukt mengden du har angitt som grense.\n\nSiden databruken måles av telefonen og operatøren din kan beregne bruken annerledes, kan det være lurt å angi en lav grense."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Enheten din deaktiverer mobildata så snart den når grensen du har angitt.\n\nSiden databruk måles av enheten din, og operatøren din kan beregne bruken annerledes, kan det være lurt å angi en moderat grense."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Del enheten din ved å legge til nye brukere. Hver bruker har et personlig område på enheten din for blant annet egendefinerte startskjermer, kontoer, apper og innstillinger."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Del nettbrettet ditt ved å legge til nye brukere. Hver bruker har et personlig område på nettbrettet ditt for blant annet egendefinerte startskjermer, kontoer, apper og innstillinger."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Del telefonen din ved å legge til nye brukere. Hver bruker har et personlig område på telefonen din for blant annet egendefinerte startskjermer, kontoer, apper og innstillinger."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Del enheten din ved å legge til nye brukere. Hver bruker har et personlig område på enheten din for blant annet egendefinerte startskjermer, kontoer, apper og innstillinger."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Bare eieren av nettbrettet kan administrere brukere."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Bare eieren av telefonen kan administrere brukere."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Bare eieren av enheten kan administrere brukere."</string>

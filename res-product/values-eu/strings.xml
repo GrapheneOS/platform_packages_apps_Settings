@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Zehaztu duzun mugara iristean, tabletak desaktibatu egingo du datu-konexioa.\n\nZentzuzko muga bat ezartzea gomendatzen dizugu, datu-erabilera tabletak neurtuko duelako eta litekeena delako operadoreak datuak bestela neurtzea."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Zehaztu duzun mugara iristean, telefonoak desaktibatu egingo du datu-konexioa.\n\nZentzuzko muga bat ezartzea gomendatzen dizugu, datu-erabilera telefonoak neurtuko duelako eta litekeena delako operadoreak datuak bestela neurtzea."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Zehaztu duzun mugara iristean, gailuak desaktibatu egingo du datu-konexioa.\n\nZentzuzko muga bat ezartzea gomendatzen dizugu, datu-erabilera gailuak neurtuko duelako eta litekeena delako operadoreak bestela neurtzea."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Gailua partekatzeko, gehitu beste erabiltzaile batzuk. Bakoitzak bere eremu pertsonala izango du gailuan; horrela, orri nagusi, kontu, aplikazio eta bestelako gauza pertsonalizatu batzuk izango ditu."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Tableta partekatzeko, gehitu beste erabiltzaile batzuk. Bakoitzak bere eremu pertsonala izango du gailuan; horrela, orri nagusi, kontu, aplikazio eta bestelako gauza pertsonalizatu batzuk izango ditu."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Telefonoa partekatzeko, gehitu beste erabiltzaile batzuk. Bakoitzak bere eremu pertsonala izango du gailuan; horrela, orri nagusi, kontu, aplikazio eta bestelako gauza pertsonalizatu batzuk izango ditu."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Gailua partekatzeko, gehitu beste erabiltzaile batzuk. Bakoitzak bere eremu pertsonala izango du gailuan; horrela, orri nagusi, kontu, aplikazio eta bestelako gauza pertsonalizatu batzuk izango ditu."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Tabletaren jabeak baino ezin ditu erabiltzaileak kudeatu."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Telefonoaren jabeak baino ezin ditu erabiltzaileak kudeatu."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Gailuaren jabeak baino ezin ditu kudeatu erabiltzaileak."</string>

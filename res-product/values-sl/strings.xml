@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Tablični računalnik bo izklopil prenos podatkov v mobilnih omrežjih, ko bo dosežena nastavljena omejitev.\n\nKer količino prenesenih podatkov meri tablični računalnik, operater pa jo morda drugače, priporočamo, da nastavite nekoliko manjšo omejitev."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Telefon bo izklopil prenos podatkov v mobilnih omrežjih, ko bo dosežena nastavljena omejitev.\n\nKer količino prenesenih podatkov meri telefon, operater pa jo morda meri drugače, priporočamo, da nastavite nekoliko manjšo omejitev."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Naprava bo izklopila prenos podatkov v mobilnih omrežjih, ko bo dosežena nastavljena omejitev.\n\nKer količino prenesenih podatkov meri naprava, operater pa jo morda meri drugače, priporočamo, da nastavite nekoliko manjšo omejitev."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Dodajte nove uporabnike, ki bodo lahko souporabljali vašo napravo. Vsak uporabnik ima v napravi svoj osebni prostor za začetne zaslone po meri, račune, aplikacije, nastavitve in drugo."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Dodajte nove uporabnike, ki bodo lahko souporabljali vaš tablični računalnik. Vsak uporabnik ima v tabličnem računalniku svoj osebni prostor za začetne zaslone po meri, račune, aplikacije, nastavitve in drugo."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Dodajte nove uporabnike, ki bodo lahko souporabljali vaš telefon. Vsak uporabnik ima v telefonu svoj osebni prostor za začetne zaslone po meri, račune, aplikacije, nastavitve in drugo."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Dodajte nove uporabnike, ki bodo lahko souporabljali vašo napravo. Vsak uporabnik ima v napravi svoj osebni prostor za začetne zaslone po meri, račune, aplikacije, nastavitve in drugo."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Uporabnike lahko upravlja samo lastnik tabličnega računalnika."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Uporabnike lahko upravlja samo lastnik telefona."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Uporabnike lahko upravlja samo lastnik naprave."</string>

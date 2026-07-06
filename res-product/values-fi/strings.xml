@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Tabletin mobiilidata poistetaan käytöstä, kun määritetty raja saavutetaan.\n\nTabletti mittaa tiedonsiirron. Operaattorisi voi kuitenkin käyttää eri mittaustapaa, joten suosittelemme määrittämään rajan todellista ylärajaa alemmaksi."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Puhelimen mobiilidata menee pois päältä, kun määritetty raja saavutetaan.\n\nPuhelin mittaa datan käyttöä. Operaattorisi voi kuitenkin käyttää eri mittaustapaa, joten suosittelemme määrittämään rajan todellista ylärajaa alemmaksi."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Laitteen mobiilidata laitetaan pois päältä, kun asetettu raja saavutetaan.\n\nLaite mittaa datan käytön. Operaattorisi voi kuitenkin käyttää eri mittaustapaa, joten suosittelemme asettamaan rajan todellista ylärajaa alemmaksi."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Jaa laitteesi lisäämällä uusia käyttäjiä. Kullakin käyttäjällä on laitteella oma tila räätälöityjä aloitusnäyttöjä, tilejä, sovelluksia, asetuksia ja muita tietoja varten."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Jaa tablettisi lisäämällä uusia käyttäjiä. Kullakin käyttäjällä on laitteella oma tila räätälöityjä aloitusnäyttöjä, tilejä, sovelluksia, asetuksia ja muita tietoja varten."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Jaa puhelimesi lisäämällä uusia käyttäjiä. Kullakin käyttäjällä on laitteella oma tila räätälöityjä aloitusnäyttöjä, tilejä, sovelluksia, asetuksia ja muita tietoja varten."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Jaa laitteesi lisäämällä uusia käyttäjiä. Kullakin käyttäjällä on laitteella oma tila räätälöityjä aloitusnäyttöjä, tilejä, sovelluksia, asetuksia ja muita tietoja varten."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Vain tablet-laitteen omistaja voi hallita käyttäjiä."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Vain puhelimen omistaja voi hallita käyttäjiä."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Vain laitteen omistaja voi hallita käyttäjiä."</string>

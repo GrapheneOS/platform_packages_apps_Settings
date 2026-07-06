@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"آپ کا ٹیبلیٹ آپ کی مقرر کردہ حد کو پہنچ جانے پر موبائل ڈیٹا کو آف کردے گا۔\n\nچونکہ ڈیٹا کے استعمال کی پیمائش آپ کے ٹیبلیٹ کے ذریعے کی جاتی ہے اور آپ کا کیریئر استعمال کا حساب مختلف طریقے سے کرسکتا ہے لہذا ایک محتاط حد مقرر کرنے پر غور کریں۔"</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"آپ کا فون آپ کی مقرر کردہ حد کو پہنچ جانے پر موبائل ڈیٹا کو آف کردے گا۔\n\nچونکہ ڈیٹا کے استعمال کی پیمائش آپ کے فون کے ذریعے کی جاتی ہے اور آپ کا کیریئر استعمال کا حساب مختلف طریقے سے کرسکتا ہے لہذا ایک محتاط حد مقرر کرنے پر غور کریں۔"</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"آپ کا آلہ آپ کی مقرر کردہ حد کو پہنچ جانے پر موبائل ڈیٹا کو آف کر دے گا۔\n\nچونکہ ڈیٹا کے استعمال کی پیمائش آپ کے آلہ کے ذریعے کی جاتی ہے اور آپ کا کیریئر استعمال کا حساب مختلف طریقے سے کر سکتا ہے لہذا ایک محتاط حد مقرر کرنے پر غور کریں۔"</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"نئے صارفین کو شامل کر کے اپنے آلہ کا اشتراک کریں۔ حسب ضرورت ہوم اسکرینز، اکاؤنٹس، ایپس اور ترتیبات وغیرہ کے لیے آپ کے آلہ پر ہر صارف کے لیے ذاتی جگہ ہوتی ہے۔"</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"نئے صارفین کو شامل کر کے اپنے ٹیبلیٹ کا اشتراک کریں۔ حسب ضرورت ہوم اسکرینز، اکاؤنٹس، ایپس اور ترتیبات وغیرہ کے لیے آپ کے ٹیبلیٹ پر ہر صارف کے لیے ذاتی جگہ ہوتی ہے۔"</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"نئے صارفین کو شامل کر کے اپنے فون کا اشتراک کریں۔ حسب ضرورت ہوم اسکرینز، اکاؤنٹس، ایپس اور ترتیبات وغیرہ کے لیے آپ کے فون پر ہر صارف کے لیے ذاتی جگہ ہوتی ہے۔"</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"نئے صارفین کو شامل کر کے اپنے آلہ کا اشتراک کریں۔ حسب ضرورت ہوم اسکرینز، اکاؤنٹس، ایپس اور ترتیبات وغیرہ کے لیے آپ کے آلہ پر ہر صارف کے لیے ذاتی جگہ ہوتی ہے۔"</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"صرف ٹیبلٹ کا مالک صارفین کا نظم کر سکتا ہے۔"</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"صرف فون کا مالک صارفین کا نظم کر سکتا ہے۔"</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"صرف آلہ کا مالک صارفین کا نظم کر سکتا ہے۔"</string>

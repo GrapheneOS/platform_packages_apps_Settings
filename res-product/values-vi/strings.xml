@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Máy tính bảng của bạn sẽ tắt dữ liệu di động khi đạt đến giới hạn bạn đặt.\n\nDo việc sử dụng dữ liệu được máy tính bảng của bạn tính và nhà cung cấp dịch vụ có thể tính mức sử dụng khác nhau nên hãy xem xét việc đặt giới hạn vừa phải."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Điện thoại sẽ tắt dữ liệu di động khi đạt đến hạn mức mà bạn đã đặt.\n\nMức sử dụng dữ liệu do điện thoại tính toán, nhà mạng có thể có cách tính khác. Vì vậy, hãy cân nhắc đặt hạn mức dữ liệu ở mức hợp lý."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Thiết bị của bạn sẽ tắt dữ liệu di động sau khi đã đạt đến giới hạn mà bạn đặt.\n\nVì mức sử dụng dữ liệu được đo bằng thiết bị của bạn và nhà mạng có thể tính toán mức sử dụng theo cách khác nên hãy xem xét đặt một hạn mức vừa phải."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Chia sẻ thiết bị của bạn bằng cách thêm người dùng mới. Mỗi người dùng sẽ có một không gian cá nhân trên thiết bị dành cho các mục như màn hình chính tuỳ chỉnh, tài khoản, ứng dụng, chế độ cài đặt, v.v."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Chia sẻ máy tính bảng của bạn bằng cách thêm người dùng mới. Mỗi người dùng sẽ có một không gian cá nhân trên máy tính bảng dành cho các mục như màn hình chính tuỳ chỉnh, tài khoản, ứng dụng, chế độ cài đặt, v.v."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Chia sẻ điện thoại của bạn bằng cách thêm người dùng mới. Mỗi người dùng sẽ có một không gian cá nhân trên điện thoại dành cho các mục như màn hình chính tuỳ chỉnh, tài khoản, ứng dụng, chế độ cài đặt, v.v."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Chia sẻ thiết bị của bạn bằng cách thêm người dùng mới. Mỗi người dùng sẽ có một không gian cá nhân trên thiết bị dành cho các mục như màn hình chính tuỳ chỉnh, tài khoản, ứng dụng, chế độ cài đặt, v.v."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Chỉ chủ sở hữu máy tính bảng mới có thể quản lý người dùng."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Chỉ chủ sở hữu điện thoại mới có thể quản lý người dùng."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Chỉ chủ sở hữu thiết bị mới có thể quản lý người dùng."</string>
