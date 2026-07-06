@@ -20,7 +20,10 @@ import static androidx.lifecycle.Lifecycle.Event.ON_START;
 import static androidx.lifecycle.Lifecycle.Event.ON_STOP;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.UNSUPPORTED_ON_DEVICE;
+import static com.android.settings.print.PrintSettingPreferenceController.KEY_DEVICE_DASHBOARD_PRINT;
+import static com.android.settings.print.PrintSettingPreferenceController.KEY_PRINTING_SETTINGS;
 
 import static com.google.common.truth.Truth.assertThat;
 
@@ -43,6 +46,7 @@ import android.printservice.PrintServiceInfo;
 import androidx.lifecycle.LifecycleOwner;
 
 import com.android.settings.R;
+import com.android.settings.testutils.shadow.ShadowDesktopSettingsUtils;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
 import com.android.settingslib.RestrictedPreference;
 import com.android.settingslib.core.lifecycle.Lifecycle;
@@ -63,7 +67,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = {ShadowThreadUtils.class})
+@Config(shadows = {ShadowThreadUtils.class, ShadowDesktopSettingsUtils.class})
 public class PrintSettingsPreferenceControllerTest {
 
     @Mock
@@ -224,5 +228,49 @@ public class PrintSettingsPreferenceControllerTest {
                 .thenReturn(true);
 
         assertThat(mController.getAvailabilityStatus()).isEqualTo(UNSUPPORTED_ON_DEVICE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_connectedDevice_movePrintingTrue_returnsUnavailable() {
+        mController = new PrintSettingPreferenceController(mContext, KEY_PRINTING_SETTINGS);
+        ReflectionHelpers.setField(mController, "mPackageManager", mPackageManager);
+        ReflectionHelpers.setField(mController, "mPrintManager", mPrintManager);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PRINTING)).thenReturn(true);
+        ShadowDesktopSettingsUtils.setShouldMovePrint(true);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_connectedDevice_movePrintingFalse_returnsAvailable() {
+        mController = new PrintSettingPreferenceController(mContext, KEY_PRINTING_SETTINGS);
+        ReflectionHelpers.setField(mController, "mPackageManager", mPackageManager);
+        ReflectionHelpers.setField(mController, "mPrintManager", mPrintManager);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PRINTING)).thenReturn(true);
+        ShadowDesktopSettingsUtils.setShouldMovePrint(false);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_deviceDashboard_movePrintingTrue_returnsAvailable() {
+        mController = new PrintSettingPreferenceController(mContext, KEY_DEVICE_DASHBOARD_PRINT);
+        ReflectionHelpers.setField(mController, "mPackageManager", mPackageManager);
+        ReflectionHelpers.setField(mController, "mPrintManager", mPrintManager);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PRINTING)).thenReturn(true);
+        ShadowDesktopSettingsUtils.setShouldMovePrint(true);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    public void getAvailabilityStatus_deviceDashboard_movePrintingFalse_returnsUnavailable() {
+        mController = new PrintSettingPreferenceController(mContext, KEY_DEVICE_DASHBOARD_PRINT);
+        ReflectionHelpers.setField(mController, "mPackageManager", mPackageManager);
+        ReflectionHelpers.setField(mController, "mPrintManager", mPrintManager);
+        when(mPackageManager.hasSystemFeature(PackageManager.FEATURE_PRINTING)).thenReturn(true);
+        ShadowDesktopSettingsUtils.setShouldMovePrint(false);
+
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 }
