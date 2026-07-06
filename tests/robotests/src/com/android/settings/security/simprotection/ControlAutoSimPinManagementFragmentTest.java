@@ -362,7 +362,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // 2. Enter new PIN
@@ -372,7 +374,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // 3. Confirm new PIN
@@ -382,7 +386,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_confirm))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify success toast
@@ -411,7 +417,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("12"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Should display invalid PIN hint and remain on current PIN step
@@ -445,19 +453,25 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_confirm))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Reverts back to Enter Current PIN, displaying incorrect PIN warning with
@@ -489,19 +503,25 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_confirm))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Dialog should dismiss immediately because SIM is blocked
@@ -528,20 +548,26 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Mismatched confirmation
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("3333"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_confirm))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Remains on Confirm step showing mismatch hint
@@ -611,7 +637,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Assert radio state changed to manual
@@ -687,7 +715,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify enrollment succeeded and displays the generated PIN dialog
@@ -849,7 +879,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
@@ -864,7 +896,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111")); // correct PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify radio state changed to manual
@@ -905,7 +939,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
@@ -920,7 +956,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111")); // correct PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify generated PIN dialog is shown
@@ -1016,7 +1054,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Toggle turns off, sub-preferences hidden
@@ -1055,7 +1095,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify generated PIN dialog
@@ -1095,7 +1137,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Assert Main Toggle is checked and switches to manual mode
@@ -1169,7 +1213,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
@@ -1183,7 +1229,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111")); // correct PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify generated PIN dialog
@@ -1228,7 +1276,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
@@ -1243,7 +1293,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111")); // correct PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Assert Main Toggle is checked and switches to manual mode
@@ -1281,7 +1333,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
@@ -1296,7 +1350,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111")); // correct PIN
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Verify main toggle is unchecked, and other elements are hidden

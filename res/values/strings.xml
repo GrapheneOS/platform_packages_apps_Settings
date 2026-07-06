@@ -3585,6 +3585,10 @@
     <string name="sim_pin_enable_failed">Can\'t turn on SIM lock</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_ok">OK</string>
+    <!-- SIM PIN dialog, generic continue button [CHAR LIMIT=40] -->
+    <string name="sim_enter_continue">Continue</string>
+    <!-- SIM PIN dialog, generic confirm button [CHAR LIMIT=40] -->
+    <string name="sim_enter_confirm">Confirm</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_cancel">Cancel</string>
     <!-- Dialog showing the generated SIM PIN, text for the button to save the PIN to the password manager. [CHAR LIMIT=40] -->
@@ -3628,12 +3632,12 @@
     <string name="sim_protection_mode_manually_managed">Require PIN to use phone</string>
     <!-- Automatic SIM card lock protection screen, preference summary when there is no lockscreen so the feature cannot be turned on. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
-    <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=40] -->
-    <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM lock</string>
+    <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
+    <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM protection</string>
     <!-- Enrollment into automatic SIM PIN management dialog or manual SIM PIN, text. [CHAR LIMIT=NONE] -->
     <string name="provide_current_sim_pin">Enter your current SIM PIN to continue</string>
     <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=40] -->
-    <string name="turn_off_manual_sim_pin_title">Enter PIN to turn off SIM lock</string>
+    <string name="turn_off_manual_sim_pin_title">Enter PIN to turn off SIM protection</string>
     <!-- Enrollment into automatic SIM PIN management dialog, button for using carrier default PIN. [CHAR LIMIT=25] -->
     <string name="use_carrier_default_pin">Use carrier default</string>
     <!-- Protecting SIM card via PIN, enrolling into automatic or manual management. [CHAR LIMIT=NONE] -->
@@ -3653,15 +3657,22 @@
     <!-- Dialog for confirming the SIM PIN, title. [CHAR LIMIT=NONE] -->
     <string name="confirm_new_sim_pin_title">Re-enter your SIM PIN</string>
     <!-- Error message shown to the user if the confirmed PIN does not match the new PIN entered. [CHAR LIMIT=NONE] -->
-    <string name="confirm_new_sim_pin_after_mismatch">PINs do not match. Confirm the new SIM PIN.</string>
+    <string name="confirm_new_sim_pin_after_mismatch">PINs don\u2019t match</string>
     <!-- Error message shown to the user if the current PIN provided is wrong. [CHAR LIMIT=NONE] -->
     <string name="enter_current_sim_pin_after_mismatch">{count, plural,
         =1 {Wrong PIN. # attempt left.}
         other {Wrong PIN. # attempts left.}
         }
     </string>
-    <!-- Accessibility hint - tell the user they should be entering a SIM card PIN. [CHAR LIMIT=NONE] -->
-    <string name="enter_current_sim_pin_hint">Enter the SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be entering their SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="enter_current_sim_pin_hint">Enter your SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="enter_new_sim_pin_hint">Enter your new SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be re-entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="confirm_enter_new_sim_pin_hint">Re-enter your new SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be entering their SIM card PIN when changing it. [CHAR LIMIT=NONE] -->
+    <string name="enter_current_sim_pin_hint_when_changing">Enter your current SIM PIN</string>
+
     <!-- The title for the first SIM card slot preference. [CHAR LIMIT=NONE] -->
     <string name="first_sim_card_slot_title">First SIM card slot</string>
     <!-- The title for the second SIM card slot preference. [CHAR LIMIT=NONE] -->
@@ -16200,7 +16211,7 @@
     <!-- Title for SIM security category [CHAR LIMIT=30] -->
     <string name="sim_security_category_title">SIM security</string>
     <!-- Summary for SIM protection preference under SIM security category [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_preference_summary">You can require a PIN to unlock your SIM when it\u2019s removed from this device</string>
+    <string name="sim_protection_preference_summary">Protect your SIM by requiring a PIN to unlock it when it\u2019s removed from this device</string>
 
     <!-- 3 Button Order Options start -->
     <string name="button_order_option_back_home_recents">Back, Home, Recents.</string>
