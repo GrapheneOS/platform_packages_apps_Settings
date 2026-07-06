@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Настройте способ разблокировки экрана"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Для дополнительной безопасности установите на этом устройстве PIN-код, графический ключ или пароль."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Для дополнительной защиты установите на этом устройстве PIN-код или пароль."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Для безопасности установите на этом устройстве PIN-код, графический ключ или пароль."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Для безопасности установите на этом устройстве PIN-код или пароль."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Настроить разблокировку экрана"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Настройте блокировку экрана"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Для дополнительной безопасности установите PIN-код, графический ключ или пароль."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Для дополнительной защиты установите на этом устройстве PIN-код или пароль."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Настройте фейсконтроль или отпечаток пальца"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"В целях безопасности установите разблокировку с помощью фейсконтроля или по отпечатку пальца."</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Настроить разблокировку с помощью фейсконтроля"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Настроить разблокировку по отпечатку пальца"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Настройте фейсконтроль или отпечаток пальца"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Настройте разблокировку по отпечатку пальца"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"В целях безопасности установите разблокировку по отпечатку пальца."</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Настройте фейсконтроль"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"В целях безопасности установите разблокировку с помощью фейсконтроля."</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Настроить"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Добавьте отпечаток пальца для разблокировки"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Разблокировка экрана"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Способ разблокировки экрана"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Забыли пароль?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Забыли графический ключ?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Забыли PIN-код?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Введите PIN-код, чтобы продолжить"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Введите пароль, чтобы продолжить"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Введите графический ключ, чтобы подтвердить свою личность."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Введите PIN-код, чтобы подтвердить свою личность."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Введите пароль, чтобы подтвердить свою личность."</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Администрирование устройства"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"После того как вы активируете это приложение администратора, приложение \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" сможет выполнять следующие действия:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> будет использоваться для отслеживания этого устройства и управления им. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> сможет изменять настройки родительского контроля, например блокировать приложения и ограничивать доступ к контенту."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"Приложение \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" будет помогать управлять этим устройством и получит доступ к настройкам родительского контроля, таким как использование приложений и устройства, блокировка приложений и ограничения на контент."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g>_0 будет использоваться для отслеживания этого устройства и управления им."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Приложение администратора активно и разрешает приложению \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" выполнять следующие операции:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Включить менеджер профилей?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Управление с помощью ИИ"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Строка состояния"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Управление значками системы и уведомлений в строке состояния"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Цифровой помощник"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Показывать значок агента-помощника в строке состояния"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Разрешить агенту-помощнику показывать ход выполнения задач и обновления в строке состояния"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Все"</string>
@@ -4770,22 +4758,26 @@
     <string name="system_alert_window_settings" msgid="6458633954424862521">"Поверх других приложений"</string>
     <string name="permit_draw_overlay" msgid="4468994037192804075">"Показывать поверх других приложений"</string>
     <string name="allow_overlay_description" msgid="1607235723669496298">"Элементы интерфейса будут показываться поверх других окон. Это приложение сможет получать данные о ваших нажатиях, а также менять то, что показано на экране."</string>
-    <string name="media_routing_control_title" msgid="6402800638960066807">"Смена источника вывода медиа"</string>
-    <string name="allow_media_routing_control" msgid="4907036637509360616">"Разрешить управление источником вывода медиа"</string>
+    <string name="media_routing_control_title" msgid="6402800638960066807">"Смена устройства вывода для мультимедиа"</string>
+    <string name="allow_media_routing_control" msgid="4907036637509360616">"Разрешить управление устройством вывода для мультимедиа"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Разрешить этому приложению управление тем, на каком из подключенных устройств будет воспроизводиться аудио и видео из других приложений. Приложение получит доступ к списку подключенных устройств, таких как наушники и колонки, и сможет устанавливать устройство вывода, на котором будет транслироваться аудио и видео."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Доступ ко всем файлам"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Управление аудио помощника"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"помощник, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Разрешить управление аудио помощника"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Разрешить этому приложению управлять аудиозаписями разговоров с помощником на этом устройстве"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Разрешить доступ к управлению всеми файлами"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Приложение сможет читать, изменять и удалять все файлы на этом устройстве и любых подключенных носителях. Доступ к файлам будет осуществляться без дополнительного уведомления."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Приложения, имеющие доступ ко всем файлам"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Автоматические действия"</string>
-    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Разрешить цифровым помощникам просматривать содержимое экрана и взаимодействовать с ним, чтобы помогать вам выполнять задачи"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Если приложение выбрано в качестве цифрового помощника по умолчанию, оно может просматривать содержимое экрана и взаимодействовать с ним в приложениях, где вы разрешили помогать вам выполнять задачи."</string>
+    <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Разрешить цифровым помощникам просматривать контент на экране и взаимодействовать с ним, чтобы помогать вам выполнять задачи"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Если приложение выбрано в качестве цифрового помощника по умолчанию, оно может просматривать контент на экране и взаимодействовать с ним в приложениях, где вы разрешили помогать вам выполнять задачи."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Цифровой помощник по умолчанию"</string>
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Другие цифровые помощники"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Цифровые помощники"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"У вас нет приложений, которые могут использовать автоматические действия."</string>
-    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Сервис \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" может просматривать содержимое экрана и взаимодействовать с ним в приложениях, где вы разрешили помогать вам выполнять задачи."</string>
-    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Если сервис \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" выбран помощником по умолчанию, он может просматривать содержимое экрана и взаимодействовать с ним в приложениях, где вы разрешили помогать вам выполнять задачи."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"Сервис \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" может просматривать контент на экране и взаимодействовать с ним в приложениях, где вы разрешили помогать вам выполнять задачи."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Если сервис \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" выбран в качестве цифрового помощника по умолчанию, он может просматривать контент на экране и взаимодействовать с ним в приложениях, где вы разрешили помогать вам выполнять задачи."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Здесь показаны приложения, для которых вы выбрали &lt;strong&gt;Разрешать всегда&lt;/strong&gt;. В списке нет приложений, для которых указан вариант &lt;strong&gt;Только в этот раз&lt;/strong&gt; или запрещен доступ."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Даже когда вы удалите приложения на этом экране, сервис \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" сможет работать с ними, если они подключены к сервису \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" другими способами."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Даже если вы выберете вариант &lt;strong&gt;Спрашивать каждый раз&lt;/strong&gt; или &lt;strong&gt;Запретить&lt;/strong&gt;, сервис \"<xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>\" все равно сможет взаимодействовать с приложением, если оно подключено с сервисом \"<xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>\" другими способами."</string>
@@ -4805,7 +4797,7 @@
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Разрешать всегда"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Запретить"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"Использование автоматических действий в приложении \"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>\"."</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Разрешить сервису \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" просматривать содержимое экрана и взаимодействовать с ним в приложении \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\", чтобы помогать вам выполнять задачи."</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"Разрешить сервису \"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>\" просматривать контент на экране и взаимодействовать с ним в приложении \"<xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>\", чтобы помогать вам выполнять задачи."</string>
     <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"Даже если вы выберете &lt;strong&gt;Спрашивать каждый раз&lt;/strong&gt; или &lt;strong&gt;Запретить&lt;/strong&gt;, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> все равно сможет взаимодействовать с этим приложением, если оно и <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> связаны другими способами."</string>
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 приложение разрешено всегда}one{# приложение разрешено всегда}few{# приложения разрешено всегда}many{# приложений разрешено всегда}other{# приложения разрешено всегда}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{Разрешено в 1 приложении}one{Разрешено в # приложении}few{Разрешено в # приложениях}many{Разрешено в # приложениях}other{Разрешено в # приложения}}"</string>
@@ -5801,7 +5793,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Требовать разблокировку экрана для доступа к быстрым настройкам"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Чтобы никто не мог изменять настройки Wi-Fi, Bluetooth, мобильного интернета и режима полета без вашего разрешения, для использования этих функций понадобится разблокировать устройство."</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Чтобы никто не мог изменять настройки Wi-Fi, Bluetooth, мобильного интернета и режима полета без вашего разрешения, для доступа к ним понадобится разблокировать устройство."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Общайтесь с помощью текста во время звонка"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6518,8 +6510,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Вы можете установить PIN-код для разблокировки SIM-карты при ее извлечении"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Назад, Главный экран, Недавнее."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Недавнее, Главный экран, Назад."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматическая разблокировка недоступна"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Чтобы использовать автоматическую разблокировку SIM-карты, включите блокировку экрана. Вы по-прежнему можете настроить ручную разблокировку SIM-карты для усиления защиты."</string>
 </resources>

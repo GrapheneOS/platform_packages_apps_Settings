@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"ضبط قفل للشاشة"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"لمزيد من الأمان، عليك ضبط رقم تعريف شخصي أو نقش أو كلمة مرور لهذا الجهاز."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"لمزيد من الأمان، عليك ضبط رقم تعريف شخصي أو كلمة مرور لهذا الجهاز."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"لحمايتك، عليك ضبط رقم تعريف شخصي أو نقش أو كلمة مرور لهذا الجهاز."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"لحمايتك، عليك ضبط رقم تعريف شخصي أو كلمة مرور لهذا الجهاز."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"ضبط قفل الشاشة"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"ضبط قفل للشاشة"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"لمزيد من الأمان، عليك ضبط رقم تعريف شخصي أو نقش أو كلمة مرور لهذا الجهاز."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"لمزيد من الأمان، عليك ضبط رقم تعريف شخصي أو كلمة مرور لهذا الجهاز."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"ضبط \"الوجه\" أو \"بصمة الإصبع\""</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"للحفاظ على أمانك، يُرجى ضبط بصمة الوجه أو الإصبع لفتح قفل هذا الجهاز"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"ضبط ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"ضبط ميزة \"فتح الجهاز ببصمة الإصبع\""</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"ضبط ميزتَي \"فتح الجهاز ببصمة الوجه\" أو \"فتح الجهاز ببصمة الإصبع\""</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"ضبط ميزة \"فتح الجهاز ببصمة الإصبع\""</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"للحفاظ على أمانك، يُرجى ضبط بصمة إصبع لفتح قفل هذا الجهاز"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"إعداد ميزة \"فتح الجهاز ببصمة الوجه\""</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"للحفاظ على أمانك، يُرجى ضبط بصمة وجه لفتح قفل هذا الجهاز"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"إعداد"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"إضافة بصمة الإصبع لإلغاء القفل"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"اختيار قفل الشاشة"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"اختَر قفل شاشة"</string>
@@ -1873,7 +1861,7 @@
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"غير مسموح بتغييرات رصد المنطقة الزمنية للموقع الجغرافي."</string>
     <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"إذا كان الموقع الجغرافي لجهازك متاحًا، قد يتم استخدامه لضبط المنطقة الزمنية"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"الإشعارات"</string>
-    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"الفئة العامة"</string>
+    <string name="time_zone_notifications_category_title" msgid="673306221965428960">"الإعدادات العامة"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"تلقّي إشعارات عند تغيير الوقت تلقائيًا"</string>
     <string name="time_zone_change_notifications_toggle_title" msgid="1043535997768918630">"تغيير المنطقة الزمنية"</string>
     <string name="time_zone_change_notifications_toggle_summary" msgid="3262043415408639456">"تلقّي إشعار عند تعديل المنطقة الزمنية تلقائيًا"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"هل نسيت كلمة المرور؟"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"هل نسيت النقش؟"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"هل نسيت رقم التعريف الشخصي؟"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"يُرجى إدخال رقم التعريف الشخصي للمتابعة"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"يُرجى إدخال كلمة المرور للمتابعة"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"يتم تأكيد هويتك من خلال النقش"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"يتم تأكيد هويتك من خلال رقم التعريف الشخصي"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"يتم تأكيد هويتك من خلال كلمة المرور"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"مشرف الجهاز"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"سيؤدي تفعيل تطبيق المشرف إلى السماح لـ \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" بتنفيذ العمليات التالية:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"سيدير التطبيق \"<xliff:g id="APP_NAME_0">%1$s</xliff:g>\" هذا الجهاز ويراقبه. \n\nوسيكون بإمكان \"<xliff:g id="APP_NAME_1">%1$s</xliff:g>\" إدارة إعدادات أدوات رقابة الأهل، مثل حظر التطبيقات وقيود المحتوى."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"سيساعد تطبيق \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" في إدارة هذا الجهاز وسيكون بإمكانه الوصول إلى إعدادات أدوات رقابة الأهل، مثل مدة استخدام التطبيقات والجهاز وحظر التطبيقات وقيود المحتوى"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"سيدير التطبيق <xliff:g id="APP_NAME">%1$s</xliff:g> هذا الجهاز ويراقبه."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"تطبيق المشرف نشط ويسمح لـ \"<xliff:g id="APP_NAME">%1$s</xliff:g>\" بتنفيذ العمليات التالية:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"هل تريد تفعيل مدير الملف الشخصي؟"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"إدارة الإشعارات باستخدام الذكاء الاصطناعي"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"شريط الحالة"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"التحكّم في رموز النظام والإشعارات في شريط الحالة"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"المساعد الرقمي"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"عرض الوكيل المساعِد في شريط الحالة"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"السماح للوكيل المساعِد بعرض مستوى تقدّم المهام والتحديثات في شريط الحالة"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"الكل"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"السماح للتطبيق بتبديل جهاز إخراج الوسائط"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"يؤدي تفعيل هذا الإعداد إلى السماح لهذا التطبيق باختيار واحد من الأجهزة المتصلة لتشغيل الصوت أو الفيديو من تطبيقات أخرى. في حال تفعيل الإعداد، يمكن لهذا التطبيق الوصول إلى قائمة بالأجهزة المتاحة، مثل سمّاعات الرأس ومكبّرات الصوت، ثم اختيار جهاز إخراج لتشغيل الصوت أو الفيديو أو بثّهما."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"الوصول إلى كل الملفات"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"السماح بالوصول إلى كل الملفات لإدارتها"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"يسمح هذا الإعداد لهذا التطبيق بقراءة كل الملفات وتعديلها وحذفها من هذا الجهاز أو أي وحدات تخزين متصلة. في حال تفعيله، يمكن أن يصل التطبيق إلى الملفات بدون إعلامك بذلك."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"يمكن الوصول إلى كل الملفات"</string>
@@ -6520,8 +6516,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"‏يمكنك طلب إدخال رقم تعريف شخصي لفتح قفل شريحة SIM عند إزالتها من هذا الجهاز"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"رجوع، الشاشة الرئيسية، الأحدث"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"الأحدث، الشاشة الرئيسية، رجوع"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ميزة \"فتح القفل تلقائيًا\" غير متاحة"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏يجب إعداد قفل الشاشة لاستخدام ميزة \"حماية شريحة SIM\" مع ميزة \"فتح القفل تلقائيًا\". وسيظل بإمكانك استخدام ميزة \"فتح القفل يدويًا\" لحماية شريحة SIM."</string>
 </resources>

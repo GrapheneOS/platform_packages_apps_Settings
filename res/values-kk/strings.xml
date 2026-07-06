@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Экран құлпын орнатыңыз"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Қауіпсіздікті күшейту үшін бұл құрылғыға PIN кодын, өрнек немесе құпия сөз орнатыңыз."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Қауіпсіздікті арттыру үшін бұл құрылғыға PIN кодын, өрнекті немесе құпия сөзді орнатыңыз."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Қауіпсіздікті күшейту үшін осы құрылғы үшін PIN кодын, өрнекті немесе құпия сөзді орнатыңыз."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Қауіпсіздікті күшейту үшін осы құрылғы үшін PIN кодын немесе құпия сөзді орнатыңыз."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Экран құлпын орнату"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Экран құлпын орнатыңыз"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Қауіпсіздікті күшейту үшін бұл құрылғыға PIN кодын, өрнек немесе құпия сөз орнатыңыз."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Қауіпсіздікті арттыру үшін бұл құрылғыға PIN кодын, өрнекті немесе құпия сөзді орнатыңыз."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Бет үлгісін немесе саусақ ізін орнату"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Қауіпсіздікті күшейту үшін осы құрылғы құлпын ашу үшін бет үлгісін немесе саусақ ізін орнатыңыз."</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Бет тану функциясын орнату"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Саусақ ізімен ашу функциясын орнату"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Бет тану немесе саусақ ізімен ашу функциясын реттеу"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Саусақ ізімен ашуды реттеу"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Қауіпсіздікті күшейту үшін осы құрылғы құлпын ашуға арналған саусақ ізін орнатыңыз."</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Бетпен құлып ашу функциясын реттеу"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Қауіпсіздікті күшейту үшін осы құрылғы құлпын ашуға арналған бет үлгісін орнатыңыз."</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Реттеу"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Құлыпты ашу үшін саусақ ізін енгізіңіз"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Экран құлпын таңдау"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Экран құлпын таңдаңыз"</string>
@@ -818,7 +806,7 @@
     <string name="face_unlock_set_unlock_password" msgid="5874950853246424756">"Құпия сөз • бет тану"</string>
     <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"Саусақ ізімен ашу немесе бет тану функцияларынсыз жалғастыру"</string>
     <string name="unlock_set_unlock_mode_off" msgid="4632139864722236359">"Жоқ"</string>
-    <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"Экран құлпын ашу әдісін қосыңыз."</string>
+    <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"Экран құлпын ашу әдісін қосу"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"PIN кодың, құпия сөзді немесе сырғытуды қосу"</string>
     <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"Экранды сырғыту"</string>
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Өрнек"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Құпия сөзді ұмытып қалдыңыз ба?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Өрнекті қалдыңыз ба?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN кодын ұмытып қалдыңыз ба?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Жалғастыру үшін PIN кодын енгізіңіз"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Жалғастыру үшін құпия сөзді енгізіңіз"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Өрнек арқылы жеке басыңызды растай аласыз."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN коды арқылы жеке басыңызды растай аласыз."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Құпия сөз арқылы жеке басыңызды растай аласыз."</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Құрылғы әкімшісі"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Бұл әкімші қолданбасын қосу <xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасына келесі әрекеттерді орындауға рұқсат береді:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Бұл құрылғыны <xliff:g id="APP_NAME_0">%1$s</xliff:g> қолданбасы басқарады және бақылайды. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> қолданбаны блоктау және контент шектеулері сияқты ата-ана бақылауы параметрлерін басқара алады."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасы осы құрылғыны басқаруға көмектеседі және қолданба мен құрылғыны пайдалану, қолданбаны блоктау және контент шектеулері сияқты ата-ана бақылауы параметрлерін пайдалана алады."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Сіздің құрылғыңызды <xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасы басқарады және бақылайды."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Бұл әкімші қолданбасы қосылған және <xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасына келесі әрекеттерді орындауға рұқсат береді:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Профильдер реттегішін белсендіру керек пе?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Жасанды интеллект көмегімен басқару"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Күй жолағы"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Күй жолағындағы жүйе және хабарландыру белгішелерін басқару элементтері"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Цифрлық көмекші"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Күй жолағында Assistant агентін көрсету"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Assistant агентіне күй жолағында тапсырманың орындалу барысы мен жаңалықтарды көрсетуге рұқсат беру"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Барлығы"</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Қолданбаға мультимедиа шығысын ауыстыруға рұқсат беру"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Осы қолданбаның жалғанған құрылғының қайсысы басқа қолданбалардан аудионы не бейнені ойната алатынын таңдауына рұқсат беріңіз. Егер рұқсат берсеңіз, қолданба құлақаспаптар мен динамиктер сияқты қолжетімді құрылғылар тізімін ашып, қай шығару құрылғысы аудионы не бейнені трансляциялауға пайдаланылатынын таңдай алады."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Барлық файлды пайдалану"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Көмекшінің аудиосын басқару"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"көмекші, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Көмекшінің аудиосын басқаруға рұқсат беру"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Бұл қолданбаға осы құрылғыдағы көмекшінің аудиосын басқаруға рұқсат беру"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Барлық файлды пайдалануға рұқсат беру"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Қолданбаға осы құрылғыдағы немесе жалғанған сыртқы жад құрылғыларындағы барлық файлды оқуға, өзгертуге немесе жоюға рұқсат береді. Егер осы рұқсат берілсе, қолданба файлдарды сіздің келісіміңізсіз пайдалана алады."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Барлық файлды пайдалана алатын қолданбалар"</string>
@@ -6516,8 +6508,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"SIM картасы осы құрылғыдан шығарылған кезде, оның құлпын ашу үшін PIN кодын талап етуге болады."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Артқа, Негізгі бет, Соңғы қолданылғандар."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Соңғы қолданылғандар, Негізгі бет, Артқа."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Құлыпты автоматты түрде ашу қолжетімді емес"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM картасын қорғау функциясын автоматты түрде құлыпты ашу функциясымен бірге пайдалану үшін экран құлпы қажет. SIM картаңызды қорғау үшін қолмен құлыптауды әлі де пайдалана аласыз."</string>
 </resources>

@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"הגדרה של נעילת מסך"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"כדי לשפר את האבטחה ניתן להגדיר קוד אימות, קו פתיחת נעילה או סיסמה למכשיר הזה."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"כדי לשפר את האבטחה, צריך להגדיר קוד סודי או סיסמה למכשיר הזה."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"מטעמי האבטחה, צריך להגדיר למכשיר הזה קוד סודי, קו פתיחת נעילה או סיסמה."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"מטעמי האבטחה, צריך להגדיר קוד סודי או סיסמה למכשיר הזה."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"הגדרה של נעילת מסך"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"הגדרת נעילת מסך"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"כדי לשפר את האבטחה ניתן להגדיר קוד אימות, קו פתיחת נעילה או סיסמה למכשיר הזה."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"כדי לשפר את האבטחה, צריך להגדיר קוד סודי או סיסמה למכשיר הזה."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"הגדרה של זיהוי הפנים או טביעת אצבע"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"מטעמי אבטחה, עליך להגדיר זיהוי פנים או טביעת אצבע כדי לפתוח את הנעילה של המכשיר הזה"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"הגדרת פתיחה בזיהוי פנים"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"הגדרה של פתיחה בטביעת אצבע"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"הגדרה של פתיחה בזיהוי הפנים או בטביעת אצבע"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"הגדרת הפתיחה בטביעת אצבע"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"מטעמי אבטחה, צריך להגדיר טביעת אצבע כדי לפתוח את הנעילה של המכשיר הזה"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"הגדרה של פתיחה בזיהוי הפנים"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"מטעמי אבטחה, צריך להגדיר זיהוי פנים כדי לפתוח את הנעילה של המכשיר הזה"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"הגדרה"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"הוספת טביעת אצבע לביטול הנעילה"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"בחירת שיטה לפתיחת הנעילה"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"בחירת שיטה לפתיחת הנעילה"</string>
@@ -789,7 +777,7 @@
     <string name="lock_settings_screen_lock_settings_title" msgid="738577630596146754">"ההגדרות של נעילת המסך"</string>
     <string name="setup_lock_settings_options_button_label" msgid="6098297461618298505">"אפשרויות לנעילת המסך"</string>
     <string name="setup_lock_settings_options_dialog_title" msgid="7985107300517468569">"אפשרויות לנעילת המסך"</string>
-    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"הגדרת קוד אימות במקום זאת"</string>
+    <string name="setup_lock_settings_options_button_set_pin_instead" msgid="1262021829209910509">"הגדרת קוד סודי במקום זאת"</string>
     <string name="setup_lock_settings_options_button_set_password_instead" msgid="4832838839359148851">"הגדרת סיסמה במקום זאת"</string>
     <string name="setup_lock_settings_options_button_set_pattern_instead" msgid="7483479171341630733">"הגדרת קו פתיחת נעילה במקום זאת"</string>
     <string name="lock_screen_auto_pin_confirm_title" msgid="3012128112186088375">"ביטול נעילה באמצעות אישור אוטומטי"</string>
@@ -818,7 +806,7 @@
     <string name="face_unlock_set_unlock_password" msgid="5874950853246424756">"סיסמה • זיהוי פנים"</string>
     <string name="biometrics_unlock_skip_biometrics" msgid="7399882488272450182">"המשך בלי טביעת אצבע או זיהוי פנים"</string>
     <string name="unlock_set_unlock_mode_off" msgid="4632139864722236359">"ללא"</string>
-    <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"כדאי להוסיף קוד אימות, קו פתיחת נעילה, סיסמה או תנועת החלקה"</string>
+    <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"הוספת קוד אימות, קו פתיחת נעילה, סיסמה או תנועת החלקה"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"הוספה של קוד סודי, סיסמה או תנועת החלקה"</string>
     <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"החלקה"</string>
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"קו פתיחת נעילה"</string>
@@ -1554,8 +1542,8 @@
     <string name="sim_display_platform_managed_pin" msgid="8176053771370772514">"‏כרטיס ה-SIM שלך מוגן עכשיו"</string>
     <string name="sim_platform_managed_pin_value" msgid="1778406080199121771">"‏כרטיס ה-SIM שלך מוגן באמצעות הקוד הסודי <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>.\n\nתמיד אפשר לראות את הקוד הסודי בהגדרות ההגנה של כרטיס ה-SIM."</string>
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"הקוד הסודי לא התקבל"</string>
-    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏קוד אימות כרטיס ה-SIM של <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
-    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"קוד אימות: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nאסור לשתף את קוד האימות הזה עם אף אחד."</string>
+    <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"‏הקוד הסודי לכרטיס ה-SIM של <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
+    <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"הקוד הסודי: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nאסור לשתף את הקוד הזה עם אף אחד."</string>
     <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"דרישה להקליד קוד סודי כדי להשתמש בטלפון"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏הקוד הסודי של כרטיס ה-SIM מנוהל על ידי Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"דרישה להקליד קוד סודי כדי להשתמש בטלפון"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"שכחת את הסיסמה?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"שכחת את קו ביטול הנעילה?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"שכחת את קוד האימות?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"כדי להמשיך, צריך להקליד את הקוד הסודי"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"כדי להמשיך, צריך להקליד את הסיסמה"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"קו פתיחת הנעילה משמש לאימות הזהות שלך"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"קוד האימות משמש כדי לאמת את הזהות שלך"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"הסיסמה משמשת כדי לאמת את הזהות שלך"</string>
@@ -1986,8 +1976,8 @@
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"יש צורך בקו לביטול הנעילה"</string>
     <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"יש לצייר קו לביטול נעילת המסך"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"הקו לפתיחת נעילה יהיה גלוי"</string>
-    <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"פרטיות משופרת בקוד האימות"</string>
-    <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"השבתת האנימציות כשלוחצים קוד אימות"</string>
+    <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"פרטיות משופרת לקוד הסודי"</string>
+    <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"השבתת האנימציות כשלוחצים את הקוד הסודי"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"הפיכת קו ביטול הנעילה של הפרופיל לגלוי"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"רטט בעת לחיצה"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"נעילה מיידית בכפתור ההפעלה"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"מנהל המכשיר"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"הפעלת האפליקציה הזו תאפשר לאפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לבצע את הפעולות הבאות:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"המכשיר הזה ינוהל וינוטר על ידי <xliff:g id="APP_NAME_0">%1$s</xliff:g>. האפליקציה \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> תוכל לערוך את ההגדרות של אמצעי בקרת ההורים, כמו חסימת אפליקציות והגבלות תוכן."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"אפליקציית <xliff:g id="APP_NAME">%1$s</xliff:g> תוכל לעזור בניהול המכשיר הזה ותהיה לה גישה להגדרות של אמצעי בקרת ההורים, כמו שימוש באפליקציות ובמכשיר, חסימת אפליקציות והגבלות תוכן"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"מכשיר זה ינוהל וינוטר על ידי <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"האפליקציה לניהול המכשיר פעילה ומאפשרת לאפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לבצע את הפעולות הבאות:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"להפעיל את מנהל הפרופילים?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"‏ניהול באמצעות AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"שורת סטטוס"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"שליטה בסמלי המערכת וההתראות בשורת הסטטוס"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"העוזר האישי"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"הצגת סוכן עוזר אישי בשורת הסטטוס"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"מתן הרשאה לסוכן עוזר אישי להציג את התקדמות המשימה ועדכונים בשורת הסטטוס"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"הכול"</string>
@@ -4516,29 +4504,29 @@
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"מאושר"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"לא אושר"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"‏המכשיר הזה עבר את בדיקת התאימות של Android ויכול להריץ בצורה מאובטחת אפליקציות מ-Google ומחנות Play.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"‏המכשיר שלך לא תואם ל-Play Protect ויכול להיות שאין בו הגנה מפני איומי אבטחה.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"‏המכשיר שלך לא תואם ל-Play Protect ויכול להיות שהוא לא מוגן מאיומי אבטחה.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"‏מידע נוסף על אישור התאימות ל-Play Protect"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"‏מספר Build"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"תפוצה רחבה"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"לא בשימוש נרחב"</string>
-    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"‏גרסת Android במכשיר שלך נמצאת בשימוש במכשירים רבים אחרים. גרסאות build בשימוש נרחב הן בדרך כלל יותר מאובטחות.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"‏גרסת Android הספציפית שלך לא נמצאת בשימוש בהרבה מכשירים. יכול להיות שהסיבה לכך היא עדכוני תוכנה אחרונים, תוכנה בהתאמה אישית או גרסה ישנה יותר במכשיר שלך. כדי לשמור על גרסת ה-Android שלך עדכנית, צריך לעדכן את המכשיר.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"‏גרסת Android במכשיר שלך מותקנת בהרבה מכשירים אחרים. גרסאות build בשימוש נרחב הן בדרך כלל יותר מאובטחות.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"‏גרסת Android הספציפית שלך לא מותקנת בהרבה מכשירים. יכול להיות שהסיבה לכך היא עדכוני תוכנה מהזמן האחרון, תוכנה בהתאמה אישית או גרסה ישנה יותר במכשיר שלך. כדאי לך לעדכן את המכשיר לגרסה העדכנית של Android.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"‏מידע נוסף על שכיחות גרסת ה-build"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"תוכנת אתחול"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"נעולה"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"פתוחה"</string>
-    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"תוכנת אתחול נעולה מבטיחה שרק מערכת ההפעלה הרשמית והחתומה תוכל להיטען במכשיר הזה.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"תוכנת אתחול פתוחה מאפשרת להתקין גרסאות לא רשמיות של מערכות הפעלה, שעוקפות את בדיקות האבטחה שמתבצעות במהלך ההפעלה.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"כשתוכנת האתחול נעולה, זה אומר שרק מערכת ההפעלה הרשמית והחתומה יכולה להיטען במכשיר.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"תוכנת אתחול לא נעולה מאפשרת להתקין מערכת הפעלה בגרסה לא רשמית, שעוקפת את בדיקות האבטחה שמתבצעות במהלך האתחול.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"מידע נוסף על תוכנת האתחול"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"מצב ההפעלה"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"מאומתת"</string>
-    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"המצב \"הפעלה מאומתת\" מציין מערכת הפעלה רשמית שלא נערכו בה שינויים, ועוזרת למנוע שינויים לא מורשים בהגדרות שלה.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"מצב האתחול \"הפעלה מאומתת\" מצביע על מערכת הפעלה רשמית שלא נערכו בה שינויים ומונעת שינויים לא מורשים בהגדרות.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"חתימה עצמית"</string>
-    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"מצב הפעלה בחתימה עצמית מציין מערכת הפעלה שנחתמה באמצעות מפתח בהתאמה אישית ולא באמצעות המפתח הרשמי של היצרן. זה אופייני לתוכנה בהתאמה אישית שהתקנת, אבל עלול להיות מסוכן אם לא אישרת את ההתקנה באופן אישי.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"מצב אתמול בחתימה עצמית מעיד שמערכת ההפעלה נחתמה במפתח בהתאמה אישית ולא במפתח הרשמי של היצרן. זה אופייני לתוכנה בהתאמה אישית שהתקנת, אבל עלול להיות מסוכן אם לא אישרת את ההתקנה בעצמך.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"לא מאומתת"</string>
-    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"מצב הפעלה לא מאומתת מצביע על כך שתוכנת האתחול של המכשיר פתוחה. תוכנת אתחול פתוחה מאפשרת ביצוע שינויים בתוכנת המערכת ומגבירה את הסיכון לאיומי אבטחה על הנתונים.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"מצב אתחול לא מאומתת מצביע על כך שתוכנת האתחול של המכשיר לא נעולה. כשתוכנת האתחול לא נעולה, תוכנת המערכת חשופה לעריכה, וזה מסכן את הנתונים שלך.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"נכשלה"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"מצב הפעלה שנכשל מצביע על כך שהתוכנה של המכשיר שונתה או שבוצעו בה פעולות לא מורשות. יכול להיות שהמכשיר לא יופעל כרגיל או שלנתונים שלך לא תהיה הגנה בטוחה.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"מצב אתחול כושל מצביע על כך שהתוכנה של המכשיר שונתה או שובשה. יכול להיות שהמכשיר לא יופעל כרגיל או שהוא לא יוכל להגן על הנתונים שלך.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_learn_more" msgid="830110524053726258">"מידע נוסף על מצבי האתחול"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"אימות באמצעות מכשיר אחר"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"‏הגיבוב (hash) של ההפעלה המאומתת"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"מתן הרשאה לאפליקציה להחליף פלט מדיה"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"‏מתן הרשאה לאפליקציה הזו לבחור איזה מכשיר מחובר יפעיל אודיו או וידאו מאפליקציות אחרות. אם תינתן הרשאה לאפליקציה, היא תוכל לגשת לרשימה של מכשירים זמינים כמו אוזניות ורמקולים ולבחור איזה מכשיר פלט ישמש כדי לשדר אודיו או וידאו או להפעיל Cast שלהם."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"גישה לכל הקבצים"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"הרשאת גישה לניהול כל הקבצים"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"לאפליקציה הזו תהיה הרשאה לקרוא, לשנות ולמחוק את כל הקבצים במכשיר הזה או בכל אחסון שמחובר אליו. אם ההרשאה ניתנת, האפליקציה תורשה לגשת לקבצים מבלי ליידע אותך במפורש."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"יכולת גישה לכל הקבצים"</string>
@@ -5799,8 +5795,8 @@
       <item quantity="two"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"כדי להשתמש בהגדרות המהירות נדרשת פתיחת נעילה"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"‏כדי למנוע שינויים לא מורשים, צריך לפתוח את נעילת המכשיר אם רוצים להשתמש ב-Wi-Fi, ב-Bluetooth, בחבילת הגלישה ובמצב טיסה."</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"צריך לפתוח את הנעילה כדי להיכנס להגדרות המהירות"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"‏כדי למנוע שינויים לא מורשים, צריך לפתוח את נעילת המכשיר בשביל להיכנס להגדרות של ה-Wi-Fi, ה-Bluetooth, חבילת הגלישה ומצב הטיסה."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"אפשר להשתמש בטקסט כדי לתקשר במהלך שיחה"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -5998,7 +5994,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"אחר"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"שעון"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"מה סוג המכשיר?"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"בחירת סוג המכשיר הנכון עוזרת לטלפון הזה להשתמש בלוגיקה של חיבור אוטומטי"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"סימון סוג המכשיר עוזר לחיבור האוטומטי של הטלפון"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"הגבלה לקצב ההורדה ברשת"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"הגדרת הגבלה לקצב של תעבורת הנתונים הנכנסת ברוחב הפס של הרשת. ההגבלה תחול על כל הרשתות שמאפשרות חיבור לאינטרנט."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"הגדרת הגבלה לקצב ההורדה ברשת"</string>
@@ -6283,8 +6279,8 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"אין חנויות של אפליקציות שמופעלות"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"‏מסנני התוכן בחנויות האפליקציות לא זמינים כי אין חנויות אפליקציות שמופעלות במכשיר הזה. כדי להגדיר מסנני תוכן, צריך להפעיל מחדש את חנויות האפליקציות ב\"הגדרות\" &gt; \"אפליקציות\""</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"הגבלת זמן השימוש באפליקציות"</string>
-    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"הגבלת השימוש באפליקציות הוגדרה"</string>
-    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"ללא"</string>
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"הוגדרה הגבלת השימוש באפליקציות"</string>
+    <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"לא הוגדרה אף אפליקציה"</string>
     <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"חסימת אפליקציות והגדרת הגבלות"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"שם"</string>
     <string name="supervision_manage_all_apps_sort_by_recently_installed" msgid="6486254445566317831">"הותקנו לאחרונה"</string>
@@ -6306,7 +6302,7 @@
     <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"חסימת האפליקציה"</string>
     <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ביטול"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"פרטי האפליקציה"</string>
-    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"שינויים בהגדרות האפליקציה האלה יחולו רק על המכשיר הזה"</string>
+    <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"שינויים בהגדרות האפליקציה האלה יתעדכנו רק במכשיר הזה"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"אפליקציות מערכת תמיד זמינות ואי אפשר להגדיר להן מגבלות זמן או לחסום אותן"</string>
     <string name="supervision_web_content_filters_title" msgid="3653430162065686156">"מסנני תוכן מהאינטרנט"</string>
     <string name="supervision_web_content_filters_keywords" msgid="8469519676189544447">"מסנני אתרים, חסימת אתרים, מסנני דפדפן, חסימת אתרים בוטים, סינון אתרים, חסימת תוצאות חיפוש, סינון תוצאות חיפוש בוטות, הגבלות תוכן"</string>
@@ -6498,27 +6494,25 @@
     <string name="app_lock_sort_all" msgid="5855051070079773694">"הכול"</string>
     <string name="app_lock_locked_header" msgid="1308536486038625082">"נעולה"</string>
     <string name="app_lock_not_locked_header" msgid="6383279314503498265">"לא נעולה"</string>
-    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"אפשר לנעול במהירות את האפליקציות כדי למנוע גישה לא מורשית"</string>
-    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות קוד האימות"</string>
+    <string name="app_lock_settings_promo_card_title" msgid="4785014001767883098">"רוצה לנעול מהר את האפליקציות ולהתגונן מגישה לא מורשית?"</string>
+    <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות הקוד הסודי"</string>
     <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות קו פתיחת הנעילה"</string>
     <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות הסיסמה"</string>
-    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע או קוד האימות"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע או הקוד הסודי"</string>
     <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע או קו פתיחת הנעילה"</string>
     <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע או הסיסמה"</string>
-    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בזיהוי פנים או קוד האימות"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בזיהוי פנים או הקוד הסודי"</string>
     <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בזיהוי פנים או קו פתיחת הנעילה"</string>
-    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"התכונה \"נעילת אפליקציות\" מאפשרת לך לאבטח את האפליקציות באמצעות פתיחה בזיהוי פנים או הסיסמה"</string>
-    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"התכונה \"נעילת אפליקציות\" מאפשרת לך לאבטח את האפליקציות באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או קוד האימות"</string>
-    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"התכונה \"נעילת אפליקציות\" מאפשרת לך לאבטח את האפליקציות באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או קו פתיחת הנעילה"</string>
-    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"התכונה \"נעילת אפליקציות\" מאפשרת לך לאבטח את האפליקציות באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או הסיסמה"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בזיהוי פנים או הסיסמה"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או הקוד הסודי"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או קו פתיחת הנעילה"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות פתיחה בטביעת אצבע, פתיחה בזיהוי פנים או הסיסמה"</string>
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"התכונה \"נעילת אפליקציות\" מאבטחת את האפליקציות באמצעות הנתונים הביומטריים או השיטה לפתיחת הנעילה שהגדרת"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"הגדרות נעילת האפליקציה"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"‏אבטחת כרטיס ה-SIM"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"‏אפשר להגדיר דרישה לקוד אימות כדי לבטל את הנעילה של כרטיס ה-SIM כשהוא מוסר מהמכשיר הזה"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"חזרה, מסך הבית, אפליקציות אחרונות"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"אפליקציות אחרונות, מסך הבית, חזרה"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏כדי להשתמש בהגנה על כרטיס ה-SIM עם פתיחת נעילה אוטומטית, צריך להגדיר נעילת מסך. עדיין אפשר להשתמש בפתיחת נעילה ידנית כדי להגן על כרטיס ה-SIM."</string>
 </resources>

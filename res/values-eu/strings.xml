@@ -392,7 +392,7 @@
     <string name="safety_center_summary" msgid="3554867379951053869">"Aplikazioen segurtasuna, gailuaren blokeoa, baimenak"</string>
     <string name="security_settings_face_preference_summary" msgid="6675126437396914838">"Aurpegia gehitu da"</string>
     <string name="security_settings_face_preference_summary_none" msgid="523320857738436024">"Konfiguratu gabe"</string>
-    <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Gehitu aurpegi bat"</string>
+    <string name="security_settings_face_preference_summary_none_new" msgid="1963253146734002815">"Gehitu aurpegia"</string>
     <string name="security_settings_face_preference_title_new" msgid="7680231874730796331">"Aurpegia"</string>
     <string name="security_settings_face_profile_preference_title_new" msgid="685550153608106166">"Aurpegia lanerako"</string>
     <string name="private_space_face_unlock_title_new" msgid="2079622608951402509">"Aurpegia eremu pribaturako"</string>
@@ -437,7 +437,7 @@
     <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Eskatu beti berresteko"</string>
     <string name="security_settings_face_settings_remove_face_model" msgid="812920481303980846">"Ezabatu aurpegi-eredua"</string>
     <string name="security_settings_face_settings_remove_dialog_title" msgid="2899669764446232715">"Aurpegi-eredua ezabatu nahi duzu?"</string>
-    <string name="security_settings_face_add" msgid="3118249538477856897">"Gehitu aurpegi bat"</string>
+    <string name="security_settings_face_add" msgid="3118249538477856897">"Gehitu aurpegia"</string>
     <string name="security_settings_fingerprint" msgid="6387775386189204201">"Hatz-marka"</string>
     <string name="security_settings_fingerprint_title" msgid="7564944192711394896">"Hatz-markak"</string>
     <string name="security_settings_category_use_fingerprint" msgid="4273932435979772330">"Erabili hatz-marka honetarako:"</string>
@@ -446,10 +446,10 @@
     <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"Lanerako hatz-marka"</string>
     <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"Hatz-marka lanerako"</string>
     <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"Egiaztatu erregistratutako hatz-markak"</string>
-    <string name="fingerprint_add_title" msgid="1837610443487902050">"Gehitu hatz-marka bat"</string>
+    <string name="fingerprint_add_title" msgid="1837610443487902050">"Gehitu hatz-marka"</string>
     <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{1 hatz-marka gehitu da}other{# hatz-marka gehitu dira}}"</string>
     <string name="security_settings_fingerprint_preference_summary_none" msgid="1146977379031250790">"Konfiguratu gabe"</string>
-    <string name="security_settings_fingerprint_preference_summary_none_new" msgid="510376523784190149">"Gehitu hatz-marka bat"</string>
+    <string name="security_settings_fingerprint_preference_summary_none_new" msgid="510376523784190149">"Gehitu hatz-marka"</string>
     <string name="security_settings_fingerprint_enroll_introduction_title" msgid="7931650601996313070">"Konfiguratu hatz-marka"</string>
     <string name="security_settings_fingerprint_enroll_consent_introduction_title" msgid="2278592030102282364">"Eman hatz-marka bidez desblokeatzeko baimena"</string>
     <string name="security_settings_fingerprint_enroll_introduction_title_unlock_disabled" msgid="1911710308293783998">"Erabili hatz-marka"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ezarri pantailaren blokeoa"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Segurtasuna areagotzeko, ezarri PIN, eredu edo pasahitz bat gailu honetan."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Segurtasuna areagotzeko, ezarri PIN, eredu edo pasahitz bat gailu honetan."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Segurtasuna mantentzeko, ezarri PIN, eredu edo pasahitz bat gailu honetan."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Segurtasuna mantentzeko, ezarri PIN edo pasahitz bat gailu honetan."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ezarri pantailaren blokeoa"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ezarri pantaila blokeatzeko aukera bat"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Segurtasuna areagotzeko, ezarri PIN, eredu edo pasahitz bat gailu honetan."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Segurtasuna areagotzeko, ezarri PIN, eredu edo pasahitz bat gailu honetan."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Ezarri aurpegia edo hatz-marka"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Segurtasuna bermatzeko, ezarri aurpegi edo hatz-marka bat gailua desblokeatzeko"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Ezarri Aurpegi bidez desblokeatzea"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Ezarri Hatz-marka bidez desblokeatzea"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Ezarri Aurpegi edo Hatz-marka bidez desblokeatzea"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Konfiguratu Hatz-marka bidez desblokeatzea"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Segurtasuna bermatzeko, ezarri hatz-marka bat gailua desblokeatzeko"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Konfiguratu aurpegi bidez desblokeatzea"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Segurtasuna bermatzeko, ezarri aurpegi bat gailua desblokeatzeko"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Konfiguratu"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Desblokeatzeko, gehitu hatz-marka"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Aukeratu pantailaren blokeoa"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Aukeratu pantailaren blokeo bat"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Pasahitza ahaztu zaizu?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Eredua ahaztu zaizu?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PINa ahaztu zaizu?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Aurrera egiteko, idatzi PINa"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Aurrera egiteko, idatzi pasahitza"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Ereduaren bidez, zeu zarela egiaztatzen da"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PINaren bidez, zeu zarela egiaztatzen da"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Pasahitzaren bidez, zeu zarela egiaztatzen da"</string>
@@ -2172,7 +2162,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Ezarpenak"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Hizkuntza"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Erakutsi teklatu-aldatzailearen botoia"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Eman teklatu-aldagailuaren botoia nabigazio-barran erakusteko baimena idazketa-eremu bat hautatuta dagoenean"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Eman teklatu-aldatzailearen botoia nabigazio-barran erakusteko baimena idazketa-eremu bat hautatuta dagoenean"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Teklatu-aplikazioak"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> zerbitzuen hizkuntza- eta aplikazio-ezarpenak"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Gailuaren administratzailea"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Gailua administratzeko aplikazio hau aktibatzen baduzu, <xliff:g id="APP_NAME">%1$s</xliff:g> aplikazioak eragiketa hauek egiteko baimena izango du:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> arduratuko da gailua kudeatu eta kontrolatzeaz. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> aplikazioak guraso-murriztapenen ezarpenak kudeatu ahalko ditu; adibidez, aplikazioak blokeatzeko eta edukiaren murriztapenak ezartzeko aukerak."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> aplikazioak gailua kudeatzen lagunduko du, eta guraso-murriztapenen ezarpenetarako sarbidea izango du; besteak beste, aplikazioen eta gailuaren erabilerarako, aplikazioen blokeorako eta edukiaren murriztapenetarako"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> arduratuko da gailua kudeatu eta kontrolatzeaz."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Gailua administratzeko aplikazio hau aktibo dago eta eragiketa hauek egiteko baimena ematen dio <xliff:g id="APP_NAME">%1$s</xliff:g> aplikazioari:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Profil-kudeatzailea aktibatu nahi duzu?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Kudeatu AA erabilita"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Egoera-barra"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kontrolatu sistemaren eta jakinarazpenen ikonoak egoera-barran"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Laguntzaile digitala"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Erakutsi laguntza-agentea egoera-barran"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Eman zereginen garapena eta berritasunak egoera-barran erakusteko baimena laguntza-agenteari"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Guztiak"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Utzi multimedia-irteera aldatzen aplikazioari"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Eman beste aplikazioen bidez audioa edo bideoa erreproduzi dezaketen konektatutako gailuak aukeratzeko baimena aplikazioari. Baimena ematen badiozu, erabilgarri dauden gailuen (hala nola entzungailuen eta bozgorailuen) zerrenda atzitu ahal izango du aplikazioak, eta audioa edo bideoa zuzenean erreproduzitzeko edo igortzeko zein irteera-gailu erabiltzen den aukeratu."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Fitxategi guztietarako sarbidea"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Eman fitxategi guztiak kudeatzeko baimena"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Eman gailuko edo konektatutako biltegiratze-unitateetako fitxategiak irakurtzeko, aldatzeko eta ezabatzeko baimena aplikazioari. Baimena emanez gero, baliteke aplikazioak fitxategiak atzitzea zuk jakin ez arren."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Fitxategi guztiak atzi ditzake"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Gailutik kentzen denean SIMa desblokeatzeko PIN bat eska dezakezu"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atzera, Orri nagusia, Azkenaldikoak."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Azkenaldikoak, Orri nagusia, Atzera."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desblokeo automatikoa ez dago erabilgarri"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Pantailaren blokeo bat behar da SIMaren babesa desblokeo automatikoarekin erabiltzeko. SIMa babesteko, eskuz desblokeatzeko aukera erabil dezakezu, halere."</string>
 </resources>

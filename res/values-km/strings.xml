@@ -753,26 +753,16 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"កំណត់​ការចាក់​សោអេក្រង់"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ដើម្បីទទួលបានសុវត្ថិភាពបន្ថែម សូមកំណត់​កូដ PIN, លំនាំ ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ដើម្បីទទួលបានសុវត្ថិភាពបន្ថែម សូមកំណត់​កូដ PIN ឬ​ពាក្យសម្ងាត់​សម្រាប់​ឧបករណ៍នេះ។"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"កំណត់មុខ ឬស្នាមម្រាមដៃ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"ដើម្បីសុវត្ថិភាពរបស់អ្នក សូមកំណត់មុខ ឬស្នាមម្រាមដៃសម្រាប់ដោះសោឧបករណ៍នេះ"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"កំណត់ការដោះ​សោ​ដោយស្កេន​មុខ"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"កំណត់ការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"កំណត់ការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ ឬមុខ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"រៀបចំការដោះសោ​ដោយស្កេន​ស្នាមម្រាមដៃ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"ដើម្បីសុវត្ថិភាពរបស់អ្នក សូមកំណត់ស្នាមម្រាមដៃសម្រាប់ដោះសោឧបករណ៍នេះ"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"រៀបចំការដោះ​សោដោយស្កេនមុខ"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"ដើម្បីសុវត្ថិភាពរបស់អ្នក សូមកំណត់មុខសម្រាប់ដោះសោឧបករណ៍នេះ"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"រៀបចំ"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"បញ្ចូល​ស្នាម​ម្រាមដៃ​ដើម្បី​ដោះសោ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"ជ្រើស​រើសការ​ចាក់សោ​អេក្រង់"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"ជ្រើសរើសការចាក់សោអេក្រង់"</string>
@@ -1933,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"ភ្លេចពាក្យសម្ងាត់​របស់អ្នកឬ?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"ភ្លេចលំនាំ​របស់អ្នកឬ?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"ភ្លេចកូដ PIN របស់អ្នកឬ?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"បញ្ចូលកូដ PIN របស់អ្នក​ដើម្បីបន្ត"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"បញ្ចូលពាក្យសម្ងាត់​របស់អ្នកដើម្បីបន្ត"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"លំនាំរបស់អ្នកផ្ទៀងផ្ទាត់ថាជាអ្នក"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"កូដ PIN របស់អ្នកផ្ទៀងផ្ទាត់ថាជាអ្នក"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"ពាក្យសម្ងាត់របស់អ្នកផ្ទៀងផ្ទាត់ថាជាអ្នក"</string>
@@ -3298,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"អ្នកគ្រប់គ្រងឧបករណ៍"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ការបើក​ដំណើរការ​កម្មវិធី​អ្នកគ្រប់គ្រង​នេះ​នឹងអនុញ្ញាតឲ្យកម្មវិធី <xliff:g id="APP_NAME">%1$s</xliff:g> ធ្វើប្រតិបត្តិការដូចខាងក្រោម៖"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ឧបករណ៍​នេះ​នឹងត្រូវបាន​គ្រប់គ្រង និង​តាមដានដោយ <xliff:g id="APP_NAME_0">%1$s</xliff:g>។ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> នឹងអាចគ្រប់គ្រងការកំណត់ការគ្រប់គ្រងដោយមាតាបិតា ដូចជាការទប់ស្កាត់កម្មវិធី និងការរឹតបន្តឹង​ខ្លឹមសារជាដើម។"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> នឹងជួយគ្រប់គ្រងឧបករណ៍នេះ និងមានសិទ្ធិចូលប្រើការកំណត់ការគ្រប់គ្រងដោយមាតាបិតា ដូចជាការប្រើប្រាស់កម្មវិធី និងឧបករណ៍ ការទប់ស្កាត់កម្មវិធី និងការរឹតបន្តឹងខ្លឹមសារ"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ឧបករណ៍​នេះ​នឹង​ស្ថិតក្រោមការគ្រប់គ្រង និង​ការពិនិត្យតាមដាន​ដោយ <xliff:g id="APP_NAME">%1$s</xliff:g>។"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"កម្មវិធីអ្នក​គ្រប់គ្រង​នេះ​កំពុងដំណើរការ និងអនុញ្ញាតឲ្យកម្មវិធី <xliff:g id="APP_NAME">%1$s</xliff:g> ធ្វើប្រតិបត្តិការដូចខាងក្រោម៖"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"ឲ្យកម្មវិធីគ្រប់គ្រងប្រវត្តិរូបសកម្ម?"</string>
@@ -4771,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"អនុញ្ញាតឱ្យកម្មវិធីប្ដូរឧបករណ៍មេឌៀ"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"អនុញ្ញាតឱ្យកម្មវិធីនេះជ្រើសរើសថាតើឧបករណ៍​ដែលបានភ្ជាប់ណាចាក់សំឡេង ឬវីដេអូពីកម្មវិធីផ្សេងទៀត។ ប្រសិនបើអនុញ្ញាត កម្មវិធីនេះអាចចូលប្រើប្រាស់បញ្ជីឧបករណ៍ដែលអាចប្រើបាន ដូចជាកាស និងឧបករណ៍បំពងសំឡេង ព្រមទាំងជ្រើសរើសថាតើប្រើឧបករណ៍បញ្ចេញណាសម្រាប់ចាក់ ឬបញ្ជូនសំឡេង ឬវីដេអូ។"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"ចូលប្រើ​ឯកសារ​ទាំងអស់"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"អនុញ្ញាតឱ្យចូលប្រើ ដើម្បីគ្រប់គ្រងឯកសារទាំងអស់"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"អនុញ្ញាតឱ្យ​កម្មវិធី​នេះ​អាន កែសម្រួល និងលុប​ឯកសារ​ទាំងអស់​នៅលើ​ឧបករណ៍​នេះ ឬឧបករណ៍ផ្ទុកទាំងឡាយ​ដែលបានភ្ជាប់។ ប្រសិនបើ​ផ្ដល់​ការអនុញ្ញាត កម្មវិធីនេះ​អាច​ចូលប្រើ​ឯកសារ ដោយ​មិនឱ្យ​អ្នកដឹង។"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"អាច​ចូលប្រើ​ឯកសារ​ទាំងអស់​បាន"</string>
@@ -6513,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"អ្នកអាចតម្រូវឱ្យមានកូដ PIN ដើម្បីដោះសោស៊ីមរបស់អ្នក នៅពេលដកវាចេញពីឧបករណ៍នេះ"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ថយក្រោយ ទំព័រដើម ថ្មីៗ។"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ថ្មីៗ ទំព័រដើម ថយក្រោយ។"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"មិនអាចប្រើការដោះសោដោយស្វ័យប្រវត្តិបានទេ"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"តម្រូវឱ្យមានការចាក់សោអេក្រង់ ដើម្បីប្រើការការពារស៊ីមតាមរយៈការដោះសោដោយស្វ័យប្រវត្តិ។ អ្នកនៅតែអាចប្រើការដោះសោដោយផ្ទាល់ដៃ ដើម្បីការពារស៊ីមរបស់អ្នកបានដដែល។"</string>
 </resources>

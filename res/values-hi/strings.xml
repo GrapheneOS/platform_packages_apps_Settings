@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"स्क्रीन लॉक सेट करें"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"ज़्यादा सुरक्षा के लिए, इस डिवाइस पर पिन, पैटर्न या पासवर्ड सेट करें."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"ज़्यादा सुरक्षा के लिए, इस डिवाइस पर पिन या पासवर्ड सेट करें."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"अपनी सुरक्षा के लिए, इस डिवाइस पर पिन, पैटर्न या पासवर्ड सेट करें."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"अपनी सुरक्षा के लिए, इस डिवाइस पर पिन या पासवर्ड सेट करें."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"स्क्रीन लॉक सेट करें"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"स्क्रीन लॉक सेट करें"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"ज़्यादा सुरक्षा के लिए, इस डिवाइस पर पिन, पैटर्न या पासवर्ड सेट करें."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ज़्यादा सुरक्षा के लिए, इस डिवाइस पर पिन या पासवर्ड सेट करें."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"चेहरा या फ़िंगरप्रिंट रजिस्टर करें"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"अपनी सुरक्षा के लिए, इस डिवाइस को अनलॉक करने के लिए अपना चेहरा या फ़िंगरप्रिंट रजिस्टर करें"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"चेहरे से अनलॉक करने की सुविधा सेट करें"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"फ़िंगरप्रिंट अनलॉक की सुविधा सेट करें"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"चेहरे से अनलॉक करने या फ़िंगरप्रिंट अनलॉक की सुविधा सेट करें"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"फ़िंगरप्रिंट अनलॉक की सुविधा सेट अप करें"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"अपनी सुरक्षा के लिए, इस डिवाइस को अनलॉक करने के लिए फ़िंगरप्रिंट रजिस्टर करें"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"चेहरे से अनलॉक करने की सुविधा सेट अप करें"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"अपनी सुरक्षा के लिए, इस डिवाइस को अनलॉक करने के लिए अपना चेहरा रजिस्टर करें"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"सेट अप करें"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"डिवाइस अनलॉक करने लिए फ़िंगरप्रिंट जोड़ें"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"स्‍क्रीन लॉक चुनें"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"स्क्रीन लॉक चुनें"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"अपना पासवर्ड भूल गए हैं?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"अपना पैटर्न भूल गए हैं?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"पिन याद नहीं है?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"जारी रखने के लिए अपना पिन डालें"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"जारी रखने के लिए अपना पासवर्ड डालें"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"पैटर्न से आपकी पहचान की पुष्टि होती है"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"पिन से आपकी पहचान की पुष्टि होती है"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"पासवर्ड से आपकी पहचान की पुष्टि होती है"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"डिवाइस एडमिन"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"इस एडमिन ऐप्लिकेशन को चालू करने पर, <xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन ये काम कर सकेगा:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g>, इस डिवाइस काे मैनेज और ट्रैक करेगा. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>, माता-पिता के कंट्रोल की सेटिंग मैनेज कर पाएगा. जैसे, ऐप्लिकेशन ब्लॉक करना और कॉन्टेंट पर पाबंदियां लगाना."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> इस डिवाइस को मैनेज करने में मदद करेगा. साथ ही, इसे माता-पिता के कंट्रोल वाली सेटिंग का ऐक्सेस मिलेगा. इनमें ऐप्लिकेशन और डिवाइस का इस्तेमाल करने, ऐप्लिकेशन ब्लॉक करने, और कॉन्टेंट पर पाबंदियां लगाने जैसी सेटिंग शामिल हैं"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"इस डिवाइस काे <xliff:g id="APP_NAME">%1$s</xliff:g> प्रबंधित और मॉनिटर करेगा."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"यह एडमिन ऐप्लिकेशन चालू है और <xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन को नीचे दिए गए काम करने देता है:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"क्या प्रोफ़ाइल मैनेजर को चालू करना है?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"एआई की मदद से मैनेज करें"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"स्टेटस बार"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"स्टेटस बार पर सिस्टम और सूचनाओं के आइकॉन कंट्रोल करें"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"डिजिटल असिस्टेंट"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"स्टेटस बार में असिस्टेंट एजेंट दिखाएं"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"असिस्टेंट एजेंट को स्टेटस बार में, टास्क की प्रोग्रेस और अपडेट दिखाने की अनुमति दें"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"सभी"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"ऐप को मीडिया आउटपुट बदलने की अनुमति दें"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"इस ऐप्लिकेशन को यह चुनने की अनुमति दें कि कनेक्ट किया गया कौनसा डिवाइस, दूसरे ऐप्लिकेशन से ऑडियो या वीडियो चला सकता है. अनुमति मिलने पर, यह ऐप्लिकेशन उपलब्ध डिवाइसों की लिस्ट को ऐक्सेस कर सकता है. जैसे, हेडफ़ोन और स्पीकर. साथ ही, यह चुन सकता है कि ऑडियो या वीडियो को स्ट्रीम या कास्ट करने के लिए, कौनसा आउटपुट डिवाइस इस्तेमाल किया जाए."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"सभी फ़ाइलों का ऐक्सेस"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"सभी फ़ाइलों को मैनेज करने की अनुमति दें"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"इस ऐप्लिकेशन को अनुमति दें कि इस डिवाइस और इससे जुड़े स्टोरेज में मौजूद सभी फ़ाइलों को पढ़ सके, उनमें बदलाव कर सके, और उन्हें मिटा सके. अनुमति दिए जाने पर, यह ऐप्लिकेशन आपको सूचना दिए बिना उन फ़ाइलों को ऐक्सेस कर सकता है."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सभी फ़ाइलें ऐक्सेस कर सकते हैं"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"इस डिवाइस से सिम निकालने पर, उसे अनलॉक करने के लिए पिन सेट किया जा सकता है"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"वापस जाएं, होम, हाल ही में इस्तेमाल किए गए ऐप्लिकेशन."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हाल ही में इस्तेमाल किए गए ऐप्लिकेशन, होम, वापस जाएं."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"अपने-आप अनलॉक होने की सुविधा उपलब्ध नहीं है"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"अपने-आप अनलॉक होने की सुविधा के साथ, सिम को सुरक्षित रखने की सुविधा का इस्तेमाल करने के लिए, स्क्रीन लॉक सेट करना ज़रूरी है. हालांकि, सिम को सुरक्षित रखने के लिए, अब भी मैन्युअल तरीके से अनलॉक किया जा सकता है."</string>
 </resources>

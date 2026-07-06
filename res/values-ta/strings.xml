@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"திரைப் பூட்டை அமையுங்கள்"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்(PIN), பேட்டர்ன் அல்லது கடவுச்சொல்லை அமையுங்கள்."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்னையோ கடவுச்சொல்லையோ அமையுங்கள்."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"உங்கள் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின் (PIN), பேட்டர்ன் அல்லது கடவுச்சொல்லை அமையுங்கள்."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"உங்கள் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்னையோ கடவுச்சொல்லையோ அமையுங்கள்."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"திரைப் பூட்டை அமை"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"திரைப் பூட்டை அமைத்தல்"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின், பேட்டர்ன் அல்லது கடவுச்சொல்லை அமைக்கலாம்."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"கூடுதல் பாதுகாப்பிற்காக இந்தச் சாதனத்திற்கு பின்னையோ கடவுச்சொல்லையோ அமையுங்கள்."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"முகம் அல்லது கைரேகையை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"உங்கள் பாதுகாப்பிற்காக, இந்தச் சாதனத்தை அன்லாக் செய்ய முகம் அல்லது கைரேகையை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"முகம் காட்டித் திறத்தலை அமை"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"கைரேகை அன்லாக்கை அமை"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"முகம் அல்லது கைரேகை அன்லாக்கை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"கைரேகை அன்லாக்கை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"உங்கள் பாதுகாப்பிற்காக, இந்தச் சாதனத்தை அன்லாக் செய்ய கைரேகையை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"முகம் காட்டி அன்லாக் செய்தலை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"உங்கள் பாதுகாப்பிற்காக, இந்தச் சாதனத்தை அன்லாக் செய்ய முகத்தை அமையுங்கள்"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"அமை"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"அன்லாக் செய்வதற்கான கைரேகையைச் சேர்க்கவும்"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"திரைப் பூட்டைத் தேர்வுசெய்யவும்"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"திரைப் பூட்டைத் தேர்வுசெய்க"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"கடவுச்சொல்லை மறந்துவிட்டீர்களா?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"பேட்டர்னை மறந்துவிட்டீர்களா?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"பின்னை மறந்துவிட்டீர்களா?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"தொடர, உங்கள் பின்னை டைப் செய்யுங்கள்"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"தொடர, உங்கள் கடவுச்சொல்லை டைப் செய்யுங்கள்"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"உங்கள் பேட்டர்ன் மூலம் இது நீங்கள்தான் என்பதை உறுதிசெய்யுங்கள்"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"உங்கள் பின் (PIN) மூலம் இது நீங்கள்தான் என்பதை உறுதிசெய்யுங்கள்"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"உங்கள் கடவுச்சொல் மூலம் இது நீங்கள்தான் என்பதை உறுதிசெய்யுங்கள்"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"சாதன நிர்வாகி"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"இந்த நிர்வாகி ஆப்ஸைச் செயல்படுத்தினால், பின்வரும் செயல்பாடுகளைச் செய்ய <xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் அனுமதிக்கப்படும்:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"இந்தச் சாதனத்தை <xliff:g id="APP_NAME_0">%1$s</xliff:g> ஆப்ஸ் நிர்வகிக்கும், கண்காணிக்கும். \n\nஆப்ஸைத் தடுத்தல், உள்ளடக்கக் கட்டுப்பாடுகள் போன்ற பெற்றோர் கட்டுப்பாடுகள் அமைப்புகளை <xliff:g id="APP_NAME_1">%1$s</xliff:g> ஆப்ஸால் நிர்வகிக்க முடியும்."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> இந்தச் சாதனத்தை நிர்வகிக்க உதவுவதோடு ஆப்ஸ் &amp; சாதன உபயோகம், ஆப்ஸைத் தடுத்தல், உள்ளடக்கக் கட்டுப்பாடுகள் போன்ற பெற்றோர் கட்டுப்பாடுகள் அமைப்புகளுக்கான அணுகலையும் கொண்டுள்ளது"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் இந்தச் சாதனத்தை நிர்வகிக்கும், கண்காணிக்கும்."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"இந்த நிர்வாகி ஆப்ஸ் செயலில் உள்ளது, அத்துடன் பின்வரும் செயல்பாடுகளைச் செய்ய <xliff:g id="APP_NAME">%1$s</xliff:g> ஆப்ஸ் அனுமதிக்கும்:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"சுயவிவர நிர்வாகியை இயக்கவா?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI மூலம் நிர்வகித்தல்"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"நிலைப் பட்டி"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"நிலைப் பட்டியில் சிஸ்டம் மற்றும் அறிவிப்பு ஐகான்களைக் கட்டுப்படுத்தலாம்"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"டிஜிட்டல் அசிஸ்டண்ட்"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"நிலைப் பட்டியில் அசிஸ்டண்ட் ஏஜெண்ட்டைக் காட்டுதல்"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"நிலைப் பட்டியில் பணியின் செயல்நிலையையும் அறிவிப்புகளையும் காட்ட அசிஸ்டண்ட் ஏஜெண்ட்டை அனுமதிக்கும்"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"அனைத்தும்"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"மீடியா அவுட்புட்டை மாற்ற ஆப்ஸை அனுமதித்தல்"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"இணைக்கப்பட்டுள்ள எந்தச் சாதனம் பிற ஆப்ஸின் ஆடியோ/வீடியோவைப் பிளே செய்யலாம் என்பதை இந்த ஆப்ஸ் தேர்வுசெய்வதற்கு அனுமதிக்கலாம். அனுமதிக்கப்பட்டால், ஹெட்ஃபோன்கள், ஸ்பீக்கர்கள் போன்ற கிடைக்கக்கூடிய அவுட்புட் சாதனங்களின் பட்டியலை அணுகி, அவற்றில் எதைப் பயன்படுத்தி ஆடியோ/வீடியோவைப் பிளே செய்யலாம் அல்லது அலைபரப்பலாம் என்பதை இந்த ஆப்ஸால் தேர்வுசெய்ய முடியும்."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"ஃபைல்கள் அனைத்திற்குமான அணுகல்"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"ஃபைல்கள் அனைத்தையும் நிர்வகிப்பதற்கு அனுமதி"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"இந்த சாதனத்திலோ இணைக்கப்பட்டுள்ள சேமிப்பகங்களிலோ உள்ள ஃபைல்கள் அனைத்தையும் படிக்கவும் நீக்கவும் அவற்றில் மாற்றங்களைச் செய்யவும் இந்த ஆப்ஸை அனுமதிக்கும். அனுமதி வழங்கப்படும் பட்சத்தில் உங்களுக்குத் தெரியாமலேயே ஃபைல்களை ஆப்ஸ் அணுகக்கூடும்."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"அனைத்து ஃபைல்களையும் அணுகமுடிந்த ஆப்ஸ்"</string>
@@ -4797,7 +4793,7 @@
     <string name="computer_control_automation_more_options" msgid="8738484838442664603">"கூடுதல் விருப்பங்கள்"</string>
     <string name="computer_control_automation_clear_all_apps" msgid="6219537413574973082">"அனைத்து ஆப்ஸையும் அகற்று"</string>
     <string name="computer_control_automation_always_allowed" msgid="6006569348772247645">"எப்போதும் அனுமதியுள்ளது"</string>
-    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"அனுமதிக்கப்படாதவை"</string>
+    <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"அனுமதிக்கப்படவில்லை"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"திரை ஆட்டோமேஷனுக்கு <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> ஐ அசிஸ்டண்ட்டாக மாற்றுக"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"இயல்பு அசிஸ்டண்ட் <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> என்றால் இவை பொருந்தும்"</string>
     <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"அசிஸ்டண்ட் அமைப்புகள்"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"இந்தச் சாதனத்தில் இருந்து சிம் அகற்றப்படும்போது, சிம்மை அன்லாக் செய்ய பின்னை அமைக்கலாம்"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"பின்செல், முகப்பு, சமீபத்தியவை."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"சமீபத்தியவை, முகப்பு, பின்செல்."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"தானாக அன்லாக் செய்ய முடியாது"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"தானியங்கு அன்லாக் வசதியுடன் சிம் பாதுகாப்பைப் பயன்படுத்த ஸ்கிரீன் லாக் தேவை. எனினும், உங்கள் சிம்மைப் பாதுகாக்க நீங்களே நேரடியாகவும் அன்லாக் செய்யலாம்."</string>
 </resources>

@@ -437,7 +437,7 @@
     <string name="security_settings_face_settings_require_confirmation" msgid="6603039421004198334">"Завжди просити підтвердження"</string>
     <string name="security_settings_face_settings_remove_face_model" msgid="812920481303980846">"Видалити модель обличчя"</string>
     <string name="security_settings_face_settings_remove_dialog_title" msgid="2899669764446232715">"Видалити модель обличчя?"</string>
-    <string name="security_settings_face_add" msgid="3118249538477856897">"Додати обличчя"</string>
+    <string name="security_settings_face_add" msgid="3118249538477856897">"Додайте обличчя"</string>
     <string name="security_settings_fingerprint" msgid="6387775386189204201">"Відбиток пальця"</string>
     <string name="security_settings_fingerprint_title" msgid="7564944192711394896">"Відбитки пальців"</string>
     <string name="security_settings_category_use_fingerprint" msgid="4273932435979772330">"Що робити відбитком пальця"</string>
@@ -446,7 +446,7 @@
     <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"Відбиток пальця (роб.)"</string>
     <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"Відбиток пальця (роб.)"</string>
     <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"Перевірити зареєстровані відбитки пальців"</string>
-    <string name="fingerprint_add_title" msgid="1837610443487902050">"Додати відбиток пальця"</string>
+    <string name="fingerprint_add_title" msgid="1837610443487902050">"Додайте відбиток пальця"</string>
     <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{Додано відбиток пальця}one{Додано # відбиток пальця}few{Додано # відбитки пальців}many{Додано # відбитків пальців}other{Додано # відбитка пальців}}"</string>
     <string name="security_settings_fingerprint_preference_summary_none" msgid="1146977379031250790">"Потрібно налаштувати"</string>
     <string name="security_settings_fingerprint_preference_summary_none_new" msgid="510376523784190149">"Додайте відбиток пальця"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Налаштуйте блокування екрана"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Для додаткового захисту встановіть PIN-код, ключ або пароль на цьому пристрої."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Для додаткового захисту встановіть PIN-код або пароль на цьому пристрої."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"З міркувань безпеки встановіть PIN-код, ключ або пароль на цьому пристрої."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"З міркувань безпеки встановіть PIN-код або пароль на цьому пристрої."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Налаштувати блокування екрана"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Налаштуйте блокування екрана"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Для додаткового захисту встановіть PIN-код, ключ або пароль на цьому пристрої."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Для додаткового захисту встановіть PIN-код або пароль на цьому пристрої."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Налаштуйте фейс-контроль або відбиток пальця"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"З міркувань безпеки налаштуйте розблокування цього пристрою за допомогою обличчя або відбитка пальця"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Налаштувати фейс-контроль"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Налаштувати розблокування відбитком пальця"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Налаштуйте розблокування за допомогою обличчя або відбитка пальця"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Налаштуйте розблокування відбитком пальця"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"З міркувань безпеки налаштуйте розблокування цього пристрою відбитком пальця"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Налаштуйте розблокування за допомогою обличчя"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"З міркувань безпеки налаштуйте розблокування цього пристрою за допомогою обличчя"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Налаштувати"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Додати відбиток пальця для розблокування"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Блокування екрана"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Виберіть спосіб розблокування екрана"</string>
@@ -801,7 +789,7 @@
     <string name="unlock_set_unlock_launch_picker_title" msgid="4981063601772605609">"Блокування екрана"</string>
     <string name="unlock_set_unlock_launch_picker_title_profile" msgid="7631371082326055429">"Блокування робочого профілю"</string>
     <string name="unlock_set_unlock_off_title" msgid="2831957685685921667">"Немає"</string>
-    <string name="unlock_set_unlock_none_title" msgid="2844029875174409728">"Провести по екрану"</string>
+    <string name="unlock_set_unlock_none_title" msgid="2844029875174409728">"Проведіть по екрану"</string>
     <string name="unlock_set_unlock_pattern_title" msgid="8224895208452995332">"Ключ"</string>
     <string name="unlock_set_unlock_pin_title" msgid="5283636759362880407">"PIN-код"</string>
     <string name="unlock_set_unlock_password_title" msgid="2559842616268607041">"Пароль"</string>
@@ -820,7 +808,7 @@
     <string name="unlock_set_unlock_mode_off" msgid="4632139864722236359">"Немає"</string>
     <string name="unlock_set_unlock_mode_off_new" msgid="865396805830816266">"Додайте PIN-код, пароль, ключ або жест"</string>
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"Додайте PIN-код, пароль або жест"</string>
-    <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"Провести по екрану"</string>
+    <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"Проведіть по екрану"</string>
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"Ключ"</string>
     <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"PIN-код"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"Пароль"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Забули пароль?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Забули ключ?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Забули PIN-код?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Щоб продовжити, введіть PIN-код"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Щоб продовжити, введіть пароль"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Ключ підтверджує вашу особу"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN-код підтверджує вашу особу"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Пароль підтверджує вашу особу"</string>
@@ -2174,7 +2164,7 @@
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Показувати кнопку перемикача клавіатури"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Показувати кнопку перемикача клавіатури на панелі навігації, коли вибрано поле введення"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Додатки клавіатури"</string>
-    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Налаштування мови й додатків для <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
+    <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Налаштування мови й додатків: <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
     <string name="available_keyboard_apps_category" msgid="7665966484500890112">"Доступні додатки клавіатури"</string>
     <string name="keyboard_options_category" msgid="8040137073401152608">"Опції"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Адміністратор пристрою"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Якщо ви активуєте цей додаток адміністратора, додаток <xliff:g id="APP_NAME">%1$s</xliff:g> зможе виконувати вказані нижче дії."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Цей пристрій керуватиметься й відстежуватиметься додатком <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> зможе керувати налаштуваннями батьківського контролю, зокрема блокувати додатки й обмежувати доступ до контенту."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"Додаток <xliff:g id="APP_NAME">%1$s</xliff:g> допомагатиме керувати цим пристроєм і матиме доступ до налаштувань батьківського контролю, таких як використання додатків і пристрою, блокування додатків і обмеження на контент"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Цей пристрій керуватиметься й відстежуватиметься додатком <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Цей додаток адміністратора активний і дозволяє додатку <xliff:g id="APP_NAME">%1$s</xliff:g> виконувати вказані нижче дії."</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Активувати менеджер профілів?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Керування за допомогою ШІ"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Рядок стану"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Керувати значками системи й сповіщень у рядку стану"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Цифровий помічник"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Показувати агента помічника в рядку стану"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Дозволити агенту помічника показувати прогрес виконання завдань і оновлення в рядку стану"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Усі"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Дозвол. змінюв. пристр. виводу мультимедіа"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Дозволити цьому додатку вибирати, на якому підключеному пристрої відтворюватиметься аудіо або відео з інших додатків. Якщо дозволено, цей додаток зможе мати доступ до списку доступних пристроїв (наприклад, навушників і колонок) і вибирати, який пристрій виведення використовуватиметься для трансляції аудіо або відео."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Доступ до всіх файлів"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Надати доступ до керування всіма файлами"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дозволити цьому додатку переглядати, змінювати й видаляти всі файли на цьому пристрої або інших підключених носіях пам\'яті. Після надання дозволу додаток може отримувати доступ до файлів без вашого відома."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Мають доступ до всіх файлів"</string>
@@ -6518,8 +6514,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Ви можете налаштувати запит PIN-коду для розблокування SIM-карти після її вилучення із цього пристрою"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"\"Назад\", \"Головний екран\", \"Нещодавні\"."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"\"Нещодавні\", \"Головний екран\", \"Назад\"."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматичне розблокування недоступне"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Щоб використовувати автоматичне розблокування SIM-карти, налаштуйте блокування екрана. Ви можете й надалі захищати SIM-карту за допомогою розблокування вручну."</string>
 </resources>

@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Schermvergrendeling instellen"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Stel een pincode, patroon of wachtwoord in voor dit apparaat voor extra beveiliging."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Stel een pincode of wachtwoord in voor dit apparaat voor extra beveiliging."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Stel een pincode, patroon of wachtwoord in voor dit apparaat voor extra beveiliging."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Stel een pincode of wachtwoord in voor dit apparaat voor extra beveiliging."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Schermvergrendeling instellen"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Een schermvergrendeling instellen"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Stel een pincode, patroon of wachtwoord in voor dit apparaat voor extra beveiliging."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Stel een pincode of wachtwoord in voor dit apparaat voor extra beveiliging."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Gezicht of vingerafdruk instellen"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Stel voor je veiligheid een gezicht of vingerafdruk in om dit apparaat te ontgrendelen"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Ontgrendelen via gezichtsherkenning instellen"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Ontgrendelen met vingerafdruk instellen"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Ontgrendelen via gezichtsherkenning of Ontgrendelen met vingerafdruk instellen"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Ontgrendelen met vingerafdruk instellen"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Stel voor je veiligheid een vingerafdruk in om dit apparaat te ontgrendelen"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Ontgrendelen met gezicht instellen"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Stel voor je veiligheid een gezicht in om dit apparaat te ontgrendelen"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Instellen"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Voeg vingerafdruk toe om te ontgrendelen"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Scherm­vergrendeling kiezen"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Kies een scherm­vergrendeling"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Je wachtwoord vergeten?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Je patroon vergeten?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Je pincode vergeten?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Voer je pincode in om door te gaan"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Voer je wachtwoord in om door te gaan"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Met je patroon wordt geverifieerd dat jij het bent"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Met je pincode wordt geverifieerd dat jij het bent"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Met je wachtwoord wordt geverifieerd dat jij het bent"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Apparaatbeheer"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Als je deze beheer-app activeert, sta je de app <xliff:g id="APP_NAME">%1$s</xliff:g> toe de volgende bewerkingen uit te voeren:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Dit apparaat wordt beheerd en gecontroleerd door <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kan dan instellingen voor ouderlijk toezicht beheren, zoals app-blokkering en contentbeperkingen."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> helpt dit apparaat te beheren en heeft toegang tot instellingen voor ouderlijk toezicht, zoals app- en apparaatgebruik, app-blokkering en contentbeperkingen"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Dit apparaat wordt beheerd en gecontroleerd door <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Deze beheer-app is actief en staat toe dat de app <xliff:g id="APP_NAME">%1$s</xliff:g> de volgende bewerkingen uitvoert:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Profielbeheerder activeren?"</string>
@@ -3781,7 +3770,7 @@
     <string name="keywords_unification" msgid="2677472004971453468">"werkprofiel, beheerd profiel, gelijkschakelen, unificatie, werk, profiel"</string>
     <string name="keywords_fold_lock_behavior" msgid="6278990772113341581">"wakker, slaap, niet vergrendelen, ontgrendeld blijven bij vouwen, vouwen, sluiten, dichtvouwen, dichtdoen, scherm uit"</string>
     <string name="keywords_gesture" msgid="3456930847450080520">"gebaren"</string>
-    <string name="keywords_wallet" msgid="3757421969956996972">"portemonnee"</string>
+    <string name="keywords_wallet" msgid="3757421969956996972">"wallet"</string>
     <string name="keywords_payment_settings" msgid="6268791289277000043">"betalen, tikken, betalingen"</string>
     <string name="keywords_backup" msgid="707735920706667685">"back-up, back-up maken, back-uppen"</string>
     <string name="keywords_fingerprint_unlock" msgid="522579721745187402">"vingerafdruk, ontgrendelen, verificatie, inloggen"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Beheren met AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusbalk"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Systeem- en meldingsiconen in de statusbalk beheren"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitale assistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Assistent-agent tonen in statusbalk"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Toestaan dat de assistent-agent de voortgang en updates van taken toont in de statusbalk"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"App toestaan media-uitvoer te wijzigen"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Sta deze app toe om te kiezen welk verbonden apparaat audio of video van andere apps afspeelt. Als dit is toegestaan, heeft deze app toegang tot een lijst met beschikbare apparaten, zoals koptelefoons en speakers, en kan deze kiezen welk uitvoerapparaat wordt gebruikt om audio of video te streamen of te casten."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Toegang tot alle bestanden"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Toegang geven om alle bestanden te beheren"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sta toe dat deze app alle bestanden op dit apparaat of gekoppelde opslagvolumes kan lezen, aanpassen of verwijderen. Als je dit toestaat, kan de app zonder jouw medeweten toegang tot bestanden krijgen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mag toegang tot alle bestanden hebben"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Je kunt een pincode vereisen om je simkaart te ontgrendelen als deze uit dit apparaat is verwijderd"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Terug, Start, Recent."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recent, Start, Terug."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisch ontgrendelen niet beschikbaar"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Er is een schermvergrendeling vereist om simkaartbeveiliging met automatisch ontgrendelen te gebruiken. Je kunt nog steeds handmatig ontgrendelen gebruiken om je simkaart te beveiligen."</string>
 </resources>

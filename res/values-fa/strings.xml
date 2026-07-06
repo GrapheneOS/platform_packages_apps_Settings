@@ -339,10 +339,10 @@
     <string name="time_format_12_hour" msgid="4212243396629600426">"قالب ۱۲ ساعته"</string>
     <string name="time_format_24_hour" msgid="8284408904130498347">"قالب ۲۴ ساعته"</string>
     <string name="date_time_set_timezone_title" msgid="790404320569600222">"منطقه زمانی"</string>
-    <string name="home_time_zone_title" msgid="3824736095532816255">"منطقهٔ زمانی مبدأ"</string>
+    <string name="home_time_zone_title" msgid="3824736095532816255">"منطقه زمانی خانه"</string>
     <string name="home_time_zone_select_title" msgid="9158012099148340770">"انتخاب منطقهٔ زمانی"</string>
-    <string name="home_time_zone_summary" msgid="1494773352044636274">"منطقه زمانی مبدأ را برای زمانی که آنجا نیستید تنظیم کنید"</string>
-    <string name="use_home_time_zone_title" msgid="8026361707497256390">"استفاده از منطقه زمانی مبدأ"</string>
+    <string name="home_time_zone_summary" msgid="1494773352044636274">"منطقه زمانی خانه را برای زمانی که آنجا نیستید تنظیم کنید"</string>
+    <string name="use_home_time_zone_title" msgid="8026361707497256390">"استفاده از منطقه زمانی خانه"</string>
     <string name="suggestions_category_title" msgid="669819615912272575">"پیشنهادها"</string>
     <string name="date_time_set_timezone" msgid="2915125337941495746">"انتخاب منطقهٔ زمانی"</string>
     <string name="date_time_search_time_zone" msgid="7373967602009974399">"جستجوی منطقه زمانی"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"تنظیم کردن قفل صفحه"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"برای امنیت بیشتر، پین، الگو، یا گذرواژه‌ای برای این دستگاه تنظیم کنید."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"برای امنیت بیشتر، پین یا گذرواژه‌ای برای این دستگاه تنظیم کنید."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"برای حفظ امنیت خود، پین، الگو یا گذرواژه‌ای برای این دستگاه تنظیم کنید."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"برای حفظ امنیت خود، پین یا گذرواژه‌ای برای این دستگاه تنظیم کنید."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"تنظیم کردن قفل صفحه"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"قفل صفحه تنظیم کنید"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"برای امنیت بیشتر، پین، الگو، یا گذرواژه‌ای برای این دستگاه تنظیم کنید."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"برای امنیت بیشتر، پین یا گذرواژه‌ای برای این دستگاه تنظیم کنید."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"تنظیم «چهره» یا «اثر انگشت»"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"برای حفظ امنیت خود، «چهره» یا «اثر انگشت» را برای باز کردن قفل این دستگاه تنظیم کنید"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"تنظیم «قفل‌گشایی با چهره»"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"تنظیم «قفل‌گشایی با اثر انگشت»"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"«قفل‌گشایی با اثر انگشت یا چهره» را تنظیم کنید"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"«قفل‌گشایی با اثر انگشت» را راه‌اندازی کنید"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"برای حفظ امنیت خود، «اثر انگشت» را برای باز کردن قفل این دستگاه تنظیم کنید"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"باز کردن قفل با چهره را راه‌اندازی کنید"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"برای حفظ امنیت خود، قفل‌گشایی با چهره را در این دستگاه تنظیم کنید"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"راه‌اندازی"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"برای باز کردن قفل، اثر انگشت اضافه کنید"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"انتخاب کردن قفل صفحه‌نمایش"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"قفل صفحه انتخاب کردن"</string>
@@ -1760,7 +1748,7 @@
     <string name="restore_default_apn" msgid="6596048535642130689">"بازیابی تنظیمات پیش‌فرض نام نقطه دستیابی"</string>
     <string name="menu_restore" msgid="4310539620115151551">"بازنشانی به موارد پیش‌فرض"</string>
     <string name="restore_default_apn_completed" msgid="5167505087078340256">"بازنشانی تنظیمات پیش‌فرض نام نقطه دستیابی انجام شد."</string>
-    <string name="reset_dashboard_title" msgid="7423200250697886918">"بازنشانی گزینه‌ها"</string>
+    <string name="reset_dashboard_title" msgid="7423200250697886918">"گزینه‌های بازنشانی"</string>
     <string name="reset_mobile_network_settings_title" msgid="5616713931258506842">"بازنشانی تنظیمات شبکه تلفن همراه"</string>
     <string name="reset_mobile_network_settings_desc" msgid="7292636387692165727">"با این کار، همه تنظیمات شبکه تلفن همراه بازنشانی خواهد شد"</string>
     <string name="reset_mobile_network_settings_confirm_title" msgid="7510965634669511241">"تنظیمات شبکه تلفن همراه بازنشانی شود؟"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"گذرواژه را فراموش کردید؟"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"الگو را فراموش کردید؟"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"پین را فراموش کرده‌اید؟"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"برای ادامه، پین را وارد کنید"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"برای ادامه، گذرواژه را وارد کنید"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"الگوی شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"پین شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"گذرواژه شما هویتتان را درستی‌سنجی می‌کند"</string>
@@ -3302,8 +3292,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"سرپرست دستگاه"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"فعال‌سازی این برنامه سرپرست به برنامه <xliff:g id="APP_NAME">%1$s</xliff:g> اجازه می‌دهد عملیات زیر را اجرا کند:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"این دستگاه توسط «<xliff:g id="APP_NAME_0">%1$s</xliff:g>» نظارت و پایش خواهد شد. \n\n‫«<xliff:g id="APP_NAME_1">%1$s</xliff:g>» خواهد توانست تنظیمات کنترل‌های والدین، مانند مسدود کردن برنامه و محدودیت‌های محتوا، را مدیریت کند."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"‫<xliff:g id="APP_NAME">%1$s</xliff:g> در مدیریت این دستگاه کمک می‌کند و به تنظیمات کنترل‌های والدین، مانند میزان استفاده از برنامه و دستگاه، مسدود کردن برنامه‌ها، و محدودیت‌های محتوا، دسترسی خواهد داشت."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"این دستگاه توسط <xliff:g id="APP_NAME">%1$s</xliff:g> نظارت و پایش خواهد شد."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"این برنامه سرپرست فعال است و به برنامه <xliff:g id="APP_NAME">%1$s</xliff:g> اجازه می‌دهد عملیات زیر را اجرا کند:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"مدیر نمایه فعال شود؟"</string>
@@ -4035,8 +4024,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"مدیریت با هوش مصنوعی"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"نوار وضعیت"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"کنترل کردن نمادهای سیستم و اعلان در نوار وضعیت"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"دستیار دیجیتال"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"نمایش نماینده دستیار در نوار وضعیت"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"به عامل دستیار اجازه دهید پیشرفت و به‌روزرسانی‌های تکلیف را در نوار وضعیت نمایش دهد"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"همه"</string>
@@ -4251,7 +4239,7 @@
     <string name="picture_in_picture_app_detail_summary" msgid="2503211101305358849">"به این برنامه امکان دهید زمانی‌که باز است یا پس از اینکه از آن خارج شدید (مثلاً برای ادامه تماشای یک ویدیو)، پنجره تصویر در تصویر ایجاد کند. این پنجره روی سایر برنامه‌هایی که درحال استفاده هستید نمایش داده می‌شود."</string>
     <string name="interact_across_profiles_title" msgid="7285906999927669971">"برنامه‌های کاری و شخصی متصل‌شده"</string>
     <string name="interact_across_profiles_summary_allowed" msgid="1365881452153799092">"متصل"</string>
-    <string name="interact_across_profiles_summary_not_allowed" msgid="5802674212788171790">"متصل نیست"</string>
+    <string name="interact_across_profiles_summary_not_allowed" msgid="5802674212788171790">"متصل نشده"</string>
     <string name="interact_across_profiles_empty_text" msgid="419061031064397168">"هیچ برنامه متصلی وجود ندارد"</string>
     <string name="interact_across_profiles_keywords" msgid="5996472773111665049">"برنامه متصل بین‌‌نمایه‌ای برنامه‌های کاری و شخصی"</string>
     <string name="interact_across_profiles_switch_enabled" msgid="7294719120282287495">"متصل‌شده"</string>
@@ -4776,6 +4764,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"اجازه دادن به برنامه برای عوض کردن خروجی رسانه"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"به این برنامه اجازه داده می‌شود انتخاب کند کدام دستگاه متصل صدا یا ویدیو را از برنامه‌های دیگر پخش کند. اگر اجازه دهید، این برنامه می‌تواند به فهرست دستگاه‌های دردسترس، مثل هدفون و بلندگو دسترسی داشته باشد و انتخاب کند از کدام دستگاه خروجی برای جاری‌سازی یا پخش صدا یا ویدیو استفاده شود."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"دسترسی به همه فایل‌ها"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"مدیریت کردن صدای دستیار"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"دستیار، مدل زبانی بزرگ"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"اجازه دادن به مدیریت صدای دستیار"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"به این برنامه اجازه داده می‌شود صدای دستیار را در این دستگاه مدیریت کند."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"دسترسی دادن برای مدیریت همه فایل‌ها"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"به این برنامه اجازه می‌دهد همه فایل‌های موجود در این دستگاه یا فضاهای ذخیره‌سازی متصل‌شده به آن را بخواند، تغییر دهد، و حذف کند. اگر این مجوز به برنامه داده شود، ممکن است بدون اطلاع صریح شما به فایل‌ها دسترسی یابد."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"می‌توانند به همه فایل‌ها دسترسی داشته باشند"</string>
@@ -4849,8 +4841,8 @@
     <string name="screen_zoom_preview_title" msgid="5288355628444562735">"پیش‌نمایش"</string>
     <string name="screen_zoom_make_smaller_desc" msgid="6268455784510593120">"کاهش اندازه نمایش"</string>
     <string name="screen_zoom_make_larger_desc" msgid="3458295276713085365">"افزایش اندازه نمایش"</string>
-    <string name="disconnected" msgid="3469373726996129247">"متصل نیست"</string>
-    <string name="keyboard_disconnected" msgid="796053864561894531">"متصل نیست"</string>
+    <string name="disconnected" msgid="3469373726996129247">"متصل نشده"</string>
+    <string name="keyboard_disconnected" msgid="796053864561894531">"متصل نشده"</string>
     <string name="apps_summary" msgid="4007416751775414252">"<xliff:g id="COUNT">%1$d</xliff:g> برنامه نصب‌شده"</string>
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"‫<xliff:g id="PERCENTAGE">%1$s</xliff:g> استفاده‌شده - <xliff:g id="FREE_SPACE">%2$s</xliff:g> آزاد"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"زمینه تاریک، اندازه قلم، روشنایی"</string>
@@ -5277,7 +5269,7 @@
     <string name="storage_other" msgid="7922190148479988838">"غیره"</string>
     <string name="storage_apps" msgid="3564291603258795216">"برنامه‌ها"</string>
     <string name="storage_system" msgid="8472410119822911844">"سیستم"</string>
-    <string name="storage_os_name" msgid="4637680493234672410">"‏نسخه ‫<xliff:g id="VERSION">%s</xliff:g>: Android"</string>
+    <string name="storage_os_name" msgid="4637680493234672410">"‏نسخه Android: <xliff:g id="VERSION">%s</xliff:g>"</string>
     <string name="storage_temporary_files" msgid="8254109904032452219">"فایل‌های موقتی سیستم"</string>
     <string name="storage_trash" msgid="2807138998886084856">"حذف‌شده‌ها"</string>
     <string name="storage_trash_dialog_title" msgid="2296169576049935200">"حذف‌شده‌ها خالی شود؟"</string>
@@ -6518,8 +6510,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"می‌توانید تعیین کنید که برای باز کردن قفل سیم‌کارت پس‌از خارج کردن آن از این دستگاه، به پین نیاز باشد"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"برگشتن، صفحه اصلی، موارد اخیر."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"موارد اخیر، صفحه اصلی، برگشتن."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"قفل‌گشایی خودکار ممکن نیست"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"برای استفاده از «محافظت از سیم‌کارت» با قفل‌گشایی خودکار، داشتن قفل صفحه الزامی است. برای محافظت از سیم‌کارت خود، همچنان می‌توانید قفل آن را به‌صورت دستی باز کنید."</string>
 </resources>

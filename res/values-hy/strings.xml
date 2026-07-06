@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Կարգավորեք էկրանի կողպումը"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Լրացուցիչ պաշտպանության համար ավելացրեք PIN կոդ, նախշ կամ գաղտնաբառ այս սարքի համար։"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Լրացուցիչ պաշտպանության նպատակով ավելացրեք PIN կոդ կամ գաղտնաբառ այս սարքի համար"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Ձեր պաշտպանության նպատակով ավելացրեք PIN կոդ, նախշ կամ գաղտնաբառ այս սարքի համար։"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Ձեր պաշտպանության նպատակով ավելացրեք PIN կոդ կամ գաղտնաբառ այս սարքի համար։"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Կարգավորել էկրանի կողպումը"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Կարգավորեք էկրանի կողպումը"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Լրացուցիչ պաշտպանության համար ավելացրեք PIN կոդ, նախշ կամ գաղտնաբառ այս սարքի համար։"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Լրացուցիչ պաշտպանության նպատակով ավելացրեք PIN կոդ կամ գաղտնաբառ այս սարքի համար"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Կարգավորել դեմքով կամ մատնահետքով ապակողպումը"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Անվտանգության նկատառումներից ելնելով՝ դեմքով կամ մատնահետքով ապակողպում կարգավորեք այս սարքի համար"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Կարգավորել դեմքով ապակողպումը"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Կարգավորել մատնահետքով ապակողպումը"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Կարգավորեք դեմքով կամ մատնահետքով ապակողպումը"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Մատնահետքով ապակողպման կարգավորում"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Անվտանգության նկատառումներից ելնելով՝ ավելացրեք մատնահետք, որը կօգտագործվի այս սարքն ապակողպելու համար"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Կարգավորեք դեմքով ապակողպումը"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Անվտանգության նկատառումներից ելնելով՝ ավելացրեք դեմք, որը կօգտագործվի այս սարքն ապակողպելու համար"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Կարգավորել"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Ավելացրեք մատնահետք ապակողպման համար"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"էկրանի կողպման տեսակը"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ընտրեք էկրանի կողպում"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Մոռացել եմ գաղտնաբառը"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Մոռացել եմ նախշը"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Մոռացել եմ PIN-ը"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Շարունակելու համար մուտքագրեք ձեր PIN կոդը"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Շարունակելու համար մուտքագրեք ձեր գաղտնաբառը"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Ձեր նախշը հաստատում է ձեր ինքնությունը"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Ձեր PIN կոդը հաստատում է ձեր ինքնությունը"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Ձեր գաղտնաբառը հաստատում է ձեր ինքնությունը"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Սարքի ադմինիստրատոր"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Ադմինիստրատորի այս հավելվածի ակտիվացումը թույլ կտա «<xliff:g id="APP_NAME">%1$s</xliff:g>» հավելվածին կատարել հետևյալ գործողությունները՝"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> հավելվածը կկառավարի և կվերահսկի այս սարքը։ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> հավելվածը կկարողանա կառավարել ծնողական վերահսկողության կարգավորումները, օրինակ՝ հավելվածների արգելափակումը և բովանդակության սահմանափակումները։"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g>-ն օգնելու է կառավարել այս սարքը, և այդ հավելվածին հասանելի կլինեն ծնողական վերահսկողության կարգավորումները, օրինակ՝ հավելվածների և սարքի օգտագործումը, հավելվածների արգելափակումը և բովանդակության սահմանափակումները"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> հավելվածը կկառավարի և կվերահսկի այս սարքը։"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ադմինիստրատորի այս հավելվածը ակտիվ է և թույլ է տալիս <xliff:g id="APP_NAME">%1$s</xliff:g>-ին կատարել հետևյալ գործողությունները`"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Ակտիվացնե՞լ պրոֆիլների կառավարիչը:"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"ԱԲ-ի միջոցով կառավարում"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Աշխատավիճակի տող"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Կառավարել համակարգի և ծանուցումների պատկերակները կարգավիճակի գոտում"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Թվային օգնական"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Ցույց տալ օգնական գործակալին կարգավիճակի գոտում"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Թույլատրել օգնական գործակալին ցուցադրել առաջադրանքի ընթացքը և թարմացումները կարգավիճակի գոտում"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Բոլորը"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Թույլատրել հավելվածին փոխել մեդիա արտածումը"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Թույլատրել այս հավելվածին ընտրել, թե որ կապակցված սարքը աուդիո կամ վիդեո նվագարկի այլ հավելվածներից։ Թույլտվության դեպքում այս հավելվածը կկարողանա բացել հասանելի սարքերի, օրինակ՝ ականջակալների և բարձրախոսների ցանկը և ընտրել, թե արտածման որ սարքն օգտագործվի աուդիո կամ վիդեո հեռարձակելու համար։"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Բոլոր ֆայլերի հասանելիություն"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Բոլոր ֆայլերը կառավարելու թույլտվություն տալ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Դուք կարող եք թույլատրել այս հավելվածին կարդալ, փոփոխել և ջնջել այս սարքի կամ միացված կրիչների բոլոր ֆայլերը։ Եթե թույլատրեք, հավելվածը կկարողանա օգտվել ֆայյլերից առանց ձեր իմացության։"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Հասանելիություն ունեն բոլոր ֆայլերին"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Կարող եք պահանջել PIN կոդ՝ ձեր SIM քարտն ապակողպելու համար, երբ այն հեռացվի այս սարքից"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Հետ, Գլխավոր էջ, Վերջինները։"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Վերջինները, Գլխավոր էջ, Հետ։"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Ավտոմատ ապակողպումն անհասանելի է"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM քարտի պաշտպանությունն ավտոմատ ապակողպման հետ օգտագործելու համար պահանջվում է էկրանի կողպում։ Դուք նախկինի պես կարող եք օգտագործել ձեռքով ապակողպումը՝ ձեր SIM քարտը պաշտպանելու համար։"</string>
 </resources>

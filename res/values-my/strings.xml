@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"စခရင်လော့ခ် သတ်မှတ်ရန်"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"လုံခြုံရေးတိုးမြှင့်ရန် ဤစက်အတွက် ပင်နံပါတ်၊ ပုံစံ (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"လုံခြုံရေးတိုးမြှင့်ရန် ဤစက်ပစ္စည်းတွင် ပင်နံပါတ် (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"လုံခြုံရေးအတွက် ဤစက်ပစ္စည်းတွင် ပင်နံပါတ်၊ ပုံဖော်ခြင်း (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"လုံခြုံရေးအတွက် ဤစက်ပစ္စည်းတွင် ပင်နံပါတ် (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"စခရင်လော့ခ် သတ်မှတ်ရန်"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"စခရင်လော့ခ် သတ်မှတ်ရန်"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"လုံခြုံရေးတိုးမြှင့်ရန် ဤစက်ပစ္စည်းအတွက် ပင်နံပါတ်၊ ပုံဖော်ခြင်း (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"လုံခြုံရေးတိုးမြှင့်ရန် ဤစက်ပစ္စည်းတွင် ပင်နံပါတ် (သို့) စကားဝှက် သတ်မှတ်ပါ။"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"မျက်နှာ (သို့) လက်ဗွေ သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"သင့်လုံခြုံရေးအတွက် ဤစက်ကို လော့ခ်ဖွင့်ရန် ‘မျက်နှာ’ (သို့) ‘လက်ဗွေ’ သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"မျက်နှာပြလော့ခ်ဖွင့်ခြင်း သတ်မှတ်ရန်"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း သတ်မှတ်ရန်"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"မျက်နှာ (သို့) လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"လက်ဗွေသုံး လော့ခ်ဖွင့်ခြင်း သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"သင့်လုံခြုံရေးအတွက် ဤစက်ကို လော့ခ်ဖွင့်ရန် ‘လက်ဗွေ’ သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"မျက်နှာဖြင့်လော့ခ်ဖွင့်ခြင်း သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"သင့်လုံခြုံရေးအတွက် ဤစက်ကို လော့ခ်ဖွင့်ရန် ‘မျက်နှာ’ သတ်မှတ်ပါ"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"သတ်မှတ်ရန်"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"လော့ခ်ဖွင့်ရန် လက်ဗွေကို ထည့်ပါ"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"စခရင်လော့ခ် ရွေးပါ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"စခရင်လော့ခ် ရွေးပါ"</string>
@@ -1761,7 +1749,7 @@
     <string name="menu_restore" msgid="4310539620115151551">"မူရင်းသို့ ပြန်လည်သတ်မှတ်ရန်"</string>
     <string name="restore_default_apn_completed" msgid="5167505087078340256">"APN မူရင်းဆက်တင်သို့ ပြန်လည်သတ်မှတ်ပြီးပါပြီ။"</string>
     <string name="reset_dashboard_title" msgid="7423200250697886918">"ပြင်ဆင်သတ်မှတ်ရန် ရွေးစရာများ"</string>
-    <string name="reset_mobile_network_settings_title" msgid="5616713931258506842">"မိုဘိုင်းကွန်ရက်ပြင်ဆင်ရန်"</string>
+    <string name="reset_mobile_network_settings_title" msgid="5616713931258506842">"မိုဘိုင်းကွန်ရက် ပြင်ဆင်သတ်မှတ်ရန်"</string>
     <string name="reset_mobile_network_settings_desc" msgid="7292636387692165727">"၎င်းက မိုဘိုင်းကွန်ရက်ဆက်တင် အားလုံးကို ပြင်ဆင်သတ်မှတ်မည်"</string>
     <string name="reset_mobile_network_settings_confirm_title" msgid="7510965634669511241">"မိုဘိုင်းကွန်ရက် ပြင်ဆင်မလား"</string>
     <string name="reset_bluetooth_wifi_title" msgid="4113071322344697317">"ဘလူးတုသ်နှင့် Wi‑Fi ပြင်ဆင်သတ်မှတ်ရန်"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"စကားဝှက် မေ့နေပါလား။"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"ပုံစံ မေ့နေပါသလား။"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"ပင်နံပါတ် မေ့နေပါသလား"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"ရှေ့ဆက်ရန် ပင်နံပါတ်ထည့်ပါ"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"ရှေ့ဆက်ရန် စကားဝှက်ထည့်ပါ"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"ပုံစံက သင်ဖြစ်ကြောင်း အတည်ပြုပေးသည်"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"ပင်နံပါတ်က သင်ဖြစ်ကြောင်း အတည်ပြုပေးသည်"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"စကားဝှက်က သင်ဖြစ်ကြောင်း အတည်ပြုပေးသည်"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"စက်ပစ္စည်း စီမံခန့်ခွဲသူ"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ဤစီမံအက်ပ်ကို စတင်ခြင်းဖြင့် <xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်အား အောက်ပါတို့ကို ဆောင်ရွက်ခွင့် ပြုသည်−"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME_0">%1$s</xliff:g> က စီမံ၍ စောင့်ကြည့်သွားမည်။ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> သည် အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့ မိဘအထိန်းအချုပ် ဆက်တင်များကို စီမံနိုင်မည်။"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> သည် ဤစက်ကို ကူညီစီမံမည်ဖြစ်ပြီး အက်ပ်နှင့် စက်အသုံးပြုမှု၊ အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့သော မိဘအထိန်းအချုပ် ဆက်တင်များကို သုံးခွင့်ရှိပါမည်"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME">%1$s</xliff:g> က စီမံ၍ ကြီးကြပ်သွားပါမည်။"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ဤစီမံအက်ပ်သည် ပွင့်နေပြီး <xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်အား အောက်ပါတို့ကို ဆောင်ရွက်ခွင့် ပြုသည်−"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"ပရိုဖိုင် မန်နေဂျာကို စဖွင့်ပေးရမလား?"</string>
@@ -3531,7 +3520,7 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"အထိုင်တွင် တပ်ဆင်ထားချိန်၌ စီမံခန့်ခွဲသူသို့ ပြောင်းရန်"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"အသုံးပြုသူကို ဖျက်လိုက်ပြီ"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"သင့်ကို ဖယ်ရှားမလား။"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"ဤအသုံးပြုသူကို ဖျက်မလား။"</string>
+    <string name="user_confirm_remove_title" msgid="3626559103278006002">"ဤအသုံးပြုသူကို ဖျက်မလား"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"ဒီပရိုဖိုင်ကို ဖယ်ရှားရမလား?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"အလုပ်ပရိုဖိုင် ဖယ်ရှားမလား။"</string>
     <string name="user_confirm_remove_message" msgid="362545924965977597">"အက်ပ်အားလုံးနှင့် ဒေတာကို ဖျက်ပါမည်။"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI ဖြင့် စီမံရန်"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"အခြေအနေပြ ဘား"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"အခြေအနေပြ ဘားတွင် စနစ်နှင့် အကြောင်းကြားချက် သင်္ကေတများကို ထိန်းချုပ်နိုင်သည်"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"ဒစ်ဂျစ်တယ်အထောက်အကူ"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"အခြေအနေပြဘားတွင် အထောက်အကူအေးဂျင့် ပြပါ"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"လုပ်ဆောင်စရာပြီးစီးမှုနှင့် အပ်ဒိတ်များကို အခြေအနေပြဘားတွင် ပြရန် အထောက်အကူအေးဂျင့်ကို ခွင့်ပြုပါ"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"အားလုံး"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"အက်ပ်ကို မီဒီယာအထွက် ပြောင်းခွင့်ပြုရန်"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"အခြားအက်ပ်များတွင် အသံ (သို့) ဗီဒီယိုဖွင့်မည့် ချိတ်ဆက်ကိရိယာကို ဤအက်ပ်အား ရွေးခွင့်ပြုပါ။ ခွင့်ပြုပြီးလျှင် ဤအက်ပ်သည် နားကြပ်နှင့် စပီကာများကဲ့သို့ ရနိုင်သော စက်ပစ္စည်းစာရင်းကို ဝင်ကြည့်ပြီး အသံ (သို့) ဗီဒီယို တိုက်ရိုက်ဖွင့်မည့် (သို့) ကာစ်လုပ်မည့် ထုတ်ယူသည့် ကိရိယာကို ရွေးနိုင်သည်။"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"ဖိုင်အားလုံး သုံးခွင့်"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"ဖိုင်အားလုံးကို စီမံရန်အတွက် သုံးခွင့်ပေးရန်"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ဤစက်ပစ္စည်း (သို့) ချိတ်ဆက်ထားသော သိုလှောင်နေရာရှိ ဖိုင်များအားလုံးကို ဖတ်ရန်၊ ပြင်ဆင်ရန်နှင့် ဖျက်ရန် ဤအက်ပ်ကို ခွင့်ပြုပါ။ ခွင့်ပြုပြီးပါက အက်ပ်သည် သင့်အား အသိမပေးဘဲ ဖိုင်များကို အသုံးပြုနိုင်ပါမည်။"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ဖိုင်အားလုံးကို အသုံးပြုနိုင်သည်"</string>
@@ -4970,7 +4966,7 @@
     <string name="restrict_background_blocklisted" msgid="2308345280442438232">"နောက်ခံဒေတာကို ပိတ်ထားသည်"</string>
     <string name="data_saver_on" msgid="7848893946018448793">"ဖွင့်ပါ"</string>
     <string name="data_saver_off" msgid="5891210864117269045">"ပိတ်"</string>
-    <string name="data_saver_switch_title" msgid="7111538580123722959">"\'ဒေတာ ချွေတာမှုစနစ်\' ကို သုံးရန်"</string>
+    <string name="data_saver_switch_title" msgid="7111538580123722959">"ဒေတာချွေတာမှု သုံးရန်"</string>
     <string name="unrestricted_app_title" msgid="8531936851059106374">"ကန့်သတ်မဲ့ မိုဘိုင်းဒေတာသုံးစွဲမှု"</string>
     <string name="unrestricted_app_summary" msgid="8320813971858627624">"‘ဒေတာ ချွေတာမှု’ ဖွင့်ထားချိန်တွင် ကန့်သတ်မဲ့ မိုဘိုင်းဒေတာ သုံးခွင့်ပြုသည်"</string>
     <string name="home_app" msgid="6056850504746902747">"ပင်မစာမျက်နှာ အက်ပ်"</string>
@@ -5162,7 +5158,7 @@
     <string name="emergency_gesture_screen_title" msgid="3280543310204360902">"အရေးပေါ်  SOS"</string>
     <string name="emergency_gesture_switchbar_title" msgid="7421353963329899514">"အရေးပေါ် SOS ကို သုံးခြင်း"</string>
     <string name="emergency_gesture_screen_summary" msgid="6640521030845132507">"အောက်ပါ လုပ်ဆောင်ချက်များစတင်ရန် ‘ဖွင့်ပိတ်ခလုတ်’ ကို ၅ ကြိမ်နှင့်အထက် အမြန်နှိပ်ပါ"</string>
-    <string name="emergency_gesture_sound_setting_title" msgid="7153948164862156536">"အချက်ပေးခေါင်းလောင်းသံ ဖွင့်ရန်"</string>
+    <string name="emergency_gesture_sound_setting_title" msgid="7153948164862156536">"ကောင့်ဒေါင်း အချက်ပေးသံ ဖွင့်ရန်"</string>
     <string name="emergency_gesture_sound_setting_summary" msgid="6573377104470235173">"အရေးပေါ် SOS စတင်နေသောအခါ ကျယ်လောင်သောအသံကို ဖွင့်ရန်"</string>
     <string name="emergency_gesture_category_call_for_help_title" msgid="1680040129478289510">"အကူအညီအတွက် အကြောင်းကြားပါ"</string>
     <string name="emergency_gesture_call_for_help_title" msgid="4969340870836239982">"အကူအညီအတွက် ခေါ်ဆိုပါ"</string>
@@ -5799,7 +5795,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"‘အမြန်ဆက်တင်များ’ အတွက် လော့ခ်ဖွင့်ရန် လိုအပ်သည်"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"ခွင့်ပြုချက်မရှိဘဲ အပြောင်းအလဲများ မဖြစ်စေရန် Wi-Fi၊ ဘလူးတုသ်၊ မိုဘိုင်းဒေတာနှင့် လေယာဉ်ပျံမုဒ်တို့ သုံးရန်အတွက် သင့်စက်ကို လော့ခ်ဖွင့်ရပါမည်။"</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"ခွင့်ပြုချက်မရှိဘဲ ပြင်ဆင်ခြင်းမှ တားဆီးရန် Wi-Fi၊ ဘလူးတုသ်၊ မိုဘိုင်းဒေတာနှင့် လေယာဉ်ပျံမုဒ်တို့ကို အသုံးမပြုမီ သင့်စက်ကို အရင်လော့ခ်ဖွင့်ပါ။"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"ဖုန်းပြောနေစဉ် စာဖြင့်ဆက်သွယ်ရန်"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6517,8 +6513,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"သင့်ဆင်းမ်ကတ်ကို ဤစက်မှ ဖယ်ရှားလိုက်ပါက ၎င်းကို လော့ခ်ဖွင့်ရန်အတွက် ပင်နံပါတ်လိုအပ်အောင် သတ်မှတ်နိုင်သည်"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"နောက်သို့၊ ပင်မ၊ လတ်တလော။"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"လတ်တလော၊ ပင်မ၊ နောက်သို့။"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"အော်တိုလော့ခ်ဖွင့်ခြင်း မရနိုင်ပါ"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"အော်တိုလော့ခ်ဖွင့်ခြင်းဖြင့် ဆင်းမ်ကတ်ကာကွယ်ရေးသုံးရန် စခရင်လော့ခ် လိုအပ်သည်။ ဆင်းမ်ကတ်ကို ကာကွယ်ရန် ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်းကို သုံးနိုင်ပါသေးသည်။"</string>
 </resources>

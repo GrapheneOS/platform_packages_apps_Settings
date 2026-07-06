@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"画面ロックを設定"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"セキュリティを強化するために、このデバイスの PIN、パターン、またはパスワードを設定してください。"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"セキュリティを強化するために、このデバイスの PIN またはパスワードを設定してください。"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"セキュリティのため、このデバイスの PIN、パターン、またはパスワードを設定してください。"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"セキュリティのため、このデバイスの PIN またはパスワードを設定してください。"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"画面ロックを設定"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"画面ロックを設定"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"セキュリティ強化にはこのデバイスの PIN、パターン、またはパスワードを設定してください。"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"セキュリティを強化するために、このデバイスの PIN またはパスワードを設定してください。"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"顔認証または指紋認証を設定"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"セキュリティ保護のため、このデバイスのロック解除用に顔認証または指紋認証を設定してください"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"顔認証を設定"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"指紋認証を設定"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"顔認証または指紋認証によるロック解除を設定"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"指紋認証をセットアップする"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"セキュリティ保護のため、このデバイスのロック解除用に指紋認証を設定してください"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"顔認証によるロック解除のセットアップ"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"セキュリティ保護のため、このデバイスのロック解除用に顔認証を設定してください"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"セットアップ"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"ロック解除に使う指紋を追加"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"画面ロックを選択"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"画面ロックを選択"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"パスワードを忘れた場合"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"パターンを忘れた場合"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN を忘れた場合"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"続行するには PIN を入力してください"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"続行するにはパスワードを入力してください"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"パターンで本人確認を行います"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN で本人確認を行います"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"パスワードで本人確認を行います"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"デバイス管理"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"この管理アプリを有効にすると、アプリ（<xliff:g id="APP_NAME">%1$s</xliff:g>）に次の操作を許可することになります:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"このデバイスは <xliff:g id="APP_NAME_0">%1$s</xliff:g> によって管理および監視されます。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> は、アプリのブロックやコンテンツの制限など、保護者による使用制限の設定を管理できます。"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> さんがこのデバイスを管理し、アプリやデバイスの使用状況、アプリのブロック、コンテンツの制限などの保護者による使用制限の設定にアクセスできます"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"このデバイスは <xliff:g id="APP_NAME">%1$s</xliff:g> によって管理および監視されます。"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"この管理アプリは有効で、アプリ（<xliff:g id="APP_NAME">%1$s</xliff:g>）に次の操作を許可します:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"プロファイルマネージャを有効にしますか？"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI で管理"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"ステータスバー"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"ステータスバーのシステム アイコンと通知アイコンを管理します"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"デジタル アシスタント"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"ステータスバーにアシスタント エージェントを表示する"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"アシスタント エージェントがステータスバーにタスクの進行状況と最新情報を表示することを許可します"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"すべて"</string>
@@ -4528,7 +4516,7 @@
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"ロック中"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"ロック解除中"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"ブートローダーがロックされているため、このデバイスには公式の署名付きオペレーティング システムのみを読み込むことができます。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"ブートローダーのロックが解除されているため、非公式バージョンのオペレーティング システムをインストールできます。これにより、起動時に使用されるセキュリティ チェックが回避されます。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"ブートローダーのロックが解除されている場合、非公式バージョンのオペレーティング システムのインストールが可能になり、起動時のセキュリティ チェックも回避されます。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"ブートローダーの詳細"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"ブート状態"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"確認済み"</string>
@@ -4549,7 +4537,7 @@
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"しばらくしてからもう一度お試しください。問題が解決しない場合は、デバイスのメーカーにお問い合わせください"</string>
     <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"問題は検出されませんでした"</string>
     <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"リスクが検出されました"</string>
-    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"有害なソフトウェアからの保護が低下する可能性がある問題があります"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"有害なソフトウェアからの保護が低下する恐れがあります"</string>
     <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"リスクを確認"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"必要なもの"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"ブラウザを搭載した別のデバイス"</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"アプリにメディア出力の切り替えを許可"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"このアプリに、他のアプリの音声や動画を再生する接続済みデバイスの選択を許可します。許可された場合、このアプリは、使用可能なデバイス（ヘッドフォン、スピーカーなど）のリストにアクセスして、音声や動画のストリーミングやキャストに使用する出力デバイスを選択できるようになります。"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"すべてのファイルへのアクセス"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"アシスタントの音声を管理"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"アシスタント, LLM"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"アシスタントの音声の管理を許可する"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"このデバイスのアシスタントの音声を管理することをこのアプリに許可します。"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"全ファイルの管理権を付与"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"このアプリに対して、デバイス内または接続されているストレージ ボリューム内のファイルすべての参照、変更、削除を許可します。許可されている場合、アプリがユーザーの事前の承認なしにファイルにアクセスすることもあります。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"すべてのファイルにアクセス可能"</string>
@@ -6517,8 +6509,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"このデバイスから SIM を取り外したときに、SIM のロック解除に PIN を要求するように設定できます"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"[戻る]、[ホーム]、[最近]。"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"[最近]、[ホーム]、[戻る]。"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自動ロック解除を利用できません"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"自動ロック解除で SIM 保護を使用するには、画面ロックが必要です。手動ロック解除を使用して SIM を保護することが可能です。"</string>
 </resources>

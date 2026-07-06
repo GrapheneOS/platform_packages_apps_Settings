@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Setează o blocare a ecranului"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Pentru securitate sporită, setează un PIN, un model sau o parolă pentru acest dispozitiv."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Pentru securitate sporită, setează un PIN sau o parolă pentru acest dispozitiv."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Pentru securitatea ta, setează un PIN, un model sau o parolă pentru acest dispozitiv."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Pentru securitatea ta, setează un PIN sau o parolă pentru acest dispozitiv."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Setează blocarea ecranului"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Setează o blocare a ecranului"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Pentru securitate sporită, setează un PIN, un model sau o parolă pentru acest dispozitiv."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Pentru securitate sporită, setează un PIN sau o parolă pentru acest dispozitiv."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Setează un chip sau o amprentă"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Pentru siguranța ta, setează un chip sau o amprentă pentru a debloca dispozitivul"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Configurează Deblocarea facială"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Configurează Deblocarea cu amprenta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Setează deblocarea cu fața sau cu amprenta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Configurează Deblocarea cu amprenta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Din motive de securitate, setează o amprentă pentru a debloca dispozitivul"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configurează deblocarea cu fața"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Din motive de securitate, setează un chip pentru a debloca dispozitivul"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configurează"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Adaugă amprenta pentru deblocare"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Opțiuni blocare ecran"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Alege blocarea ecranului"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Ai uitat parola?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Ai uitat modelul?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Ai uitat codul PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Introdu codul PIN pentru a continua"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Introdu parola pentru a continua"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Prin model îți confirmi identitatea"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Prin PIN îți confirmi identitatea"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Prin parolă îți confirmi identitatea"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administratorul dispozitivului"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Activând această aplicație de administrare, veți permite aplicației <xliff:g id="APP_NAME">%1$s</xliff:g> să efectueze următoarele operațiuni:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Acest dispozitiv va fi gestionat și monitorizat de <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> va putea să gestioneze setările de control parental, cum ar fi blocarea aplicațiilor și restricțiile de conținut."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> te va ajuta să gestionezi dispozitivul și va avea acces la setările pentru control parental, cum ar fi utilizarea aplicațiilor și a dispozitivului, blocarea aplicațiilor și restricțiile de conținut"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Acest dispozitiv va fi gestionat și monitorizat de <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Această aplicație de administrare este activă și permite aplicației <xliff:g id="APP_NAME">%1$s</xliff:g> să efectueze următoarele operațiuni:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Activezi Administratorul de profil?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gestionează cu AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Bară de stare"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlează pictogramele de sistem și de notificare din bara de stare"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Asistent digital"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Afișează agentul asistent în bara de stare"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Permite agentului asistent să afișeze progresul activităților și actualizări în bara de stare"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Toate"</string>
@@ -4507,10 +4495,10 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Repornește"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Nu acum"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Află mai multe despre Protecția avansată a memoriei."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Verificarea sistemului de operare Android"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verificarea SO Android"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Verifică securitatea numărului versiunii și a stării versiunii dispozitivului"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"confirmare, transparență, binar, securitate, versiune"</string>
-    <string name="abt_about_app" msgid="3992467552225931416">"Verificarea sistemului de operare Android verifică dacă dispozitivul rulează o versiune Android oficială și sigură.\n\nPentru un plus de securitate, poți folosi un al doilea dispozitiv de încredere pentru a face o verificare independentă."</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Prin verificarea sistemului de operare Android se confirmă dacă dispozitivul rulează o versiune Android oficială și sigură.\n\nPentru un plus de securitate, poți folosi un al doilea dispozitiv de încredere pentru a face o verificare independentă."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"Nu sunt disponibile informații."</string>
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificare Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificată"</string>
@@ -4522,7 +4510,7 @@
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Distribuită pe scară largă"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Nu este folosită pe scară largă"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"Versiunea Android de pe dispozitiv este folosită de multe alte dispozitive. Versiunile distribuite pe scară largă au șanse mai mari să fie sigure.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Versiunea ta specifică de Android nu este folosită de multe dispozitive. Motivul ar putea fi actualizările recente de software, software-ul personalizat sau o versiune mai veche de pe dispozitiv. Actualizează dispozitivul pentru a menține versiunea Android actualizată.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Versiunea ta specifică de Android nu este folosită de multe dispozitive. Motivul ar putea fi actualizările recente de software, software-ul personalizat sau o versiune mai veche de pe dispozitiv. Actualizează dispozitivul pentru a avea cea mai recentă versiune Android.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Află mai multe despre prevalența versiunilor"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Blocat"</string>
@@ -4535,12 +4523,12 @@
     <string name="abt_boot_state_verified_explanation" msgid="6617847364139469390">"O stare de pornire verificată indică un sistem de operare oficial și nemodificat, care ajută la prevenirea modificărilor neautorizate ale setărilor.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_self_signed_summary" msgid="6759343818656671410">"Autosemnată"</string>
     <string name="abt_boot_state_self_signed_explanation" msgid="5475252449723777608">"O stare de pornire autosemnată indică un sistem de operare care a fost semnat cu o cheie personalizată, nu cu cheia oficială a producătorului. Acest lucru este tipic pentru software-ul personalizat pe care l-ai instalat, dar poate prezenta riscuri dacă nu l-ai autorizat personal.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Neconfirmată"</string>
+    <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Neverificată"</string>
     <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"O stare de pornire neverificată sugerează că bootloaderul dispozitivului este deblocat. Un bootloader deblocat permite modificarea software-ului de sistem și expune datele la un risc mai mare de amenințări de securitate.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Nereușită"</string>
     <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"O stare de pornire nereușită sugerează că software-ul dispozitivului a fost modificat sau manipulat. Dispozitivul poate să nu pornească normal sau să nu-ți protejeze datele în siguranță.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Află mai multe despre stările de pornire"</string>
-    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Confirmă cu alt dispozitiv"</string>
+    <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Verifică folosind alt dispozitiv"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Valoare hash pentru pornirea verificată"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Poți să verifici dacă versiunea Android este autentică folosind un al doilea dispozitiv de încredere."</string>
     <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"Nu se poate conecta"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Permite aplicației să schimbe ieșirea media"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Permite aplicației să aleagă dispozitivul conectat care redă conținut audio sau video din alte aplicații. Dacă acorzi această permisiune, aplicația poate să acceseze lista dispozitivelor disponibile, cum ar fi căștile și difuzoarele, și să aleagă dispozitivul de ieșire folosit pentru a reda în stream sau a proiecta conținut audio sau video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Acces la toate fișierele"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permite gestionarea fișierelor"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permite aplicației să citească, să modifice și să șteargă toate fișierele de pe dispozitiv sau din spațiile de stocare conectate. Dacă îi permiți, aplicația poate accesa fișierele fără consimțământul tău explicit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Poate accesa toate fișierele"</string>
@@ -6517,8 +6513,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Poți să soliciți un PIN pentru a debloca SIM-ul când este scos din acest dispozitiv"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Înapoi, Ecran de pornire, Recente."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recente, Ecran de pornire, Înapoi."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Deblocarea automată nu este disponibilă"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Este necesară blocarea ecranului pentru a folosi protecția SIM-ului cu deblocarea automată. Poți folosi în continuare deblocarea manuală pentru a-ți proteja SIM-ul."</string>
 </resources>

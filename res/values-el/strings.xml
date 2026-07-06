@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ορισμός κλειδώματος οθόνης"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Για πρόσθετη ασφάλεια, ορίστε PIN, μοτίβο ή κωδικό πρόσβασης για αυτή τη συσκευή."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Για πρόσθετη ασφάλεια, ορίστε PIN ή κωδικό πρόσβασης για αυτή τη συσκευή"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Για την ασφάλειά σας, ορίστε PIN, μοτίβο ή κωδικό πρόσβασης για αυτή τη συσκευή."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Για την ασφάλειά σας, ορίστε PIN ή κωδικό πρόσβασης για αυτή τη συσκευή"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ρύθμιση κλειδώματος οθόνης"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ορισμός κλειδώματος οθόνης"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Για πρόσθετη ασφάλεια, ορίστε PIN, μοτίβο ή κωδικό πρόσβασης για αυτή τη συσκευή."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Για πρόσθετη ασφάλεια, ορίστε PIN ή κωδικό πρόσβασης για αυτή τη συσκευή"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Ορισμός προσώπου ή δακτυλικού αποτυπώματος"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Για λόγους ασφάλειας, ορίστε ένα πρόσωπο ή δακτυλικό αποτύπωμα για το ξεκλείδωμα αυτής της συσκευής"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Ρύθμιση Ξεκλειδώματος με το πρόσωπο"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Ρύθμιση Ξεκλειδώματος με δακτυλικό αποτύπωμα"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Ρύθμιση Ξεκλειδώματος με το πρόσωπο ή με δακτυλικό αποτύπωμα"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Ρύθμιση Ξεκλειδώματος με δακτυλικό αποτύπωμα"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Για την ασφάλειά σας, ορίστε ένα δακτυλικό αποτύπωμα για ξεκλείδωμα αυτής της συσκευής"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Ρύθμιση Ξεκλειδώματος με το πρόσωπο"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Για την ασφάλειά σας, ορίστε ένα πρόσωπο για το ξεκλείδωμα αυτής της συσκευής"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Ρύθμιση"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Προσθέστε δακτυλικό αποτύπωμα για ξεκλείδωμα"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Επιλογή κλειδ. οθ."</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Επιλογή κλειδώματος οθόνης"</string>
@@ -1780,7 +1768,7 @@
     <string name="reset_esim_error_title" msgid="6516110227665862295">"Δεν είναι δυνατή η διαγραφή των eSIM"</string>
     <string name="reset_esim_error_msg" msgid="8459527827897797168">"Προέκυψε πρόβλημα και οι eSIM δεν διαγράφηκαν.\n\nΕπανεκκινήστε τη συσκευή και δοκιμάστε ξανά."</string>
     <string name="reset_private_space_delete_title" msgid="2555885198282572990">"Διαγραφή ιδιωτικού χώρου"</string>
-    <string name="main_clear_title" msgid="277664302144837723">"Διαγραφή όλων των δεδομένων (επαναφ. ρυθμίσεων)"</string>
+    <string name="main_clear_title" msgid="277664302144837723">"Διαγραφή όλων των δεδομένων (επαν. εργ. ρυθ.)"</string>
     <string name="main_clear_short_title" msgid="4752094765533020696">"Διαγρ. δεδομ. (εργ. επαναφ.)"</string>
     <string name="main_clear_desc_also_erases_external" msgid="3687911419628956693"><li>"Μουσικής"</li>\n<li>"Φωτογραφιών"</li>\n<li>"Άλλων δεδομένων χρήστη"</li></string>
     <string name="main_clear_desc_also_erases_esim" msgid="4553469876411831729"><li>"eSIM"</li></string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Ξεχάσατε τον κωδικό πρόσβασής σας;"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Ξεχάσατε το μοτίβο σας;"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Ξεχάσατε το PIN σας;"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Εισαγάγετε το PIN για να συνεχίσετε"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Εισαγάγετε τον κωδικό πρόσβασης για να συνεχίσετε"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Το μοτίβο επαληθεύει την ταυτότητά σας"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Το PIN επαληθεύει την ταυτότητά σας"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Ο κωδικός πρόσβασης επαληθεύει την ταυτότητά σας"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Διαχειριστής συσκευής"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Η ενεργοποίηση αυτής της εφαρμογής διαχειριστή θα επιτρέψει στην εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g> να εκτελεί τις παρακάτω ενέργειες:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Αυτή η συσκευή θα διαχειρίζεται και θα παρακολουθείται από την εφαρμογή <xliff:g id="APP_NAME_0">%1$s</xliff:g>. Η εφαρμογής \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> θα μπορεί να διαχειρίζεται τις ρυθμίσεις γονικών ελέγχων, όπως τον αποκλεισμό εφαρμογών και τους περιορισμούς περιεχομένου."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"Ο χρήστης <xliff:g id="APP_NAME">%1$s</xliff:g> θα διαχειρίζεται από κοινού αυτή τη συσκευή και θα έχει πρόσβαση στις ρυθμίσεις γονικών ελέγχων, όπως στη χρήση εφαρμογών και συσκευών, στον αποκλεισμό εφαρμογών και στους περιορισμούς περιεχομένου"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Αυτή η συσκευή θα διαχειρίζεται και θα παρακολουθείται από την εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Αυτή η εφαρμογή διαχειριστή είναι ενεργή και επιτρέπει στην εφαρμογή <xliff:g id="APP_NAME">%1$s</xliff:g> να εκτελεί τις παρακάτω λειτουργίες:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Ενεργοποιήστε προφίλ διαχειριστή;"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Διαχείριση με AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Γραμμή κατάστασης"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Έλεγχος εικονιδίων συστήματος και ειδοποιήσεων στη γραμμή κατάστασης"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Ψηφιακός βοηθός"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Εμφάνιση agent βοηθού στη γραμμή κατάστασης"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Να επιτρέπεται στο agent του Βοηθού να εμφανίζει την πρόοδο και τις ενημερώσεις των εργασιών στη γραμμή κατάστασης"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Όλα"</string>
@@ -4507,7 +4495,7 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Επανεκκίνηση"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Όχι τώρα"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Μάθετε περισσότερα για τη λειτουργία Advanced memory protection."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Επαλήθευση λειτουργικού συστήματος Android"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Επαλήθευση λειτ. Android"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Ελέγξτε την ασφάλεια του αριθμού έκδοσης και της κατάστασης έκδοσης της συσκευής σας"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"επαλήθευση, διαφάνεια, δυαδικό, ασφάλεια, έκδοση"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Η επαλήθευση του λειτουργικού συστήματος Android ελέγχει ότι η συσκευή σας εκτελεί μια επίσημη και ασφαλή έκδοση Android.\n\nΓια επιπλέον ασφάλεια, μπορείτε να χρησιμοποιήσετε μια αξιόπιστη δεύτερη συσκευή για να εκτελέσετε μια ανεξάρτητη επαλήθευση."</string>
@@ -4539,7 +4527,7 @@
     <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Η μη επαληθευμένη κατάσταση εκκίνησης υποδηλώνει ότι το πρόγραμμα φόρτωσης εκκίνησης της συσκευής σας είναι ξεκλειδωμένο. Ένα ξεκλειδωμένο πρόγραμμα φόρτωσης εκκίνησης επιτρέπει την τροποποίηση του λογισμικού συστήματος και εκθέτει τα δεδομένα σας σε μεγαλύτερο κίνδυνο από απειλές ασφαλείας.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Αποτυχία"</string>
     <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Η αποτυχία κατάστασης εκκίνησης υποδηλώνει ότι το λογισμικό της συσκευής σας έχει τροποποιηθεί ή παραβιαστεί. Η συσκευή σας ενδέχεται να μην πραγματοποιεί εκκίνηση κανονικά ή να μην προστατεύει τα δεδομένα σας με ασφάλεια.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Μάθετε περισσότερα σχετικά με τις καταστάσεις εκκίνησης"</string>
+    <string name="abt_boot_state_learn_more" msgid="830110524053726258">"Περισσότερα για τις καταστάσεις εκκίνησης"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Επαλήθευση με άλλη συσκευή"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Κατακερματισμός επαληθευμένης εκκίνησης"</string>
     <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"Μπορείτε να επαληθεύσετε αν έχετε αυθεντική έκδοση του Android, χρησιμοποιώντας μια αξιόπιστη δεύτερη συσκευή."</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Να επιτρέπεται η αλλαγή εξόδου μέσων"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Να επιτρέπεται στην εφαρμογή να επιλέγει ποια συνδεδεμένη συσκευή θα αναπαράγει ήχο ή βίντεο από άλλες εφαρμογές. Αν επιτρέπεται, η εφαρμογή θα έχει πρόσβαση σε μια λίστα διαθέσιμων συσκευών, όπως ακουστικά και ηχεία και θα επιλέγει ποια συσκευή εξόδου θα χρησιμοποιείται για ροή ή μετάδοση ήχου ή βίντεο."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Πρόσβαση σε όλα τα αρχεία"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Να επιτρέπεται η πρόσβαση για τη διαχείριση όλων των αρχείων"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Να επιτρέπεται σε αυτή την εφαρμογή η ανάγνωση, η τροποποίηση και η διαγραφή όλων των αρχείων σε αυτή τη συσκευή και σε κάθε συνδεδεμένη μονάδα αποθήκευσης. Εάν εκχωρηθούν σχετικά δικαιώματα, η εφαρμογή μπορεί να έχει πρόσβαση σε αρχεία χωρίς να έχετε ενημερωθεί ρητά."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Με πρόσβαση σε όλα τα αρχεία"</string>
@@ -5799,7 +5795,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Απαιτείται ξεκλείδωμα για τις Γρήγορες ρυθμίσεις"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Για να αποτρέψετε μη εξουσιοδοτημένες αλλαγές, πρέπει να ξεκλειδώσετε τη συσκευή σας για να χρησιμοποιήσετε το Wi-Fi, το Bluetooth, τα δεδομένα κινητής τηλεφωνίας και τη λειτουργία πτήσης."</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Για να αποτρέψετε μη εξουσιοδοτημένες αλλαγές, πρέπει να ξεκλειδώσετε τη συσκευή σας για να ενεργοποιήσετε το Wi-Fi, το Bluetooth, τα δεδομένα κινητής τηλεφωνίας και τη λειτουργία πτήσης."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Χρησιμοποιήστε κείμενο για να επικοινωνήσετε κατά τη διάρκεια μιας κλήσης"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Μπορείτε να απαιτήσετε PIN για το ξεκλείδωμα της SIM όταν αφαιρείται από αυτή τη συσκευή"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Πίσω, Αρχική, Πρόσφατα."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Πρόσφατα, Αρχική, Πίσω."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Το αυτόματο ξεκλείδωμα δεν είναι διαθέσιμο"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Για τη χρήση της προστασίας SIM με αυτόματο ξεκλείδωμα, απαιτείται κλείδωμα οθόνης. Μπορείτε ακόμα να χρησιμοποιήσετε το μη αυτόματο ξεκλείδωμα για να προστατεύσετε τη SIM."</string>
 </resources>

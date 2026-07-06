@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ekran qulfini sozlash"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Xavfsizlikni kuchaytirish uchun ushbu qurilmada PIN kod, grafik kalit yoki parol yarating."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Xavfsizlikni kuchaytirish uchun ushbu qurilmada PIN kod yoki parol yarating."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Xavfsizlik uchun ushbu qurilmada PIN kod, grafik kalit yoki parol yarating."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Xavfsizlik uchun ushbu qurilmada PIN kod yoki parol yarating."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ekran qulfini sozlash"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ekran qulfini sozlash"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Xavfsizlikni kuchaytirish uchun ushbu qurilmada PIN kod, grafik kalit yoki parol yarating."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Xavfsizlikni kuchaytirish uchun ushbu qurilmada PIN kod yoki parol yarating."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Yuz yoki barmoq izini sozlash"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Xavfsizlik maqsadida bu qurilmani ochish uchun Yuz yoki Barmoq izini sozlang"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Yuz bilan ochishni sozlash"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Barmoq izi bilan ochishni sozlash"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Yuz yoki Barmoq izi bilan ochishni sozlash"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Barmoq izi bilan ochishni sozlang"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Xavfsizlik uchun bu qurilmani ochish uchun barmoq izini sozlang"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Yuz bilan ochish funksiyasini sozlash"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Xavfsizlik uchun bu qurilmani ochish uchun Yuzni sozlang"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Sozlash"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Qulfdan chiqarish uchun barmoq izini kiriting"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Ekran qulfini tanlang"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ekran qulfini tanlang"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Parolni unutdingizmi?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Chizmali kalitni unutdingizmi?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN kodni unutdingizmi?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Davom etish uchun PIN kodni kiriting"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Davom etish uchun parolni kiriting"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Grafik kalit shaxsingizni tasdiqlaydi"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN kod shaxsingizni tasdiqlaydi"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Parol shaxsingizni tasdiqlaydi"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Qurilma administratori"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Administrator ilovasi faollashsa, <xliff:g id="APP_NAME">%1$s</xliff:g> ilovasiga quyidagilarni bajarish uchun ruxsat beriladi:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Bu qurilma <xliff:g id="APP_NAME_0">%1$s</xliff:g> tomonidan boshqariladi va nazorat qilinadi. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ilovalarni bloklash va kontentni cheklash kabi ota-ona nazorati sozlamalarini boshqara oladi."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ushbu qurilmani boshqarishda yordam beradi hamda ilova va qurilmadan foydalanish, ilovalarni bloklash va kontent uchun cheklovlar kabi ota-ona nazorati sozlamalaridan foydalanish ruxsatiga ega boʻladi"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Bu qirilma <xliff:g id="APP_NAME">%1$s</xliff:g> tomonidan boshqariladi va nazorat qilinadi."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Administrator ilovasi faol va u <xliff:g id="APP_NAME">%1$s</xliff:g> ilovasiga quyidagilarni bajarish uchun ruxsat bergan:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Profil boshqaruvchisi faollashtirilsinmi?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI yordamida boshqarish"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Holat paneli"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Holat panelidagi tizim va bildirishnoma belgilarini boshqarish"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Raqamli assistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Assistent agentini holat qatorida chiqarish"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Assistent agenti vazifa bajarilishi va yangilanishlarni holat qatorida chiqarishiga ruxsat bering"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Hammasi"</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Ilova media chiqishini tanlashiga ruxsat berish"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Bu ilovaga qaysi ulangan qurilmada boshqa ilovadan audio yoki video ijro etishni tanlashga ruxsat berish. Ruxsat berilsa, bu ilova quloqlik va karnay kabi qurilmalar roʻyxatini olishi va qaysi chiqish qurilmasida audio yoki video ijro etilishini tanlashiga ruxsat beriladi."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Barcha fayllarga kirish ruxsati"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Yordamchi audiosini boshqarish"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"yordamchi, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Yordamchi audiosini boshqarishga ruxsat berish"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Ushbu ilovaga qurilmadagi yordamchi audiosini boshqarishga ruxsat bering."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Barcha fayllarni boshqarishga ruxsat"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Bu ilovaga mazkur qurilmadagi yoki ulangan xotira qurilmalaridagi barcha fayllarni oʻqish, tahrirlash va oʻchirib tashlash uchun ruxsat beriladi. Ruxsat berilgandan keyin ilova fayllardan sizning xabaringizsiz foydalana oladi."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Barcha fayllarga ruxsati bor ilova"</string>
@@ -6516,8 +6508,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"SIM karta bu qurilmadan olib tashlanganda uni qulfdan chiqarish uchun PIN kod talab qilishingiz mumkin"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Orqaga, Bosh sahifa, Oxirgilar."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Oxirgilar, Bosh sahifa, Orqaga."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Avtomatik qulfdan chiqarish ishlamaydi"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM kartani avtomatik ochish bilan himoyalash uchun ekran qulfi talab etiladi. SIM kartani himoyalash uchun oddiy usulda qulfdan chiqarishdan foydalanishingiz mumkin."</string>
 </resources>

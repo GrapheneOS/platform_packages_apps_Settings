@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Configurer le déverrouillage de l\'écran"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Pour plus de sécurité, définissez un code PIN, un schéma ou un mot de passe pour cet appareil."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Pour plus de sécurité, définissez un code ou un mot de passe pour cet appareil."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Pour votre sécurité, définissez un code, un schéma ou un mot de passe pour cet appareil."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Pour votre sécurité, définissez un code ou un mot de passe pour cet appareil."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Configurer le déverrouillage de l\'écran"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Définir le verrouillage de l\'écran"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Pour plus de sécurité, définissez un code, un schéma ou un mot de passe pour cet appareil."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Pour plus de sécurité, définissez un code ou un mot de passe pour cet appareil."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Configurer un visage ou une empreinte digitale"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Pour votre sécurité, configurez la reconnaissance faciale ou une empreinte digitale pour déverrouiller cet appareil"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Config. déverrouillage par reconnaissance faciale"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Config. déverrouillage par empreinte digitale"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Configurer le déverrouillage par reconnaissance faciale ou empreinte digitale"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Configurer le déverrouillage par empreinte digitale"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Pour votre sécurité, configurez une empreinte digitale pour déverrouiller cet appareil"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configurer le déverrouillage avec le visage"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Pour votre sécurité, configurez un visage pour déverrouiller cet appareil"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configurer"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Ajouter empreinte digitale pour déverrouiller"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Verrouillage de l\'écran"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Méthode de déverrouillage de l\'écran"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Mot de passe oublié ?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Schéma oublié ?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Code oublié ?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Saisissez votre code pour continuer"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Saisissez votre mot de passe pour continuer"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Votre schéma confirme votre identité"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Votre code confirme votre identité"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Votre mot de passe confirme votre identité"</string>
@@ -2172,7 +2162,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Paramètres"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Langue"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Afficher le bouton du sélecteur de clavier"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Autoriser l\'affichage du bouton du contacteur du clavier dans la barre de navigation lorsqu\'un champ de saisie est sélectionné"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Autoriser l\'affichage du bouton du sélecteur de clavier dans la barre de navigation lorsqu\'un champ de saisie est sélectionné"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Applis de clavier"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Paramètres de langue et d\'applis pour <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -2633,7 +2623,7 @@
     <string name="accessibility_notification_high_contrast_text_title" msgid="2297915407152953323">"Améliorer le contraste du texte"</string>
     <string name="accessibility_notification_high_contrast_text_body_message" msgid="6846453833480117658">"Le texte avec contour a remplacé le texte avec contraste élevé. Vous pouvez l\'activer dans <xliff:g id="SETTINGS">%1$s</xliff:g>."</string>
     <string name="accessibility_notification_high_contrast_text_action_open_settings" msgid="5945069315472850294">"Accéder aux <xliff:g id="SETTINGS">%1$s</xliff:g>"</string>
-    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"La correction des couleurs a été mise à jour"</string>
+    <string name="accessibility_notification_color_correction_title" msgid="1536017003107716033">"La correction des couleurs a été modifiée"</string>
     <string name="accessibility_notification_color_correction_body" msgid="1186038459881583868">"Consultez vos paramètres de correction des couleurs"</string>
     <string name="accessibility_notification_color_correction_action_review" msgid="2099087389173517704">"Consulter"</string>
     <string name="accessibility_toggle_maximize_text_contrast_preference_title" msgid="8848579943445806659">"Texte avec contour"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administration de l\'appareil"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Si vous activez cette appli d\'administration, l\'appli <xliff:g id="APP_NAME">%1$s</xliff:g> pourra effectuer les opérations suivantes :"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Cet appareil sera géré et surveillé par <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> pourra gérer les paramètres de contrôle parental, comme le blocage d\'applications et les restrictions de contenu."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> aidera à gérer cet appareil et aura accès aux paramètres de contrôle parental, comme l\'utilisation des applis et de l\'appareil, le blocage d\'applis et les restrictions de contenu"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Cet appareil sera géré et surveillé par <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Cette application d\'administration est active et permet à l\'appli <xliff:g id="APP_NAME">%1$s</xliff:g> d\'effectuer les opérations suivantes :"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Activer le gestionnaire de profil ?"</string>
@@ -3531,7 +3520,7 @@
     <string name="switch_to_dock_user_when_docked" msgid="2324395443311905635">"Passer en admin quand sur station d\'accueil"</string>
     <string name="user_deleted_confirmation_toast" msgid="3688607113581096800">"Utilisateur supprimé"</string>
     <string name="user_confirm_remove_self_title" msgid="926265330805361832">"Supprimer votre profil ?"</string>
-    <string name="user_confirm_remove_title" msgid="3626559103278006002">"Supprimer l\'utilisateur ?"</string>
+    <string name="user_confirm_remove_title" msgid="3626559103278006002">"Supprimer cet utilisateur ?"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"Supprimer ce profil ?"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"Supprimer le profil pro ?"</string>
     <string name="user_confirm_remove_message" msgid="362545924965977597">"L\'ensemble des applications et des données seront supprimées."</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gérer avec l\'IA"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barre d\'état"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Contrôler les icônes système et de notification dans la barre d\'état"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Assistant numérique"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Afficher l\'agent assistant dans la barre d\'état"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Autoriser l\'agent assistant à afficher la progression des tâches et les infos associées dans la barre d\'état"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Toutes"</string>
@@ -4522,13 +4510,13 @@
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"Largement distribué"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"Peu utilisé"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"La version d\'Android sur votre appareil est utilisée par de nombreux autres appareils. Les builds largement distribués sont plus susceptibles d\'être sécurisés.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Votre version spécifique d\'Android n\'est pas partagée par de nombreux appareils. Cela peut être dû à des mises à jour logicielles récentes, à un logiciel personnalisé ou à une ancienne version sur votre appareil. Mettez à jour votre appareil pour que votre version d\'Android reste à jour.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"Peu d\'appareils utilisent votre version spécifique d\'Android. Cela peut être dû à des mises à jour logicielles récentes, à un logiciel personnalisé ou à une ancienne version sur votre appareil. Mettez à jour votre appareil pour que votre version d\'Android reste à jour.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"En savoir plus sur la prévalence des builds"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Verrouillé"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Déverrouillé"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Un bootloader verrouillé garantit que seul le système d\'exploitation officiel et approuvé peut être chargé sur cet appareil.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Un bootloader déverrouillé permet d\'installer des versions non officielles de systèmes d\'exploitation, avec la probabilité d\'un contournement des contrôles de sécurité utilisés au démarrage.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Un bootloader déverrouillé permet d\'installer des versions non officielles de systèmes d\'exploitation, ce qui contourne les contrôles de sécurité utilisés au démarrage.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"En savoir plus sur le bootloader"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"État du démarrage"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Validé"</string>
@@ -4538,7 +4526,7 @@
     <string name="abt_boot_state_unverified_summary" msgid="1743339502783599454">"Non validé"</string>
     <string name="abt_boot_state_unverified_explanation" msgid="5556785965225403775">"Un état de démarrage non validé suggère que le bootloader de votre appareil est déverrouillé. Un bootloader déverrouillé permet de modifier le logiciel système et expose vos données à un risque plus élevé de menaces de sécurité.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_failed_summary" msgid="8394620559586145211">"Échec"</string>
-    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Un état de démarrage en échec suggère que le logiciel de votre appareil a été modifié ou falsifié. Votre appareil pourrait ne pas démarrer normalement ou de ne pas protéger vos données de manière sécurisée.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_boot_state_failed_explanation" msgid="7457139704994074616">"Un état de démarrage en échec suggère que le logiciel de votre appareil a été modifié ou falsifié. Votre appareil pourrait ne pas démarrer normalement ou ne pas protéger vos données de manière sécurisée.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_boot_state_learn_more" msgid="830110524053726258">"En savoir plus sur les états de démarrage"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"Valider avec un autre appareil"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"Hachage de démarrage validé"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Autoriser l\'appli à modifier la sortie média"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Autoriser cette appli à choisir quel appareil connecté peut lire une piste audio ou une vidéo à partir d\'autres applis. Si elle y a été autorisée, cette appli peut accéder à une liste d\'appareils disponibles tels que des casques audio ou des enceintes et choisir le périphérique de sortie à utiliser pour caster ou lire en streaming une piste audio ou une vidéo."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Accès à tous les fichiers"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Autoriser l\'accès pour gérer tous les fichiers"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Autoriser cette appli à lire, modifier et supprimer tous les fichiers sur cet appareil ou sur n\'importe quel volume de stockage connecté. Si cette option est activée, l\'appli pourra accéder à des fichiers à votre insu."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Peut peut accéder à tous les fichiers"</string>
@@ -6282,7 +6278,7 @@
     <string name="supervision_app_store_filters_zero_state_title" msgid="8486755231321410689">"Aucun magasin d\'applications activé"</string>
     <string name="supervision_app_store_filters_zero_state_summary" msgid="7001021541178539839">"Les filtres de contenu pour les magasins d\'applications ne sont pas disponibles, car aucun magasin n\'est activé sur cet appareil. Pour définir des filtres de contenu, réactivez les magasins d\'applications dans Paramètres &gt; Applications."</string>
     <string name="supervision_manage_all_apps_title" msgid="3039212176976392562">"Limites pour les applications"</string>
-    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Limites pour les applications définies"</string>
+    <string name="supervision_app_limits_summary_with_limits" msgid="2501380104548611136">"Limites définies pour les applications"</string>
     <string name="supervision_app_limits_summary_no_limits" msgid="5577169670592233903">"Aucune"</string>
     <string name="supervision_app_limits_summary_supervision_disabled" msgid="4278252082683385033">"Bloquez des applis et définissez des limites"</string>
     <string name="supervision_manage_all_apps_sort_by_name" msgid="9127737188914290573">"Nom"</string>
@@ -6501,23 +6497,21 @@
     <string name="app_lock_settings_promo_card_description_pin" msgid="1257583652243031903">"Le verrouillage d\'application sécurise vos applis avec votre code"</string>
     <string name="app_lock_settings_promo_card_description_pattern" msgid="6554056333573156718">"Le verrouillage d\'application sécurise vos applications avec votre schéma"</string>
     <string name="app_lock_settings_promo_card_description_password" msgid="3340335368932238252">"Le verrouillage d\'application sécurise vos applis avec votre mot de passe"</string>
-    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par empreinte digitale ou votre code"</string>
-    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par empreinte digitale ou votre schéma"</string>
-    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par empreinte digitale ou votre mot de passe"</string>
-    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par reconnaissance faciale ou votre code"</string>
-    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par reconnaissance faciale ou votre schéma"</string>
-    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par reconnaissance faciale ou votre mot de passe"</string>
-    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par empreinte digitale ou par reconnaissance faciale, ou avec votre code"</string>
-    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par empreinte digitale ou par reconnaissance faciale, ou avec votre schéma"</string>
-    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Le verrouillage d\'application sécurise vos applis avec le déverrouillage par empreinte digitale ou par reconnaissance faciale, ou avec votre mot de passe"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pin" msgid="813977363015222960">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par empreinte digitale ou avec votre code"</string>
+    <string name="app_lock_settings_promo_card_description_fp_pattern" msgid="1244332508910312593">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par empreinte digitale ou avec votre schéma"</string>
+    <string name="app_lock_settings_promo_card_description_fp_password" msgid="5456216086771401074">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par empreinte digitale ou avec votre mot de passe"</string>
+    <string name="app_lock_settings_promo_card_description_face_pin" msgid="8449976070950904940">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par reconnaissance faciale ou avec votre code"</string>
+    <string name="app_lock_settings_promo_card_description_face_pattern" msgid="603544159169341969">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par reconnaissance faciale ou avec votre schéma"</string>
+    <string name="app_lock_settings_promo_card_description_face_password" msgid="5079773605500892352">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par reconnaissance faciale ou avec votre mot de passe"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pin" msgid="6382040289841676545">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par empreinte digitale, par reconnaissance faciale ou avec votre code"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_pattern" msgid="6164743894232150015">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par empreinte digitale, par reconnaissance faciale ou avec votre schéma"</string>
+    <string name="app_lock_settings_promo_card_description_fp_face_password" msgid="3263877296380108397">"Le verrouillage d\'application sécurise vos applis grâce au déverrouillage par empreinte digitale, par reconnaissance faciale ou avec votre mot de passe"</string>
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Le verrouillage d\'application sécurise vos applis avec vos données biométriques ou le verrouillage de l\'écran"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Paramètres du verrouillage d\'application"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Sécurité de la SIM"</string>
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Vous pouvez exiger un code pour déverrouiller votre SIM lorsqu\'elle est retirée de cet appareil"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Retour, Accueil, Récents."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Récents, Accueil, Retour."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Déverrouillage automatique indisponible"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Le verrouillage de l\'écran est requis pour utiliser la protection de la SIM avec le déverrouillage automatique. Vous pouvez toujours utiliser le déverrouillage manuel pour protéger votre SIM."</string>
 </resources>

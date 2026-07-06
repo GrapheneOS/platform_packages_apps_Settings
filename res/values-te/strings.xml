@@ -442,7 +442,7 @@
     <string name="security_settings_fingerprint_title" msgid="7564944192711394896">"వేలిముద్రలు"</string>
     <string name="security_settings_category_use_fingerprint" msgid="4273932435979772330">"దీని కోసం వేలిముద్రను ఉపయోగించండి"</string>
     <string name="security_settings_fingerprint_preference_title" msgid="2484965173528415458">"వేలిముద్ర"</string>
-    <string name="security_settings_fingerprint_settings_preferences_category" msgid="8975029409126780752">"వేలిముద్ర అన్‌లాక్ ఉపయోగిస్తున్నప్పుడు"</string>
+    <string name="security_settings_fingerprint_settings_preferences_category" msgid="8975029409126780752">"వేలిముద్ర అన్‌లాక్‌ను ఉపయోగిస్తున్నప్పుడు"</string>
     <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"ఆఫీస్ కోసం వేలిముద్ర"</string>
     <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"వర్క్ కోసం వేలిముద్ర"</string>
     <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"ఎన్‌రోల్ అయిన‌ వేలిముద్రలను చెక్ చేయండి"</string>
@@ -629,7 +629,7 @@
     <string name="security_settings_fingerprint_enroll_lift_touch_again" msgid="2590665137265458789">"వేలిని పైకి ఎత్తి, ఆపై మళ్లీ సెన్సార్‌ను తాకండి"</string>
     <string name="security_settings_fingerprint_bad_calibration_title" msgid="3073145395701953620">"వేలిముద్ర సెన్సార్‌ను ఉపయోగించడం సాధ్యం కాదు"</string>
     <string name="security_settings_fingerprint_bad_calibration" msgid="304585658839584958">"రిపెయిర్ ప్రొవైడర్‌ను చూడండి."</string>
-    <string name="security_settings_screen_off_unlock_udfps_title" msgid="3862344421345708607">"స్క్రీన్-ఆఫ్ వేలిముద్ర అన్‌లాక్ చేయండి"</string>
+    <string name="security_settings_screen_off_unlock_udfps_title" msgid="3862344421345708607">"స్క్రీన్-ఆఫ్ ఫింగర్‌ప్రింట్ (వేలిముద్ర) అన్‌లాక్"</string>
     <string name="security_settings_screen_off_unlock_udfps_description" msgid="6950375823241861147">"స్క్రీన్ ఆఫ్‌లో ఉన్నప్పుడు కూడా వేలిముద్ర అన్‌లాక్ ఫీచర్‌ను ఉపయోగించండి"</string>
     <string name="security_settings_screen_off_unlock_udfps_keywords" msgid="7550893353934831569">"స్క్రీన్-ఆఫ్, అన్‌లాక్ చేయండి"</string>
     <string name="security_advanced_settings" msgid="6260756619837834042">"మరిన్ని సెక్యూరిటీ సెట్టింగ్‌లు"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"స్క్రీన్ లాక్‌ను సెట్ చేయండి"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"ఈ డివైజ్‌కు అదనపు సెక్యూరిటీ ఉండేందుకు గాను PIN, ఆకృతి, లేదా పాస్‌వర్డ్‌ను సెట్ చేయండి."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"ఈ డివైజ్‌కు అదనపు సెక్యూరిటీ ఉండేందుకు గాను PIN, లేదా పాస్‌వర్డ్‌ను సెట్ చేయండి."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"మీ సెక్యూరిటీ కోసం, ఈ డివైజ్‌కు PINను, ఆకృతిని, లేదా పాస్‌వర్డ్‌ను సెట్ చేయండి."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"మీ సెక్యూరిటీ కోసం, ఈ డివైజ్‌కు PIN లేదా పాస్‌వర్డ్‌ను సెట్ చేయండి."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"స్క్రీన్ లాక్‌ను సెట్ చేయండి"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"స్క్రీన్ లాక్‌ను సెట్ చేయండి"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"అదనపు సెక్యూరిటీ కోసం, ఈ డివైజ్‌కు PIN, ఆకృతి, లేదా పాస్‌వర్డ్‌ను సెట్ చేయండి."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"ఈ డివైజ్‌కు అదనపు సెక్యూరిటీ ఉండేందుకు గాను PIN, లేదా పాస్‌వర్డ్‌ను సెట్ చేయండి."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"ఫేస్ లేదా వేలిముద్రను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"మీ సెక్యూరిటీ కోసం, ఈ డివైజ్‌ను అన్‌లాక్ చేయడానికి ఫేస్ లేదా వేలిముద్రను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"ఫేస్ అన్‌లాక్‌ను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"వేలిముద్ర అన్‌లాక్‌ను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"ఫేస్ లేదా వేలిముద్ర అన్‌లాక్‌ను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"వేలిముద్ర అన్‌లాక్‌ను సెటప్ చేయండి"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"మీ సెక్యూరిటీ కోసం, ఈ డివైజ్‌ను అన్‌లాక్ చేయడానికి వేలిముద్రను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"ఫేస్‌తో అన్‌లాక్ చేయడాన్ని సెటప్ చేయండి"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"మీ సెక్యూరిటీ కోసం, ఈ డివైజ్‌ను అన్‌లాక్ చేయడానికి ఫేస్ లాక్‌ను సెట్ చేయండి"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"సెటప్ చేయండి"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"అన్‌లాక్ చేయడం కోసం వేలిముద్రను జోడించండి"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"స్క్రీన్ లాక్‌ను ఎంచుకోండి"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"స్క్రీన్‌ లాక్‌ను ఎంచుకోండి"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"మీ పాస్‌వర్డ్‌ను మరచిపోయారా?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"మీ ఆకృతిని మర్చిపోయారా?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"మీ PINను మర్చిపోయారా?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"కొనసాగడానికి మీ PINను ఎంటర్ చేయండి"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"కొనసాగడానికి మీ పాస్‌వర్డ్‌ను ఎంటర్ చేయండి"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"ఇది మీరేనని మీ ఆకృతి వెరిఫై చేస్తుంది"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"ఇది మీరేనని మీ PIN వెరిఫై చేస్తుంది"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"ఇది మీరేనని మీ పాస్‌వర్డ్ వెరిఫై చేస్తుంది"</string>
@@ -1991,7 +1981,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"ప్రొఫైల్ ఆకృతిని కనిపించేలా చేయి"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"నొక్కినప్పుడు వైబ్రేట్ చేయి"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"పవర్ బటన్ తక్షణమే లాక్ చేస్తుంది"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> అన్‌లాక్ చేసి ఉంచినప్పుడు మినహా"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> ఫీచర్ అన్‌లాక్ చేసి ఉంచినప్పుడు మినహాయింపు ఉంటుంది"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"అన్‌లాక్ నమూనాను సెట్ చేయి"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"అన్‌లాక్ నమూనాను మార్చు"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"అన్‌లాక్ నమూనాను ఎలా గీయాలి"</string>
@@ -2172,7 +2162,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"సెట్టింగ్‌లు"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"భాష"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"కీబోర్డ్ స్విచర్ బటన్‌ను చూపండి"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచ్చర్ బటన్‌ను చూపడానికి అనుమతించండి"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"ఏదైనా ఒక ఇన్‌పుట్ ఫీల్డ్‌ను ఎంచుకున్నప్పుడు నావిగేషన్ బార్‌లో కీబోర్డ్ స్విచర్ బటన్‌ను చూపేందుకు అనుమతిని ఇవ్వండి"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"కీబోర్డ్ యాప్‌లు"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>‌కు సంబంధించిన లాంగ్వేజ్ &amp; యాప్ సెట్టింగ్‌లు"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"డివైజ్ అడ్మిన్"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ఈ \'అడ్మిన్‌ యాప్‌\'ను యాక్టివేట్‌ చేస్తే, <xliff:g id="APP_NAME">%1$s</xliff:g> యాప్, ఈ కింది పనులు చేయగలుగుతుంది:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> ఈ డివైజ్‌ను మేనేజ్ చేస్తారు, ఇంకా మానిటర్ చేస్తారు. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> యాప్ బ్లాకింగ్, కంటెంట్ పరిమితుల వంటి తల్లిదండ్రుల కంట్రోల్స్ సెట్టింగ్‌లను మేనేజ్ చేయగలదు."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ఈ డివైజ్‌ను మేనేజ్ చేయడంలో సహాయపడుతుంది. అలాగే యాప్, డివైజ్ వినియోగం, యాప్ బ్లాకింగ్, కంటెంట్ పరిమితుల వంటి తల్లిదండ్రుల కంట్రోల్స్ సెట్టింగ్‌లకు యాక్సెస్‌ను కలిగి ఉంటుంది."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ఈ డివైజ్‌ను <xliff:g id="APP_NAME">%1$s</xliff:g> మేనేజ్ చేస్తుంది, పర్యవేక్షిస్తుంది."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ఈ అడ్మిన్ యాప్ యాక్టివ్‌గా ఉంది. కింది చర్యలు చేయడానికి <xliff:g id="APP_NAME">%1$s</xliff:g> యాప్‌ను అనుమతిస్తుంది:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"ప్రొఫైల్ మేనేజర్‌ను యాక్టివేట్ చేయాలా?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AIతో మేనేజ్ చేయండి"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"స్టేటస్ బార్"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"స్టేటస్ బార్‌లో సిస్టమ్, నోటిఫికేషన్ చిహ్నాలను కంట్రోల్ చేయండి"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"డిజిటల్ అసిస్టెంట్"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"స్టేటస్ బార్‌లో అసిస్టెంట్ ఏజెంట్‌ను చూపండి"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"స్టేటస్ బార్‌లో టాస్క్ ప్రోగ్రెస్‌ను, అప్‌డేట్‌లను డిస్‌ప్లే చేయడానికి అసిస్టెంట్ ఏజెంట్‌ను అనుమతించండి"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"అన్నీ"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"యాప్‌నకు మీడియా అవుట్‌పుట్ మార్చే అనుమతివ్వు"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"కనెక్ట్ అయిన డివైజ్‌లలో ఏవి ఇతర యాప్‌లలోని ఆడియో లేదా వీడియోను ప్లే చేయాలో ఎంచుకునే వీలును ఈ యాప్‌నకు కల్పించండి. అనుమతిస్తే, హెడ్‌ఫోన్స్, స్పీకర్‌ల వంటి అందుబాటులో ఉన్న డివైజ్‌ల లిస్ట్‌ను ఈ యాప్ యాక్సెస్ చేయగలదు, అలాగే ఆడియో లేదా వీడియోను స్ట్రీమ్ చేయడానికి లేదా ప్రసారం చేయడానికి ఏ అవుట్‌పుట్ డివైజ్‌ను ఉపయోగించాలో ఇదే ఎంచుకుంటుంది."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"అన్ని ఫైళ్లకు యాక్సెస్"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"అన్ని ఫైళ్లను మేనేజ్‌ చేయడానికి అనుమతించండి"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ఈ డివైజ్‌లో, లేదా కనెక్ట్ చేయబడిన ఏవైనా స్టోరేజ్ వాల్యూమ్‌ల్లో, అన్ని ఫైళ్లను రీడ్ చేయడానికి, మార్చడానికి, తొలగించడానికి ఈ యాప్‌నకు అనుమతిని ఇవ్వండి. అటువంటి అనుమతిని మీరు మంజూరు చేస్తే, మీకు ప్రత్యేకంగా తెలియపరచకుండానే మీ ఫైళ్లను ఈ యాప్ యాక్సెస్ చేయవచ్చు."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"అన్ని ఫైళ్లను యాక్సెస్ చేయగలవు"</string>
@@ -4810,7 +4806,7 @@
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{1 యాప్ ఎల్లవేళలా అనుమతించబడుతుంది}other{# యాప్‌లు ఎల్లవేళలా అనుమతించబడతాయి}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{1 యాప్‌ను అనుమతించారు}other{# యాప్‌లను అనుమతించారు}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 డిజిటల్ అసిస్టెంట్}other{# డిజిటల్ అసిస్టెంట్‌లు}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ఎల్లవేళలా అనుమతించబడే యాప్‌లు ఏవీ లేవు"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"ఏ యాప్‌లకూ ఎల్లప్పుడూ అనుమతి లేదు"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"డిజిటల్ అసిస్టెంట్‌లు ఏవీ లేవు"</string>
     <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"యాప్‌ను మీ ఆటోమేటిక్ డిజిటల్ అసిస్టెంట్‌గా సెట్ చేసినప్పుడు, టాస్క్‌లను పూర్తి చేయడంలో మీకు సహాయపడటానికి అది <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>‌ను చూడగలదు, ఇంటరాక్ట్ అవ్వగలదు."</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>‌తో స్క్రీన్ ఆటోమేషన్‌ను ఉపయోగించగల యాప్‌లు ఏవీ మీ వద్ద లేవు"</string>
@@ -6364,7 +6360,7 @@
     <string name="device_unlock_subpage_title" msgid="8619367783572270468">"డివైజ్ అన్‌లాక్"</string>
     <string name="account_security_subpage_title" msgid="3676085534746127966">"ఖాతా సెక్యూరిటీ"</string>
     <string name="device_finders_subpage_title" msgid="2635718540485825070">"పోగొట్టుకున్న డివైజ్ ప్రొటెక్షన్"</string>
-    <string name="system_and_updates_subpage_title" msgid="5274185686741552322">"సిస్టమ్, అప్‌డేట్‌లు"</string>
+    <string name="system_and_updates_subpage_title" msgid="5274185686741552322">"సిస్టమ్ &amp; అప్‌డేట్‌లు"</string>
     <string name="location_settings" msgid="6833222354060094170">"లొకేషన్ యాక్సెస్"</string>
     <string name="location_settings_subtitle" msgid="8471780117911010030">"లొకేషన్‌కు యాక్సెస్ ఉన్న యాప్‌లను, సర్వీస్‌లను చూడండి"</string>
     <string name="identity_check_notification_title" msgid="8004343932775654492">"ఐడెంటిటీ చెక్ మరిన్ని యాప్‌లలో పని చేస్తుంది"</string>
@@ -6517,8 +6513,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ఈ డివైజ్ నుండి తీసివేసినప్పుడు మీ SIMను అన్‌లాక్ చేయడానికి మీకు PIN అవసరం కావచ్చు"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"వెనుకకు, మొదటి స్క్రీన్, ఇటీవలివి."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ఇటీవలివి, హోమ్, వెనుకకు."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ఆటోమేటిక్ అన్‌లాక్ అందుబాటులో లేదు"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ఆటోమేటిక్ అన్‌లాక్‌తో కూడిన SIM ప్రొటెక్షన్‌ను ఉపయోగించడానికి స్క్రీన్ లాక్ తప్పనిసరి. మీరు మీ SIMను సురక్షితంగా ఉంచుకోవడానికి ఇప్పటికీ మాన్యువల్ అన్‌లాక్‌ను ఉపయోగించవచ్చు."</string>
 </resources>

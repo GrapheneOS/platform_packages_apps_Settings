@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Konfigurer en skærmlås"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Få ekstra beskyttelse ved at konfigurere en pinkode, et mønster eller en adgangskode for denne enhed."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Beskyt denne enhed bedre ved at konfigurere en pinkode eller en adgangskode."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Af hensyn til din sikkerhed bør du konfigurere en pinkode, et mønster eller en adgangskode for denne enhed."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Af hensyn til din sikkerhed bør du konfigurere en pinkode eller en adgangskode for denne enhed."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Konfigurer skærmlås"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Konfigurer en skærmlås"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Beskyt denne enhed bedre ved at konfigurere en pinkode, et mønster eller en adgangskode."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Beskyt denne enhed bedre ved at konfigurere en pinkode eller en adgangskode."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Konfigurer Ansigtsoplåsning eller Fingeroplåsning"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Af sikkerhedshensyn skal du konfigurere Ansigtsoplåsning eller Fingeroplåsning for at låse denne enhed op"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Konfigurer Ansigtsoplåsning"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Konfigurer Fingeroplåsning"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Konfigurer Ansigtsoplåsning eller Fingeroplåsning"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Konfigurer Fingeroplåsning"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Af sikkerhedshensyn skal du konfigurere Fingeroplåsning for at låse denne enhed op"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Konfigurer Ansigtsoplåsning"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Af sikkerhedshensyn skal du konfigurere Ansigtsoplåsning for at låse denne enhed op"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Konfigurer"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Tilføj fingeraftryk for at låse op"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Vælg skærmlås"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Vælg en skærmlås"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Har du glemt din adgangskode?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Har du glemt dit mønster?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Har du glemt din pinkode?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Angiv din pinkode for at fortsætte"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Angiv din adgangskode for at fortsætte"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Dit mønster verificerer din identitet"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Din pinkode verificerer din identitet"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Din adgangskode verificerer din identitet"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Enhedsadministrator"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Hvis denne administratorapp aktiveres, får appen <xliff:g id="APP_NAME">%1$s</xliff:g> tilladelse til at foretage følgende handlinger:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Denne enhed administreres og overvåges af <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kan administrere indstillinger for børnesikring, f.eks. blokering af apps og indholdsbegrænsninger."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> hjælper med at administrere denne enhed og har adgang til indstillinger for børnesikring, f.eks. app- og enhedsbrug, blokering af apps og indholdsbegrænsninger"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Denne enhed administreres og overvåges af <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Denne administratorapp er aktiv og giver appen <xliff:g id="APP_NAME">%1$s</xliff:g> tilladelse til at udføre følgende handlinger:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Vil du aktivere Profiladministrator?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Administrer med AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusbjælke"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Administrer system- og notifikationsikoner på statusbjælken"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digital assistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Vis assistentagent i statusbjælken"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Tillad, at assistentagenten viser opgavefremskridt og opdateringer i statusbjælken"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
@@ -4526,7 +4514,7 @@
     <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"Få flere oplysninger om udbredelsen af din Android-version"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"Bootloader"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Låst"</string>
-    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Låst op"</string>
+    <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Ulåst"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"En låst bootloader sikrer, at det kun er det officielle, signerede operativsystem, der kan indlæses på denne enhed.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"En ulåst bootloader muliggør installation af uofficielle versioner af operativsystemer, hvilket omgår de sikkerhedstjek, der bruges under opstart.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Få flere oplysninger om bootloader"</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Tillad at appen skifter medieoutput"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Giv denne app tilladelse til at vælge, hvilken forbundet enhed der afspiller lyd eller video fra andre apps. Hvis du giver tilladelse, kan denne app få adgang til en liste over tilgængelige enheder som f.eks. høretelefoner og højttalere og vælge, hvilken outputenhed der skal bruges til at streame eller caste lyd eller video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Adgang til alle filer"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Administrer assistentlyd"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistent, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Tillad administration af assistentlyd"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Giv denne app tilladelse til at administrere assistentlyd på denne enhed."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Tillad admin­istrations­adgang til alle filer"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Giv denne app tilladelse til at læse, ændre og slette alle filer på denne enhed eller andre tilsluttede lagringsløsninger. Hvis du giver tilladelse til dette, kan appen få adgang til dine filer, uden du specifikt bliver gjort opmærksom på det."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan få adgang til alle filer"</string>
@@ -4800,7 +4792,7 @@
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Ikke tilladt"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"Angiv <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> som din assistent for at bruge skærmautomatisering"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Disse indstillinger anvendes, når <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> er din primære digitale assistent"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Indstillinger for Assistent"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Indstillinger for assistenten"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Spørg hver gang"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Tillad altid"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Tillad ikke"</string>
@@ -6516,8 +6508,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Du kan kræve en pinkode for at låse dit SIM-kort op, når det fjernes fra denne enhed"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Tilbage, Hjem, Seneste."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Seneste, Hjem, Tilbage."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk oplåsning er ikke tilgængelig"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Du skal have en skærmlås for at bruge SIM-beskyttelse med automatisk oplåsning. Du kan stadig bruge manuel oplåsning til at beskytte dit SIM."</string>
 </resources>
