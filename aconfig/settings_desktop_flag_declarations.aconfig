@@ -45,13 +45,6 @@ flag {
 }
 
 flag {
-    name: "disable_keyboard_settings_in_demo_mode"
-    namespace: "android_settings"
-    description: "Controls whether to disable the keyboard setting in demo mode."
-    bug: "447034534"
-}
-
-flag {
     name: "hide_modes_setting_in_demo_mode"
     namespace: "android_settings"
     description: "Controls whether to hide modes setting in demo mode."

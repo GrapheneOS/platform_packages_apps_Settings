@@ -24,7 +24,6 @@ import static android.hardware.devicestate.DeviceState.PROPERTY_FOLDABLE_DISPLAY
 import static android.hardware.devicestate.DeviceState.PROPERTY_FOLDABLE_DISPLAY_CONFIGURATION_OUTER_PRIMARY;
 
 import static com.android.internal.hidden_from_bootclasspath.android.hardware.devicestate.feature.flags.Flags.FLAG_DEVICE_STATE_PROPERTY_MIGRATION;
-import static com.android.settings.flags.Flags.FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE;
 import static com.android.settings.flags.Flags.FLAG_HIDE_DREAM_SETTING_IN_DEMO_MODE;
 import static com.android.settings.flags.Flags.FLAG_HIDE_MODES_SETTING_IN_DEMO_MODE;
 import static com.android.settings.flags.Flags.FLAG_HIDE_SUPERVISION_SETTING_IN_DEMO_MODE;
@@ -387,7 +386,6 @@ public class UtilsTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void
             shouldDisableKeyboardSettingsInDemoMode_inDemoMode_configDisableInDemo_returnTrue() {
         verifyshouldDisableKeyboardSettingsInDemoMode(
@@ -395,7 +393,6 @@ public class UtilsTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void shouldDisableKeyboardSettingsInDemoMode_notConfigDisableInDemo_returnFalse() {
         verifyshouldDisableKeyboardSettingsInDemoMode(
                 /* isDemoMode= */ 1, /* configDisableInDemo= */ false, /* expectedResult= */ false);
@@ -404,7 +401,6 @@ public class UtilsTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void shouldDisableKeyboardSettingsInDemoMode_notInDemoMode_returnFalse() {
         verifyshouldDisableKeyboardSettingsInDemoMode(
                 /* isDemoMode= */ 0, /* configDisableInDemo= */ true, /* expectedResult= */ false);
@@ -413,16 +409,6 @@ public class UtilsTest {
     }
 
     @Test
-    @DisableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
-    public void shouldDisableKeyboardSettingsInDemoMode_disableFlag_returnFalse() {
-        verifyshouldDisableKeyboardSettingsInDemoMode(
-                /* isDemoMode= */ 1, /* configDisableInDemo= */ true, /* expectedResult= */ false);
-        verifyshouldDisableKeyboardSettingsInDemoMode(
-                /* isDemoMode= */ 1, /* configDisableInDemo= */ false, /* expectedResult= */ false);
-    }
-
-    @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void shouldDisableKeyboardSettingsInDemoMode_unexpectedException_returnFalse() {
         Resources mockResources = mock(Resources.class);
         when(mContext.getResources()).thenReturn(mockResources);
