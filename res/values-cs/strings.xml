@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Nastavte si zámek obrazovky"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Kvůli lepší bezpečnosti si v zařízení nastavte PIN, gesto nebo heslo."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Ke zvýšení bezpečnosti nastavte pro tohle zařízení PIN nebo heslo."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Z bezpečnostních důvodů si v zařízení nastavte PIN, gesto nebo heslo"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Z bezpečnostních důvodů nastavte pro tohle zařízení PIN nebo heslo."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Nastavit zámek obrazovky"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Nastavte si zámek obrazovky"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Kvůli lepší bezpečnosti si v zařízení nastavte PIN, gesto nebo heslo."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Ke zvýšení bezpečnosti nastavte pro tohle zařízení PIN nebo heslo."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Nastavte obličej nebo otisk prstu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Z bezpečnostních důvodů nastavte odemknutí obličejem nebo otiskem prstu"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Nastavit odemknutí obličejem"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Nastavit odemknutí otiskem prstu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Nastavte odemknutí obličejem nebo otiskem prstu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Nastavte odemknutí otiskem prstu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Z bezpečnostních důvodů nastavte otisk prstu k odemknutí tohoto zařízení"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Nastavení odemknutí obličejem"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"V zájmu bezpečnosti nastavte obličej k odemknutí tohoto zařízení"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Nastavit"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Chcete-li odemknout, přidejte otisk prstu"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Zámek obrazovky"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Vyberte zámek obrazovky"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Zapomněli jste heslo?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Zapomněli jste gesto?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Zapomněli jste PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Pokud chcete pokračovat, zadejte PIN"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Pokud chcete pokračovat, zadejte heslo"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Gestem se ověřuje vaše totožnost."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Kódem PIN se ověřuje vaše totožnost."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Heslem se ověřuje vaše totožnost."</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administrátor zařízení"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Aktivací této aplikace pro správu umožníte aplikaci <xliff:g id="APP_NAME">%1$s</xliff:g> provádět následující operace:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Toto zařízení bude spravovat a sledovat aplikace <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> bude moct spravovat nastavení rodičovské kontroly, jako je blokování aplikací a omezení obsahu."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"Aplikace <xliff:g id="APP_NAME">%1$s</xliff:g> bude pomáhat se správou tohoto zařízení a bude mít přístup k nastavení rodičovské kontroly, jako je používání aplikací a zařízení, blokování aplikací a omezení obsahu"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Toto zařízení bude spravovat a sledovat aplikace <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Tato aplikace pro správu je aktivní a umožňuje aplikaci <xliff:g id="APP_NAME">%1$s</xliff:g> provádět následující operace:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Aktivovat správce profilů?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Správa pomocí AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Stavový řádek"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Ovládat ikony systému a oznámení na stavovém řádku"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitální asistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Zobrazovat na stavovém řádku asistenčního agenta"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Povolit asistenčnímu agentovi zobrazovat na stavovém řádku aktuální informace o průběhu úkolů"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Vše"</string>
@@ -4507,7 +4495,7 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Restartovat"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Teď ne"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Další informace o pokročilé ochraně paměti."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Ověření operačního systému Android"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Ověření systému Android"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Zkontrolujte bezpečnost čísla sestavení a stav sestavení zařízení"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"ověření, transparentnost, binární kód, zabezpečení, sestavení"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Ověření operačního systému Android kontroluje, zda v zařízení běží oficiální a bezpečná verze Androidu.\n\nKvůli zvýšení zabezpečení můžete provést nezávislé ověření pomocí důvěryhodného druhého zařízení."</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Povolení pro aplikaci přepnout výstup médií"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Povolit této aplikaci určit, které připojené zařízení bude přehrávat zvuk nebo video z ostatních aplikací. S oprávněním bude aplikace mít k dispozici seznam dostupných zařízení (jako jsou sluchátka a reproduktory) a bude moct vybrat, které z výstupních zařízeních se bude používat ke streamování nebo odesílání zvuku či videa."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Přístup ke všem souborům"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Povolit přístup ke správě všech souborů"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Když tuto možnost povolíte, aplikace bude moct načítat, upravovat a mazat soubory v tomto zařízení a v připojených úložištích. Aplikace bude mít přístup k souborům i bez vašeho vědomí."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Mají přístup ke všem souborům"</string>
@@ -6518,8 +6514,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Můžete vyžadovat PIN k odemknutí SIM karty, když bude vyjmuta z tohoto zařízení"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Zpět, Domů, Poslední."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Poslední, Domů, Zpět."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatické odemknutí není k dispozici"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Ochrana SIM karty s automatickým odemknutím vyžaduje zámek obrazovky. SIM kartu můžete zabezpečit ručním odemknutím."</string>
 </resources>

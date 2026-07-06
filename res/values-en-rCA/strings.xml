@@ -1923,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Forgot your password?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Forgot your pattern?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Forgot your PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Enter your PIN to continue"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Enter your password to continue"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Your pattern verifies it\'s you"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Your PIN verifies it\'s you"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Your password verifies it\'s you"</string>
@@ -4760,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Allow app to switch media output"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Allow this app to choose which connected device plays audio or video from other apps. If allowed, this app can access a list of available devices such as headphones and speakers and choose which output device is used to stream or cast audio or video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"All files access"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Manage assistant audio"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistant, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Allow managing assistant audio"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Allow this app to manage assistant audio on this device."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Allow access to manage all files"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Allow this app to read, modify and delete all files on this device or any connected storage volumes. If granted, app may access files without your explicit knowledge."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Can access all files"</string>

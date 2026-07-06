@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Podesite otključavanje ekrana"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Da biste poboljšali bezbednost, podesite PIN, šablon ili lozinku za ovaj uređaj"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Da biste poboljšali bezbednost, podesite PIN ili lozinku za ovaj uređaj."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Radi zaštite podesite PIN, šablon ili lozinku za ovaj uređaj"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Radi zaštite podesite PIN ili lozinku za ovaj uređaj."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Podesi otključavanje ekrana"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Podesite otključavanje ekrana"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Da biste poboljšali bezbednost, podesite PIN, šablon ili lozinku za ovaj uređaj"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Da biste poboljšali bezbednost, podesite PIN ili lozinku za ovaj uređaj."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Podesite lice ili otisak prsta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Radi vaše bezbednosti, podesite lice ili otisak prsta za otključavanje ovog uređaja"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Podesi otključavanje licem"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Podesi otključavanje otiskom prsta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Podesite otključavanje licem ili otiskom prsta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Podesite otključavanje otiskom prsta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Radi bezbednosti, podesite otisak prsta za otključavanje ovog uređaja"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Podesite otključavanje licem"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Radi bezbednosti podesite lice za otključavanje ovog uređaja"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Podesi"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Dodajte otisak prsta za otključavanje"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Otključavanje ekrana"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Odaberite otključavanje ekrana"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Zaboravljena lozinka?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Zaboravili ste šablon?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Zaboravili ste PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Unesite PIN da biste nastavili"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Unesite lozinku da biste nastavili"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Šablon potvrđuje da ste to vi"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN potvrđuje da ste to vi"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Lozinka potvrđuje da ste to vi"</string>
@@ -1986,7 +1976,7 @@
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"Zahtevaj šablon"</string>
     <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"Potrebno je da nacrtate šablon za otključavanje ekrana"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"Učini šablon vidljivim"</string>
-    <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Poboljšana PIN privatnost"</string>
+    <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"Poboljšana privatnost PIN-a"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Onemogućava animacije pri unosu PIN-a"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Učini šablon za profil vidljivim"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Vibriraj pri dodiru"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administrator uređaja"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Aktiviranjem ove aplikacije za administratora se aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g> omogućava da obavlja sledeće operacije:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> će upravljati ovim uređajem i štititi ga. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> će moći da upravlja podešavanjima roditeljskog nadzora, poput blokiranja aplikacija i ograničenja sadržaja."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> će pomoći u upravljanju ovim uređajem i imaće pristup podešavanjima roditeljskog nadzora kao što su korišćenje aplikacija i uređaja, blokiranje aplikacija i ograničenja sadržaja"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> će upravljati ovim uređajem i štititi ga."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ova aplikacija za administratora je aktivna i omogućava aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g> da obavi sledeće operacije:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Aktivirati Menadžera profila?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Upravljajte pomoću veštačke inteligencije"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusna traka"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Ikone sistemskih kontrola i obaveštenja na statusnoj traci"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitalni pomoćnik"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Prikaži pomoćnog agenta na statusnoj traci"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Dozvolite pomoćnom agentu da prikazuje napredak zadataka i ažuriranja na statusnoj traci"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Sve"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Dozvoli aplikaciji da menja medijski izlaz"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Dozvoli ovoj aplikaciji da odabere koji povezani uređaj reprodukuje zvuk ili video iz drugih aplikacija. Ako dobije dozvolu, ova aplikacija može da pristupi listi dostupnih uređaja kao što su slušalice i zvučnici i da odabere koji izlazni uređaj se koristi za strimovanje ili prebacivanje zvuka ili videa."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Pristup svim fajlovima"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Dozvoli pristup za upravljanje svim datotekama"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Dozvolite da ova aplikacija čita, menja i briše sve datoteke na ovom uređaju ili svim povezanim uređajima za skladištenje. Ako to dozvolite, aplikacija može da pristupa datotekama bez vašeg znanja."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Može da pristupa svim datotekama"</string>
@@ -6517,8 +6513,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Možete da zatražite PIN za otključavanje SIM-a kada ga uklonite sa ovog uređaja"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Nazad, Početak, Nedavno."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedavno, Početak, Nazad."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatsko otključavanje nije dostupno"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Zaključavanje ekrana je obavezno za korišćenje zaštite SIM-a sa automatskim otključavanjem. I dalje možete da koristite ručno otključavanje da biste zaštitili SIM."</string>
 </resources>

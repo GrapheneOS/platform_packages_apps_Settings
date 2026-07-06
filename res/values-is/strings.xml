@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Stilla skjálás"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Stilltu PIN-númer, mynstur eða aðgangsorð fyrir þetta tæki til að auka öryggið."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Veldu PIN-númer, mynstur eða aðgangsorð fyrir þetta tæki til að auka öryggi þess."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Stilltu PIN-númer, mynstur eða aðgangsorð fyrir þetta tæki til að auka öryggi þitt."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Stilltu PIN-númer eða aðgangsorð fyrir þetta tæki til að auka öryggi þitt."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Stilla skjálás"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Setja upp skjálás"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Stilltu PIN-númer, mynstur eða aðgangsorð fyrir þetta tæki til að auka öryggið."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Veldu PIN-númer, mynstur eða aðgangsorð fyrir þetta tæki til að auka öryggi þess."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Stilla andlits- eða fingrafarskenni"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Stilltu andlits- eða fingrafarskenni til að opna þetta tæki til að auka öryggi þitt"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Stilla andlitskenni"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Stilla fingrafarskenni"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Stilltu andlits- eða fingrafarskenni"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Setja upp fingrafarskenni"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Til að tryggja öryggi þitt skaltu stilla fingrafar til að taka þetta tæki úr lás"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Settu upp opnun með andlitskenni"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Til að tryggja öryggi þitt skaltu stilla andlit til að taka þetta tæki úr lás"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Setja upp"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Bættu við fingrafari til að taka úr lás"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Veldu skjálás"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Veldu skjálás"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Gleymt aðgangsorð?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Gleymdirðu mynstrinu?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Gleymdirðu PIN-númerinu?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Sláðu inn PIN-númerið þitt til að halda áfram"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Sláðu inn aðgangsorðið þitt til að halda áfram"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Mynstrið staðfestir hver þú ert"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN-númerið staðfestir hver þú ert"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Aðgangsorðið staðfestir hver þú ert"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Tækjastjóri"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Ef þetta forrit tækjastjóra er gert virkt verður forritinu <xliff:g id="APP_NAME">%1$s</xliff:g> leyft að framkvæma eftirfarandi aðgerðir:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> mun stýra og hafa eftirlit með þessu tæki. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> mun geta stjórnað stillingum barnalæsingar, svo sem útilokun forrita og takmörkunum á efni."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> mun hjálpa til við að stjórna þessu tæki og hafa aðgang að stillingum barnalæsingar, svo sem notkun forrita og tækja, útilokun forrita og takmörkunum á efni"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> mun stýra og hafa eftirlit með þessu tæki."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Forrit tækjastjóra er virkt og leyfir forritinu <xliff:g id="APP_NAME">%1$s</xliff:g> að framkvæma eftirfarandi aðgerðir:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Virkja prófílstjórnanda?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Stjórna með gervigreind"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Stöðustika"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Stjórna kerfis- og tilkynningatáknum á stöðustiku"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Stafrænn hjálpari"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Sýna aðstoðarfulltrúa á stöðustiku"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Leyfa hjálparaumboðsmanni að birta framvindu og uppfærslur verkefna á stöðustikunni"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Allt"</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Leyfa forriti að skipta um margmiðlunarúttak"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Leyfa þessu forriti að velja hvaða tengda tæki spilar hljóð eða vídeó úr öðrum forritum. Ef þú leyfir þetta fær forritið aðgang að lista yfir tæki sem eru í boði, t.d. heyrnartól og hátalara, og getur valið hvaða úttakstæki er notað til að streyma eða senda út hljóð eða vídeó."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Aðgangur að öllum skrám"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Stjórna hljóði hjálpara"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"hjálpari, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Leyfa stjórnun á hljóði hjálpara"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Leyfa þessu forriti að stjórna hljóði Hjálpara í þessu tæki."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Leyfa aðgang til að stjórna öllum skrám"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Leyfa þessu forriti að lesa, breyta og eyða öllum skrám í þessu tæki eða tengdum geymsludrifum. Ef heimild er veitt fær forritið aðgang að skránum þínum án þess að þér sé tilkynnt sérstaklega um það."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Hefur aðgang að öllum skrám"</string>
@@ -6516,8 +6508,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Þú getur krafist PIN-númers til að taka SIM-kortið úr lás þegar það er fjarlægt úr þessu tæki"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Til baka, heim, nýlegt."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nýlegt, heim, til baka."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Sjálfvirk opnun er ekki í boði"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Skjálás er áskilinn til að nota SIM-vörn með sjálfvirkri opnun. Þú getur samt sem áður notað handvirka aflæsingu til að vernda SIM-kortið þitt."</string>
 </resources>

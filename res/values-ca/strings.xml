@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Defineix un bloqueig de pantalla"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Per a més seguretat, defineix un PIN, un patró o una contrasenya per a aquest dispositiu."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Per a més seguretat, defineix un PIN o una contrasenya per a aquest dispositiu."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Per a la teva seguretat, defineix un PIN, un patró o una contrasenya per a aquest dispositiu."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Per a la teva seguretat, defineix un PIN o una contrasenya per a aquest dispositiu."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Defineix un bloqueig de pantalla"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Defineix un bloqueig de pantalla"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Per a més seguretat, defineix un PIN, un patró o una contrasenya per a aquest dispositiu."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Per a més seguretat, defineix un PIN o una contrasenya per a aquest dispositiu."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Defineix la cara o l\'empremta digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Per a la teva seguretat, configura una cara o una empremta digital per desbloquejar aquest dispositiu"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Configura Desbloqueig facial"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Configura Desbloqueig amb empremta digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Configura Desbloqueig facial o amb empremta digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Configura Desbloqueig amb empremta digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Per a la teva seguretat, defineix una empremta digital per desbloquejar aquest dispositiu"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configura el desbloqueig amb la cara"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Per a la teva seguretat, defineix una cara per desbloquejar aquest dispositiu"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configura"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Afegeix una empremta digital per desbloquejar"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Tria un bloqueig de pantalla"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Tria un bloqueig de pantalla"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Has oblidat la contrasenya?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Has oblidat el patró?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Has oblidat el PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Introdueix el PIN per continuar"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Introdueix la contrasenya per continuar"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"El patró verifica la teva identitat"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"El PIN verifica la teva identitat"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"La contrasenya verifica la teva identitat"</string>
@@ -3302,8 +3292,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administrador del dispositiu"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"En activar aquesta aplicació d\'administració, l\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> podrà dur a terme les operacions següents:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> gestionarà i supervisarà aquest dispositiu. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> podrà gestionar la configuració dels controls parentals, com ara el bloqueig d\'aplicacions i les restriccions de contingut."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ajudarà a gestionar aquest dispositiu i tindrà accés a la configuració dels controls parentals, com ara l\'ús d\'aplicacions i de dispositius, el bloqueig d\'aplicacions i les restriccions de contingut"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Aquest dispositiu estarà gestionat i supervisat per <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Aquesta aplicació d\'administració està activa i permet a l\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> dur a terme les operacions següents:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Vols activar un gestor de perfil?"</string>
@@ -4035,8 +4024,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gestionar amb IA"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra d\'estat"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controla les icones del sistema i de les notificacions a la barra d\'estat"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Assistent digital"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Mostra l\'agent de l\'assistent a la barra d\'estat"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Permet que l\'agent de l\'assistent mostri el progrés i les actualitzacions de les tasques a la barra d\'estat"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tot"</string>
@@ -4776,6 +4764,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Permet que l\'app canviï la sortida multimèdia"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Permet que aquesta aplicació triï quin dispositiu connectat reprodueix àudio o vídeo des d\'altres aplicacions. Si té el permís, l\'aplicació pot accedir a una llista de dispositius disponibles, com ara auriculars i altaveus, i triar quin dispositiu de sortida s\'utilitza per reproduir o emetre àudio o vídeo."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Accés a tots els fitxers"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permet l\'accés per gestionar tots els fitxers"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permet que aquesta aplicació llegeixi, modifiqui i suprimeixi tots els fitxers d\'aquest dispositiu o de qualsevol volum d\'emmagatzematge connectat. L\'aplicació podrà accedir als fitxers sense el teu coneixement explícit."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pot accedir a tots els fitxers"</string>
@@ -5102,7 +5098,7 @@
     <string name="interaction_category_title" msgid="5712424978503035872">"Interacció"</string>
     <string name="automation_intelligence_category_title" msgid="1154006517484412196">"Automatització i intel·ligència"</string>
     <string name="system_management_category_title" msgid="5405726452116686478">"Gestió de sistemes"</string>
-    <string name="manage_data_category_title" msgid="1663320047422544008">"Gestiona les dades"</string>
+    <string name="manage_data_category_title" msgid="1663320047422544008">"Gestió de les dades"</string>
     <string name="swipe_up_to_switch_apps_title" msgid="6677266952021118342">"Navegació amb 2 botons"</string>
     <string name="swipe_up_to_switch_apps_summary" msgid="1415457307836359560">"Per canviar d\'aplicació, fes lliscar cap amunt el botó d\'inici. Per veure totes les aplicacions, torna a lliscar cap amunt. Per tornar enrere, toca el botó Enrere."</string>
     <string name="shade_panels_title" msgid="6816157397029469997">"Notificacions i configuració ràpida"</string>
@@ -6518,8 +6514,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Pots requerir un PIN per desbloquejar la SIM quan es tregui d\'aquest dispositiu"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Enrere, Inici i Recents."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Inici i Enrere."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"El desbloqueig automàtic no està disponible"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Cal un bloqueig de pantalla per utilitzar la protecció de la SIM amb desbloqueig automàtic. Tot i així, pots utilitzar el desbloqueig manual per protegir la SIM."</string>
 </resources>

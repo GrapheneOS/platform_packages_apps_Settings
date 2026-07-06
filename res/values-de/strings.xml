@@ -365,8 +365,8 @@
     <string name="keywords_time_feedback" msgid="929965356597294030">"Feedback, Fehler, Zeit, Zone, Zeitzone"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"Sperren nach automatischem Ausschalten des Displays"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> nach Ablauf des Zeitlimits"</string>
-    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Unmittelbar nach Ablauf des Zeitlimits, außer bei dauerhafter Entsperrung durch <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>, außer bei dauerhafter Entsperrung durch <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>"</string>
+    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Unmittelbar nach Ablauf des Zeitlimits, außer bei dauerhafter Entsperrung durch „<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>“"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g>, außer bei dauerhafter Entsperrung durch „<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>“"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Sperrbildschirm Text hinzufügen"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Kein Text"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"Z. B. Peters Android"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Displaysperre einrichten"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Für mehr Sicherheit kannst du eine PIN, ein Muster oder ein Passwort einrichten."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Für mehr Sicherheit kannst du eine PIN oder ein Passwort für dieses Gerät einrichten."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Richte zu deiner Sicherheit eine PIN, ein Muster oder ein Passwort für dieses Gerät ein."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Richte zu deiner Sicherheit eine PIN oder ein Passwort für dieses Gerät ein."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Displaysperre einrichten"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Displaysperre einrichten"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Für mehr Sicherheit kannst du eine PIN, ein Muster oder ein Passwort einrichten."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Für mehr Sicherheit kannst du eine PIN oder ein Passwort für dieses Gerät einrichten."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Gesicht oder Fingerabdruck einrichten"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Aus Sicherheitsgründen solltest du die Entsperrung per Gesichtserkennung oder Fingerabdruck einrichten"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Entsperrung per Gesichtserkennung einrichten"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Entsperrung per Fingerabdruck einrichten"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Entsperrung per Gesichtserkennung oder Fingerabdruck einrichten"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Entsperrung per Fingerabdruck einrichten"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Richte zu deiner Sicherheit einen Fingerabdruck zum Entsperren dieses Geräts ein"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Entsperrung per Gesichtserkennung einrichten"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Richte zu deiner Sicherheit ein Gesicht zum Entsperren dieses Geräts ein"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Einrichten"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Fingerabdruck zum Entsperren hinzufügen"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Displaysperre wählen"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Displaysperre auswählen"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Passwort vergessen?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Muster vergessen?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN vergessen?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Gib deine PIN ein, um fortzufahren"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Gib dein Passwort ein, um fortzufahren"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Mit deinem Muster bestätigst du deine Identität"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Mit deiner PIN bestätigst du deine Identität"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Mit deinem Passwort bestätigst du deine Identität"</string>
@@ -1991,7 +1981,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Muster für das Profil anzeigen"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Bei Berührung vibrieren"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Ein/Aus sperrt Gerät sofort"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Außer bei dauerhafter Entsperrung durch <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Außer bei dauerhafter Entsperrung durch „<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>“"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Entsperrungsmuster"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Muster ändern"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Zeichnen eines Entsperrungsmusters"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Geräteadministrator"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Wenn diese App zur Geräteverwaltung aktiviert ist, kann die App „<xliff:g id="APP_NAME">%1$s</xliff:g>“ Folgendes tun:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Dieses Gerät wird von <xliff:g id="APP_NAME_0">%1$s</xliff:g> verwaltet und überwacht. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kann die Einstellungen für die Jugendschutzeinstellungen verwalten, z. B. das Blockieren von Apps sowie Beschränkungen für Inhalte."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> wird dieses Gerät mitverwalten und Zugriff auf die Einstellungen für die Jugendschutzeinstellungen haben, z. B. für die App- und Gerätenutzung, das Blockieren von Apps und Inhaltsbeschränkungen"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Dieses Gerät wird von <xliff:g id="APP_NAME">%1$s</xliff:g> verwaltet und überwacht."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Diese App zur Geräteverwaltung ist aktiv, sodass die App „<xliff:g id="APP_NAME">%1$s</xliff:g>“ Folgendes tun kann:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Profilverwaltung aktivieren?"</string>
@@ -3556,10 +3545,10 @@
     <string name="remove_guest_on_exit_keywords" msgid="4961310523576166193">"löschen, gast, aktivität, entfernen, daten, besucher, löschen"</string>
     <string name="enable_guest_calling" msgid="4620657197834392094">"Gästen erlauben, zu telefonieren"</string>
     <string name="enable_guest_calling_summary" msgid="4748224917641204782">"Gastnutzer kann auf Anrufliste zugreifen"</string>
-    <string name="user_enable_calling_sms" msgid="8546430559552381324">"Telefonieren &amp; SMS zulassen"</string>
+    <string name="user_enable_calling_sms" msgid="8546430559552381324">"Anrufe &amp; SMS zulassen"</string>
     <string name="user_grant_admin" msgid="5942118263054572074">"Diesen Nutzer als Administrator festlegen"</string>
     <string name="user_remove_user" msgid="8468203789739693845">"Nutzer löschen"</string>
-    <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"Telefonieren &amp; SMS zulassen?"</string>
+    <string name="user_enable_calling_and_sms_confirm_title" msgid="4041510268838725520">"Anrufe &amp; SMS zulassen?"</string>
     <string name="user_enable_calling_and_sms_confirm_message" msgid="367792286597449922">"Anrufliste und SMS-Verlauf werden für diesen Nutzer freigegeben."</string>
     <string name="user_revoke_admin_confirm_title" msgid="3057842401861731863">"Administrator­­berechti­gun­gen widerrufen?"</string>
     <string name="user_revoke_admin_confirm_message" msgid="9207187319308572958">"Wenn du die Administrator­berechtigungen für diesen Nutzer entfernst, können sie von dir oder einem anderen Administrator später wiederhergestellt werden."</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Mit KI verwalten"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusleiste"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"System- und Benachrichtigungssymbole in der Statusleiste verwalten"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitaler Assistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Als Assistent fungierenden KI-Agenten in Statusleiste anzeigen"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Als Assistent fungierendem KI-Agenten erlauben, Aufgabenfortschritt und ‑aktualisierungen in der Statusleiste anzuzeigen"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alle"</string>
@@ -4507,7 +4495,7 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Neu starten"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Nicht jetzt"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Weitere Informationen zum erweiterten Speicherschutz."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Android-Betriebssystem­überprüfung"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Android-Betriebs­system­überprüfung"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Sicherheit von Build-Nummer und Build-Status des Geräts überprüfen"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"Überprüfung, Verifizierung, Transparenz, binär, Binärprogramm, Binärdatei, Sicherheit, Build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Bei der Android-Betriebssystemüberprüfung wird geprüft, ob auf deinem Gerät eine offizielle und sichere Version von Android ausgeführt wird.\n\nFür zusätzliche Sicherheit kannst du ein vertrauenswürdiges Zweitgerät verwenden, um eine unabhängige Überprüfung vorzunehmen."</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"App erlauben, die Medienausgabe zu wechseln"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Dieser App erlauben, festzulegen, welches verbundene Gerät Audio- oder Videoinhalte aus anderen Apps abspielt. Sie hat dann Zugriff auf eine Liste mit verfügbaren Geräten wie Kopfhörern und Lautsprechern und kann festlegen, welches Ausgabegerät Audio- oder Videoinhalte aus anderen Apps streamt oder überträgt."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Zugriff auf alle Dateien"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Zugriff zum Verwalten aller Dateien zulassen"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Du kannst dieser App erlauben, alle Dateien auf diesem Gerät und auf allen verbundenen Laufwerken zu lesen, zu ändern und zu löschen. Sie kann dann ohne deine explizite Zustimmung auf Dateien zugreifen."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Auf alle Dateien zugreifen"</string>
@@ -4800,7 +4796,7 @@
     <string name="computer_control_automation_never_allowed" msgid="8121073191230093422">"Nicht erlaubt"</string>
     <string name="computer_control_automation_banner_to_change_assistant_title" msgid="8102597139137310802">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> als Assistenten festlegen, um Bildschirmautomatisierung zu nutzen"</string>
     <string name="computer_control_automation_banner_to_change_assistant_text" msgid="8819944593012730875">"Gilt, wenn als standardmäßiger digitaler Assistent <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> festgelegt ist"</string>
-    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Einstellungen für Assistent"</string>
+    <string name="computer_control_automation_default_digital_assistant_settings" msgid="5120888826055807112">"Einstellungen für digitalen Assistenten"</string>
     <string name="computer_control_automation_ask_every_time" msgid="2636885901417245388">"Jedes Mal fragen"</string>
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"Immer erlauben"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"Nicht erlauben"</string>
@@ -6513,11 +6509,9 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Die App-Sperre schützt deine Apps mit deinen biometrischen Daten oder der Displaysperre"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Einstellungen für die App-Sperre"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM-Sicherheit"</string>
-    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Du kannst festlegen, dass zum Entsperren deiner SIM eine PIN erforderlich ist, wenn sie in ein anderes Gerät eingesetzt wird"</string>
+    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Du kannst festlegen, dass zum Entsperren deiner SIM eine PIN erforderlich ist, wenn sie aus dem Gerät entfernt wurde"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Zurück, Startseite, Zuletzt verwendet."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Zuletzt verwendet, Startseite, Zurück."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatische Entsperrung nicht verfügbar"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Für den SIM-Schutz mit automatischer Entsperrung ist eine Displaysperre erforderlich. Du kannst deine SIM weiterhin mit der manuellen Entsperrung schützen."</string>
 </resources>

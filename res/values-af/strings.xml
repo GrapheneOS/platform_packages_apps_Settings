@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Stel ’n skermslot"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Stel ’n PIN, patroon of wagwoord vir hierdie toestel vir bykomende sekuriteit."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Stel ’n PIN of wagwoord vir hierdie toestel vir bykomende sekuriteit."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Stel vir jou sekuriteit ’n PIN, patroon of wagwoord vir hierdie toestel."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Stel vir jou sekuriteit ’n PIN of wagwoord vir hierdie toestel."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Stel skermslot"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Stel ’n skermslot"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Stel ’n PIN, patroon of wagwoord vir hierdie toestel vir bykomende sekuriteit."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Stel ’n PIN of wagwoord vir hierdie toestel vir bykomende sekuriteit."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Stel Gesig of Vingerafdruk"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Stel vir jou sekuriteit ’n Gesig- of Vingerafdrukslot om hierdie toestel te ontsluit"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Stel Gesigslot"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Stel Vingerafdrukslot"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Stel ’n Gesig- of Vingerafdrukslot"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Stel Vingerafdrukslot op"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Stel vir jou sekuriteit ’n vingerafdruk om hierdie toestel te ontsluit"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Stel ontsluiting met gesig op"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Stel vir jou sekuriteit ’n Gesig om hierdie toestel te ontsluit"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Stel op"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Voeg vingerafdruk by om te ontsluit"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Kies skermslot"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Kies ’n skermslot"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Jou wagwoord vergeet?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Jou patroon vergeet?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Jou PIN vergeet?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Voer jou PIN in om voort te gaan"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Voer jou wagwoord in om voort te gaan"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Jou patroon verifieer dat dit jy is"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Jou PIN verifieer dat dit jy is"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Jou wagwoord verifieer dat dit jy is"</string>
@@ -2172,7 +2162,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Instellings"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Taal"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Wys die sleutelbordwisselaarknoppie"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Laat toe dat die sleutelbordskakelaarknoppie in die navigasiebalk gewys word wanneer ’n invoerveld gekies is"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Laat toe dat die sleutelbordwisselaarknoppie in die navigasiebalk gewys word wanneer ’n invoerveld gekies is"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Sleutelbordapps"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Taal- en appinstellings vir <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Toesteladministrateur"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"As hierdie toesteladministrasie-app geaktiveer word, sal die app <xliff:g id="APP_NAME">%1$s</xliff:g> toegelaat word om die volgende bewerkings uit te voer."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Hierdie toestel sal deur <xliff:g id="APP_NAME_0">%1$s</xliff:g> bestuur en gemonitor word. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> sal ouerkontrolesinstellings, soos appblokkering en inhoudbeperkings, kan bestuur."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> sal help om hierdie toestel te bestuur en sal toegang hê tot ouerkontrole-instellings soos app- en toestelgebruik, appblokkering en inhoudbeperkings"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Hierdie toestel sal deur <xliff:g id="APP_NAME">%1$s</xliff:g> bestuur en gemonitor word."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Hierdie administrasie-app is aktief en laat die app <xliff:g id="APP_NAME">%1$s</xliff:g> toe om die volgende bewerkings uit te voer:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Aktiveer profielbestuurder?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Bestuur met KI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusbalk"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Beheer stelsel- en kennisgewingikone op die statusbalk"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitale assistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Wys assistentagent in statusbalk"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Laat assistentagent toe om taakvordering en -opdaterings in die statusbalk te wys"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Alles"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Laat app toe om media-uitset te ruil"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Laat hierdie app toe om te kies watter gekoppelde toestel oudio of video van ander apps af speel. Indien toegelaat, kan hierdie app toegang kry tot ’n lys beskikbare toestelle soos oorfone en luidsprekers, en kies watter uitsettoestel gebruik word om oudio of video te stroom of uit te saai."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Toegang tot alle lêers"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Laat toegang toe om alle lêers te bestuur"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Laat hierdie app toe om alle lêers op hierdie toestel of enige gekoppelde bergingvolumes te lees, te wysig en uit te vee. Indien toestemming verleen word, kan die app sonder jou uitdruklike medewete by lêers ingaan."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Kan by alle lêers ingaan"</string>
@@ -5799,7 +5795,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Vereis ontsluiting vir Kitsinstellings"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Jy moet jou toestel ontsluit om wi-fi, Bluetooth, mobieldata en vliegtuigmodus te gebruik ten einde ongemagtigde veranderinge te voorkom."</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Jy moet jou toestel ontsluit om wi-fi, Bluetooth, mobiele data en vliegtuigmodus te gebruik ten einde ongemagtigde veranderinge te voorkom."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Gebruik teks om tydens ’n oproep te kommunikeer"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Jy kan ’n PIN vereis om jou SIM te ontsluit wanneer dit uit hierdie toestel verwyder word"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Terug, Tuis, Onlangs."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Onlangs, Tuis, Terug."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Outomatiese ontsluiting is onbeskikbaar"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"’n Skermslot word vereis om SIM-beskerming met outomatiese ontsluiting te gebruik. Jy kan steeds handmatige ontsluiting gebruik om jou SIM te beskerm."</string>
 </resources>

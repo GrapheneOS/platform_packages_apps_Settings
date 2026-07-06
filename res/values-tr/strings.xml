@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ekran kilidi ayarlayın"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Güvenliği artırmak amacıyla bu cihaz için bir PIN, desen veya şifre belirleyin."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Güvenliği artırmak amacıyla bu cihaz için bir PIN veya şifre belirleyin."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Güvenliğiniz için bu cihazda bir PIN, desen veya şifre belirleyin."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Güvenliğiniz için bu cihazda bir PIN veya şifre belirleyin."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ekran kilidini ayarla"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ekran kilidi ayarlayın"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Güvenliği artırmak amacıyla bu cihaz için bir PIN, desen veya şifre belirleyin."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Güvenliği artırmak amacıyla bu cihaz için bir PIN veya şifre belirleyin."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Yüz veya parmak izi ayarlayın"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Güvenliğiniz için bu cihazın kilidini açarken kullanılacak bir yüz veya parmak izi ayarlayın"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Yüz Tanıma Kilidi ayarlayın"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Parmak İzi Kilidi ayarlayın"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Yüz Tanıma veya Parmak İzi Kilidi ayarlayın"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Parmak İzi Kilidi\'ni ayarlayın."</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Güvenliğiniz için bu cihazın kilidini açarken kullanılacak bir parmak izi ayarlayın"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Yüzle kilit açma özelliğini kurun"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Güvenliğiniz için bu cihazın kilidini açarken kullanılacak bir yüz ayarlayın"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Ayarla"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Kilit açmak için parmak izi ekleyin"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Ekran kilidi seçin"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ekran kilidi seçin"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Şifrenizi mi unuttunuz?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Deseninizi mi unuttunuz?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN\'inizi mi unuttunuz?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Devam etmek için PIN\'inizi girin"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Devam etmek için şifrenizi girin"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Deseniniz, kimliğinizi doğrular"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN\'iniz, kimliğinizi doğrular"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Şifreniz, kimliğinizi doğrular"</string>
@@ -3301,8 +3291,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Cihaz yönetimi"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Bu yönetim uygulamasının etkinleştirilmesi, <xliff:g id="APP_NAME">%1$s</xliff:g> uygulamasının şu işlemleri gerçekleştirmesine izin verir:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Bu cihaz, <xliff:g id="APP_NAME_0">%1$s</xliff:g> tarafından yönetilip izlenecektir. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>, uygulama engelleme ve içerik kısıtlamaları gibi ebeveyn denetimi ayarlarını yönetebilecek."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g>, bu cihazın yönetilmesine yardımcı olacak ve uygulama ile cihaz kullanımı, uygulama engelleme ve içerik kısıtlamaları gibi ebeveyn denetimi ayarlarına erişebilecek."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Bu cihaz, <xliff:g id="APP_NAME">%1$s</xliff:g> tarafından yönetilip izlenecektir."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Bu yönetim uygulaması etkin ve <xliff:g id="APP_NAME">%1$s</xliff:g> uygulamasının aşağıdaki işlemleri gerçekleştirmesine izin veriyor:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Profil Yöneticisi etkinleştirilsin mi?"</string>
@@ -4034,8 +4023,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Yapay zeka ile yönetin"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Durum çubuğu"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Durum çubuğundaki sistem ve bildirim simgelerini kontrol edin"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Dijital asistan"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Asistan ajanını durum çubuğunda göster"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Asistan ajanının, durum çubuğunda görev ilerleme durumunu ve güncellemeleri göstermesine izin verin"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tümü"</string>
@@ -4775,6 +4763,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Uygulamanın, medya çıkışını değiştirmesine izin verin"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Bu uygulamanın, diğer uygulamalardan ses veya video oynatabilecek bağlı cihazı seçmesine izin verin. İzin verildiği takdirde bu uygulama, kulaklık ve hoparlör gibi kullanılabilir cihazların listesine erişip ses veya video akışı ya da yayını için kullanılacak çıkış cihazını seçebilir."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Tüm dosyalara erişim"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Tüm dosyaları yönetme erişimine izin ver"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Bu uygulamanın, bu cihazdaki veya cihaza bağlı depolama birimlerindeki tüm dosyaları okumasına, değiştirmesine ve silmesine izin verin. İzin verilirse uygulama size açıkça bildirmeden dosyalara erişebilir."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Tüm dosyalara erişebilir"</string>
@@ -6517,8 +6513,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"SIM kart bu cihazdan çıkarıldığında kilidinin açılması için PIN girilmesini isteyebilirsiniz"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Geri, Ana Ekran, Son Kullanılanlar."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Son Kullanılanlar, Ana Ekran, Geri."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Otomatik kilit açma kullanılamıyor"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Otomatik kilit açma ile SIM korumasını kullanmak için ekran kilidi gerekir. SIM\'inizi korumak için manuel kilit açmayı kullanmaya devam edebilirsiniz."</string>
 </resources>

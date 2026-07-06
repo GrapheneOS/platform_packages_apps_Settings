@@ -324,7 +324,7 @@
     <string name="date_time_auto" msgid="1759599045100040686">"Tanggal dan waktu otomatis"</string>
     <string name="date_time_auto_summary" msgid="8294938565417729698">"Setel otomatis menggunakan jaringan dan sinyal nirkabel Anda"</string>
     <string name="zone_auto_title" msgid="3520584257065861479">"Zona waktu otomatis"</string>
-    <string name="zone_auto_title_summary" msgid="6540356783943375071">"Setel otomatis berdasarkan jaringan seluler di sekitar Anda"</string>
+    <string name="zone_auto_title_summary" msgid="6540356783943375071">"Setel otomatis berdasarkan jaringan seluler di sekitar"</string>
     <string name="auto_zone_requires_location_summary" msgid="2366567167956530124">"Setel secara otomatis menggunakan lokasi perangkat, jika tersedia"</string>
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"Gunakan default lokalitas"</string>
     <string name="date_time_24hour" msgid="286679379105653406">"Gunakan format 24 jam"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Setel kunci layar"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Agar lebih aman, setel PIN, pola, atau sandi untuk perangkat ini."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Agar lebih aman, setel PIN, pola, atau sandi untuk perangkat ini."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Demi keamanan Anda, setel PIN, pola, atau sandi untuk perangkat ini."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Demi keamanan Anda, setel PIN atau sandi untuk perangkat ini."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Setel kunci layar"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Setel kunci layar"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Agar lebih aman, setel PIN, pola, atau sandi untuk perangkat ini."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Agar lebih aman, setel PIN, pola, atau sandi untuk perangkat ini."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Setel Wajah atau Sidik Jari"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Demi keamanan, setel fitur Buka dengan Wajah atau Sidik Jari di perangkat ini"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Setel fitur Buka dengan Wajah"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Setel fitur Buka dengan Sidik Jari"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Setel fitur Buka dengan Wajah atau Sidik Jari"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Siapkan fitur Buka dengan Sidik Jari"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Demi keamanan, setel fitur Buka dengan Sidik Jari di perangkat ini"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Siapkan fitur buka dengan wajah"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Demi keamanan, setel fitur Buka dengan wajah di perangkat ini"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Siapkan"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Tambahkan sidik jari untuk membuka kunci"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pilih kunci layar"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pilih kunci layar"</string>
@@ -1871,7 +1859,7 @@
     <string name="location_time_zone_detection_not_applicable" msgid="6757964612836952714">"Deteksi zona waktu lokasi dinonaktifkan"</string>
     <string name="location_time_zone_detection_not_supported" msgid="3251181656388306501">"Deteksi zona waktu lokasi tidak didukung"</string>
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"Perubahan deteksi zona waktu lokasi tidak diizinkan"</string>
-    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Jika tersedia, lokasi perangkat Anda mungkin digunakan untuk menyetel zona waktu"</string>
+    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"Jika tersedia, lokasi perangkat mungkin digunakan untuk menyetel zona waktu"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"Notifikasi"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"Umum"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"Dapatkan notifikasi saat waktu Anda berubah secara otomatis"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Lupa sandi?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Lupa pola?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Lupa PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Masukkan PIN untuk melanjutkan"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Masukkan sandi untuk melanjutkan"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Pola digunakan untuk memverifikasi diri Anda"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN digunakan untuk memverifikasi diri Anda"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Sandi digunakan untuk memverifikasi diri Anda"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Admin perangkat"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Jika aplikasi admin ini diaktifkan, aplikasi <xliff:g id="APP_NAME">%1$s</xliff:g> akan menjalankan operasi berikut:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Perangkat ini akan dikelola dan dipantau oleh <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> akan dapat mengelola setelan kontrol orang tua, seperti pemblokiran aplikasi dan batasan konten."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> akan membantu mengelola perangkat ini dan memiliki akses ke setelan kontrol orang tua seperti penggunaan aplikasi dan perangkat, pemblokiran aplikasi, serta batasan konten"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Perangkat ini akan dikelola dan dipantau oleh <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Aplikasi admin ini aktif dan mengizinkan aplikasi <xliff:g id="APP_NAME">%1$s</xliff:g> menjalankan operasi berikut:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Aktifkan Pengelola Profil?"</string>
@@ -3588,7 +3577,7 @@
     <string name="nfc_default_payment_workapp_confirmation_message_2" msgid="8161184137833245628">"Anda perlu memasukkan PIN, pola, atau sandi profil kerja, jika ada."</string>
     <string name="nfc_payment_how_it_works" msgid="3658253265242662010">"Cara kerjanya"</string>
     <string name="nfc_payment_no_apps" msgid="6840001883471438798">"Bayar dengan ponsel di toko"</string>
-    <string name="nfc_payment_default" msgid="3769788268378614608">"Pembayaran default"</string>
+    <string name="nfc_payment_default" msgid="3769788268378614608">"Aplikasi pembayaran default"</string>
     <string name="nfc_payment_default_not_set" msgid="6471905683119084622">"Belum disetel"</string>
     <string name="nfc_payment_app_and_desc" msgid="2607417639227030398">"<xliff:g id="APP">%1$s</xliff:g> - <xliff:g id="DESCRIPTION">%2$s</xliff:g>"</string>
     <string name="nfc_payment_use_default" msgid="6127665705799658860">"Gunakan aplikasi pembayaran default"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Kelola dengan AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Status bar"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kontrol ikon sistem dan notifikasi di status bar"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Asisten digital"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Tampilkan agen asisten di status bar"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Izinkan agen asisten menampilkan info terbaru dan progres tugas di status bar"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Semua"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Izinkan aplikasi beralih output media"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Izinkan aplikasi ini memilih perangkat terhubung mana yang memutar audio atau video dari aplikasi lain. Jika diizinkan, aplikasi ini dapat mengakses daftar perangkat yang tersedia seperti headphone dan speaker, lalu memilih perangkat output mana yang digunakan untuk melakukan streaming atau transmisi audio atau video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Akses semua file"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Izinkan akses untuk mengelola semua file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Mengizinkan aplikasi ini membaca, mengubah, dan menghapus semua file di perangkat ini atau media penyimpanan yang terpasang. Jika diizinkan, aplikasi dapat mengakses file tanpa sepengetahuan Anda."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Dapat mengakses semua file"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Anda dapat mewajibkan PIN untuk membuka kunci SIM saat SIM dilepas dari perangkat ini"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Kembali, Layar Utama, Terbaru."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Terbaru, Layar Utama, Kembali."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Buka kunci otomatis tidak tersedia"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kunci layar diperlukan untuk menggunakan perlindungan SIM dengan buka kunci otomatis. Anda masih dapat menggunakan buka kunci manual untuk melindungi SIM."</string>
 </resources>

@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"ഒരു സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാറ്റേണോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"നിങ്ങളുടെ സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാറ്റേണോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"നിങ്ങളുടെ സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"ഒരു സ്ക്രീൻ ലോക്ക് സജ്ജീകരിക്കുക"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാറ്റേണോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"അധിക സുരക്ഷയ്ക്ക്, ഈ ഉപകരണത്തിന് ഒരു പിന്നോ പാസ്‌വേഡോ സജ്ജീകരിക്കുക."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"മുഖം അല്ലെങ്കിൽ ഫിംഗർപ്രിന്റ് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, ഈ ഉപകരണം അൺലോക്ക് ചെയ്യാൻ മുഖം അല്ലെങ്കിൽ ഫിംഗർപ്രിന്റ് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"ഫെയ്‌സ് അൺലോക്ക് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"ഫിംഗർപ്രിന്റ് അൺലോക്ക് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"മുഖം ഉപയോഗിച്ചുള്ള അൺലോക്ക് അല്ലെങ്കിൽ ഫിംഗർപ്രിന്റ് അൺലോക്ക് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"ഫിംഗർപ്രിന്റ് അൺലോക്ക് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, ഈ ഉപകരണം അൺലോക്ക് ചെയ്യാൻ ഒരു ഫിംഗർപ്രിന്റ് സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"\'മുഖം ഉപയോഗിച്ച് അൺലോക്ക് ചെയ്യൽ\' സജ്ജീകരിക്കൂ"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"നിങ്ങളുടെ സുരക്ഷയ്ക്കായി, ഈ ഉപകരണം അൺലോക്ക് ചെയ്യാൻ ഒരു മുഖം സജ്ജീകരിക്കുക"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"സജ്ജീകരിക്കുക"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"അൺലോക്ക് ചെയ്യാൻ ഫിംഗർപ്രിന്റ് ചേർക്കുക"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"സ്‌ക്രീൻലോക്ക് തിരഞ്ഞെടുക്കൂ"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"സ്ക്രീൻലോക്ക് തിരഞ്ഞെടുക്കൂ"</string>
@@ -1764,7 +1752,7 @@
     <string name="reset_mobile_network_settings_title" msgid="5616713931258506842">"മൊബൈൽ നെറ്റ്‌വര്‍ക്ക് ക്രമീകരണം റീസെറ്റ് ചെയ്യുക"</string>
     <string name="reset_mobile_network_settings_desc" msgid="7292636387692165727">"ഇത് എല്ലാ മൊബൈൽ നെറ്റ്‌വര്‍ക്ക് ക്രമീകരണവും റീസെറ്റ് ചെയ്യും"</string>
     <string name="reset_mobile_network_settings_confirm_title" msgid="7510965634669511241">"നെറ്റ്‌വര്‍ക്ക് ക്രമീകരണം മാറ്റണോ?"</string>
-    <string name="reset_bluetooth_wifi_title" msgid="4113071322344697317">"Bluetooth-ഉം വൈഫൈയും റീസെറ്റ് ചെയ്യുക"</string>
+    <string name="reset_bluetooth_wifi_title" msgid="4113071322344697317">"ബ്ലൂടൂത്തും വൈഫൈയും റീസെറ്റ് ചെയ്യുക"</string>
     <string name="reset_bluetooth_wifi_desc" msgid="4030295669083059711">"ഇത് എല്ലാ വൈഫൈ, Bluetooth ക്രമീകരണവും റീസെറ്റ് ചെയ്യും. ഈ പ്രവർത്തനം നിങ്ങൾക്ക് പഴയപടിയാക്കാനാകില്ല."</string>
     <string name="reset_bluetooth_wifi_button_text" msgid="3974098137045963639">"റീസെറ്റ് ചെയ്യുക"</string>
     <string name="reset_bluetooth_wifi_complete_toast" msgid="5893439291030574365">"Bluetooth-ഉം വൈഫൈയും റീസെറ്റ് ചെയ്തു"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"പാസ്‌വേഡ് മറന്നോ?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"പാറ്റേൺ മറന്നോ?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"പിൻ മറന്നോ?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"തുടരാൻ നിങ്ങളുടെ പിൻ നൽകുക"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"തുടരാൻ നിങ്ങളുടെ പാസ്‌വേഡ് നൽകുക"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"നിങ്ങളുടെ പാറ്റേൺ, ഇത് നിങ്ങൾ തന്നെയാണെന്ന് പരിശോധിച്ചുറപ്പിക്കുന്നു"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"നിങ്ങളുടെ പിൻ, ഇത് നിങ്ങൾ തന്നെയാണെന്ന് പരിശോധിച്ചുറപ്പിക്കുന്നു"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"നിങ്ങളുടെ പാസ്‌വേഡ്, ഇത് നിങ്ങൾ തന്നെയാണെന്ന് പരിശോധിച്ചുറപ്പിക്കുന്നു"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"ഉപകരണ അഡ്‌മിൻ"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ഈ അഡ്‌മിൻ ആപ്പ് സജീവമാക്കുന്നത് <xliff:g id="APP_NAME">%1$s</xliff:g> എന്ന ആപ്പിനെ ഇനിപ്പറയുന്ന പ്രവർത്തനങ്ങൾ നിർവ്വഹിക്കാൻ അനുവദിക്കും:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> എന്ന ആപ്പ് ഈ ഉപകരണത്തെ മാനേജ് ചെയ്യുകയും നിരീക്ഷിക്കുകയും ചെയ്യും. ആപ്പ് ബ്ലോക്ക് ചെയ്യലും ഉള്ളടക്ക നിയന്ത്രണങ്ങളും പോലുള്ള രക്ഷാകർതൃ നിയന്ത്രണ ക്രമീകരണം മാനേജ് ചെയ്യാൻ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> എന്നതിന് കഴിയും."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"ഈ ഉപകരണം മാനേജ് ചെയ്യാൻ <xliff:g id="APP_NAME">%1$s</xliff:g> സഹായിക്കും, ആപ്പ്, ഉപകരണ ഉപയോഗം, ആപ്പ് ബ്ലോക്ക് ചെയ്യൽ, ഉള്ളടക്ക നിയന്ത്രണങ്ങൾ എന്നിവ പോലുള്ള രക്ഷാകർതൃ നിയന്ത്രണ ക്രമീകരണത്തിലേക്ക് ആക്‌സസും ഉണ്ടാകും"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> എന്ന ആപ്പ് ഈ ഉപകരണത്തെ മാനേജ് ചെയ്യുകയും നിരീക്ഷിക്കുകയും ചെയ്യും."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ഈ അഡ്‌മിൻ ആപ്പ് സജീവമാണ്, അതിനാൽ <xliff:g id="APP_NAME">%1$s</xliff:g> എന്ന ആപ്പിനെ ഇനിപ്പറയുന്ന പ്രവർത്തനങ്ങൾ നിർവ്വഹിക്കാൻ അനുവദിക്കും:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"പ്രൊഫൈൽ മാനേജറെ സജീവമാക്കണോ?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI ഉപയോഗിച്ച് മാനേജ് ചെയ്യുക"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"സ്‌റ്റാറ്റസ് ബാർ"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"സ്റ്റാറ്റസ് ബാറിലെ സിസ്റ്റം, അറിയിപ്പ് ഐക്കണുകൾ നിയന്ത്രിക്കുക"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"ഡിജിറ്റൽ അസിസ്‌റ്റന്റ്"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"സ്റ്റാറ്റസ് ബാറിൽ അസിസ്റ്റന്റ് ഏജന്റ് കാണിക്കുക"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"സ്റ്റാറ്റസ് ബാറിൽ ടാസ്‌ക് പുരോഗതിയും അപ്‌ഡേറ്റുകളും പ്രദർശിപ്പിക്കാൻ അസിസ്റ്റന്റ് ഏജന്റിനെ അനുവദിക്കുക"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"എല്ലാം"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"മീഡിയ ഔട്ട്പുട്ട് മാറാൻ ആപ്പിനെ അനുവദിക്കുക"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"കണക്റ്റ് ചെയ്ത ഏത് ഉപകരണമാണ്, മറ്റ് ആപ്പുകളിൽ നിന്നുള്ള ഓഡിയോ അല്ലെങ്കിൽ വീഡിയോ പ്ലേ ചെയ്യേണ്ടതെന്ന് തിരഞ്ഞെടുക്കാൻ ഈ ആപ്പിനെ അനുവദിക്കുക. അനുവദിച്ചാൽ, ഈ ആപ്പിന് ഹെഡ്‌ഫോണുകൾ, സ്‌പീക്കറുകൾ എന്നിവ പോലുള്ള ലഭ്യമായ ഉപകരണങ്ങളുടെ ലിസ്റ്റ് ആക്സസ് ചെയ്യാനും ഓഡിയോ അല്ലെങ്കിൽ വീഡിയോ സ്ട്രീം ചെയ്യാനോ കാസ്റ്റ് ചെയ്യാനോ ഏത് ഔട്ട്പുട്ട് ഉപകരണമാണ് ഉപയോഗിക്കേണ്ടതെന്ന് തിരഞ്ഞെടുക്കാനും കഴിയും."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"എല്ലാ ഫയലുകളിലേക്കും ആക്സസ്"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"എല്ലാ ഫയലുകളും മാനേജ് ചെയ്യാൻ ആക്സസ് അനുവദിക്കൂ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ഈ ഉപകരണത്തിലെയോ ഇതുമായി ബന്ധിപ്പിച്ചിട്ടുള്ള ഏതെങ്കിലും സ്‌റ്റോറേജുകളിലെയോ എല്ലാ ഫയലുകളും വായിക്കാനും പരിഷ്ക്കരിക്കാനും ഇല്ലാതാക്കാനും ഈ ആപ്പിനെ അനുവദിക്കുക. അനുമതി നൽകിയിട്ടുണ്ടെങ്കിൽ, നിങ്ങളുടെ അറിവില്ലാതെ തന്നെ ആപ്പ് ഫയലുകൾ ആക്സസ് ചെയ്തേക്കാം."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"എല്ലാ ഫയലുകളും ആക്സസ് ചെയ്യാനാവും"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ഈ ഉപകരണത്തിൽ നിന്ന് സിം നീക്കം ചെയ്ത ശേഷം അത് അൺലോക്ക് ചെയ്യുന്നതിന് ഒരു പിൻ ആവശ്യപ്പെടുന്ന തരത്തിൽ സജ്ജീകരിക്കാൻ നിങ്ങൾക്ക് കഴിയും"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"മടങ്ങുക, ഹോം, അടുത്തിടെ ഉപയോഗിച്ചവ."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"അടുത്തിടെ ഉപയോഗിച്ചവ, ഹോം, മടങ്ങുക."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ഓട്ടോമാറ്റിക് അൺലോക്ക് ലഭ്യമല്ല"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ഓട്ടോമാറ്റിക് അൺലോക്കിനൊപ്പം സിം പരിരക്ഷ ഉപയോഗിക്കാൻ സ്ക്രീൻ ലോക്ക് ആവശ്യമാണ്. നിങ്ങളുടെ സിം പരിരക്ഷിക്കാൻ നിങ്ങൾക്ക് ഇപ്പോഴും മാനുവൽ അൺലോക്ക് ഉപയോഗിക്കാം."</string>
 </resources>
