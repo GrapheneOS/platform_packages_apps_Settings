@@ -240,3 +240,9 @@ filegroup {
     name: "SettingsApiContractFile",
     srcs: ["src/com/android/settings/validation/settings_api.json"],
 }
+
+filegroup {
+    name: "Settings-stable-keys-src",
+    srcs: ["src/com/android/settings/contract/StableKeyContract.kt"],
+    visibility: ["//visibility:public"],
+}

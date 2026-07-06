@@ -511,13 +511,6 @@
     "type": "-"
   },
   {
-    "preference_key": "app_info_header",
-    "file_name": "WifiControlAppDetailScreen.kt",
-    "screen_key": "special_access_wifi_control_app_detail",
-    "writable": false,
-    "type": "-"
-  },
-  {
     "preference_key": "app_language_picker_preference",
     "file_name": "AppLocalePickerApiFirstScreen.kt",
     "screen_key": "key_app_language_picker_page",
@@ -591,6 +584,13 @@
     "preference_key": "auto_data_switch",
     "file_name": "MobileNetworkScreenApi.kt",
     "screen_key": "api_mobile_network_pref_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "auto_rotate",
+    "file_name": "SmartAutoRotateApiScreen.kt",
+    "screen_key": "smart_auto_rotate_pref_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -693,6 +693,13 @@
     "type": "integer"
   },
   {
+    "preference_key": "battery_percentage",
+    "file_name": "StatusBarSettingsSystemApiScreen.kt",
+    "screen_key": "status_bar_settings_system_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "battery_saver",
     "file_name": "BatterySaverScreen.kt",
     "screen_key": "battery_saver_screen",
@@ -774,6 +781,13 @@
     "file_name": "MyDeviceInfoApiFirstScreen.kt",
     "screen_key": "api_my_device_info_pref_screen",
     "writable": false,
+    "type": "-"
+  },
+  {
+    "preference_key": "button_order",
+    "file_name": "ButtonNavigationSettingsApiScreen.kt",
+    "screen_key": "api_button_navigation_settings_page",
+    "writable": true,
     "type": "-"
   },
   {
@@ -1470,13 +1484,6 @@
     "type": "boolean"
   },
   {
-    "preference_key": "footer",
-    "file_name": "WifiControlAppDetailScreen.kt",
-    "screen_key": "special_access_wifi_control_app_detail",
-    "writable": false,
-    "type": "-"
-  },
-  {
     "preference_key": "footer_info",
     "file_name": "A11yServiceScreen.kt",
     "screen_key": "a11y_service_detail_screen",
@@ -1981,6 +1988,13 @@
     "type": "string"
   },
   {
+    "preference_key": "mobile_network_state",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "-"
+  },
+  {
     "preference_key": "mode_manual_duration",
     "file_name": "ZenModeApiScreen.kt",
     "screen_key": "zen_mode_screen",
@@ -2100,6 +2114,13 @@
     "type": "boolean"
   },
   {
+    "preference_key": "mute_icon",
+    "file_name": "StatusBarSettingsSystemApiScreen.kt",
+    "screen_key": "status_bar_settings_system_screen",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
     "preference_key": "navbar_order_preference_default",
     "file_name": "ButtonNavigationSettingsScreen.kt",
     "screen_key": "button_navigation_settings_page",
@@ -2119,6 +2140,13 @@
     "screen_key": "mobile_network_pref_screen",
     "writable": false,
     "type": "string"
+  },
+  {
+    "preference_key": "network_provider",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
+    "writable": false,
+    "type": "-"
   },
   {
     "preference_key": "nfc_and_payment_settings_preference",
@@ -2219,6 +2247,13 @@
     "type": "boolean"
   },
   {
+    "preference_key": "notification_icons_status",
+    "file_name": "StatusBarSettingsNotificationApiScreen.kt",
+    "screen_key": "status_bar_settings_notification_screen",
+    "writable": true,
+    "type": "-"
+  },
+  {
     "preference_key": "notification_sound_enabled",
     "file_name": "SoundScreen.kt",
     "screen_key": "sound_screen",
@@ -2297,10 +2332,10 @@
   },
   {
     "preference_key": "phone_number",
-    "file_name": "MobileNetworkScreen.kt",
-    "screen_key": "mobile_network_pref_screen",
+    "file_name": "SimStatusApiScreen.kt",
+    "screen_key": "api_sim_status",
     "writable": false,
-    "type": "string"
+    "type": "-"
   },
   {
     "preference_key": "pin_management_footer",
@@ -2779,13 +2814,6 @@
     "type": "boolean"
   },
   {
-    "preference_key": "special_access_wifi_control_app_detail_access_switch",
-    "file_name": "WifiControlAppDetailScreen.kt",
-    "screen_key": "special_access_wifi_control_app_detail",
-    "writable": true,
-    "type": "boolean"
-  },
-  {
     "preference_key": "special_access_write_system_preferences_app_detail_access_switch",
     "file_name": "WriteSystemPreferencesAppDetailScreen.kt",
     "screen_key": "special_access_write_system_preferences_app_detail",
@@ -2796,6 +2824,13 @@
     "preference_key": "standard_dark_theme",
     "file_name": "DarkModeScreen.kt",
     "screen_key": "dark_ui_mode",
+    "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "status_bar_agent_icon",
+    "file_name": "StatusBarSettingsSystemApiScreen.kt",
+    "screen_key": "status_bar_settings_system_screen",
     "writable": true,
     "type": "boolean"
   },
@@ -2965,6 +3000,13 @@
     "file_name": "A11yServiceScreen.kt",
     "screen_key": "a11y_service_detail_screen",
     "writable": false,
+    "type": "-"
+  },
+  {
+    "preference_key": "system_navigation_mode_pref",
+    "file_name": "SystemNavigationGestureSettingsApiScreen.kt",
+    "screen_key": "system_navigation_gesture_settings_page",
+    "writable": true,
     "type": "-"
   },
   {
@@ -3220,6 +3262,13 @@
     "type": "boolean"
   },
   {
+    "preference_key": "use_app_pinning",
+    "file_name": "ScreenPinningScreenApi.kt",
+    "screen_key": "screen_pinning_settings",
+    "writable": false,
+    "type": "boolean"
+  },
+  {
     "preference_key": "use_bluetooth",
     "file_name": "BluetoothDashboardScreen.kt",
     "screen_key": "bluetooth_switchbar_screen",
@@ -3238,6 +3287,13 @@
     "file_name": "NfcAndPaymentApiScreen.kt",
     "screen_key": "api_nfc_and_payment_screen",
     "writable": true,
+    "type": "boolean"
+  },
+  {
+    "preference_key": "use_screen_lock",
+    "file_name": "ScreenPinningScreenApi.kt",
+    "screen_key": "screen_pinning_settings",
+    "writable": false,
     "type": "boolean"
   },
   {
@@ -3428,6 +3484,13 @@
     "screen_key": "wifi_tether",
     "writable": false,
     "type": "string"
+  },
+  {
+    "preference_key": "work_use_personal_sounds",
+    "file_name": "SoundWorkProfileSoundsApiScreen.kt",
+    "screen_key": "sound_work_screen",
+    "writable": true,
+    "type": "boolean"
   },
   {
     "preference_key": "zen_effect_ambient",

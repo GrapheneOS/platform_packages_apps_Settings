@@ -58,9 +58,6 @@ class BluetoothDetailsGameControllerPreferenceController(
     var inputDevice: InputDevice? = BluetoothUtils.getInputDevice(mContext, cachedDevice.address)
 
     override fun isAvailable(): Boolean {
-        if (!com.android.hardware.input.Flags.controllerRemapping()) {
-            return false
-        }
         return isGameController(inputDevice)
     }
 

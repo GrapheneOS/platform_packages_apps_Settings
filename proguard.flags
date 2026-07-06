@@ -91,3 +91,6 @@
 # Keep LockSettingsFeatureProvider used by reflection or test factories.
 -keep class com.android.settings.password.LockSettingsFeatureProvider { *; }
 -keep class com.android.settings.password.LockSettingsFeatureProviderImpl { *; }
+
+# Keep StableKeyContract and its members as they are verified via reflection in tests.
+-keep class com.android.settings.contract.StableKeyContract { *; }

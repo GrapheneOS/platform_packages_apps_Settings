@@ -16,7 +16,6 @@
 
 package com.android.settings.inputmethod;
 
-import static com.android.settings.flags.Flags.FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE;
 import static com.android.settings.dashboard.profileselector.ProfileSelectFragment.EXTRA_PROFILE;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -39,7 +38,6 @@ import android.content.pm.ServiceInfo;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.provider.SearchIndexableResource;
 import android.provider.Settings;
@@ -206,7 +204,6 @@ public class AvailableVirtualKeyboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void updateInputMethodPreferenceViews_inDemoMode_disablesPreferenceScreen() {
         mFragment.onAttach(mContext);
         // Put the device in demo mode.
@@ -231,7 +228,6 @@ public class AvailableVirtualKeyboardFragmentTest {
     }
 
     @Test
-    @EnableFlags(FLAG_DISABLE_KEYBOARD_SETTINGS_IN_DEMO_MODE)
     public void isPageSearchEnabled_inDemoMode_returnsFalse() {
         // Put the device in demo mode.
         Settings.Global.putInt(mContext.getContentResolver(),

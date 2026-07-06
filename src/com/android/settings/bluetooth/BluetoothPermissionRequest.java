@@ -128,7 +128,7 @@ public final class BluetoothPermissionRequest extends BroadcastReceiver {
                 try {
                     bluetoothName = Utils.findBluetoothPackageName(context);
                 } catch (NameNotFoundException e) {
-                    e.printStackTrace();
+                    Log.e(TAG, "Bluetooth package name not found", e);
                     return;
                 }
                 Intent deleteIntent = new Intent(BluetoothDevice.ACTION_CONNECTION_ACCESS_REPLY);

@@ -147,7 +147,7 @@ public class AppStateNotificationBridge extends AppStateBaseBridge {
                 events = mUsageStatsManager.queryEventsForUser(
                         startTime, now, userId, mContext.getPackageName());
             } catch (RemoteException e) {
-                e.printStackTrace();
+                Log.e(TAG, "Error querying usage events", e);
             }
             if (events != null) {
                 UsageEvents.Event event = new UsageEvents.Event();
@@ -183,7 +183,7 @@ public class AppStateNotificationBridge extends AppStateBaseBridge {
             events = mUsageStatsManager.queryEventsForPackageForUser(
                     startTime, now, userId, pkg, mContext.getPackageName());
         } catch (RemoteException e) {
-            e.printStackTrace();
+            Log.e(TAG, "Error querying usage events for package", e);
         }
         if (events != null) {
             UsageEvents.Event event = new UsageEvents.Event();
