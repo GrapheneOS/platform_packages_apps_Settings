@@ -29,6 +29,9 @@ import com.google.common.util.concurrent.ListenableFuture;
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
 
+import java.util.concurrent.Executor;
+import java.util.function.Consumer;
+
 /**
  * Custom shadow for {@link AutoManagedSimPinHelper} to capture biometric callbacks and simulate ICC
  * lock state updates in Robolectric tests.
@@ -38,12 +41,16 @@ public class ShadowAutoManagedSimPinHelper {
     public static BiometricPrompt.AuthenticationCallback sAuthCallback;
     public static int sActiveSimCount = 1;
     public static String sPhoneNumber = "";
+    public static String sDefaultPin = "";
+    public static boolean sIsPinAttemptsBelowMin = true;
 
     /** Resets the static states of this shadow. */
     public static void reset() {
         sAuthCallback = null;
         sActiveSimCount = 1;
         sPhoneNumber = "";
+        sDefaultPin = "";
+        sIsPinAttemptsBelowMin = true;
     }
 
     @Implementation
@@ -58,6 +65,16 @@ public class ShadowAutoManagedSimPinHelper {
     protected void showAuthenticationPromptForCallback(
             BiometricPrompt.AuthenticationCallback callback) {
         sAuthCallback = callback;
+    }
+
+    @Implementation
+    protected void getCarrierPresetSimPin(int subId, Executor executor, Consumer<String> callback) {
+        executor.execute(() -> callback.accept(sDefaultPin));
+    }
+
+    @Implementation
+    protected ListenableFuture<Boolean> isNumberOfPinEntryAttemptsBelowMinimum(int subId) {
+        return Futures.immediateFuture(sIsPinAttemptsBelowMin);
     }
 
     @Implementation
