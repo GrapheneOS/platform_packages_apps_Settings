@@ -54,8 +54,8 @@ public class WifiTetherSoftApManager {
         void onConnectedClientsChanged(List<WifiClient> clients);
     }
 
-    // TODO(b/246537032):Need to declare the service callback as static class and use
-    //  WeakReference to avoid the callback link being occupied by WifiManager
+    // The service callback is declared as a static class using a WeakReference to prevent
+    // the callback link from being occupied by WifiManager. See b/246537032 for context.
     private static final class WifiManagerSoftApCallback implements
             WifiManager.SoftApCallback {
         WeakReference<WifiTetherSoftApManager> mMyClass;
