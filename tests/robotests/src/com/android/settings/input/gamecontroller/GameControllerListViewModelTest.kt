@@ -38,7 +38,6 @@ import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [GameControllerListViewModel]. */
 @RunWith(RobolectricTestRunner::class)
-@EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
 class GameControllerListViewModelTest {
 
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()

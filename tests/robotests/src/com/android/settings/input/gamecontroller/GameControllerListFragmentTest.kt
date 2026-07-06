@@ -48,7 +48,6 @@ import org.mockito.kotlin.whenever
 
 /** Tests for [GameControllerListFragment]. */
 @RunWith(AndroidJUnit4::class)
-@EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
 class GameControllerListFragmentTest {
 
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()

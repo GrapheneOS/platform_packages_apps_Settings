@@ -45,7 +45,6 @@ import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [GameControllerRemappingDialogFragment]. */
 @RunWith(AndroidJUnit4::class)
-@EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
 @Config(shadows = [ShadowInputManager::class])
 class GameControllerRemappingDialogFragmentTest {
 

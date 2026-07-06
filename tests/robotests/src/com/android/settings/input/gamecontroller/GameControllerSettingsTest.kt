@@ -59,7 +59,6 @@ class GameControllerSettingsTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun noDevicesExist_preferenceIsNotVisible() {
         val fragment =
             FragmentController.of(SystemDashboardFragment()).create().start().resume().get()
@@ -69,7 +68,6 @@ class GameControllerSettingsTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun gamepadDeviceExists_preferenceIsVisible() {
         shadowInputManager.addInputDevice(
             createInputDevice(1, "Gamepad", InputDevice.SOURCE_GAMEPAD)
@@ -88,7 +86,6 @@ class GameControllerSettingsTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun joystickDeviceExists_preferenceIsVisible() {
         shadowInputManager.addInputDevice(
             createInputDevice(1, "Joystick", InputDevice.SOURCE_JOYSTICK)
@@ -107,20 +104,6 @@ class GameControllerSettingsTest {
     }
 
     @Test
-    @DisableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
-    fun joystickDeviceExists_flagDisabled_preferenceIsNotVisible() {
-        shadowInputManager.addInputDevice(
-            createInputDevice(1, "Joystick", InputDevice.SOURCE_JOYSTICK)
-        )
-        val fragment =
-            FragmentController.of(SystemDashboardFragment()).create().start().resume().get()
-        val preference = fragment.findPreference<Preference>(PREFERENCE_KEY)!!
-
-        assertThat(preference.isVisible).isFalse()
-    }
-
-    @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun noGameDevices_preferenceIsNotVisible_addGamepad_preferenceBecomesVisible() {
         shadowInputManager.addInputDevice(createInputDevice(1, "Mouse", InputDevice.SOURCE_MOUSE))
         shadowInputManager.addInputDevice(
@@ -141,7 +124,6 @@ class GameControllerSettingsTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun gamepadDeviceRemoved_preferenceBecomesNotVisible() {
         shadowInputManager.addInputDevice(
             createInputDevice(1, "Gamepad", InputDevice.SOURCE_GAMEPAD)
@@ -159,7 +141,6 @@ class GameControllerSettingsTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun fragmentStops_addGamepadDevice_preferenceIsNotVisible() {
         val fragmentController =
             FragmentController.of(SystemDashboardFragment()).create().start().resume()

@@ -112,7 +112,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun isAvailable_isGamepad_returnsTrue() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
 
@@ -120,7 +119,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun isAvailable_isJoystick_returnsTrue() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_JOYSTICK))
 
@@ -128,7 +126,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun isAvailable_notGamepad_returnsFalse() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_MOUSE))
 
@@ -136,15 +133,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
-    fun isAvailable_featureFlagOff_returnsFalse() {
-        val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
-
-        assertFalse(controller.isAvailable)
-    }
-
-    @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun displayPreference_isAvailable_addsPreference() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
         controller.displayPreference(preferenceScreen)
@@ -153,7 +141,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun displayPreference_isNotAvailable_removesAllPreferences() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_MOUSE))
         controller.displayPreference(preferenceScreen)
@@ -162,7 +149,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun refresh_isAvailableAndPreferenceExists_doesNothing() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
         val existingPref = Preference(context)
@@ -181,7 +167,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun onPreferenceClick_startsCorrectIntent() {
         val inputDevice = createInputDevice(InputDevice.SOURCE_GAMEPAD)
         val controller = setupController(inputDevice)
@@ -215,7 +200,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun onResume_registersListener() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
         controller.onResume()
@@ -232,7 +216,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun onInputDeviceRemoved_matchingDevice_refreshesAndRemovesPreference() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
         controller.displayPreference(preferenceScreen)
@@ -245,7 +228,6 @@ class BluetoothDetailsGameControllerPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.hardware.input.Flags.FLAG_CONTROLLER_REMAPPING)
     fun onInputDeviceRemoved_nonMatchingDevice_doesNothing() {
         val controller = setupController(createInputDevice(InputDevice.SOURCE_GAMEPAD))
         controller.displayPreference(preferenceScreen)
