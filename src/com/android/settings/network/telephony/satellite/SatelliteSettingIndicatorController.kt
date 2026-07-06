@@ -104,9 +104,6 @@ class SatelliteSettingIndicatorController(context: Context?, preferenceKey: Stri
         val connectionGuide: Preference = screen.findPreference(KEY_SATELLITE_CONNECTION_GUIDE)!!
         val supportedService: Preference = screen.findPreference(KEY_SUPPORTED_SERVICE)!!
 
-        if (Flags.newSatelliteIcon()) {
-            supportedService.icon = SatelliteSettingIconDrawable(mContext)
-        }
         if (
             isCarrierRoamingNtnConnectedTypeManual ||
                 (isCarrierRoamingNtnConnectedTypeHybrid && !mIsDataAvailable)
