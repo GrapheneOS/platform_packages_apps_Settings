@@ -19,6 +19,7 @@ package com.android.settings.security.simprotection;
 import android.app.KeyguardManager;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.security.Flags;
 import android.telephony.SubscriptionManager;
 
 import androidx.annotation.NonNull;
@@ -50,7 +51,7 @@ public class ScreenLockMissingBannerPreferenceController extends BasePreferenceC
 
     @Override
     public int getAvailabilityStatus() {
-        if (!isDeviceSecure() && hasPhysicalSim()) {
+        if (Flags.enableAutoSimPinUi() && !isDeviceSecure() && hasPhysicalSim()) {
             return AVAILABLE;
         }
         return CONDITIONALLY_UNAVAILABLE;
