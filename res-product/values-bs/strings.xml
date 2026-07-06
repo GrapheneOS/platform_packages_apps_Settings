@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Vaš tablet će isključiti prenos podataka na mobilnoj mreži nakon što dostigne ograničenje koje ste postavili.\n\nS obzirom na to da vaš telefon mjeri prenos podataka te da obračun vašeg operatera može biti drugačiji, uzmite u obzir postavljanje umjerenog ograničenja."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Vaš telefon će isključiti prenos podataka na mobilnoj mreži nakon što dostigne ograničenje koje ste postavili.\n\nS obzirom na to da vaš telefon mjeri prenos podataka te da obračun vašeg operatera može biti drugačiji, uzmite u obzir postavljanje umjerenog ograničenja."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Uređaj će isključiti prenos podataka na mobilnoj mreži nakon što dostigne ograničenje koje ste postavili.\n\nS obzirom na to da uređaj mjeri prenos podataka te da obračun operatera može biti drugačiji, uzmite u obzir postavljanje umjerenog ograničenja."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Dijelite svoj uređaj dodavanjem novih korisnika. Svaki korisnik na vašem uređaju ima lični prostor za prilagođene početne ekrane, račune, aplikacije, postavke i drugo."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Dijelite svoj tablet dodavanjem novih korisnika. Svaki korisnik na vašem tabletu ima lični prostor za prilagođene početne ekrane, račune, aplikacije, postavke i drugo."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Dijelite svoj telefon dodavanjem novih korisnika. Svaki korisnik na vašem telefonu ima lični prostor za prilagođene početne ekrane, račune, aplikacije, postavke i drugo."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Dijelite svoj uređaj dodavanjem novih korisnika. Svaki korisnik na vašem uređaju ima lični prostor za prilagođene početne ekrane, račune, aplikacije, postavke i drugo."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Samo vlasnik tableta može upravljati korisnicima."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Samo vlasnik telefona može upravljati korisnicima."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Samo vlasnik uređaja može upravljati korisnicima."</string>
@@ -820,7 +816,7 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"Provjera identiteta sprečava neželjeni pristup aplikacijama. Sada je dostupna s bilo kojom aplikacijom koja koristi otključavanje otiskom prsta ili licem."</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"Provjera identiteta sprečava neželjeni pristup aplikacijama. Sada je dostupna sa svakom aplikacijom koja koristi otključavanje licem i otiskom prsta."</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"Prenošenje fajla"</string>
-    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Neograničeni prenos podataka na mobilnoj mreži"</string>
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"Neograničen prenos podataka na mobilnoj mreži"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Neograničeni prenos podataka na mobilnoj mreži i WiFi podaci s naplatom"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Nakon otključavanja idite direktno na posljednji korišteni ekran. Obavještenja se ne prikazuju na zaključanom ekranu. Prevucite nadolje da ih vidite."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Nakon otključavanja idite direktno na posljednji korišteni ekran. Obavještenja se ne prikazuju na zaključanom ekranu."</string>

@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"سيُوقف جهازك اللوحي بيانات الجوّال بعد الوصول إلى الحد الأقصى الذي وضعته.\n\nولأنّ جهازك اللوحي يقيس حجم استخدام البيانات بطريقة معيّنة ويحاسبك مشغّل شبكة الجوّال بطريقة مختلفة، ننصحك وضع حدٍ أقصى معتدل."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"سيُوقف هاتفك بيانات الجوّال بعد الوصول إلى الحد الأقصى الذي وضعته.\n\nولأنّ هاتفك يقيس حجم استخدام البيانات بطريقة معيّنة وقد يحاسبك مشغّل شبكة الجوّال بطريقة مختلفة، ننصحك بوضع حدٍ أقصى معتدل."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"سيُوقف جهازك بيانات الجوّال بعد الوصول إلى الحدّ الذي تم ضبطه.\n\nيقيس جهازك استخدام البيانات بطريقة قد تختلف عمّا يحاسبك عليه مشغل شبكة الجوال، لذا ننصحك بضبط حدٍ معتدل."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"يمكنك مشاركة جهازك من خلال إضافة مستخدمين جدد، وسيكون لكل منهم مساحة بيانات شخصية عليه تتيح لهم استخدام ما يناسبهم من شاشات رئيسية وحسابات وتطبيقات وإعدادات وغير ذلك."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"يمكنك مشاركة جهازك اللوحي من خلال إضافة مستخدمين جدد، وسيكون لكل منهم مساحة بيانات شخصية عليه تتيح لهم استخدام ما يناسبهم من شاشات رئيسية وحسابات وتطبيقات وإعدادات وغير ذلك."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"يمكنك مشاركة هاتفك من خلال إضافة مستخدمين جدد، وسيكون لكل منهم مساحة بيانات شخصية عليه تتيح لهم استخدام ما يناسبهم من شاشات رئيسية وحسابات وتطبيقات وإعدادات وغير ذلك."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"يمكنك مشاركة جهازك من خلال إضافة مستخدمين جدد، وسيكون لكل منهم مساحة بيانات شخصية عليه تتيح لهم استخدام ما يناسبهم من شاشات رئيسية وحسابات وتطبيقات وإعدادات وغير ذلك."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"يمكن لمالك الجهاز اللوحي فقط إدارة المستخدمين."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"يمكن لمالك الهاتف فقط إدارة المستخدمين."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"يمكن لمالك الجهاز فقط إدارة المستخدمين."</string>

@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"O tablet desativa os dados móveis quando alcança o limite que definir.\n\nUma vez que a utilização de dados é medida pelo tablet e o seu operador pode calcular a utilização de forma diferente, considere definir um limite de precaução."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"O telemóvel desativa os dados móveis quando alcança o limite definido.\n\nUma vez que a utilização de dados é medida pelo telemóvel e o seu operador pode calcular a utilização de forma diferente, considere definir um limite de precaução."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"O dispositivo desativa os dados móveis quando alcança o limite que definir.\n\nUma vez que a utilização de dados é medida pelo dispositivo e o sua operadora pode calcular a utilização de forma diferente, considere definir um limite de precaução."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Partilhe o seu dispositivo adicionando novos utilizadores. Cada utilizador tem um espaço pessoal no dispositivo, onde pode guardar ecrãs principais personalizados, contas, apps, definições e muito mais."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Partilhe o seu tablet adicionando novos utilizadores. Cada utilizador tem um espaço pessoal no tablet, onde pode guardar ecrãs principais personalizados, contas, apps, definições e muito mais."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Partilhe o seu telemóvel adicionando novos utilizadores. Cada utilizador tem um espaço pessoal no telemóvel, onde pode guardar ecrãs principais personalizados, contas, apps, definições e muito mais."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Partilhe o seu dispositivo adicionando novos utilizadores. Cada utilizador tem um espaço pessoal no dispositivo, onde pode guardar ecrãs principais personalizados, contas, apps, definições e muito mais."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"A gestão dos utilizadores só pode ser feita pelo proprietário do tablet."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"A gestão dos utilizadores só pode ser feita pelo proprietário do telemóvel."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Apenas o proprietário do dispositivo pode fazer a gestão dos utilizadores."</string>

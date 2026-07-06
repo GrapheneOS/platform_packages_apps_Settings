@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"当移动数据流量的使用量达到您设置的上限时，您的平板电脑将关闭移动数据网络。\n\n由于流量用量是由您的平板电脑计算的，而您的运营商对流量用量的计算方式可能有所不同，因此建议您设置一个保守的上限值。"</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"手机的移动流量用量达到设置的上限时，将关闭移动数据网络。\n\n由于流量用量是由手机自行计算的，而运营商对流量用量的计算方式可能有所不同，因此建议您设置一个保守的上限值。"</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"当移动流量用量达到您设置的上限时，您的设备将关闭移动数据网络。\n\n由于流量消耗是由您的设备计算的，而您的运营商对流量消耗的计算方式可能有所不同，因此建议您设置一个保守的上限值。"</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"添加新用户，即可与他人共用设备。每位用户都能在此设备上拥有个人空间，并可自行设定主屏幕、账号、应用和设置等。"</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"添加新用户，即可与他人共用平板电脑。每位用户都能在此平板电脑上拥有个人空间，并可自行设定主屏幕、账号、应用和设置等。"</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"添加新用户，即可与他人共用手机。每位用户都能在此手机上拥有个人空间，并可自行设定主屏幕、账号、应用和设置等。"</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"添加新用户，即可与他人共用设备。每位用户都能在此设备上拥有个人空间，并可自行设定主屏幕、账号、应用和设置等。"</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"只有平板电脑的机主可以管理用户。"</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"只有手机的机主可以管理用户。"</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"只有设备所有者可以管理用户。"</string>
@@ -820,7 +816,7 @@
     <string name="identity_check_notification_summary" product="default" msgid="2031507461011469851">"身份检查功能可阻止他人在未经授权的情况下访问您的应用。现在，所有使用指纹或人脸解锁的应用都支持此功能。"</string>
     <string name="identity_check_notification_summary" product="desktop" msgid="3273054322161095419">"身份检查功能可阻止他人在未经授权的情况下访问您的应用。现在，所有使用刷脸解锁和指纹解锁的应用都支持此功能。"</string>
     <string name="usb_use_file_transfers" product="desktop" msgid="237241307335820660">"文件传输"</string>
-    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"不受限地使用移动数据网络"</string>
+    <string name="unrestricted_data_saver" product="default" msgid="7134117340601036608">"不限制移动数据用量"</string>
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"不受限地使用移动数据网络和按流量计费的 WLAN 网络"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"解锁后直接进入上次使用的界面。锁屏状态下不会显示通知。从屏幕顶部向下滑动可查看通知。"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"解锁后直接进入上次使用的页面。锁屏状态下不会显示通知。"</string>

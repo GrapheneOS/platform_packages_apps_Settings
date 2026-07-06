@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"הטאבלט יפסיק להשתמש בחבילת הגלישה כשהוא יגיע למגבלה שהגדרת.\n\nמכיוון שעשויים להיות הבדלים בין השימוש בנתונים שנמדד על ידי המכשיר למדידות של הספק, מומלץ להגדיר מגבלה סבירה."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"הטלפון יכבה את חבילת הגלישה כאשר הוא יגיע למגבלה שהגדרת.\n\nמכיוון שעשויים להיות הבדלים בין השימוש בחבילת הגלישה שנמדד על ידי המכשיר לבין השימוש שנמדד על ידי הספק, מומלץ להגדיר מגבלה סבירה."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"כשמגיעים למגבלה שהוגדרה במכשיר, חבילת הגלישה מושבתת.\n\nיכולים להיות הבדלים בין השימוש בחבילת הגלישה שנמדד במכשיר לבין השימוש שהספק מודד, לכן מומלץ להגדיר מגבלה נמוכה יחסית."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"כדי לשתף את המכשיר, צריך להוסיף משתמשים חדשים. לכל משתמש יהיה מרחב אישי במכשיר עם חשבונות, אפליקציות, הגדרות, מסכי בית מותאמים אישית ועוד."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"כדי לשתף את הטאבלט, צריך להוסיף משתמשים חדשים. לכל משתמש יהיה מרחב אישי בטאבלט עם חשבונות, אפליקציות, הגדרות, מסכי בית מותאמים אישית ועוד."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"כדי לשתף את הטלפון, צריך להוסיף משתמשים חדשים. לכל משתמש יהיה מרחב אישי בטלפון עם חשבונות, אפליקציות, הגדרות, מסכי בית מותאמים אישית ועוד."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"כדי לשתף את המכשיר, צריך להוסיף משתמשים חדשים. לכל משתמש יהיה מרחב אישי במכשיר עם חשבונות, אפליקציות, הגדרות, מסכי בית מותאמים אישית ועוד."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"רק הבעלים של הטאבלט יכול לנהל משתמשים."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"רק הבעלים של הטלפון יכול לנהל משתמשים."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"רק הבעלים של המכשיר יכול לנהל משתמשים."</string>

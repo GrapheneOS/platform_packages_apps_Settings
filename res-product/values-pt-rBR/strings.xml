@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Seu tablet desativará os dados móveis quando o limite especificado for atingido.\n\nComo o uso de dados é calculado pelo seu tablet, e sua operadora pode entender o uso de forma diferente, defina um limite moderado."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Seu telefone desativará os dados móveis quando o limite especificado for atingido.\n\nComo o uso de dados é calculado pelo seu telefone, e sua operadora pode entender o uso de forma diferente, defina um limite moderado."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Seu dispositivo vai desativar os dados móveis quando o limite especificado for atingido.\n\nComo o uso de dados é calculado pelo dispositivo, e sua operadora pode entender o uso de forma diferente, defina um limite moderado."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Para compartilhar seu dispositivo, adicione novos usuários. Cada usuário vai ter um espaço pessoal para telas iniciais personalizadas, contas, apps, configurações e muito mais."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Para compartilhar seu tablet, adicione novos usuários. Cada pessoa vai ter um espaço pessoal para telas iniciais personalizadas, contas, apps, configurações e muito mais."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Para compartilhar seu celular, adicione novos usuários. Cada pessoa vai ter um espaço pessoal para telas iniciais personalizadas, contas, apps, configurações e muito mais."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Para compartilhar seu dispositivo, adicione novos usuários. Cada usuário vai ter um espaço pessoal para telas iniciais personalizadas, contas, apps, configurações e muito mais."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Somente o proprietário do tablet pode gerenciar os usuários."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Somente o proprietário do telefone pode gerenciar os usuários."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Somente o proprietário do dispositivo pode gerenciar os usuários."</string>

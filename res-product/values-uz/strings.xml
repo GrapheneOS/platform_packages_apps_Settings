@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Siz o‘rnatgan cheklovga yetib kelgach, planshetingizdagi mobil internet o‘chadi.\n\nBunda, internetdan foydalanish miqdori telefoningiz tomonidan hisoblangani uchun aloqa operatoringizning hisob-kitoblari undan farq qilishi mumkin. Shuning uchun, cheklov qo‘yishda zaxira miqdorini ham e’tiborga oling."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Siz o‘rnatgan cheklovga yetib kelgach, telefoningizdagi mobil internet o‘chadi.\n\nBunda, internetdan foydalanish miqdori telefoningiz tomonidan hisoblangani uchun aloqa operatoringizning hisob-kitoblari undan farq qilishi mumkin. Shuning uchun, cheklov qo‘yishda zaxira miqdorini ham e’tiborga oling."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Belgilangan cheklov litimiga yetganda qurilmadagi mobil internet oʻchadi.\n\nBunda qurilmadagi internet trafik sarfi operator hisob-kitobidan farq qilishi mumkin. Shuning uchun, cheklov belgilashda zaxira miqdorini ham hisobga oling."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Qurilmadan birgalikda foydalanadiganlar uchun profillar yarating. Har bir foydalanuvchi faqat oʻzining profilida ishlaydigan sozlamalarni oʻziga moslashtirishi mumkin (masalan, asosiy ekranni almashtirish, hisoblar va ilovalar qoʻshish)."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Planshetdan birgalikda foydalanadiganlar uchun profillar yarating. Har bir foydalanuvchi faqat oʻzining profilida ishlaydigan sozlamalarni oʻziga moslashtirishi mumkin (masalan, asosiy ekranni almashtirish, hisoblar va ilovalar qoʻshish)."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Telefondan birgalikda foydalanadiganlar uchun profillar yarating. Har bir foydalanuvchi faqat oʻzining profilida ishlaydigan sozlamalarni oʻziga moslashtirishi mumkin (masalan, asosiy ekranni almashtirish, hisoblar va ilovalar qoʻshish)."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Qurilmadan birgalikda foydalanadiganlar uchun profillar yarating. Har bir foydalanuvchi faqat oʻzining profilida ishlaydigan sozlamalarni oʻziga moslashtirishi mumkin (masalan, asosiy ekranni almashtirish, hisoblar va ilovalar qoʻshish)."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Faqat planshetning egasi foydalanuvchilarni boshqara oladi."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Faqat telefonning egasi foydalanuvchilarni boshqara oladi."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Faqat qurilma egasi qurilmani boshqa foydalanuvchilar uchun sozlashi mumkin"</string>
