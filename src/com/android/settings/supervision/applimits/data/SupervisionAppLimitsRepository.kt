@@ -138,7 +138,6 @@ class SupervisionAppLimitsRepositoryImpl(private val context: Context) :
                     packageName = packageName,
                     installationTime = Instant.ofEpochMilli(packageInfo.firstInstallTime),
                     policy = policy,
-                    isSystemApp = packageInfo.applicationInfo?.isSystemApp ?: false,
                     usageDuration = usageDuration,
                 )
             } catch (e: Exception) {

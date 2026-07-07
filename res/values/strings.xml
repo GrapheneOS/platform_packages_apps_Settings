@@ -15647,12 +15647,6 @@
     <string name="supervision_app_limit_editor_set_limit_title">Set time limit (HH:MM)</string>
     <!-- Separator between hours and minutes scroll fields in time picker. Example: 12 : 30  [CHAR LIMIT=2] -->
     <string name="supervision_time_picker_separator">:</string>
-    <!-- Title for warning dialog when blocking a system app in supervision [CHAR LIMIT=NONE] -->
-    <string name="supervision_app_blocking_dialog_text">If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can\u2019t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device.</string>
-    <!-- Positive button text for warning dialog when blocking a system app in supervision [CHAR LIMIT=20] -->
-    <string name="supervision_app_blocking_dialog_positive">Block app</string>
-    <!-- Cancel button text for warning dialog when blocking a system app in supervision [CHAR LIMIT=20] -->
-    <string name="supervision_app_blocking_dialog_cancel">Cancel</string>
     <!-- Title for app details entry in app limit editor screen [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_app_details_title">App details</string>
     <!-- Title for app limit editor footer [CHAR LIMIT=NONE] -->

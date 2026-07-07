@@ -88,7 +88,6 @@ class SupervisionManageAllAppsFilterSpinnerPreferenceTest {
                             android.app.supervision.PackageUsagePolicy.TYPE_BLOCKED,
                         )
                         .build(),
-                isSystemApp = false,
             )
         val appLimited =
             AppItemData(
@@ -103,7 +102,6 @@ class SupervisionManageAllAppsFilterSpinnerPreferenceTest {
                         )
                         .setTimeLimit(java.time.Duration.ofHours(1))
                         .build(),
-                isSystemApp = false,
             )
         runBlocking {
             whenever(mockRepository.loadInstalledApps()).thenReturn(listOf(appBlocked, appLimited))

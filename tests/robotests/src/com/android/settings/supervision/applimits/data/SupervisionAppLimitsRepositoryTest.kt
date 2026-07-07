@@ -199,7 +199,7 @@ class SupervisionAppLimitsRepositoryTest {
             val packageName = "com.example.app"
             val appLabel = "Test App"
             val installTime = 1000L
-            mockPackageInfo(packageName, appLabel, installTime, isSystemApp = true)
+            mockPackageInfo(packageName, appLabel, installTime)
 
             val mockPolicy = mock<PackageUsagePolicy>()
 
@@ -209,7 +209,6 @@ class SupervisionAppLimitsRepositoryTest {
             assertThat(appData?.packageName).isEqualTo(packageName)
             assertThat(appData?.appName).isEqualTo(appLabel)
             assertThat(appData?.policy).isEqualTo(mockPolicy)
-            assertThat(appData?.isSystemApp).isTrue()
         }
     }
 
@@ -399,12 +398,7 @@ class SupervisionAppLimitsRepositoryTest {
         }
     }
 
-    private fun mockPackageInfo(
-        packageName: String,
-        appLabel: String,
-        installTime: Long,
-        isSystemApp: Boolean = false,
-    ) {
+    private fun mockPackageInfo(packageName: String, appLabel: String, installTime: Long) {
         val packageInfo =
             PackageInfo().apply {
                 this.packageName = packageName
@@ -421,7 +415,6 @@ class SupervisionAppLimitsRepositoryTest {
 
         val mockApplicationInfo = mock<ApplicationInfo>()
         whenever(mockApplicationInfo.loadLabel(mockPackageManager)).thenReturn(appLabel)
-        whenever(mockApplicationInfo.isSystemApp).thenReturn(isSystemApp)
         packageInfo.applicationInfo = mockApplicationInfo
     }
 
@@ -485,7 +478,7 @@ class SupervisionAppLimitsRepositoryTest {
             val appLabel = "Test App"
             val installTime = 1000L
             val usageDuration = Duration.ofMinutes(30)
-            mockPackageInfo(packageName, appLabel, installTime, isSystemApp = true)
+            mockPackageInfo(packageName, appLabel, installTime)
 
             val mockPolicy = mock<PackageUsagePolicy>()
 
@@ -495,7 +488,6 @@ class SupervisionAppLimitsRepositoryTest {
             assertThat(appData?.packageName).isEqualTo(packageName)
             assertThat(appData?.appName).isEqualTo(appLabel)
             assertThat(appData?.policy).isEqualTo(mockPolicy)
-            assertThat(appData?.isSystemApp).isTrue()
             assertThat(appData?.usageDuration).isEqualTo(usageDuration)
         }
     }

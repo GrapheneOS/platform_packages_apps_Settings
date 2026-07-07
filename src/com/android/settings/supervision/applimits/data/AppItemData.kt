@@ -28,6 +28,5 @@ data class AppItemData(
     val icon: Drawable?,
     val installationTime: Instant,
     val policy: PackageUsagePolicy?,
-    val isSystemApp: Boolean,
     val usageDuration: Duration = Duration.ZERO,
 )
