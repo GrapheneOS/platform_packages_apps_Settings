@@ -187,7 +187,11 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                 requestShowPinDialog();
             } else {
                 Log.d(TAG, "Using default PIN for enrollment.");
-                enrollToAutoPinManagement(mDefaultPin);
+                if (mHelper.isIccLockEnabled(mSubId)) {
+                    disableIccLockAndEnroll(mDefaultPin);
+                } else {
+                    enrollToAutoPinManagement(mDefaultPin);
+                }
             }
         }
 
@@ -200,8 +204,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
 
     private void requestShowPinDialog() {
         mUiActionRequest.setValue(
-                new RoutedSimPinViewModelEvent<>(
-                        mActiveFlow, new ActionRequest.ShowPinDialog()));
+                new RoutedSimPinViewModelEvent<>(mActiveFlow, new ActionRequest.ShowPinDialog()));
     }
 
     /** Responds to a successful biometric authentication from the UI layer. */
@@ -209,7 +212,9 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         if (mActiveFlow == ActiveFlow.ENABLING_MANUAL) {
             unenrollFromAutomaticPinManagement();
         } else if (mActiveFlow == ActiveFlow.ENABLING_AUTOMATIC) {
-            mHelper.getCarrierPresetSimPin(mSubId, getApplication().getMainExecutor(),
+            mHelper.getCarrierPresetSimPin(
+                    mSubId,
+                    getApplication().getMainExecutor(),
                     new Consumer<String>() {
                         @Override
                         public void accept(String defaultPin) {
@@ -314,9 +319,11 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                                             new ActionRequest.ShowIncorrectPinDialog(
                                                     attemptsRemaining)));
                         } else if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
-                            Toast.makeText(getApplication(),
-                                    R.string.sim_change_succeeded,
-                                    Toast.LENGTH_LONG).show();
+                            Toast.makeText(
+                                            getApplication(),
+                                            R.string.sim_change_succeeded,
+                                            Toast.LENGTH_LONG)
+                                    .show();
                             finishFlow();
                         } else {
                             failFlow();

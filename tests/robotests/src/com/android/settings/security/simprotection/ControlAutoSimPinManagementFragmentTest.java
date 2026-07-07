@@ -722,6 +722,77 @@ public class ControlAutoSimPinManagementFragmentTest {
         android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
+    public void switchManualToAutomatic_withDefaultPin_success() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        ShadowAutoManagedSimPinHelper.sDefaultPin = "1234";
+        ShadowAutoManagedSimPinHelper.sIsPinAttemptsBelowMin = false;
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    // Prompt biometric -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Dialog for generated PIN should be shown immediately
+                    // because default PIN flow enrolled successfully
+                    onView(withText(R.string.sim_display_platform_managed_pin))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    // Dismiss dialog
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert radio state changed to automatic
+                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
+                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, false);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchManualToAutomatic_withDefaultPin_failsEnrollment_showsPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        ShadowAutoManagedSimPinHelper.sDefaultPin = "1234";
+        ShadowAutoManagedSimPinHelper.sIsPinAttemptsBelowMin = false;
+
+        // Mock default PIN failure
+        CustomShadowTelephonyManager.sIccLockResultCode = PinResult.PIN_RESULT_TYPE_INCORRECT;
+        CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    // Prompt biometric -> Success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Because the default PIN failed to work, we fall back to showing a PIN dialog.
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
     public void switchManualToAutomatic_biometricFail_doesNotChangeState() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
