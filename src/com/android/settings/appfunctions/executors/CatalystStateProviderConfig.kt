@@ -151,6 +151,7 @@ import com.android.settings.gestures.DoubleTapApiScreen
 import com.android.settings.gestures.DoubleTapPowerApiFirstScreen
 import com.android.settings.gestures.DoubleTapPowerScreen
 import com.android.settings.gestures.DoubleTwistGestureApiFirstScreen
+import com.android.settings.gestures.GestureNavigationDemoApiScreen
 import com.android.settings.gestures.GestureNavigationSettingsApiScreen
 import com.android.settings.gestures.GestureSettingsApiScreen
 import com.android.settings.gestures.OneHandedApiScreen
@@ -1019,4 +1020,5 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = GameControllerListApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PhysicalKeyboardApiScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = NewKeyboardLayoutPickerApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = GestureNavigationDemoApiScreen.KEY),
     )
