@@ -97,3 +97,13 @@ flag {
       purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+  name: "leaudio_auracast_eap_qstile"
+  namespace: "cross_device_experiences"
+  description: "Show LE Audio Audio Streams in the quick settings tile."
+  bug: "530851427"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+  }
+}
