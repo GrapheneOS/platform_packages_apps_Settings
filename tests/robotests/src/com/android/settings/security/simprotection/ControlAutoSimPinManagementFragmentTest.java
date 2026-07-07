@@ -709,7 +709,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Prompt current PIN to disable manual lock
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -812,7 +812,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Because the default PIN failed to work, we fall back to showing a PIN dialog.
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                 });
@@ -933,7 +933,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                             PinResult.PIN_RESULT_TYPE_INCORRECT;
                     CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
 
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -945,7 +945,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
