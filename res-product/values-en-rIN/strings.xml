@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Your tablet will turn off mobile data once it reaches the limit you set.\n\nSince data usage is measured by your tablet, and your operator may account for usage differently, consider setting a conservative limit."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Your phone will turn off mobile data once it reaches the limit that you set.\n\nSince data usage is measured by your phone, and your operator may account for usage differently, consider setting a conservative limit."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Your device will turn off mobile data once it reaches the limit that you set.\n\nSince data usage is measured by your device, and your operator may account for usage differently, consider setting a conservative limit."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Share your device by adding new users. Each user has a personal space on your device for custom home screens, accounts, apps, settings and more."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Share your tablet by adding new users. Each user has a personal space on your tablet for custom home screens, accounts, apps, settings and more."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Share your phone by adding new users. Each user has a personal space on your phone for custom home screens, accounts, apps, settings and more."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Share your device by adding new users. Each user has a personal space on your device for custom home screens, accounts, apps, settings and more."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Only the tablet\'s owner can manage users."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Only the phone\'s owner can manage users."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Only the device’s owner can manage users."</string>

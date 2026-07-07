@@ -296,6 +296,9 @@
     <dimen name="accessibility_qs_tooltip_margin">20dp</dimen>
     <dimen name="accessibility_qs_tooltip_margin_top">27dp</dimen>
 
+    <!-- Accessibility dialog-->
+    <dimen name="accessibility_dialog_button_bottom_corner_radius">28dp</dimen>
+
     <!-- Padding for Gestures settings screen -->
     <dimen name="gestures_play_button_size">36dp</dimen>
 

@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Magtakda ng lock ng screen"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Para sa karagdagang seguridad, magtakda ng PIN, pattern, o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Para sa karagdagang seguridad, magtakda ng PIN o password para sa device na ito."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Para sa iyong seguridad, magtakda ng PIN, pattern, o password para sa device na ito."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Para sa iyong seguridad, magtakda ng PIN o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Magtakda ng lock ng screen"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Magtakda ng lock ng screen"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Para sa karagdagang seguridad, magtakda ng PIN, pattern, o password para sa device na ito."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Para sa karagdagang seguridad, magtakda ng PIN o password para sa device na ito."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Magtakda ng Mukha o Fingerprint"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Para sa iyong seguridad, magtakda ng Mukha o Fingerprint para i-unlock ang device na ito"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Itakda ang Pag-unlock Gamit ang Mukha"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Itakda ang Pag-unlock Gamit ang Fingerprint"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Magtakda ng Pag-unlock Gamit ang Mukha o Fingerprint"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"I-set up ang Pag-unlock Gamit ang Fingerprint"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Para sa iyong seguridad, magtakda ng Fingerprint para i-unlock ang device na ito"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"I-set up ang pag-unlock gamit ang mukha"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Para sa iyong seguridad, magtakda ng Mukha para i-unlock ang device na ito"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"I-set up"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Magdagdag ng fingerprint para ma-unlock"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pumili ng screen lock"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pumili ng lock ng screen"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Nakalimutan ang iyong password?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Nakalimutan ang iyong pattern?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Nakalimutan ang iyong PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Ilagay ang iyong PIN para magpatuloy"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Ilagay ang iyong password para magpatuloy"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Vine-verify ng iyong pattern na ikaw iyan"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Vine-verify ng iyong PIN na ikaw iyan"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Vine-verify ng iyong password na ikaw iyan"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Admin ng device"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Bibigyang-daan ng pag-activate ng app ng admin na ito na isagawa ng app na <xliff:g id="APP_NAME">%1$s</xliff:g> ang mga sumusunod na pagpapatakbo:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Pamamahalaan at susubaybayan ng <xliff:g id="APP_NAME_0">%1$s</xliff:g> ang device na ito. Mapapamahalaan ng \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ang mga setting ng parental controls, gaya ng pag-block ng app at mga paghihigpit sa content."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"Tutulong ang <xliff:g id="APP_NAME">%1$s</xliff:g> na pamahalaan ang device na ito at magkakaroon ito ng access sa mga setting ng parental controls gaya ng paggamit ng app at device, pag-block ng app, at mga paghihigpit sa content"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Pamamahalaan at susubaybayan ng <xliff:g id="APP_NAME">%1$s</xliff:g> ang device na ito."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ang app ng admin na ito ay aktibo at nagpapahintulot sa app na <xliff:g id="APP_NAME">%1$s</xliff:g> na isagawa ang mga sumusunod na pagpapatakbo:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"I-activate ang Profile Manager?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Pamahalaan gamit ang AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Status bar"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Kontrolin ang mga icon ng system at notification sa status bar"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digital na assistant"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Ipakita ang assistant agent sa status bar"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Payagan ang assistant agent na ipakita ang pag-usad at mga update sa gawain sa status bar"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Lahat"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Payagan ang app na magpalit ng media output"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Payagan ang app na ito na pumili kung aling nakakonektang device ang magpe-play ng audio o video mula sa iba pang app. Kung papayagan, magagawa ng app na ito na i-access ang listahan ng mga available na device gaya ng mga headphone at speaker at piliin kung aling output device ang gagamitin para mag-stream o mag-cast ng audio o video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Access sa lahat ng file"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Payagan para mapamahalaan ang lahat ng file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Payagan ang app na ito na basahin, baguhin, at i-delete ang lahat ng file sa device na ito o sa anumang nakakonektang storage volume. Kung pagbibigyan ito, puwedeng mag-access ng mga file ang app nang hindi mo nalalaman."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Makaka-access sa lahat ng file"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Puwede mong i-require ang PIN para ma-unlock ang iyong SIM kapag inalis ito sa device na ito"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Bumalik, Home, Mga Kamakailan."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Mga Kamakailan, Home, Bumalik."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Hindi available ang awtomatikong pag-unlock"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Kinakailangan ang screen lock para magamit ang proteksyon ng SIM na may awtomatikong pag-unlock. Puwede mo pa ring gamitin ang manual na pag-unlock para protektahan ang iyong SIM."</string>
 </resources>

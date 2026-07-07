@@ -138,6 +138,28 @@ public class WifiCallingSliceHelperTest {
     }
 
     @Test
+    public void createWifiCallingSlice_notReady_isSettingsIntelligence_returnsNonNull() {
+        mQueryImsState.setIsProvisionedOnDevice(false);
+        mQueryImsState.setIsReadyToWifiCalling(false);
+
+        Context spyContext = spy(mContext);
+        android.content.pm.PackageManager packageManager =
+                org.mockito.Mockito.mock(android.content.pm.PackageManager.class);
+        doReturn(packageManager).when(spyContext).getPackageManager();
+        String siPackage = spyContext.getString(R.string.config_settingsintelligence_package_name);
+        int callingUid = android.os.Binder.getCallingUid();
+        when(packageManager.getPackagesForUid(callingUid)).thenReturn(new String[]{siPackage});
+
+        FakeWifiCallingSliceHelper helper = spy(new FakeWifiCallingSliceHelper(spyContext));
+        doReturn(mQueryImsState).when(helper).queryImsState(anyInt());
+
+        final Slice slice = helper.createWifiCallingSlice(
+                CustomSliceRegistry.WIFI_CALLING_URI);
+
+        assertThat(slice).isNotNull();
+    }
+
+    @Test
     public void test_CreateWifiCallingSlice_needsActivation() {
         /* In cases where activation is needed and the user action
         would be turning on the wifi calling (i.e. if wifi calling is

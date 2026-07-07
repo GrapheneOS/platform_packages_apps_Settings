@@ -365,8 +365,8 @@
     <string name="keywords_time_feedback" msgid="929965356597294030">"повратни информации, грешка, време, зона, временска зона"</string>
     <string name="lock_after_timeout" msgid="8682769000437403444">"Заклучи по исклучување на екранот"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> после истекувањето на времето"</string>
-    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Веднаш по исклучувањето, освен кога <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> го држи отклучен"</string>
-    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> по исклучувањето, освен кога <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> го држи отклучен"</string>
+    <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"Веднаш по исклучувањето, освен кога „<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>“ го држи отклучен"</string>
+    <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> по исклучувањето, освен кога „<xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g>“ го држи отклучен"</string>
     <string name="owner_info_settings_title" msgid="3555626140700093017">"Додавање текст на заклучен екран"</string>
     <string name="owner_info_settings_summary" msgid="347238313388083297">"Нема"</string>
     <string name="owner_info_settings_edit_text_hint" msgid="841926875876050274">"На пр. Android-от на Миле."</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Поставете заклучување екран"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"За дополнителна безбедност, поставете PIN, шема или лозинка за уредов."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"За дополнителна безбедност, поставете PIN или лозинка за уредов."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"За дополнителна безбедност, поставете PIN, шема или лозинка за уредов."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"За ваша безбедност, поставете PIN или лозинка за уредов."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Поставете заклучување екран"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Поставете заклучување екран"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"За дополнителна безбедност, поставете PIN, шема или лозинка за уредов."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"За дополнителна безбедност, поставете PIN или лозинка за уредов."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Поставете лик или отпечаток"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"За ваша безбедност, поставете лик или отпечаток за да го отклучувате уредов"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Поставете „Отклучување со лик“"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Поставете „Отклучување со отпечаток“"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Поставете „Отклучување со лик“ или „Отклучување со отпечаток“"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Поставете „Отклучување со отпечаток“"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"За ваша безбедност, поставете отпечаток за отклучување на уредов"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Поставете „Отклучување со лик“"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"За ваша безбедност, поставете лик за отклучување на уредов"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Поставете"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Додајте отпечаток за отклучување"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Заклучување на екранот"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Изберете заклучување екран"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Ја заборавивте лозинката?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Ја заборавивте шемата?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Го заборавивте PIN-кодот?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Внесете го PIN-кодот за да продолжите"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Внесете ја лозинката за да продолжите"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Вашата шема потврдува дека сте вие"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Вашиот PIN потврдува дека сте вие"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Вашата лозинка потврдува дека сте вие"</string>
@@ -1991,7 +1981,7 @@
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Прикажувај ја шемата за профилот"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Вибрации на допир"</string>
     <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Заклучи со копче за вклучување"</string>
-    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Освен кога <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> го држи отклучен"</string>
+    <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Освен кога „<xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>“ го држи отклучен"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Постави шема на отклучување"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Промени шема на отклучување"</string>
     <string name="lockpattern_settings_help_how_to_record" msgid="2093801939046625774">"Како се употребува шемата на отклучување"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Администратор на уредот"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Со активирање на апликацијата за администраторот ќе се дозволи апликацијата <xliff:g id="APP_NAME">%1$s</xliff:g> да ги извршува следниве операции:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"„<xliff:g id="APP_NAME_0">%1$s</xliff:g>“ ќе управува со уредов и ќе го надгледува. \n\n„<xliff:g id="APP_NAME_1">%1$s</xliff:g>“ ќе може да управува со поставките за родителски контроли, како блокирање апликации и ограничувања за содржините."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ќе помага да се управува со уредов и ќе има пристап до поставките за родителски контроли како користење апликации и уреди, блокирање апликации и ограничувања за содржините"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"„<xliff:g id="APP_NAME">%1$s</xliff:g>“ ќе управува со уредов и ќе го надгледува."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Апликацијата за администраторот е активна и дозволува апликацијата <xliff:g id="APP_NAME">%1$s</xliff:g> да ги извршува следниве операции:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Да се активира Управникот со профил?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Управувајте со AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Статусна лента"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Контролирајте ги системските икони и иконите за известувања на статусната лента"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Дигитален помошник"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Прикажувај го агентот-помошник во статусната лента"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Дозволете агентот-помошник да прикажува напредок и новости за задачите во статусната лента"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Сите"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Дозволете аплик. да префрла излез за аудиовиз. содржини"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Дозволете апликацијава да избере кој поврзан уред да репродуцира аудио или видео од други апликации. Ако е дозволено, апликацијава може да пристапи до список со достапни уреди, како слушалки и звучници и да избере кој излезен уред да се користи за стримување или емитување аудио или видео."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Пристап до сите датотеки"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Дозволи пристап за управување со сите датотеки"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Дозволете ѝ на апликацијава да ги чита, менува и брише сите датотеки на уредов или на поврзаните мемориски уреди. Ако ѝ дозволите, апликацијата може да пристапува до датотеките без ваше изречно знаење."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Може да пристапува до сите датотеки"</string>
@@ -4812,7 +4808,7 @@
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 дигитален помошник}one{# дигитален помошник}other{# дигитални помошници}}"</string>
     <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"Нема апликации што се секогаш дозволени"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"Нема дигитални помошници"</string>
-    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Кога некоја апликација е поставена како ваш стандарден дигитален помошник, може да ги гледа и да воспоставува интеракција со <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> за да ви помага да ги завршувате задачите."</string>
+    <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"Кога некоја апликација е поставена како ваш стандарден дигитален помошник, може да ја гледа и да воспоставува интеракција со <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g> за да ви помага да ги завршувате задачите."</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"Немате апликации што може да користат автоматизација на екранот со <xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>"</string>
     <string name="full_screen_intent_title" msgid="5888548315628268674">"Известувања на цел екран"</string>
     <string name="permit_full_screen_intent" msgid="2414307667550523630">"Дозволи известувања на цел екран од апликацијава"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Може да побарате PIN за да ја отклучите SIM-картичката кога ќе се отстрани од уредов"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Назад, почетен екран, неодамнешни."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Неодамнешни, почетен екран, назад."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Автоматското отклучување е недостапно"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Потребно е заклучување екран за да се користи „Заштита на SIM-картичката“ со автоматско отклучување. Сѐ уште може да користите рачно отклучување за да ја заштитите SIM-картичката."</string>
 </resources>

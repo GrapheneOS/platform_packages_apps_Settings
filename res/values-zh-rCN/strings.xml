@@ -324,7 +324,7 @@
     <string name="date_time_auto" msgid="1759599045100040686">"自动确定日期和时间"</string>
     <string name="date_time_auto_summary" msgid="8294938565417729698">"使用您的网络和无线信号自动设定"</string>
     <string name="zone_auto_title" msgid="3520584257065861479">"自动确定时区"</string>
-    <string name="zone_auto_title_summary" msgid="6540356783943375071">"根据您附近的移动网络自动设定"</string>
+    <string name="zone_auto_title_summary" msgid="6540356783943375071">"根据附近的移动网络自动设定"</string>
     <string name="auto_zone_requires_location_summary" msgid="2366567167956530124">"根据设备位置信息（如果可用）自动设定"</string>
     <string name="date_time_24hour_auto" msgid="6583078135067804252">"使用默认语言区域"</string>
     <string name="date_time_24hour" msgid="286679379105653406">"使用 24 小时制"</string>
@@ -384,7 +384,7 @@
     <string name="security_settings_title" msgid="6710768415432791970">"安全"</string>
     <string name="encryption_and_credential_settings_title" msgid="5856216318961482983">"加密与凭据"</string>
     <string name="lockscreen_settings_title" msgid="4086121748092341549">"锁屏"</string>
-    <string name="lockscreen_settings_what_to_show_category" msgid="9205490627927741254">"要显示的内容"</string>
+    <string name="lockscreen_settings_what_to_show_category" msgid="9205490627927741254">"显示内容"</string>
     <string name="disabled_by_administrator_summary" msgid="5424846182313851124">"不可用"</string>
     <string name="security_status_title" msgid="6958004275337618656">"安全状态"</string>
     <string name="security_dashboard_summary" msgid="7571035662779425918">"屏幕锁定、查找我的设备、应用安全性"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"设置屏锁"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"为提升安全性，请为此设备设置解锁图案、数字密码或混合密码"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"为提升安全性，请为此设备设置数字密码或混合密码。"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"为保障安全，请为此设备设置 PIN 码、解锁图案或密码。"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"为保障安全，请为此设备设置 PIN 码或密码。"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"设置屏锁"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"设置屏锁"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"为提升安全性，请为此设备设置解锁图案、数字密码或混合密码"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"为提升安全性，请为此设备设置数字密码或混合密码。"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"设置面孔或指纹"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"为保障安全，请为此设备设置刷脸解锁或指纹解锁"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"设置人脸解锁"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"设置指纹解锁"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"设置刷脸解锁或指纹解锁"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"设置指纹解锁"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"为保障安全，请为此设备设置指纹解锁"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"设置刷脸解锁"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"为保障安全，请为此设备设置刷脸解锁"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"设置"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"添加用于解锁的指纹"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"选择屏锁"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"选择屏幕解锁方式"</string>
@@ -1498,7 +1486,7 @@
     <string name="low_light_display_behavior_summary_off" msgid="4565368094992120316">"已关闭"</string>
     <string name="low_light_display_behavior_low_light_clock_dream_full_summary" msgid="1145914465090731721">"环境昏暗时会显示弱光时钟"</string>
     <string name="ambient_display_screen_title" msgid="8615947016991429325">"氛围屏保"</string>
-    <string name="ambient_display_category_triggers" msgid="1216640141609270011">"何时显示"</string>
+    <string name="ambient_display_category_triggers" msgid="1216640141609270011">"显示时机"</string>
     <string name="doze_title" msgid="1523090408230862316">"收到通知时唤醒屏幕"</string>
     <string name="doze_summary" msgid="8252867381522942804">"收到新通知时，变暗的屏幕会自动亮起"</string>
     <string name="doze_always_on_title2" msgid="6806855871175589465">"屏幕常亮"</string>
@@ -1871,7 +1859,7 @@
     <string name="location_time_zone_detection_not_applicable" msgid="6757964612836952714">"位置信息时区检测已停用"</string>
     <string name="location_time_zone_detection_not_supported" msgid="3251181656388306501">"不支持位置信息时区检测"</string>
     <string name="location_time_zone_detection_not_allowed" msgid="8264525161514617051">"不允许更改位置信息时区检测"</string>
-    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"如果您的设备位置信息可用，系统可能会用来设定时区"</string>
+    <string name="location_time_zone_detection_auto_is_on" msgid="1837317773761632655">"设备位置信息可用时，系统可能会用来设定时区"</string>
     <string name="time_notifications_title" msgid="8654754577463543558">"通知"</string>
     <string name="time_zone_notifications_category_title" msgid="673306221965428960">"常规"</string>
     <string name="time_notifications_summary" msgid="5669901692108499323">"在时间自动更改时接收通知"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"忘记了密码？"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"忘记了图案？"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"忘记了 PIN 码？"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"输入 PIN 码才能继续"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"输入密码才能继续"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"解锁图案可用于验证您的身份"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"锁屏数字密码可用于验证您的身份"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"混合密码可用于验证您的身份"</string>
@@ -2172,7 +2162,7 @@
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"设置"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"语言"</string>
     <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"显示键盘切换按钮"</string>
-    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"选中输入框时，允许在导航栏中显示键盘切换按钮。"</string>
+    <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"选中输入框时，允许在导航栏中显示键盘切换按钮"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"键盘应用"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"<xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g>的语言和应用设置"</string>
     <string name="keywords_keyboard_apps" msgid="895860348178301718">"Gboard"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"设备管理"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"启用此管理应用将允许“<xliff:g id="APP_NAME">%1$s</xliff:g>”应用执行以下操作："</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"此设备将由<xliff:g id="APP_NAME_0">%1$s</xliff:g>负责管理和监控。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>将能够管理家长控制设置，例如应用屏蔽和内容限制。"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"“<xliff:g id="APP_NAME">%1$s</xliff:g>”会协助管理此设备，并有权访问家长控制设置，例如应用和设备使用情况、应用屏蔽和内容限制"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"此设备将由<xliff:g id="APP_NAME">%1$s</xliff:g>负责管理和监控。"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"此管理应用已启用，且允许应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”执行以下操作："</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"要激活个人资料管理器吗？"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"利用 AI 进行管理"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"状态栏"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"控制状态栏上的系统图标和通知图标"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"数字助理"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"在状态栏中显示助理智能体"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"允许助理智能体在状态栏中显示任务进度和更新"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"全部"</string>
@@ -4271,7 +4259,7 @@
     <string name="manage_zen_modes_access_title" msgid="2520680004915648824">"模式访问权限"</string>
     <string name="zen_modes_access_detail_switch" msgid="4060429747631111299">"允许模式访问权限"</string>
     <string name="zen_modes_access_empty_text" msgid="8750927923904377110">"已安装的应用均未申请模式访问权限"</string>
-    <string name="app_notifications_off_desc" msgid="2484843759466874201">"您尚未允许此应用显示通知"</string>
+    <string name="app_notifications_off_desc" msgid="2484843759466874201">"您尚未允许此应用发送通知"</string>
     <string name="channel_notifications_off_desc" msgid="6202042207121633488">"根据您的要求，Android 会阻止这类通知显示在此设备上"</string>
     <string name="channel_group_notifications_off_desc" msgid="9096417708500595424">"根据您的要求，Android 会阻止这组通知显示在此设备上"</string>
     <string name="app_notifications_not_send_desc" msgid="5683060986735070528">"此应用不会发送通知"</string>
@@ -4523,7 +4511,7 @@
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"未广泛使用"</string>
     <string name="abt_build_prevalence_summary_explanation_positive" msgid="5503752293178161937">"您设备上的 Android 版本在许多其他设备上也很常用。广泛分发的版本更有可能是安全的。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_build_prevalence_summary_explanation_negative" msgid="4631710118252421765">"您所使用的特定 Android 版本在其他设备上并不常见。这可能是因为设备上最近进行了软件更新、安装了自定义软件，或者系统版本过旧。请更新设备，确保 Android 版本保持最新。\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"详细了解版本普及程度"</string>
+    <string name="abt_build_prevalence_learn_more" msgid="852635587602271094">"详细了解 build 普及程度"</string>
     <string name="abt_bootloader_locked_title" msgid="3511810660599584512">"引导加载程序"</string>
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"已锁定"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"已解锁"</string>
@@ -4774,12 +4762,20 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"允许应用切换媒体输出"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"允许此应用选择要使用哪个已连接的设备播放其他应用的音频/视频。如果允许，此应用可以访问可用设备列表，例如头戴式耳机和音箱，并选择使用哪个输出设备串流或投放音频/视频。"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"所有文件访问权限"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"授予管理所有文件的权限"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允许此应用读取、修改和删除此设备或任何已连接的存储设备上的所有文件。如果您授予该权限，应用无需明确通知您即可访问文件。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可以访问所有文件"</string>
-    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"屏幕自动化"</string>
+    <string name="computer_control_automation_page_title" msgid="8338485752259445405">"屏幕自动化操作"</string>
     <string name="computer_control_automation_page_summary" msgid="262882368989620318">"允许数字助理查看屏幕内容并与之互动，以帮助您完成任务"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"将某个应用设为默认数字助理后，它将能查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"将某个应用设为默认数字助理后，该应用便可查看您已允许的应用的屏幕内容并与之互动，以帮助您完成任务。"</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"默认数字助理"</string>
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"其他数字助理"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"数字助理"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"您可以要求在将 SIM 卡从此设备中取出后，必须输入 PIN 码才能解锁 SIM 卡"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"返回、主屏幕、最近。"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必须设置屏锁，才能使用支持自动解锁的 SIM 卡保护功能。您仍可通过手动解锁来保护您的 SIM 卡。"</string>
 </resources>

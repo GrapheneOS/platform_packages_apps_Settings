@@ -100,7 +100,6 @@ public class MobileDataSlice implements CustomSliceable {
             return listBuilder.build();
         }
 
-        final CharSequence summary = getSummary();
         final PendingIntent toggleAction = getBroadcastIntent(mContext);
         final PendingIntent primaryAction = getPrimaryAction();
         final SliceAction primarySliceAction = SliceAction.createDeeplink(primaryAction, icon,
@@ -112,7 +111,7 @@ public class MobileDataSlice implements CustomSliceable {
                 .addEndItem(toggleSliceAction)
                 .setPrimaryAction(primarySliceAction);
         if (!Utils.isSettingsIntelligence(mContext)) {
-            rowBuilder.setSubtitle(summary);
+            rowBuilder.setSubtitle(getSummary());
         }
 
         return listBuilder

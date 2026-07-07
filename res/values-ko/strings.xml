@@ -475,7 +475,7 @@
     <string name="fingerprint_check_enroll_touch_sensor" msgid="5010063281557456236">"지문 센서를 터치하세요"</string>
     <string name="fingerprint_check_enroll_not_recognized" msgid="2779520550437394431">"지문이 인식되지 않았습니다."</string>
     <string name="security_settings_activeunlock_preference_title" msgid="4257580421087062228">"스마트시계 잠금 해제"</string>
-    <string name="security_settings_activeunlock" msgid="8922823742770802651">"시계"</string>
+    <string name="security_settings_activeunlock" msgid="8922823742770802651">"워치"</string>
     <string name="biometric_settings_use_fingerprint_or_watch_for" msgid="1160830065613858095">"다음에 지문 또는 워치 사용"</string>
     <string name="biometric_settings_use_face_or_watch_for" msgid="1507077107150278532">"다음에 얼굴 또는 워치 사용"</string>
     <string name="biometric_settings_use_face_fingerprint_or_watch_for" msgid="7495835723072020641">"다음에 얼굴, 지문 또는 워치 사용"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"화면 잠금 설정"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"보안 강화를 위해 기기의 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"보안 강화를 위해 기기에 PIN 또는 비밀번호를 설정하세요."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"보안을 위해 이 기기에 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"보안을 위해 이 기기에 PIN 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"화면 잠금 설정"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"화면 잠금 설정"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"보안 강화를 위해 기기의 PIN, 패턴 또는 비밀번호를 설정하세요."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"보안 강화를 위해 기기에 PIN 또는 비밀번호를 설정하세요."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"얼굴 또는 지문 설정"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"보안을 위해 얼굴로 잠금 해제 또는 지문 잠금 해제를 설정하여 이 기기를 잠금 해제하세요"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"얼굴 인식 잠금 해제 설정"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"지문 잠금 해제 설정"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"얼굴로 잠금 해제 또는 지문 잠금 해제 설정"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"지문 잠금 해제 설정"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"보안을 위해 지문 잠금 해제를 설정하여 이 기기를 잠금 해제하세요"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"얼굴로 잠금 해제 설정"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"보안을 위해 얼굴로 잠금 해제를 설정하여 이 기기를 잠금 해제하세요"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"설정"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"잠금 해제에 사용할 지문 추가"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"화면 잠금 선택"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"화면 잠금 선택"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"비밀번호를 잊으셨나요?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"패턴을 잊으셨나요?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"PIN을 잊으셨나요?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"계속 진행하려면 PIN을 입력하세요."</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"계속 진행하려면 비밀번호를 입력하세요."</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"패턴으로 본인 인증을 진행하세요."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN으로 본인 인증을 진행하세요."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"비밀번호로 본인 인증을 진행하세요."</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"기기 관리자"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"이 관리자 앱을 활성화하면 <xliff:g id="APP_NAME">%1$s</xliff:g> 앱에서 다음 작업을 처리할 수 있습니다."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"이 기기는 <xliff:g id="APP_NAME_0">%1$s</xliff:g>에서 관리하고 모니터링합니다. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>님이 앱 차단 및 콘텐츠 제한과 같은 자녀 보호 기능 설정을 관리할 수 있게 됩니다."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> 앱은 이 기기를 관리하는 것을 돕고, 앱 및 기기 사용량, 앱 차단, 콘텐츠 제한과 같은 자녀 보호 기능 설정에 액세스할 수 있습니다."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"이 기기는 <xliff:g id="APP_NAME">%1$s</xliff:g>에서 관리하고 모니터링합니다."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"이 관리자 앱은 활성 상태로, <xliff:g id="APP_NAME">%1$s</xliff:g> 앱에서 다음 작업을 처리할 수 있도록 합니다."</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"프로필 관리자를 활성화하시겠습니까?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI로 관리"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"상태 표시줄"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"상태 표시줄에서 시스템 및 알림 아이콘 제어"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"디지털 어시스턴트"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"상태 표시줄에 어시스턴트 에이전트 표시"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"어시스턴트 에이전트가 상태 표시줄에 작업 진행 상황 및 업데이트를 표시하도록 허용"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"모두"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"앱이 미디어 출력을 전환하도록 허용"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"이 앱이 다른 앱에서 오디오나 동영상을 재생할 연결된 기기를 선택하도록 허용합니다. 허용할 경우, 이 앱은 헤드폰이나 스피커와 같은 사용 가능한 기기의 목록에 액세스하여 오디오 또는 동영상을 스트리밍하거나 전송할 출력 장치를 선택할 수 있습니다."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"모든 파일에 액세스"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"모든 파일 관리 허용"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"앱이 이 기기 또는 연결된 모든 저장장치에 있는 파일을 모두 읽고 수정하고 삭제하도록 허용합니다. 권한을 부여하면 앱이 나에게 명시적으로 알리지 않고도 파일에 액세스할 수 있습니다."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"모든 파일에 액세스 가능"</string>
@@ -4784,7 +4780,7 @@
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"기타 디지털 어시스턴트"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"디지털 어시스턴트"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"화면 자동화를 사용할 수 있는 앱이 없습니다"</string>
-    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 사용자가 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 사용자가 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다."</string>
     <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 기본 디지털 어시스턴트로 설정되면 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"권한에서 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택한 앱이 여기에 표시됩니다. &lt;strong&gt;이번만 허용&lt;/strong&gt;을 선택했거나 허용하지 않은 앱은 표시되지 않습니다."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"이 화면에서 앱을 삭제해도 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결된 앱과 상호작용할 수 있습니다."</string>
@@ -5799,7 +5795,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"빠른 설정을 사용하려면 잠금 해제 필요"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"무단 변경을 방지하기 위해, Wi-Fi, 블루투스, 모바일 데이터, 비행기 모드를 사용하려면 기기를 잠금 해제해야 합니다."</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"무단 변경을 방지하기 위해 Wi-Fi, 블루투스, 모바일 데이터, 비행기 모드를 사용하려면 기기를 잠금 해제해야 합니다"</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"통화 중에 텍스트로 소통할 수 있습니다"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"이 기기에서 SIM이 분리되었을 때 SIM을 잠금 해제하려면 PIN 입력을 요구하도록 설정할 수 있습니다"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"뒤로, 홈, 최근 항목"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"최근 항목, 홈, 뒤로"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"자동 잠금 해제를 사용할 수 없음"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"자동 잠금 해제를 통해 SIM을 보호하려면 화면 잠금이 필요합니다. 수동 잠금 해제를 사용하여 SIM을 보호할 수 있습니다."</string>
 </resources>

@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"এটা স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"অতিৰিক্ত সুৰক্ষাৰ বাবে এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"অতিৰিক্ত সুৰক্ষাৰ বাবে, এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"আপোনাৰ সুৰক্ষাৰ বাবে, এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি বা পাছৱৰ্ড ছেট কৰক।"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"আপোনাৰ সুৰক্ষাৰ বাবে, এই ডিভাইচটোৰ বাবে এটা পিন বা পাছৱৰ্ড ছেট কৰক।"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"এটা স্ক্ৰীন লক ছেট কৰক"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"অতিৰিক্ত সুৰক্ষাৰ বাবে এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"অতিৰিক্ত সুৰক্ষাৰ বাবে, এই ডিভাইচটোৰ বাবে এটা পিন, আৰ্হি অথবা পাছৱৰ্ড ছেট কৰক।"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"মুখাৱয়ব বা ফিংগাৰপ্ৰিণ্ট ছেট কৰক"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"আপোনাৰ সুৰক্ষাৰ বাবে, এই ডিভাইচটো আনলক কৰিবলৈ মুখাৱয়ব বা ফিংগাৰপ্ৰিণ্ট ছেট কৰক"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"ফে’চ আনলকৰ সুবিধা ছেট কৰক"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"ফিংগাৰপ্ৰিণ্ট আনলকৰ সুবিধা ছেট কৰক"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"মুখাৱয়ব বা ফিংগাৰপ্ৰিণ্ট আনলক কৰাৰ সুবিধা ছেট কৰক"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"ফিংগাৰপ্ৰিণ্ট আনলকৰ সুবিধা ছেট আপ কৰক"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"আপোনাৰ সুৰক্ষাৰ বাবে, এই ডিভাইচটো আনলক কৰিবলৈ এটা ফিংগাৰপ্ৰিণ্ট ছেট কৰক"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"মুখাৱয়বৰ জৰিয়তে আনলক কৰাৰ সুবিধা ছেট আপ কৰক"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"আপোনাৰ সুৰক্ষাৰ বাবে, এই ডিভাইচটো আনলক কৰিবলৈ এখন মুখাৱয়ব ছেট কৰক"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"ছেট আপ কৰক"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"আনলক কৰিবলৈ ফিংগাৰপ্ৰিণ্ট যোগ কৰক"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"স্ক্ৰীন লক বাছনি কৰক"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"এটা স্ক্ৰীন লক বাছনি কৰক"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"আপোনাৰ পাছৱর্ডটো পাহৰিলে নেকি?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"আপোনাৰ আর্হিটো পাহৰিলে নেকি?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"আপোনাৰ পিনটো পাহৰিলে নেকি?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"অব্যাহত ৰাখিবলৈ আপোনাৰ পিনটো দিয়ক"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"অব্যাহত ৰাখিবলৈ আপোনাৰ পাছৱৰ্ডটো দিয়ক"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"আপোনাৰ আৰ্হিয়ে এয়া আপুনিয়েই বুলি সত্যাপন কৰে"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"আপোনাৰ পিনে এয়া আপুনিয়েই বুলি সত্যাপন কৰে"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"আপোনাৰ পাছৱৰ্ডে এয়া আপুনিয়েই বুলি সত্যাপন কৰে"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"ডিভাইচৰ প্ৰশাসক"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"এই এপ্‌টো সক্ৰিয় কৰিলে ই <xliff:g id="APP_NAME">%1$s</xliff:g> তলৰ কামবিলাক কৰিবলৈ সক্ষম হ\'ব:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"এই ডিভাইচটো <xliff:g id="APP_NAME_0">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>এ এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং পৰিচালনা কৰিব পাৰিব।"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g>এ এই ডিভাইচটো পৰিচালনা কৰাত সহায় কৰিব আৰু এপ্‌ আৰু ডিভাইচৰ ব্যৱহাৰ, এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং এক্সেছ কৰিব পাৰে"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"এই ডিভাইচটো <xliff:g id="APP_NAME">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব।"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"এই প্ৰশাসক এপ্‌টো সক্ৰিয় হৈ আছে আৰু ই <xliff:g id="APP_NAME">%1$s</xliff:g> এপক নিম্নলিখিত কাৰ্যকলাপসমূহ কৰিবলৈ দিয়ে:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"প্ৰ\'ফাইল পৰিচালকক সক্ৰিয় কৰেনে?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AIৰ জৰিয়তে পৰিচালনা কৰক"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"স্থিতি দণ্ড"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"স্থিতি দণ্ডত ছিষ্টেম আৰু জাননীৰ চিহ্ন নিয়ন্ত্ৰণ কৰক"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"ডিজিটেল সহায়ক"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"স্থিতি দণ্ডত সহায়ক এজেণ্ট দেখুৱাওক"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"সহায়ক এজেণ্টটোক স্থিতি দণ্ডত কাৰ্যৰ অগ্ৰগতি আৰু আপডে’ট দেখুৱাবলৈ অনুমতি দিয়ক"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"আটাইবোৰ"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"এপক মিডিয়াৰ আউটপুট সলনি কৰিবলৈ অনুমতি দিয়ক"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"কোনটো সংযুক্ত এপে অন্য এপৰ পৰা অডিঅ’ অথবা ভিডিঅ’ প্লে’ কৰে, এই এপ্‌টোক সেয়া বাছনি কৰিবলৈ অনুমতি দিয়ক। যদি অনুমতি দিয়া হয়, এই এপ্‌টোৱে হেডফ’ন আৰু স্পীকাৰৰ দৰে উপলব্ধ ডিভাইচৰ এখন সূচী এক্সেছ কৰিব পাৰে আৰু ষ্ট্ৰিম কৰিবলৈ অথবা অডিঅ’ অথবা ভিডিঅ’ কাষ্ট কৰিবলৈ কোনটো আউটপুট ডিভাইচ ব্যৱহাৰ কৰা হয়, সেয়া বাছনি কৰিব পাৰে।"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"আটাইবোৰ ফাইলৰ এক্সেছ"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"আটাইবোৰ ফাইল পৰিচালনা কৰিবলৈ এক্সেছ দিয়ক"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"এই এপ্‌টোক এই ডিভাইচটোত অথবা অন্য যিকোনো সংযুক্ত ষ্ট’ৰেজৰ ভলিউমসমূহত আটাইবোৰ ফাইল পঢ়িবলৈ, সংশোধন কৰিবলৈ আৰু মচিবলৈ অনুমতি দিয়ক। যদি অনুমতি দিয়ে, আপোনাৰ নিশ্চিত জ্ঞানৰ অবিহনে এপে ফাইলবোৰ এক্সেছ কৰিব পাৰে।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"আটাইবোৰ ফাইল এক্সেছ কৰিব পাৰে"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"এই ডিভাইচটোৰ পৰা আপোনাৰ ছিমখন আঁতৰালে সেইখন আনলক কৰিবলৈ আপোনাক এটা পিনৰ আৱশ্যক হ’ব পাৰে"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"উভতি যাওক, গৃহপৃষ্ঠা, শেহতীয়া।"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"শেহতীয়া, গৃহপৃষ্ঠা, উভতি যাওক।"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"স্বয়ংক্ৰিয় আনলকৰ সুবিধাটো উপলব্ধ নহয়"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"স্বয়ংক্ৰিয় আনলকৰ সৈতে ছিমৰ সুৰক্ষা ব্যৱহাৰ কৰিবলৈ এটা স্ক্ৰীন লকৰ আৱশ্যক। আপোনাৰ ছিমখন সুৰক্ষিত কৰিবলৈ আপুনি তথাপি মেনুৱেল আনলক ব্যৱহাৰ কৰিব পাৰে।"</string>
 </resources>

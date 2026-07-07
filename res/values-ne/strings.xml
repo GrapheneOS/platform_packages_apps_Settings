@@ -753,26 +753,16 @@
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"स्क्रिन लक सेटअप गर्नुहोस्"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"यो डिभाइस अझै सुरक्षित बनाउन यसमा PIN, प्याटर्न वा पासवर्ड सेट गर्नुहोस्।"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"यो डिभाइस अझै सुरक्षित बनाउन यसमा PIN वा पासवर्ड सेट गर्नुहोस्"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"फेस वा फिंगरप्रिन्ट सेट गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"तपाईंको सुरक्षाका लागि यो डिभाइस अनलक गर्न फेस वा फिंगरप्रिन्ट सेट गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"फेस अनलक सेटअप गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"फिंगरप्रिन्ट अनलक सेट गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"फेस वा फिंगरप्रिन्ट अनलक सेट गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"फिंगरप्रिन्ट अनलक सेटअप गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"तपाईंको सुरक्षाका लागि यो डिभाइस अनलक गर्न फिंगरप्रिन्ट सेट गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"अनुहार प्रयोग गरी अनलक गर्ने सुविधा सेटअप गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"तपाईंको सुरक्षाका लागि यो डिभाइस अनलक गर्न अनुहार सेट गर्नुहोस्"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"सेटअप गर्नुहोस्"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"अनलक गर्न फिंगरप्रिन्ट हाल्नुहोस्"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"स्क्रिन लक छान्नुहोस्"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"स्क्रिन लक छनौट गर्नुहोस्"</string>
@@ -1933,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"आफ्नो पासवर्ड बिर्सनुभयो?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"आफ्नो ढाँचा बिर्सनुभयो?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"आफ्नो PIN बिर्सनुभयो?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"जारी राख्न आफ्नो PIN हाल्नुहोस्"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"जारी राख्न आफ्नो पासवर्ड हाल्नुहोस्"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"आफ्नो प्याटर्न हाली आफ्नो पहिचान पुष्टि गर्नुहोस्"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"आफ्नो PIN हाली आफ्नो पहिचान पुष्टि गर्नुहोस्"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"आफ्नो पासवर्ड हाली आफ्नो पहिचान पुष्टि गर्नुहोस्"</string>
@@ -3298,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"डिभाइसको प्रशासक"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"तपाईंले यो एड्मिन एप एक्टिभेट गर्नुभयो भने <xliff:g id="APP_NAME">%1$s</xliff:g> ले निम्न कार्य गर्ने अनुमति पाउने छ:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> ले यो डिभाइसको व्यवस्थापन तथा निगरानी गर्ने छ। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ले एप ब्लक गर्ने तथा कन्टेन्टसम्बन्धी प्रतिबन्धहरू जस्ता अभिभावकीय नियन्त्रणसँग सम्बन्धित सेटिङ व्यवस्थापन गर्न सक्ने छ।"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ले यो डिभाइस व्यवस्थापन गर्न मद्दत गर्ने छ र एप तथा डिभाइसको प्रयोग, एप ब्लक गर्ने सुविधा र सामग्रीसम्बन्धी प्रतिबन्धहरू जस्ता अभिभावकीय नियन्त्रणसम्बन्धी सेटिङ एक्सेस गर्न सक्ने छ"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> ले यस डिभाइसको व्यवस्थापन तथा अनुगमन गर्ने छ।"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"यो एड्मिन एप सक्रिय छ र <xliff:g id="APP_NAME">%1$s</xliff:g> लाई  निम्न कार्यहरू गर्न दिन्छ:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"प्रोफाइल प्रबन्धक सक्रिय गर्नुहुन्छ?"</string>
@@ -4771,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"मिडिया आउटपुट स्विच गर्न एपलाई अनुमति दिनुहोस्"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"यो एपलाई अन्य एपका अडियो वा भिडियो कनेक्ट गरिएको कुन डिभाइसबाट प्ले गर्ने भन्ने कुरा छनौट गर्न दिनुहोस्। तपाईंले अनुमति दिनुभयो भने यो एपले हेडफोन तथा स्पिकरहरू जस्ता उपलब्ध डिभाइसहरूको सूची एक्सेस गर्न र अडियो वा भिडियो कास्ट गर्न कुन चाहिँ आउटपुट डिभाइस प्रयोग गरिन्छ भन्ने कुरा छनौट गर्न सक्छ।"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"सबै फाइल हेर्ने तथा प्रयोग गर्ने अनुमति"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"एसिस्टेन्टको अडियो व्यवस्थापन गर्नुहोस्"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"एसिस्टेन्ट, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"एसिस्टेन्टको अडियो व्यवस्थापन गर्ने अनुमति दिनुहोस्"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"यो एपलाई यो डिभाइसमा एसिस्टेन्टको अडियो व्यवस्थापन गर्ने अनुमति दिनुहोस्।"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"सबै फाइलहरू व्यवस्थापन गर्ने एक्सेस दिनुहोस्"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"यो एपलाई यो डिभाइस वा जोडिएको कुनै भण्डारणमा रहेका सबै फाइलहरू पढ्ने, परिमार्जन गर्ने तथा मेट्ने अनुमति दिनुहोस्। अनुमति दिइएका खण्डमा यो एपले तपाईंको स्पष्ट अनुमतिविनै फाइलहरू एक्सेस गर्नसक्छ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"सबै फाइलहरूमाथि पहुँच राख्न सक्छ।"</string>
@@ -4852,7 +4847,7 @@
     <string name="memory_summary" msgid="8221954450951651735">"<xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> मध्ये औसत <xliff:g id="USED_MEMORY">%1$s</xliff:g> प्रयोग भएको छ"</string>
     <string name="users_summary" msgid="8473589474976307510">"<xliff:g id="USER_NAME">%1$s</xliff:g> का रूपमा साइन इन गरिएको छ"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"अपडेट गरी Android <xliff:g id="VERSION">%1$s</xliff:g> बनाइएको छ"</string>
-    <string name="android_version_pending_update_summary" msgid="5404532347171027730">"अद्यावधिक उपलब्ध छ"</string>
+    <string name="android_version_pending_update_summary" msgid="5404532347171027730">"अपडेट उपलब्ध"</string>
     <string name="disabled_by_policy_title" msgid="6852347040813204503">"कार्यसम्बन्धी नीतिका आधारमा ब्लक गरिएको छ"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"भोल्युम परिवर्तन गर्न सकिँदैन"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"कल गर्न सकिँदैन"</string>
@@ -6513,8 +6508,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"तपाईं यो डिभाइसबाट आफ्नो SIM कार्ड निकालिएका खण्डमा उक्त SIM कार्ड अनलक गर्न PIN हाल्नु पर्ने बनाउन सक्नुहुन्छ"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"पछाडि, होम, हालसालैका।"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"हालसालैका, होम, पछाडि।"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"स्वतः अनलक गर्ने सुविधा उपलब्ध छैन"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"स्वतः अनलक हुने SIM को सुरक्षा प्रयोग गर्न स्क्रिन लक सेटअप गर्नु पर्ने हुन्छ। तपाईं आफ्नो SIM सुरक्षित राख्न म्यानुअल अनलक प्रयोग गर्न भने सक्नुहुन्छ।"</string>
 </resources>

@@ -61,7 +61,7 @@ class ColorCorrectionPreviewHelper(
 
             viewPager.setBackgroundResource(R.drawable.accessibility_color_correction_preview)
             viewPager.clipToOutline = true
-            viewPager.adapter = PreviewAdapter(peekDetector)
+            viewPager.adapter = PreviewAdapter(context, peekDetector)
 
             viewPager.addOnAttachStateChangeListener(
                 object : View.OnAttachStateChangeListener {
@@ -98,7 +98,10 @@ class ColorCorrectionPreviewHelper(
         }
     }
 
-    private class PreviewAdapter(private val peekDetector: View.OnTouchListener) : PagerAdapter() {
+    private class PreviewAdapter(
+        private val context: Context,
+        private val peekDetector: View.OnTouchListener,
+    ) : PagerAdapter() {
 
         override fun instantiateItem(container: ViewGroup, position: Int): Any {
             val page =
@@ -123,6 +126,7 @@ class ColorCorrectionPreviewHelper(
                                     )
                             }
                 }
+            page.contentDescription = getPageTitle(position)
             page.setOnTouchListener(peekDetector)
             container.addView(page)
             return page
@@ -137,6 +141,14 @@ class ColorCorrectionPreviewHelper(
         override fun getCount(): Int = PreviewPage.count
 
         override fun isViewFromObject(view: View, `object`: Any): Boolean = view === `object`
+
+        override fun getPageTitle(position: Int): CharSequence =
+            when (PreviewPage.fromPosition(position)) {
+                PreviewPage.ARCH -> context.getString(R.string.color_correction_preview_photo_title)
+                PreviewPage.MAP -> context.getString(R.string.color_correction_preview_map_title)
+                PreviewPage.EMAIL ->
+                    context.getString(R.string.color_correction_preview_email_title)
+            }
     }
 
     companion object {

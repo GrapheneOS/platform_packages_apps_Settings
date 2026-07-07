@@ -36,6 +36,7 @@ import android.telephony.ims.ImsMmTelManager;
 import android.text.TextUtils;
 import android.util.Log;
 
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.graphics.drawable.IconCompat;
 import androidx.slice.Slice;
@@ -128,6 +129,12 @@ public class WifiCallingSliceHelper {
 
         if (!queryImsState(subId).isReadyToWifiCalling()) {
             Log.d(TAG, "Wifi calling is either not provisioned or not enabled by Platform");
+            if (Utils.isSettingsIntelligence(mContext)) {
+                return getNonActionableWifiCallingSlice(
+                        mContext.getText(R.string.wifi_calling_settings_title),
+                        null,
+                        sliceUri, getActivityIntent(ACTION_WIFI_CALLING_SETTINGS_ACTIVITY));
+            }
             return null;
         }
 
@@ -477,15 +484,16 @@ public class WifiCallingSliceHelper {
      * @param sliceUri slice uri
      * @return Slice with title and subtitle
      */
-    private Slice getNonActionableWifiCallingSlice(CharSequence title, CharSequence subtitle,
-            Uri sliceUri, PendingIntent primaryActionIntent) {
+    private Slice getNonActionableWifiCallingSlice(CharSequence title,
+            @Nullable CharSequence subtitle, Uri sliceUri,
+            PendingIntent primaryActionIntent) {
         final IconCompat icon = IconCompat.createWithResource(mContext, R.drawable.wifi_signal);
         final RowBuilder rowBuilder = new RowBuilder()
                 .setTitle(title)
                 .setPrimaryAction(SliceAction.createDeeplink(
                         primaryActionIntent, icon, ListBuilder.SMALL_IMAGE,
                         title));
-        if (!Utils.isSettingsIntelligence(mContext)) {
+        if (!Utils.isSettingsIntelligence(mContext) && subtitle != null) {
             rowBuilder.setSubtitle(subtitle);
         }
         return new ListBuilder(mContext, sliceUri, ListBuilder.INFINITY)

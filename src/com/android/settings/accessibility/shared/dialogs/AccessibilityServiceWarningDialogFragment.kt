@@ -23,6 +23,10 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.DialogInterface
 import android.content.Intent
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.RippleDrawable
 import android.os.Bundle
 import android.view.View
 import android.view.WindowManager
@@ -37,7 +41,8 @@ import com.android.settings.accessibility.AccessibilityDialogUtils.DialogEnums
 import com.android.settings.accessibility.data.AccessibilityRepositoryProvider
 import com.android.settings.accessibility.shared.utils.shouldShowFocusRingsInSuw
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment
-import com.android.settings.widget.FocusIndicatorDrawable
+import com.android.settingslib.flags.Flags
+import com.google.android.material.focus.FocusRingDrawable
 
 class AccessibilityServiceWarningDialogFragment : InstrumentedDialogFragment() {
     private var source: Int = 0
@@ -100,71 +105,47 @@ class AccessibilityServiceWarningDialogFragment : InstrumentedDialogFragment() {
         val alertDialog =
             AlertDialog.Builder(context).setView(contentView).setCancelable(true).create()
 
-        if (shouldShowFocusRingsInSuw(context)) {
+        if (shouldShowFocusRingsInSuw(context) || Flags.enableFocusRings()) {
             alertDialog.setOnShowListener {
-                // These changes add the focus ring indicator to the permission warning dialog that
-                // is shown when enabling the TalkBack shortcut button.
-                contentView
-                    .findViewById<View>(
+                val allowButton =
+                    contentView.findViewById<View>(
                         com.android.internal.R.id.accessibility_permission_enable_allow_button
                     )
-                    ?.let {
-                        it.foreground =
-                            FocusIndicatorDrawable.Builder(context)
-                                .withHorizontalPaddingAdjustment(
-                                    FOCUS_INDICATOR_HORIZONTAL_PADDING_ADJUSTMENT_DP
-                                )
-                                .withVerticalPaddingAdjustment(
-                                    FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP
-                                )
-                                // This button needs sharp corners.
-                                .withCornerRadius(0)
-                                .build()
-                    }
-
+                val denyButton =
+                    contentView.findViewById<View>(
+                        com.android.internal.R.id.accessibility_permission_enable_deny_button
+                    )
                 val uninstallButton =
                     contentView.findViewById<View>(
                         com.android.internal.R.id.accessibility_permission_enable_uninstall_button
                     )
+
+                val rippleColor =
+                    ColorStateList.valueOf(
+                        getThemeColor(context, android.R.attr.colorControlHighlight)
+                    )
+                val radiusPx =
+                    context.resources.getDimension(
+                        R.dimen.accessibility_dialog_button_bottom_corner_radius
+                    )
                 val isUninstallButtonVisible = uninstallButton?.visibility == View.VISIBLE
 
-                contentView
-                    .findViewById<View>(
-                        com.android.internal.R.id.accessibility_permission_enable_deny_button
-                    )
-                    ?.let {
-                        val builder =
-                            FocusIndicatorDrawable.Builder(context)
-                                .withHorizontalPaddingAdjustment(
-                                    FOCUS_INDICATOR_HORIZONTAL_PADDING_ADJUSTMENT_DP
-                                )
-                                .withVerticalPaddingAdjustment(
-                                    FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP
-                                )
-                        if (isUninstallButtonVisible) {
-                            // This button needs sharp corners.
-                            builder.withCornerRadius(0)
-                        } else {
-                            // This button needs sharp top corners and rounded bottom corners.
-                            builder.withCornerRadii(0, 0, 24, 24)
-                        }
-                        it.foreground = builder.build()
-                    }
+                val allowBackground = createButtonBackground(context, rippleColor)
+                allowButton?.background = allowBackground
 
+                // The Deny button will only have focus rings that have rounded bottom corners if
+                // the Uninstall button is visible. Otherwise will have sharp focus ring corners.
                 if (isUninstallButtonVisible) {
-                    uninstallButton?.let {
-                        it.foreground =
-                            FocusIndicatorDrawable.Builder(context)
-                                .withHorizontalPaddingAdjustment(
-                                    FOCUS_INDICATOR_HORIZONTAL_PADDING_ADJUSTMENT_DP
-                                )
-                                .withVerticalPaddingAdjustment(
-                                    FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP
-                                )
-                                // This button needs sharp top corners and rounded bottom corners.
-                                .withCornerRadii(0, 0, 24, 24)
-                                .build()
-                    }
+                    val denyBackground = createButtonBackground(context, rippleColor)
+                    denyButton?.background = denyBackground
+
+                    val uninstallBackground =
+                        createButtonBackground(context, rippleColor, bottomCornerRadius = radiusPx)
+                    uninstallButton?.background = uninstallBackground
+                } else {
+                    val denyBackground =
+                        createButtonBackground(context, rippleColor, bottomCornerRadius = radiusPx)
+                    denyButton?.background = denyBackground
                 }
             }
         }
@@ -198,6 +179,13 @@ class AccessibilityServiceWarningDialogFragment : InstrumentedDialogFragment() {
         )
     }
 
+    private fun getThemeColor(context: Context, attr: Int): Int {
+        val ta = context.obtainStyledAttributes(intArrayOf(attr))
+        val color = ta.getColor(0, 0)
+        ta.recycle()
+        return color
+    }
+
     private fun uninstallAccessibilityService() {
         val appInfo = serviceInfo.resolveInfo.serviceInfo.applicationInfo
         val packageUri = ("package:${appInfo.packageName}").toUri()
@@ -206,12 +194,42 @@ class AccessibilityServiceWarningDialogFragment : InstrumentedDialogFragment() {
         dismiss()
     }
 
+    private fun createButtonBackground(
+        context: Context,
+        rippleColor: ColorStateList,
+        bottomCornerRadius: Float = 0f,
+    ): RippleDrawable {
+        val radii =
+            floatArrayOf(
+                0f,
+                0f,
+                0f,
+                0f,
+                bottomCornerRadius,
+                bottomCornerRadius,
+                bottomCornerRadius,
+                bottomCornerRadius,
+            )
+        val content =
+            GradientDrawable().apply {
+                shape = GradientDrawable.RECTANGLE
+                setColor(Color.TRANSPARENT)
+                cornerRadii = radii
+            }
+        val mask =
+            GradientDrawable().apply {
+                shape = GradientDrawable.RECTANGLE
+                setColor(Color.WHITE)
+                cornerRadii = radii
+            }
+        val wrappedContent = FocusRingDrawable.wrap(context, content) ?: content
+        return RippleDrawable(rippleColor, wrappedContent, mask)
+    }
+
     companion object {
         private const val ARG_FEATURE_COMPONENT_NAME = "serviceComponentName"
         private const val ARG_SOURCE = "source"
         private const val ARG_REQUEST_KEY = "requestKey"
-        private const val FOCUS_INDICATOR_HORIZONTAL_PADDING_ADJUSTMENT_DP = -4
-        private const val FOCUS_INDICATOR_VERTICAL_PADDING_ADJUSTMENT_DP = -5
 
         @VisibleForTesting const val RESULT_STATUS = "status"
         const val RESULT_STATUS_ALLOW = "allow"

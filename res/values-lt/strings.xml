@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Ekrano užrakto nustatymas"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Papildomai saugai užtikrinti nustatykite šio įrenginio PIN kodą, atrakinimo piešinį arba slaptažodį."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Papildomai saugai užtikrinti nustatykite šio įrenginio PIN kodą arba slaptažodį."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Saugumo sumetimais nustatykite šio įrenginio PIN kodą, atrakinimo piešinį arba slaptažodį."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Saugumo sumetimais nustatykite šio įrenginio PIN kodą arba slaptažodį."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Nustatykite ekrano užraktą"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Nustatykite ekrano užraktą"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Papildomai saugai užtikrinti nustatykite PIN kodą, atrakinimo piešinį arba slaptažodį."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Papildomai saugai užtikrinti nustatykite šio įrenginio PIN kodą arba slaptažodį."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Nustatyti veidą arba piršto atspaudą"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Saugumo sumetimais nustatykite veidą arba piršto atspaudą, kad atrakintumėte šį įrenginį"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Nustatykite atrakinimą pagal veidą"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Nustatykite atrakinimą piršto atspaudu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Nustatykite atrakinimą veidu arba piršto atspaudu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Atrakinimo piršto atspaudu nustatymas"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Saugumo sumetimais nustatykite piršto atspaudą, kad galėtumėte atrakinti šį įrenginį"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Atrakinimo veidu nustatymas"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Saugumo sumetimais nustatykite veidą, kad atrakintumėte šį įrenginį"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Nustatyti"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Įtraukite kontrolinį atrakinimo kodą"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Pasir. ekrano užrak."</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Pasirinkite ekrano užraktą"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Pamiršote slaptažodį?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Pamiršote atrakinimo piešinį?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Pamiršote PIN kodą?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Tęskite įvedę PIN kodą"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Tęskite įvedę slaptažodį"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Atrakinimo piešinys patvirtina jūsų tapatybę"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN kodas patvirtina jūsų tapatybę"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Slaptažodis patvirtina jūsų tapatybę"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Įrenginio administratorius"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Suaktyvinus šią administravimo programą programai <xliff:g id="APP_NAME">%1$s</xliff:g> bus leidžiama vykdyti toliau nurodytas operacijas."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"„<xliff:g id="APP_NAME_0">%1$s</xliff:g>“ tvarkys ir stebės šį įrenginį. \n\n„<xliff:g id="APP_NAME_1">%1$s</xliff:g>“ galės tvarkyti tėvų kontrolės nustatymus, pvz., programų blokavimą ir turinio apribojimus."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"„<xliff:g id="APP_NAME">%1$s</xliff:g>“ padės tvarkyti šį įrenginį ir galės pasiekti tėvų kontrolės nustatymus, pvz., programų ir įrenginio naudojimą, programų blokavimą ir turinio apribojimus"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"„<xliff:g id="APP_NAME">%1$s</xliff:g>“ tvarkys ir stebės šį įrenginį."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ši administravimo programa yra aktyvi ir programai <xliff:g id="APP_NAME">%1$s</xliff:g> leidžiama vykdyti toliau nurodytas operacijas."</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Suaktyvinti profilio valdytoją?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Tvarkymas naudojant DI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Būsenos juosta"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Valdykite sistemos ir pranešimų piktogramas būsenos juostoje"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Skaitmeninis asistentas"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Rodyti padėjėjo tarpininką būsenos juostoje"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Leisti padėjėjo tarpininkui rodyti užduoties eigą ir naujinius būsenos juostoje"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Visi"</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Leisti programai perjungti medijos išvestį"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Leisti šiai programai pasirinkti, kuris prijungtas įrenginys leidžia garso ar vaizdo įrašą iš kitų programų. Jei leidžiama, ši programa gali pasiekti pasiekiamų įrenginių, pvz., ausinių ir garsiakalbių, sąrašą ir pasirinkti, kuris išvesties įrenginys naudojamas garso ar vaizdo įrašo srautui leisti ar įrašui perduoti."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Visų failų prieiga"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Tvarkyti pagelbiklio garsą"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"pagelbiklis, LLM"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Leisti tvarkyti pagelbiklio garsą"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Leiskite šiai programai tvarkyti pagelbiklio garsą šiame įrenginyje."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Leisti pasiekti ir tvarkyti visus failus"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Šiai programai leidžiama nuskaityti, keisti ir ištrinti visus failus, esančius šiame įrenginyje ar bet kurioje prijungtoje saugykloje. Jei suteiksite leidimą, programa gali pasiekti failus jūsų tiksliai neinformavus."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Gali pasiekti visus failus"</string>
@@ -6519,8 +6511,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Galite nustatyti reikalavimą įvesti PIN kodą, norint atrakinti SIM kortelę, kai ji išimama iš šio įrenginio"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atgal, pagrindinis, naujausi."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Naujausi, pagrindinis, atgal."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatinis atrakinimas nepasiekiamas"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Norint naudoti SIM kortelės apsaugą su automatiniu atrakinimu, reikalingas ekrano užraktas. Vis tiek galite naudoti neautomatinį atrakinimą, kad apsaugotumėte SIM kortelę."</string>
 </resources>

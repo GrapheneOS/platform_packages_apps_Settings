@@ -1003,6 +1003,9 @@
     <string name="use_gesture_left_back_sensitivity_purpose" translatable="false">Back sensitivity level of the left edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and value 2 has the highest sensitivity level.</string>
     <string name="use_gesture_right_back_sensitivity_purpose" translatable="false">Back sensitivity level of the right edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and 2 has the highest sensitivity level.</string>
     <!-- Gesture Navigation Settings screen end -->
+    <!-- Gesture Navigation Demo Api screen begin -->
+    <string name="gesture_navigation_tutorial_purpose" translatable="false">Learn how to use gestures to navigate between screens on your phone and discover navigation best practices.</string>
+    <!-- Gesture Navigation Demo Api screen end -->
     <!-- Gesture Navigation Mode screen begin -->
     <string name="gesture_navigation_mode_screen_purpose" translatable="false">Allows users to manage the device\'s navigation mode. This includes choosing between Gesture Navigation and 3-Button Navigation.</string>
     <string name="use_navigation_mode_purpose" translatable="false">Picker between available navigation modes.</string>

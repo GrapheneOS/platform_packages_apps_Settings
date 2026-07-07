@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Imposta un blocco schermo"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Per maggiore sicurezza, imposta un PIN, una sequenza o una password per questo dispositivo."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Per maggiore sicurezza, imposta un PIN o una password per questo dispositivo."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Per la tua sicurezza, imposta un PIN, una sequenza o una password per questo dispositivo."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Per la tua sicurezza, imposta un PIN o una password per questo dispositivo."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Imposta un blocco schermo"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Imposta un blocco schermo"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Per maggiore sicurezza, imposta un PIN, una sequenza o una password per questo dispositivo."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Per maggiore sicurezza, imposta un PIN o una password per questo dispositivo."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Configura volto o impronta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Per la tua sicurezza, imposta il volto o l\'impronta per sbloccare questo dispositivo"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Configura Sblocco con il Volto"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Configura Sblocco con l\'Impronta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Configura lo Sblocco con il Volto o con l\'Impronta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Configura lo Sblocco con l\'Impronta"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Per motivi di sicurezza, imposta un\'impronta per sbloccare questo dispositivo"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configura lo Sblocco con il Volto"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Per motivi di sicurezza, imposta un volto per sbloccare questo dispositivo"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configura"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Aggiungi l\'impronta per sbloccare"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Scegli blocco schermo"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Scegli un blocco schermo"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Hai dimenticato la password?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Hai dimenticato la sequenza?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Hai dimenticato il PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Inserisci il PIN per continuare"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Inserisci la password per continuare"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"La sequenza verifica la tua identità"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Il PIN verifica la tua identità"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"La password verifica la tua identità"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Amministrazione del dispositivo"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Attivando questa app di amministrazione, l\'app <xliff:g id="APP_NAME">%1$s</xliff:g> potrà eseguire le seguenti operazioni:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Questo dispositivo verrà gestito e monitorato da <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> potrà gestire le impostazioni del Controllo genitori, ad esempio il blocco delle app e le limitazioni dei contenuti."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> contribuirà a gestire questo dispositivo e avrà accesso alle impostazioni del Controllo genitori, ad esempio l\'utilizzo di app e dispositivi, il blocco delle app e le limitazioni dei contenuti"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Questo dispositivo verrà gestito e monitorato da <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Questa app di amministrazione è attiva e consente all\'app <xliff:g id="APP_NAME">%1$s</xliff:g> di eseguire le seguenti operazioni:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Attivare Profile Manager?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gestisci con l\'AI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra di stato"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlla le icone di sistema e di notifica sulla barra di stato"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Assistente digitale"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Mostra l\'agente assistente nella barra di stato"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Consenti all\'agente assistente di mostrare l\'avanzamento e gli aggiornamenti delle attività nella barra di stato"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Tutti"</string>
@@ -4507,7 +4495,7 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Riavvia"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Non ora"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"Scopri di più sulla protezione avanzata della memoria."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Verifica del sistema operativo Android"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Verifica sistema operativo Android"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Verifica la sicurezza di numero di build e stato della build del tuo dispositivo"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"verifica, trasparenza, file binario, sicurezza, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"La verifica del sistema operativo Android controlla che il tuo dispositivo esegua una versione ufficiale e sicura di Android.\n\nPer una maggiore sicurezza, puoi utilizzare un secondo dispositivo attendibile per effettuare una verifica indipendente."</string>
@@ -4774,6 +4762,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Consenti ad app cambio uscita conten. multim."</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Consenti a questa app di scegliere quale dispositivo collegato riproduce l\'audio o il video di altre app. Se lo consenti, questa app può accedere a un elenco di dispositivi disponibili, come cuffie e speaker, e scegliere quale dispositivo di output utilizzare per lo streaming o la trasmissione di audio o video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Accesso a tutti i file"</string>
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Gestisci l\'audio dell\'assistente"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"assistente, LLM"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Consenti gestione dell\'audio dell\'assistente"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Consenti a questa app di gestire l\'audio dell\'assistente su questo dispositivo."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Consenti l\'accesso per gestire tutti i file"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Consenti a questa app di leggere, modificare ed eliminare tutti i file memorizzati su questo dispositivo o su qualsiasi volume di archiviazione collegato. Se concedi l\'autorizzazione, l\'app potrà accedere ai file senza informarti."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Possono accedere a tutti i file"</string>
@@ -5799,7 +5791,7 @@
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Richiedi sblocco per Impostazioni rapide"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Se vuoi impedire modifiche non autorizzate, devi sbloccare il dispositivo per utilizzare Wi-Fi, Bluetooth, Dati mobili e Modalità aereo."</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Se vuoi impedire modifiche non autorizzate, devi sbloccare il dispositivo per utilizzare Wi-Fi, Bluetooth, dati mobili e modalità aereo."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Utilizza il testo per comunicare durante una chiamata"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6516,8 +6508,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Puoi richiedere un PIN per sbloccare la SIM quando viene rimossa da questo dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Indietro, Home, Recenti."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recenti, Home, Indietro."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Sblocco automatico non disponibile"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Per utilizzare la protezione della SIM con lo sblocco automatico è necessario un blocco schermo. Puoi comunque utilizzare lo sblocco manuale per proteggere la tua SIM."</string>
 </resources>

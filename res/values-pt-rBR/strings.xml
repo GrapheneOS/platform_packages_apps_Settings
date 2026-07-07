@@ -445,7 +445,7 @@
     <string name="security_settings_fingerprint_settings_preferences_category" msgid="8975029409126780752">"Quando o desbloqueio por impressão digital estiver sendo usado"</string>
     <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"Impressão digital do trabalho"</string>
     <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"Impressão digital para o trabalho"</string>
-    <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"Verifique as impressões digitais registradas"</string>
+    <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"Verificar impressões digitais registradas"</string>
     <string name="fingerprint_add_title" msgid="1837610443487902050">"Adicionar impressão digital"</string>
     <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{Impressão digital registrada}one{# impressão digital registrada}other{# impressões digitais registradas}}"</string>
     <string name="security_settings_fingerprint_preference_summary_none" msgid="1146977379031250790">"Configuração necessária"</string>
@@ -650,7 +650,7 @@
     <string name="private_space_lock_title" msgid="7230836881433350526">"Bloqueio do espaço privado"</string>
     <string name="private_space_one_lock_summary" msgid="2106513606571219068">"Você pode desbloquear seu Espaço privado da mesma maneira que desbloqueia seu dispositivo ou escolher um bloqueio diferente"</string>
     <string name="private_space_screen_lock_title" msgid="8679383894967823163">"Usar o bloqueio de tela do dispositivo"</string>
-    <string name="private_space_fingerprint_title" msgid="5989254643211889931">"Desbloqueio por impressão digital"</string>
+    <string name="private_space_fingerprint_title" msgid="5989254643211889931">"Desbloq. por digital"</string>
     <string name="private_space_biometric_summary" msgid="4403837276018724581">"Toque para configurar"</string>
     <string name="private_space_fingerprint_unlock_title" msgid="3614016453395789051">"Desbloqueio por impressão digital para o espaço privado"</string>
     <string name="private_space_fingerprint_unlock_title_new" msgid="5524309056115678364">"Impressão digital do espaço privado"</string>
@@ -747,38 +747,26 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Defina um bloqueio de tela"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Para aumentar a segurança, defina um PIN, um padrão ou uma senha para este dispositivo."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Para aumentar a segurança, defina um PIN ou uma senha para este dispositivo."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Para sua segurança, defina um PIN, um padrão ou uma senha para este dispositivo."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Para sua segurança, defina um PIN ou uma senha para este dispositivo."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Definir bloqueio de tela"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Defina um bloqueio de tela"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Para aumentar a segurança, defina um PIN, um padrão ou uma senha para este dispositivo."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Para aumentar a segurança, defina um PIN ou uma senha para este dispositivo."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Ative o desbloqueio facial ou por impressão digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Para sua segurança, configure o desbloqueio facial ou por impressão digital para desbloquear este dispositivo"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Configurar o desbloqueio facial"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Configurar o desbloqueio por impressão digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Defina o desbloqueio facial ou por impressão digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Configurar o desbloqueio por impressão digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Para sua segurança, configure a impressão digital para desbloquear este dispositivo"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configurar o desbloqueio facial"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Para sua segurança, defina um rosto para desbloquear este dispositivo"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configurar"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Adicionar impressão digital para desbloqueio"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Escolha um bloqueio de tela"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Escolha um bloqueio de tela"</string>
-    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Escolha um novo bloqueio de tela"</string>
+    <string name="lock_settings_picker_update_lock_title" msgid="536853138943415927">"Escolha um novo bloq. de tela"</string>
     <string name="lock_settings_picker_new_profile_lock_title" msgid="2270462215256413800">"Escolha um bloqueio para apps de trabalho"</string>
     <string name="lock_settings_picker_update_profile_lock_title" msgid="5929068163516308927">"Escolha um novo bloqueio de trabalho"</string>
     <string name="lock_settings_picker_biometrics_added_security_message" msgid="1105247657304421299">"Para aumentar a segurança, defina um bloqueio de tela alternativo."</string>
@@ -1500,7 +1488,7 @@
     <string name="ambient_display_screen_title" msgid="8615947016991429325">"Tela ambiente"</string>
     <string name="ambient_display_category_triggers" msgid="1216640141609270011">"Mostrar ao…"</string>
     <string name="doze_title" msgid="1523090408230862316">"Ativar tela para notificações"</string>
-    <string name="doze_summary" msgid="8252867381522942804">"Quando a tela está escura, ela é ativada quando chegam notificações"</string>
+    <string name="doze_summary" msgid="8252867381522942804">"Quando a tela está escura, ela é ativada ao receber novas notificações"</string>
     <string name="doze_always_on_title2" msgid="6806855871175589465">"Tela sempre ativada"</string>
     <string name="doze_always_on_summary" msgid="509097829739647852">"Usa mais bateria"</string>
     <string name="doze_always_on_summary_with_wallpaper" msgid="7193043498368623388">"Mostrar plano de fundo da tela de bloqueio quando a tela estiver desligada"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Esqueceu sua senha?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Esqueceu seu padrão?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Esqueceu seu PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Digite seu PIN para continuar"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Digite sua senha para continuar"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Seu padrão confirma sua identidade"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Seu PIN confirma sua identidade."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Para isso, digite sua senha"</string>
@@ -2063,7 +2053,7 @@
     <string name="show_running_services" msgid="8666008279959853318">"Mostrar serviços em exec."</string>
     <string name="show_background_processes" msgid="5682856012453562151">"Mostrar processo em cache"</string>
     <string name="default_emergency_app" msgid="1929974800666613803">"App de emergência"</string>
-    <string name="reset_app_preferences" msgid="8861758340732716573">"Redefinir apps"</string>
+    <string name="reset_app_preferences" msgid="8861758340732716573">"Redefinir preferências dos apps"</string>
     <string name="reset_app_preferences_title" msgid="8935136792316050759">"Redefinir apps?"</string>
     <string name="reset_app_preferences_desc" msgid="8550782670650158299">"Isso vai redefinir todas as preferências para:\n\n"<li>"Apps desativados"</li>\n<li>"Notificações de apps desativados"</li>\n<li>"Apps padrão para ações"</li>\n<li>"Restrições de dados em segundo plano para apps"</li>\n<li>"Qualquer restrição de permissão"</li>\n<li>"Configurações de uso da bateria"</li>\n\n"Você não vai perder nenhum dado do app."</string>
     <string name="reset_app_preferences_button" msgid="2591318711372850058">"Redefinir apps"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Admin do dispositivo"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"A ativação deste administrador permitirá que o app <xliff:g id="APP_NAME">%1$s</xliff:g> execute as seguintes operações:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Este dispositivo será gerenciado e monitorado por <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> poderá gerenciar as configurações dos controles da família, como bloqueio de apps e restrições de conteúdo."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"O app <xliff:g id="APP_NAME">%1$s</xliff:g> vai ajudar a gerenciar este dispositivo e vai ter acesso às configurações de controles da família, como uso de apps e dispositivos, bloqueio de apps e restrições de conteúdo"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Este dispositivo será gerenciado e monitorado pelo app <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Este app de administrador está ativado e permite que o <xliff:g id="APP_NAME">%1$s</xliff:g> execute as seguintes operações:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Ativar Gerenciador de perfis?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gerenciar com IA"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra de status"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlar ícones do sistema e de notificações na barra de status"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Assistente digital"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Mostrar agente assistente na barra de status"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Permitir que o agente assistente mostre o progresso e as atualizações da tarefa na barra de status"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Todos"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Permitir que um app mude a saída de mídia"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Permite que este app escolha qual dispositivo conectado vai reproduzir áudio ou vídeo de outros apps. Se a permissão for concedida, o app poderá acessar uma lista de dispositivos disponíveis, por exemplo, fones de ouvido e alto-falantes, e escolher qual dispositivo de saída será usado para transmitir ou reproduzir áudio ou vídeo."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Acesso a todos os arquivos"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Acesso para gerenciar todos os arquivos"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permita que o app leia, modifique e exclua todos os arquivos deste dispositivo ou de qualquer volume de armazenamento conectado. Se a permissão for concedida, o app poderá acessar arquivos sem nenhum aviso."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pode acessar todos os arquivos"</string>
@@ -4790,7 +4786,7 @@
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Quando você remove um app nesta tela, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com apps conectados a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras maneiras."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Mesmo que você escolha &lt;strong&gt;Perguntar sempre&lt;/strong&gt; ou &lt;strong&gt;Não permitir&lt;/strong&gt; para um app, o <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com ele se estiver conectado ao <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"Apps que você permitiu"</string>
-    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Você ainda não permitiu que <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> use a automação de tela com nenhum app"</string>
+    <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"Você ainda não permitiu que o <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> use a automação de tela com nenhum app"</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"Somente o app definido como assistente digital padrão pode usar a Automação de Tela."</string>
     <string name="computer_control_automation_automatable_app_removed" msgid="8067079570854078888">"App removido"</string>
     <string name="computer_control_automation_automatable_all_apps_removed" msgid="2262268497489997421">"Apps removidos"</string>
@@ -5799,7 +5795,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
     </plurals>
     <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Exigir desbloqueio para as Configurações Rápidas"</string>
-    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Para evitar mudanças não autorizadas, você precisa desbloquear o dispositivo para usar Wi-Fi, Bluetooth, Dados Móveis e Modo Avião."</string>
+    <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Para evitar mudanças não autorizadas, você precisa desbloquear o dispositivo para usar Wi-Fi, Bluetooth, dados móveis e modo avião."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Use mensagens de texto para se comunicar durante uma ligação"</string>
     <string name="rtt_settings_no_visible" msgid="7440356831140948382"></string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Você pode exigir um PIN para desbloquear o chip quando ele for removido deste dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Voltar, Início, Recentes."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Início, Voltar."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"O desbloqueio automático não está disponível"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necessário ter um bloqueio de tela para usar a proteção do chip com desbloqueio automático. Você ainda pode usar o desbloqueio manual para proteger o chip."</string>
 </resources>

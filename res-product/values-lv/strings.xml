@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Kad planšetdatorā būs sasniegts jūsu iestatītais ierobežojums, mobilie dati tiks izslēgti.\n\nTā kā datu lietojums tiek noteikts planšetdatorā un jūsu mobilo sakaru operators var citādi uzskaitīt datu lietojumu, ieteicams iestatīt pārdomātu ierobežojumu."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Kad tālrunī būs sasniegts jūsu iestatītais ierobežojums, mobilie dati tiks izslēgti.\n\nTā kā datu lietojums tiek noteikts tālrunī un jūsu mobilo sakaru operators var citādi uzskaitīt datu lietojumu, ieteicams iestatīt pārdomātu ierobežojumu."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Kad ierīcē būs sasniegts jūsu iestatītais ierobežojums, mobilie dati tiks izslēgti.\n\nTā kā datu lietojums tiek noteikts ierīcē un jūsu mobilo sakaru operators var citādi uzskaitīt datu lietojumu, ieteicams iestatīt pārdomātu ierobežojumu."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Koplietojiet savu ierīci, pievienojot jaunus lietotājus. Katram lietotājam jūsu ierīcē būs sava personīgā vide – pielāgoti sākuma ekrāni, konti, lietotnes, iestatījumi un citi elementi."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Koplietojiet savu planšetdatoru, pievienojot jaunus lietotājus. Katram lietotājam jūsu planšetdatorā būs sava personīgā vide – pielāgoti sākuma ekrāni, konti, lietotnes, iestatījumi un citi elementi."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Koplietojiet savu tālruni, pievienojot jaunus lietotājus. Katram lietotājam jūsu tālrunī būs sava personīgā vide – pielāgoti sākuma ekrāni, konti, lietotnes, iestatījumi un citi elementi."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Koplietojiet savu ierīci, pievienojot jaunus lietotājus. Katram lietotājam jūsu ierīcē būs sava personīgā vide – pielāgoti sākuma ekrāni, konti, lietotnes, iestatījumi un citi elementi."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Lietotājus var pārvaldīt tikai planšetdatora īpašnieks."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Lietotājus var pārvaldīt tikai tālruņa īpašnieks."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Lietotājus var pārvaldīt tikai ierīces īpašnieks."</string>

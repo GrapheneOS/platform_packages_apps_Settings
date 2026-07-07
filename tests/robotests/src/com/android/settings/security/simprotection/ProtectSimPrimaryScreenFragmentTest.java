@@ -211,8 +211,10 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     onView(withText(R.string.sim_protection_screen_lock_missing_summary))
                             .check(matches(isDisplayed()));
-                    onView(withText(
-                                R.string.security_settings_fingerprint_enroll_setup_screen_lock))
+                    onView(
+                        withText(
+                                R.string
+                                        .security_settings_fingerprint_enroll_setup_screen_lock))
                             .check(matches(isDisplayed()));
 
                     onView(withText(R.string.sim_auto_pin_management_toggle))
@@ -308,8 +310,10 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
 
                     // Click the "Set up screen lock" button on the banner
-                    onView(withText(
-                                R.string.security_settings_fingerprint_enroll_setup_screen_lock))
+                    onView(
+                        withText(
+                                R.string
+                                        .security_settings_fingerprint_enroll_setup_screen_lock))
                             .check(matches(isDisplayed()))
                             .perform(click());
 
@@ -445,6 +449,79 @@ public class ProtectSimPrimaryScreenFragmentTest {
                             .check(matches(isDisplayed()));
                     onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
                     assertMainToggle(fragment, /* expectedState= */ true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleState_enableAutoPin_withDefaultPin_success() {
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        ShadowAutoManagedSimPinHelper.sDefaultPin = "1234";
+        ShadowAutoManagedSimPinHelper.sIsPinAttemptsBelowMin = false;
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ true,
+                            /* expectManualOnlyToggle= */ false);
+                    assertMainToggle(fragment, /* expectedState= */ false);
+
+                    setMainToggle(fragment, /* newState= */ true);
+
+                    // Simulate biometric success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Assert generated pin dialog shows immediately (no PIN entry needed)
+                    onView(withText(R.string.sim_display_platform_managed_pin))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+                    assertMainToggle(fragment, /* expectedState= */ true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI,
+        android.security.Flags.FLAG_SIM_PIN_AUTO_MANAGEMENT_ADDITIONS
+    })
+    public void toggleState_enableAutoPin_withDefaultPin_failsEnrollment_showsPinDialog() {
+        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
+
+        ShadowAutoManagedSimPinHelper.sDefaultPin = "1234";
+        ShadowAutoManagedSimPinHelper.sIsPinAttemptsBelowMin = false;
+
+        // Mock wrong PIN error on enroll
+        CustomShadowTelephonyManager.sEnrollException =
+                new TelephonyManager.SimAutoPinManagementException(
+                        TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN, 2);
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ true,
+                            /* expectManualOnlyToggle= */ false);
+                    assertMainToggle(fragment, /* expectedState= */ false);
+
+                    setMainToggle(fragment, /* newState= */ true);
+
+                    // Simulate biometric success
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    // Falls back to PIN dialog
+                    onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                 });
     }
 

@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Iestatiet ekrāna bloķēšanu"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Papildu drošībai iestatiet šajā ierīcē PIN, kombināciju vai paroli."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Papildu drošībai iestatiet šajā ierīcē PIN vai paroli."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Drošības apsvērumu dēļ iestatiet šai ierīcei PIN, kombināciju vai paroli."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Drošības apsvērumu dēļ iestatiet šai ierīcei PIN vai paroli."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Iestatīt ekrāna bloķēšanu"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Iestatiet ekrāna bloķēšanu"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Papildu drošībai iestatiet šajā ierīcē PIN, kombināciju vai paroli."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Papildu drošībai iestatiet šajā ierīcē PIN vai paroli."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Sejas vai pirksta nospieduma iestatīšana"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Drošības apsvērumu dēļ iestatiet seju vai pirksta nospiedumu šīs ierīces atbloķēšanai"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Iestatīt autorizāciju pēc sejas"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Iestatīt autorizāciju ar pirksta nospiedumu"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Atbloķēšanas ar seju vai autorizācijas ar pirksta nospiedumu iestatīšana"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Autorizācijas ar pirksta nospiedumu iestatīšana"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Drošības apsvērumu dēļ iestatiet pirksta nospiedumu šīs ierīces atbloķēšanai"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Atbloķēšanas ar seju iestatīšana"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Drošības apsvērumu dēļ iestatiet seju šīs ierīces atbloķēšanai"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Iestatīt"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Lai autorizētu, pievienojiet pirksta nospiedumu"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Ekrāna bloķēšana"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ekrāna bloķēšanas veids"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Vai aizmirsāt paroli?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Vai aizmirsāt kombināciju?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Vai aizmirsāt PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Ievadiet PIN, lai turpinātu"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Ievadiet paroli, lai turpinātu"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Jūsu kombinācija apstiprina jūsu identitāti"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"PIN apstiprina jūsu identitāti"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Jūsu parole apstiprina jūsu identitāti"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Ierīces administrators"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Aktivizējot šo administratora lietotni, lietotnei <xliff:g id="APP_NAME">%1$s</xliff:g> tiks atļauts veikt šādas darbības:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Šī ierīce tiks pārvaldīta un pārraudzīta lietotnē <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\nLietotne <xliff:g id="APP_NAME_1">%1$s</xliff:g> varēs pārvaldīt vecāku kontroles iestatījumus, piemēram, lietotņu bloķēšanu un satura ierobežojumus."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> palīdzēs pārvaldīt šo ierīci un varēs piekļūt vecāku kontroles iestatījumiem, piemēram, lietotņu un ierīces lietojumam, lietotņu bloķēšanai un satura ierobežojumiem."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Šī ierīce tiks pārvaldīta un pārraudzīta lietotnē <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Šī administratora lietotne ir aktīva un ļauj lietotnei <xliff:g id="APP_NAME">%1$s</xliff:g> veikt šādas darbības:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Vai aktivizēt profila pārvaldnieku?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Pārvaldība, izmantojot MI"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Statusa josla"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Pārvaldiet sistēmas un paziņojumu ikonas statusa joslā."</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitālais asistents"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Rādīt asistenta aģentu statusa joslā"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Atļaut asistenta aģentam rādīt uzdevuma izpildes norisi un jaunumus statusa joslā"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Visi"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Atļaut lietotnei pārslēgt multivides ievadi"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Atļaujiet šai lietotnei izvēlēties, kura pievienotā ierīce atskaņo audio vai video no citām lietotnēm. Ja atļausiet, šī lietotne varēs piekļūt sarakstam ar pieejamajām ierīcēm, piemēram, austiņām un skaļruņiem, un izvēlēties, kura izvades ierīce tiks izmantota audio vai video straumēšanai vai apraidīšanai."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Piekļuve visiem failiem"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Atļaut piekļuvi visu failu pārvaldībai"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Atļaujiet šai lietotnei lasīt, pārveidot un dzēst visus failus šajā ierīcē vai pievienotajās atmiņas ierīcēs. Ja piešķirsiet atļauju, lietotne varēs piekļūt failiem, jums par to nezinot."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Var piekļūt visiem failiem"</string>
@@ -4949,7 +4945,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"Izmantotais datu apjoms: <xliff:g id="ID_1">%1$s</xliff:g> (<xliff:g id="ID_2">%2$s</xliff:g>)"</string>
     <string name="configure" msgid="1499586749829665889">"Konfigurēt"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Citas lietojuma datos iekļautās lietotnes"</string>
-    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 lietotnē ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs}zero{# lietotnēs ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs}one{# lietotnē ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs}other{# lietotnēs ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 lietotnē ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs.}zero{# lietotnēs ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs.}one{# lietotnē ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs.}other{# lietotnēs ir atļauts izmantot datus bez ierobežojumiem, kamēr ir ieslēgts datu lietojuma samazinātājs.}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Galvenie dati"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"Wi‑Fi datu apjoms"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -6227,7 +6223,7 @@
     <string name="audio_streams_main_page_password_dialog_cannot_edit" msgid="9020898619297520153">"Kopīgošanas laikā paroli nevar rediģēt. Lai mainītu paroli, vispirms izslēdziet audio kopīgošanu."</string>
     <string name="audio_streams_main_page_password_dialog_format_alert" msgid="4129498127640454717">"Parolei ir jābūt 4–16 rakstzīmes garai, un tajā drīkst izmantot tikai burtus, ciparus un simbolus."</string>
     <string name="audio_streams_main_page_name_dialog_format_alert" msgid="6797839340871206774">"Audio straumes nosaukumam ir jābūt 4–32 rakstzīmes garam, un tajā drīkst izmantot tikai burtus, ciparus un simbolus"</string>
-    <string name="audio_streams_qr_code_scanner_label" msgid="8799703301071378034">"Kvadrātkoda skeneris"</string>
+    <string name="audio_streams_qr_code_scanner_label" msgid="8799703301071378034">"Kvadrātko­da skeneris"</string>
     <string name="audio_streams_qr_code_help_with_link" msgid="5542328067190486479"><annotation id="link">"Vai nepieciešama palīdzība?"</annotation></string>
     <string name="homepage_search" msgid="6759334912284663559">"Meklēt iestatījumus"</string>
     <string name="keywords_contacts_storage" msgid="9061213057165337893">"kontaktpersonas, krātuve, konts"</string>
@@ -6517,8 +6513,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Varat pieprasīt PIN, lai atbloķētu SIM karti, kad tā ir izņemta no šīs ierīces."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atpakaļ, Sākums, Nesenie."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nesenie, Sākums, Atpakaļ."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automātiska atbloķēšana nav pieejama"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Lai izmantotu SIM aizsardzību ar automātisku atbloķēšanu, ir nepieciešama ekrāna bloķēšana. Joprojām varat izmantot manuālu atbloķēšanu savas SIM kartes aizsargāšanai."</string>
 </resources>

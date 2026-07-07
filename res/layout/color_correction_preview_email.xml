@@ -34,7 +34,8 @@
             android:textStyle="bold"
             style="@style/AccessibilityTextReadingPreviewPageTitle"
             android:layout_gravity="start"
-            android:layout_marginBottom="12dp"/>
+            android:layout_marginBottom="12dp"
+            android:importantForAccessibility="no"/>
 
         <TextView
             android:id="@+id/preview_text_with_links"

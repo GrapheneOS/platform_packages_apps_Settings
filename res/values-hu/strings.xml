@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Képernyőzár beállítása"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"A nagyobb védelem érdekében állítson be PIN-kódot, mintát vagy jelszót ezen az eszközön."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"A nagyobb védelem érdekében állítson be PIN-kódot vagy jelszót ezen az eszközön."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Az Ön védelme érdekében állítson be PIN-kódot, mintát vagy jelszót ezen az eszközön."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Az Ön biztonsága érdekében állítson be PIN-kódot vagy jelszót ezen az eszközön."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Képernyőzár beállítása"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Képernyőzár beállítása"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"A nagyobb védelem érdekében állítson be PIN-kódot, mintát vagy jelszót ezen az eszközön."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"A nagyobb védelem érdekében állítson be PIN-kódot vagy jelszót ezen az eszközön."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Arc vagy ujjlenyomat beállítása"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Saját biztonsága érdekében állítson be arcot vagy ujjlenyomatot az eszköz feloldásához."</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Az arcalapú feloldás beállítása"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Az ujjlenyomattal való feloldás beállítása"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Az arccal vagy ujjlenyomattal való feloldás beállítása"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Az ujjlenyomattal való feloldás beállítása"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Saját biztonsága érdekében állítson be ujjlenyomatot az eszköz feloldásához."</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Az arccal történő feloldás beállítása"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Saját biztonsága érdekében állítson be arcot az eszköz feloldásához."</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Beállítás"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Állítson be zárolásfeloldó ujjlenyomatot"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Képernyőzár választása"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Válasszon képernyőzárat"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Elfelejtette jelszavát?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Elfelejtette mintáját?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Elfelejtette PIN-kódját?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"A folytatáshoz adja meg PIN-kódját"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"A folytatáshoz adja meg a jelszavát"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"A mintája igazolja az Ön személyazonosságát."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"A PIN-kódja igazolja az Ön személyazonosságát"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"A jelszava igazolja az Ön személyazonosságát"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Eszközrendszergazda"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"A rendszergazdai alkalmazás aktiválása engedélyezi a(z) <xliff:g id="APP_NAME">%1$s</xliff:g> alkalmazás számára a következő műveletek elvégzését:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Ezt az eszközt a továbbiakban a(z) <xliff:g id="APP_NAME_0">%1$s</xliff:g> kezeli és felügyeli. \n\nA(z) <xliff:g id="APP_NAME_1">%1$s</xliff:g> kezelheti a szülői felügyeleti beállításokat, például az alkalmazások letiltását és a tartalomkorlátozásokat."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"A(z) <xliff:g id="APP_NAME">%1$s</xliff:g> segít majd az eszköz kezelésében, és hozzáfér a szülői felügyeleti beállításokhoz, például az alkalmazás- és eszközhasználathoz, az alkalmazások letiltásához és a tartalomkorlátozásokhoz."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Ezt az eszközt a továbbiakban a(z) <xliff:g id="APP_NAME">%1$s</xliff:g> kezeli és felügyeli."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"A rendszergazdai alkalmazás aktív, és engedélyezi a(z) <xliff:g id="APP_NAME">%1$s</xliff:g> alkalmazás számára a következő műveletek elvégzését:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Aktiválja a profilkezelőt?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Kezelés AI segítségével"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Állapotsor"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Rendszer- és értesítési ikonok vezérlése az állapotsoron"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitális asszisztens"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Asszisztensügynök megjelenítése az állapotsoron"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Az asszisztensügynök megjelenítheti a feladat előrehaladását és frissítéseit az állapotsoron."</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Mind"</string>
@@ -4507,7 +4495,7 @@
     <string name="memtag_reboot_yes" msgid="5788896350697141429">"Újraindítás"</string>
     <string name="memtag_reboot_no" msgid="2860671356184849330">"Most nem"</string>
     <string name="memtag_learn_more" msgid="1596145970669119776">"További információ a Speciális memóriavédelemről."</string>
-    <string name="binary_transparency_title" msgid="3431998402074002481">"Az Android operációsrendszer-ellenőrzése"</string>
+    <string name="binary_transparency_title" msgid="3431998402074002481">"Az Android OS-ellenőrzése"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"Az eszköz buildszáma és a buildállapota biztonságának ellenőrzése"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"ellenőrzés, átláthatóság, bináris program, biztonság, build"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"Az Android operációsrendszer-ellenőrzése megvizsgálja, hogy az eszközén hivatalos és biztonságos Android-verzió fut-e.\n\nA nagyobb biztonság érdekében használhat egy megbízható második eszközt is független ellenőrzés végrehajtásához."</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Az appok átválthatják a médiakimenetet"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Engedélyezheti, hogy az app eldöntse, melyik csatlakoztatott eszköz játsszon le hang- vagy videótartalmat más appokról. Engedélyezés után az app hozzáférhet a rendelkezésre álló eszközök (pl. fejhallgatók vagy hangfalak) listájához, és eldöntheti, hogy melyik kimeneti eszközzel streamelje vagy küldje át a hang- vagy videótartalmakat."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Hozzáférés minden fájlhoz"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Hozzáférés megadása minden fájl kezeléséhez"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Engedélyezi ennek az alkalmazásnak az eszközön és a csatlakoztatott tárolóköteteken található összes fájl olvasását, módosítását és törlését. Ha engedélyezve van, az alkalmazás anélkül férhet hozzá a fájlokhoz, hogy Önt külön tájékoztatná róla."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Minden fájlhoz hozzáférhet"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Megkövetelheti a PIN-kódot a SIM-kártya feloldásához, amikor eltávolítják ebből az eszközből."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Vissza, Kezdőképernyő, Legutóbbiak."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Legutóbbiak, Kezdőképernyő, Vissza."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Az automatikus feloldás nem áll rendelkezésre"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A SIM-védelem automatikus feloldással való használatához képernyőzár szükséges. A SIM védelmére továbbra is használhatja a manuális feloldást."</string>
 </resources>

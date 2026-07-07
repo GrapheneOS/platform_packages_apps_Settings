@@ -547,14 +547,10 @@
     <string name="data_usage_limit_dialog_mobile" product="tablet" msgid="5609616352941038118">"Tablet akan menonaktifkan data seluler jika mencapai batas yang disetel.\n\nPenggunaan data ini diukur oleh ponsel dan dapat berbeda dari perhitungan data oleh operator, maka pertimbangkan untuk menyetel batas konservatif."</string>
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Ponsel akan menonaktifkan data seluler jika mencapai batas yang disetel.\n\nKarena penggunaan data ini diukur oleh ponsel dan mungkin berbeda dari perhitungan data oleh operator, sebaiknya setel batas secara berhati-hati."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Perangkat akan menonaktifkan data seluler jika mencapai batas yang disetel.\n\nKarena penggunaan data ini diukur oleh perangkat dan mungkin berbeda dari perhitungan data oleh operator, sebaiknya setel batas secara berhati-hati."</string>
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (5802369292701845210) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (200224153696383918) -->
-    <skip />
-    <!-- no translation found for user_settings_footer_text (2791203606657204507) -->
-    <skip />
+    <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Bagikan perangkat dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di perangkat Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Bagikan tablet dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di tablet Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
+    <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Bagikan ponsel dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di ponsel Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
+    <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Bagikan perangkat dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di perangkat Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Hanya pemilik tablet yang dapat mengelola pengguna."</string>
     <string name="user_cannot_manage_message" product="default" msgid="8596259161937605316">"Hanya pemilik ponsel yang dapat mengelola pengguna."</string>
     <string name="user_cannot_manage_message" product="device" msgid="6132301775596845288">"Hanya pemilik perangkat yang dapat mengelola pengguna."</string>

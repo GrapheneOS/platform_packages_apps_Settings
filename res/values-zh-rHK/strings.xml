@@ -642,7 +642,7 @@
     <string name="privacy_header" msgid="5526002421324257007">"私隱"</string>
     <string name="work_profile_category_header" msgid="85707750968948517">"工作設定檔"</string>
     <string name="private_space_title" msgid="1752064212078238723">"私人空間"</string>
-    <string name="private_space_summary" msgid="2274405892301976238">"讓私人應用程式保持鎖定及隱藏"</string>
+    <string name="private_space_summary" msgid="2274405892301976238">"持續鎖定和隱藏私人應用程式"</string>
     <string name="private_space_description" msgid="4059594203775816136">"將私人應用程式安裝在可隱藏或鎖定的獨立空間"</string>
     <string name="private_space_authentication_precondition" msgid="5819811430104056727">"建立「私人空間」必須獲得管理員允許，且未超過設定檔建立上限"</string>
     <string name="private_space_creation_disabled_by_admin" msgid="4460910375294068836">"管理員已停用建立「私人空間」的功能"</string>
@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"設定螢幕鎖定"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"為加強安全，建議你為此裝置設定 PIN、解鎖圖案或密碼。"</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"為加強安全，請為此裝置設定 PIN 或密碼。"</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"為安全起見，請為此裝置設定 PIN、圖案或密碼。"</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"為安全起見，請為此裝置設定 PIN 或密碼。"</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"設定螢幕鎖定"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"設定螢幕鎖定"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"為加強安全，建議你為此裝置設定 PIN、解鎖圖案或密碼。"</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"為加強安全，請為此裝置設定 PIN 或密碼。"</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"設定面孔或指紋"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"為安全起見，請設定面孔或指紋以解鎖此裝置"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"設定「面孔解鎖」"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"設定「指紋解鎖」"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"設定「面孔解鎖」或「指紋解鎖」"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"設定「指紋解鎖」"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"為安全起見，請設定指紋以解鎖此裝置"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"設定容貌解鎖功能"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"為安全起見，請設定面孔以解鎖此裝置"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"設定"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"新增用於解鎖的指紋"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"選擇螢幕鎖定方式"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"選擇螢幕鎖定方式"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"忘記密碼嗎？"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"要忘記圖案嗎？"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"忘記 PIN 嗎？"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"輸入 PIN 即可繼續"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"輸入密碼即可繼續"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"系統透過解鎖圖案驗證你的身分"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"系統透過 PIN 驗證你的身分"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"系統透過密碼驗證你的身分"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"裝置管理員"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"啟動此管理應用程式將允許「<xliff:g id="APP_NAME">%1$s</xliff:g>」應用程式執行以下操作："</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"此裝置將由「<xliff:g id="APP_NAME_0">%1$s</xliff:g>」管理及監察。\n\n「<xliff:g id="APP_NAME_1">%1$s</xliff:g>」將可管理家長監控設定，例如封鎖應用程式和內容限制。"</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"「<xliff:g id="APP_NAME">%1$s</xliff:g>」將協助管理此裝置，並可使用家長監控設定，例如應用程式和裝置使用情況、應用程式封鎖功能以及內容限制"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"此裝置將由「<xliff:g id="APP_NAME">%1$s</xliff:g>」管理及監控。"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"此管理應用程式已啟用，並允許「<xliff:g id="APP_NAME">%1$s</xliff:g>」應用程式執行以下操作："</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"要啟用設定檔管理員嗎？"</string>
@@ -3534,10 +3523,10 @@
     <string name="user_confirm_remove_title" msgid="3626559103278006002">"要刪除這名使用者嗎？"</string>
     <string name="user_profile_confirm_remove_title" msgid="3131574314149375354">"移除這個設定檔？"</string>
     <string name="work_profile_confirm_remove_title" msgid="6229618888167176036">"要移除工作設定檔嗎？"</string>
-    <string name="user_confirm_remove_message" msgid="362545924965977597">"所有應用程式和資料都會被刪除。"</string>
+    <string name="user_confirm_remove_message" msgid="362545924965977597">"所有應用程式和資料都會隨之刪除。"</string>
     <string name="work_profile_confirm_remove_message" msgid="1037294114103024478">"如果繼續操作，此設定檔中的所有應用程式和資料將被刪除。"</string>
     <string name="work_profile_confirm_remove_message_with_esim" msgid="1169605178915445183">"如繼續操作，系統會刪除此設定檔中的所有應用程式和資料，包括工作 eSIM 卡。"</string>
-    <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"所有應用程式和資料都會被刪除。"</string>
+    <string name="user_profile_confirm_remove_message" msgid="3641289528179850718">"所有應用程式和資料都會隨之刪除。"</string>
     <string name="user_adding_new_user" msgid="7439602720177181412">"正在新增使用者…"</string>
     <string name="user_delete_user_description" msgid="7764153465503821011">"刪除使用者"</string>
     <string name="user_delete_button" msgid="3833498650182594653">"刪除"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"使用 AI 管理"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"狀態列"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"控制狀態列上的系統和通知圖示"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"數碼助理"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"在狀態列顯示數碼助理代理程式"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"允許數碼助理代理程式在狀態列顯示工作進度和更新"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"全部"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"允許應用程式切換媒體輸出"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"允許此應用程式選擇要使用哪一部連結的裝置播放其他應用程式的音訊或影片。如果允許，此應用程式可存取存取清單中的可用裝置 (例如耳機和喇叭)，並選擇要使用哪一部輸出裝置串流播放或投放音訊或影片。"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"所有檔案存取權"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"允許存取以管理所有檔案"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"允許此應用程式讀取、修改和刪除此裝置或任何已連接儲存磁區上的所有檔案。如獲得權限，應用程式可能會在你不知情的情況下存取檔案。"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"可存取所有檔案"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"你可設定從此裝置移除 SIM 卡時，須輸入 PIN 才能解鎖 SIM 卡"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"返回、主畫面、最近使用。"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近使用、主畫面、返回。"</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"無法使用自動解鎖功能"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必須啟用螢幕鎖定，才能使用具備自動解鎖功能的 SIM 卡保護功能。你仍可透過手動解鎖來保護 SIM 卡。"</string>
 </resources>

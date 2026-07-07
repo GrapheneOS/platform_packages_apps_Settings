@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Configura un bloqueo de pantalla"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Para añadir una capa de seguridad, configura un PIN, patrón o contraseña en este dispositivo."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Para añadir una capa de seguridad, configura un PIN o una contraseña en este dispositivo."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Por seguridad, configura un PIN, un patrón o una contraseña en este dispositivo."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Por seguridad, configura un PIN o una contraseña en este dispositivo."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Configurar bloqueo de pantalla"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Establece un bloqueo de pantalla"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Para añadir una capa de seguridad, configura un PIN, patrón o contraseña en este dispositivo."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Para añadir una capa de seguridad, configura un PIN o una contraseña en este dispositivo."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Configura una cara o huella digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Por tu seguridad, configura Desbloqueo facial o Desbloqueo con huella digital para desbloquear este dispositivo"</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Configurar Desbloqueo facial"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Configurar Desbloqueo con huella digital¡"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Configura Desbloqueo facial o Desbloqueo con huella digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Configura Desbloqueo con huella digital"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Por tu seguridad, configura una huella digital para desbloquear este dispositivo"</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Configura el desbloqueo con la cara"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Por tu seguridad, configura una cara para desbloquear este dispositivo"</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Configurar"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Añadir huella digital para desbloquear"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Elige un bloqueo de pantalla"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Elige un bloqueo de pantalla"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"¿Has olvidado la contraseña?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"¿Has olvidado el patrón?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"¿Has olvidado el PIN?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Introduce tu PIN para continuar"</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Introduce tu contraseña para continuar"</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Tu patrón sirve para verificar que eres tú"</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Tu PIN sirve para verificar que eres tú"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Tu contraseña sirve para verificar que eres tú"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administrador de dispositivos"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Al activar esta aplicación de administrador, permites que la aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> realice las siguientes acciones:"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> gestionará y monitorizará el dispositivo. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> podrá gestionar los ajustes de controles parentales, como el bloqueo de aplicaciones y las restricciones de contenido."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ayudará a gestionar este dispositivo y tendrá acceso a los ajustes de controles parentales, como el uso de aplicaciones y dispositivos, el bloqueo de aplicaciones y las restricciones de contenido"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"<xliff:g id="APP_NAME">%1$s</xliff:g> gestionará y supervisará el dispositivo"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Esta aplicación de administrador está activa y permite que la aplicación <xliff:g id="APP_NAME">%1$s</xliff:g> realice las siguientes acciones:"</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"¿Activar el administrador de perfiles?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"Gestionar con IA"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Barra de estado"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Controlar los iconos del sistema y de las notificaciones en la barra de estado"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Asistente digital"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Mostrar agente asistente en la barra de estado"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Permite que el agente asistente muestre el progreso y las actualizaciones de las tareas en la barra de estado"</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Todos"</string>
@@ -4512,7 +4500,7 @@
     <string name="keywords_binary_transparency" msgid="666546412238634712">"verificación, transparencia, binario, seguridad, compilación"</string>
     <string name="abt_about_app" msgid="3992467552225931416">"La verificación del SO Android comprueba que tu dispositivo esté ejecutando una versión oficial y segura de Android.\n\nPara mayor seguridad, puedes usar un segundo dispositivo de confianza y realizar una verificación independiente."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"No hay información disponible."</string>
-    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"certificación de Play Protect"</string>
+    <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Certificación de Play Protect"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"Certificado"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"No certificado"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"Este dispositivo ha superado la prueba de compatibilidad con Android y puede ejecutar de forma segura aplicaciones de Google y Play Store.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
@@ -4644,7 +4632,7 @@
     <string name="domain_urls_summary_some" msgid="1197692164421314523">"Abrir <xliff:g id="DOMAIN">%s</xliff:g> y otras URLs"</string>
     <string name="app_link_open_always" msgid="9167065494930657503">"Permite que la aplicación abra enlaces admitidos"</string>
     <string name="app_link_open_ask" msgid="2422450109908936371">"Preguntar siempre"</string>
-    <string name="app_link_open_never" msgid="5299808605386052350">"No permite que la aplicación abra enlaces"</string>
+    <string name="app_link_open_never" msgid="5299808605386052350">"No permitir que la aplicación abra enlaces"</string>
     <string name="app_link_open_always_summary" msgid="4524005594295855117">"{count,plural, =1{La aplicación quiere abrir # enlace}other{La aplicación quiere abrir # enlaces}}"</string>
     <string name="open_supported_links_footer" msgid="3188808142432787933">"La aplicación quiere abrir los siguientes enlaces:"</string>
     <string name="assist_and_voice_input_title" msgid="6317935163145135914">"Asistencia y entrada de voz"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Permitir que cambie la salida multimedia"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Permitir que esta app elija qué dispositivo conectado reproduce audio o vídeo desde otras apps. Si se permite, esta app puede acceder a una lista de dispositivos disponibles, como auriculares y altavoces, y elegir qué dispositivo de salida se utiliza para transmitir o enviar audio o vídeo."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Acceso a todos los archivos"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permitir gestionar todos los archivos"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permite que esta aplicación lea, modifique y elimine todos los archivos de este dispositivo o de cualquier volumen de almacenamiento conectado. Si le das permiso, podrá acceder a archivos sin avisarte expresamente."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Puede acceder a todos los archivos"</string>
@@ -4820,7 +4816,7 @@
     <string name="write_system_preferences_page_title" msgid="4775435310385611055">"Preferencias de escritura del sistema"</string>
     <string name="write_system_preferences_switch_title" msgid="213522354119233085">"Permitir que esta aplicación modifique las preferencias del sistema en tu nombre"</string>
     <string name="write_system_preferences_footer_description" msgid="8645052087619752514">"Esta opción permite que las aplicaciones modifiquen las preferencias principales del sistema."</string>
-    <string name="media_management_apps_title" msgid="8222942355578724582">"Apps de gestión de contenido multimedia"</string>
+    <string name="media_management_apps_title" msgid="8222942355578724582">"Aplicaciones de gestión de contenido multimedia"</string>
     <string name="media_management_apps_toggle_label" msgid="166724270857067456">"Permitir que la aplicación gestione contenido multimedia"</string>
     <string name="media_management_apps_description" msgid="8000565658455268524">"Si se lo permites, esta aplicación podrá modificar o eliminar archivos multimedia creados con otras aplicaciones sin pedírtelo explícitamente. La aplicación debe tener permiso para acceder a archivos y contenido multimedia."</string>
     <string name="keywords_media_management_apps" msgid="7499959607583088690">"Multimedia, Archivo, Gestión, Gestor, Editar, Editor, Aplicación, App, Programa"</string>
@@ -4853,7 +4849,7 @@
     <string name="storage_toplevel_summary" msgid="6708203706751754934">"<xliff:g id="PERCENTAGE">%1$s</xliff:g> usado - <xliff:g id="FREE_SPACE">%2$s</xliff:g> disponibles"</string>
     <string name="display_dashboard_summary" msgid="1599453894989339454">"Tema oscuro, tamaño de la fuente, brillo"</string>
     <string name="memory_summary" msgid="8221954450951651735">"Se usa una media de <xliff:g id="USED_MEMORY">%1$s</xliff:g> de <xliff:g id="TOTAL_MEMORY">%2$s</xliff:g> de memoria"</string>
-    <string name="users_summary" msgid="8473589474976307510">"Has iniciado sesión como <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
+    <string name="users_summary" msgid="8473589474976307510">"Sesión iniciada como <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"Actualizado a Android <xliff:g id="VERSION">%1$s</xliff:g>"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"Actualización disponible"</string>
     <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueado por política laboral"</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Puedes solicitar un PIN para desbloquear tu SIM cuando se extraiga de este dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atrás, Inicio y Recientes."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recientes, Inicio y Atrás."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desbloqueo automático no disponible"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Se necesita un bloqueo de pantalla para usar la protección de la SIM con desbloqueo automático. Puedes seguir usando el desbloqueo manual para proteger tu SIM."</string>
 </resources>

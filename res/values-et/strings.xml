@@ -747,34 +747,22 @@
     <string name="no_screen_lock_issue_title" msgid="1814109590692792891">"Seadistage ekraanilukk"</string>
     <string name="no_screen_lock_issue_summary" msgid="2383217853510608406">"Turvalisuse huvides määrake sellele seadmele PIN-kood, muster või parool."</string>
     <string name="no_screen_lock_issue_summary_without_pattern" msgid="3709234873257859534">"Turvalisuse huvides määrake sellele seadmele PIN-kood või parool."</string>
-    <!-- no translation found for no_screen_lock_issue_summary_elevated_severity (4775569698091040766) -->
-    <skip />
-    <!-- no translation found for no_screen_lock_issue_summary_without_pattern_elevated_severity (1786566736418654172) -->
-    <skip />
+    <string name="no_screen_lock_issue_summary_elevated_severity" msgid="4775569698091040766">"Oma turvalisuse huvides määrake sellele seadmele PIN-kood, muster või parool."</string>
+    <string name="no_screen_lock_issue_summary_without_pattern_elevated_severity" msgid="1786566736418654172">"Oma turvalisuse huvides määrake sellele seadmele PIN-kood või parool."</string>
     <string name="no_screen_lock_issue_action_label" msgid="2691229130486382863">"Ekraaniluku seadistamine"</string>
     <string name="no_screen_lock_issue_notification_title" msgid="1214876733592830628">"Ekraaniluku seadistamine"</string>
     <string name="no_screen_lock_issue_notification_text" msgid="8696194459170873345">"Turvalisuse huvides määrake sellele seadmele PIN-kood, muster või parool."</string>
     <string name="no_screen_lock_issue_notification_text_without_pattern" msgid="3887560771313258705">"Turvalisuse huvides määrake sellele seadmele PIN-kood või parool."</string>
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_title (9136483255627672503) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_text (9186632441465550995) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_face_action_title (4984199859394806554) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_fingerprint_action_title (442059727253258713) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_face_notification_title (6363250923367140372) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_title (1476627680763892758) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_fingerprint_text (755680173711671448) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_title (2811603500322246274) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_enroll_face_text (1213348351293903486) -->
-    <skip />
-    <!-- no translation found for biometric_safety_issue_setup_action_title (5364258189772207463) -->
-    <skip />
+    <string name="biometric_safety_issue_enroll_fingerprint_face_title" msgid="9136483255627672503">"Seadistage näo või sõrmejäljega avamine"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_text" msgid="9186632441465550995">"Turvalisuse huvides seadistage selle seadme avamiseks näoga või sõrmejäljega avamine."</string>
+    <string name="biometric_safety_issue_setup_face_action_title" msgid="4984199859394806554">"Seadista näoga avamine"</string>
+    <string name="biometric_safety_issue_setup_fingerprint_action_title" msgid="442059727253258713">"Seadista sõrmejäljega avamine"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_face_notification_title" msgid="6363250923367140372">"Seadistage näoga või sõrmejäljega avamine"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_title" msgid="1476627680763892758">"Seadistage sõrmejäljega avamine"</string>
+    <string name="biometric_safety_issue_enroll_fingerprint_text" msgid="755680173711671448">"Turvalisuse huvides seadistage seadme avamine sõrmejäljega."</string>
+    <string name="biometric_safety_issue_enroll_face_title" msgid="2811603500322246274">"Seadistage näoga avamine"</string>
+    <string name="biometric_safety_issue_enroll_face_text" msgid="1213348351293903486">"Turvalisuse huvides seadistage selle seadme avamiseks nägu."</string>
+    <string name="biometric_safety_issue_setup_action_title" msgid="5364258189772207463">"Seadista"</string>
     <string name="suggested_fingerprint_lock_settings_title" msgid="3140266181874137984">"Avamiseks lisage sõrmejälg"</string>
     <string name="lock_settings_picker_title" msgid="9219376327364915334">"Ekraaniluku valimine"</string>
     <string name="lock_settings_picker_new_lock_title" msgid="3113042086804290919">"Ekraaniluku valimine"</string>
@@ -1935,6 +1923,8 @@
     <string name="lockpassword_forgot_password" msgid="5730587692489737223">"Kas unustasite parooli?"</string>
     <string name="lockpassword_forgot_pattern" msgid="1196116549051927516">"Kas unustasite mustri?"</string>
     <string name="lockpassword_forgot_pin" msgid="7164232234705747672">"Kas unustasite PIN-koodi?"</string>
+    <string name="lockpassword_enter_pin_to_continue" msgid="8871698217429001817">"Jätkamiseks sisestage oma PIN-kood."</string>
+    <string name="lockpassword_enter_password_to_continue" msgid="2340831110768414226">"Jätkamiseks sisestage oma parool."</string>
     <string name="lockpassword_confirm_your_pattern_generic" msgid="4983618652824112610">"Teie muster kinnitab teie isikut."</string>
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"Teie PIN-kood kinnitab teie isikut."</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"Teie parool kinnitab teie isikut."</string>
@@ -2171,7 +2161,7 @@
     <string name="spellchecker_security_warning" msgid="2016059050608271820">"See õigekirjakontrollija võib koguda kogu sisestatava teksti, sh isiklikud andmed (nt paroolid ja krediitkaardinumbrid). See pärineb rakendusest <xliff:g id="SPELLCHECKER_APPLICATION_NAME">%1$s</xliff:g>. Kas soovite seda õigekirjakontrolli kasutada?"</string>
     <string name="spellchecker_quick_settings" msgid="6449414356743946577">"Seaded"</string>
     <string name="spellchecker_language" msgid="8905487366580285282">"Keel"</string>
-    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Klaviatuuri vahetamise nupu kuvamine"</string>
+    <string name="ime_switcher_button_in_navbar_title" msgid="7621223403921969001">"Kuva klaviatuuri vahetamise nupp"</string>
     <string name="ime_switcher_button_in_navbar_summary" msgid="7202853456799949367">"Navigeerimisribal kuvatakse klaviatuuri vahetamise nupp, kui sisestusväli on valitud"</string>
     <string name="keyboard_apps_category" msgid="1715169176659877658">"Klaviatuurirakendused"</string>
     <string name="keyboard_apps_category_summary" msgid="6676804967286517009">"Rakenduste <xliff:g id="KEYBOARD_APPS_LIST">%1$s</xliff:g> keel ja seaded"</string>
@@ -3300,8 +3290,7 @@
     <string name="device_admin_add_title" msgid="6087481040932322289">"Seadme administraator"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Selle administraatori rakenduse aktiveerimisel lubatakse rakendusel <xliff:g id="APP_NAME">%1$s</xliff:g> teha järgmisi toiminguid."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Seda seadet haldab ja jälgib rakendus <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> saab hallata vanemliku järelevalve seadeid, nagu rakenduste blokeerimine ja sisupiirangud."</string>
-    <!-- no translation found for supervision_role_holder_warning (3874206318381860881) -->
-    <skip />
+    <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> aitab seda seadet hallata ja pääseb juurde vanemliku järelevalve seadetele, nagu rakenduste ja seadme kasutamine, rakenduste blokeerimine ja sisupiirangud."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Seda seadet haldab ja jälgib rakendus <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"See administraatori rakendus on aktiivne ja lubab rakendusel <xliff:g id="APP_NAME">%1$s</xliff:g> teha järgmisi toiminguid."</string>
     <string name="profile_owner_add_title" msgid="2774489881662331549">"Kas aktiveerida profiilihaldur?"</string>
@@ -4033,8 +4022,7 @@
     <string name="notification_ai_features_title" msgid="2241618579100257538">"AI-ga haldamine"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"Olekuriba"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"Süsteemi- ja märguandeikoonide juhtimine olekuribal"</string>
-    <!-- no translation found for digital_assistant_category (2490362569798235944) -->
-    <skip />
+    <string name="digital_assistant_category" msgid="2490362569798235944">"Digitaalne assistent"</string>
     <string name="status_bar_agent_icon_title" msgid="1805035006311981868">"Assistendi agendi kuvamine olekuribal"</string>
     <string name="status_bar_agent_icon_summary" msgid="4314177119504465421">"Lubage assistendil kuvada olekuribal ülesande edenemist ja värskendusi."</string>
     <string name="status_bar_notification_icons_show_all" msgid="5154372195382798201">"Kõik"</string>
@@ -4528,7 +4516,7 @@
     <string name="abt_bootloader_locked_summary_positive" msgid="3722605281232998595">"Lukus"</string>
     <string name="abt_bootloader_locked_summary_negative" msgid="330003486181114027">"Avatud"</string>
     <string name="abt_bootloader_locked_summary_explanation_positive" msgid="5644170251046812412">"Lukustatud käivituslaadur tagab, et selles seadmes saab laadida ainult ametlikku allkirjastatud operatsioonisüsteemi.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Võrgulukuta käivituslaadur võimaldab installida operatsioonisüsteemide mitteametlikke versioone, mis mööduvad käivitamisel kasutatavatest turvakontrollidest.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_bootloader_locked_summary_explanation_negative" msgid="2822993381824494049">"Avatud käivituslaadur võimaldab installida operatsioonisüsteemide mitteametlikke versioone, mis mööduvad käivitamisel kasutatavatest turvakontrollidest.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_bootloader_locked_learn_more" msgid="6576973557472852068">"Lisateave käivituslaaduri kohta"</string>
     <string name="abt_boot_state_title" msgid="3318728960268795934">"Käivitusolek"</string>
     <string name="abt_boot_state_verified_summary" msgid="2084979895518044615">"Kinnitatud"</string>
@@ -4774,6 +4762,14 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Lubage rakendusel meediaväljundit muuta"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Lubage sellel rakendusel valida, milline ühendatud seade esitab teiste rakenduste heli või videot. Kui see on lubatud, pääseb see rakendus juurde saadaolevate seadmete (nt kõrvaklapid ja kõlarid) loendile ning valida, millist väljundseadet heli või video voogesitamiseks või ülekandmiseks kasutatakse."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Juurdepääs kõikidele failidele"</string>
+    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
+    <skip />
+    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
+    <skip />
+    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
+    <skip />
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Luba juurdepääs kõikide failide haldamisele"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Sellel rakendusel lubatakse lugeda, muuta ja kustutada kõiki selles seadmes ning ühendatud andmekandjatel olevaid faile. Loa andmisel võib rakendus failidele juurde pääseda ilma teie teadmata."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Pääseb failidele juurde"</string>
@@ -4949,7 +4945,7 @@
     <string name="data_usage_template" msgid="3822452362629968010">"Vahemikus <xliff:g id="ID_2">%2$s</xliff:g> on kasutatud <xliff:g id="ID_1">%1$s</xliff:g>"</string>
     <string name="configure" msgid="1499586749829665889">"Seadistamine"</string>
     <string name="data_usage_other_apps" msgid="5649047093607329537">"Muud kasutusandmetesse kaasatud rakendused"</string>
-    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 rakendusel on lubatud kasutada piiranguteta andmemahtu, kui andmemahu säästja on sisse lülitatud}other{# rakendusel on lubatud kasutada piiranguteta andmemahtu, kui andmemahu säästja on sisse lülitatud}}"</string>
+    <string name="data_saver_unrestricted_summary" msgid="7343571401172437542">"{count,plural, =1{1 rakendusel on lubatud kasutada piiranguteta andmemahtu, kui andmemahu säästja on sisse lülitatud.}other{# rakendusel on lubatud kasutada piiranguteta andmemahtu, kui andmemahu säästja on sisse lülitatud.}}"</string>
     <string name="data_usage_title" msgid="4039024073687469094">"Peamine andmeside"</string>
     <string name="data_usage_wifi_title" msgid="1060495519280456926">"WiFi-andmeside"</string>
     <string name="data_used_formatted" msgid="6825854220655476713">"<xliff:g id="ID_1">^1</xliff:g> <xliff:g id="ID_2">^2</xliff:g>⁠"</string>
@@ -5798,7 +5794,7 @@
       <item quantity="other"><xliff:g id="FIRST_1">%1$s</xliff:g>, <xliff:g id="SECOND">%2$s</xliff:g></item>
       <item quantity="one"><xliff:g id="FIRST_0">%1$s</xliff:g></item>
     </plurals>
-    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Nõua kiirseadete jaoks võrguluku eemaldamist"</string>
+    <string name="lockscreen_privacy_tiles_switch_title" msgid="2339324121750467219">"Nõua kiirseadete jaoks seadme avamist"</string>
     <string name="lockscreen_privacy_tiles_switch_summary" msgid="4977048475311445110">"Volitamata muudatuste vältimiseks peate seadme avama, et kasutada WiFi-t, Bluetoothi, mobiilset andmesidet ja lennukirežiimi."</string>
     <string name="rtt_settings_title" msgid="7049259598645966354"></string>
     <string name="rtt_settings_summary" msgid="9011338875202712756">"Kasutage kõne ajal suhtlemiseks teksti."</string>
@@ -6516,8 +6512,6 @@
     <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Saate seadistada SIM-kaardi nii, et selle avamiseks pärast seadmest eemaldamist on vaja PIN-koodi."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Tagasi, Avakuva, Hiljutised."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Hiljutised, Avakuva, Tagasi."</string>
-    <!-- no translation found for sim_protection_screen_lock_missing_title (7487367976744400925) -->
-    <skip />
-    <!-- no translation found for sim_protection_screen_lock_missing_summary (7537646501765597064) -->
-    <skip />
+    <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automaatne avamine pole saadaval"</string>
+    <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Automaatse avamisega SIM-i kaitse kasutamiseks on vaja ekraanilukku. Saate oma SIM-i kaitsmiseks endiselt kasutada käsitsi avamist."</string>
 </resources>
