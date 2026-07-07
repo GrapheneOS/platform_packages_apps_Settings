@@ -6593,6 +6593,10 @@
     <string name="color_correction_type_title">Correction types</string>
     <!-- Descriptive footer for color correction [CHAR LIMIT=NONE] -->
     <string name="color_correction_footer_description">Color correction modifies screen colors to help distinguish between different hues. This feature is designed for people with color vision deficiencies and is not intended for general-purpose display enhancement.</string>
+    <!-- Title for the sample photo content shown in the color correction preview [CHAR LIMIT=50] -->
+    <string name="color_correction_preview_photo_title">Sample Photo</string>
+    <!-- Title for the sample map content shown in the color correction preview [CHAR LIMIT=50] -->
+    <string name="color_correction_preview_map_title">Sample Map</string>
     <!-- Title for the sample email content shown in the color correction preview [CHAR LIMIT=50] -->
     <string name="color_correction_preview_email_title">Sample Email</string>
     <!-- Body text for the email preview page, containing HTML tags for links and colored alert text [CHAR LIMIT=NONE] -->

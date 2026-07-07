@@ -54,6 +54,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.any
+import org.mockito.kotlin.clearInvocations
 import org.mockito.kotlin.doAnswer
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
@@ -502,6 +503,7 @@ class ColorCorrectionScreenTest {
         val headerView = inflater.inflate(R.layout.color_correction_preview, null)
         val mockFragment =
             mock<ToggleDaltonizerPreferenceFragment> {
+                on { view } doReturn View(appContext)
                 on { setPinnedHeaderView(R.layout.color_correction_preview) } doReturn headerView
             }
         val mockLifecycleContext = createMockLifecycleContext(mockFragment)
@@ -512,6 +514,37 @@ class ColorCorrectionScreenTest {
         val viewPager = headerView.findViewById<ViewPager>(R.id.preview_pager)
         assertThat(viewPager).isNotNull()
         assertThat(viewPager.adapter).isNotNull()
+    }
+
+    @Test
+    @Config(qualifiers = "h800dp")
+    @EnableFlags(SurfaceFlingerFlags.FLAG_IMPROVE_COLOR_CORRECTION_NON_DESKTOP)
+    fun onStart_flagOn_subPageNavigation_doesNotDuplicatePinnedHeader() {
+        val inflater = LayoutInflater.from(appContext)
+        val headerView = inflater.inflate(R.layout.color_correction_preview, null)
+        var fragmentView: View? = View(appContext)
+        val mockFragment =
+            mock<ToggleDaltonizerPreferenceFragment> {
+                on { view } doAnswer { fragmentView }
+                on { setPinnedHeaderView(R.layout.color_correction_preview) } doAnswer
+                    {
+                        fragmentView = headerView
+                        headerView
+                    }
+            }
+        val mockLifecycleContext = createMockLifecycleContext(mockFragment)
+
+        // first onStart to create the sticky header
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+        verify(mockFragment).setPinnedHeaderView(R.layout.color_correction_preview)
+        clearInvocations(mockFragment)
+
+        // navigate to a sub-page and returning (onStop -> onStart)
+        preferenceScreenCreator.onStop(mockLifecycleContext)
+        preferenceScreenCreator.onStart(mockLifecycleContext)
+
+        // verify that setPinnedHeaderView was NEVER called again since we already have it.
+        verify(mockFragment, never()).setPinnedHeaderView(any<Int>())
     }
 
     @Test
@@ -730,6 +763,7 @@ class ColorCorrectionScreenTest {
 
         val mockFragment =
             mock<ToggleDaltonizerPreferenceFragment> {
+                on { view } doReturn View(appContext)
                 on { setPinnedHeaderView(R.layout.color_correction_preview) } doReturn
                     testHeaderView
             }
