@@ -40,7 +40,17 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="?android:attr/listPreferredItemPaddingStart"
-                android:layout_marginEnd="?android:attr/listPreferredItemPaddingEnd" />
+                android:layout_marginEnd="?android:attr/listPreferredItemPaddingEnd"
+                android:featureFlag="!com.android.settingslib.flags.enable_focus_rings_read_only" />
+
+            <FrameLayout
+                android:id="@+id/suggestion_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="?android:attr/listPreferredItemPaddingStart"
+                android:layout_marginEnd="?android:attr/listPreferredItemPaddingEnd"
+                android:foreground="@drawable/suggestion_content_foreground"
+                android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only" />
 
             <FrameLayout
                 android:id="@+id/contextual_cards_content"
