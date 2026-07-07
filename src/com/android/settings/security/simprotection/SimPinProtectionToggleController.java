@@ -327,11 +327,6 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        boolean isFlagEnabled = Flags.autoSimPinManagement();
-        if (!isFlagEnabled) {
-            return CONDITIONALLY_UNAVAILABLE;
-        }
-
         if (!mSubscriptionManager.isValidSubscriptionId(mSubId)) {
             return CONDITIONALLY_UNAVAILABLE;
         }

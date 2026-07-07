@@ -16,7 +16,6 @@
 
 package com.android.settings.security.simprotection;
 
-import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 import static android.telephony.TelephonyManager.SIM_STATE_READY;
 
 import static com.google.common.truth.Truth.assertThat;
@@ -32,8 +31,6 @@ import android.content.Context;
 import android.content.res.Resources;
 import android.os.PersistableBundle;
 import android.os.UserManager;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.telephony.CarrierConfigManager;
 import android.telephony.SubscriptionInfo;
@@ -143,20 +140,8 @@ public class SimLockPreferenceControllerTest {
                 .isEqualTo(BasePreferenceController.DISABLED_FOR_USER);
     }
 
-    @DisableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
-    public void isAvailable_true() {
-        setupMockIcc();
-        final PersistableBundle pb = new PersistableBundle();
-        when(mCarrierManager.getConfigForSubId(anyInt())).thenReturn(pb);
-
-        assertThat(mController.getAvailabilityStatus())
-                .isEqualTo(BasePreferenceController.AVAILABLE);
-    }
-
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
-    @Test
-    public void isAvailableAndFlagOn_false() {
+    public void isAvailable_false() {
         setupMockIcc();
         final PersistableBundle pb = new PersistableBundle();
         when(mCarrierManager.getConfigForSubId(anyInt())).thenReturn(pb);

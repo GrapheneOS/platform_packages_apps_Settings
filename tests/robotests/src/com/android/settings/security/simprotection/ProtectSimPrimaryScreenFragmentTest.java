@@ -131,7 +131,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
     // --- Tests: Initial State Rendering Batch ---
 
     @Test
-    @EnableFlags(android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void initialState_flagsOff_manualManagementEnabled_showsCorrectPreferences() {
         mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
@@ -150,7 +149,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
     }
 
     @Test
-    @EnableFlags(android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void initialState_flagsOff_manualManagementDisabled_showsCorrectPreferences() {
         mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
@@ -170,7 +168,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_manualManagementEnabled_showsCorrectPreferences() {
@@ -193,7 +190,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_noScreenLock_showsCorrectPreferences() {
@@ -226,7 +222,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_autoManagementEnabled_showsCorrectPreferences() {
@@ -251,7 +246,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_simProtectionDisabled_showsCorrectPreferences() {
@@ -274,7 +268,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_noScreenLock_eSim_hidesBannerAndShowsManualToggle() {
@@ -296,7 +289,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void bannerButton_clicks_launchesScreenLockSetup() {
@@ -330,7 +322,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_eSim_showsEsimSpecificToggle() {
@@ -351,7 +342,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
     }
 
     @Test
-    @EnableFlags(android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void initialState_flagsOff_eSim_showsEsimSpecificToggle() {
         mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
@@ -372,7 +362,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_twoSimCards_showsBothCategories() {
@@ -387,7 +376,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_carrierRestrictsAutoManagement_showsManualToggleOnly() {
@@ -410,7 +398,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_enableAutoPin_enrolls_success() {
@@ -452,7 +439,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_enableAutoPin_withDefaultPin_success() {
@@ -545,7 +531,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_enableManualPin_correctPin_success() {
@@ -578,7 +563,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_disableManualPin_correctPin_success() {
@@ -612,7 +596,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_disableManualPin_wrongPin_showsIncorrectPinDialogHint() {
@@ -732,7 +715,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_enableManualPin_zeroAttempts_failsAndNoDialog() {
@@ -766,7 +748,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_enableManualPin_invalidFormat_showsSpecificHintString() {
@@ -801,7 +782,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_enableManualPin_cancelDialog_doesNotChangeState() {
@@ -833,7 +813,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void simStateChange_finishesActivity() {

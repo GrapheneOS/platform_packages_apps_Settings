@@ -16,7 +16,6 @@
 
 package com.android.settings.security.simprotection;
 
-import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 import static android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
@@ -107,13 +106,12 @@ public class MobileNetworkProtectSimPreferenceControllerTest {
 
     @Test
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_flagEnableAutoSimPinUiOff_conditionallyUnavailable() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
-    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI, FLAG_AUTO_SIM_PIN_MANAGEMENT})
+    @EnableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void getAvailabilityStatus_flagEnableAutoSimPinUiOn_available() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
