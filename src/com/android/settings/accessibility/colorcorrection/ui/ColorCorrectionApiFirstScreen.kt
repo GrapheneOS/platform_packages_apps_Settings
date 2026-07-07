@@ -113,7 +113,7 @@ class ColorCorrectionApiFirstScreen :
         const val KEY = "api_daltonizer_preference"
         private const val ON = 1
         private const val OFF = 0
-        internal const val RADIO_PREFERENCE_KEY = "daltonizer_mode_selector"
+        internal const val RADIO_PREFERENCE_KEY = "prf_color_correction_mode_selector"
         internal const val DEUTERANOMALY_MODE = 0
         internal const val PROTANOMALY_MODE = 1
         internal const val TRITANOMALY_MODE = 2

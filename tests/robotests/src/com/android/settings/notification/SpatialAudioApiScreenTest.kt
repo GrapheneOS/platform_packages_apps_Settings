@@ -70,7 +70,7 @@ class SpatialAudioApiScreenTest {
     fun get_spatialAudio_whenCompatible_returnsTrue() {
         ShadowSpatializer.compatibleDevices.add(speaker)
 
-        assertThat(tester.get<Boolean>("spatial_audio")).isTrue()
+        assertThat(tester.get<Boolean>("prf_spatial_audio_enabled")).isTrue()
     }
 
     @Test
@@ -78,13 +78,13 @@ class SpatialAudioApiScreenTest {
     fun get_spatialAudio_whenNotCompatible_returnsFalse() {
         ShadowSpatializer.compatibleDevices.clear()
 
-        assertThat(tester.get<Boolean>("spatial_audio")).isFalse()
+        assertThat(tester.get<Boolean>("prf_spatial_audio_enabled")).isFalse()
     }
 
     @Test
     @Config(shadows = [ShadowSpatializer::class])
     fun set_spatialAudio_toTrue_addsDevice() {
-        tester.set("spatial_audio", true)
+        tester.set("prf_spatial_audio_enabled", true)
 
         assertThat(ShadowSpatializer.compatibleDevices).contains(speaker)
     }
@@ -94,7 +94,7 @@ class SpatialAudioApiScreenTest {
     fun set_spatialAudio_toFalse_removesDevice() {
         ShadowSpatializer.compatibleDevices.add(speaker)
 
-        tester.set("spatial_audio", false)
+        tester.set("prf_spatial_audio_enabled", false)
 
         assertThat(ShadowSpatializer.compatibleDevices).doesNotContain(speaker)
     }
@@ -105,7 +105,7 @@ class SpatialAudioApiScreenTest {
         // Simulate hardware not supporting spatial audio at all
         ShadowSpatializer.level = Spatializer.SPATIALIZER_IMMERSIVE_LEVEL_NONE
 
-        tester.get<Boolean>("spatial_audio")
+        tester.get<Boolean>("prf_spatial_audio_enabled")
     }
 
     @Test(expected = HardwareUnsupportedException::class)
@@ -114,7 +114,7 @@ class SpatialAudioApiScreenTest {
         // Simulate speaker specifically not supporting spatial audio
         ShadowSpatializer.availableForDevice = false
 
-        tester.get<Boolean>("spatial_audio")
+        tester.get<Boolean>("prf_spatial_audio_enabled")
     }
 
     @Test
@@ -122,7 +122,7 @@ class SpatialAudioApiScreenTest {
     fun get_wiredHeadphones_whenCompatible_returnsTrue() {
         ShadowSpatializer.compatibleDevices.add(wiredHeadphones)
 
-        assertThat(tester.get<Boolean>("spatial_audio_wired_headphones")).isTrue()
+        assertThat(tester.get<Boolean>("prf_spatial_audio_wired_headphones_enabled")).isTrue()
     }
 
     @Test
@@ -130,13 +130,13 @@ class SpatialAudioApiScreenTest {
     fun get_wiredHeadphones_whenNotCompatible_returnsFalse() {
         ShadowSpatializer.compatibleDevices.clear()
 
-        assertThat(tester.get<Boolean>("spatial_audio_wired_headphones")).isFalse()
+        assertThat(tester.get<Boolean>("prf_spatial_audio_wired_headphones_enabled")).isFalse()
     }
 
     @Test
     @Config(shadows = [ShadowSpatializer::class])
     fun set_wiredHeadphones_toTrue_addsDevice() {
-        tester.set("spatial_audio_wired_headphones", true)
+        tester.set("prf_spatial_audio_wired_headphones_enabled", true)
 
         assertThat(ShadowSpatializer.compatibleDevices).contains(wiredHeadphones)
     }
@@ -146,7 +146,7 @@ class SpatialAudioApiScreenTest {
     fun set_wiredHeadphones_toFalse_removesDevice() {
         ShadowSpatializer.compatibleDevices.add(wiredHeadphones)
 
-        tester.set("spatial_audio_wired_headphones", false)
+        tester.set("prf_spatial_audio_wired_headphones_enabled", false)
 
         assertThat(ShadowSpatializer.compatibleDevices).doesNotContain(wiredHeadphones)
     }
@@ -157,7 +157,7 @@ class SpatialAudioApiScreenTest {
         // Simulate wired headphones specifically not supporting spatial audio
         ShadowSpatializer.availableForDevice = false
 
-        tester.get<Boolean>("spatial_audio_wired_headphones")
+        tester.get<Boolean>("prf_spatial_audio_wired_headphones_enabled")
     }
 
     @Test

@@ -162,6 +162,6 @@ class RegionPickerApiFirstScreenTest {
     }
 
     companion object {
-        const val KEY_PREFERENCE = "default_system_language_region_preference"
+        const val KEY_PREFERENCE = "prf_default_system_language_region_selector"
     }
 }

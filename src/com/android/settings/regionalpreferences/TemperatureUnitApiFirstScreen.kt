@@ -84,7 +84,7 @@ class TemperatureUnitApiFirstScreen :
 
     companion object {
         const val KEY = "regional_preference_temperature"
-        const val KEY_TEMPERATURE_UNIT = "temperature_unit_preference"
+        const val KEY_TEMPERATURE_UNIT = "prf_temperature_unit_selector"
     }
 }
 // LINT.ThenChange(TemperatureUnitFragment.java)

@@ -121,8 +121,8 @@ class NfcAndPaymentApiScreen :
 
     companion object {
         const val KEY = "api_nfc_and_payment_screen"
-        const val PREFERENCE_KEY_USE_NFC = "use_nfc"
-        const val PREFERENCE_KEY_SECURE_NFC = "require_device_unlock_for_nfc"
+        const val PREFERENCE_KEY_USE_NFC = "prf_nfc_enabled"
+        const val PREFERENCE_KEY_SECURE_NFC = "prf_secure_nfc_enabled"
         private const val TAG = "NfcAndPaymentApiScreen"
     }
 }

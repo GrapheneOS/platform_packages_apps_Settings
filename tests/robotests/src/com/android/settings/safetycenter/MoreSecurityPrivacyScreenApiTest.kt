@@ -68,9 +68,9 @@ class MoreSecurityPrivacyScreenApiTest {
             Settings.Secure.MEDIA_CONTROLS_LOCK_SCREEN,
             0,
         )
-        assertThat(tester.get<Boolean>("privacy_media_controls_lockscreen")).isFalse()
+        assertThat(tester.get<Boolean>("prf_privacy_media_controls_lockscreen_enabled")).isFalse()
 
-        tester.set("privacy_media_controls_lockscreen", true)
+        tester.set("prf_privacy_media_controls_lockscreen_enabled", true)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,
@@ -78,7 +78,7 @@ class MoreSecurityPrivacyScreenApiTest {
                 )
             )
             .isEqualTo(1)
-        assertThat(tester.get<Boolean>("privacy_media_controls_lockscreen")).isTrue()
+        assertThat(tester.get<Boolean>("prf_privacy_media_controls_lockscreen_enabled")).isTrue()
     }
 
     @Test
@@ -89,9 +89,9 @@ class MoreSecurityPrivacyScreenApiTest {
             Settings.Secure.CAMERA_EXTENSIONS_FALLBACK,
             0,
         )
-        assertThat(tester.get<Boolean>("privacy_camera_extensions_fallback")).isFalse()
+        assertThat(tester.get<Boolean>("prf_privacy_camera_extensions_fallback_enabled")).isFalse()
 
-        tester.set("privacy_camera_extensions_fallback", true)
+        tester.set("prf_privacy_camera_extensions_fallback_enabled", true)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,
@@ -99,7 +99,7 @@ class MoreSecurityPrivacyScreenApiTest {
                 )
             )
             .isEqualTo(1)
-        assertThat(tester.get<Boolean>("privacy_camera_extensions_fallback")).isTrue()
+        assertThat(tester.get<Boolean>("prf_privacy_camera_extensions_fallback_enabled")).isTrue()
     }
 
     @Test
@@ -115,9 +115,9 @@ class MoreSecurityPrivacyScreenApiTest {
 
         Settings.Secure.putInt(context.contentResolver, Settings.Secure.CONTENT_CAPTURE_ENABLED, 0)
 
-        assertThat(tester.get<Boolean>("content_capture")).isFalse()
+        assertThat(tester.get<Boolean>("prf_content_capture_enabled")).isFalse()
 
-        tester.set("content_capture", true)
+        tester.set("prf_content_capture_enabled", true)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,
@@ -125,7 +125,7 @@ class MoreSecurityPrivacyScreenApiTest {
                 )
             )
             .isEqualTo(1)
-        assertThat(tester.get<Boolean>("content_capture")).isTrue()
+        assertThat(tester.get<Boolean>("prf_content_capture_enabled")).isTrue()
     }
 
     @Test
@@ -138,6 +138,6 @@ class MoreSecurityPrivacyScreenApiTest {
                 true,
             )
 
-        assertFailsWith<FailedPreconditionException> { tester.get<Boolean>("content_capture") }
+        assertFailsWith<FailedPreconditionException> { tester.get<Boolean>("prf_content_capture_enabled") }
     }
 }

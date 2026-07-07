@@ -79,10 +79,10 @@ class SoundApiScreenTest {
         shadowOf(vibrator).setHasVibrator(true)
 
         Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 1)
-        assertThat(tester.get<Boolean>("vibrate_icon")).isTrue()
+        assertThat(tester.get<Boolean>("prf_vibrate_icon_enabled")).isTrue()
 
         Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 0)
-        assertThat(tester.get<Boolean>("vibrate_icon")).isFalse()
+        assertThat(tester.get<Boolean>("prf_vibrate_icon_enabled")).isFalse()
     }
 
     @Test
@@ -92,11 +92,11 @@ class SoundApiScreenTest {
         val vibrator = context.getSystemService(Vibrator::class.java)
         shadowOf(vibrator).setHasVibrator(true)
 
-        tester.set("vibrate_icon", true)
+        tester.set("prf_vibrate_icon_enabled", true)
         assertThat(Secure.getInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON))
             .isEqualTo(1)
 
-        tester.set("vibrate_icon", false)
+        tester.set("prf_vibrate_icon_enabled", false)
         assertThat(Secure.getInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON))
             .isEqualTo(0)
     }
@@ -108,7 +108,7 @@ class SoundApiScreenTest {
         val vibrator = context.getSystemService(Vibrator::class.java)
         shadowOf(vibrator).setHasVibrator(false)
 
-        tester.get<Boolean>("vibrate_icon")
+        tester.get<Boolean>("prf_vibrate_icon_enabled")
     }
 
     @Test(expected = HardwareUnsupportedException::class)
@@ -118,7 +118,7 @@ class SoundApiScreenTest {
         val vibrator = context.getSystemService(Vibrator::class.java)
         shadowOf(vibrator).setHasVibrator(false)
 
-        tester.set("vibrate_icon", true)
+        tester.set("prf_vibrate_icon_enabled", true)
     }
 
     @Test
@@ -135,6 +135,6 @@ class SoundApiScreenTest {
         whenever(dpm.isLockTaskPermitted(context.packageName)).thenReturn(true)
         whenever(dpm.getLockTaskFeatures(null)).thenReturn(0) // Disable system info
 
-        assertFailsWith<EnterpriseRestrictionException> { tester.get<Boolean>("vibrate_icon") }
+        assertFailsWith<EnterpriseRestrictionException> { tester.get<Boolean>("prf_vibrate_icon_enabled") }
     }
 }

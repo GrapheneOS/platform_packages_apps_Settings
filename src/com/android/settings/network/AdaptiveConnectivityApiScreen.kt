@@ -78,7 +78,7 @@ class AdaptiveConnectivityApiScreen :
 
     companion object {
         const val KEY = "api_adaptive_connectivity"
-        const val PREF_KEY_WIFI = "adaptive_connectivity_wifi_enabled"
-        const val PREF_KEY_MOBILE = "adaptive_connectivity_mobile_network_enabled"
+        const val PREF_KEY_WIFI = "prf_adaptive_connectivity_wifi_enabled"
+        const val PREF_KEY_MOBILE = "prf_adaptive_connectivity_mobile_network_enabled"
     }
 }

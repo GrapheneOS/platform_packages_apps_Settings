@@ -74,7 +74,7 @@ class PickupGestureApiScreen :
 
     companion object {
         const val KEY = "pickup_gesture_screen"
-        const val MAIN_SWITCH_KEY = "gesture_pick_up"
+        const val MAIN_SWITCH_KEY = "prf_gesture_pick_up_enabled"
         const val ON = 1
         const val OFF = 0
     }
