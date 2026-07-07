@@ -115,6 +115,38 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     }
 
     /**
+     * Same as {@code newEnterCurrentPinToTurnOff} but with a hint about the correct format of the
+     * PIN.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOffWithHint(String requestKey) {
+        return createFragmentWithArgs(
+                R.string.turn_off_manual_sim_pin_title,
+                R.string.sim_invalid_pin_hint,
+                R.string.enter_current_sim_pin_hint,
+                R.string.sim_enter_continue,
+                requestKey);
+    }
+
+    /**
+     * Returns a dialog requesting the user to enter the current SIM PIN when the user has already
+     * tried entering a PIN to turn off manual SIM PIN protection, but the PIN provided is wrong.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOff(
+            int numAttemptsRemaining, String requestKey) {
+        return createFragmentWithArgs(
+                R.string.turn_off_manual_sim_pin_title,
+                R.string.enter_current_sim_pin_after_mismatch,
+                R.string.enter_current_sim_pin_hint,
+                R.string.sim_enter_continue,
+                numAttemptsRemaining,
+                requestKey);
+    }
+
+    /**
      * Returns a dialog requesting the user to enter the current SIM PIN when the user starts the
      * journey to protect the SIM with a PIN.
      *
