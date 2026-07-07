@@ -3551,7 +3551,7 @@
     <!-- Summary of the "Convert to eSim" preference in the SIM protection settings page  [CHAR LIMIT=80] -->
     <string name="convert_to_esim_summary">eSIM can\u2019t be removed from this device</string>
     <!-- Footer text for the SIM protection settings page  [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_page_footer">When you protect your SIM card with a PIN, it will automatically lock when you restart or factory reset your device, or remove the card from your device.\n\nAn eSIM can only be protected using manual unlock.\n\nEmergency calling is available even if your SIM is locked.</string>
+    <string name="sim_protection_page_footer">When you protect your SIM card with a PIN, it will lock when you restart, factory reset, or remove the SIM. By default, your device will automatically unlock your SIM when you unlock your device.\n\nYou can also choose to manually unlock your SIM card by having to enter a PIN. Manual protection is also available for eSIMs.\n\nEmergency calling is available even if your SIM is locked.</string>
     <!-- Security & screen lock settings screen, SIM card lock setting summary when on [CHAR LIMIT=NONE] -->
     <!-- SIM lock settings screen, setting check box label  [CHAR LIMIT=40] -->
     <string name="sim_pin_toggle">Lock SIM</string>
