@@ -16,14 +16,16 @@
 
 package com.android.settings;
 
+import static android.app.supervision.flags.Flags.enableSupervisionSettingsSessionUpdates;
+
 import static com.android.settings.activityembedding.EmbeddedDeepLinkUtils.tryStartMultiPaneDeepLink;
 import static com.android.settings.applications.appinfo.AppButtonsPreferenceController.KEY_REMOVE_TASK_WHEN_FINISHING;
-import static android.app.supervision.flags.Flags.enableSupervisionSettingsSessionUpdates;
 
 import android.app.ActionBar;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.settings.SettingsEnums;
+import android.app.supervision.ISupervisionManager;
 import android.content.BroadcastReceiver;
 import android.content.ComponentName;
 import android.content.Context;
@@ -38,6 +40,9 @@ import android.content.res.Resources.Theme;
 import android.graphics.drawable.Icon;
 import android.os.AsyncTask;
 import android.os.Bundle;
+import android.os.IBinder;
+import android.os.RemoteException;
+import android.os.ServiceManager;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.text.TextUtils;
@@ -185,6 +190,8 @@ public class SettingsActivity extends SettingsBaseActivity
 
     private CharSequence mInitialTitle;
     private int mInitialTitleResId;
+
+    private boolean mWasRestrictionBypassed = false;
 
     private boolean mBatteryPresent = true;
     private final BroadcastReceiver mBatteryInfoReceiver = new BroadcastReceiver() {
@@ -537,6 +544,7 @@ public class SettingsActivity extends SettingsBaseActivity
         if (requestCode == RestrictedPreferenceHelper.REQUEST_BYPASS_SUPERVISION_RESTRICTION
                 && resultCode == Activity.RESULT_OK
                 && data != null) {
+            mWasRestrictionBypassed = true;
             String prefKey = data.getStringExtra(
                     android.provider.Settings.EXTRA_SUPERVISION_PREFERENCE_KEY);
             String restriction = data.getStringExtra(
@@ -706,6 +714,25 @@ public class SettingsActivity extends SettingsBaseActivity
     protected void onPause() {
         super.onPause();
         unregisterReceiver(mBatteryInfoReceiver);
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (enableSupervisionSettingsSessionUpdates()) {
+            if (mWasRestrictionBypassed && isFinishing()) {
+                IBinder binder = ServiceManager.getService(Context.SUPERVISION_SERVICE);
+                if (binder != null) {
+                    ISupervisionManager supervisionManager = ISupervisionManager.Stub.asInterface(
+                            binder);
+                    try {
+                        supervisionManager.stopAllSupervisionSessions(UserHandle.myUserId());
+                    } catch (RemoteException e) {
+                        Log.e(LOG_TAG, "Unable to end supervision sessions", e);
+                    }
+                }
+            }
+        }
+        super.onDestroy();
     }
 
     @Override

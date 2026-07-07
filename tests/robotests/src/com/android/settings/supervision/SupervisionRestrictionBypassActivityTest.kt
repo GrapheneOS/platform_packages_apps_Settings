@@ -25,6 +25,7 @@ import android.app.supervision.flags.Flags
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.os.IBinder
 import android.os.UserManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -42,11 +43,9 @@ import org.junit.runner.RunWith
 import org.mockito.Mockito.never
 import org.mockito.kotlin.any
 import org.mockito.kotlin.clearInvocations
-import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
-import org.mockito.kotlin.stub
 import org.mockito.kotlin.verify
-import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.shadow.api.Shadow
@@ -217,7 +216,7 @@ class SupervisionRestrictionBypassActivityTest {
 
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
     @Test
-    fun onCredentialConfirmed_resultOk_clearsRestriction_flagEnabled() {
+    fun onCredentialConfirmed_resultOk_startsSession_flagEnabled() {
         val intent =
             Intent(context, SupervisionRestrictionBypassActivity::class.java).apply {
                 action = Settings.ACTION_BYPASS_SUPERVISION_RESTRICTION
@@ -231,21 +230,15 @@ class SupervisionRestrictionBypassActivityTest {
             val shadowActivity = shadowOf(activity)
             val launchedConfirmCredentialsIntent =
                 shadowActivity.nextStartedActivityForResult?.intent
-            val sessionsRepository = SupervisionSessionController.getInstance(context)
-
-            assertThat(sessionsRepository.isSessionActive(TEST_RESTRICTION)).isFalse()
 
             assertThat(launchedConfirmCredentialsIntent).isNotNull()
-            setupDashboardAsRunningTask()
             shadowActivity.receiveResult(launchedConfirmCredentialsIntent, Activity.RESULT_OK, null)
 
             ShadowLooper.idleMainLooper()
 
             verify(mockSupervisionManager)
-                .setUserRestrictionForUser(context.userId, TEST_RESTRICTION, false)
-            verify(mockDevicePolicyManager, never()).clearUserRestriction(any(), any(), any())
+                .startSupervisionSession(eq(context.userId), eq(TEST_RESTRICTION), any<IBinder>())
             assertThat(activity.isFinishing).isTrue()
-            assertThat(sessionsRepository.isSessionActive(TEST_RESTRICTION)).isTrue()
         }
         assertThat(scenario.result.resultCode).isEqualTo(Activity.RESULT_OK)
         val resultData = scenario.result.resultData
@@ -288,52 +281,6 @@ class SupervisionRestrictionBypassActivityTest {
                 assertThat(activity.isFinishing).isTrue()
             }
         }
-    }
-
-    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
-    @Test
-    fun onCredentialConfirmed_resultOk_clearsAddUserAndGrantAdmin_flagEnabled() {
-        val intent =
-            Intent(context, SupervisionRestrictionBypassActivity::class.java).apply {
-                action = Settings.ACTION_BYPASS_SUPERVISION_RESTRICTION
-                putExtra(Settings.EXTRA_SUPERVISION_RESTRICTION, UserManager.DISALLOW_ADD_USER)
-                putExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY, "test_key")
-            }
-        // Launch with a valid intent so restriction is set
-        val scenario =
-            ActivityScenario.launchActivityForResult<SupervisionRestrictionBypassActivity>(intent)
-        scenario.onActivity { activity ->
-            val shadowActivity = shadowOf(activity)
-            val launchedConfirmCredentialsIntent =
-                shadowActivity.nextStartedActivityForResult?.intent
-            val sessionsRepository = SupervisionSessionController.getInstance(context)
-
-            assertThat(sessionsRepository.isSessionActive(UserManager.DISALLOW_ADD_USER)).isFalse()
-            assertThat(sessionsRepository.isSessionActive(UserManager.DISALLOW_GRANT_ADMIN))
-                .isFalse()
-
-            assertThat(launchedConfirmCredentialsIntent).isNotNull()
-            setupDashboardAsRunningTask()
-            shadowActivity.receiveResult(launchedConfirmCredentialsIntent, Activity.RESULT_OK, null)
-
-            ShadowLooper.idleMainLooper()
-
-            verify(mockSupervisionManager)
-                .setUserRestrictionForUser(context.userId, UserManager.DISALLOW_ADD_USER, false)
-            verify(mockSupervisionManager)
-                .setUserRestrictionForUser(context.userId, UserManager.DISALLOW_GRANT_ADMIN, false)
-            verify(mockDevicePolicyManager, never()).clearUserRestriction(any(), any(), any())
-            assertThat(activity.isFinishing).isTrue()
-            assertThat(sessionsRepository.isSessionActive(UserManager.DISALLOW_ADD_USER)).isTrue()
-            assertThat(sessionsRepository.isSessionActive(UserManager.DISALLOW_GRANT_ADMIN))
-                .isTrue()
-        }
-        assertThat(scenario.result.resultCode).isEqualTo(Activity.RESULT_OK)
-        val resultData = scenario.result.resultData
-        assertThat(resultData.getStringExtra(Settings.EXTRA_SUPERVISION_PREFERENCE_KEY))
-            .isEqualTo("test_key")
-        assertThat(resultData.getStringExtra(Settings.EXTRA_SUPERVISION_RESTRICTION))
-            .isEqualTo(UserManager.DISALLOW_ADD_USER)
     }
 
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
@@ -393,28 +340,12 @@ class SupervisionRestrictionBypassActivityTest {
                     Activity.RESULT_CANCELED,
                     null,
                 )
-                setupDashboardAsRunningTask()
-
                 ShadowLooper.idleMainLooper()
 
-                verify(mockDevicePolicyManager, never()).clearUserRestriction(any(), any(), any())
-                verify(mockSupervisionManager, never())
-                    .setUserRestrictionForUser(any(), any(), any())
+                verify(mockSupervisionManager, never()).startSupervisionSession(any(), any(), any())
                 assertThat(activity.isFinishing).isTrue()
-                assertThat(sessionsRepository.isSessionActive(UserManager.DISALLOW_ADD_USER))
-                    .isFalse()
-                assertThat(sessionsRepository.isSessionActive(UserManager.DISALLOW_GRANT_ADMIN))
-                    .isFalse()
             }
         }
-    }
-
-    private fun setupDashboardAsRunningTask() {
-        val mockTask =
-            mock<ActivityManager.AppTask>().stub {
-                on { taskInfo } doReturn SUPERVISION_DASHBOARD_TASK_INFO
-            }
-        whenever(mockActivityManager.appTasks).thenReturn(listOf(mockTask))
     }
 
     private companion object {
