@@ -22,7 +22,10 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.when;
 
 import android.content.Intent;
 
@@ -81,5 +84,34 @@ public class SearchResultTrampolineTest {
         verify(homeActivity).startActivity(captor.capture());
         assertThat(captor.getValue().getAction())
                 .isEqualTo("com.android.settings.SEARCH_RESULT_TRAMPOLINE");
+    }
+
+    @Test
+    public void onCreate_multipleTasks_startsIntentFromMatchingTaskHomeActivity() {
+        ShadowActivityEmbeddingUtils.setIsEmbeddingActivityEnabled(true);
+        ShadowActivityEmbeddingUtils.setIsSearchInPrimaryPaneEnabled(true);
+        doNothing().when(mFeatureFactory.searchFeatureProvider)
+                .verifyLaunchSearchResultPageCaller(any(), any());
+        doReturn(null).when(mFeatureFactory.searchFeatureProvider)
+                .getSettingsIntelligencePkgName(any());
+        Intent intent = new Intent("com.android.settings.SEARCH_RESULT_TRAMPOLINE");
+        intent.putExtra(com.android.settings.SettingsActivity.EXTRA_SHOW_FRAGMENT,
+                "dummy_fragment");
+        SettingsApplication app = (SettingsApplication) RuntimeEnvironment.application;
+        SettingsHomepageActivity homeActivityTask1 = mock(SettingsHomepageActivity.class);
+        when(homeActivityTask1.getTaskId()).thenReturn(10);
+        SettingsHomepageActivity homeActivityTask2 = mock(SettingsHomepageActivity.class);
+        when(homeActivityTask2.getTaskId()).thenReturn(20);
+        app.setHomeActivity(homeActivityTask1);
+        app.setHomeActivity(homeActivityTask2);
+        SearchResultTrampoline trampoline =
+                Robolectric.buildActivity(SearchResultTrampoline.class, intent).get();
+        SearchResultTrampoline spyTrampoline = spy(trampoline);
+        doReturn(10).when(spyTrampoline).getTaskId();
+
+        spyTrampoline.onCreate(null);
+
+        verify(homeActivityTask1).startActivity(any());
+        verify(homeActivityTask2, never()).startActivity(any());
     }
 }
