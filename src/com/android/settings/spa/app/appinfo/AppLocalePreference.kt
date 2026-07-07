@@ -68,12 +68,8 @@ private class AppLocalePresenter(
     val isAvailableFlow = flow { emit(isAvailable()) }
 
     private suspend fun isAvailable(): Boolean = withContext(Dispatchers.IO) {
-        val resolveInfos = packageManager.queryIntentActivitiesAsUser(
-            AppLocaleUtil.LAUNCHER_ENTRY_INTENT,
-            ResolveInfoFlags.of(PackageManager.GET_META_DATA.toLong()),
-            app.userId,
-        )
-        AppLocaleUtil.canDisplayLocaleUi(context, app, resolveInfos)
+        val userContext = context.createContextAsUser(app.userHandle, 0)
+        AppLocaleUtil.canDisplayLocaleUi(userContext, app)
     }
 
     val summaryFlow = flow { emit(getSummary()) }

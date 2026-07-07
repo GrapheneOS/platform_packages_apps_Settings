@@ -19,6 +19,7 @@ package com.android.settings.applications;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
@@ -118,6 +119,29 @@ public class AppLocaleUtilTest {
 
         assertFalse(AppLocaleUtil
                 .canDisplayLocaleUi(mContext, mAppInfo, mListResolveInfo));
+    }
+
+    @Test
+    public void canDisplayLocaleUi_2Args_showUI() {
+        when(mLocaleConfig.getStatus()).thenReturn(LocaleConfig.STATUS_SUCCESS);
+        when(mLocaleConfig.getSupportedLocales()).thenReturn(LocaleList.forLanguageTags("en-US"));
+        AppLocaleUtil.sLocaleConfig = mLocaleConfig;
+        setActivityInfo(mAllowedPackage);
+        mAppInfo.packageName = mAllowedPackage;
+        when(mPackageManager.queryIntentActivities(any(), anyInt()))
+                .thenReturn(mListResolveInfo);
+
+        assertTrue(AppLocaleUtil.canDisplayLocaleUi(mContext, mAppInfo));
+    }
+
+    @Test
+    public void canDisplayLocaleUi_2Args_notShowUI_noLauncherEntry() {
+        setActivityInfo("");
+        mAppInfo.packageName = mAllowedPackage;
+        when(mPackageManager.queryIntentActivities(any(), anyInt()))
+                .thenReturn(mListResolveInfo);
+
+        assertFalse(AppLocaleUtil.canDisplayLocaleUi(mContext, mAppInfo));
     }
 
     @Test

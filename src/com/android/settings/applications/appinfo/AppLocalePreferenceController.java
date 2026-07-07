@@ -39,12 +39,8 @@ import java.util.List;
 public class AppLocalePreferenceController extends AppInfoPreferenceControllerBase {
     private static final String TAG = AppLocalePreferenceController.class.getSimpleName();
 
-    private final List<ResolveInfo> mListInfos;
-
     public AppLocalePreferenceController(Context context, String key) {
         super(context, key);
-        mListInfos = context.getPackageManager().queryIntentActivities(
-                AppLocaleUtil.LAUNCHER_ENTRY_INTENT, PackageManager.GET_META_DATA);
     }
 
     @Override
@@ -81,7 +77,6 @@ public class AppLocalePreferenceController extends AppInfoPreferenceControllerBa
 
     @VisibleForTesting
     boolean canDisplayLocaleUi() {
-        return AppLocaleUtil
-                .canDisplayLocaleUi(mContext, mParent.getAppEntry().info, mListInfos);
+        return AppLocaleUtil.canDisplayLocaleUi(mContext, mParent.getAppEntry().info);
     }
 }
