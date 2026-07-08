@@ -77,15 +77,19 @@ import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.ViewParent;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.AdapterView;
 import android.widget.AdapterView.OnItemSelectedListener;
 import android.widget.Filter;
 import android.widget.FrameLayout;
+import android.widget.ImageButton;
 import android.widget.ImageView;
 import android.widget.SearchView;
 import android.widget.Spinner;
+import android.widget.TextView;
 import android.widget.Toast;
+import android.widget.Toolbar;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -176,12 +180,14 @@ import com.android.settingslib.applications.ApplicationsState.AppEntry;
 import com.android.settingslib.applications.ApplicationsState.AppFilter;
 import com.android.settingslib.applications.ApplicationsState.CompoundFilter;
 import com.android.settingslib.applications.ApplicationsState.VolumeFilter;
+import com.android.settingslib.flags.Flags;
 import com.android.settingslib.fuelgauge.PowerAllowlistBackend;
 import com.android.settingslib.utils.ThreadUtils;
 import com.android.settingslib.widget.SettingsSpinnerAdapter;
 import com.android.settingslib.widget.SettingsThemeHelper;
 
 import com.google.android.material.appbar.AppBarLayout;
+import com.google.android.material.focus.FocusRingDrawable;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -820,9 +826,62 @@ public class ManageApplications extends InstrumentedFragment
             if (mExpandSearch) {
                 searchMenuItem.expandActionView();
             }
+
+            if (Flags.enableFocusRings()) {
+                final TextView searchViewTextView = (TextView) mSearchView.findViewById(
+                        com.android.internal.R.id.search_src_text);
+                if (searchViewTextView != null) {
+                    final Drawable cursorDrawable = searchViewTextView.getTextCursorDrawable();
+                    if (cursorDrawable != null) {
+                        cursorDrawable.setTint(searchViewTextView.getCurrentTextColor());
+                    }
+                }
+
+                final View searchPlate = mSearchView.findViewById(
+                        com.android.internal.R.id.search_plate);
+                if (searchPlate != null) {
+                    searchPlate.setBackgroundResource(R.drawable.app_search_bar_background);
+                    final FocusRingDrawable focusRing = FocusRingDrawable.findAndMutate(
+                            searchPlate.getBackground());
+                    if (focusRing != null) {
+                        focusRing.setFocusRingStateSet(new int[] { android.R.attr.state_focused });
+                    }
+                }
+                mSearchView.post(() -> applyFocusRingOnBackButton(mSearchView));
+            }
         }
 
         updateOptionsMenu();
+    }
+
+    private void applyFocusRingOnBackButton(View searchView) {
+        final ImageButton btn = findToolbarBackButton(searchView);
+        if (btn != null) {
+            btn.setImageDrawable(getContext().getDrawable(
+                    com.android.settingslib.collapsingtoolbar.R.drawable
+                            .settingslib_expressive_icon_back));
+            btn.setBackground(null);
+        }
+    }
+
+    @Nullable
+    private ImageButton findToolbarBackButton(View searchView) {
+        final ViewParent parent = searchView.getParent();
+        if (parent instanceof Toolbar) {
+            final Toolbar toolbar = (Toolbar) parent;
+            final Drawable collapseIcon = toolbar.getCollapseIcon();
+            for (int i = 0; i < toolbar.getChildCount(); i++) {
+                final View child = toolbar.getChildAt(i);
+                if (child instanceof ImageButton) {
+                    final ImageButton btn = (ImageButton) child;
+                    final Drawable btnDrawable = btn.getDrawable();
+                    if ((collapseIcon != null && btnDrawable == collapseIcon)) {
+                        return btn;
+                    }
+                }
+            }
+        }
+        return null;
     }
 
     @Override
@@ -831,6 +890,9 @@ public class ManageApplications extends InstrumentedFragment
         mAppBarLayout.setExpanded(false /*expanded*/, false /*animate*/);
         // To prevent user can expand the collapsing tool bar view.
         ViewCompat.setNestedScrollingEnabled(mRecyclerView, false);
+        if (mSearchView != null && Flags.enableFocusRings()) {
+            mSearchView.post(() -> applyFocusRingOnBackButton(mSearchView));
+        }
         return true;
     }
 
