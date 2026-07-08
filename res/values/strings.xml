@@ -2251,6 +2251,22 @@
     <string name="external_display_no_display_connected_screen_summary">Connect an external display to get started, or try using a different cable</string>
     <!-- External Display settings. More resolution options -->
     <string name="external_display_more_options_title">More options</string>
+    <!-- External Display settings. Navigation bar mode title -->
+    <string name="external_display_navbar_mode_title">Navigation bar</string>
+    <!-- External Display settings. Navigation bar mode summary -->
+    <string name="external_display_navbar_mode_summary">Manage when 3-button navigation shows on all external displays</string>
+    <!-- External Display settings. Never show navigation bar option -->
+    <string name="external_display_navbar_mode_never">Never</string>
+    <!-- External Display settings. Never show navigation bar option summary -->
+    <string name="external_display_navbar_mode_never_summary">Don\'t show navigation buttons on any external displays</string>
+    <!-- External Display settings. Always show navigation bar option -->
+    <string name="external_display_navbar_mode_always">Always</string>
+    <!-- External Display settings. Always show navigation bar option summary -->
+    <string name="external_display_navbar_mode_always_summary">Always show navigation buttons on all external displays</string>
+    <!-- External Display settings. Auto show navigation bar option -->
+    <string name="external_display_navbar_mode_auto">Auto</string>
+    <!-- External Display settings. Auto show navigation bar option summary -->
+    <string name="external_display_navbar_mode_auto_summary">Show based on trackpad and built-in display navigation settings</string>
     <!-- External Display settings. Topology rearrangement hint (hold and drag / tap to show arrows) will be alternatively shown / 5s. Tapping on the text itself will pause the hint cycling animation -->
     <string name="external_display_pause_topology_hint">Pause hint text cycling animation</string>
     <!-- External Display settings. Default topology hint. -->
@@ -2285,6 +2301,10 @@
     <string name="external_display_topology_a11y_display_moved_left">Display: %1$s moved left</string>
     <!-- External Display settings. Display topology a11y -->
     <string name="external_display_topology_a11y_display_moved_right">Display: %1$s moved right</string>
+    <!-- Down arrow icon on the right side of the preference indicating this preference can be expanded down -->
+    <string name="down_arrow_expand">Expand settings</string>
+    <!-- Up arrow icon on the right side of the preference indicating this preference can be collapsed up -->
+    <string name="up_arrow_collapse">Collapse settings</string>
 
     <!-- Wifi Display settings. The title of the screen. [CHAR LIMIT=40] -->
     <string name="wifi_display_settings_title">Google Cast</string>

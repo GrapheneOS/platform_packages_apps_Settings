@@ -20,6 +20,7 @@ import android.app.ActivityManager.LOCK_TASK_MODE_LOCKED
 import android.app.Application
 import android.app.TaskStackListener
 import android.hardware.display.DisplayManager
+import android.platform.test.annotations.EnableFlags
 import android.provider.Settings
 import android.view.Display
 import android.view.Display.DEFAULT_DISPLAY
@@ -27,6 +28,7 @@ import androidx.lifecycle.Observer
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.testutils.InstantTaskExecutorRule
+import com.android.window.flags.Flags.FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
@@ -92,6 +94,15 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
             if (enable) 1 else 0,
         )
         viewModel.includeDefaultDisplayInTopologyObserver.onChange(/* selfChange= */ false)
+    }
+
+    private fun setExternalDisplayNavbarMode(mode: Int) {
+        Settings.Secure.putInt(
+            application.contentResolver,
+            Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+            mode,
+        )
+        viewModel.externalDisplayNavbarModeObserver.onChange(/* selfChange= */ false)
     }
 
     @Test
@@ -327,5 +338,21 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
         // Verify UI state is updated with the new preference
         val display = viewModel.uiState.value!!.enabledDisplays[displayId]!!
         assertThat(display.hdrPreference).isEqualTo(DisplayManager.HDR_PREFERENCE_SDR_ONLY)
+    }
+
+    @Test
+    @EnableFlags(FLAG_HIDE_3BUTTON_NAV_ON_EXTERNAL_DISPLAY)
+    fun externalDisplayNavbarModeSettingChanged_updatesUiState() {
+        setupViewModel()
+        assertThat(viewModel.uiState.value!!.externalDisplayNavbarMode)
+            .isEqualTo(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO)
+
+        setExternalDisplayNavbarMode(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_ALWAYS)
+        assertThat(viewModel.uiState.value!!.externalDisplayNavbarMode)
+            .isEqualTo(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_ALWAYS)
+
+        setExternalDisplayNavbarMode(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_NEVER)
+        assertThat(viewModel.uiState.value!!.externalDisplayNavbarMode)
+            .isEqualTo(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_NEVER)
     }
 }

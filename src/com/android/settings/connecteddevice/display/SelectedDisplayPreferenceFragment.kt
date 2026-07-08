@@ -24,6 +24,7 @@ import android.icu.text.NumberFormat
 import android.os.Bundle
 import android.provider.Settings
 import android.provider.Settings.Secure.INCLUDE_DEFAULT_DISPLAY_IN_TOPOLOGY
+import android.util.Log
 import androidx.annotation.VisibleForTesting
 import androidx.lifecycle.ViewModelProvider
 import androidx.preference.ListPreference
@@ -39,6 +40,7 @@ import com.android.settings.connecteddevice.display.ExternalDisplaySettingsConfi
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.core.instrumentation.SettingsStatsLog
 import com.android.settingslib.RestrictedSwitchPreference
+import com.android.settingslib.widget.SelectorWithWidgetPreference
 import java.util.Locale
 
 /**
@@ -59,6 +61,7 @@ open class SelectedDisplayPreferenceFragment(
     private lateinit var connectionPreferenceEntries: Array<String>
     // Late init - Only updated once in onCreate
     private var shouldShowDisplayConnectionPref: Boolean = false
+    private var isNavbarModePrefExpanded = false
 
     private val prefComponents = mutableListOf<PrefComponent>()
     private val numberFormatter: NumberFormat = NumberFormat.getNumberInstance(Locale.getDefault())
@@ -174,12 +177,50 @@ open class SelectedDisplayPreferenceFragment(
             )
         }
 
+        var externalDisplayNavbarSubCategory: PreferenceCategory? = null
+        if (com.android.window.flags.Flags.hide3buttonNavOnExternalDisplay()) {
+            val mode =
+                Settings.Secure.getInt(
+                    context.contentResolver,
+                    Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+                    Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO,
+                )
+            Log.i(TAG, "Opened external display settings. Original navbar mode: $mode")
+
+            // External display preferences - sub-category
+            externalDisplayNavbarSubCategory = PreferenceCategory(requireContext())
+            externalDisplayNavbarSubCategory.key = PrefInfo.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY.key
+            prefComponents.add(
+                PrefComponent(
+                    externalDisplayNavbarSubCategory,
+                    PrefInfo.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY,
+                )
+            )
+            prefComponents.add(
+                PrefComponent(externalDisplayNavbarModePreference(), PrefInfo.DISPLAY_NAVBAR_MODE)
+            )
+            prefComponents.add(
+                PrefComponent(externalDisplayNavbarNeverPreference(), PrefInfo.DISPLAY_NAVBAR_NEVER)
+            )
+            prefComponents.add(
+                PrefComponent(
+                    externalDisplayNavbarAlwaysPreference(),
+                    PrefInfo.DISPLAY_NAVBAR_ALWAYS,
+                )
+            )
+            prefComponents.add(
+                PrefComponent(externalDisplayNavbarAutoPreference(), PrefInfo.DISPLAY_NAVBAR_AUTO)
+            )
+        }
+
         // Add all pref components
         prefComponents.forEach {
             when (it.prefInfo.parentPrefCategory) {
                 ParentPrefCategory.ROOT -> selectedDisplayPreference.addPreference(it.preference)
                 ParentPrefCategory.BUILTIN_DISPLAY_SUB_CATEGORY ->
                     builtinDisplaySubCategory.addPreference(it.preference)
+                ParentPrefCategory.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY ->
+                    externalDisplayNavbarSubCategory?.addPreference(it.preference)
             }
             it.preference.setPersistent(false)
         }
@@ -240,6 +281,9 @@ open class SelectedDisplayPreferenceFragment(
                         PrefInfo.DISPLAY_CONNECTION_PREFERENCE.key
                     )
                     ?.let { updateConnectionPreference(it, display, state.lockTaskPolicyInfo) }
+            }
+            if (com.android.window.flags.Flags.hide3buttonNavOnExternalDisplay()) {
+                updateNavbarModePreferences(state.externalDisplayNavbarMode)
             }
         }
     }
@@ -551,9 +595,138 @@ open class SelectedDisplayPreferenceFragment(
         }
     }
 
+    private fun externalDisplayNavbarModePreference(): Preference {
+        val context = requireContext()
+        return Preference(context).apply {
+            setTitle(PrefInfo.DISPLAY_NAVBAR_MODE.titleResource)
+            setSummary(R.string.external_display_navbar_mode_summary)
+            key = PrefInfo.DISPLAY_NAVBAR_MODE.key
+            onPreferenceClickListener =
+                Preference.OnPreferenceClickListener { preference ->
+                    writePreferenceClickMetric(preference)
+                    isNavbarModePrefExpanded = !isNavbarModePrefExpanded
+                    updateNavbarModePreferences()
+                    true
+                }
+        }
+    }
+
+    private fun externalDisplayNavbarNeverPreference(): SelectorWithWidgetPreference {
+        val context = requireContext()
+        return SelectorWithWidgetPreference(context).apply {
+            setTitle(R.string.external_display_navbar_mode_never)
+            setSummary(R.string.external_display_navbar_mode_never_summary)
+            key = PrefInfo.DISPLAY_NAVBAR_NEVER.key
+            onPreferenceClickListener =
+                Preference.OnPreferenceClickListener { preference ->
+                    writePreferenceClickMetric(preference)
+                    setNavbarMode(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_NEVER)
+                    true
+                }
+        }
+    }
+
+    private fun externalDisplayNavbarAlwaysPreference(): SelectorWithWidgetPreference {
+        val context = requireContext()
+        return SelectorWithWidgetPreference(context).apply {
+            setTitle(R.string.external_display_navbar_mode_always)
+            setSummary(R.string.external_display_navbar_mode_always_summary)
+            key = PrefInfo.DISPLAY_NAVBAR_ALWAYS.key
+            onPreferenceClickListener =
+                Preference.OnPreferenceClickListener { preference ->
+                    writePreferenceClickMetric(preference)
+                    setNavbarMode(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_ALWAYS)
+                    true
+                }
+        }
+    }
+
+    private fun externalDisplayNavbarAutoPreference(): SelectorWithWidgetPreference {
+        val context = requireContext()
+        return SelectorWithWidgetPreference(context).apply {
+            setTitle(R.string.external_display_navbar_mode_auto)
+            setSummary(R.string.external_display_navbar_mode_auto_summary)
+            key = PrefInfo.DISPLAY_NAVBAR_AUTO.key
+            onPreferenceClickListener =
+                Preference.OnPreferenceClickListener { preference ->
+                    writePreferenceClickMetric(preference)
+                    setNavbarMode(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO)
+                    true
+                }
+        }
+    }
+
+    private fun setNavbarMode(mode: Int) {
+        val context = requireContext()
+        Log.i(TAG, "Updated navbar mode to: $mode")
+        Settings.Secure.putInt(
+            context.contentResolver,
+            Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+            mode,
+        )
+        updateNavbarModeRadioButtons(mode)
+    }
+
+    private fun updateNavbarModeRadioButtons(mode: Int) {
+        val autoPref =
+            selectedDisplayPreference.findPreference<SelectorWithWidgetPreference>(
+                PrefInfo.DISPLAY_NAVBAR_AUTO.key
+            )
+        val alwaysPref =
+            selectedDisplayPreference.findPreference<SelectorWithWidgetPreference>(
+                PrefInfo.DISPLAY_NAVBAR_ALWAYS.key
+            )
+        val neverPref =
+            selectedDisplayPreference.findPreference<SelectorWithWidgetPreference>(
+                PrefInfo.DISPLAY_NAVBAR_NEVER.key
+            )
+        autoPref?.isChecked = (mode == Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO)
+        alwaysPref?.isChecked = (mode == Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_ALWAYS)
+        neverPref?.isChecked = (mode == Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_NEVER)
+    }
+
+    private fun updateNavbarModePreferences(
+        mode: Int =
+            viewModel.uiState.value?.externalDisplayNavbarMode
+                ?: Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO
+    ) {
+        val modePref =
+            selectedDisplayPreference.findPreference<Preference>(PrefInfo.DISPLAY_NAVBAR_MODE.key)
+        modePref?.setWidgetLayoutResource(
+            if (isNavbarModePrefExpanded) R.layout.preference_widget_up_arrow
+            else R.layout.preference_widget_down_arrow
+        )
+
+        updateNavbarModeRadioButtons(mode)
+
+        val subCategory =
+            selectedDisplayPreference.findPreference<PreferenceCategory>(
+                PrefInfo.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY.key
+            ) ?: return
+
+        val isVisible = isNavbarModePrefExpanded
+        val autoPref =
+            subCategory.findPreference<SelectorWithWidgetPreference>(
+                PrefInfo.DISPLAY_NAVBAR_AUTO.key
+            )
+        val alwaysPref =
+            subCategory.findPreference<SelectorWithWidgetPreference>(
+                PrefInfo.DISPLAY_NAVBAR_ALWAYS.key
+            )
+        val neverPref =
+            subCategory.findPreference<SelectorWithWidgetPreference>(
+                PrefInfo.DISPLAY_NAVBAR_NEVER.key
+            )
+
+        autoPref?.isVisible = isVisible
+        alwaysPref?.isVisible = isVisible
+        neverPref?.isVisible = isVisible
+    }
+
     internal enum class ParentPrefCategory {
         ROOT,
         BUILTIN_DISPLAY_SUB_CATEGORY,
+        EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY,
     }
 
     @VisibleForTesting
@@ -626,7 +799,41 @@ open class SelectedDisplayPreferenceFragment(
             DisplayType.EXTERNAL_DISPLAY,
             ParentPrefCategory.ROOT,
         ),
+        EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY(
+            -1,
+            "pref_key_external_display_navbar_sub_category",
+            DisplayType.EXTERNAL_DISPLAY,
+            ParentPrefCategory.ROOT,
+        ),
+        DISPLAY_NAVBAR_MODE(
+            R.string.external_display_navbar_mode_title,
+            "pref_key_external_display_navbar_mode",
+            DisplayType.EXTERNAL_DISPLAY,
+            ParentPrefCategory.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY,
+        ),
+        DISPLAY_NAVBAR_ALWAYS(
+            R.string.external_display_navbar_mode_always,
+            "pref_key_external_display_navbar_always",
+            DisplayType.EXTERNAL_DISPLAY,
+            ParentPrefCategory.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY,
+        ),
+        DISPLAY_NAVBAR_NEVER(
+            R.string.external_display_navbar_mode_never,
+            "pref_key_external_display_navbar_never",
+            DisplayType.EXTERNAL_DISPLAY,
+            ParentPrefCategory.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY,
+        ),
+        DISPLAY_NAVBAR_AUTO(
+            R.string.external_display_navbar_mode_auto,
+            "pref_key_external_display_navbar_auto",
+            DisplayType.EXTERNAL_DISPLAY,
+            ParentPrefCategory.EXTERNAL_DISPLAY_NAVBAR_SUB_CATEGORY,
+        ),
     }
 
     private data class PrefComponent(val preference: Preference, val prefInfo: PrefInfo)
+
+    companion object {
+        private const val TAG = "SelectedDisplayPref"
+    }
 }
