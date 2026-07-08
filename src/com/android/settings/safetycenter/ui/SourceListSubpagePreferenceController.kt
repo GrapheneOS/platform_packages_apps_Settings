@@ -26,7 +26,7 @@ import com.android.settingslib.safetycenter.SafetySourcePreference
  * Controls the subpage preferences for subpages that need to have a dynamic list of safety source
  * titles as the default summary.
  */
-class SourceListSubpagePreferenceController(context: Context, preferenceKey: String) :
+open class SourceListSubpagePreferenceController(context: Context, preferenceKey: String) :
     SubpagePreferenceController(context, preferenceKey) {
 
     override fun getDefaultSubpageSummary(

@@ -36,7 +36,7 @@
             android:key="device_unlock_subpage"
             android:title="@string/device_unlock_subpage_title"
             android:fragment="com.android.settings.safetycenter.ui.DeviceUnlockSubpageFragment"
-            settings:controller="com.android.settings.safetycenter.ui.SourceListSubpagePreferenceController"/>
+            settings:controller="com.android.settings.safetycenter.ui.DeviceUnlockSubpagePreferenceController"/>
         <Preference
             android:key="account_security_subpage"
             android:title="@string/account_security_subpage_title"
