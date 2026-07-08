@@ -17,7 +17,6 @@
 package com.android.settings.supervision.applimits.view
 
 import android.app.Activity
-import android.app.Application
 import android.app.settings.SettingsEnums
 import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.SupervisionManager
@@ -86,7 +85,6 @@ class SupervisionManageAllAppsScreenTest {
             installationTime = Instant.parse("2026-01-03T00:00:00Z"),
             policy =
                 PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_ALLOWED).build(),
-            isSystemApp = false,
             usageDuration = Duration.ofMinutes(90),
         )
     private val appB =
@@ -97,7 +95,6 @@ class SupervisionManageAllAppsScreenTest {
             installationTime = Instant.parse("2026-01-01T00:00:00Z"),
             policy =
                 PackageUsagePolicy.Builder("com.app.b", PackageUsagePolicy.TYPE_ALLOWED).build(),
-            isSystemApp = false,
             usageDuration = Duration.ofHours(2),
         )
     private val appC =
@@ -108,7 +105,6 @@ class SupervisionManageAllAppsScreenTest {
             installationTime = Instant.parse("2026-01-02T00:00:00Z"),
             policy =
                 PackageUsagePolicy.Builder("com.app.c", PackageUsagePolicy.TYPE_BLOCKED).build(),
-            isSystemApp = false,
         )
     private val appD =
         AppItemData(
@@ -120,7 +116,6 @@ class SupervisionManageAllAppsScreenTest {
                 PackageUsagePolicy.Builder("com.app.d", PackageUsagePolicy.TYPE_TIME_LIMIT)
                     .setTimeLimit(Duration.ofMinutes(30))
                     .build(),
-            isSystemApp = false,
             usageDuration = Duration.ofMinutes(15),
         )
 
@@ -344,7 +339,6 @@ class SupervisionManageAllAppsScreenTest {
                 policy =
                     PackageUsagePolicy.Builder("com.app.d", PackageUsagePolicy.TYPE_BLOCKED)
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofHours(3), // High usage but blocked
             )
         val appE =
@@ -356,7 +350,6 @@ class SupervisionManageAllAppsScreenTest {
                 policy =
                     PackageUsagePolicy.Builder("com.app.e", PackageUsagePolicy.TYPE_ALLOWED)
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofMinutes(90), // Same as App A (1.5h)
             )
         val appF =
@@ -368,7 +361,6 @@ class SupervisionManageAllAppsScreenTest {
                 policy =
                     PackageUsagePolicy.Builder("com.app.f", PackageUsagePolicy.TYPE_BLOCKED)
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofHours(3), // Same as App D (3h)
             )
         // Insert in scrambled order to verify sorting works and is stable
@@ -463,7 +455,6 @@ class SupervisionManageAllAppsScreenTest {
                         )
                         .setTimeLimit(Duration.ofHours(1))
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofHours(1), // Limit reached
             )
         val testApps = listOf(appLimitedReached)
@@ -507,7 +498,6 @@ class SupervisionManageAllAppsScreenTest {
                         )
                         .setTimeLimit(Duration.ofHours(2))
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofHours(1), // Limit not reached
             )
         val testApps = listOf(appLimitedNotReached)
@@ -550,7 +540,6 @@ class SupervisionManageAllAppsScreenTest {
                         )
                         .setTimeLimit(Duration.ofHours(1))
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofHours(1), // Limit reached
             )
         val testApps = listOf(appLimitedReached)

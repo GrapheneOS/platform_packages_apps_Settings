@@ -101,7 +101,7 @@ class UserSettingsScreenApiTest {
     fun getEnableGuestCalling_doesNotHaveManageUsersPermission_fails() {
         val application: Application = ApplicationProvider.getApplicationContext()
         shadowOf(application).denyPermissions(MANAGE_USERS)
-        assertFailsWith<MissingPermissionException> { tester.get("enable_guest_calling") }
+        assertFailsWith<MissingPermissionException> { tester.get("prf_guest_calling_enabled") }
     }
 
     @Test
@@ -109,7 +109,7 @@ class UserSettingsScreenApiTest {
     fun getMainSwitch_missingPermission_fails() {
         val application: Application = ApplicationProvider.getApplicationContext()
         shadowOf(application).denyPermissions(MANAGE_USERS, CREATE_USERS, QUERY_USERS)
-        assertFailsWith<MissingPermissionException> { tester.get("multiple_users_main_switch") }
+        assertFailsWith<MissingPermissionException> { tester.get("prf_allow_user_switch_enabled") }
     }
 
     @Test
@@ -121,10 +121,10 @@ class UserSettingsScreenApiTest {
         SettingsShadowResources.overrideResource(allowChangeUserSwitcherResId, true)
 
         shadowUserManager.setUserSwitcherEnabled(true)
-        assertThat(tester.get<AnyBoolean>("multiple_users_main_switch")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_allow_user_switch_enabled")).isEqualTo(true)
 
         shadowUserManager.setUserSwitcherEnabled(false)
-        assertThat(tester.get<AnyBoolean>("multiple_users_main_switch")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_allow_user_switch_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -136,7 +136,7 @@ class UserSettingsScreenApiTest {
         val allowChangeUserSwitcherResId = R.bool.config_allowChangeUserSwitcherEnabled
         SettingsShadowResources.overrideResource(allowChangeUserSwitcherResId, true)
 
-        tester.set("multiple_users_main_switch", false)
+        tester.set("prf_allow_user_switch_enabled", false)
         assertThat(
                 Settings.Global.getInt(
                     context.contentResolver,
@@ -145,7 +145,7 @@ class UserSettingsScreenApiTest {
             )
             .isEqualTo(0)
 
-        tester.set("multiple_users_main_switch", true)
+        tester.set("prf_allow_user_switch_enabled", true)
         assertThat(
                 Settings.Global.getInt(
                     context.contentResolver,
@@ -170,7 +170,7 @@ class UserSettingsScreenApiTest {
         SettingsShadowResources.overrideResource(allowEphemeralStateChangeResId, true)
 
         val expectedResult = userManager.userName
-        assertThat(tester.get<AnyBoolean>("edit_user_name")).isEqualTo(expectedResult)
+        assertThat(tester.get<AnyBoolean>("prf_edit_user_name_data")).isEqualTo(expectedResult)
     }
 
     @Test
@@ -181,7 +181,7 @@ class UserSettingsScreenApiTest {
         shadowOf(application).grantPermissions(MANAGE_USERS)
 
         val newName = "Test"
-        tester.set("edit_user_name", newName)
+        tester.set("prf_edit_user_name_data", newName)
         assertThat(userManager.userName).isEqualTo(newName)
     }
 
@@ -197,11 +197,11 @@ class UserSettingsScreenApiTest {
 
         // Turn the setting ON
         Settings.Global.putInt(context.contentResolver, Settings.Global.REMOVE_GUEST_ON_EXIT, ON)
-        assertThat(tester.get<AnyBoolean>("remove_guest_on_exit")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_remove_guest_on_exit_enabled")).isEqualTo(true)
 
         // Turn the setting OFF
         Settings.Global.putInt(context.contentResolver, Settings.Global.REMOVE_GUEST_ON_EXIT, OFF)
-        assertThat(tester.get<AnyBoolean>("remove_guest_on_exit")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_remove_guest_on_exit_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -215,7 +215,7 @@ class UserSettingsScreenApiTest {
         SettingsShadowResources.overrideResource(allowEphemeralStateChangeResId, true)
 
         // Use set API to turn setting OFF
-        tester.set("remove_guest_on_exit", false)
+        tester.set("prf_remove_guest_on_exit_enabled", false)
         val settingValue1 =
             Settings.Global.getInt(
                 context.contentResolver,
@@ -225,7 +225,7 @@ class UserSettingsScreenApiTest {
         assertThat(settingValue1).isEqualTo(OFF)
 
         // Use set API to turn setting ON
-        tester.set("remove_guest_on_exit", true)
+        tester.set("prf_remove_guest_on_exit_enabled", true)
         val settingValue2 =
             Settings.Global.getInt(
                 context.contentResolver,
@@ -249,13 +249,13 @@ class UserSettingsScreenApiTest {
         val guestRestrictions1: Bundle = userManager.getDefaultGuestRestrictions()
         guestRestrictions1.putBoolean(UserManager.DISALLOW_OUTGOING_CALLS, false)
         userManager.setDefaultGuestRestrictions(guestRestrictions1)
-        assertThat(tester.get<AnyBoolean>("enable_guest_calling")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_guest_calling_enabled")).isEqualTo(true)
 
         // Turn the setting OFF
         val guestRestrictions2: Bundle = userManager.getDefaultGuestRestrictions()
         guestRestrictions2.putBoolean(UserManager.DISALLOW_OUTGOING_CALLS, true)
         userManager.setDefaultGuestRestrictions(guestRestrictions2)
-        assertThat(tester.get<AnyBoolean>("enable_guest_calling")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_guest_calling_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -269,7 +269,7 @@ class UserSettingsScreenApiTest {
         shadowOf(application).grantPermissions(MANAGE_USERS)
 
         // Use set API to turn setting OFF
-        tester.set("enable_guest_calling", false)
+        tester.set("prf_guest_calling_enabled", false)
         // When setting is OFF, restriction is enabled
         assertThat(
                 userManager
@@ -279,7 +279,7 @@ class UserSettingsScreenApiTest {
             .isEqualTo(true)
 
         // Use set API to turn setting ON
-        tester.set("enable_guest_calling", true)
+        tester.set("prf_guest_calling_enabled", true)
         // When setting is ON, restriction is disabled
         assertThat(
                 userManager
@@ -300,11 +300,11 @@ class UserSettingsScreenApiTest {
 
         // Turn the setting ON
         Settings.Global.putInt(context.contentResolver, Settings.Global.ADD_USERS_WHEN_LOCKED, ON)
-        assertThat(tester.get<AnyBoolean>("user_settings_add_users_when_locked")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_add_users_when_locked_enabled")).isEqualTo(true)
 
         // Turn the setting OFF
         Settings.Global.putInt(context.contentResolver, Settings.Global.ADD_USERS_WHEN_LOCKED, OFF)
-        assertThat(tester.get<AnyBoolean>("user_settings_add_users_when_locked")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_add_users_when_locked_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -318,7 +318,7 @@ class UserSettingsScreenApiTest {
         userManager.setUserRestriction(UserManager.DISALLOW_ADD_USER, false)
 
         // Use set API to turn setting ON
-        tester.set("user_settings_add_users_when_locked", true)
+        tester.set("prf_add_users_when_locked_enabled", true)
         val settingValue1 =
             Settings.Global.getInt(
                 context.contentResolver,
@@ -328,7 +328,7 @@ class UserSettingsScreenApiTest {
         assertThat(settingValue1).isEqualTo(ON)
 
         // Use set API to turn setting OFF
-        tester.set("user_settings_add_users_when_locked", false)
+        tester.set("prf_add_users_when_locked_enabled", false)
         val settingValue2 =
             Settings.Global.getInt(
                 context.contentResolver,

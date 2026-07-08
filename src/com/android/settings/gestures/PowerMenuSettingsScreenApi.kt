@@ -56,7 +56,7 @@ class PowerMenuSettingsScreenApi() :
             }
         }
         preference(
-            key = "gesture_power_menu_long_press_category",
+            key = "prf_power_button_long_press_selector",
             purpose = R.string.long_press_power_category_purpose,
             type = CustomEnum(
                 LongPressPowerActions::class,
@@ -90,7 +90,7 @@ class PowerMenuSettingsScreenApi() :
         }
 
         preference(
-            key = "gesture_power_menu_long_press_for_assist_sensitivity",
+            key = "prf_power_button_long_press_sensitivity_level",
             purpose = R.string.long_press_power_assistant_sensitivity_purpose,
             type =
                 GeneratedType(

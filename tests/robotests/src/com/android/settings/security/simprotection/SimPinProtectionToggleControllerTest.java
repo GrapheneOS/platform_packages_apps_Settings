@@ -233,6 +233,16 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
     @Test
     @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void getSummary_innerToggleKey_returnsNull() {
+        SimPinProtectionToggleController controller =
+                new SimPinProtectionToggleController(
+                        mContext, "sim_pin_auto_management_toggle_inner", mAutoManagedSimPinHelper);
+
+        assertThat(controller.getSummary()).isNull();
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getSummary_manuallyManagedPin() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(false);
@@ -413,7 +423,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
                 /* isAuto= */ true);
 
         ((MutableLiveData<SimPinViewModelEvent<SimPinToggleViewModel.ToggleFlowResult>>)
-                mViewModelForAutoPinManagement.getFlowResult())
+                        mViewModelForAutoPinManagement.getFlowResult())
                 .setValue(
                         new SimPinViewModelEvent<>(
                                 new SimPinToggleViewModel.ToggleFlowResult(
@@ -446,7 +456,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
                 .thenReturn(true);
 
         ((MutableLiveData<SimPinViewModelEvent<SimPinToggleViewModel.ToggleFlowResult>>)
-                mViewModelForAutoPinManagement.getFlowResult())
+                        mViewModelForAutoPinManagement.getFlowResult())
                 .setValue(
                         new SimPinViewModelEvent<>(
                                 new SimPinToggleViewModel.ToggleFlowResult(
@@ -503,8 +513,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage().toString())
-                .isEqualTo(mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getMessage()).isNull();
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));
@@ -528,8 +537,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage().toString())
-                .isEqualTo(mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getMessage()).isNull();
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));
@@ -583,8 +591,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage().toString())
-                .isEqualTo(mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getMessage()).isNull();
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.turn_off_manual_sim_pin_title));
@@ -603,6 +610,26 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
                 .isEqualTo(
                         mContext.getResources()
                                 .getString(R.string.sim_protection_mode_manually_managed));
+    }
+
+    @Test
+    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+    public void updateState_innerToggleKey_setsSummaryNull() {
+        SimPinProtectionToggleController controller =
+                new SimPinProtectionToggleController(
+                        mContext, "sim_pin_auto_management_toggle_inner", mAutoManagedSimPinHelper);
+        controller.init(SLOT_INDEX, mParent);
+        controller.setViewModelForTesting(mViewModelForAutoPinManagement);
+        controller.setupObservers(mParent.getViewLifecycleOwner());
+
+        when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
+                .thenReturn(false);
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
+
+        PrimarySwitchPreference pref = new PrimarySwitchPreference(mContext);
+        controller.updateState(pref);
+
+        assertThat(pref.getSummary()).isNull();
     }
 
     private void configureControllerForUiTest() {

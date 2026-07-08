@@ -187,8 +187,7 @@ public class AutomaticSimProtectionModePreferenceControllerTest
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage())
-                .isEqualTo(mContext.getResources().getString(R.string.provide_current_sim_pin));
+        assertThat(shadowDialog.getMessage()).isNull();
         assertThat(shadowDialog.getTitle())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));

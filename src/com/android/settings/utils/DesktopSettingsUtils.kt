@@ -17,7 +17,6 @@
 package com.android.settings.utils
 
 import android.content.Context
-import android.util.Log
 import com.android.settings.R
 import com.android.settings.flags.Flags
 
@@ -38,6 +37,13 @@ class DesktopSettingsUtils {
         fun shouldShowDesktopSettingsReorg(context: Context): Boolean {
             return Flags.desktopSettingsReorg() &&
                 context.resources.getBoolean(R.bool.config_show_desktop_settings_reorg)
+        }
+
+        /** Returns true if the top-level bluetooth category should be shown. */
+        @JvmStatic
+        fun shouldShowTopLevelBluetoothCategory(context: Context): Boolean {
+            return Flags.topLevelBluetooth() &&
+                context.resources.getBoolean(R.bool.config_show_top_level_bluetooth_category)
         }
     }
 }

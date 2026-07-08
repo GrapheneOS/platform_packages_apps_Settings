@@ -60,7 +60,6 @@ class AppLimitPreferenceTest {
                 policy =
                     PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_ALLOWED)
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofMinutes(30),
             )
 
@@ -81,7 +80,6 @@ class AppLimitPreferenceTest {
                 policy =
                     PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_BLOCKED)
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofMinutes(30),
             )
 
@@ -105,7 +103,6 @@ class AppLimitPreferenceTest {
                     PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_TIME_LIMIT)
                         .setTimeLimit(Duration.ofMinutes(15))
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofMinutes(10),
             )
 
@@ -129,7 +126,6 @@ class AppLimitPreferenceTest {
                     PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_TIME_LIMIT)
                         .setTimeLimit(Duration.ofMinutes(15))
                         .build(),
-                isSystemApp = false,
                 usageDuration = Duration.ofMinutes(30),
             )
 
@@ -153,7 +149,6 @@ class AppLimitPreferenceTest {
                     PackageUsagePolicy.Builder("com.app.a", PackageUsagePolicy.TYPE_TIME_LIMIT)
                         .setTimeLimit(Duration.ofMinutes(75)) // 1h 15m
                         .build(),
-                isSystemApp = false,
             )
         preference.setAppItemData(app, SortOption.NAME)
 

@@ -25,18 +25,16 @@ import androidx.annotation.Nullable;
 import com.android.settings.R;
 import com.android.settings.accessibility.flashnotifications.ui.FlashNotificationsScreen;
 import com.android.settings.dashboard.DashboardFragment;
-import com.android.settings.search.BaseSearchIndexProvider;
-import com.android.settingslib.search.SearchIndexable;
 
 /**
  * Fragment for flash notifications.
  */
-@SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
+// TODO(b/445978289): Use CatalystFragment
 public class FlashNotificationsPreferenceFragment extends DashboardFragment {
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.flash_notifications_settings;
+        return 0;
     }
 
     @Override
@@ -50,14 +48,6 @@ public class FlashNotificationsPreferenceFragment extends DashboardFragment {
     }
 
     @Override
-    public void onAttach(Context context) {
-        super.onAttach(context);
-        if (!isCatalystEnabled()) {
-            use(ScreenFlashNotificationPreferenceController.class).setParentFragment(this);
-        }
-    }
-
-    @Override
     public int getHelpResource() {
         return R.string.help_url_flash_notifications;
     }
@@ -66,9 +56,4 @@ public class FlashNotificationsPreferenceFragment extends DashboardFragment {
     public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
         return FlashNotificationsScreen.KEY;
     }
-
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(Flags.catalystFlashNotifications()
-                    && com.android.settings.flags.Flags.catalystSettingsSearch() ? 0
-                    : R.xml.flash_notifications_settings);
 }

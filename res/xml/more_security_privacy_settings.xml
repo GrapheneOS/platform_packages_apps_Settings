@@ -201,6 +201,7 @@
         android:order="255"
         android:key="automatic_sim_lock_protection"
         android:title="@string/sim_protection_title"
+        android:summary="@string/sim_protection_preference_summary"
         settings:controller="com.android.settings.security.simprotection.ProtectSimPreferenceController"
         android:fragment="com.android.settings.security.simprotection.ProtectSimPrimaryScreenFragment"/>
 

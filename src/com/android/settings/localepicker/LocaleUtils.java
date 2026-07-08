@@ -340,9 +340,7 @@ public class LocaleUtils {
         try {
             PackageManager packageManager = context.getPackageManager();
             return AppLocaleUtil.canDisplayLocaleUi(context,
-                    packageManager.getApplicationInfo(packageName, 0),
-                    packageManager.queryIntentActivities(AppLocaleUtil.LAUNCHER_ENTRY_INTENT,
-                            PackageManager.GET_META_DATA));
+                    packageManager.getApplicationInfo(packageName, 0));
         } catch (PackageManager.NameNotFoundException e) {
             Log.e(TAG, "Unable to find info for package: " + packageName);
         }

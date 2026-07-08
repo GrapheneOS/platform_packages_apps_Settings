@@ -25,7 +25,6 @@ import com.android.settingslib.metadata.UI_ONLY_PREFERENCE
 import com.android.settingslib.preference.PreferenceBinding
 import com.android.settingslib.widget.TopIntroPreference
 
-// LINT.IfChange
 class FlashNotificationsTopIntroPreference :
     PreferenceMetadata, PreferenceTitleProvider, PreferenceBinding {
     override val key: String
@@ -49,4 +48,3 @@ class FlashNotificationsTopIntroPreference :
         }
     }
 }
-// LINT.ThenChange(/src/com/android/settings/accessibility/FlashNotificationsIntroPreferenceController.java)

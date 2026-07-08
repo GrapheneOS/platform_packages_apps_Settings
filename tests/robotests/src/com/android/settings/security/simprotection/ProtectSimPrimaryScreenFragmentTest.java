@@ -440,7 +440,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText(UNUSED_PIN));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Assert
@@ -577,7 +579,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1234"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     assertManualOnlyToggle(fragment, /* expectedState= */ true);
@@ -609,7 +613,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1234"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     assertManualOnlyToggle(fragment, /* expectedState= */ false);
@@ -642,7 +648,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Dialog pops back up indicating error state / remaining attempts
@@ -676,7 +684,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Flow fails. SIM is blocked, so we shouldn't continue requesting the PIN.
@@ -707,7 +717,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("12"));
-                    onView(withText(R.string.sim_enter_ok)).inRoot(isDialog()).perform(click());
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
                     ShadowLooper.idleMainLooper();
 
                     // Invalid format hint should be visible

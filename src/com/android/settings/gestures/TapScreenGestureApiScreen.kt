@@ -78,7 +78,7 @@ class TapScreenGestureApiScreen :
 
     companion object {
         const val KEY = "tap_screen_gesture"
-        const val MAIN_SWITCH_KEY = "gesture_tap"
+        const val MAIN_SWITCH_KEY = "prf_gesture_tap_screen_enabled"
         const val ON = 1
         const val OFF = 0
     }

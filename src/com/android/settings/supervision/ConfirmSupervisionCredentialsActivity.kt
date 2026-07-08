@@ -22,6 +22,7 @@ import android.Manifest.permission.USE_BIOMETRIC_INTERNAL
 import android.annotation.ColorRes
 import android.annotation.DrawableRes
 import android.app.ActivityManager
+import android.app.role.RoleManager
 import android.app.settings.SettingsEnums
 import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
@@ -121,6 +122,19 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             }
         }
 
+    private val restrictToCaller: Boolean by lazy {
+        if (!Flags.allowRestrictedApprovalMethods()) {
+            false
+        } else {
+            val restrictExtra =
+                intent.getBooleanExtra(SupervisionManager.EXTRA_RESTRICT_APPROVAL_METHODS, false)
+            restrictExtra &&
+                (getSystemService(RoleManager::class.java)
+                    ?.getRoleHolders(RoleManager.ROLE_SUPERVISION)
+                    ?.contains(callingPackage) ?: false)
+        }
+    }
+
     @VisibleForTesting
     val mAuthenticationCallback =
         object : AuthenticationCallback() {
@@ -202,13 +216,16 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             mBiometricPromptShown =
                 savedInstanceState.getBoolean(KEY_BIOMETRIC_PROMPT_SHOWN, mBiometricPromptShown)
         } else {
-            // BiometricPrompt persists through configuration change, so only create it on initial
-            // activity creation.
             mApprovalMethods =
                 if (Flags.enableSupervisionSettingsUiUpdates()) {
                     val binder = ServiceManager.getService("supervision")
                     val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
-                    supervisionManager.querySupervisionApprovalActivities(userId)
+                    val allMethods = supervisionManager.querySupervisionApprovalActivities(userId)
+                    if (Flags.allowRestrictedApprovalMethods() && restrictToCaller) {
+                        allMethods.filter { it.activityInfo.packageName == callingPackage }
+                    } else {
+                        allMethods
+                    }
                 } else {
                     emptyList()
                 }
@@ -418,14 +435,20 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
     }
 
     private fun setSuccessfulAuthenticationResultAndFinish(resultData: Intent? = null) {
-        if (Flags.enableSupervisionSettingsSessionUpdates()) {
-            val sessionsRepository =
-                SupervisionSessionController.getInstance(this@ConfirmSupervisionCredentialsActivity)
-            sessionsRepository.startSession(taskId, SUPERVISION_AUTH_SESSION_KEY)
-        } else {
-            val authController =
-                SupervisionAuthController.getInstance(this@ConfirmSupervisionCredentialsActivity)
-            authController.startSession(taskId)
+        if (!restrictToCaller) {
+            if (Flags.enableSupervisionSettingsSessionUpdates()) {
+                val sessionsRepository =
+                    SupervisionSessionController.getInstance(
+                        this@ConfirmSupervisionCredentialsActivity
+                    )
+                sessionsRepository.startSession(taskId, SUPERVISION_AUTH_SESSION_KEY)
+            } else {
+                val authController =
+                    SupervisionAuthController.getInstance(
+                        this@ConfirmSupervisionCredentialsActivity
+                    )
+                authController.startSession(taskId)
+            }
         }
         if (Flags.forwardAlternativeApprovalActivitiesResultData() && resultData != null) {
             setResult(RESULT_OK, resultData)

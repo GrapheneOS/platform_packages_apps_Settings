@@ -102,7 +102,7 @@ class DisplayApiScreen :
 
     companion object {
         const val KEY = "api_display_settings_screen"
-        const val BRIGHTNESS_LEVEL_KEY = "brightness"
+        const val BRIGHTNESS_LEVEL_KEY = "prf_brightness_level"
     }
 }
 // LINT.ThenChange(com.android.settings.DisplaySettings.java, DisplayScreen.kt,

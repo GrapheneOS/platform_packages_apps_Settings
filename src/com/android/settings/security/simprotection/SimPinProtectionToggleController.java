@@ -55,6 +55,7 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     private static final String TAG = "AutoManagedSimPin";
     private static final String MANUAL_PIN_ONLY_KEY = "sim_pin_manual_management_only_toggle";
     private static final String AUTO_PIN_KEY = "sim_pin_auto_management_toggle";
+    private static final String INNER_TOGGLE_KEY = "sim_pin_auto_management_toggle_inner";
 
     private KeyguardManager mKeyguardManager;
     private SubscriptionManager mSubscriptionManager;
@@ -335,6 +336,9 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
     @Override
     public CharSequence getSummary() {
+        if (INNER_TOGGLE_KEY.equals(getPreferenceKey())) {
+            return null;
+        }
         return mContext.getResources().getString(getSummaryResId());
     }
 
@@ -392,6 +396,10 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
     }
 
     private void setPreferenceSummary(CharSequence summary) {
+        if (INNER_TOGGLE_KEY.equals(getPreferenceKey())) {
+            summary = null;
+        }
+
         if (mPrimarySwitchPreference != null) {
             mPrimarySwitchPreference.setSummary(summary);
         } else if (mSwitchPreference != null) {
@@ -413,12 +421,9 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         if (mFragment != null) {
             mFragment.forceUpdatePreferences();
         }
+
         if (tempSummary != null) {
-            if (mPrimarySwitchPreference != null) {
-                mPrimarySwitchPreference.setSummary(tempSummary);
-            } else if (mSwitchPreference != null) {
-                mSwitchPreference.setSummary(tempSummary);
-            }
+            setPreferenceSummary(tempSummary);
         }
     }
 

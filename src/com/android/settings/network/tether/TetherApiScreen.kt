@@ -66,9 +66,9 @@ class TetherApiScreen :
 
     companion object {
         const val KEY = "api_tether_settings"
-        const val USB_TETHER_KEY = "usb_tether_settings"
+        const val USB_TETHER_KEY = "prf_usb_tethering_enabled"
         private val USB_TETHER_PURPOSE = R.string.usb_tether_switch_purpose
-        const val ETH_TETHER_KEY = "enable_ethernet_tethering"
+        const val ETH_TETHER_KEY = "prf_ethernet_tethering_enabled"
         private val ETH_TETHER_PURPOSE = R.string.ether_tether_switch_purpose
     }
 }

@@ -20,13 +20,22 @@ import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
 import android.util.FeatureFlagUtils;
+import android.util.Log;
 
 import com.android.settings.SettingsActivity;
 import com.android.settings.applications.appinfo.AppInfoDashboardFragment;
 import com.android.settings.spa.SpaActivity;
 import com.android.settings.spa.app.appinfo.AppInfoSettingsProvider;
 
+import java.util.regex.Pattern;
+
 public class InstalledAppDetailsTop extends SettingsActivity {
+
+    private static final String TAG = "InstalledAppDetailsTop";
+    // Regex pattern to validate package names from external Intent URI data before constructing
+    // SPA routes, preventing path injection or cross-user info access in SpaActivity.
+    private static final Pattern PACKAGE_NAME_PATTERN =
+            Pattern.compile("^([a-zA-Z]\\w*\\.)*[a-zA-Z]\\w*$");
 
     @Override
     protected void onCreate(Bundle savedState) {
@@ -38,6 +47,11 @@ public class InstalledAppDetailsTop extends SettingsActivity {
         Uri data = super.getIntent().getData();
         if (data != null) {
             String packageName = data.getSchemeSpecificPart();
+            if (packageName == null || !PACKAGE_NAME_PATTERN.matcher(packageName).matches()) {
+                Log.e(TAG, "Invalid package name: " + packageName);
+                finish();
+                return;
+            }
             String route = AppInfoSettingsProvider.INSTANCE.getRoute(packageName, getUserId());
             SpaActivity.startSpaActivity(this, route);
         }

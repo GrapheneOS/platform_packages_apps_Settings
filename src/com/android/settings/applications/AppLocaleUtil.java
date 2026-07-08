@@ -28,6 +28,7 @@ import android.util.FeatureFlagUtils;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
@@ -52,13 +53,28 @@ public class AppLocaleUtil {
     public static boolean canDisplayLocaleUi(
             @NonNull Context context,
             @NonNull ApplicationInfo app,
-            @NonNull List<ResolveInfo> infos) {
+            @Nullable List<ResolveInfo> infos) {
         boolean isDisallowedPackage = isDisallowedPackage(context, app.packageName);
-        boolean hasLauncherEntry = hasLauncherEntry(app.packageName, infos);
         boolean isSignedWithPlatformKey = app.isSignedWithPlatformKey();
-        boolean canDisplay = !isDisallowedPackage
-                && !isSignedWithPlatformKey
-                && hasLauncherEntry
+        if (isDisallowedPackage || isSignedWithPlatformKey) {
+            Log.i(TAG, "Can display preference - [" + app.packageName + "] :"
+                    + " isDisallowedPackage : " + isDisallowedPackage
+                    + " / isSignedWithPlatformKey : " + isSignedWithPlatformKey
+                    + " / canDisplay : false / 1.1-shortcut");
+            return false;
+        }
+
+        List<ResolveInfo> resolveInfos = infos;
+        if (resolveInfos == null) {
+            PackageManager pm = context.getPackageManager();
+            Intent intent = new Intent(Intent.ACTION_MAIN)
+                    .addCategory(Intent.CATEGORY_LAUNCHER)
+                    .setPackage(app.packageName);
+            resolveInfos = pm.queryIntentActivities(intent, 0);
+        }
+
+        boolean hasLauncherEntry = hasLauncherEntry(app.packageName, resolveInfos);
+        boolean canDisplay = hasLauncherEntry
                 && isAppLocaleSupported(context, app.packageName);
 
         Log.i(TAG, "Can display preference - [" + app.packageName + "] :"
@@ -67,6 +83,14 @@ public class AppLocaleUtil {
                 + " / hasLauncherEntry : " + hasLauncherEntry
                 + " / canDisplay : " + canDisplay + " / 1.1");
         return canDisplay;
+    }
+
+    /**
+     * Decides the UI display of per app locale.
+     */
+    public static boolean canDisplayLocaleUi(
+            @NonNull Context context, @NonNull ApplicationInfo app) {
+        return canDisplayLocaleUi(context, app, null);
     }
 
     private static boolean isDisallowedPackage(Context context, String packageName) {

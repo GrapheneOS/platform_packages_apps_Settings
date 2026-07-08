@@ -66,6 +66,7 @@ constructor(
         val includeDefaultDisplayInTopology: Boolean = false,
         val showIncludeDefaultDisplayInTopologyPref: Boolean = false,
         val lockTaskPolicyInfo: LockTaskPolicyInfo = LockTaskPolicyInfo(),
+        val externalDisplayNavbarMode: Int = Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO,
     )
 
     private val appContext = application.applicationContext
@@ -95,6 +96,14 @@ constructor(
             }
         }
 
+    @VisibleForTesting
+    val externalDisplayNavbarModeObserver =
+        object : ContentObserver(injector.handler) {
+            override fun onChange(selfChange: Boolean) {
+                updateExternalDisplayNavbarMode()
+            }
+        }
+
     private val lockTaskModeListener =
         object : TaskStackListener() {
             override fun onLockTaskModeChanged(mode: Int) {
@@ -107,12 +116,18 @@ constructor(
         injector.registerDisplayListener(displayListener, includeRefreshRateEvents = true)
         registerMirrorModeObserver()
         registerIncludeDefaultDisplayInTopologyObserver()
+        if (com.android.window.flags.Flags.hide3buttonNavOnExternalDisplay()) {
+            registerExternalDisplayNavbarModeObserver()
+        }
         activityTaskManager.registerTaskStackListener(lockTaskModeListener)
 
         // Wait synchronously for the first load
         viewModelScope.launch { updateEnabledDisplays().join() }
         updateMirroringState()
         updateIncludeDefaultDisplayInTopology()
+        if (com.android.window.flags.Flags.hide3buttonNavOnExternalDisplay()) {
+            updateExternalDisplayNavbarMode()
+        }
         updateLockTaskMode(activityManager.getLockTaskModeState())
     }
 
@@ -123,6 +138,9 @@ constructor(
             includeDefaultDisplayInTopologyObserver
         )
         appContext.contentResolver.unregisterContentObserver(mirrorModeObserver)
+        if (com.android.window.flags.Flags.hide3buttonNavOnExternalDisplay()) {
+            appContext.contentResolver.unregisterContentObserver(externalDisplayNavbarModeObserver)
+        }
         injector.unregisterDisplayListener(displayListener)
     }
 
@@ -263,6 +281,26 @@ constructor(
 
     private fun shouldShowIncludeDefaultDisplayInTopologyPref(isMirroring: Boolean) =
         !isMirroring && injector.isProjectedModeEnabled()
+
+    private fun updateExternalDisplayNavbarMode() {
+        val newState =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE,
+                Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE_AUTO,
+            )
+        if (_uiState.value?.externalDisplayNavbarMode != newState) {
+            updateState { it.copy(externalDisplayNavbarMode = newState) }
+        }
+    }
+
+    private fun registerExternalDisplayNavbarModeObserver() {
+        appContext.contentResolver.registerContentObserver(
+            Settings.Secure.getUriFor(Settings.Secure.EXTERNAL_DISPLAY_NAVBAR_MODE),
+            /* notifyForDescendants= */ false,
+            externalDisplayNavbarModeObserver,
+        )
+    }
 
     /**
      * This is different from the actual [Settings.Secure.MIRROR_BUILT_IN_DISPLAY] value

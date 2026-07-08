@@ -68,7 +68,7 @@ class UserSettingsScreenApi :
         }
 
         preference(
-            key = "multiple_users_main_switch",
+            key = "prf_allow_user_switch_enabled",
             purpose = R.string.user_settings_main_switch_purpose,
             type = AnyBoolean,
         ) {
@@ -146,7 +146,7 @@ class UserSettingsScreenApi :
         }
 
         preference(
-            key = "edit_user_name",
+            key = "prf_edit_user_name_data",
             purpose = R.string.user_settings_name_edit_purpose,
             type = AnyString,
         ) {
@@ -174,7 +174,7 @@ class UserSettingsScreenApi :
         }
 
         preference(
-            key = "remove_guest_on_exit",
+            key = "prf_remove_guest_on_exit_enabled",
             purpose = R.string.user_settings_remove_guest_on_exit_pref_purpose,
             type = AnyBoolean,
         ) {
@@ -223,7 +223,7 @@ class UserSettingsScreenApi :
         }
 
         preference(
-            key = "enable_guest_calling",
+            key = "prf_guest_calling_enabled",
             purpose = R.string.user_settings_enable_guest_calling_pref_purpose,
             type = AnyBoolean,
         ) {
@@ -270,7 +270,7 @@ class UserSettingsScreenApi :
         }
 
         preference(
-            key = "user_settings_add_users_when_locked",
+            key = "prf_add_users_when_locked_enabled",
             purpose = R.string.user_settings_add_users_when_locked_pref_purpose,
             type = AnyBoolean,
         ) {

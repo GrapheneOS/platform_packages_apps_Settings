@@ -132,9 +132,9 @@ class MyDeviceInfoApiFirstScreen :
 
     companion object {
         const val KEY = "api_my_device_info_pref_screen"
-        const val DEVICE_NAME_KEY = "device_name"
-        const val BUILD_NUMBER_KEY = "build_number"
-        const val UPTIME_KEY = "uptime"
+        const val DEVICE_NAME_KEY = "prf_device_name_data"
+        const val BUILD_NUMBER_KEY = "prf_build_number_data"
+        const val UPTIME_KEY = "prf_uptime_data"
     }
 }
 // LINT.ThenChange(MyDeviceInfoFragment.java,

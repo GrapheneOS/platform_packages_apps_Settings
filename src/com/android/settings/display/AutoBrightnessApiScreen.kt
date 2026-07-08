@@ -104,7 +104,7 @@ class AutoBrightnessApiScreen :
 
     companion object {
         const val KEY = "api_auto_brightness_entry"
-        const val PREFERENCE_KEY = "auto_brightness_entry_preference"
+        const val PREFERENCE_KEY = "prf_adaptive_brightness_enabled"
     }
 }
 // LINT.ThenChange(AutoBrightnessSettings.java, AutoBrightnessPreferenceController.java)

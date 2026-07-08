@@ -19,6 +19,7 @@ import android.app.Activity
 import android.app.ActivityManager
 import android.app.Application
 import android.app.KeyguardManager
+import android.app.role.RoleManager
 import android.app.settings.SettingsEnums
 import android.app.supervision.ISupervisionManager
 import android.app.supervision.SupervisionManager
@@ -79,6 +80,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     private val mockActivityManager = mock<ActivityManager>()
     private val mockSupervisionManager = mock<SupervisionManager>()
     private val mockISupervisionManager = mock<ISupervisionManager>()
+    private val mockRoleManager = mock<RoleManager>()
 
     @get:Rule val setFlagsRule = SetFlagsRule()
     private val context = ApplicationProvider.getApplicationContext<Context>()
@@ -105,6 +107,7 @@ class ConfirmSupervisionCredentialsActivityTest {
         )
         whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
             .thenReturn(emptyList())
+        whenever(mockRoleManager.getRoleHolders(any())).thenReturn(emptyList())
     }
 
     @Test
@@ -841,6 +844,85 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_ALLOW_RESTRICTED_APPROVAL_METHODS,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onCreate_restrictApprovalMethodsTrue_filtersMethodsAndDoesNotStartSession() {
+        setupDefaultMocks(isDeviceSecure = true)
+
+        whenever(mockRoleManager.getRoleHolders(any())).thenReturn(listOf(callingPackage))
+
+        val callerResolveInfo =
+            createApprovalResolveInfo(callingPackage, "CallerActivity", "Caller Method")
+        val otherResolveInfo =
+            createApprovalResolveInfo("com.other.pkg", "OtherActivity", "Other Method")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(callerResolveInfo, otherResolveInfo))
+
+        val intent = Intent().putExtra(SupervisionManager.EXTRA_RESTRICT_APPROVAL_METHODS, true)
+        setUpActivity(forceConfirm = false, intent = intent)
+        mActivityController.setup()
+
+        val biometricPrompt = mActivity.getBiometricPrompt()
+        val fallbackOptions = biometricPrompt.getFallbackOptions()
+
+        assertThat(fallbackOptions).hasSize(1)
+        assertThat(fallbackOptions[0].getText().toString()).isEqualTo("Caller Method")
+
+        mActivity.mAuthenticationCallback.onAuthenticationSucceeded(null)
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isFalse()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES,
+        Flags.FLAG_ALLOW_RESTRICTED_APPROVAL_METHODS,
+        Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES,
+    )
+    fun onCreate_restrictApprovalMethodsFalse_showsAllMethodsAndStartsSession() {
+        setupDefaultMocks(isDeviceSecure = true)
+
+        val callerResolveInfo =
+            createApprovalResolveInfo(callingPackage, "CallerActivity", "Caller Method")
+        val otherResolveInfo =
+            createApprovalResolveInfo("com.other.pkg", "OtherActivity", "Other Method")
+        whenever(mockISupervisionManager.querySupervisionApprovalActivities(any()))
+            .thenReturn(listOf(callerResolveInfo, otherResolveInfo))
+
+        val intent = Intent().putExtra(SupervisionManager.EXTRA_RESTRICT_APPROVAL_METHODS, false)
+        setUpActivity(forceConfirm = false, intent = intent)
+        mActivityController.setup()
+
+        val biometricPrompt = mActivity.getBiometricPrompt()
+        val fallbackOptions = biometricPrompt.getFallbackOptions()
+
+        assertThat(fallbackOptions).hasSize(2)
+        val optionLabels = fallbackOptions.map { it.getText().toString() }
+        assertThat(optionLabels).containsExactly("Caller Method", "Other Method")
+
+        mActivity.mAuthenticationCallback.onAuthenticationSucceeded(null)
+
+        assertThat(mActivity.isFinishing).isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isTrue()
+    }
+
+    @Test
     fun userStateChangeReceiver_receivesUserStopped_restartsProfileAndShowsPrompt() {
         // Arrange: Set up activity but ensure prompt is not shown in onCreate
         setupDefaultMocks()
@@ -1328,6 +1410,7 @@ class ConfirmSupervisionCredentialsActivityTest {
             setSystemService(Context.ACTIVITY_SERVICE, mockActivityManager)
             setSystemService(Context.SUPERVISION_SERVICE, mockSupervisionManager)
             setSystemService(Context.USER_SERVICE, mockUserManager)
+            setSystemService(Context.ROLE_SERVICE, mockRoleManager)
         }
     }
 

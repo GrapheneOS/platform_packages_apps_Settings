@@ -62,13 +62,13 @@
             android:key="key_satellite_connection_guide"
             android:title="@string/title_satellite_connection_guide"
             android:summary="@string/summary_satellite_connection_guide"
-            android:icon="@drawable/ic_signal_cellular_nodata_24px"/>
+            android:icon="@drawable/counter_1_24dp"/>
 
         <Preference
             android:key="key_supported_service"
             android:title="@string/title_supported_service"
             android:summary="@string/summary_supported_service_without_data_supported"
-            android:icon="@drawable/ic_android_satellite_24px"/>
+            android:icon="@drawable/counter_2_24dp"/>
     </PreferenceCategory>
 
     <PreferenceCategory

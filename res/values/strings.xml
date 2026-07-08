@@ -2251,6 +2251,22 @@
     <string name="external_display_no_display_connected_screen_summary">Connect an external display to get started, or try using a different cable</string>
     <!-- External Display settings. More resolution options -->
     <string name="external_display_more_options_title">More options</string>
+    <!-- External Display settings. Navigation bar mode title -->
+    <string name="external_display_navbar_mode_title">Navigation bar</string>
+    <!-- External Display settings. Navigation bar mode summary -->
+    <string name="external_display_navbar_mode_summary">Manage when 3-button navigation shows on all external displays</string>
+    <!-- External Display settings. Never show navigation bar option -->
+    <string name="external_display_navbar_mode_never">Never</string>
+    <!-- External Display settings. Never show navigation bar option summary -->
+    <string name="external_display_navbar_mode_never_summary">Don\'t show navigation buttons on any external displays</string>
+    <!-- External Display settings. Always show navigation bar option -->
+    <string name="external_display_navbar_mode_always">Always</string>
+    <!-- External Display settings. Always show navigation bar option summary -->
+    <string name="external_display_navbar_mode_always_summary">Always show navigation buttons on all external displays</string>
+    <!-- External Display settings. Auto show navigation bar option -->
+    <string name="external_display_navbar_mode_auto">Auto</string>
+    <!-- External Display settings. Auto show navigation bar option summary -->
+    <string name="external_display_navbar_mode_auto_summary">Show based on trackpad and built-in display navigation settings</string>
     <!-- External Display settings. Topology rearrangement hint (hold and drag / tap to show arrows) will be alternatively shown / 5s. Tapping on the text itself will pause the hint cycling animation -->
     <string name="external_display_pause_topology_hint">Pause hint text cycling animation</string>
     <!-- External Display settings. Default topology hint. -->
@@ -2285,6 +2301,10 @@
     <string name="external_display_topology_a11y_display_moved_left">Display: %1$s moved left</string>
     <!-- External Display settings. Display topology a11y -->
     <string name="external_display_topology_a11y_display_moved_right">Display: %1$s moved right</string>
+    <!-- Down arrow icon on the right side of the preference indicating this preference can be expanded down -->
+    <string name="down_arrow_expand">Expand settings</string>
+    <!-- Up arrow icon on the right side of the preference indicating this preference can be collapsed up -->
+    <string name="up_arrow_collapse">Collapse settings</string>
 
     <!-- Wifi Display settings. The title of the screen. [CHAR LIMIT=40] -->
     <string name="wifi_display_settings_title">Google Cast</string>
@@ -3551,7 +3571,7 @@
     <!-- Summary of the "Convert to eSim" preference in the SIM protection settings page  [CHAR LIMIT=80] -->
     <string name="convert_to_esim_summary">eSIM can\u2019t be removed from this device</string>
     <!-- Footer text for the SIM protection settings page  [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_page_footer">When you protect your SIM card with a PIN, it will automatically lock when you restart or factory reset your device, or remove the card from your device.\n\nAn eSIM can only be protected using manual unlock.\n\nEmergency calling is available even if your SIM is locked.</string>
+    <string name="sim_protection_page_footer">When you protect your SIM card with a PIN, it will lock when you restart, factory reset, or remove the SIM. By default, your device will automatically unlock your SIM when you unlock your device.\n\nYou can also choose to manually unlock your SIM card by having to enter a PIN. Manual protection is also available for eSIMs.\n\nEmergency calling is available even if your SIM is locked.</string>
     <!-- Security & screen lock settings screen, SIM card lock setting summary when on [CHAR LIMIT=NONE] -->
     <!-- SIM lock settings screen, setting check box label  [CHAR LIMIT=40] -->
     <string name="sim_pin_toggle">Lock SIM</string>
@@ -3585,6 +3605,10 @@
     <string name="sim_pin_enable_failed">Can\'t turn on SIM lock</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_ok">OK</string>
+    <!-- SIM PIN dialog, generic continue button [CHAR LIMIT=40] -->
+    <string name="sim_enter_continue">Continue</string>
+    <!-- SIM PIN dialog, generic confirm button [CHAR LIMIT=40] -->
+    <string name="sim_enter_confirm">Confirm</string>
     <!-- SIM card lock settings screen, SIM PIN dialog button labels: [CHAR LIMIT=40] -->
     <string name="sim_enter_cancel">Cancel</string>
     <!-- Dialog showing the generated SIM PIN, text for the button to save the PIN to the password manager. [CHAR LIMIT=40] -->
@@ -3628,12 +3652,12 @@
     <string name="sim_protection_mode_manually_managed">Require PIN to use phone</string>
     <!-- Automatic SIM card lock protection screen, preference summary when there is no lockscreen so the feature cannot be turned on. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
-    <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=40] -->
-    <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM lock</string>
+    <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
+    <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM protection</string>
     <!-- Enrollment into automatic SIM PIN management dialog or manual SIM PIN, text. [CHAR LIMIT=NONE] -->
     <string name="provide_current_sim_pin">Enter your current SIM PIN to continue</string>
     <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=40] -->
-    <string name="turn_off_manual_sim_pin_title">Enter PIN to turn off SIM lock</string>
+    <string name="turn_off_manual_sim_pin_title">Enter PIN to turn off SIM protection</string>
     <!-- Enrollment into automatic SIM PIN management dialog, button for using carrier default PIN. [CHAR LIMIT=25] -->
     <string name="use_carrier_default_pin">Use carrier default</string>
     <!-- Protecting SIM card via PIN, enrolling into automatic or manual management. [CHAR LIMIT=NONE] -->
@@ -3653,15 +3677,22 @@
     <!-- Dialog for confirming the SIM PIN, title. [CHAR LIMIT=NONE] -->
     <string name="confirm_new_sim_pin_title">Re-enter your SIM PIN</string>
     <!-- Error message shown to the user if the confirmed PIN does not match the new PIN entered. [CHAR LIMIT=NONE] -->
-    <string name="confirm_new_sim_pin_after_mismatch">PINs do not match. Confirm the new SIM PIN.</string>
+    <string name="confirm_new_sim_pin_after_mismatch">PINs don\u2019t match</string>
     <!-- Error message shown to the user if the current PIN provided is wrong. [CHAR LIMIT=NONE] -->
     <string name="enter_current_sim_pin_after_mismatch">{count, plural,
         =1 {Wrong PIN. # attempt left.}
         other {Wrong PIN. # attempts left.}
         }
     </string>
-    <!-- Accessibility hint - tell the user they should be entering a SIM card PIN. [CHAR LIMIT=NONE] -->
-    <string name="enter_current_sim_pin_hint">Enter the SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be entering their SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="enter_current_sim_pin_hint">Enter your SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="enter_new_sim_pin_hint">Enter your new SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be re-entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
+    <string name="confirm_enter_new_sim_pin_hint">Re-enter your new SIM PIN</string>
+    <!-- Accessibility hint - tell the user they should be entering their SIM card PIN when changing it. [CHAR LIMIT=NONE] -->
+    <string name="enter_current_sim_pin_hint_when_changing">Enter your current SIM PIN</string>
+
     <!-- The title for the first SIM card slot preference. [CHAR LIMIT=NONE] -->
     <string name="first_sim_card_slot_title">First SIM card slot</string>
     <!-- The title for the second SIM card slot preference. [CHAR LIMIT=NONE] -->
@@ -15651,12 +15682,6 @@
     <string name="supervision_app_limit_editor_set_limit_title">Set time limit (HH:MM)</string>
     <!-- Separator between hours and minutes scroll fields in time picker. Example: 12 : 30  [CHAR LIMIT=2] -->
     <string name="supervision_time_picker_separator">:</string>
-    <!-- Title for warning dialog when blocking a system app in supervision [CHAR LIMIT=NONE] -->
-    <string name="supervision_app_blocking_dialog_text">If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can\u2019t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device.</string>
-    <!-- Positive button text for warning dialog when blocking a system app in supervision [CHAR LIMIT=20] -->
-    <string name="supervision_app_blocking_dialog_positive">Block app</string>
-    <!-- Cancel button text for warning dialog when blocking a system app in supervision [CHAR LIMIT=20] -->
-    <string name="supervision_app_blocking_dialog_cancel">Cancel</string>
     <!-- Title for app details entry in app limit editor screen [CHAR LIMIT=NONE] -->
     <string name="supervision_app_limit_editor_app_details_title">App details</string>
     <!-- Title for app limit editor footer [CHAR LIMIT=NONE] -->
@@ -16200,7 +16225,7 @@
     <!-- Title for SIM security category [CHAR LIMIT=30] -->
     <string name="sim_security_category_title">SIM security</string>
     <!-- Summary for SIM protection preference under SIM security category [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_preference_summary">You can require a PIN to unlock your SIM when it\u2019s removed from this device</string>
+    <string name="sim_protection_preference_summary">Protect your SIM by requiring a PIN to unlock it when it\u2019s removed from this device</string>
 
     <!-- 3 Button Order Options start -->
     <string name="button_order_option_back_home_recents">Back, Home, Recents.</string>
