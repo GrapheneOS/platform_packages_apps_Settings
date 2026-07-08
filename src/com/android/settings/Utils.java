@@ -1556,11 +1556,12 @@ public final class Utils extends com.android.settingslib.Utils {
                     int newInsetsTop = windowInsets.getInsets(WindowInsetsCompat.Type.statusBars()
                                     | WindowInsetsCompat.Type.captionBar()).top;
 
-                    // Apply the insets paddings to the view.
-                    v.setPadding(insets.left, newInsetsTop, insets.right, insets.bottom);
+                    // Apply top, left, and right insets to the content view, but keep bottom 0
+                    // so scrolling containers (like RecyclerView) can extend behind navigation bar.
+                    v.setPadding(insets.left, newInsetsTop, insets.right, 0);
 
-                    // Return CONSUMED if you don't want the window insets to keep being
-                    // passed down to descendant views.
+                    // Return CONSUMED so AppBarLayout and other containers don't add duplicate
+                    // top padding.
                     return WindowInsetsCompat.CONSUMED;
                 });
     }
