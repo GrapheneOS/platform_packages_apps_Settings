@@ -88,7 +88,7 @@ class FirstDayOfWeekApiFirstScreen :
 
     companion object {
         const val KEY = "regional_preference_first_day_of_week"
-        const val KEY_FIRST_DAY_OF_WEEK = "first_day_of_week_item_preference"
+        const val KEY_FIRST_DAY_OF_WEEK = "prf_first_day_of_week_selector"
     }
 }
 // LINT.ThenChange(FirstDayOfWeekItemFragment.java)

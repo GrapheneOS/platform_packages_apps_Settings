@@ -61,7 +61,7 @@ class SpatialAudioApiScreen :
         }
 
         preference(
-            key = "spatial_audio",
+            key = "prf_spatial_audio_enabled",
             purpose = R.string.spatial_audio_phone_speakers_purpose,
             type = AnyBoolean,
         ) {
@@ -101,7 +101,7 @@ class SpatialAudioApiScreen :
         }
 
         preference(
-            key = "spatial_audio_wired_headphones",
+            key = "prf_spatial_audio_wired_headphones_enabled",
             purpose = R.string.spatial_audio_wired_headphones_purpose,
             type = AnyBoolean,
         ) {

@@ -97,7 +97,7 @@ class DoubleTwistGestureApiFirstScreen :
 
     companion object {
         const val KEY = "double_twist_gesture_screen"
-        const val MAIN_SWITCH_KEY = "gesture_double_twist"
+        const val MAIN_SWITCH_KEY = "prf_gesture_double_twist_enabled"
         const val ON = 1
         const val OFF = 0
     }

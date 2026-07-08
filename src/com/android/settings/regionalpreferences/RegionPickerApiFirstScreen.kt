@@ -93,7 +93,7 @@ class RegionPickerApiFirstScreen :
     companion object {
         const val TAG = "RegionPickerApiFirstScreen"
         const val KEY = "key_system_region_picker_page"
-        const val KEY_PREFERENCE = "default_system_language_region_preference"
+        const val KEY_PREFERENCE = "prf_default_system_language_region_selector"
     }
 }
 // LINT.ThenChange(RegionPickerFragment.java)

@@ -46,7 +46,7 @@ class SoundApiScreen :
         flag { Flags.catalystMigration26q2() }
 
         preference(
-            key = "vibrate_icon",
+            key = "prf_vibrate_icon_enabled",
             purpose = R.string.sound_always_show_vibration_icon_purpose,
             type = AnyBoolean,
         ) {

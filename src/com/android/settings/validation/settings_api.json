@@ -1826,7 +1826,7 @@
     },
     {
       "screenKey": "api_adaptive_connectivity",
-      "prefKey": "adaptive_connectivity_mobile_network_enabled",
+      "prefKey": "prf_adaptive_connectivity_mobile_network_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to automatically select the best network connection to extend battery life.",
       "parameters": [],
@@ -1842,7 +1842,7 @@
     },
     {
       "screenKey": "api_adaptive_connectivity",
-      "prefKey": "adaptive_connectivity_wifi_enabled",
+      "prefKey": "prf_adaptive_connectivity_wifi_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to automatically switch to the mobile network when the Wi-Fi connection is poor or unavailable.",
       "parameters": [],
@@ -1988,7 +1988,7 @@
     },
     {
       "screenKey": "api_auto_brightness_entry",
-      "prefKey": "auto_brightness_entry_preference",
+      "prefKey": "prf_adaptive_brightness_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether or not Adaptive brightness is enabled",
       "parameters": [],
@@ -2010,7 +2010,7 @@
     },
     {
       "screenKey": "api_battery_usage_summary",
-      "prefKey": "screen_on_time_since_last_full_charge",
+      "prefKey": "prf_screen_on_time_since_last_full_charge_value",
       "type": "TimeDuration",
       "purpose": "Total seconds any app has been active on screen since the last full charge",
       "parameters": [],
@@ -2274,7 +2274,7 @@
     },
     {
       "screenKey": "api_daltonizer_preference",
-      "prefKey": "daltonizer_mode_selector",
+      "prefKey": "prf_color_correction_mode_selector",
       "type": "CustomEnum:com.android.settings.accessibility.colorcorrection.ui.DaltonizerMode",
       "purpose": "Allows users to set color correction mode, selecting from Deuteranomaly, Protanomaly, Tritanomaly, or Grayscale",
       "parameters": [],
@@ -2296,7 +2296,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "prefKey": "dark_theme_end_time",
+      "prefKey": "prf_dark_theme_end_time_data",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn off",
       "parameters": [],
@@ -2321,7 +2321,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "prefKey": "dark_theme_mode_selector",
+      "prefKey": "prf_dark_theme_mode_selector",
       "type": "CustomEnum:com.android.settings.display.darkmode.DarkThemeMode",
       "purpose": "The dark theme mode, either standard (for explicitly supported apps) or expanded (applying to most apps)",
       "parameters": [],
@@ -2339,7 +2339,7 @@
     },
     {
       "screenKey": "api_dark_ui_mode",
-      "prefKey": "dark_theme_start_time",
+      "prefKey": "prf_dark_theme_start_time_data",
       "type": "TimeOfDay",
       "purpose": "The time when dark theme is scheduled to turn on",
       "parameters": [],
@@ -2577,7 +2577,7 @@
     },
     {
       "screenKey": "api_device_model",
-      "prefKey": "manufactured_year",
+      "prefKey": "prf_manufactured_year_data",
       "type": "Year",
       "purpose": "The year the device was manufactured.",
       "parameters": [],
@@ -2590,7 +2590,7 @@
     },
     {
       "screenKey": "api_device_model",
-      "prefKey": "serial_number",
+      "prefKey": "prf_serial_number_data",
       "type": "AnyString",
       "purpose": "The unique serial number of the device.",
       "parameters": [],
@@ -2605,7 +2605,7 @@
     },
     {
       "screenKey": "api_display_settings_screen",
-      "prefKey": "brightness",
+      "prefKey": "prf_brightness_level",
       "type": "IntInRange:0:100:1",
       "purpose": "The brightness level of the device screen",
       "parameters": [],
@@ -2757,7 +2757,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "prefKey": "build_number",
+      "prefKey": "prf_build_number_data",
       "type": "AnyString",
       "purpose": "The Android build number currently running on the device.",
       "parameters": [],
@@ -2770,7 +2770,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "prefKey": "device_name",
+      "prefKey": "prf_device_name_data",
       "type": "AnyString",
       "purpose": "The current name of the device. Used for identification across services like Bluetooth and Wi-Fi Direct.",
       "parameters": [],
@@ -2799,7 +2799,7 @@
     },
     {
       "screenKey": "api_my_device_info_pref_screen",
-      "prefKey": "uptime",
+      "prefKey": "prf_uptime_data",
       "type": "AnyString",
       "purpose": "How long the device has been running since the last reboot.",
       "parameters": [],
@@ -2812,7 +2812,29 @@
     },
     {
       "screenKey": "api_nfc_and_payment_screen",
-      "prefKey": "require_device_unlock_for_nfc",
+      "prefKey": "prf_nfc_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Enable or disable NFC (Near Field Communication)",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must have near field communication(NFC) capability."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must have near field communication(NFC) capability."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_nfc_and_payment_screen",
+      "prefKey": "prf_secure_nfc_enabled",
       "type": "AnyBoolean",
       "purpose": "Require device to be unlocked to use NFC",
       "parameters": [],
@@ -2831,28 +2853,6 @@
         "preconditions": [
           "The device must have an NFC adapter that supports Secure NFC.",
           "The device must support the require device unlock for NFC payments feature."
-        ]
-      }
-    },
-    {
-      "screenKey": "api_nfc_and_payment_screen",
-      "prefKey": "use_nfc",
-      "type": "AnyBoolean",
-      "purpose": "Enable or disable NFC (Near Field Communication)",
-      "parameters": [],
-      "sensitivity": "RequiresConfirmation",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "The device must have near field communication(NFC) capability."
-        ]
-      },
-      "set": {
-        "permissions": [
-          "android.permission.WRITE_SECURE_SETTINGS"
-        ],
-        "preconditions": [
-          "The device must have near field communication(NFC) capability."
         ]
       }
     },
@@ -2977,7 +2977,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "battery_level",
+      "prefKey": "prf_battery_level_value",
       "type": "IntInRange:0:100:1",
       "purpose": "The current battery level percentage.",
       "parameters": [],
@@ -2992,7 +2992,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "battery_status",
+      "prefKey": "prf_battery_status_value",
       "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.BatteryStatusType",
       "purpose": "The general state of the battery, such as whether it is charging, discharging, full, etc.",
       "parameters": [],
@@ -3007,7 +3007,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "expected_remaining_time",
+      "prefKey": "prf_expected_remaining_time_value",
       "type": "TimeDuration",
       "purpose": "The predicted amount of time the device will stay powered on based on current usage.",
       "parameters": [],
@@ -3023,7 +3023,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "plugged_status",
+      "prefKey": "prf_plugged_status_value",
       "type": "CustomEnum:com.android.settings.fuelgauge.batteryusage.PluggedStatusType",
       "purpose": "The power source type the battery is plugged into, such as a usb charger, wireless charger etc.",
       "parameters": [],
@@ -3039,7 +3039,7 @@
     },
     {
       "screenKey": "api_power_usage_summary_screen",
-      "prefKey": "time_until_done_charging",
+      "prefKey": "prf_time_until_done_charging_value",
       "type": "TimeDuration",
       "purpose": "The estimated remaining time duration until the battery reaches a done charging state.",
       "parameters": [],
@@ -3303,7 +3303,7 @@
     },
     {
       "screenKey": "api_sound_screen",
-      "prefKey": "vibrate_icon",
+      "prefKey": "prf_vibrate_icon_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether a vibration indicator icon appears in the status bar when the device is set to vibrate.",
       "parameters": [],
@@ -3325,7 +3325,7 @@
     },
     {
       "screenKey": "api_tether_settings",
-      "prefKey": "enable_ethernet_tethering",
+      "prefKey": "prf_ethernet_tethering_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether or not Ethernet tethering is enabled",
       "parameters": [],
@@ -3343,7 +3343,7 @@
     },
     {
       "screenKey": "api_tether_settings",
-      "prefKey": "usb_tether_settings",
+      "prefKey": "prf_usb_tethering_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether or not USB tethering is enabled",
       "parameters": [],
@@ -3462,7 +3462,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "prefKey": "battery_info_cycle_count",
+      "prefKey": "prf_battery_info_cycle_count_value",
       "type": "AnyInt",
       "purpose": "Displays the battery charge cycle count.",
       "parameters": [],
@@ -3477,7 +3477,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "prefKey": "battery_info_first_use_date",
+      "prefKey": "prf_battery_info_first_use_date_data",
       "type": "Date",
       "purpose": "Displays the date the battery was first used.",
       "parameters": [],
@@ -3492,7 +3492,7 @@
     },
     {
       "screenKey": "battery_info_screen",
-      "prefKey": "battery_info_manufacture_date",
+      "prefKey": "prf_battery_info_manufacture_date_data",
       "type": "Date",
       "purpose": "Displays the date the battery was manufactured.",
       "parameters": [],
@@ -3646,7 +3646,7 @@
     },
     {
       "screenKey": "double_twist_gesture_screen",
-      "prefKey": "gesture_double_twist",
+      "prefKey": "prf_gesture_double_twist_enabled",
       "type": "AnyBoolean",
       "purpose": "Enables the gesture to switch cameras when in the camera app by twisting the device twice",
       "parameters": [],
@@ -3885,7 +3885,7 @@
     },
     {
       "screenKey": "key_system_region_picker_page",
-      "prefKey": "default_system_language_region_preference",
+      "prefKey": "prf_default_system_language_region_selector",
       "type": "SystemRegionCountryCode",
       "purpose": "The geographical region used by the system to determine regional formatting for dates, times, and measurements.",
       "parameters": [],
@@ -3948,7 +3948,7 @@
     },
     {
       "screenKey": "long_press_power_pref_screen",
-      "prefKey": "gesture_power_menu_long_press_category",
+      "prefKey": "prf_power_button_long_press_selector",
       "type": "CustomEnum:com.android.settings.gestures.LongPressPowerActions",
       "purpose": "Allows users to configure the action performed when the power button is long pressed, such as launching the Assistant or opening the Power Menu",
       "parameters": [],
@@ -3968,7 +3968,7 @@
     },
     {
       "screenKey": "long_press_power_pref_screen",
-      "prefKey": "gesture_power_menu_long_press_for_assist_sensitivity",
+      "prefKey": "prf_power_button_long_press_sensitivity_level",
       "type": "LongPressButtonTime",
       "purpose": "Sets the duration the power button must be held to trigger the assigned long-press action.",
       "parameters": [],
@@ -4035,7 +4035,7 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "prefKey": "content_capture",
+      "prefKey": "prf_content_capture_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether apps can use on-device intelligence to personalize experiences.",
       "parameters": [],
@@ -4057,7 +4057,7 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "prefKey": "privacy_camera_extensions_fallback",
+      "prefKey": "prf_privacy_camera_extensions_fallback_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether software fallback is allowed for camera extensions.",
       "parameters": [],
@@ -4073,7 +4073,7 @@
     },
     {
       "screenKey": "more_security_privacy_settings",
-      "prefKey": "privacy_media_controls_lockscreen",
+      "prefKey": "prf_privacy_media_controls_lockscreen_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether media controls are shown on the lock screen.",
       "parameters": [],
@@ -4199,7 +4199,7 @@
     },
     {
       "screenKey": "notification_cooldown_screen",
-      "prefKey": "polite_notification_global_pref",
+      "prefKey": "prf_polite_notification_enabled",
       "type": "AnyBoolean",
       "purpose": "Enable the notification cooldown feature to reduce the volume of successive notifications",
       "parameters": [],
@@ -4293,7 +4293,7 @@
     },
     {
       "screenKey": "pickup_gesture_screen",
-      "prefKey": "gesture_pick_up",
+      "prefKey": "prf_gesture_pick_up_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the screen should automatically wake or show the ambient display when the device is physically lifted",
       "parameters": [],
@@ -4451,7 +4451,7 @@
     },
     {
       "screenKey": "regional_preference_first_day_of_week",
-      "prefKey": "first_day_of_week_item_preference",
+      "prefKey": "prf_first_day_of_week_selector",
       "type": "CustomEnum:com.android.settings.regionalpreferences.FirstDayOfWeekApiFirstScreen.FirstDayOfWeekOptions",
       "purpose": "The day considered the first day of the week",
       "parameters": [],
@@ -4510,7 +4510,7 @@
     },
     {
       "screenKey": "regional_preference_temperature",
-      "prefKey": "temperature_unit_preference",
+      "prefKey": "prf_temperature_unit_selector",
       "type": "CustomEnum:com.android.settings.regionalpreferences.TemperatureUnitApiFirstScreen.TemperatureUnitOptions",
       "purpose": "The preferred unit of measurement for temperature",
       "parameters": [],
@@ -4685,7 +4685,7 @@
     },
     {
       "screenKey": "spatial_audio_screen",
-      "prefKey": "spatial_audio",
+      "prefKey": "prf_spatial_audio_enabled",
       "type": "AnyBoolean",
       "purpose": "Enables spatial audio on the device's built-in speakers for a more immersive sound experience",
       "parameters": [],
@@ -4707,7 +4707,7 @@
     },
     {
       "screenKey": "spatial_audio_screen",
-      "prefKey": "spatial_audio_wired_headphones",
+      "prefKey": "prf_spatial_audio_wired_headphones_enabled",
       "type": "AnyBoolean",
       "purpose": "Enable spatial audio on connected wired headphones for a more immersive sound experience",
       "parameters": [],
@@ -4875,7 +4875,7 @@
     },
     {
       "screenKey": "tap_screen_gesture",
-      "prefKey": "gesture_tap",
+      "prefKey": "prf_gesture_tap_screen_enabled",
       "type": "AnyBoolean",
       "purpose": "Enables the gesture to check device's time, notifications, and other info by tapping the device screen.",
       "parameters": [],
@@ -5069,63 +5069,33 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "prefKey": "edit_user_name",
-      "type": "AnyString",
-      "purpose": "Updates a name for a user.",
-      "parameters": [],
-      "sensitivity": "DoNotExpose",
-      "get": {
-        "permissions": [
-          "android.permission.CREATE_USERS",
-          "android.permission.GET_ACCOUNTS_PRIVILEGED",
-          "android.permission.MANAGE_USERS",
-          "android.permission.QUERY_USERS"
-        ],
-        "preconditions": [
-          "Requires multiuser configuration to be enabled."
-        ]
-      },
-      "set": {
-        "permissions": [
-          "android.permission.MANAGE_USERS"
-        ],
-        "preconditions": [
-          "Only full users who are not guests can modify their user name.",
-          "Requires multiuser configuration to be enabled."
-        ]
-      }
-    },
-    {
-      "screenKey": "user_settings_screen",
-      "prefKey": "enable_guest_calling",
+      "prefKey": "prf_add_users_when_locked_enabled",
       "type": "AnyBoolean",
-      "purpose": "Controls whether the guest user can make calls and access call history.",
+      "purpose": "Set whether new users can be added from the lock screen, without authentication.",
       "parameters": [],
-      "sensitivity": "DeepLinkOnly",
+      "sensitivity": "RequiresConfirmation",
       "get": {
-        "permissions": [
-          "android.permission.MANAGE_USERS"
-        ],
+        "permissions": [],
         "preconditions": [
+          "Adding users must not be restricted by work policy.",
           "Requires multiuser configuration to be enabled.",
           "The current user must be an administrator.",
-          "The device must support telephony features."
+          "The device configuration must allow adding users from the lock screen."
         ]
       },
       "set": {
-        "permissions": [
-          "android.permission.MANAGE_USERS"
-        ],
+        "permissions": [],
         "preconditions": [
+          "Adding users must not be restricted by work policy.",
           "Requires multiuser configuration to be enabled.",
           "The current user must be an administrator.",
-          "The device must support telephony features."
+          "The device configuration must allow adding users from the lock screen."
         ]
       }
     },
     {
       "screenKey": "user_settings_screen",
-      "prefKey": "multiple_users_main_switch",
+      "prefKey": "prf_allow_user_switch_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether user switching is enabled. If it is disabled, then the UI for user switching gets hidden as well.",
       "parameters": [],
@@ -5158,7 +5128,63 @@
     },
     {
       "screenKey": "user_settings_screen",
-      "prefKey": "remove_guest_on_exit",
+      "prefKey": "prf_edit_user_name_data",
+      "type": "AnyString",
+      "purpose": "Updates a name for a user.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [
+          "android.permission.CREATE_USERS",
+          "android.permission.GET_ACCOUNTS_PRIVILEGED",
+          "android.permission.MANAGE_USERS",
+          "android.permission.QUERY_USERS"
+        ],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "Only full users who are not guests can modify their user name.",
+          "Requires multiuser configuration to be enabled."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "prf_guest_calling_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether the guest user can make calls and access call history.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "get": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device must support telephony features."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.MANAGE_USERS"
+        ],
+        "preconditions": [
+          "Requires multiuser configuration to be enabled.",
+          "The current user must be an administrator.",
+          "The device must support telephony features."
+        ]
+      }
+    },
+    {
+      "screenKey": "user_settings_screen",
+      "prefKey": "prf_remove_guest_on_exit_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether the guest user is removed after it is exited. If true, a user is deleted; if false, then it is saved and can be accessed again.",
       "parameters": [],
@@ -5177,32 +5203,6 @@
           "Requires multiuser configuration to be enabled.",
           "The current user must be an administrator.",
           "The device must support changing the guest user's ephemeral state."
-        ]
-      }
-    },
-    {
-      "screenKey": "user_settings_screen",
-      "prefKey": "user_settings_add_users_when_locked",
-      "type": "AnyBoolean",
-      "purpose": "Set whether new users can be added from the lock screen, without authentication.",
-      "parameters": [],
-      "sensitivity": "RequiresConfirmation",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "Adding users must not be restricted by work policy.",
-          "Requires multiuser configuration to be enabled.",
-          "The current user must be an administrator.",
-          "The device configuration must allow adding users from the lock screen."
-        ]
-      },
-      "set": {
-        "permissions": [],
-        "preconditions": [
-          "Adding users must not be restricted by work policy.",
-          "Requires multiuser configuration to be enabled.",
-          "The current user must be an administrator.",
-          "The device configuration must allow adding users from the lock screen."
         ]
       }
     },

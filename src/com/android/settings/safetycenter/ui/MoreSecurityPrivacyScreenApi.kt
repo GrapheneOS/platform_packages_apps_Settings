@@ -50,7 +50,7 @@ class MoreSecurityPrivacyScreenApi :
 
         // Show media on lock screen
         preference(
-            key = "privacy_media_controls_lockscreen",
+            key = "prf_privacy_media_controls_lockscreen_enabled",
             purpose = R.string.privacy_media_controls_lockscreen_purpose,
             type = AnyBoolean,
         ) {
@@ -78,7 +78,7 @@ class MoreSecurityPrivacyScreenApi :
 
         // Allow camera software extensions
         preference(
-            key = "privacy_camera_extensions_fallback",
+            key = "prf_privacy_camera_extensions_fallback_enabled",
             purpose = R.string.privacy_camera_extensions_fallback_purpose,
             type = AnyBoolean,
         ) {
@@ -106,7 +106,7 @@ class MoreSecurityPrivacyScreenApi :
 
         // Personalize using app data (Content Capture)
         preference(
-            key = "content_capture",
+            key = "prf_content_capture_enabled",
             purpose = R.string.content_capture_purpose,
             type = AnyBoolean,
         ) {

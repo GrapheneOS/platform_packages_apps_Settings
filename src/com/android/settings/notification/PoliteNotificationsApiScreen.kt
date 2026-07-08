@@ -68,7 +68,7 @@ class PoliteNotificationsApiScreen :
 
     companion object {
         const val KEY = "notification_cooldown_screen"
-        internal const val MAIN_SWITCH_KEY = "polite_notification_global_pref"
+        internal const val MAIN_SWITCH_KEY = "prf_polite_notification_enabled"
         internal const val ON = 1
         internal const val OFF = 0
     }
