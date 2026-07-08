@@ -92,7 +92,7 @@ class WifiPrivacyScreenApi :
         const val KEY = "wifi_privacy_screen"
         const val PARAMETER_KEY = "PARAMETER_KEY"
 
-        const val SEND_DEVICES_NAME_SWITCH_KEY = "wifi_privacy_send_device_name_switch"
+        const val SEND_DEVICES_NAME_SWITCH_KEY = "prf_wifi_privacy_send_device_name_enabled"
         private val SEND_DEVICES_NAME_PURPOSE = R.string.wifi_privacy_send_device_name_purpose
         private val SEND_DEVICES_NAME_READ_PERMISSIONS =
             anyOf(

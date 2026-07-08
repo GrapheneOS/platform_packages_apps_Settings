@@ -119,7 +119,7 @@ class AppInfoScreenApiFirst :
         }
 
         preference(
-            key = "unused_apps_switch",
+            key = "prf_unused_apps_enabled",
             purpose = R.string.installed_app_detail_unused_apps_switch_purpose,
             type = AnyBoolean,
             appliesTo = PreferenceTarget.USER(canManage = ManagementScope.PROFILE_GROUP),

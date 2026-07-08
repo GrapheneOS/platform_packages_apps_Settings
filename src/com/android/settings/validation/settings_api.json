@@ -1858,7 +1858,7 @@
     },
     {
       "screenKey": "api_app_data_usage_screen",
-      "prefKey": "app_background_data_switch",
+      "prefKey": "prf_app_background_data_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the app can use mobile data in the background",
       "parameters": [
@@ -1881,7 +1881,7 @@
     },
     {
       "screenKey": "api_app_data_usage_screen",
-      "prefKey": "app_unrestricted_mobile_data_usage_switch",
+      "prefKey": "prf_app_unrestricted_mobile_data_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the app can use mobile data without restrictions when Data Saver is on",
       "parameters": [
@@ -1908,7 +1908,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "app_size",
+      "prefKey": "prf_app_size_value",
       "type": "AnyInt",
       "purpose": "The size of the application's core code and executable files).",
       "parameters": [
@@ -1928,7 +1928,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "cache_size",
+      "prefKey": "prf_cache_size_value",
       "type": "AnyInt",
       "purpose": "The size of the temporary cache files created by the application.",
       "parameters": [
@@ -1948,7 +1948,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "data_size",
+      "prefKey": "prf_data_size_value",
       "type": "AnyInt",
       "purpose": "The size of the user data and settings stored by the application.",
       "parameters": [
@@ -1968,7 +1968,7 @@
     },
     {
       "screenKey": "api_app_storage_settings",
-      "prefKey": "total_size",
+      "prefKey": "prf_total_size_value",
       "type": "AnyInt",
       "purpose": "The total storage space consumed by the application (including code, data, and cache).",
       "parameters": [
@@ -2025,7 +2025,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "data_limit_summary",
+      "prefKey": "prf_data_limit_data",
       "type": "AnyString",
       "purpose": "Summary of the current data limit.",
       "parameters": [
@@ -2047,7 +2047,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "data_limit_switch",
+      "prefKey": "prf_data_limit_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to enable mobile data usage limits.",
       "parameters": [
@@ -2074,29 +2074,7 @@
     },
     {
       "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "data_warning_limit",
-      "type": "AnyString",
-      "purpose": "Summary of the current data warning limit.",
-      "parameters": [
-        {
-          "name": "android.provider.extra.SUB_ID",
-          "type": "SubscriptionId_ActiveOnly",
-          "purpose": "The subscription ID",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [
-          "android.permission.READ_PHONE_STATE"
-        ],
-        "preconditions": []
-      },
-      "set": null
-    },
-    {
-      "screenKey": "api_billing_preference_catalyst",
-      "prefKey": "data_warning_switch",
+      "prefKey": "prf_data_warning_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to enable mobile data usage warnings when approaching the set limit.",
       "parameters": [
@@ -2120,6 +2098,28 @@
         ],
         "preconditions": []
       }
+    },
+    {
+      "screenKey": "api_billing_preference_catalyst",
+      "prefKey": "prf_data_warning_limit_data",
+      "type": "AnyString",
+      "purpose": "Summary of the current data warning limit.",
+      "parameters": [
+        {
+          "name": "android.provider.extra.SUB_ID",
+          "type": "SubscriptionId_ActiveOnly",
+          "purpose": "The subscription ID",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.READ_PHONE_STATE"
+        ],
+        "preconditions": []
+      },
+      "set": null
     },
     {
       "screenKey": "api_bluetooth_switchbar_screen",
@@ -2655,7 +2655,7 @@
     },
     {
       "screenKey": "api_installed_app_detail_settings_screen",
-      "prefKey": "unused_apps_switch",
+      "prefKey": "prf_unused_apps_enabled",
       "type": "AnyBoolean",
       "purpose": "If enabled, will remove permissions, delete temporary files, stop notifications, and archive the app if it is unused for an extended period of time.",
       "parameters": [
@@ -2701,7 +2701,7 @@
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
-      "prefKey": "auto_data_switch",
+      "prefKey": "prf_auto_data_enabled",
       "type": "AnyBoolean",
       "purpose": "If enabled, the device will automatically switch to this SIM for mobile data if your primary network loses coverage, ensuring you stay connected without interruption.",
       "parameters": [
@@ -2728,7 +2728,7 @@
     },
     {
       "screenKey": "api_mobile_network_pref_screen",
-      "prefKey": "button_roaming_key",
+      "prefKey": "prf_data_roaming_enabled",
       "type": "AnyBoolean",
       "purpose": "If enabled, allows the device to connect to data services when roaming outside your primary network area.",
       "parameters": [
@@ -3408,34 +3408,7 @@
     },
     {
       "screenKey": "app_notifications",
-      "prefKey": "notification_dot",
-      "type": "AnyBoolean",
-      "purpose": "Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.",
-      "parameters": [
-        {
-          "name": "package",
-          "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package to configure.",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "This device must support notification badging."
-        ]
-      },
-      "set": {
-        "permissions": [],
-        "preconditions": [
-          "This device must support notification badging."
-        ]
-      }
-    },
-    {
-      "screenKey": "app_notifications",
-      "prefKey": "permission_toggle",
+      "prefKey": "prf_allow_app_notification_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether the app is allowed to post notifications.",
       "parameters": [
@@ -3458,6 +3431,33 @@
           "android.permission.STATUS_BAR_SERVICE"
         ],
         "preconditions": []
+      }
+    },
+    {
+      "screenKey": "app_notifications",
+      "prefKey": "prf_notification_dot_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether a dot will be shown over the app icon in the home screen if the app has posted notifications.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:non-system",
+          "purpose": "The package to configure.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support notification badging."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "This device must support notification badging."
+        ]
       }
     },
     {
@@ -3858,7 +3858,7 @@
     },
     {
       "screenKey": "key_app_language_picker_page",
-      "prefKey": "app_language_picker_preference",
+      "prefKey": "prf_app_language_selector",
       "type": "GeneratedType:app_locale_picker_description",
       "purpose": "Set the language for the selected app",
       "parameters": [
@@ -3901,7 +3901,7 @@
     },
     {
       "screenKey": "keyboard_settings_screen",
-      "prefKey": "ime_switcher_button_in_navbar_enabled",
+      "prefKey": "prf_ime_switcher_button_in_navbar_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows users to show or hide the input method switcher button in the navigation bar.",
       "parameters": [],
@@ -3917,7 +3917,7 @@
     },
     {
       "screenKey": "launch_by_default",
-      "prefKey": "app_launch_mode_selector",
+      "prefKey": "prf_app_launch_mode_selector",
       "type": "CustomEnum:com.android.settings.applications.intentpicker.AppLaunchMode",
       "purpose": "The app launch mode, either open in app or open in browser",
       "parameters": [
@@ -4342,7 +4342,7 @@
     },
     {
       "screenKey": "print_service_settings",
-      "prefKey": "print_service_switch",
+      "prefKey": "prf_print_service_enabled",
       "type": "AnyBoolean",
       "purpose": "Enable or disable the print service.",
       "parameters": [
@@ -4897,7 +4897,7 @@
     },
     {
       "screenKey": "terms_of_address",
-      "prefKey": "terms_of_address_preference",
+      "prefKey": "prf_terms_of_address_selector",
       "type": "GeneratedType:default_system_grammatical_gender_description",
       "purpose": "Set how you’re addressed",
       "parameters": [],
@@ -4991,7 +4991,7 @@
     },
     {
       "screenKey": "user_details_settings_screen",
-      "prefKey": "enable_calling",
+      "prefKey": "prf_user_calling_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether selected user can make calls.",
       "parameters": [
@@ -5029,7 +5029,7 @@
     },
     {
       "screenKey": "user_details_settings_screen",
-      "prefKey": "user_grant_admin",
+      "prefKey": "prf_user_grant_admin_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether selected user is an admin.",
       "parameters": [
@@ -5231,7 +5231,7 @@
     },
     {
       "screenKey": "wifi_privacy_screen",
-      "prefKey": "wifi_privacy_send_device_name_switch",
+      "prefKey": "prf_wifi_privacy_send_device_name_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to send the device name to the Wi-Fi network",
       "parameters": [
@@ -5263,7 +5263,34 @@
     },
     {
       "screenKey": "zen_mode_calls_screen",
-      "prefKey": "zen_mode_repeat_callers",
+      "prefKey": "prf_zen_mode_allowed_calls_selector",
+      "type": "CustomEnum:com.android.settings.notification.modes.CallerType",
+      "purpose": "Which callers (e.g. only contacts, anyone, etc) are allowed to break through while the mode is active.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_calls_screen",
+      "prefKey": "prf_zen_mode_repeat_callers_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether repeat callers (i.e. the same person calling again within a time window) are allowed to break through while the mode is active.",
       "parameters": [
@@ -5290,35 +5317,8 @@
       }
     },
     {
-      "screenKey": "zen_mode_calls_screen",
-      "prefKey": "zen_mode_settings_category_calls",
-      "type": "CustomEnum:com.android.settings.notification.modes.CallerType",
-      "purpose": "Which callers (e.g. only contacts, anyone, etc) are allowed to break through while the mode is active.",
-      "parameters": [
-        {
-          "name": "MODE_NAME",
-          "type": "ZenModes",
-          "purpose": "The mode to be managed.",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
-        ]
-      },
-      "set": {
-        "permissions": [],
-        "preconditions": [
-          "In order to edit the set of calls that can interrupt, the mode must be enabled, and not be set up to allow all interruptions"
-        ]
-      }
-    },
-    {
       "screenKey": "zen_mode_display_settings_screen",
-      "prefKey": "modes_effect_dark_theme",
+      "prefKey": "prf_modes_effect_dark_theme_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the device will use Dark Theme while the mode is active.",
       "parameters": [
@@ -5345,7 +5345,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "prefKey": "modes_effect_dim_wallpaper",
+      "prefKey": "prf_modes_effect_dim_wallpaper_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the launcher and lock-screen wallpapers will be dimmed while the mode is active.",
       "parameters": [
@@ -5372,7 +5372,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "prefKey": "modes_effect_grayscale",
+      "prefKey": "prf_modes_effect_grayscale_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the screen content will be displayed in grayscale instead of full color while the mode is active.",
       "parameters": [
@@ -5399,7 +5399,7 @@
     },
     {
       "screenKey": "zen_mode_display_settings_screen",
-      "prefKey": "modes_effect_keep_screen_dark",
+      "prefKey": "prf_modes_effect_keep_screen_dark_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the always-on display will be temporarily suppressed while the mode is active.",
       "parameters": [
@@ -5426,9 +5426,9 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "prefKey": "zen_effect_ambient",
+      "prefKey": "prf_zen_mode_pop_up_notifications_enabled",
       "type": "AnyBoolean",
-      "purpose": "Whether filtered notifications are prevented from waking the device when the screen is off.",
+      "purpose": "Whether filtered notifications are prevented from \"popping up\" when the device is in use.",
       "parameters": [
         {
           "name": "MODE_NAME",
@@ -5453,34 +5453,7 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "prefKey": "zen_effect_intent",
-      "type": "AnyBoolean",
-      "purpose": "Whether filtered notifications are prevented from turning on the screen when it is off.",
-      "parameters": [
-        {
-          "name": "MODE_NAME",
-          "type": "ZenModes",
-          "purpose": "The mode to be managed.",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
-        ]
-      },
-      "set": {
-        "permissions": [],
-        "preconditions": [
-          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
-        ]
-      }
-    },
-    {
-      "screenKey": "zen_mode_notification_visibility_screen",
-      "prefKey": "zen_effect_list",
+      "prefKey": "prf_zen_mode_show_in_list_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether filtered notifications are hidden in the notification list, when the user opens the shade.",
       "parameters": [
@@ -5507,9 +5480,36 @@
     },
     {
       "screenKey": "zen_mode_notification_visibility_screen",
-      "prefKey": "zen_effect_peek",
+      "prefKey": "prf_zen_mode_turn_on_screen_enabled",
       "type": "AnyBoolean",
-      "purpose": "Whether filtered notifications are prevented from \"popping up\" when the device is in use.",
+      "purpose": "Whether filtered notifications are prevented from turning on the screen when it is off.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "In order to configure the behavior for filtered notifications the mode must be enabled, and not be set up to allow all interruptions"
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_notification_visibility_screen",
+      "prefKey": "prf_zen_mode_wake_for_notifications_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether filtered notifications are prevented from waking the device when the screen is off.",
       "parameters": [
         {
           "name": "MODE_NAME",
@@ -5534,7 +5534,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "prefKey": "modes_category_alarm",
+      "prefKey": "prf_zen_mode_alarm_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether alarm sounds are allowed while the mode is active.",
       "parameters": [
@@ -5561,7 +5561,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "prefKey": "modes_category_events",
+      "prefKey": "prf_zen_mode_calendar_events_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether interruptions from calendar event notifications are allowed while the mode is active.",
       "parameters": [
@@ -5588,7 +5588,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "prefKey": "modes_category_media",
+      "prefKey": "prf_zen_mode_media_sounds_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether media sounds (e.g. games, music and video playback, etc.) are allowed while the mode is active.",
       "parameters": [
@@ -5615,7 +5615,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "prefKey": "modes_category_reminders",
+      "prefKey": "prf_zen_mode_reminders_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether interruptions from reminder notifications are allowed while the mode is active.",
       "parameters": [
@@ -5642,7 +5642,7 @@
     },
     {
       "screenKey": "zen_mode_other_interruptions_screen",
-      "prefKey": "modes_category_system",
+      "prefKey": "prf_zen_mode_system_sounds_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether system sounds (e.g. touch sounds from the keyboard and buttons) are allowed while the mode is active.",
       "parameters": [
@@ -5669,32 +5669,7 @@
     },
     {
       "screenKey": "zen_mode_screen",
-      "prefKey": "is_active",
-      "type": "AnyBoolean",
-      "purpose": "Whether the mode is currently active. When active, a mode's interruption filters and other effects are being applied.",
-      "parameters": [
-        {
-          "name": "MODE_NAME",
-          "type": "ZenModes",
-          "purpose": "The mode to be managed.",
-          "required": true
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": []
-      },
-      "set": {
-        "permissions": [],
-        "preconditions": [
-          "To be activated, a mode must be enabled. Moreover, not all modes can be activated manually, but any active mode can be deactivated"
-        ]
-      }
-    },
-    {
-      "screenKey": "zen_mode_screen",
-      "prefKey": "mode_manual_duration",
+      "prefKey": "prf_dnd_duration_selector",
       "type": "CustomEnum:com.android.settings.notification.modes.DurationType",
       "purpose": "(Only supported in Do Not Disturb mode) The specific duration for Do Not Disturb mode to be active.",
       "parameters": [
@@ -5718,6 +5693,31 @@
         ],
         "preconditions": [
           "This setting is specific to the Do Not Disturb mode and cannot be configured for any other modes."
+        ]
+      }
+    },
+    {
+      "screenKey": "zen_mode_screen",
+      "prefKey": "prf_zen_mode_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether the mode is currently active. When active, a mode's interruption filters and other effects are being applied.",
+      "parameters": [
+        {
+          "name": "MODE_NAME",
+          "type": "ZenModes",
+          "purpose": "The mode to be managed.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "To be activated, a mode must be enabled. Moreover, not all modes can be activated manually, but any active mode can be deactivated"
         ]
       }
     }

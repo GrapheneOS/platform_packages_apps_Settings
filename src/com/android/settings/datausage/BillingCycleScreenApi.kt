@@ -141,10 +141,10 @@ class BillingCycleScreenApi :
         private const val TAG = "BillingCycleScreenApi"
         const val KEY = "api_billing_preference_catalyst"
         const val PARAM_KEY = Settings.EXTRA_SUB_ID
-        const val DATA_WARNING_SWITCH_KEY = "data_warning_switch"
-        const val DATA_WARNING_LIMIT_KEY = "data_warning_limit"
-        const val DATA_LIMIT_SWITCH_KEY = "data_limit_switch"
-        const val DATA_LIMIT_SUMMARY_KEY = "data_limit_summary"
+        const val DATA_WARNING_SWITCH_KEY = "prf_data_warning_enabled"
+        const val DATA_WARNING_LIMIT_KEY = "prf_data_warning_limit_data"
+        const val DATA_LIMIT_SWITCH_KEY = "prf_data_limit_enabled"
+        const val DATA_LIMIT_SUMMARY_KEY = "prf_data_limit_data"
         val SUBSCRIBER_ID_PERMISSIONS = allOf(Manifest.permission.READ_PHONE_STATE)
     }
 }
