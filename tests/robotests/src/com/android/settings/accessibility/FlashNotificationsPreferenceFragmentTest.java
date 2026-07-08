@@ -18,17 +18,12 @@ package com.android.settings.accessibility;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.verify;
-
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.R;
-import com.android.settingslib.core.AbstractPreferenceController;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -56,9 +51,9 @@ public class FlashNotificationsPreferenceFragmentTest {
     }
 
     @Test
-    public void getPreferenceScreenResId_isFlashNotificationsSettings() {
+    public void getPreferenceScreenResId_isZero() {
         assertThat(mFragment.getPreferenceScreenResId())
-                .isEqualTo(R.xml.flash_notifications_settings);
+                .isEqualTo(0);
     }
 
     @Test
@@ -73,32 +68,8 @@ public class FlashNotificationsPreferenceFragmentTest {
     }
 
     @Test
-    public void onAttach_attachedTheTestFragment() {
-        ScreenFlashNotificationPreferenceController controller = mock(
-                ScreenFlashNotificationPreferenceController.class);
-        TestFlashNotificationsPreferenceFragment testFragment =
-                new TestFlashNotificationsPreferenceFragment(controller);
-        testFragment.onAttach(mContext);
-        verify(controller).setParentFragment(eq(testFragment));
-    }
-
-    @Test
     public void getHelpResource_isExpectedResource() {
         assertThat(mFragment.getHelpResource())
                 .isEqualTo(R.string.help_url_flash_notifications);
-    }
-
-    static class TestFlashNotificationsPreferenceFragment extends
-            FlashNotificationsPreferenceFragment {
-        final AbstractPreferenceController mController;
-
-        TestFlashNotificationsPreferenceFragment(AbstractPreferenceController controller) {
-            mController = controller;
-        }
-
-        @Override
-        protected <T extends AbstractPreferenceController> T use(Class<T> clazz) {
-            return (T) mController;
-        }
     }
 }

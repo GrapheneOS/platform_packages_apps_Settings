@@ -16,23 +16,24 @@
 
 package com.android.settings.accessibility.flashnotifications.ui
 
+import android.content.Context
 import android.util.FeatureFlagUtils
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.accessibility.FlashNotificationsUtil
 import com.android.settings.accessibility.ShadowFlashNotificationsUtils
 import com.android.settings.accessibility.ShadowFlashNotificationsUtils.setFlashNotificationsState
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.google.common.truth.Truth.assertThat
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
 
+@RunWith(AndroidJUnit4::class)
 @Config(shadows = [ShadowFlashNotificationsUtils::class])
-class FlashNotificationsScreenTest : SettingsCatalystTestCase() {
-    override val preferenceScreenCreator = FlashNotificationsScreen()
-    override val flagName: String = Flags.FLAG_CATALYST_FLASH_NOTIFICATIONS
-
-    @Test override fun migration() {}
+class FlashNotificationsScreenTest {
+    private val appContext = ApplicationProvider.getApplicationContext<Context>()
+    private val preferenceScreenCreator = FlashNotificationsScreen()
 
     @Test
     fun isAvailable_flashNotificationNotSupported_returnFalse() {
