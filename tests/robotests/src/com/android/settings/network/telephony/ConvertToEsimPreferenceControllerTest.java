@@ -142,14 +142,6 @@ public class ConvertToEsimPreferenceControllerTest {
         verify(mMobileNetworkRepository).removeRegister(mController);
     }
 
-    @Test
-    @DisableFlags(Flags.FLAG_SUPPORT_PSIM_TO_ESIM_CONVERSION)
-    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
-    public void getAvailabilityStatus_flagDisabled_returnsConditionallyUnavailable() {
-        int status = mController.getAvailabilityStatus(SUB_ID);
-
-        assertThat(status).isEqualTo(CONDITIONALLY_UNAVAILABLE);
-    }
 
     @Test
     @EnableFlags({

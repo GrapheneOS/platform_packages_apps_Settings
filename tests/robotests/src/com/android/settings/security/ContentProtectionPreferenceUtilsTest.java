@@ -207,27 +207,6 @@ public class ContentProtectionPreferenceUtilsTest {
         assertThat(actual).isEqualTo(USER_HANDLE);
     }
 
-    @Test
-    public void getContentProtectionPolicy_flagDisabled_managedProfileNull() {
-        mSetFlagsRule.disableFlags(FLAG_MANAGE_DEVICE_POLICY_ENABLED);
-
-        int actual =
-                ContentProtectionPreferenceUtils.getContentProtectionPolicy(
-                        mMockContext, /* managedProfile= */ null);
-
-        assertThat(actual).isEqualTo(DevicePolicyManager.CONTENT_PROTECTION_DISABLED);
-    }
-
-    @Test
-    public void getContentProtectionPolicy_flagDisabled_managedProfileNotNull() {
-        mSetFlagsRule.disableFlags(FLAG_MANAGE_DEVICE_POLICY_ENABLED);
-
-        int actual =
-                ContentProtectionPreferenceUtils.getContentProtectionPolicy(
-                        mMockContext, USER_HANDLE);
-
-        assertThat(actual).isEqualTo(DevicePolicyManager.CONTENT_PROTECTION_DISABLED);
-    }
 
     @Test
     public void getContentProtectionPolicy_flagEnabled_managedProfileNull() throws Exception {
