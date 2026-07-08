@@ -39,7 +39,7 @@ class TextToSpeechApiScreen :
         flag { Flags.catalystMigration26q2() }
 
         preference(
-            key = "tts_default_rate",
+            key = "prf_tts_speech_rate_level",
             purpose = R.string.text_to_speech_rate_purpose,
             type = IntInRange(min = 10, max = 600),
         ) {
@@ -63,7 +63,7 @@ class TextToSpeechApiScreen :
         }
 
         preference(
-            key = "tts_default_pitch",
+            key = "prf_tts_pitch_rate_level",
             purpose = R.string.text_to_speech_pitch_purpose,
             type = IntInRange(min = 25, max = 400),
         ) {

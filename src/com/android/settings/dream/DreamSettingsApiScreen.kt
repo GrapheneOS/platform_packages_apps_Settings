@@ -172,8 +172,8 @@ class DreamSettingsApiScreen :
 
     companion object {
         const val KEY = "api_screensaver"
-        const val PREF_KEY_WHEN_TO_DREAM = "when_to_start"
-        const val PREF_KEY_LOW_LIGHT_MODE = "low_light_mode"
+        const val PREF_KEY_WHEN_TO_DREAM = "prf_screen_saver_when_to_start_selector"
+        const val PREF_KEY_LOW_LIGHT_MODE = "prf_screen_saver_low_light_mode_enabled"
     }
 }
 // LINT.ThenChange(DreamSettings.java)

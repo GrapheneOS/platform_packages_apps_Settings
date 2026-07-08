@@ -88,7 +88,7 @@ class ColorModeApiScreen :
 
     companion object {
         const val KEY = "api_color_mode_settings"
-        const val COLOR_MODE_KEY = "color_mode"
+        const val COLOR_MODE_KEY = "prf_color_mode_selector"
 
         private val Context.colorDisplayManager: ColorDisplayManager
             get() = getSystemService(ColorDisplayManager::class.java)!!

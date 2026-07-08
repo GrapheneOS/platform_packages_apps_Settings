@@ -42,7 +42,7 @@ class GestureNavigationSettingsApiScreen :
         flag { Flags.catalystMigration26q3() }
 
         preference(
-            key = "assistant_gesture_corner_swipe",
+            key = "prf_swipe_corner_for_assistant_enabled",
             type = AnyBoolean,
             purpose = R.string.use_assistant_gesture_corner_swipe_purpose,
         ) {
@@ -65,7 +65,7 @@ class GestureNavigationSettingsApiScreen :
         }
 
         preference(
-            key = "gesture_left_back_sensitivity",
+            key = "prf_gesture_left_back_sensitivity_level",
             type = IntInRange(min = 0, max = 2),
             purpose = R.string.use_gesture_left_back_sensitivity_purpose,
         ) {
@@ -93,7 +93,7 @@ class GestureNavigationSettingsApiScreen :
         }
 
         preference(
-            key = "gesture_right_back_sensitivity",
+            key = "prf_gesture_right_back_sensitivity_level",
             type = IntInRange(min = 0, max = 2),
             purpose = R.string.use_gesture_right_back_sensitivity_purpose,
         ) {

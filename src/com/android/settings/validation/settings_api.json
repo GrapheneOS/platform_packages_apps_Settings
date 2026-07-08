@@ -2183,7 +2183,7 @@
     },
     {
       "screenKey": "api_color_mode_settings",
-      "prefKey": "color_mode",
+      "prefKey": "prf_color_mode_selector",
       "type": "GeneratedType:color_mode_options_purpose",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
@@ -2203,7 +2203,7 @@
     },
     {
       "screenKey": "api_configure_network_settings",
-      "prefKey": "wifi_allow_wep_networks",
+      "prefKey": "prf_allow_wep_networks_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows the device to connect to legacy Wi-Fi networks using the insecure WEP security protocol.",
       "parameters": [],
@@ -2230,7 +2230,7 @@
     },
     {
       "screenKey": "api_configure_network_settings",
-      "prefKey": "wifi_notify_open_networks",
+      "prefKey": "prf_notify_open_networks_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether or not to show a notification when a high-quality public Wi-Fi network is available.",
       "parameters": [],
@@ -2364,7 +2364,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "24_hour",
+      "prefKey": "prf_24_hour_data",
       "type": "GeneratedType:time_format_type_description",
       "purpose": "Sets the time display format.",
       "parameters": [],
@@ -2382,7 +2382,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "auto_time",
+      "prefKey": "prf_auto_time_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls the user's ability to automatically set the date and time based on network and wireless signals.",
       "parameters": [],
@@ -2402,7 +2402,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "auto_zone",
+      "prefKey": "prf_auto_zone_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls the user's ability to automatically set the time zone based on network and wireless signals.",
       "parameters": [],
@@ -2422,7 +2422,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "date",
+      "prefKey": "prf_date_data",
       "type": "Date",
       "purpose": "Allows users to get and manually set the current date.",
       "parameters": [],
@@ -2444,7 +2444,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "location_time_zone_detection",
+      "prefKey": "prf_location_time_zone_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to use location for time zone detection.",
       "parameters": [],
@@ -2469,7 +2469,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "time",
+      "prefKey": "prf_time_data",
       "type": "TimeOfDay",
       "purpose": "Allows users to get and manually set the current time.",
       "parameters": [],
@@ -2491,7 +2491,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "time_zone_change_notifications",
+      "prefKey": "prf_time_zone_change_notifications_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to receive a notification when the time zone automatically updates",
       "parameters": [],
@@ -2515,7 +2515,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "time_zone_offset_change_footer",
+      "prefKey": "prf_time_zone_offset_change_data",
       "type": "Date",
       "purpose": "The date of the next scheduled time zone offset transition for the current time zone.",
       "parameters": [],
@@ -2530,7 +2530,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "time_zone_offset_change_notification",
+      "prefKey": "prf_time_zone_offset_change_notification_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to receive a notification when the time zone offset automatically updates",
       "parameters": [],
@@ -2554,7 +2554,7 @@
     },
     {
       "screenKey": "api_date_time_settings",
-      "prefKey": "timezone",
+      "prefKey": "prf_timezone_data",
       "type": "GeneratedType:time_zone_type_description",
       "purpose": "Allows users to manually set the time zone.",
       "parameters": [],
@@ -2685,7 +2685,7 @@
     },
     {
       "screenKey": "api_language_and_region_settings",
-      "prefKey": "default_system_language_preference",
+      "prefKey": "prf_default_system_language_selector",
       "type": "GeneratedType:default_system_language_description",
       "purpose": "The primary language used by the device, apps, and websites.",
       "parameters": [],
@@ -2858,29 +2858,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "night_display_activated",
-      "type": "AnyBoolean",
-      "purpose": "Whether the Night Light feature is enabled. Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
-      "parameters": [],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "The device must support the Night Light feature."
-        ]
-      },
-      "set": {
-        "permissions": [
-          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
-        ],
-        "preconditions": [
-          "The device must support the Night Light feature."
-        ]
-      }
-    },
-    {
-      "screenKey": "api_night_display",
-      "prefKey": "night_display_auto_mode",
+      "prefKey": "prf_night_display_auto_mode_selector",
       "type": "CustomEnum:com.android.settings.display.NightDisplayAutoMode",
       "purpose": "Allows users to manage the automatic activation of the Night Light feature based on sunset and sunrise or a custom schedule. The Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
       "parameters": [],
@@ -2905,7 +2883,29 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "night_display_end_time",
+      "prefKey": "prf_night_display_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether the Night Light feature is enabled. Night Light tints the screen in warmer colors to make it easier to read in dim light and may help users to fall asleep more easily.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support the Night Light feature."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"
+        ],
+        "preconditions": [
+          "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_night_display",
+      "prefKey": "prf_night_display_end_time_data",
       "type": "TimeOfDay",
       "purpose": "Allows users to set the end time for the automatic deactivation of the Night Light feature.",
       "parameters": [],
@@ -2929,7 +2929,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "night_display_start_time",
+      "prefKey": "prf_night_display_start_time_data",
       "type": "TimeOfDay",
       "purpose": "Allows users to set the start time for the automatic activation of the Night Light feature.",
       "parameters": [],
@@ -2953,7 +2953,7 @@
     },
     {
       "screenKey": "api_night_display",
-      "prefKey": "night_display_temperature",
+      "prefKey": "prf_night_display_temperature_level",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows users to adjust the intensity of the night light feature as a percentage. The higher the intensity, the warmer the screen colors will be.",
       "parameters": [],
@@ -3055,7 +3055,7 @@
     },
     {
       "screenKey": "api_screensaver",
-      "prefKey": "low_light_mode",
+      "prefKey": "prf_screen_saver_low_light_mode_enabled",
       "type": "AnyBoolean",
       "purpose": "Low light mode dims the screen brightness and filters blue light to reduce eye strain in low-light environments.",
       "parameters": [],
@@ -3075,7 +3075,7 @@
     },
     {
       "screenKey": "api_screensaver",
-      "prefKey": "when_to_start",
+      "prefKey": "prf_screen_saver_when_to_start_selector",
       "type": "WhenToDream",
       "purpose": "Controls when the screensaver (Dream) is activated, such as while charging, while docked, while upright and charging, or never.",
       "parameters": [],
@@ -3507,7 +3507,7 @@
     },
     {
       "screenKey": "color_contrast_screen",
-      "prefKey": "color_contrast_selector",
+      "prefKey": "prf_color_contrast_selector",
       "type": "CustomEnum:com.android.settings.display.ContrastLevelApiWithRes",
       "purpose": "The contrast level of UI elements on the screen",
       "parameters": [],
@@ -3523,7 +3523,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "prefKey": "notification_assistant",
+      "prefKey": "prf_notification_assistant_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to use a notification assistant to enhance notifications.",
       "parameters": [],
@@ -3543,7 +3543,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "prefKey": "notification_badging",
+      "prefKey": "prf_notification_badging_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to show a dot on app icons when they have notifications.",
       "parameters": [],
@@ -3563,7 +3563,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "prefKey": "show_snooze_options",
+      "prefKey": "prf_show_snooze_options_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to allow snoozing notifications.",
       "parameters": [],
@@ -3579,7 +3579,7 @@
     },
     {
       "screenKey": "configure_notification_settings",
-      "prefKey": "silent_icons",
+      "prefKey": "prf_silent_icons_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to hide silent notifications in the status bar.",
       "parameters": [],
@@ -3599,7 +3599,7 @@
     },
     {
       "screenKey": "content_protection_preference_subpage",
-      "prefKey": "content_protection_preference_user_consent_switch",
+      "prefKey": "prf_user_content_protection_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether scanning for deceptive apps is enabled.",
       "parameters": [],
@@ -3624,7 +3624,7 @@
     },
     {
       "screenKey": "double_tap_screen",
-      "prefKey": "gesture_double_tap_screen",
+      "prefKey": "prf_gesture_double_tap_screen_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the 'double tap to wake' feature is enabled. When enabled, this allows waking the display to check notifications and other information by double-tapping the screen while it is off",
       "parameters": [],
@@ -3669,25 +3669,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "prefKey": "assistant_gesture_corner_swipe",
-      "type": "AnyBoolean",
-      "purpose": "Whether to enable swipe up to invoke assistant.",
-      "parameters": [],
-      "sensitivity": "NoSensitivity",
-      "get": {
-        "permissions": [],
-        "preconditions": []
-      },
-      "set": {
-        "permissions": [
-          "android.permission.WRITE_SECURE_SETTINGS"
-        ],
-        "preconditions": []
-      }
-    },
-    {
-      "screenKey": "gesture_navigation_settings_page",
-      "prefKey": "gesture_left_back_sensitivity",
+      "prefKey": "prf_gesture_left_back_sensitivity_level",
       "type": "IntInRange:0:2:1",
       "purpose": "Back sensitivity level of the left edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and value 2 has the highest sensitivity level.",
       "parameters": [],
@@ -3705,7 +3687,7 @@
     },
     {
       "screenKey": "gesture_navigation_settings_page",
-      "prefKey": "gesture_right_back_sensitivity",
+      "prefKey": "prf_gesture_right_back_sensitivity_level",
       "type": "IntInRange:0:2:1",
       "purpose": "Back sensitivity level of the right edge with normal value 1 in range of 0 to 2. Value 0 has the lowest sensitivity level and 2 has the highest sensitivity level.",
       "parameters": [],
@@ -3722,8 +3704,26 @@
       }
     },
     {
+      "screenKey": "gesture_navigation_settings_page",
+      "prefKey": "prf_swipe_corner_for_assistant_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Whether to enable swipe up to invoke assistant.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "gesture_swipe_down_fingerprint_screen",
-      "prefKey": "gesture_swipe_down_fingerprint",
+      "prefKey": "prf_gesture_swipe_down_fingerprint_enabled",
       "type": "AnyBoolean",
       "purpose": "Enables the gesture of swiping down on the fingerprint sensor to open the notification panel",
       "parameters": [],
@@ -3745,7 +3745,7 @@
     },
     {
       "screenKey": "hdr_brightness_detail",
-      "prefKey": "hdr_brightness_boost_level",
+      "prefKey": "prf_hdr_brightness_boost_level",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows the user to control the High Dynamic Range (HDR) brightness intensity as a percentage to make HDR images and videos dimmer or brighter.",
       "parameters": [],
@@ -3769,7 +3769,7 @@
     },
     {
       "screenKey": "hdr_brightness_detail",
-      "prefKey": "hdr_brightness_enabled",
+      "prefKey": "prf_hdr_brightness_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows the user to enable High Dynamic Range (HDR) images and videos.",
       "parameters": [],
@@ -3992,7 +3992,7 @@
     },
     {
       "screenKey": "managed_profile_settings_screen",
-      "prefKey": "contacts_search",
+      "prefKey": "prf_contacts_search_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether work apps should show up alongside personal apps in the search functionality.",
       "parameters": [],
@@ -4015,7 +4015,7 @@
     },
     {
       "screenKey": "managed_profile_settings_screen",
-      "prefKey": "work_mode",
+      "prefKey": "prf_work_mode_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to pause work apps.",
       "parameters": [],
@@ -4089,7 +4089,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "mouse_keys_acceleration_slider",
+      "prefKey": "prf_mouse_keys_acceleration_level",
       "type": "IntInRange:0:10:1",
       "purpose": "Controls the acceleration of the mouse pointer when moved using the physical keyboard.",
       "parameters": [],
@@ -4111,7 +4111,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "mouse_keys_main_switch",
+      "prefKey": "prf_mouse_keys_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether the mouse keys feature is enabled, allowing the mouse pointer to be moved using the physical keyboard.",
       "parameters": [],
@@ -4133,7 +4133,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "mouse_keys_max_speed_slider",
+      "prefKey": "prf_mouse_keys_max_speed_level",
       "type": "IntInRange:1:10:1",
       "purpose": "Controls the maximum speed of the mouse pointer when moved using the physical keyboard.",
       "parameters": [],
@@ -4155,7 +4155,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "mouse_keys_shortcut_preference",
+      "prefKey": "prf_mouse_keys_shortcut_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether the accessibility shortcut is enabled for quickly toggling the mouse keys feature.",
       "parameters": [],
@@ -4177,7 +4177,7 @@
     },
     {
       "screenKey": "mouse_keys_main_page",
-      "prefKey": "mouse_keys_use_primary_key_preference",
+      "prefKey": "prf_mouse_keys_use_primary_keys_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether the primary keys (letters and numbers) on the physical keyboard can be used to control the mouse pointer.",
       "parameters": [],
@@ -4217,7 +4217,7 @@
     },
     {
       "screenKey": "notification_history_screen",
-      "prefKey": "notification_history",
+      "prefKey": "prf_notification_history_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether notifications will appear in Notification History. Turning it on will only affect future notifications; turning it off will also clear the history.",
       "parameters": [],
@@ -4233,7 +4233,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "prefKey": "gesture_one_handed_mode_enabled_main_switch",
+      "prefKey": "prf_gesture_one_handed_mode_enabled",
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed system gesture which pulls down the top half of the screen",
       "parameters": [],
@@ -4253,7 +4253,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "prefKey": "gesture_one_handed_mode_swipe_down",
+      "prefKey": "prf_gesture_one_handed_mode_swipe_down_selector",
       "type": "CustomEnum:com.android.settings.gestures.OneHandedApiScreen.SwipeDownState",
       "purpose": "Sets the behavior for swiping down, whether to move the screen down or to show notifications",
       "parameters": [],
@@ -4273,7 +4273,7 @@
     },
     {
       "screenKey": "one_handed_preference_screen",
-      "prefKey": "one_handed_shortcuts_preference",
+      "prefKey": "prf_gesture_one_handed_shortcuts_enabled",
       "type": "AnyBoolean",
       "purpose": "Toggles the one-handed shortcut to allow quick access to enable/disable the one-handed gesture",
       "parameters": [],
@@ -4623,7 +4623,7 @@
     },
     {
       "screenKey": "screen_resolution",
-      "prefKey": "screen_resolution_preference",
+      "prefKey": "prf_screen_resolution_selector",
       "type": "CustomEnum:com.android.settings.display.ScreenResolutionOption",
       "purpose": "Which level of screen resolution to use; high or full resolution; to balance clarity with battery life and performance.",
       "parameters": [],
@@ -4645,7 +4645,7 @@
     },
     {
       "screenKey": "smart_auto_rotate_pref_screen",
-      "prefKey": "auto_rotate",
+      "prefKey": "prf_auto_rotate_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether automatic screen rotation is enabled.",
       "parameters": [],
@@ -4859,7 +4859,7 @@
     },
     {
       "screenKey": "system_navigation_gesture_settings_page",
-      "prefKey": "system_navigation_mode_pref",
+      "prefKey": "prf_system_navigation_mode_selector",
       "type": "CustomEnum:com.android.settings.gestures.NavigationModeOption",
       "purpose": "Picker between available navigation modes.",
       "parameters": [],
@@ -4917,7 +4917,7 @@
     },
     {
       "screenKey": "text_to_speech_settings",
-      "prefKey": "tts_default_pitch",
+      "prefKey": "prf_tts_pitch_rate_level",
       "type": "IntInRange:25:400:1",
       "purpose": "Pitch value that affects the tone of the synthesized speech with normal value 100 in range of 25 to 400.",
       "parameters": [],
@@ -4933,7 +4933,7 @@
     },
     {
       "screenKey": "text_to_speech_settings",
-      "prefKey": "tts_default_rate",
+      "prefKey": "prf_tts_speech_rate_level",
       "type": "IntInRange:10:600:1",
       "purpose": "Speech speed at which the text is spoken with normal value 100 in range of 10 to 600.",
       "parameters": [],

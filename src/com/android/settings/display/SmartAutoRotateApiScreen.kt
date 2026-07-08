@@ -38,7 +38,7 @@ class SmartAutoRotateApiScreen :
         flag { Flags.catalystMigration26q2() }
 
         preference(
-            key = "auto_rotate",
+            key = "prf_auto_rotate_enabled",
             purpose = R.string.auto_rotate_preference_purpose,
             type = AnyBoolean,
         ) {
