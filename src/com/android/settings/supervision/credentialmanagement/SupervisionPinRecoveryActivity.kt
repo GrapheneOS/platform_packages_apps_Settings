@@ -378,9 +378,6 @@ class SupervisionPinRecoveryActivity : FragmentActivity() {
             ACTION_SETUP,
             ACTION_SETUP_VERIFIED,
             ACTION_POST_SETUP_VERIFY -> {
-                if (!Flags.enableSupervisionPinMetrics()) {
-                    return
-                }
                 val logAction =
                     when (action) {
                         ACTION_SETUP ->
