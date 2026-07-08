@@ -23,4 +23,7 @@
 
   <!-- Whether to show the top level Device category for desktop. -->
   <bool name="config_show_top_level_device_category">false</bool>
+
+  <!-- Whether to show the top level Bluetooth category for desktop. -->
+  <bool name="config_show_top_level_bluetooth_category">false</bool>
 </resources>
