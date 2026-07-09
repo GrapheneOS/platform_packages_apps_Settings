@@ -506,7 +506,7 @@
     <string name="accessibility_text_reading_confirm_dialog_message" product="default" msgid="1773409172676594981">"డిస్‌ప్లే సైజ్, టెక్స్ట్‌ల విషయంలో మీ ప్రాధాన్యతలు ఫోన్‌కు చెందిన ఒరిజినల్ సెట్టింగ్‌లకు రీసెట్ అవుతాయి"</string>
     <string name="accessibility_text_reading_confirm_dialog_message" product="tablet" msgid="2547948891207211388">"మీ డిస్‌ప్లే సైజ్, టెక్స్ట్ ప్రాధాన్యతలు, టాబ్లెట్ ఒరిజినల్ సెట్టింగ్‌లకు రీసెట్ చేయబడతాయి"</string>
     <string name="accessibility_text_reading_confirm_dialog_message" product="desktop" msgid="4248088107680338580">"మీ డిస్‌ప్లే సైజ్, టెక్స్ట్ ప్రాధాన్యతలు, డివైజ్ ఒరిజినల్ సెట్టింగ్‌లకు రీసెట్ చేయబడతాయి"</string>
-    <string name="accessibility_daltonizer_about_intro_text" product="default" msgid="5234458848997942613">"మీ ఫోన్‌లో కలర్స్ ఎలా డిస్‌ప్లే అవ్వాలో సర్దుబాటు చేయండి"</string>
+    <string name="accessibility_daltonizer_about_intro_text" product="default" msgid="5234458848997942613">"మీ ఫోన్‌లో కలర్స్ ఎలా డిస్‌ప్లే కావాలో అడ్జస్ట్ చేయండి"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="tablet" msgid="5300401841391736534">"మీ టాబ్లెట్‌పై రంగులు కనిపించే విధానాన్ని సర్దుబాటు చేయండి"</string>
     <string name="accessibility_daltonizer_about_intro_text" product="desktop" msgid="8908526728447739478">"మీ పరికరంలో రంగులు కనిపించే విధానాన్ని సర్దుబాటు చేయండి"</string>
     <string name="accessibility_hearing_device_ringtone_alarm_routing_title" product="default" msgid="6245455325032243921">"రింగ్‌టోన్‌లు, అలారాలు"</string>
@@ -636,7 +636,7 @@
     <string name="auto_rotate_summary_a11y" product="default" msgid="2813368383309985185">"ఫోన్‌ను పోర్ట్రెయిట్, ల్యాండ్‌స్కేప్‌‌ల మధ్య మార్చినప్పుడు"</string>
     <string name="auto_rotate_summary_a11y" product="tablet" msgid="4708833814245913981">"టాబ్లెట్‌ను పోర్ట్రెయిట్, ల్యాండ్‌స్కేప్‌‌ల మధ్య మార్చినప్పుడు"</string>
     <string name="auto_rotate_summary_a11y" product="desktop" msgid="1342493478927297535">"మీ డివైజ్‌ను మీరు పోర్ట్రెయిట్, ల్యాండ్‌స్కేప్‌‌ల మధ్య మార్చినప్పుడు"</string>
-    <string name="daltonizer_feature_summary" product="default" msgid="3940653889277283702">"మీ ఫోన్‌లో కలర్స్ ఎలా డిస్‌ప్లే అవ్వాలో సర్దుబాటు చేయండి"</string>
+    <string name="daltonizer_feature_summary" product="default" msgid="3940653889277283702">"మీ ఫోన్‌లో కలర్స్ ఎలా డిస్‌ప్లే కావాలో అడ్జస్ట్ చేయండి"</string>
     <string name="daltonizer_feature_summary" product="tablet" msgid="4006596881671077623">"మీ టాబ్లెట్‌లో రంగులు కనిపించే విధానాన్ని సర్దుబాటు చేయండి"</string>
     <string name="daltonizer_feature_summary" product="desktop" msgid="7614721768727080567">"మీ పరికరంలో రంగులు కనిపించే విధానాన్ని సర్దుబాటు చేయండి"</string>
     <string name="spatial_audio_speaker" product="default" msgid="7148176677982615792">"ఫోన్ స్పీకర్‌లు"</string>
