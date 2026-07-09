@@ -5220,6 +5220,83 @@
       }
     },
     {
+      "screenKey": "wifi_details_settings",
+      "prefKey": "auto_connect",
+      "type": "AnyBoolean",
+      "purpose": "Whether the device automatically connects to this Wi-Fi network",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.NETWORK_SETUP_WIZARD",
+          "android.permission.NETWORK_STACK",
+          "android.permission.OVERRIDE_WIFI_CONFIG"
+        ],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "wifi_details_settings",
+      "prefKey": "is_connected",
+      "type": "AnyBoolean",
+      "purpose": "Whether the device is currently connected to this Wi-Fi network",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
+      "screenKey": "wifi_details_settings",
+      "prefKey": "ssid",
+      "type": "AnyString",
+      "purpose": "The name of the Wi-Fi network",
+      "parameters": [
+        {
+          "name": "PARAMETER_KEY",
+          "type": "SavedNetwork",
+          "purpose": "The key of the saved Wi-Fi network",
+          "required": false
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.NETWORK_SETTINGS",
+          "android.permission.READ_WIFI_CREDENTIAL"
+        ],
+        "preconditions": []
+      },
+      "set": null
+    },
+    {
       "screenKey": "wifi_privacy_screen",
       "prefKey": "wifi_privacy_send_device_name_switch",
       "type": "AnyBoolean",
