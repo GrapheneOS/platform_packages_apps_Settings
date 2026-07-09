@@ -105,7 +105,7 @@ class UserDetailsSettingsScreenApi :
         }
 
         preference(
-            key = "enable_calling",
+            key = "prf_user_calling_enabled",
             purpose = R.string.user_details_settings_enable_calling_purpose,
             type = AnyBoolean,
         ) {
@@ -178,7 +178,7 @@ class UserDetailsSettingsScreenApi :
         }
 
         preference(
-            key = "user_grant_admin",
+            key = "prf_user_grant_admin_enabled",
             purpose = R.string.user_details_settings_grant_admin_purpose,
             type = AnyBoolean,
         ) {

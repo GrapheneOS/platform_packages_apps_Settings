@@ -132,7 +132,7 @@ class AppNotificationSettingsApiScreenTest {
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
         backend.stub { on { getNotificationsBanned(eq(INSTALLED_PACKAGE), any()) } doReturn false }
 
-        val value: Boolean = tester.get("permission_toggle")
+        val value: Boolean = tester.get("prf_allow_app_notification_enabled")
 
         assertThat(value).isTrue()
     }
@@ -142,7 +142,7 @@ class AppNotificationSettingsApiScreenTest {
     fun setPermissionToggle_updatesBackend() {
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
 
-        tester.set("permission_toggle", false)
+        tester.set("prf_allow_app_notification_enabled", false)
 
         verify(backend)
             .setNotificationsEnabledForPackage(eq(INSTALLED_PACKAGE), eq(INSTALLED_UID), eq(false))
@@ -155,7 +155,7 @@ class AppNotificationSettingsApiScreenTest {
         backend.stub { on { getNotificationsBanned(eq(INSTALLED_PACKAGE), any()) } doReturn false }
         shadowOf(context as Application).denyPermissions(STATUS_BAR_SERVICE)
 
-        assertFailsWith<MissingPermissionException> { tester.get("permission_toggle") }
+        assertFailsWith<MissingPermissionException> { tester.get("prf_allow_app_notification_enabled") }
     }
 
     @Test
@@ -164,7 +164,7 @@ class AppNotificationSettingsApiScreenTest {
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
         shadowOf(context as Application).denyPermissions(STATUS_BAR_SERVICE)
 
-        assertFailsWith<MissingPermissionException> { tester.set("permission_toggle", false) }
+        assertFailsWith<MissingPermissionException> { tester.set("prf_allow_app_notification_enabled", false) }
     }
 
     @Test
@@ -173,7 +173,7 @@ class AppNotificationSettingsApiScreenTest {
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
         backend.stub { on { canShowBadge(eq(INSTALLED_PACKAGE), any()) } doReturn true }
 
-        val value: Boolean = tester.get("notification_dot")
+        val value: Boolean = tester.get("prf_notification_dot_enabled")
 
         assertThat(value).isTrue()
     }
@@ -183,7 +183,7 @@ class AppNotificationSettingsApiScreenTest {
     fun setNotificationDot_updatesBackend() {
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
 
-        tester.set("notification_dot", false)
+        tester.set("prf_notification_dot_enabled", false)
 
         verify(backend).setShowBadge(eq(INSTALLED_PACKAGE), eq(INSTALLED_UID), eq(false))
     }
@@ -199,9 +199,9 @@ class AppNotificationSettingsApiScreenTest {
 
         tester.initializeScreenParameters(Parameters(ARG_PACKAGE_NAME to INSTALLED_PACKAGE))
 
-        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get("notification_dot") }
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get("prf_notification_dot_enabled") }
         assertFailsWith<DisabledByDeviceConfigurationException> {
-            tester.set("notification_dot", true)
+            tester.set("prf_notification_dot_enabled", true)
         }
     }
 

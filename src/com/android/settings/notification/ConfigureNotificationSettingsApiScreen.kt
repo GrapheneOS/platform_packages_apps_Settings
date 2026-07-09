@@ -44,7 +44,7 @@ class ConfigureNotificationSettingsApiScreen :
 
         // Hide silent notification in status bar
         preference(
-            key = "silent_icons",
+            key = "prf_silent_icons_enabled",
             purpose = R.string.silent_icons_purpose,
             type = AnyBoolean,
         ) {
@@ -67,7 +67,7 @@ class ConfigureNotificationSettingsApiScreen :
 
         // Allow notification snoozing
         preference(
-            key = "show_snooze_options",
+            key = "prf_show_snooze_options_enabled",
             purpose = R.string.show_snooze_options_purpose,
             type = AnyBoolean,
         ) {
@@ -92,7 +92,7 @@ class ConfigureNotificationSettingsApiScreen :
 
         // Notification dot on app icon
         preference(
-            key = "notification_badging",
+            key = "prf_notification_badging_enabled",
             purpose = R.string.notification_badging_purpose,
             type = AnyBoolean,
         ) {
@@ -126,7 +126,7 @@ class ConfigureNotificationSettingsApiScreen :
 
         // Enhanced notifications (NAS)
         preference(
-            key = "notification_assistant",
+            key = "prf_notification_assistant_enabled",
             purpose = R.string.notification_assistant_purpose,
             type = AnyBoolean,
         ) {

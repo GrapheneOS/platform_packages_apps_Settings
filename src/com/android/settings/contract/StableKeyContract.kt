@@ -18,5 +18,5 @@ package com.android.settings.contract
 
 object StableKeyContract {
     // For example:
-    // const val PRF_KEY_BRIGHTNESS = "prf_key_brightness"
+    // const val PRF_KEY_BRIGHTNESS = "prf_brightness"
 }

@@ -184,12 +184,12 @@ class MouseKeysApiScreen :
 
     companion object {
         const val KEY = "mouse_keys_main_page"
-        const val KEY_MOUSE_KEYS_MAIN_SWITCH = "mouse_keys_main_switch"
-        const val KEY_MOUSE_KEYS_SHORTCUT_PREFERENCE = "mouse_keys_shortcut_preference"
-        const val KEY_MOUSE_KEYS_ACCELERATION_SLIDER = "mouse_keys_acceleration_slider"
-        const val KEY_MOUSE_KEYS_MAX_SPEED_SLIDER = "mouse_keys_max_speed_slider"
+        const val KEY_MOUSE_KEYS_MAIN_SWITCH = "prf_mouse_keys_enabled"
+        const val KEY_MOUSE_KEYS_SHORTCUT_PREFERENCE = "prf_mouse_keys_shortcut_enabled"
+        const val KEY_MOUSE_KEYS_ACCELERATION_SLIDER = "prf_mouse_keys_acceleration_level"
+        const val KEY_MOUSE_KEYS_MAX_SPEED_SLIDER = "prf_mouse_keys_max_speed_level"
         const val KEY_MOUSE_KEYS_USE_PRIMARY_KEY_PREFERENCE =
-            "mouse_keys_use_primary_key_preference"
+            "prf_mouse_keys_use_primary_keys_enabled"
     }
 }
 // LINT.ThenChange(MouseKeysMainPageFragment.java)

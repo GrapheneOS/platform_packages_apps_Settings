@@ -115,8 +115,8 @@ class HdrBrightnessApiScreen :
 
     companion object {
         const val KEY = "hdr_brightness_detail"
-        internal const val HDR_BRIGHTNESS_ENABLED_KEY = "hdr_brightness_enabled"
-        internal const val HDR_BRIGHTNESS_BOOST_LEVEL_KEY = "hdr_brightness_boost_level"
+        internal const val HDR_BRIGHTNESS_ENABLED_KEY = "prf_hdr_brightness_enabled"
+        internal const val HDR_BRIGHTNESS_BOOST_LEVEL_KEY = "prf_hdr_brightness_boost_level"
         internal const val ON = 1
         internal const val OFF = 0
     }

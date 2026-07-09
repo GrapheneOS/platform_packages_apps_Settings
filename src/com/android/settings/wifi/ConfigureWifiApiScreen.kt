@@ -51,7 +51,7 @@ class ConfigureWifiApiScreen :
         flag { Flags.catalystMigration26q2() }
 
         preference(
-            key = "wifi_notify_open_networks",
+            key = "prf_notify_open_networks_enabled",
             purpose = R.string.wifi_notify_open_networks_purpose,
             type = AnyBoolean,
         ) {
@@ -105,7 +105,7 @@ class ConfigureWifiApiScreen :
         }
 
         preference(
-            key = "wifi_allow_wep_networks",
+            key = "prf_allow_wep_networks_enabled",
             purpose = R.string.wifi_allow_wep_networks_purpose,
             type = AnyBoolean,
         ) {

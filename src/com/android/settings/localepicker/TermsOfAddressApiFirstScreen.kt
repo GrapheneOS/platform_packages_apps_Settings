@@ -86,7 +86,7 @@ class TermsOfAddressApiFirstScreen :
 
     companion object {
         const val KEY = "terms_of_address"
-        const val KEY_PREFERENCE = "terms_of_address_preference"
+        const val KEY_PREFERENCE = "prf_terms_of_address_selector"
     }
 }
 // LINT.ThenChange(TermsOfAddressFragment.java)

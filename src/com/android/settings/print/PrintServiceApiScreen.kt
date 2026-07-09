@@ -118,7 +118,7 @@ class PrintServiceApiScreen :
         const val EXTRA_SERVICE_COMPONENT_NAME = "EXTRA_SERVICE_COMPONENT_NAME"
         const val EXTRA_TITLE = "EXTRA_TITLE"
         const val EXTRA_CHECKED = "EXTRA_CHECKED"
-        const val PRINT_SWITCH_KEY = "print_service_switch"
+        const val PRINT_SWITCH_KEY = "prf_print_service_enabled"
         private val PRINT_SWITCH_PURPOSE = R.string.print_switch_purpose
     }
 }

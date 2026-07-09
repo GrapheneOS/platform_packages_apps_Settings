@@ -56,7 +56,7 @@ class ManagedProfileApiScreen :
             }
         }
         preference(
-            "work_mode",
+            "prf_work_mode_enabled",
             purpose = R.string.work_mode_purpose,
             type = AnyBoolean
         ) {
@@ -76,7 +76,7 @@ class ManagedProfileApiScreen :
         }
 
         preference(
-            "contacts_search",
+            "prf_contacts_search_enabled",
             purpose = R.string.contacts_search_purpose,
             type = AnyBoolean
         ) {

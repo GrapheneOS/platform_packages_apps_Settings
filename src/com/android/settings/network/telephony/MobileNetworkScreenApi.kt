@@ -206,8 +206,8 @@ class MobileNetworkScreenApi :
     companion object {
         private const val TAG = "MobileNetworkScreenApi"
         const val KEY = "api_mobile_network_pref_screen"
-        const val KEY_AUTO_DATA_SWITCHING = "auto_data_switch"
-        const val KEY_ROAMING_SWITCHING = "button_roaming_key"
+        const val KEY_AUTO_DATA_SWITCHING = "prf_auto_data_enabled"
+        const val KEY_ROAMING_SWITCHING = "prf_data_roaming_enabled"
     }
 }
 // LINT.ThenChange(MobileNetworkSettings.java,

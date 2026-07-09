@@ -65,7 +65,7 @@ class KeyboardSettingsApiScreenTest {
             Settings.Secure.IME_SWITCHER_BUTTON_IN_NAVBAR_ENABLED,
             1,
         )
-        assertThat(tester.get<Boolean>("ime_switcher_button_in_navbar_enabled")).isTrue()
+        assertThat(tester.get<Boolean>("prf_ime_switcher_button_in_navbar_enabled")).isTrue()
     }
 
     @Test
@@ -79,7 +79,7 @@ class KeyboardSettingsApiScreenTest {
             Settings.Secure.IME_SWITCHER_BUTTON_IN_NAVBAR_ENABLED,
             0,
         )
-        assertThat(tester.get<Boolean>("ime_switcher_button_in_navbar_enabled")).isFalse()
+        assertThat(tester.get<Boolean>("prf_ime_switcher_button_in_navbar_enabled")).isFalse()
     }
 
     @Test
@@ -88,7 +88,7 @@ class KeyboardSettingsApiScreenTest {
         android.view.inputmethod.Flags.FLAG_IME_SWITCHER_BUTTON_IN_NAVBAR_SETTING,
     )
     fun setSetting_enabled() {
-        tester.set<Boolean>("ime_switcher_button_in_navbar_enabled", true)
+        tester.set<Boolean>("prf_ime_switcher_button_in_navbar_enabled", true)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,
@@ -105,7 +105,7 @@ class KeyboardSettingsApiScreenTest {
         android.view.inputmethod.Flags.FLAG_IME_SWITCHER_BUTTON_IN_NAVBAR_SETTING,
     )
     fun setSetting_disabled() {
-        tester.set<Boolean>("ime_switcher_button_in_navbar_enabled", false)
+        tester.set<Boolean>("prf_ime_switcher_button_in_navbar_enabled", false)
         assertThat(
                 Settings.Secure.getInt(
                     context.contentResolver,

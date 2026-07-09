@@ -135,8 +135,8 @@ class AppDataUsageScreenApi :
         private const val TAG = "AppDataUsageScreenApi"
         const val KEY = "api_app_data_usage_screen"
         const val KEY_APP_PACKAGE_NAME = "app"
-        const val KEY_APP_BACKGROUND_DATA_SWITCH = "app_background_data_switch"
+        const val KEY_APP_BACKGROUND_DATA_SWITCH = "prf_app_background_data_enabled"
         const val KEY_APP_UNRESTRICTED_MOBILE_DATA_USAGE_SWITCH =
-            "app_unrestricted_mobile_data_usage_switch"
+            "prf_app_unrestricted_mobile_data_enabled"
     }
 }

@@ -73,19 +73,19 @@ class SmartAutoRotateApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_CATALYST_MIGRATION_26Q3)
     fun get_autoRotate_returnsCorrectValue() {
         RotationPolicy.setRotationLock(ApplicationProvider.getApplicationContext(), false, "test")
-        assertThat(tester.get<Boolean>("auto_rotate")).isTrue()
+        assertThat(tester.get<Boolean>("prf_auto_rotate_enabled")).isTrue()
 
         RotationPolicy.setRotationLock(ApplicationProvider.getApplicationContext(), true, "test")
-        assertThat(tester.get<Boolean>("auto_rotate")).isFalse()
+        assertThat(tester.get<Boolean>("prf_auto_rotate_enabled")).isFalse()
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2, FLAG_CATALYST_MIGRATION_26Q3)
     fun set_autoRotate_setsCorrectValue() {
-        tester.set("auto_rotate", true)
+        tester.set("prf_auto_rotate_enabled", true)
         assertThat(RotationPolicy.isRotationLocked(ApplicationProvider.getApplicationContext())).isFalse()
 
-        tester.set("auto_rotate", false)
+        tester.set("prf_auto_rotate_enabled", false)
         assertThat(RotationPolicy.isRotationLocked(ApplicationProvider.getApplicationContext())).isTrue()
     }
 

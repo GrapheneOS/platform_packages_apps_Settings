@@ -70,7 +70,7 @@ class SwipeToNotificationApiScreen :
 
     companion object {
         const val KEY = "gesture_swipe_down_fingerprint_screen"
-        internal const val PREFERENCE_KEY = "gesture_swipe_down_fingerprint"
+        internal const val PREFERENCE_KEY = "prf_gesture_swipe_down_fingerprint_enabled"
     }
 }
 // LINT.ThenChange(SwipeToNotificationSettings.java,

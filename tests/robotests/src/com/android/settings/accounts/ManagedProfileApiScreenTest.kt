@@ -107,27 +107,27 @@ class ManagedProfileApiScreenTest {
         assertThat(tester.getLaunchIntent()).isNotNull()
     }
 
-    // Tests for "work_mode" preference
+    // Tests for "prf_work_mode_enabled" preference
 
     @Test
     fun getWorkMode_quietModeEnabled_returnsFalse() {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(true)
-        assertThat(tester.get<Boolean>("work_mode")).isFalse()
+        assertThat(tester.get<Boolean>("prf_work_mode_enabled")).isFalse()
     }
 
     @Test
     fun getWorkMode_quietModeDisabled_returnsTrue() {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(false)
-        assertThat(tester.get<Boolean>("work_mode")).isTrue()
+        assertThat(tester.get<Boolean>("prf_work_mode_enabled")).isTrue()
     }
 
     @Test
     fun setWorkMode_enable_disablesQuietMode() {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(true)
-        tester.set("work_mode", true)
+        tester.set("prf_work_mode_enabled", true)
         verify(mockUserManager).requestQuietModeEnabled(false, workProfileUser)
     }
 
@@ -135,17 +135,17 @@ class ManagedProfileApiScreenTest {
     fun setWorkMode_disable_enablesQuietMode() {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(false)
-        tester.set("work_mode", false)
+        tester.set("prf_work_mode_enabled", false)
         verify(mockUserManager).requestQuietModeEnabled(true, workProfileUser)
     }
 
-    // Tests for "contacts_search" get
+    // Tests for "prf_contacts_search_enabled" get
 
     @Test
     fun getContactsSearch_noWorkProfile_throwsEnterpriseRestriction() {
         setupWorkProfile(false)
         assertThrows(EnterpriseRestrictionException::class.java) {
-            tester.get<Boolean>("contacts_search")
+            tester.get<Boolean>("prf_contacts_search_enabled")
         }
     }
 
@@ -153,7 +153,7 @@ class ManagedProfileApiScreenTest {
     fun getContactsSearch_quietModeEnabled_returnsFalse() {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(true)
-        assertThat(tester.get<Boolean>("contacts_search")).isFalse()
+        assertThat(tester.get<Boolean>("prf_contacts_search_enabled")).isFalse()
     }
 
     @Test
@@ -168,7 +168,7 @@ class ManagedProfileApiScreenTest {
             workProfileUser.identifier
         )
 
-        assertThat(tester.get<Boolean>("contacts_search")).isTrue()
+        assertThat(tester.get<Boolean>("prf_contacts_search_enabled")).isTrue()
     }
 
     @Test
@@ -183,16 +183,16 @@ class ManagedProfileApiScreenTest {
             workProfileUser.identifier
         )
 
-        assertThat(tester.get<Boolean>("contacts_search")).isFalse()
+        assertThat(tester.get<Boolean>("prf_contacts_search_enabled")).isFalse()
     }
 
-    // Tests for "contacts_search" set
+    // Tests for "prf_contacts_search_enabled" set
 
     @Test
     fun setContactsSearch_noWorkProfile_throwsEnterpriseRestriction() {
         setupWorkProfile(false)
         assertThrows(EnterpriseRestrictionException::class.java) {
-            tester.set("contacts_search", true)
+            tester.set("prf_contacts_search_enabled", true)
         }
     }
 
@@ -201,7 +201,7 @@ class ManagedProfileApiScreenTest {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(true)
         assertThrows(FailedPreconditionException::class.java) {
-            tester.set("contacts_search", true)
+            tester.set("prf_contacts_search_enabled", true)
         }
     }
 
@@ -210,7 +210,7 @@ class ManagedProfileApiScreenTest {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(false)
 
-        tester.set("contacts_search", true)
+        tester.set("prf_contacts_search_enabled", true)
 
         val value = Settings.Secure.getIntForUser(
             context.contentResolver,
@@ -226,7 +226,7 @@ class ManagedProfileApiScreenTest {
         setupWorkProfile(true)
         whenever(mockUserManager.isQuietModeEnabled(workProfileUser)).thenReturn(false)
 
-        tester.set("contacts_search", false)
+        tester.set("prf_contacts_search_enabled", false)
 
         val value = Settings.Secure.getIntForUser(
             context.contentResolver,

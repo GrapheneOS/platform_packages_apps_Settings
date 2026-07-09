@@ -140,7 +140,7 @@ class AppLocalePickerApiFirstScreen :
 
     companion object {
         const val KEY = "key_app_language_picker_page"
-        const val KEY_PREFERENCE = "app_language_picker_preference"
+        const val KEY_PREFERENCE = "prf_app_language_selector"
     }
 }
 // LINT.ThenChange(AppLocalePickerFragment.java)
