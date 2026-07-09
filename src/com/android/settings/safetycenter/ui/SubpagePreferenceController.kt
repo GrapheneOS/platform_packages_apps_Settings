@@ -282,7 +282,12 @@ open class SubpagePreferenceController(context: Context, preferenceKey: String) 
                     }
 
                     if (subpageMaxSeverity > SafetyCenterEntry.ENTRY_SEVERITY_LEVEL_OK) {
-                        return entrySummary
+                        return getElevatedSeveritySummary(
+                            data,
+                            entry,
+                            entrySummary,
+                            subpageMaxSeverity,
+                        )
                     }
 
                     if (hasActiveIssues(data, entry)) {
@@ -332,6 +337,15 @@ open class SubpagePreferenceController(context: Context, preferenceKey: String) 
             return false
         }
         return data.getActiveIssuesForSources(listOf(entry.safetySourceId!!)).isNotEmpty()
+    }
+
+    protected open fun getElevatedSeveritySummary(
+        data: SafetyCenterUiData,
+        entry: SafetyCenterEntry,
+        entrySummary: CharSequence,
+        subpageMaxSeverity: Int,
+    ): CharSequence {
+        return entrySummary
     }
 
     protected open fun getDefaultSubpageSummary(

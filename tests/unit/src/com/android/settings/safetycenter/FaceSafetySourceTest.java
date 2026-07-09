@@ -506,6 +506,36 @@ public class FaceSafetySourceTest {
         assertThat(captor.getValue().getIssues()).contains(issue);
     }
 
+    @Test
+    @RequiresFlagsEnabled({Flags.FLAG_BIOMETRICS_ONBOARDING_EDUCATION, Flags.FLAG_BIOMETRICS_NUDGE})
+    @DisableFlags(android.app.supervision.flags.Flags.FLAG_DEPRECATE_DPM_SUPERVISION_APIS)
+    public void setSafetySourceData_withIssue_whenDisabledByAdmin_setsUnspecifiedSeverity() {
+        when(mDevicePolicyManager.getProfileOwnerOrDeviceOwnerSupervisionComponent(
+                USER_HANDLE)).thenReturn(COMPONENT_NAME);
+        when(mSafetyCenterManagerWrapper.isEnabled(mApplicationContext)).thenReturn(true);
+        when(mFaceManager.isHardwareDetected()).thenReturn(true);
+        when(mDevicePolicyManager.getKeyguardDisabledFeatures(COMPONENT_NAME))
+                .thenReturn(DevicePolicyManager.KEYGUARD_DISABLE_FACE);
+
+        BiometricsFeatureProvider provider =
+                FakeFeatureFactory.setupForTest().mBiometricsFeatureProvider;
+        PendingIntent pendingIntent = PendingIntent.getActivity(mApplicationContext, 0,
+                new Intent(), PendingIntent.FLAG_IMMUTABLE);
+        SafetySourceIssue.Action action = new SafetySourceIssue.Action.Builder(
+                "action_id", "label", pendingIntent).build();
+        SafetySourceIssue issue = new SafetySourceIssue.Builder("id", "title", "summary",
+                SafetySourceData.SEVERITY_LEVEL_RECOMMENDATION, "type")
+                .addAction(action)
+                .build();
+        when(provider.getSafetySourceIssue(FaceSafetySource.SAFETY_SOURCE_ID)).thenReturn(issue);
+
+        FaceSafetySource.setSafetySourceData(mApplicationContext, EVENT_SOURCE_STATE_CHANGED);
+
+        assertSafetySourceDisabledDataSetWithSingularSummary(
+                "security_settings_face_preference_title_new",
+                "security_settings_face_preference_summary_none_new");
+    }
+
     private void assertSafetySourceDisabledDataSetWithSingularSummary(String expectedTitleResName,
             String expectedSummaryResName) {
         assertSafetySourceDisabledDataSet(
@@ -533,6 +563,7 @@ public class FaceSafetySourceTest {
         assertThat(safetySourceStatus.isEnabled()).isFalse();
         assertThat(safetySourceStatus.getSeverityLevel()).isEqualTo(
                 SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED);
+        assertThat(safetySourceData.getIssues()).isEmpty();
 
         Intent clickIntent = safetySourceStatus.getPendingIntent().getIntent();
         assertThat(clickIntent).isNotNull();

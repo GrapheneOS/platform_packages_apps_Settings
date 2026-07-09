@@ -114,7 +114,7 @@ class DateTimeSettingsApiScreenTest {
             }
         val customTester = ApiTester(DateTimeSettingsApiScreen(), customContext)
 
-        assertThrows(IllegalStateException::class.java) { customTester.get<Boolean>("auto_time") }
+        assertThrows(IllegalStateException::class.java) { customTester.get<Boolean>("prf_auto_time_enabled") }
     }
 
     @Test
@@ -124,7 +124,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        val value = tester.get<Boolean>("auto_time")
+        val value = tester.get<Boolean>("prf_auto_time_enabled")
 
         assertThat(value).isTrue()
     }
@@ -140,7 +140,7 @@ class DateTimeSettingsApiScreenTest {
         Shadow.extract<ShadowContextImpl>((context as Application).baseContext)
             .setSystemService(Context.TIME_MANAGER_SERVICE, spyTimeManager)
 
-        val e = assertThrows(IllegalStateException::class.java) { tester.set("auto_time", false) }
+        val e = assertThrows(IllegalStateException::class.java) { tester.set("prf_auto_time_enabled", false) }
         assertThat(e.message)
             .contains(context.getString(R.string.failed_to_update_time_configuration))
     }
@@ -152,7 +152,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        tester.set("auto_time", false)
+        tester.set("prf_auto_time_enabled", false)
 
         assertThat(shadowTimeManager.timeConfiguration.isAutoDetectionEnabled).isFalse()
     }
@@ -161,7 +161,7 @@ class DateTimeSettingsApiScreenTest {
     fun date_get_returnsValue() {
         setMockTimeAndZone("2026-03-23T12:00:00Z")
 
-        val value = tester.get<String>("date")
+        val value = tester.get<String>("prf_date_data")
 
         assertThat(value).isEqualTo("2026-03-23")
     }
@@ -183,7 +183,7 @@ class DateTimeSettingsApiScreenTest {
 
         setMockTimeAndZone("2026-03-22T00:00:00Z")
 
-        val e = assertThrows(IllegalStateException::class.java) { tester.set("date", "2026-03-23") }
+        val e = assertThrows(IllegalStateException::class.java) { tester.set("prf_date_data", "2026-03-23") }
         assertThat(e.message).contains(context.getString(R.string.failed_to_set_date))
     }
 
@@ -199,7 +199,7 @@ class DateTimeSettingsApiScreenTest {
 
         setMockTimeAndZone("2026-03-22T00:00:00Z")
 
-        tester.set("date", "2026-03-23")
+        tester.set("prf_date_data", "2026-03-23")
 
         val manualTime = shadowTimeManager.lastManualTime as UnixEpochTime?
         assertThat(manualTime).isNotNull()
@@ -225,7 +225,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("date", "2026-03-23")
+                tester.set("prf_date_data", "2026-03-23")
             }
         assertThat(e)
             .hasMessageThat()
@@ -236,7 +236,7 @@ class DateTimeSettingsApiScreenTest {
     fun time_get_returnsValue() {
         setMockTimeAndZone("2026-03-23T13:37:00Z")
 
-        val value = tester.get<String>("time")
+        val value = tester.get<String>("prf_time_data")
 
         assertThat(value).isEqualTo("13:37")
     }
@@ -258,7 +258,7 @@ class DateTimeSettingsApiScreenTest {
 
         setMockTimeAndZone("2026-03-23T12:00:00Z")
 
-        val e = assertThrows(IllegalStateException::class.java) { tester.set("time", "13:37") }
+        val e = assertThrows(IllegalStateException::class.java) { tester.set("prf_time_data", "13:37") }
         assertThat(e.message).contains(context.getString(R.string.failed_to_set_time))
     }
 
@@ -274,7 +274,7 @@ class DateTimeSettingsApiScreenTest {
 
         setMockTimeAndZone("2026-03-23T12:00:00Z")
 
-        tester.set("time", "13:37")
+        tester.set("prf_time_data", "13:37")
 
         val manualTime = shadowTimeManager.lastManualTime as UnixEpochTime?
         assertThat(manualTime).isNotNull()
@@ -297,7 +297,7 @@ class DateTimeSettingsApiScreenTest {
             TimeConfiguration.Builder().setAutoDetectionEnabled(true).build()
         )
 
-        val e = assertThrows(InvalidPreferenceException::class.java) { tester.set("time", "13:37") }
+        val e = assertThrows(InvalidPreferenceException::class.java) { tester.set("prf_time_data", "13:37") }
         assertThat(e)
             .hasMessageThat()
             .contains(context.getString(R.string.manual_time_auto_time_enabled_error))
@@ -314,7 +314,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        val value = tester.get<Boolean>("auto_zone")
+        val value = tester.get<Boolean>("prf_auto_zone_enabled")
 
         assertThat(value).isTrue()
     }
@@ -334,7 +334,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_NOT_APPLICABLE,
         )
 
-        tester.set("auto_zone", true)
+        tester.set("prf_auto_zone_enabled", true)
 
         assertThat(timeManager.timeZoneCapabilitiesAndConfig.configuration.isAutoDetectionEnabled)
             .isTrue()
@@ -358,7 +358,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        tester.set("auto_zone", false)
+        tester.set("prf_auto_zone_enabled", false)
 
         val config = timeManager.timeZoneCapabilitiesAndConfig.configuration
         assertThat(config.isAutoDetectionEnabled).isFalse()
@@ -383,7 +383,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_NOT_APPLICABLE,
         )
 
-        tester.set("auto_zone", false)
+        tester.set("prf_auto_zone_enabled", false)
 
         val config = timeManager.timeZoneCapabilitiesAndConfig.configuration
         assertThat(config.isAutoDetectionEnabled).isFalse()
@@ -408,7 +408,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_NOT_SUPPORTED,
         )
 
-        tester.set("auto_zone", false)
+        tester.set("prf_auto_zone_enabled", false)
 
         val config = timeManager.timeZoneCapabilitiesAndConfig.configuration
         assertThat(config.isAutoDetectionEnabled).isFalse()
@@ -428,7 +428,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        val value = tester.get<Boolean>("location_time_zone_detection")
+        val value = tester.get<Boolean>("prf_location_time_zone_enabled")
 
         assertThat(value).isTrue()
     }
@@ -447,7 +447,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        tester.set("location_time_zone_detection", true)
+        tester.set("prf_location_time_zone_enabled", true)
 
         assertThat(timeManager.timeZoneCapabilitiesAndConfig.configuration.isGeoDetectionEnabled)
             .isTrue()
@@ -465,7 +465,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<Boolean>("location_time_zone_detection")
+                tester.get<Boolean>("prf_location_time_zone_enabled")
             }
         assertThat(e.message)
             .contains(
@@ -485,7 +485,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<Boolean>("location_time_zone_detection")
+                tester.get<Boolean>("prf_location_time_zone_enabled")
             }
         assertThat(e.message)
             .contains(context.getString(R.string.geo_time_zone_detection_not_allowed_precondition))
@@ -503,7 +503,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("location_time_zone_detection", true)
+                tester.set("prf_location_time_zone_enabled", true)
             }
         assertThat(e)
             .hasMessageThat()
@@ -524,7 +524,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("location_time_zone_detection", true)
+                tester.set("prf_location_time_zone_enabled", true)
             }
         assertThat(e)
             .hasMessageThat()
@@ -543,7 +543,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("location_time_zone_detection", true)
+                tester.set("prf_location_time_zone_enabled", true)
             }
         assertThat(e)
             .hasMessageThat()
@@ -556,7 +556,7 @@ class DateTimeSettingsApiScreenTest {
     fun timeZone_get_returnsValue() {
         shadowTimeManager.setTimeZoneState(TimeZoneState("America/Los_Angeles", false))
 
-        val value = tester.get<String>("timezone")
+        val value = tester.get<String>("prf_timezone_data")
 
         assertThat(value).isEqualTo("America/Los_Angeles")
     }
@@ -567,7 +567,7 @@ class DateTimeSettingsApiScreenTest {
             TimeZoneConfiguration.Builder().setAutoDetectionEnabled(false).build()
         )
 
-        tester.set("timezone", "Europe/London")
+        tester.set("prf_timezone_data", "Europe/London")
 
         assertThat(shadowTimeManager.lastManualTimeZone).isEqualTo("Europe/London")
     }
@@ -580,7 +580,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("timezone", "Europe/London")
+                tester.set("prf_timezone_data", "Europe/London")
             }
         assertThat(e)
             .hasMessageThat()
@@ -595,7 +595,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("timezone", "Invalid/Time_Zone")
+                tester.set("prf_timezone_data", "Invalid/Time_Zone")
             }
         assertThat(e)
             .hasMessageThat()
@@ -605,7 +605,7 @@ class DateTimeSettingsApiScreenTest {
     @Test
     fun timeZone_getPreferenceOptions_returnsValidTimeZones() {
         runBlocking {
-            val options = tester.getPreferenceOptions<String>("timezone")
+            val options = tester.getPreferenceOptions<String>("prf_timezone_data")
 
             // Assert that the list is not empty and contains some common time zones
             assertThat(options).isNotEmpty()
@@ -632,7 +632,7 @@ class DateTimeSettingsApiScreenTest {
     fun timeFormat_get_returnsAutomaticForNull() {
         Settings.System.putString(context.contentResolver, Settings.System.TIME_12_24, null)
 
-        val value = tester.get<String>("24_hour")
+        val value = tester.get<String>("prf_24_hour_data")
 
         assertThat(value).isEqualTo("automatic")
     }
@@ -641,7 +641,7 @@ class DateTimeSettingsApiScreenTest {
     fun timeFormat_get_returns12Hour() {
         Settings.System.putString(context.contentResolver, Settings.System.TIME_12_24, "12")
 
-        val value = tester.get<String>("24_hour")
+        val value = tester.get<String>("prf_24_hour_data")
 
         assertThat(value).isEqualTo("12")
     }
@@ -650,7 +650,7 @@ class DateTimeSettingsApiScreenTest {
     fun timeFormat_get_returns24Hour() {
         Settings.System.putString(context.contentResolver, Settings.System.TIME_12_24, "24")
 
-        val value = tester.get<String>("24_hour")
+        val value = tester.get<String>("prf_24_hour_data")
 
         assertThat(value).isEqualTo("24")
     }
@@ -685,7 +685,7 @@ class DateTimeSettingsApiScreenTest {
     @Test
     fun timeFormat_getPreferenceOptions_returnsValidOptions() {
         runBlocking {
-            val options = tester.getPreferenceOptions<String>("24_hour")
+            val options = tester.getPreferenceOptions<String>("prf_24_hour_data")
 
             assertThat(options).isNotEmpty()
             val optionValues = options.map { it.first }
@@ -697,7 +697,7 @@ class DateTimeSettingsApiScreenTest {
     fun timeFormat_set_invalidFormat_throwsException() {
         val e =
             assertThrows(InvalidValueException::class.java) {
-                tester.set("24_hour", "invalid_format")
+                tester.set("prf_24_hour_data", "invalid_format")
             }
         assertThat(e.message).contains("should be among the allowed finite values")
     }
@@ -716,7 +716,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        val value = tester.get<Boolean>("time_zone_change_notifications")
+        val value = tester.get<Boolean>("prf_time_zone_change_notifications_enabled")
 
         assertThat(value).isTrue()
     }
@@ -735,7 +735,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        tester.set("time_zone_change_notifications", true)
+        tester.set("prf_time_zone_change_notifications_enabled", true)
 
         assertThat(
                 timeManager.timeZoneCapabilitiesAndConfig.configuration.areNotificationsEnabled()
@@ -755,7 +755,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<Boolean>("time_zone_change_notifications")
+                tester.get<Boolean>("prf_time_zone_change_notifications_enabled")
             }
         assertThat(e.message)
             .contains(
@@ -777,7 +777,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<Boolean>("time_zone_change_notifications")
+                tester.get<Boolean>("prf_time_zone_change_notifications_enabled")
             }
         assertThat(e.message)
             .contains(
@@ -797,7 +797,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("time_zone_change_notifications", true)
+                tester.set("prf_time_zone_change_notifications_enabled", true)
             }
         assertThat(e.message)
             .contains(
@@ -819,7 +819,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("time_zone_change_notifications", true)
+                tester.set("prf_time_zone_change_notifications_enabled", true)
             }
         assertThat(e.message)
             .contains(
@@ -839,7 +839,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("time_zone_change_notifications", true)
+                tester.set("prf_time_zone_change_notifications_enabled", true)
             }
         assertThat(e.message)
             .contains(
@@ -863,7 +863,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        val value = tester.get<Boolean>("time_zone_offset_change_notification")
+        val value = tester.get<Boolean>("prf_time_zone_offset_change_notification_enabled")
 
         assertThat(value).isTrue()
     }
@@ -882,7 +882,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_POSSESSED,
         )
 
-        tester.set("time_zone_offset_change_notification", true)
+        tester.set("prf_time_zone_offset_change_notification_enabled", true)
 
         assertThat(
                 timeManager.timeZoneCapabilitiesAndConfig.configuration
@@ -904,7 +904,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<Boolean>("time_zone_offset_change_notification")
+                tester.get<Boolean>("prf_time_zone_offset_change_notification_enabled")
             }
         assertThat(e.message)
             .contains(
@@ -927,7 +927,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<Boolean>("time_zone_offset_change_notification")
+                tester.get<Boolean>("prf_time_zone_offset_change_notification_enabled")
             }
         assertThat(e.message)
             .contains(
@@ -950,7 +950,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("time_zone_offset_change_notification", true)
+                tester.set("prf_time_zone_offset_change_notification_enabled", true)
             }
         assertThat(e.message)
             .contains(
@@ -973,7 +973,7 @@ class DateTimeSettingsApiScreenTest {
 
         val e =
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.set("time_zone_offset_change_notification", true)
+                tester.set("prf_time_zone_offset_change_notification_enabled", true)
             }
         assertThat(e.message)
             .contains(
@@ -990,7 +990,7 @@ class DateTimeSettingsApiScreenTest {
     )
     fun timeZoneOffsetChangeNotification_get_flagDisabled_throwsException() {
         assertThrows(InvalidPreferenceException::class.java) {
-            tester.get<Boolean>("time_zone_offset_change_notification")
+            tester.get<Boolean>("prf_time_zone_offset_change_notification_enabled")
         }
     }
 
@@ -1000,7 +1000,7 @@ class DateTimeSettingsApiScreenTest {
         val originalTimeZone = java.util.TimeZone.getDefault()
         try {
             java.util.TimeZone.setDefault(java.util.TimeZone.getTimeZone("America/Los_Angeles"))
-            val value = tester.get<String>("time_zone_offset_change_footer")
+            val value = tester.get<String>("prf_time_zone_offset_change_data")
             assertThat(value).isNotNull()
         } finally {
             java.util.TimeZone.setDefault(originalTimeZone)
@@ -1014,7 +1014,7 @@ class DateTimeSettingsApiScreenTest {
         try {
             java.util.TimeZone.setDefault(java.util.TimeZone.getTimeZone("UTC"))
             assertThrows(InvalidPreferenceException::class.java) {
-                tester.get<String>("time_zone_offset_change_footer")
+                tester.get<String>("prf_time_zone_offset_change_data")
             }
         } finally {
             java.util.TimeZone.setDefault(originalTimeZone)
@@ -1029,7 +1029,7 @@ class DateTimeSettingsApiScreenTest {
             Capabilities.CAPABILITY_NOT_SUPPORTED,
         )
 
-        val value = tester.get<String>("time_zone_offset_change_footer")
+        val value = tester.get<String>("prf_time_zone_offset_change_data")
         assertThat(value).isNotNull()
     }
 
@@ -1040,7 +1040,7 @@ class DateTimeSettingsApiScreenTest {
     )
     fun timeZoneOffsetInfo_get_flagsDisabled_throwsException() {
         assertThrows(InvalidPreferenceException::class.java) {
-            tester.get<String>("time_zone_offset_change_footer")
+            tester.get<String>("prf_time_zone_offset_change_data")
         }
     }
 
@@ -1049,7 +1049,7 @@ class DateTimeSettingsApiScreenTest {
         expectedSettingValue: String?,
         expectedBroadcastExtra: Int,
     ) {
-        tester.set("24_hour", setValue)
+        tester.set("prf_24_hour_data", setValue)
 
         val settingsValue =
             Settings.System.getString(context.contentResolver, Settings.System.TIME_12_24)

@@ -67,23 +67,23 @@ class GestureNavigationSettingsApiScreenTest {
     @Test
     fun getAssistantGestureCornerSwipe() {
         // Default value is enabled.
-        assertThat(tester.get<Boolean>("assistant_gesture_corner_swipe")).isTrue()
+        assertThat(tester.get<Boolean>("prf_swipe_corner_for_assistant_enabled")).isTrue()
 
         setAssistTouchGestureEnabled(0)
-        assertThat(tester.get<Boolean>("assistant_gesture_corner_swipe")).isFalse()
+        assertThat(tester.get<Boolean>("prf_swipe_corner_for_assistant_enabled")).isFalse()
 
         setAssistTouchGestureEnabled(1)
-        assertThat(tester.get<Boolean>("assistant_gesture_corner_swipe")).isTrue()
+        assertThat(tester.get<Boolean>("prf_swipe_corner_for_assistant_enabled")).isTrue()
     }
 
     @Test
     @SuppressLint("VisibleForTests")
     fun setAssistantGestureCornerSwipe() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
-        tester.set("assistant_gesture_corner_swipe", true)
+        tester.set("prf_swipe_corner_for_assistant_enabled", true)
         assertThat(screen.getAssistTouchGestureEnabled(context)).isTrue()
 
-        tester.set("assistant_gesture_corner_swipe", false)
+        tester.set("prf_swipe_corner_for_assistant_enabled", false)
         assertThat(screen.getAssistTouchGestureEnabled(context)).isFalse()
     }
 
@@ -92,13 +92,13 @@ class GestureNavigationSettingsApiScreenTest {
         shadowApplication.denyPermissions(WRITE_SECURE_SETTINGS)
 
         assertFailsWith<MissingPermissionException> {
-            tester.set("assistant_gesture_corner_swipe", true)
+            tester.set("prf_swipe_corner_for_assistant_enabled", true)
         }
     }
 
     @Test
     fun leftBackSensitivity_get_returnsDefaultValue() {
-        assertThat(tester.get<Int>("gesture_left_back_sensitivity")).isEqualTo(1)
+        assertThat(tester.get<Int>("prf_gesture_left_back_sensitivity_level")).isEqualTo(1)
     }
 
     @Test
@@ -109,7 +109,7 @@ class GestureNavigationSettingsApiScreenTest {
             BACK_GESTURE_INSET_SCALE_LEFT,
             expectedValue.toFloat(),
         )
-        assertThat(tester.get<Int>("gesture_left_back_sensitivity")).isEqualTo(expectedValue)
+        assertThat(tester.get<Int>("prf_gesture_left_back_sensitivity_level")).isEqualTo(expectedValue)
     }
 
     @Test
@@ -117,7 +117,7 @@ class GestureNavigationSettingsApiScreenTest {
     fun leftBackSensitivty_set_updatesValue() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         val newValue = 0
-        tester.set("gesture_left_back_sensitivity", newValue)
+        tester.set("prf_gesture_left_back_sensitivity_level", newValue)
 
         val updatedValue = screen.getBackGestureSensitivity(context, BACK_GESTURE_INSET_SCALE_LEFT)
         assertThat(updatedValue).isEqualTo(newValue)
@@ -125,7 +125,7 @@ class GestureNavigationSettingsApiScreenTest {
 
     @Test
     fun rightBackSensitivity_get_returnsDefaultValue() {
-        assertThat(tester.get<Int>("gesture_right_back_sensitivity")).isEqualTo(1)
+        assertThat(tester.get<Int>("prf_gesture_right_back_sensitivity_level")).isEqualTo(1)
     }
 
     @Test
@@ -136,7 +136,7 @@ class GestureNavigationSettingsApiScreenTest {
             BACK_GESTURE_INSET_SCALE_RIGHT,
             expectedValue.toFloat(),
         )
-        assertThat(tester.get<Int>("gesture_right_back_sensitivity")).isEqualTo(expectedValue)
+        assertThat(tester.get<Int>("prf_gesture_right_back_sensitivity_level")).isEqualTo(expectedValue)
     }
 
     @Test
@@ -144,7 +144,7 @@ class GestureNavigationSettingsApiScreenTest {
     fun rightBackSensitivty_set_updatesValue() {
         shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
         val newValue = 0
-        tester.set("gesture_right_back_sensitivity", newValue)
+        tester.set("prf_gesture_right_back_sensitivity_level", newValue)
 
         val updatedValue = screen.getBackGestureSensitivity(context, BACK_GESTURE_INSET_SCALE_RIGHT)
         assertThat(updatedValue).isEqualTo(newValue)

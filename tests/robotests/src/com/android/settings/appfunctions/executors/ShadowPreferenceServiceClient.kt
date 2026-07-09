@@ -20,6 +20,7 @@ import com.android.settings.appfunctions.PreferenceServiceClient
 import com.android.settingslib.graph.PreferenceGetterRequest
 import com.android.settingslib.graph.PreferenceGetterResponse
 import com.android.settingslib.graph.PreferenceSetterRequest
+import com.android.settingslib.graph.PreferenceSetterResponse
 import org.robolectric.annotation.Implementation
 import org.robolectric.annotation.Implements
 
@@ -27,7 +28,7 @@ import org.robolectric.annotation.Implements
 class ShadowPreferenceServiceClient {
     companion object {
         var mockGetterResponse: PreferenceGetterResponse? = null
-        var mockSetterResponse: Int? = null
+        var mockSetterResponse: PreferenceSetterResponse? = null
         var getterException: Exception? = null
         var setterException: Exception? = null
         var lastRequest: Any? = null
@@ -49,7 +50,7 @@ class ShadowPreferenceServiceClient {
     }
 
     @Implementation
-    suspend fun setPreferenceValue(request: PreferenceSetterRequest): Int {
+    suspend fun setPreferenceValue(request: PreferenceSetterRequest): PreferenceSetterResponse {
         setterException?.let { throw it }
         lastRequest = request
         return mockSetterResponse!!

@@ -76,7 +76,7 @@ class DoubleTapApiScreen :
 
     companion object {
         const val KEY = "double_tap_screen"
-        internal const val MAIN_SWITCH_KEY = "gesture_double_tap_screen"
+        internal const val MAIN_SWITCH_KEY = "prf_gesture_double_tap_screen_enabled"
         internal const val ON = 1
         internal const val OFF = 0
     }

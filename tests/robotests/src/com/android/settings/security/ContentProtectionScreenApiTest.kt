@@ -163,7 +163,7 @@ class ContentProtectionScreenApiTest {
             KEY_CONTENT_PROTECTION_PREFERENCE,
             ON,
         )
-        assertThat(tester.get<AnyBoolean>("content_protection_preference_user_consent_switch"))
+        assertThat(tester.get<AnyBoolean>("prf_user_content_protection_enabled"))
             .isEqualTo(true)
 
         // Turn the setting OFF
@@ -172,7 +172,7 @@ class ContentProtectionScreenApiTest {
             KEY_CONTENT_PROTECTION_PREFERENCE,
             OFF,
         )
-        assertThat(tester.get<AnyBoolean>("content_protection_preference_user_consent_switch"))
+        assertThat(tester.get<AnyBoolean>("prf_user_content_protection_enabled"))
             .isEqualTo(false)
     }
 
@@ -188,7 +188,7 @@ class ContentProtectionScreenApiTest {
             ON,
         )
         assertFailsWith<FailedPreconditionException> {
-            tester.get<AnyBoolean>("content_protection_preference_user_consent_switch")
+            tester.get<AnyBoolean>("prf_user_content_protection_enabled")
         }
 
         // Turn the setting OFF
@@ -198,7 +198,7 @@ class ContentProtectionScreenApiTest {
             OFF,
         )
         assertFailsWith<FailedPreconditionException> {
-            tester.get<AnyBoolean>("content_protection_preference_user_consent_switch")
+            tester.get<AnyBoolean>("prf_user_content_protection_enabled")
         }
     }
 
@@ -215,7 +215,7 @@ class ContentProtectionScreenApiTest {
             KEY_CONTENT_PROTECTION_PREFERENCE,
             ON,
         )
-        assertThat(tester.get<AnyBoolean>("content_protection_preference_user_consent_switch"))
+        assertThat(tester.get<AnyBoolean>("prf_user_content_protection_enabled"))
             .isEqualTo(true)
 
         // Turn the setting OFF
@@ -224,7 +224,7 @@ class ContentProtectionScreenApiTest {
             KEY_CONTENT_PROTECTION_PREFERENCE,
             OFF,
         )
-        assertThat(tester.get<AnyBoolean>("content_protection_preference_user_consent_switch"))
+        assertThat(tester.get<AnyBoolean>("prf_user_content_protection_enabled"))
             .isEqualTo(false)
     }
 
@@ -245,7 +245,7 @@ class ContentProtectionScreenApiTest {
             ON,
         )
         assertFailsWith<FailedPreconditionException> {
-            tester.get<AnyBoolean>("content_protection_preference_user_consent_switch")
+            tester.get<AnyBoolean>("prf_user_content_protection_enabled")
         }
 
         // Turn the setting OFF
@@ -255,7 +255,7 @@ class ContentProtectionScreenApiTest {
             OFF,
         )
         assertFailsWith<FailedPreconditionException> {
-            tester.get<AnyBoolean>("content_protection_preference_user_consent_switch")
+            tester.get<AnyBoolean>("prf_user_content_protection_enabled")
         }
     }
 
@@ -270,14 +270,14 @@ class ContentProtectionScreenApiTest {
             on { getContentProtectionPolicy(anyOrNull()) } doReturn
                 DevicePolicyManager.CONTENT_PROTECTION_DISABLED
         }
-        assertThat(tester.get<AnyBoolean>("content_protection_preference_user_consent_switch"))
+        assertThat(tester.get<AnyBoolean>("prf_user_content_protection_enabled"))
             .isEqualTo(false)
 
         spyManagedDevicePolicyManager.stub {
             on { getContentProtectionPolicy(anyOrNull()) } doReturn
                 DevicePolicyManager.CONTENT_PROTECTION_ENABLED
         }
-        assertThat(tester.get<AnyBoolean>("content_protection_preference_user_consent_switch"))
+        assertThat(tester.get<AnyBoolean>("prf_user_content_protection_enabled"))
             .isEqualTo(true)
     }
 
@@ -296,7 +296,7 @@ class ContentProtectionScreenApiTest {
                 DevicePolicyManager.CONTENT_PROTECTION_DISABLED
         }
         assertFailsWith<FailedPreconditionException> {
-            tester.get<AnyBoolean>("content_protection_preference_user_consent_switch")
+            tester.get<AnyBoolean>("prf_user_content_protection_enabled")
         }
 
         spyManagedDevicePolicyManager.stub {
@@ -304,7 +304,7 @@ class ContentProtectionScreenApiTest {
                 DevicePolicyManager.CONTENT_PROTECTION_ENABLED
         }
         assertFailsWith<FailedPreconditionException> {
-            tester.get<AnyBoolean>("content_protection_preference_user_consent_switch")
+            tester.get<AnyBoolean>("prf_user_content_protection_enabled")
         }
     }
 
@@ -314,10 +314,10 @@ class ContentProtectionScreenApiTest {
         shadowOf(applicationContext).denyPermissions(WRITE_SECURE_SETTINGS)
 
         assertFailsWith<MissingPermissionException> {
-            tester.set("content_protection_preference_user_consent_switch", false)
+            tester.set("prf_user_content_protection_enabled", false)
         }
         assertFailsWith<MissingPermissionException> {
-            tester.set("content_protection_preference_user_consent_switch", true)
+            tester.set("prf_user_content_protection_enabled", true)
         }
     }
 
@@ -326,7 +326,7 @@ class ContentProtectionScreenApiTest {
         setContentProtectionEnabled(true)
         shadowOf(applicationContext).grantPermissions(WRITE_SECURE_SETTINGS)
 
-        tester.set("content_protection_preference_user_consent_switch", false)
+        tester.set("prf_user_content_protection_enabled", false)
         assertThat(
                 Settings.Global.getInt(
                     spyPrimaryContext.contentResolver,
@@ -335,7 +335,7 @@ class ContentProtectionScreenApiTest {
             )
             .isEqualTo(OFF)
 
-        tester.set("content_protection_preference_user_consent_switch", true)
+        tester.set("prf_user_content_protection_enabled", true)
         assertThat(
                 Settings.Global.getInt(
                     spyPrimaryContext.contentResolver,
@@ -351,10 +351,10 @@ class ContentProtectionScreenApiTest {
         switchToSecondaryUser()
 
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", false)
+            tester.set("prf_user_content_protection_enabled", false)
         }
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", true)
+            tester.set("prf_user_content_protection_enabled", true)
         }
     }
 
@@ -366,7 +366,7 @@ class ContentProtectionScreenApiTest {
 
         setUpWorkProfile()
 
-        tester.set("content_protection_preference_user_consent_switch", false)
+        tester.set("prf_user_content_protection_enabled", false)
         assertThat(
                 Settings.Global.getInt(
                     spyPrimaryContext.contentResolver,
@@ -375,7 +375,7 @@ class ContentProtectionScreenApiTest {
             )
             .isEqualTo(OFF)
 
-        tester.set("content_protection_preference_user_consent_switch", true)
+        tester.set("prf_user_content_protection_enabled", true)
         assertThat(
                 Settings.Global.getInt(
                     spyPrimaryContext.contentResolver,
@@ -394,10 +394,10 @@ class ContentProtectionScreenApiTest {
         switchToSecondaryUser()
 
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", false)
+            tester.set("prf_user_content_protection_enabled", false)
         }
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", true)
+            tester.set("prf_user_content_protection_enabled", true)
         }
     }
 
@@ -413,10 +413,10 @@ class ContentProtectionScreenApiTest {
         }
 
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", false)
+            tester.set("prf_user_content_protection_enabled", false)
         }
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", true)
+            tester.set("prf_user_content_protection_enabled", true)
         }
     }
 
@@ -435,10 +435,10 @@ class ContentProtectionScreenApiTest {
         switchToSecondaryUser()
 
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", false)
+            tester.set("prf_user_content_protection_enabled", false)
         }
         assertFailsWith<FailedPreconditionException> {
-            tester.set("content_protection_preference_user_consent_switch", true)
+            tester.set("prf_user_content_protection_enabled", true)
         }
     }
 

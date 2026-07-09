@@ -72,6 +72,6 @@ class NotificationHistoryApiScreen :
 
     companion object {
         const val KEY = "notification_history_screen"
-        const val PREF_KEY_HISTORY = "notification_history"
+        const val PREF_KEY_HISTORY = "prf_notification_history_enabled"
     }
 }

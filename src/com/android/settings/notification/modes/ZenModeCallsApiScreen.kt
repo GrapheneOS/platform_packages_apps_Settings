@@ -125,8 +125,8 @@ class ZenModeCallsApiScreen :
         const val KEY = "zen_mode_calls_screen"
         const val PARAM_MODE_NAME = ZenModeApiScreenBase.PARAM_MODE_NAME
 
-        const val PREF_KEY_ALLOWED_CALLS = "zen_mode_settings_category_calls"
-        const val PREF_KEY_REPEAT_CALLERS = "zen_mode_repeat_callers"
+        const val PREF_KEY_ALLOWED_CALLS = "prf_zen_mode_allowed_calls_selector"
+        const val PREF_KEY_REPEAT_CALLERS = "prf_zen_mode_repeat_callers_enabled"
     }
 }
 

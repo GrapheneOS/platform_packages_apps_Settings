@@ -110,10 +110,16 @@ class GenericDeviceStateItemSetterParams(
             }
         val itemizationKeys =
             unparsedParams.getPropertyStringArray(ITEMIZATION_KEYS)?.toList() ?: emptyList()
-        val value =
-            requireNotNull(unparsedParams.getPropertyString(VALUE)) {
-                "Missing value in the params: $unparsedParams"
-            }
+        // Some preferences (e.g. IntRangeValuePreference) expect/advertise Integer or Boolean types.
+        // Callers (like Gemini/Assistant) may send these as Long/Boolean instead of String.
+        // We check for these types as fallbacks to ensure compatibility and prevent parsing failures.
+        val value = requireNotNull(
+            unparsedParams.getPropertyString(VALUE)
+                ?: unparsedParams.getPropertyLongArray(VALUE)?.firstOrNull()?.toString()
+                ?: unparsedParams.getPropertyBooleanArray(VALUE)?.firstOrNull()?.toString()
+        ) {
+            "Missing value in the params: $unparsedParams"
+        }
         val requestInitiatedWhileUnlocked =
             unparsedParams.getPropertyBoolean(REQUEST_INITIATED_WHILE_UNLOCKED)
         return SetDeviceStateItemParams(

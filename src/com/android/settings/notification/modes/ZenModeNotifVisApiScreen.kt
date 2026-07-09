@@ -125,9 +125,9 @@ class ZenModeNotifVisApiScreen :
         const val KEY = "zen_mode_notification_visibility_screen"
         const val PARAM_MODE_NAME = ZenModeApiScreenBase.PARAM_MODE_NAME
 
-        const val PREF_KEY_TURN_ON_SCREEN = "zen_effect_intent"
-        const val PREF_KEY_WAKE_FOR_NOTIFICATIONS = "zen_effect_ambient"
-        const val PREF_KEY_SHOW_IN_LIST = "zen_effect_list"
-        const val PREF_KEY_POP_UP_NOTIFICATIONS = "zen_effect_peek"
+        const val PREF_KEY_TURN_ON_SCREEN = "prf_zen_mode_turn_on_screen_enabled"
+        const val PREF_KEY_WAKE_FOR_NOTIFICATIONS = "prf_zen_mode_wake_for_notifications_enabled"
+        const val PREF_KEY_SHOW_IN_LIST = "prf_zen_mode_show_in_list_enabled"
+        const val PREF_KEY_POP_UP_NOTIFICATIONS = "prf_zen_mode_pop_up_notifications_enabled"
     }
 }

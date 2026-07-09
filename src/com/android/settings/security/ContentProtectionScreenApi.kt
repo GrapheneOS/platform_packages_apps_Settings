@@ -62,7 +62,7 @@ class ContentProtectionScreenApi :
 
         // Toggle to turn Scanning for Deceptive Apps on or off.
         preference(
-            key = "content_protection_preference_user_consent_switch",
+            key = "prf_user_content_protection_enabled",
             purpose = R.string.content_protection_switch_purpose,
             type = AnyBoolean,
             appliesTo = PreferenceTarget.DEVICE,

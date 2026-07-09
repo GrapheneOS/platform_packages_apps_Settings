@@ -114,9 +114,9 @@ class ZenModeDisplayApiScreen :
         const val KEY = "zen_mode_display_settings_screen"
         const val PARAM_MODE_NAME = ZenModeApiScreenBase.PARAM_MODE_NAME
 
-        const val PREF_KEY_GRAYSCALE = "modes_effect_grayscale"
-        const val PREF_KEY_KEEP_SCREEN_DARK = "modes_effect_keep_screen_dark"
-        const val PREF_KEY_DIM_WALLPAPER = "modes_effect_dim_wallpaper"
-        const val PREF_KEY_DARK_THEME = "modes_effect_dark_theme"
+        const val PREF_KEY_GRAYSCALE = "prf_modes_effect_grayscale_enabled"
+        const val PREF_KEY_KEEP_SCREEN_DARK = "prf_modes_effect_keep_screen_dark_enabled"
+        const val PREF_KEY_DIM_WALLPAPER = "prf_modes_effect_dim_wallpaper_enabled"
+        const val PREF_KEY_DARK_THEME = "prf_modes_effect_dark_theme_enabled"
     }
 }

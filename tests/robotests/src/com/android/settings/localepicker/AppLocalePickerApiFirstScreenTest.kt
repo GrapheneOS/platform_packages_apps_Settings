@@ -279,7 +279,7 @@ class AppLocalePickerApiFirstScreenTest {
     }
 
     companion object {
-        const val KEY_PREFERENCE: String = "app_language_picker_preference"
+        const val KEY_PREFERENCE: String = "prf_app_language_selector"
         const val PACKAGE_CHROME = "com.android.chrome"
         const val PACKAGE_CLOCK = "com.google.android.deskclock"
         const val MAIN_USER_ID = 0

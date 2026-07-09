@@ -37,7 +37,7 @@ class KeyboardSettingsApiScreen :
         flag { Flags.catalystMigration26q3() }
 
         preference(
-            key = "ime_switcher_button_in_navbar_enabled",
+            key = "prf_ime_switcher_button_in_navbar_enabled",
             purpose = R.string.ime_switcher_button_in_navbar_purpose,
             type = AnyBoolean,
         ) {

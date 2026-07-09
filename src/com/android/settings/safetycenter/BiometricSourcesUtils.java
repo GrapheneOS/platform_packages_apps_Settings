@@ -73,11 +73,12 @@ public final class BiometricSourcesUtils {
             boolean hasEnrolled,
             SafetyEvent safetyEvent,
             @Nullable SafetySourceIssue safetySourceIssue) {
+        boolean includeIssue = enabled && safetySourceIssue != null;
         int severityLevel =
                 enabled && hasEnrolled
                         ? SafetySourceData.SEVERITY_LEVEL_INFORMATION
                         : SafetySourceData.SEVERITY_LEVEL_UNSPECIFIED;
-        if (safetySourceIssue != null) {
+        if (includeIssue) {
             severityLevel = safetySourceIssue.getSeverityLevel();
         }
 
@@ -88,11 +89,10 @@ public final class BiometricSourcesUtils {
                         .build();
 
         SafetySourceData.Builder builder = new SafetySourceData.Builder().setStatus(status);
-        if (safetySourceIssue != null) {
+        if (includeIssue) {
             builder.addIssue(safetySourceIssue);
         }
         SafetySourceData safetySourceData = builder.build();
-
 
         SafetyCenterManagerWrapper.get()
                 .setSafetySourceData(context, safetySourceId, safetySourceData, safetyEvent);

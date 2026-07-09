@@ -138,10 +138,10 @@ class ZenModeOtherApiScreen :
         const val KEY = "zen_mode_other_interruptions_screen"
         const val PARAM_MODE_NAME = ZenModeApiScreenBase.PARAM_MODE_NAME
 
-        const val PREF_KEY_ALARMS = "modes_category_alarm"
-        const val PREF_KEY_MEDIA = "modes_category_media"
-        const val PREF_KEY_SYSTEM = "modes_category_system"
-        const val PREF_KEY_REMINDERS = "modes_category_reminders"
-        const val PREF_KEY_EVENTS = "modes_category_events"
+        const val PREF_KEY_ALARMS = "prf_zen_mode_alarm_enabled"
+        const val PREF_KEY_MEDIA = "prf_zen_mode_media_sounds_enabled"
+        const val PREF_KEY_SYSTEM = "prf_zen_mode_system_sounds_enabled"
+        const val PREF_KEY_REMINDERS = "prf_zen_mode_reminders_enabled"
+        const val PREF_KEY_EVENTS = "prf_zen_mode_calendar_events_enabled"
     }
 }

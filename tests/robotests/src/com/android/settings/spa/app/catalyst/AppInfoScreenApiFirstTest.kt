@@ -161,7 +161,7 @@ class AppInfoScreenApiFirstTest {
             false,
         )
 
-        assertFailsWith<FailedPreconditionException> { tester.get<Boolean>("unused_apps_switch") }
+        assertFailsWith<FailedPreconditionException> { tester.get<Boolean>("prf_unused_apps_enabled") }
     }
 
     @Test
@@ -193,7 +193,7 @@ class AppInfoScreenApiFirstTest {
             } doReturn testAppInfo
         }
 
-        assertFailsWith<FailedPreconditionException> { tester.get<Boolean>("unused_apps_switch") }
+        assertFailsWith<FailedPreconditionException> { tester.get<Boolean>("prf_unused_apps_enabled") }
     }
 
     @Test
@@ -202,7 +202,7 @@ class AppInfoScreenApiFirstTest {
         setupHibernationEligibility(
             PermissionControllerManager.HIBERNATION_ELIGIBILITY_EXEMPT_BY_SYSTEM
         )
-        val result = tester.get<Boolean>("unused_apps_switch")
+        val result = tester.get<Boolean>("prf_unused_apps_enabled")
         assertThat(result).isFalse()
     }
 
@@ -217,7 +217,7 @@ class AppInfoScreenApiFirstTest {
             )
         ).thenReturn(AppOpsManager.MODE_ALLOWED)
 
-        val result = tester.get<Boolean>("unused_apps_switch")
+        val result = tester.get<Boolean>("prf_unused_apps_enabled")
         assertThat(result).isTrue()
     }
 
@@ -257,7 +257,7 @@ class AppInfoScreenApiFirstTest {
             )
         ).thenReturn(AppOpsManager.MODE_DEFAULT)
 
-        val result = tester.get<Boolean>("unused_apps_switch")
+        val result = tester.get<Boolean>("prf_unused_apps_enabled")
         assertThat(result).isFalse()
     }
 
@@ -276,7 +276,7 @@ class AppInfoScreenApiFirstTest {
             )
         ).thenReturn(AppOpsManager.MODE_DEFAULT)
 
-        val result = tester.get<Boolean>("unused_apps_switch")
+        val result = tester.get<Boolean>("prf_unused_apps_enabled")
         assertThat(result).isTrue()
     }
 
@@ -287,13 +287,13 @@ class AppInfoScreenApiFirstTest {
             PermissionControllerManager.HIBERNATION_ELIGIBILITY_EXEMPT_BY_SYSTEM
         )
 
-        assertFailsWith<FailedPreconditionException> { tester.set("unused_apps_switch", true) }
+        assertFailsWith<FailedPreconditionException> { tester.set("prf_unused_apps_enabled", true) }
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun set_false_updatesAppOps_and_unhibernates() {
-        tester.set("unused_apps_switch", false)
+        tester.set("prf_unused_apps_enabled", false)
 
         verify(mockAppOpsManager)
             .setUidMode(
@@ -308,7 +308,7 @@ class AppInfoScreenApiFirstTest {
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun set_true_updatesAppOps_only() {
-        tester.set("unused_apps_switch", true)
+        tester.set("prf_unused_apps_enabled", true)
 
         verify(mockAppOpsManager)
             .setUidMode(

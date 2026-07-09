@@ -62,7 +62,7 @@ class AppNotificationSettingsApiScreen :
         }
 
         preference(
-            key = "permission_toggle",
+            key = "prf_allow_app_notification_enabled",
             purpose = R.string.app_notifications_allow,
             type = AnyBoolean,
         ) {
@@ -86,7 +86,7 @@ class AppNotificationSettingsApiScreen :
         }
 
         preference(
-            key = "notification_dot",
+            key = "prf_notification_dot_enabled",
             purpose = R.string.app_notifications_dot,
             type = AnyBoolean,
         ) {

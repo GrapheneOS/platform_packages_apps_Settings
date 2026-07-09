@@ -419,6 +419,89 @@ class SafetyCenterFragmentTest {
     }
 
     @Test
+    @EnableFlags(
+        Flags.FLAG_OPEN_SAFETY_CENTER_APIS,
+        com.android.settings.flags.Flags.FLAG_BIOMETRICS_NUDGE,
+    )
+    fun deviceUnlockPref_withRecommendationIssue_usesIssueTitleAndRecoIcon() {
+        val entry =
+            createEntry(
+                id = "TestEntry",
+                title = "Entry with Severity Level Recommendation",
+                sourceId = ANDROID_FINGERPRINT_UNLOCK_SOURCE_ID,
+                summary = "Add fingerprint",
+                severity = SafetyCenterEntry.ENTRY_SEVERITY_LEVEL_RECOMMENDATION,
+            )
+        val issue =
+            createIssue(
+                id = "TestIssue",
+                title = "Set up face or fingerprint",
+                summary = "Biometric nudge issue summary",
+                sourceIds = setOf(ANDROID_FINGERPRINT_UNLOCK_SOURCE_ID),
+                severity = SafetyCenterIssue.ISSUE_SEVERITY_LEVEL_RECOMMENDATION,
+            )
+
+        runTest(createScData(entries = listOf(entry), activeIssues = listOf(issue))) { fragment ->
+            val preference = fragment.findPreference<Preference>(DEVICE_UNLOCK_KEY)
+            assertThat(preference?.isVisible).isTrue()
+            assertThat(preference?.summary.toString()).isEqualTo(issue.title)
+            assertIconResource(preference, R.drawable.ic_safety_recommendation)
+        }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_OPEN_SAFETY_CENTER_APIS,
+        com.android.settings.flags.Flags.FLAG_BIOMETRICS_NUDGE,
+    )
+    fun deviceUnlockPref_withRecommendationEntry_whenNoActiveIssue_usesEntrySummary() {
+        val entry =
+            createEntry(
+                id = "TestEntry",
+                title = "Entry with Severity Level Recommendation",
+                sourceId = ANDROID_FINGERPRINT_UNLOCK_SOURCE_ID,
+                summary = "Add fingerprint",
+                severity = SafetyCenterEntry.ENTRY_SEVERITY_LEVEL_RECOMMENDATION,
+            )
+
+        runTest(createScData(entries = listOf(entry), activeIssues = emptyList())) { fragment ->
+            val preference = fragment.findPreference<Preference>(DEVICE_UNLOCK_KEY)
+            assertThat(preference?.isVisible).isTrue()
+            assertThat(preference?.summary.toString()).isEqualTo(entry.summary)
+            assertIconResource(preference, R.drawable.ic_safety_recommendation)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_OPEN_SAFETY_CENTER_APIS)
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_BIOMETRICS_NUDGE)
+    fun deviceUnlockPref_withRecommendationIssue_whenFlagDisabled_usesEntrySummary() {
+        val entry =
+            createEntry(
+                id = "TestEntry",
+                title = "Entry with Severity Level Recommendation",
+                sourceId = ANDROID_FINGERPRINT_UNLOCK_SOURCE_ID,
+                summary = "Add fingerprint",
+                severity = SafetyCenterEntry.ENTRY_SEVERITY_LEVEL_RECOMMENDATION,
+            )
+        val issue =
+            createIssue(
+                id = "TestIssue",
+                title = "Set up face or fingerprint",
+                summary = "Biometric nudge issue summary",
+                sourceIds = setOf(ANDROID_FINGERPRINT_UNLOCK_SOURCE_ID),
+                severity = SafetyCenterIssue.ISSUE_SEVERITY_LEVEL_RECOMMENDATION,
+            )
+
+        runTest(createScData(entries = listOf(entry), activeIssues = listOf(issue))) { fragment ->
+            val preference = fragment.findPreference<Preference>(DEVICE_UNLOCK_KEY)
+            assertThat(preference?.isVisible).isTrue()
+            assertThat(preference?.summary.toString()).isEqualTo(entry.summary)
+            assertIconResource(preference, R.drawable.ic_safety_recommendation)
+        }
+    }
+
+    @Test
     @EnableFlags(Flags.FLAG_OPEN_SAFETY_CENTER_APIS)
     fun deviceUnlockPref_withCriticalEntry_usesEntrySummaryAndWarnIcon() {
         val entry =

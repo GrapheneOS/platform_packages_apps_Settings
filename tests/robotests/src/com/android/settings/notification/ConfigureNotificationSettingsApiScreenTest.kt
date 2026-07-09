@@ -84,20 +84,20 @@ class ConfigureNotificationSettingsApiScreenTest {
     @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_silentIcons_returnsValueFromBackend() {
         whenever(notificationBackend.shouldHideSilentStatusBarIcons(context)).thenReturn(true)
-        assertThat(tester.get<Boolean>("silent_icons")).isTrue()
+        assertThat(tester.get<Boolean>("prf_silent_icons_enabled")).isTrue()
 
         whenever(notificationBackend.shouldHideSilentStatusBarIcons(context)).thenReturn(false)
-        assertThat(tester.get<Boolean>("silent_icons")).isFalse()
+        assertThat(tester.get<Boolean>("prf_silent_icons_enabled")).isFalse()
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     @DisableFlags(android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_silentIcons_updatesBackend() {
-        tester.set("silent_icons", true)
+        tester.set("prf_silent_icons_enabled", true)
         verify(notificationBackend).setHideSilentStatusIcons(true)
 
-        tester.set("silent_icons", false)
+        tester.set("prf_silent_icons_enabled", false)
         verify(notificationBackend).setHideSilentStatusIcons(false)
     }
 
@@ -109,7 +109,7 @@ class ConfigureNotificationSettingsApiScreenTest {
         context.addMockSystemService(UserManager::class.java, userManager)
         whenever(userManager.isGuestUser).thenReturn(true)
 
-        assertFailsWith<DisabledForUserException> { tester.get<Boolean>("silent_icons") }
+        assertFailsWith<DisabledForUserException> { tester.get<Boolean>("prf_silent_icons_enabled") }
     }
 
     @Test
@@ -120,39 +120,39 @@ class ConfigureNotificationSettingsApiScreenTest {
         context.addMockSystemService(UserManager::class.java, userManager)
         whenever(userManager.isGuestUser).thenReturn(true)
 
-        assertFailsWith<DisabledForUserException> { tester.set("silent_icons", true) }
+        assertFailsWith<DisabledForUserException> { tester.set("prf_silent_icons_enabled", true) }
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_silentIcons_statusBarSettingsFlagOn_throwsException() {
-        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("silent_icons") }
+        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("prf_silent_icons_enabled") }
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3, android.app.Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_silentIcons_statusBarSettingsFlagOn_throwsException() {
-        assertFailsWith<FailedFlagCheckException> { tester.set("silent_icons", true) }
+        assertFailsWith<FailedFlagCheckException> { tester.set("prf_silent_icons_enabled", true) }
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun get_showSnoozeOptions_returnsValueFromSettings() {
         Secure.putInt(context.contentResolver, Secure.SHOW_NOTIFICATION_SNOOZE, 1)
-        assertThat(tester.get<Boolean>("show_snooze_options")).isTrue()
+        assertThat(tester.get<Boolean>("prf_show_snooze_options_enabled")).isTrue()
 
         Secure.putInt(context.contentResolver, Secure.SHOW_NOTIFICATION_SNOOZE, 0)
-        assertThat(tester.get<Boolean>("show_snooze_options")).isFalse()
+        assertThat(tester.get<Boolean>("prf_show_snooze_options_enabled")).isFalse()
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun set_showSnoozeOptions_updatesSettings() {
-        tester.set("show_snooze_options", true)
+        tester.set("prf_show_snooze_options_enabled", true)
         assertThat(Secure.getInt(context.contentResolver, Secure.SHOW_NOTIFICATION_SNOOZE))
             .isEqualTo(1)
 
-        tester.set("show_snooze_options", false)
+        tester.set("prf_show_snooze_options_enabled", false)
         assertThat(Secure.getInt(context.contentResolver, Secure.SHOW_NOTIFICATION_SNOOZE))
             .isEqualTo(0)
     }
@@ -161,19 +161,19 @@ class ConfigureNotificationSettingsApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun get_notificationBadging_returnsValueFromSettings() {
         Secure.putInt(context.contentResolver, Secure.NOTIFICATION_BADGING, 1)
-        assertThat(tester.get<Boolean>("notification_badging")).isTrue()
+        assertThat(tester.get<Boolean>("prf_notification_badging_enabled")).isTrue()
 
         Secure.putInt(context.contentResolver, Secure.NOTIFICATION_BADGING, 0)
-        assertThat(tester.get<Boolean>("notification_badging")).isFalse()
+        assertThat(tester.get<Boolean>("prf_notification_badging_enabled")).isFalse()
     }
 
     @Test
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     fun set_notificationBadging_updatesSettings() {
-        tester.set("notification_badging", true)
+        tester.set("prf_notification_badging_enabled", true)
         assertThat(Secure.getInt(context.contentResolver, Secure.NOTIFICATION_BADGING)).isEqualTo(1)
 
-        tester.set("notification_badging", false)
+        tester.set("prf_notification_badging_enabled", false)
         assertThat(Secure.getInt(context.contentResolver, Secure.NOTIFICATION_BADGING)).isEqualTo(0)
     }
 
@@ -185,7 +185,7 @@ class ConfigureNotificationSettingsApiScreenTest {
             .addOverride(com.android.internal.R.bool.config_notificationBadging, false)
 
         assertFailsWith<DisabledByDeviceConfigurationException> {
-            tester.get<Boolean>("notification_badging")
+            tester.get<Boolean>("prf_notification_badging_enabled")
         }
     }
 
@@ -194,7 +194,7 @@ class ConfigureNotificationSettingsApiScreenTest {
     @DisableFlags(android.app.Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
     fun get_notificationAssistant_returnsTrueWhenMatchesDefault() {
         whenever(notificationBackend.allowedNotificationAssistant).thenReturn(testNAS)
-        assertThat(tester.get<Boolean>("notification_assistant")).isTrue()
+        assertThat(tester.get<Boolean>("prf_notification_assistant_enabled")).isTrue()
     }
 
     @Test
@@ -202,11 +202,11 @@ class ConfigureNotificationSettingsApiScreenTest {
     @DisableFlags(android.app.Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
     fun get_notificationAssistant_returnsFalseWhenNotMatchesDefault() {
         whenever(notificationBackend.allowedNotificationAssistant).thenReturn(null)
-        assertThat(tester.get<Boolean>("notification_assistant")).isFalse()
+        assertThat(tester.get<Boolean>("prf_notification_assistant_enabled")).isFalse()
 
         whenever(notificationBackend.allowedNotificationAssistant)
             .thenReturn(ComponentName("other", "other"))
-        assertThat(tester.get<Boolean>("notification_assistant")).isFalse()
+        assertThat(tester.get<Boolean>("prf_notification_assistant_enabled")).isFalse()
     }
 
     @Test
@@ -216,7 +216,7 @@ class ConfigureNotificationSettingsApiScreenTest {
         whenever(notificationBackend.defaultNotificationAssistant).thenReturn(null)
 
         assertFailsWith<DisabledByDeviceConfigurationException> {
-            tester.get<Boolean>("notification_assistant")
+            tester.get<Boolean>("prf_notification_assistant_enabled")
         }
     }
 
@@ -224,7 +224,7 @@ class ConfigureNotificationSettingsApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     @DisableFlags(android.app.Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
     fun set_notificationAssistant_true_grantsDefault() {
-        tester.set("notification_assistant", true)
+        tester.set("prf_notification_assistant_enabled", true)
         verify(notificationBackend).setNotificationAssistantGranted(testNAS)
     }
 
@@ -232,7 +232,7 @@ class ConfigureNotificationSettingsApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     @DisableFlags(android.app.Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
     fun set_notificationAssistant_false_grantsNull() {
-        tester.set("notification_assistant", false)
+        tester.set("prf_notification_assistant_enabled", false)
         verify(notificationBackend).setNotificationAssistantGranted(null)
     }
 
@@ -240,6 +240,6 @@ class ConfigureNotificationSettingsApiScreenTest {
     @EnableFlags(FLAG_CATALYST_MIGRATION_26Q3)
     @EnableFlags(android.app.Flags.FLAG_NM_CONTEXTUAL_DISPLAY_LAUNCH)
     fun get_notificationAssistant_doesNotExist() {
-        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("notification_assistant") }
+        assertFailsWith<FailedFlagCheckException> { tester.get<Boolean>("prf_notification_assistant_enabled") }
     }
 }

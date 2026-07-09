@@ -160,7 +160,7 @@ class ConfigureWifiApiScreenTest {
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun notifyOpenNetworksPreference_set_noPermissions_throwsException() {
         assertFailsWith<MissingPermissionException> {
-            tester.set("wifi_notify_open_networks", true)
+            tester.set("prf_notify_open_networks_enabled", true)
         }
     }
 
@@ -169,13 +169,13 @@ class ConfigureWifiApiScreenTest {
     fun notifyOpenNetworksPreference_set_onlyNetworkSettings_succeeds() {
         grantPermission(NETWORK_SETTINGS)
 
-        tester.set("wifi_notify_open_networks", false)
+        tester.set("prf_notify_open_networks_enabled", false)
 
-        assertThat(tester.get<AnyBoolean>("wifi_notify_open_networks")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_notify_open_networks_enabled")).isEqualTo(false)
 
-        tester.set("wifi_notify_open_networks", true)
+        tester.set("prf_notify_open_networks_enabled", true)
 
-        assertThat(tester.get<AnyBoolean>("wifi_notify_open_networks")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_notify_open_networks_enabled")).isEqualTo(true)
     }
 
     @Test
@@ -183,13 +183,13 @@ class ConfigureWifiApiScreenTest {
     fun notifyOpenNetworksPreference_set_onlyNetworkSetupWizard_succeeds() {
         grantPermission(NETWORK_SETUP_WIZARD)
 
-        tester.set("wifi_notify_open_networks", false)
+        tester.set("prf_notify_open_networks_enabled", false)
 
-        assertThat(tester.get<AnyBoolean>("wifi_notify_open_networks")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_notify_open_networks_enabled")).isEqualTo(false)
 
-        tester.set("wifi_notify_open_networks", true)
+        tester.set("prf_notify_open_networks_enabled", true)
 
-        assertThat(tester.get<AnyBoolean>("wifi_notify_open_networks")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_notify_open_networks_enabled")).isEqualTo(true)
     }
 
     @Test
@@ -198,27 +198,27 @@ class ConfigureWifiApiScreenTest {
         grantPermission(NETWORK_SETTINGS)
         ShadowWifiUtils.isMultiuserEnabled = true
 
-        tester.set("wifi_notify_open_networks", true)
+        tester.set("prf_notify_open_networks_enabled", true)
 
-        assertThat(tester.get<AnyBoolean>("wifi_notify_open_networks")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_notify_open_networks_enabled")).isEqualTo(true)
 
-        tester.set("wifi_notify_open_networks", false)
+        tester.set("prf_notify_open_networks_enabled", false)
 
-        assertThat(tester.get<AnyBoolean>("wifi_notify_open_networks")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_notify_open_networks_enabled")).isEqualTo(false)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun allowWepNetworksPreference_get_noPermissions_throwsException() {
         assertFailsWith<MissingPermissionException> {
-            tester.get<AnyBoolean>("wifi_allow_wep_networks")
+            tester.get<AnyBoolean>("prf_allow_wep_networks_enabled")
         }
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun allowWepNetworksPreference_set_noPermissions_throwsException() {
-        assertFailsWith<MissingPermissionException> { tester.set("wifi_allow_wep_networks", true) }
+        assertFailsWith<MissingPermissionException> { tester.set("prf_allow_wep_networks_enabled", true) }
     }
 
     @Test
@@ -229,7 +229,7 @@ class ConfigureWifiApiScreenTest {
 
         val e =
             assertFailsWith<HardwareUnsupportedException> {
-                tester.set("wifi_allow_wep_networks", true)
+                tester.set("prf_allow_wep_networks_enabled", true)
             }
         assertThat(e)
             .hasMessageThat()
@@ -242,34 +242,34 @@ class ConfigureWifiApiScreenTest {
         grantPermission(NETWORK_SETTINGS)
         shadowWifiManager.setWepAllowed(true)
 
-        assertThat(tester.get<AnyBoolean>("wifi_allow_wep_networks")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_allow_wep_networks_enabled")).isEqualTo(true)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun allowWepNetworksPreference_get_wepNotAllowed_returnsFalse() {
         grantPermission(NETWORK_SETTINGS)
-        assertThat(tester.get<AnyBoolean>("wifi_allow_wep_networks")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_allow_wep_networks_enabled")).isEqualTo(false)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun allowWepNetworksPreference_setTrue_withPermission_succeeds() {
         grantPermission(NETWORK_SETTINGS)
-        tester.set("wifi_allow_wep_networks", true)
+        tester.set("prf_allow_wep_networks_enabled", true)
 
         assertThat(shadowWifiManager.getWepAllowed()).isTrue()
-        assertThat(tester.get<AnyBoolean>("wifi_allow_wep_networks")).isEqualTo(true)
+        assertThat(tester.get<AnyBoolean>("prf_allow_wep_networks_enabled")).isEqualTo(true)
     }
 
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
     fun allowWepNetworksPreference_setFalse_withPermission_succeeds() {
         grantPermission(NETWORK_SETTINGS)
-        tester.set("wifi_allow_wep_networks", false)
+        tester.set("prf_allow_wep_networks_enabled", false)
 
         assertThat(shadowWifiManager.getWepAllowed()).isFalse()
-        assertThat(tester.get<AnyBoolean>("wifi_allow_wep_networks")).isEqualTo(false)
+        assertThat(tester.get<AnyBoolean>("prf_allow_wep_networks_enabled")).isEqualTo(false)
     }
 
     @Test
@@ -303,7 +303,7 @@ class ConfigureWifiApiScreenTest {
 
         val e =
             assertFailsWith<InvalidPreferenceException> {
-                tester.set("wifi_allow_wep_networks", false)
+                tester.set("prf_allow_wep_networks_enabled", false)
             }
         assertThat(e)
             .hasMessageThat()
@@ -313,7 +313,7 @@ class ConfigureWifiApiScreenTest {
     @Test
     fun allowWepNetworksPreference_hasCorrectSensitivityLevel() {
         val screen = ConfigureWifiApiScreen()
-        val preference = screen.preferences.first { it.key == "wifi_allow_wep_networks" }
+        val preference = screen.preferences.first { it.key == "prf_allow_wep_networks_enabled" }
         assertThat(preference.sensitivityLevel).isEqualTo(SensitivityLevel.DEEP_LINK_ONLY)
     }
 }
