@@ -1,0 +1,150 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.connecteddevice.associateddevice;
+
+import static com.android.settings.core.BasePreferenceController.AVAILABLE;
+import static com.android.settings.core.BasePreferenceController.DISABLED_FOR_USER;
+
+import static com.google.common.truth.Truth.assertThat;
+
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
+
+import android.companion.AssociationInfo;
+import android.companion.CompanionDeviceManager;
+import android.content.Context;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+
+import org.junit.Before;
+import org.junit.Rule;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.mockito.ArgumentCaptor;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
+import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
+
+@RunWith(RobolectricTestRunner.class)
+@EnableFlags(android.companion.Flags.FLAG_TRUST_PAIRING)
+public class AssociatedDeviceProactiveAssistanceControllerTest {
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
+    private static final String KEY = "test_key";
+    private Context mContext;
+    @Mock
+    private CompanionDeviceManager mCompanionDeviceManager;
+    private AssociatedDeviceProactiveAssistanceController mController;
+
+    @Before
+    public void setUp() {
+        MockitoAnnotations.initMocks(this);
+        mContext = spy(RuntimeEnvironment.application);
+        doReturn(mCompanionDeviceManager).when(mContext).getSystemService(
+                CompanionDeviceManager.class);
+        mController = new AssociatedDeviceProactiveAssistanceController(mContext, KEY);
+    }
+
+    @Test
+    public void getAvailabilityStatus_nullAssociation_returnsDisabledForUser() {
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(DISABLED_FOR_USER);
+    }
+
+    @Test
+    public void getAvailabilityStatus_nonNullAssociation_returnsAvailable() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[0]);
+        mController.init(associationInfo);
+        assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
+    }
+
+    @Test
+    public void isChecked_nullAssociation_returnsFalse() {
+        assertThat(mController.isChecked()).isFalse();
+    }
+
+    @Test
+    public void isChecked_noProactiveAssistanceTrustType_returnsFalse() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION
+        });
+        mController.init(associationInfo);
+        assertThat(mController.isChecked()).isFalse();
+    }
+
+    @Test
+    public void isChecked_hasProactiveAssistanceTrustType_returnsTrue() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[]{
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        });
+        mController.init(associationInfo);
+        assertThat(mController.isChecked()).isTrue();
+    }
+
+    @Test
+    public void setChecked_nullAssociation_returnsFalse() {
+        assertThat(mController.setChecked(true)).isFalse();
+        verify(mCompanionDeviceManager, never()).updateAssociation(any());
+    }
+
+    @Test
+    public void setChecked_true_addsTrustTypeAndUpdates() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION
+        });
+        mController.init(associationInfo);
+
+        assertThat(mController.setChecked(true)).isTrue();
+
+        ArgumentCaptor<AssociationInfo> captor = ArgumentCaptor.forClass(AssociationInfo.class);
+        verify(mCompanionDeviceManager).updateAssociation(captor.capture());
+        AssociationInfo updatedAssociation = captor.getValue();
+        assertThat(updatedAssociation.getTrustTypes()).asList().containsExactly(
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION,
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        );
+    }
+
+    @Test
+    public void setChecked_false_removesTrustTypeAndUpdates() {
+        AssociationInfo associationInfo = createAssociationInfo(1, new int[]{
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION,
+                CompanionDeviceManager.TRUST_TYPE_PROACTIVE_ASSISTANCE
+        });
+        mController.init(associationInfo);
+
+        assertThat(mController.setChecked(false)).isTrue();
+
+        ArgumentCaptor<AssociationInfo> captor = ArgumentCaptor.forClass(AssociationInfo.class);
+        verify(mCompanionDeviceManager).updateAssociation(captor.capture());
+        AssociationInfo updatedAssociation = captor.getValue();
+        assertThat(updatedAssociation.getTrustTypes()).asList().containsExactly(
+                CompanionDeviceManager.TRUST_TYPE_SCREEN_AUTOMATION
+        );
+    }
+
+    private AssociationInfo createAssociationInfo(int id, int[] trustTypes) {
+        return new AssociationInfo.Builder(id, 0, "com.android.settings")
+                .setDisplayName("Device")
+                .setTrustTypes(trustTypes)
+                .build();
+    }
+}

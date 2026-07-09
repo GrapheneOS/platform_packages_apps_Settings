@@ -97,6 +97,15 @@
         android:order="99"
         settings:controller="com.android.settings.connecteddevice.virtual.VirtualDeviceListController" />
 
+    <Preference
+        android:fragment="com.android.settings.connecteddevice.associateddevice.AssociatedDeviceListFragment"
+        android:icon="@drawable/ic_devices_other"
+        android:key="associated_devices"
+        android:order="98"
+        android:title="@string/associated_device_title"
+        android:summary="@string/associated_devices_summary"
+        settings:controller="com.android.settings.connecteddevice.associateddevice.AssociatedDevicePreferenceController" />
+
     <PreferenceCategory
         android:key="dashboard_tile_placeholder"
         android:order="-8" />

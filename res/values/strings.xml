@@ -16247,4 +16247,21 @@
     <string name="sim_protection_screen_lock_missing_title">Automatic unlock unavailable</string>
     <!-- Summary for the banner shown when screen lock is missing on SIM protection page [CHAR LIMIT=NONE] -->
     <string name="sim_protection_screen_lock_missing_summary">A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM.</string>
+
+    <!-- Associated Device start -->
+    <!-- Dialog message for confirming that a user wishes to forget an associated device. -->
+    <string name="associated_device_unpair_dialog_body">Application <xliff:g id="app_name">%1$s</xliff:g> will no longer manage <xliff:g id="device_name">%2$s</xliff:g></string>
+    <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
+    <string name="associated_device_title">Associated Devices</string>
+    <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=50] -->
+    <string name="associated_devices_summary">Manage devices that are associated with your device.</string>
+    <!-- Title of UI Automation [CHAR LIMIT=20] -->
+    <string name="associated_device_screen_automation_title">UI Automation</string>
+    <!-- Summary of UI Automation [CHAR LIMIT=50] -->
+    <string name="associated_device_screen_automation_summary">Allow context aware AI automation</string>
+    <!-- Title of Personal Context Sync [CHAR LIMIT=30] -->
+    <string name="associated_device_proactive_assistance_title">Personal Context Sync</string>
+    <!-- Summary of Personal Context Sync [CHAR LIMIT=50] -->
+    <string name="associated_device_proactive_assistance_summary">Sync context data for personalized services</string>
+    <!-- Associated Device end -->
 </resources>
