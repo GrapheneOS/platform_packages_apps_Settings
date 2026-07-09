@@ -20,6 +20,8 @@ import android.app.appsearch.GenericDocument
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settingslib.graph.PreferenceGetterResponse
+import com.android.settingslib.graph.PreferenceSetterRequest
+import com.android.settingslib.graph.PreferenceSetterResponse
 import com.android.settingslib.graph.PreferenceSetterResult
 import com.android.settingslib.graph.proto.PreferenceErrorProto
 import com.android.settingslib.graph.proto.PreferenceProto
@@ -27,6 +29,7 @@ import com.android.settingslib.graph.proto.PreferenceValueProto
 import com.android.settingslib.metadata.PreferenceCoordinate
 import com.android.settingslib.metadata.SensitivityLevel
 import com.google.common.truth.Truth.assertThat
+import com.google.common.truth.Truth.assertWithMessage
 import kotlinx.coroutines.test.runTest
 import org.junit.Before
 import org.junit.Test
@@ -128,5 +131,46 @@ class CatalystStateSetterExecutorTest {
         assertThat(result.result?.isSuccessful).isFalse()
         assertThat(result.result?.currentValue).isEqualTo("N/A")
         assertThat(result.result?.failureReason).isEqualTo("Preconditions failed")
+    }
+
+    @Test
+    fun execute_withLongValue_parsesCorrectly() = runTest {
+        val proto =
+            PreferenceProto.newBuilder()
+                .setValue(PreferenceValueProto.newBuilder().setIntValue(1).build())
+                .setAvailable(true)
+                .setEnabled(true)
+                .setWritable(true)
+                .setSensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+                .build()
+
+        val coord = PreferenceCoordinate("screen", "key")
+        val response =
+            PreferenceGetterResponse(
+                errors = emptyMap<PreferenceCoordinate, Int>(),
+                preferences = mapOf<PreferenceCoordinate, PreferenceProto>(coord to proto),
+            )
+        ShadowPreferenceServiceClient.mockGetterResponse = response
+        ShadowPreferenceServiceClient.mockSetterResponse =
+            PreferenceSetterResponse(errorCode = PreferenceSetterResult.OK)
+
+        val innerDoc =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyString("key", "screen/key")
+                .setPropertyLong("value", 2L)
+                .build()
+        val params =
+            GenericDocument.Builder<GenericDocument.Builder<*>>("namespace", "id", "schema")
+                .setPropertyDocument("setDeviceStateItemParams", innerDoc)
+                .build()
+
+        val result = executor.execute(DeviceStateAppFunctionType.SET_DEVICE_STATE, params)
+
+        val executeResult = result.result
+        assertWithMessage("Execution failed. currentValue: ${executeResult?.currentValue}, failureReason: ${executeResult?.failureReason}")
+            .that(executeResult?.isSuccessful)
+            .isTrue()
+        val lastRequest = ShadowPreferenceServiceClient.lastRequest as PreferenceSetterRequest
+        assertThat(lastRequest.value.intValue).isEqualTo(2)
     }
 }
