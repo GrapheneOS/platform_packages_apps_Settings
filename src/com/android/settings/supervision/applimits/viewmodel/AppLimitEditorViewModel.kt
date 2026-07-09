@@ -50,6 +50,9 @@ class AppLimitEditorViewModel(
     private val _timeLimit = MutableStateFlow(policy?.getTimeLimit() ?: Duration.ofMinutes(15))
     val timeLimit: StateFlow<Duration> = _timeLimit.asStateFlow()
 
+    private val _isTimePickerVisible = MutableStateFlow(false)
+    val isTimePickerVisible: StateFlow<Boolean> = _isTimePickerVisible.asStateFlow()
+
     // Derived State Flow representing the pending policy (null if no change from original)
     val updatedPolicyFlow: StateFlow<PackageUsagePolicy?> =
         combine(_isAppAllowed, _isTimeLimitEnabled, _timeLimit, appItem) {
@@ -86,11 +89,13 @@ class AppLimitEditorViewModel(
     fun updateLimitPolicy(limitType: Int, timeLimit: Duration? = null) {
         if (limitType == PackageUsagePolicy.TYPE_TIME_LIMIT) {
             _isTimeLimitEnabled.value = true
+            _isTimePickerVisible.value = true
             if (timeLimit != null) {
                 _timeLimit.value = timeLimit
             }
         } else if (limitType == PackageUsagePolicy.TYPE_ALLOWED) {
             _isTimeLimitEnabled.value = false
+            _isTimePickerVisible.value = false
         }
     }
 

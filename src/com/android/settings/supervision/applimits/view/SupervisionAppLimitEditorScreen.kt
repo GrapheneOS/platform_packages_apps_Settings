@@ -195,6 +195,16 @@ open class SupervisionAppLimitEditorScreen :
                             fragment.activity?.setResult(RESULT_OK, resultIntent)
                         }
                     }
+                    launch {
+                        fragmentViewModel.isTimePickerVisible.collect {
+                            val appItem = fragmentViewModel.appItem.value ?: return@collect
+                            updatePreferencesState(
+                                context,
+                                appItem,
+                                fragmentViewModel.updatedPolicy,
+                            )
+                        }
+                    }
                 }
             }
         }
@@ -262,8 +272,9 @@ open class SupervisionAppLimitEditorScreen :
             updateBlockedTextPreference(context, isVisible = !isAppAllowed)
             updateTimeLimitPreferencesVisibility(
                 context,
-                isVisible = isAppAllowed,
+                isCategoryVisible = isAppAllowed,
                 isLimitSet = isLimitSet,
+                isTimePickerVisible = fragmentViewModel.isTimePickerVisible.value,
             )
         }
 
@@ -298,8 +309,9 @@ open class SupervisionAppLimitEditorScreen :
 
     private fun updateTimeLimitPreferencesVisibility(
         context: PreferenceLifecycleContext,
-        isVisible: Boolean,
+        isCategoryVisible: Boolean,
         isLimitSet: Boolean,
+        isTimePickerVisible: Boolean,
     ) {
         val category = context.findPreference<Preference>(TIME_LIMIT_CATEGORY_KEY)
         val noLimitPreference =
@@ -308,10 +320,16 @@ open class SupervisionAppLimitEditorScreen :
             context.findPreference<Preference>(SupervisionAppLimitEditorSetLimitPreference.KEY)
         val timePickerPreference =
             context.findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
-        category?.isVisible = isVisible
-        noLimitPreference?.isVisible = isVisible
-        setLimitPreference?.isVisible = isVisible
-        timePickerPreference?.isVisible = isVisible && isLimitSet
+        category?.isVisible = isCategoryVisible
+        noLimitPreference?.isVisible = isCategoryVisible
+        setLimitPreference?.isVisible = isCategoryVisible
+        // If an app already has a time limit set, _isTimeLimitEnabled Flow is already true.
+        // Clicking "Set time limit" does not change its value, so updatedPolicyFlow will not emit
+        // and updateTimeLimitPreferencesVisibility() would never be called. Observing the new
+        // isTimePickerVisible flow ensures a reactive update is triggered to expand the picker on
+        // user click.
+        val showTimePicker = isCategoryVisible && isLimitSet && isTimePickerVisible
+        timePickerPreference?.isVisible = showTimePicker
     }
 
     private fun updateLimitPolicy(limitType: Int, timeLimit: Duration? = null) {
