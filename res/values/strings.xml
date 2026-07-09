@@ -2201,17 +2201,6 @@
 
     <!-- External Display settings. The title of the screen. [CHAR LIMIT=40] -->
     <string name="external_display_settings_title">External displays</string>
-    <!-- Title of the preference to connect to a wireless display [CHAR LIMIT=40] -->
-    <string name="connect_display_preference_title">Connect display</string>
-    <!-- Title of the wireless display scanning page [CHAR LIMIT=100] -->
-    <string name="connect_wireless_display_page_title">Connect to a wireless display</string>
-    <!-- Title of the available displays category in the scanning page [CHAR LIMIT=60] -->
-    <string name="available_displays_category_title">Available displays</string>
-    <!-- Message shown when no wireless displays are found during scanning [CHAR LIMIT=100] -->
-    <string name="wireless_display_no_devices_found">No wireless displays</string>
-    <!-- Description shown when no wireless displays are found during scanning, instructing the user [CHAR LIMIT=NONE] -->
-    <string name="wireless_display_no_devices_found_summary">Check that your display is nearby and on the same Wi-Fi network</string>
-
     <!-- Built-in display settings category. Appears in External displays and Connected Displays fragments. -->
     <string name="builtin_display_settings_category">Built-in display</string>
     <!-- Built-in display settings category. Toggle to include / exclude built-in display as part of DisplayTopology. -->
