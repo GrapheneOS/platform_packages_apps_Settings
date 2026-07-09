@@ -51,7 +51,9 @@ import org.robolectric.annotation.Config;
 
 import java.util.ArrayList;
 import java.util.Collection;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowBluetoothAdapter.class})
@@ -191,11 +193,13 @@ public class SavedBluetoothDeviceUpdaterTest {
     @Test
     public void forceUpdate_findCachedBluetoothDeviceIsMatched_addPreference() {
         setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ false);
-        final List<BluetoothDevice> bluetoothDevices = new ArrayList<>();
+        final Set<BluetoothDevice> bluetoothDevices = new HashSet<>();
         bluetoothDevices.add(mBluetoothDevice);
 
         when(mBluetoothAdapter.isEnabled()).thenReturn(true);
-        when(mBluetoothAdapter.getMostRecentlyConnectedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(new ArrayList<>(bluetoothDevices));
         when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
         when(mDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedBluetoothDevice);
         when(mBluetoothDevice.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
@@ -211,11 +215,13 @@ public class SavedBluetoothDeviceUpdaterTest {
     @Test
     public void forceUpdate_findCachedBluetoothDeviceNotMatched_removePreference() {
         setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ false);
-        final List<BluetoothDevice> bluetoothDevices = new ArrayList<>();
+        final Set<BluetoothDevice> bluetoothDevices = new HashSet<>();
         bluetoothDevices.add(mBluetoothDevice);
 
         when(mBluetoothAdapter.isEnabled()).thenReturn(true);
-        when(mBluetoothAdapter.getMostRecentlyConnectedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(new ArrayList<>(bluetoothDevices));
         when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
         when(mDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedBluetoothDevice);
         when(mBluetoothDevice.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
@@ -229,11 +235,13 @@ public class SavedBluetoothDeviceUpdaterTest {
     @Test
     public void forceUpdate_showConnectedDevice_findConnectedDevice_notRemovePreference() {
         setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ true);
-        final List<BluetoothDevice> bluetoothDevices = new ArrayList<>();
+        final Set<BluetoothDevice> bluetoothDevices = new HashSet<>();
         bluetoothDevices.add(mBluetoothDevice);
 
         when(mBluetoothAdapter.isEnabled()).thenReturn(true);
-        when(mBluetoothAdapter.getMostRecentlyConnectedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(new ArrayList<>(bluetoothDevices));
         when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
         when(mDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedBluetoothDevice);
         when(mBluetoothDevice.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
@@ -247,11 +255,13 @@ public class SavedBluetoothDeviceUpdaterTest {
     @Test
     public void forceUpdate_notFindCachedBluetoothDevice_doNothing() {
         setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ false);
-        final List<BluetoothDevice> bluetoothDevices = new ArrayList<>();
+        final Set<BluetoothDevice> bluetoothDevices = new HashSet<>();
         bluetoothDevices.add(mBluetoothDevice);
 
         when(mBluetoothAdapter.isEnabled()).thenReturn(true);
-        when(mBluetoothAdapter.getMostRecentlyConnectedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(new ArrayList<>(bluetoothDevices));
         when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
         when(mDeviceManager.findDevice(mBluetoothDevice)).thenReturn(null);
 
@@ -281,7 +291,7 @@ public class SavedBluetoothDeviceUpdaterTest {
     @Test
     public void forceUpdate_deviceNotContain_removePreference() {
         setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ false);
-        final List<BluetoothDevice> bluetoothDevices = new ArrayList<>();
+        final Set<BluetoothDevice> bluetoothDevices = new HashSet<>();
         bluetoothDevices.add(mBluetoothDevice);
         final BluetoothDevice device2 = mock(BluetoothDevice.class);
         final CachedBluetoothDevice cachedDevice2 = mock(CachedBluetoothDevice.class);
@@ -292,7 +302,9 @@ public class SavedBluetoothDeviceUpdaterTest {
         when(cachedDevice2.getAddress()).thenReturn("04:52:C7:0B:D8:3S");
         when(mDeviceManager.findDevice(device2)).thenReturn(cachedDevice2);
         when(mBluetoothAdapter.isEnabled()).thenReturn(true);
-        when(mBluetoothAdapter.getMostRecentlyConnectedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(new ArrayList<>(bluetoothDevices));
         when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
         when(mDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedBluetoothDevice);
         when(mBluetoothDevice.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
@@ -309,11 +321,13 @@ public class SavedBluetoothDeviceUpdaterTest {
     @Test
     public void forceUpdate_deviceIsSubDevice_doesNothing() {
         setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ false);
-        final List<BluetoothDevice> bluetoothDevices = new ArrayList<>();
+        final Set<BluetoothDevice> bluetoothDevices = new HashSet<>();
         bluetoothDevices.add(mBluetoothDevice);
 
         when(mBluetoothAdapter.isEnabled()).thenReturn(true);
-        when(mBluetoothAdapter.getMostRecentlyConnectedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bluetoothDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(new ArrayList<>(bluetoothDevices));
         when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
         when(mDeviceManager.findDevice(mBluetoothDevice)).thenReturn(mCachedBluetoothDevice);
         when(mDeviceManager.isSubDevice(mBluetoothDevice)).thenReturn(true);
@@ -324,6 +338,53 @@ public class SavedBluetoothDeviceUpdaterTest {
         verify(mBluetoothDeviceUpdater, never())
                 .addPreference(
                         mCachedBluetoothDevice, BluetoothDevicePreference.SortType.TYPE_NO_SORT);
+    }
+
+    @Test
+    public void forceUpdate_combinesBondedAndMostRecentlyConnectedDevices() {
+        setUpSavedBluetoothDeviceUpdaterUnderTest(/* showConnectedDevice */ false);
+        final BluetoothDevice device1 = mock(BluetoothDevice.class);
+        final BluetoothDevice device2 = mock(BluetoothDevice.class);
+        final CachedBluetoothDevice cachedDevice1 = mock(CachedBluetoothDevice.class);
+        final CachedBluetoothDevice cachedDevice2 = mock(CachedBluetoothDevice.class);
+
+        when(device1.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
+        when(device2.getBondState()).thenReturn(BluetoothDevice.BOND_BONDED);
+        when(device1.isConnected()).thenReturn(false);
+        when(device2.isConnected()).thenReturn(false);
+
+        when(cachedDevice1.getDevice()).thenReturn(device1);
+        when(cachedDevice2.getDevice()).thenReturn(device2);
+        when(cachedDevice1.getAddress()).thenReturn("04:52:C7:0B:D8:31");
+        when(cachedDevice2.getAddress()).thenReturn("04:52:C7:0B:D8:32");
+        Pair<Drawable, String> pairs = new Pair<>(mDrawable, "fake_device");
+        when(cachedDevice1.getDrawableWithDescription()).thenReturn(pairs);
+        when(cachedDevice2.getDrawableWithDescription()).thenReturn(pairs);
+
+        mCachedDevices.add(cachedDevice1);
+        mCachedDevices.add(cachedDevice2);
+
+        final Set<BluetoothDevice> bondedDevices = new HashSet<>();
+        bondedDevices.add(device1);
+        final List<BluetoothDevice> mostRecentlyConnectedDevices = new ArrayList<>();
+        mostRecentlyConnectedDevices.add(device2);
+
+        when(mBluetoothAdapter.isEnabled()).thenReturn(true);
+        when(mBluetoothAdapter.getBondedDevices()).thenReturn(bondedDevices);
+        when(mBluetoothAdapter.getMostRecentlyConnectedDevices())
+                .thenReturn(mostRecentlyConnectedDevices);
+        when(mBluetoothManager.getCachedDeviceManager()).thenReturn(mDeviceManager);
+        when(mDeviceManager.findDevice(device1)).thenReturn(cachedDevice1);
+        when(mDeviceManager.findDevice(device2)).thenReturn(cachedDevice2);
+
+        mBluetoothDeviceUpdater.forceUpdate();
+
+        verify(mBluetoothDeviceUpdater)
+                .addPreference(
+                        cachedDevice1, BluetoothDevicePreference.SortType.TYPE_NO_SORT);
+        verify(mBluetoothDeviceUpdater)
+                .addPreference(
+                        cachedDevice2, BluetoothDevicePreference.SortType.TYPE_NO_SORT);
     }
 
     @Test
