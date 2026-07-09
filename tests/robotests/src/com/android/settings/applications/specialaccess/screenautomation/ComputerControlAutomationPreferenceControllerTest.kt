@@ -17,6 +17,7 @@
 package com.android.settings.applications.specialaccess.screenautomation
 
 import android.content.Context
+import android.content.pm.PackageManager
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.annotations.RequiresFlagsEnabled
@@ -31,6 +32,10 @@ import com.android.settings.spa.SpaActivity.Companion.startSpaActivity
 import com.android.settings.spa.app.specialaccess.ComputerControlAppInfoPageProvider
 import com.android.settings.spa.app.specialaccess.ComputerControlAutomationAppListProvider
 import com.android.settings.spa.app.specialaccess.ComputerControlAutomationPreferenceController
+import com.android.settings.spa.app.specialaccess.FEATURE_COMPUTER_CONTROL
+import com.android.settingslib.spa.framework.common.SettingsPageProviderRepository
+import com.android.settingslib.spa.framework.common.SpaEnvironment
+import com.android.settingslib.spa.framework.common.SpaEnvironmentFactory
 import com.google.common.truth.Truth.assertThat
 import java.lang.reflect.Field
 import org.junit.Before
@@ -54,11 +59,22 @@ class ComputerControlAutomationPreferenceControllerTest {
     @get:Rule val mockitoRule: MockitoRule = MockitoJUnit.rule()
 
     @Mock private lateinit var context: Context
+    @Mock private lateinit var packageManager: PackageManager
     private lateinit var controller: ComputerControlAutomationPreferenceController
 
     @Before
     fun setUp() {
+        whenever(context.packageManager).thenReturn(packageManager)
+        whenever(packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)).thenReturn(true)
+        val testSpaEnvironment = TestSpaEnvironment(context)
+        SpaEnvironmentFactory.reset(testSpaEnvironment)
         controller = ComputerControlAutomationPreferenceController(context, "test_key")
+    }
+
+    private class TestSpaEnvironment(context: Context) : SpaEnvironment(context) {
+        override val pageProviderRepository = lazy {
+            SettingsPageProviderRepository(allPageProviders = emptyList(), rootPages = emptyList())
+        }
     }
 
     @Test
@@ -77,6 +93,14 @@ class ComputerControlAutomationPreferenceControllerTest {
     @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
     fun getAvailabilityStatus_flagEnabled_isAvailable() {
         assertThat(controller.availabilityStatus).isEqualTo(BasePreferenceController.AVAILABLE)
+    }
+
+    @Test
+    @EnableFlags(android.companion.virtualdevice.flags.Flags.FLAG_COMPUTER_CONTROL_ACCESS)
+    fun getAvailabilityStatus_flagEnabled_featureDisabled_isUnsupported() {
+        whenever(packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)).thenReturn(false)
+        assertThat(controller.availabilityStatus)
+            .isEqualTo(BasePreferenceController.UNSUPPORTED_ON_DEVICE)
     }
 
     @Test

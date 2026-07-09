@@ -30,7 +30,10 @@ import com.android.settings.spa.SpaActivity.Companion.startSpaActivity
 class ComputerControlAutomationPreferenceController(context: Context, key: String) :
     BasePreferenceController(context, key) {
     override fun getAvailabilityStatus(): Int {
-        return if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
+        val hasFeature = mContext.packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)
+        return if (
+            android.companion.virtualdevice.flags.Flags.computerControlAccess() && hasFeature
+        ) {
             AVAILABLE
         } else {
             UNSUPPORTED_ON_DEVICE
