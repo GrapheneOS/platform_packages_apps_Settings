@@ -133,3 +133,10 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
+
+flag {
+    name: "privacy_dashboard_pcc_audit_logs_enabled"
+    namespace: "android_settings"
+    description: "Feature flag to enable rendering the UI for the PCC audit logs screen in the Privacy Dashboard"
+    bug: "512793918"
+}
