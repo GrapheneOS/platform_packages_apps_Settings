@@ -951,6 +951,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"ସବିଶେଷ NFC ଲଗିଂ କେବଳ ଉନ୍ନତି ପାଇଁ ଉଦ୍ଦିଷ୍ଟ। ବଗ ରିପୋର୍ଟରେ ଅତିରିକ୍ତ NFC ଡାଟା ଅନ୍ତର୍ଭୁକ୍ତ କରାଯାଏ, ଯେଉଁଥିରେ ବ୍ୟକ୍ତିଗତ ସୂଚନା ଥାଇପାରେ। ଏହି ସେଟିଂକୁ ପରିବର୍ତ୍ତନ କରିବା ପାଇଁ ଆପଣଙ୍କ ଡିଭାଇସକୁ ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ।"</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"ରିଷ୍ଟାର୍ଟ କରନ୍ତୁ"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"ଏକ୍ସଟର୍ନାଲ ଡିସପ୍ଲେ"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"ବିଲ୍ଟ-ଇନ ଡିସପ୍ଲେ"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"ୟୁନିଭର୍ସାଲ କର୍ସର"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ଆପଣଙ୍କ ମାଉସକୁ ଡିସପ୍ଲେଗୁଡ଼ିକ ମଧ୍ୟରେ ମୁଭ କରନ୍ତୁ"</string>
@@ -976,6 +986,22 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"କୌଣସି ଡିସପ୍ଲେ କନେକ୍ଟ କରାଯାଇନାହିଁ"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"ଆରମ୍ଭ କରିବାକୁ ଏକ ଏକ୍ସଟର୍ନାଲ ଡିସପ୍ଲେ କନେକ୍ଟ କରନ୍ତୁ କିମ୍ବା ଏକ ଭିନ୍ନ କେବୁଲକୁ ବ୍ୟବହାର କରି ଦେଖନ୍ତୁ"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"ଅଧିକ ବିକଳ୍ପ"</string>
+    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
+    <skip />
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"ହିଣ୍ଟ ଟେକ୍ସଟର ସାଇକିଲିଂ ଆନିମେସନକୁ ବିରତ କରନ୍ତୁ"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"ଡିସପ୍ଲେକୁ ପୁଣି ବ୍ୟବସ୍ଥିତ କରିବା ପାଇଁ ହୋଲ୍ଡ କରି ଡ୍ରାଗ କରନ୍ତୁ"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"ନାଭିଗେସନ ତୀରଗୁଡ଼ିକ ଦେଖାଇବାକୁ ଟାପ କରନ୍ତୁ"</string>
@@ -993,6 +1019,10 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"ଡିସପ୍ଲେ: %1$s ତଳକୁ ମୁଭ ହୋଇଛି"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"ଡିସପ୍ଲେ: %1$s ବାମକୁ ମୁଭ ହୋଇଛି"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"ଡିସପ୍ଲେ: %1$s ଡାହାଣକୁ ମୁଭ ହୋଇଛି"</string>
+    <!-- no translation found for down_arrow_expand (405887839835187596) -->
+    <skip />
+    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
+    <skip />
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"ମିରର୍"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"ୱେୟାରଲେସ୍‌ ପ୍ରଦର୍ଶନ ସକ୍ଷମ କରନ୍ତୁ"</string>
@@ -1511,7 +1541,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM ସୁରକ୍ଷା"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"ଆପଣ ଏକ PIN ମାଧ୍ୟମରେ ଆପଣଙ୍କ SIM କାର୍ଡକୁ ସୁରକ୍ଷିତ କରିପାରିବେ, ତେଣୁ ଏହି ଡିଭାଇସରୁ କାଢ଼ି ଦିଆଗଲେ ଏହାକୁ ବ୍ୟବହାର କରାଯାଇପାରିବ ନାହିଁ"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"ଏହି ଡିଭାଇସରୁ eSIMକୁ କାଢ଼ି ଦିଆଯାଇପାରିବ ନାହିଁ"</string>
-    <string name="sim_protection_page_footer" msgid="6453512051595162963">"ଆପଣ ଏକ PIN ମାଧ୍ୟମରେ ଆପଣଙ୍କ SIM କାର୍ଡକୁ ସୁରକ୍ଷିତ ରଖିଲେ, ଆପଣ ଆପଣଙ୍କ ଡିଭାଇସକୁ ରିଷ୍ଟାର୍ଟ କିମ୍ବା ଫେକ୍ଟୋରୀ ରିସେଟ କଲେ କିମ୍ବା ଆପଣଙ୍କ ଡିଭାଇସରୁ କାର୍ଡକୁ କାଢ଼ି ଦେଲେ ଏହା ସ୍ୱତଃ ଲକ ହୋଇଯିବ।\n\nଏକ eSIMକୁ କେବଳ ମାନୁଆଲ ଅନଲକ ବ୍ୟବହାର କରି ସୁରକ୍ଷିତ ରଖାଯାଇପାରିବ।\n\nଆପଣଙ୍କ SIM ଲକ ଥିଲେ ମଧ୍ୟ ଜରୁରୀକାଳୀନ କଲିଂ ଉପଲବ୍ଧ ଅଟେ।"</string>
+    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM ଲକ କରନ୍ତୁ"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN ବଦଳାନ୍ତୁ"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"ଆପଣଙ୍କ SIM କାର୍ଡ ପାଇଁ ଏକ ନୂଆ PIN ସେଟ କରନ୍ତୁ"</string>
@@ -1528,6 +1559,10 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"SIM ଲକକୁ ବନ୍ଦ କରାଯାଇପାରିବ ନାହିଁ"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM ଲକକୁ ଚାଲୁ କରାଯାଇପାରିବ ନାହିଁ"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ଠିକ ଅଛି"</string>
+    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
+    <skip />
+    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
+    <skip />
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ବାତିଲ କରନ୍ତୁ"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Password Managerରେ PIN ସେଭ କରନ୍ତୁ"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM ସୁରକ୍ଷା ସେଟିଂସ"</string>
@@ -1548,9 +1583,11 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android ଦ୍ୱାରା ପରିଚାଳନା କରାଯାଇଥିବା SIMର PIN"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ଫୋନ ବ୍ୟବହାର କରିବାକୁ PIN ଆବଶ୍ୟକ"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"ସ୍ୱତଃ SIM ସୁରକ୍ଷା ପାଇଁ ଲକସ୍କ୍ରିନ ଆବଶ୍ୟକ, ବର୍ତ୍ତମାନ କେବଳ ମାନୁଆଲ ଉପଲବ୍ଧ"</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"SIM ଲକ ଚାଲୁ କରିବାକୁ PIN ଲେଖନ୍ତୁ"</string>
+    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ଜାରି ରଖିବାକୁ ଆପଣଙ୍କ ବର୍ତ୍ତମାନର SIM PIN ଲେଖନ୍ତୁ"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"SIM ଲକ ବନ୍ଦ କରିବାକୁ PIN ଲେଖନ୍ତୁ"</string>
+    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"କେରିଅର ଡିଫଲ୍ଟ ବ୍ୟବହାର କର"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM ସୁରକ୍ଷା ମୋଡ ବାଛନ୍ତୁ"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ମାନୁଆଲ ଅନଲକ"</string>
@@ -1560,9 +1597,17 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ଏକ ନୂଆ SIM PIN ସେଟ କରନ୍ତୁ"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN 4ରୁ 8 ଅଙ୍କ ବିଶିଷ୍ଟ ହେବା ଆବଶ୍ୟକ"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ଆପଣଙ୍କ SIM PIN ପୁଣି-ଲେଖନ୍ତୁ"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINଗୁଡ଼ିକ ମେଳ ହେଉନାହିଁ। ନୂଆ SIM PINକୁ ସୁନିଶ୍ଚିତ କରନ୍ତୁ।"</string>
+    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
+    <skip />
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{ଭୁଲ PIN। # ପ୍ରଚେଷ୍ଟା ବାକି ଅଛି।}other{ଭୁଲ PIN। # ପ୍ରଚେଷ୍ଟା ବାକି ଅଛି।}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"SIM PIN ଲେଖନ୍ତୁ"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
+    <skip />
+    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
+    <skip />
+    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
+    <skip />
+    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ପ୍ରଥମ SIM କାର୍ଡ ସ୍ଲଟ"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ଦ୍ୱିତୀୟ SIM କାର୍ଡ ସ୍ଲଟ"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN ପୂର୍ବବର୍ତ୍ତୀ PINରେ ରିସେଟ ହୋଇଛି"</string>
@@ -2825,6 +2870,10 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"ରଙ୍ଗ ଚିହ୍ନିବାରେ ସମସ୍ୟା ଥିବା ବ୍ୟକ୍ତିଙ୍କ ସହାୟତା ପାଇଁ ଏହା ରଙ୍ଗଗୁଡ଼ିକ କିପରି ଡିସପ୍ଲେ ହୁଏ ତାହାକୁ ଆଡଜଷ୍ଟ କରେ"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"ସଂଶୋଧନର ପ୍ରକାର"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"ବିଭିନ୍ନ ପ୍ରକାର ରଙ୍ଗ ମଧ୍ୟରେ ଥିବା ପାର୍ଥକ୍ୟକୁ ସହଜରେ ଜାଣିବା ପାଇଁ ରଙ୍ଗ ସଂଶୋଧନ ସ୍କ୍ରିନର ରଙ୍ଗଗୁଡ଼ିକୁ ବଦଳାଇଥାଏ। ଏହି ଫିଚରଟି ରଙ୍ଗ ଚିହ୍ନିବାରେ ସମସ୍ୟା ଥିବା ବ୍ୟକ୍ତିମାନଙ୍କ ପାଇଁ ଡିଜାଇନ କରାଯାଇଛି ଏବଂ ଏହା ସାଧାରଣ ଭାବେ ଡିସପ୍ଲେ ବୃଦ୍ଧି ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ନୁହେଁ।"</string>
+    <!-- no translation found for color_correction_preview_photo_title (4173292346780437725) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_map_title (7116748930246716317) -->
+    <skip />
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"ସାମ୍ପଲ ଇମେଲ"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"ଶୁଭ ସକାଳ! ପ୍ରୋଜେକ୍ଟ ପାଇଁ &lt;a href=&gt;ସେୟାର କରାଯାଇଥିବା ଡକ୍ୟୁମେଣ୍ଟ&lt;/a&gt; ଏଠାରେ ଦିଆଯାଇଛି। ଦୟାକରି ଲାଲ ରଙ୍ଗରେ ମାର୍କ କରାଯାଇଥିବା &lt;font color=red&gt;ଜରୁରୀ ଆଇଟମ&lt;/font&gt; ଏବଂ ସବୁଜ ରଙ୍ଗରେ ମାର୍କ କରାଯାଇଥିବା &lt;font color=green&gt;ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଥିବା ଆଇଟମଗୁଡ଼ିକ&lt;/font&gt;ର ରିଭ୍ୟୁ କରନ୍ତୁ।"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ଲାଲ-ସବୁଜ, ସବୁଜ ରଙ୍ଗ ଦେଖିବାରେ ସମସ୍ୟା"</string>
@@ -4762,14 +4811,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"ମିଡିଆ ଆଉଟପୁଟ ସୁଇଚ କରିବାକୁ ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"କନେକ୍ଟ କରାଯାଇଥିବା କେଉଁ ଡିଭାଇସ ଅନ୍ୟ ଆପ୍ସରୁ ଅଡିଓ କିମ୍ୱା ଭିଡିଓ ପ୍ଲେ କରିବ ତାହା ବାଛିବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଯଦି ଅନୁମତି ଦିଆଯାଏ, ତେବେ ଏହି ଆପ ହେଡଫୋନ ଓ ସ୍ପିକର ପରି ଉପଲବ୍ଧ ଡିଭାଇସଗୁଡ଼ିକର ଏକ ତାଲିକାକୁ ଆକ୍ସେସ କରିପାରିବ ଏବଂ ଅଡିଓ କିମ୍ୱା ଭିଡିଓ ଷ୍ଟ୍ରିମ ବା କାଷ୍ଟ କରିବାକୁ କେଉଁ ଆଉଟପୁଟ ଡିଭାଇସକୁ ବ୍ୟବହାର କରାଯିବ ତାହା ବାଛିପାରିବ।"</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"ସବୁ ଫାଇଲକୁ ଆକ୍ସେସ"</string>
-    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
-    <skip />
-    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
-    <skip />
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"ଆସିଷ୍ଟାଣ୍ଟ ଅଡିଓକୁ ପରିଚାଳନା କରନ୍ତୁ"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"ଆସିଷ୍ଟାଣ୍ଟ, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"ଆସିଷ୍ଟାଣ୍ଟ ଅଡିଓ ପରିଚାଳନା ପାଇଁ ଅନୁମତି ଦିଅନ୍ତୁ"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"ଏହି ଡିଭାଇସରେ ଆସିଷ୍ଟାଣ୍ଟ ଅଡିଓକୁ ପରିଚାଳନା କରିବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ।"</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"ସମସ୍ତ ଫାଇଲକୁ ପରିଚାଳନା ପାଇଁ ଆକ୍ସେସ୍ ଦିଅନ୍ତୁ"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"ଏହି ଡିଭାଇସ୍ କିମ୍ବା ଯେ କୌଣସି ସଂଯୁକ୍ତ ଥିବା ଷ୍ଟୋରେଜ୍ ଭଲ୍ୟୁମରେ ଥିବା ସମସ୍ତ ଫାଇଲକୁ ପଢ଼ିବା, ପରିବର୍ତ୍ତନ କରିବା ଏବଂ ଡିଲିଟ୍ କରିବା ପାଇଁ ଏହି ଆପକୁ ଅନୁମତି ଦିଅନ୍ତୁ। ଯଦି ଅନୁମତି ଦିଆଯାଏ, ତେବେ ଆପ୍ ଆପଣଙ୍କୁ ସ୍ପଷ୍ଟ ନକରି ଫାଇଲଗୁଡ଼ିକୁ ଆକ୍ସେସ୍ କରିପାରେ।"</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"ସମସ୍ତ ଫାଇଲକୁ ଆକ୍ସେସ୍ କରିପାରିବ"</string>
@@ -6297,9 +6342,6 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"କୌଣସି ସମୟ ସୀମା ନାହିଁ"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"ସମୟ ସୀମା ସେଟ କରନ୍ତୁ (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"ଯଦି ଆପଣ ଏହି ଆପକୁ ବ୍ଲକ କରନ୍ତି, ତେବେ Android ଓ ଅନ୍ୟ ଆପ୍ସ ଆଉ ଆଶାନୁରୂପେ କାର୍ଯ୍ୟ କରିନପାରେ। ମନେ ରଖନ୍ତୁ, ଏହା ଆପଣଙ୍କ ଡିଭାଇସରେ ପ୍ରି-ଇନଷ୍ଟଲ ଥିବା ଯୋଗୁଁ ଆପଣ ଏହି ଆପକୁ ଡିଲିଟ କରିପାରିବେ ନାହିଁ। ଏହାକୁ ବ୍ଲକ କରି, ଏହି ଆପକୁ ଆପଣ ବନ୍ଦ କରିବେ ଏବଂ ଆପଣଙ୍କର ଡିଭାଇସରେ ଲୁଚାଇବେ।"</string>
-    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"ଆପକୁ ବ୍ଲକ କରନ୍ତୁ"</string>
-    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"ବାତିଲ କରନ୍ତୁ"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"ଆପ ବିବରଣୀ"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"ଏହି ଆପ ସେଟିଂସରେ ପରିବର୍ତ୍ତନଗୁଡ଼ିକ କେବଳ ଏହି ଡିଭାଇସରେ ଲାଗୁ ହୁଏ"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"ସିଷ୍ଟମ ଆପ୍ସ ସର୍ବଦା ଉପଲବ୍ଧ ଥାଏ ଏବଂ ଏଥିପାଇଁ କୌଣସି ସମୟ ସୀମା ରଖାଯାଇପାରିବ ନାହିଁ କିମ୍ବା ଏହାକୁ ବ୍ଲକ କରାଯାଇପାରିବ ନାହିଁ"</string>
@@ -6509,9 +6551,24 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"ଆପଣଙ୍କ ବାୟୋମେଟ୍ରିକ୍ସ କିମ୍ବା ସ୍କ୍ରିନ ଲକ ମାଧ୍ୟମରେ ଆପ ଲକ ଆପଣଙ୍କ ଆପ୍ସକୁ ସୁରକ୍ଷିତ କରେ"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"ଆପ ଲକ ସେଟିଂସ"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM ସିକ୍ୟୁରିଟି"</string>
-    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"ଏହି ଡିଭାଇସରୁ ଆପଣଙ୍କ SIMକୁ କାଢ଼ି ଦିଆଗଲେ ଏହାକୁ ଅନଲକ କରିବା ପାଇଁ ଆପଣ ଏକ PIN ଆବଶ୍ୟକ କରିପାରିବେ"</string>
+    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
+    <skip />
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ପଛକୁ ଫେରନ୍ତୁ, ହୋମ, ବର୍ତ୍ତମାନର ବ୍ୟବହୃତ ଆପ୍ସ।"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ବର୍ତ୍ତମାନର ବ୍ୟବହୃତ ଆପ୍ସ, ହୋମ, ପଛକୁ ଫେରନ୍ତୁ।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ସ୍ୱତଃ ଅନଲକ ଉପଲବ୍ଧ ନାହିଁ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ସ୍ୱତଃ ଅନଲକ ସହ SIM ସୁରକ୍ଷାକୁ ବ୍ୟବହାର କରିବା ପାଇଁ ଏକ ସ୍କ୍ରିନ ଲକ ଆବଶ୍ୟକ। ଆପଣଙ୍କ SIMକୁ ସୁରକ୍ଷିତ ରଖିବା ପାଇଁ ଆପଣ ଏବେ ବି ମାନୁଆଲ ଅନଲକକୁ ବ୍ୟବହାର କରିପାରିବେ।"</string>
+    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <skip />
+    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <skip />
+    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
 </resources>
