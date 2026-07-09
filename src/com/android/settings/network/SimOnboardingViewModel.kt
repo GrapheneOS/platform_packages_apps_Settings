@@ -517,10 +517,16 @@ class SimOnboardingViewModel(private val application: Application) : AndroidView
                 "switchRemovableSimAfterSlotReady: subId${currentSimSwitchingInfo.targetSubId}",
             )
             // TODO: to support disable case.
-            subscriptionManager?.setUiccApplicationsEnabled(
-                currentSimSwitchingInfo.targetSubId,
-                /*enabled=*/ true,
-            )
+            try {
+                subscriptionManager?.setUiccApplicationsEnabled(
+                    currentSimSwitchingInfo.targetSubId,
+                    /*enabled=*/ true,
+                )
+            } catch (e: SecurityException) {
+                // TODO(b/493837746): Handle SecurityException properly when DPM
+                // policy blocks physical SIM.
+                Log.e(TAG, "SecurityException: cannot enable physical SIM due to device policy", e)
+            }
         } else {
             Log.i(
                 TAG,

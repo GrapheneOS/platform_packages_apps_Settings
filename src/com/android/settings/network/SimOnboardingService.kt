@@ -164,8 +164,9 @@ class SimOnboardingService {
 
         ThreadUtils.postOnBackgroundThread {
             availableSubInfoList = SubscriptionUtil.getAvailableSubscriptions(context)
-            targetSubInfo =
-                availableSubInfoList.find { subInfo -> subInfo.subscriptionId == targetSubId }
+            targetSubInfo = availableSubInfoList.find { subInfo ->
+                subInfo.subscriptionId == targetSubId
+            }
             targetSubInfo?.let { userSelectedSubInfoList.add(it) }
             Log.d(TAG, "targetSubId: $targetSubId , targetSubInfo: $targetSubInfo")
             uiccCardInfoList = telephonyManager?.uiccCardsInfo ?: listOf()
@@ -279,12 +280,19 @@ class SimOnboardingService {
     fun handleTogglePsimAction() {
         val canDisablePhysicalSubscription =
             subscriptionManager?.canDisablePhysicalSubscription() == true
-        if (targetSubInfo != null && canDisablePhysicalSubscription) {
+        val targetSub = targetSubInfo
+        if (targetSub != null && canDisablePhysicalSubscription) {
             // TODO: to support disable case.
-            subscriptionManager?.setUiccApplicationsEnabled(
-                targetSubInfo!!.subscriptionId,
-                /*enabled=*/ true,
-            )
+            try {
+                subscriptionManager?.setUiccApplicationsEnabled(
+                    targetSub.subscriptionId,
+                    /*enabled=*/ true,
+                )
+            } catch (e: SecurityException) {
+                // TODO(b/493837746): Handle SecurityException properly when DPM
+                // policy blocks physical SIM.
+                Log.e(TAG, "SecurityException: cannot enable physical SIM due to device policy", e)
+            }
         } else {
             Log.i(
                 TAG,
