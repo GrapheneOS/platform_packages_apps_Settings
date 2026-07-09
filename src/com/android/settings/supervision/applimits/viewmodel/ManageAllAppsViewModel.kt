@@ -111,7 +111,6 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
             }
             .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
 
-
     var selectedPackageName: String? = null
 
     fun setSortOption(option: SortOption) {
@@ -137,7 +136,6 @@ class ManageAllAppsViewModel(private val repository: SupervisionAppLimitsReposit
                     app.packageName == packageName &&
                         (app.policy == null || policy.version > app.policy.version)
                 ) {
-
                     app.copy(policy = policy)
                 } else {
                     app
