@@ -23,6 +23,7 @@ import android.hardware.fingerprint.FingerprintManager
 import android.os.Process
 import android.os.UserManager
 import android.safetycenter.SafetySourceData
+import android.safetycenter.SafetySourceIssue
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.safetycenter.FaceSafetySource
@@ -157,6 +158,8 @@ class BiometricsSafetySourceIssueControllerTest {
         assertThat(issue.customNotification).isNotNull()
         assertThat(issue.customNotification!!.title.toString()).isEqualTo(expectedNotifTitle)
         assertThat(issue.customNotification!!.text.toString()).isEqualTo(expectedNotifText)
+        assertThat(issue.notificationBehavior)
+            .isEqualTo(SafetySourceIssue.NOTIFICATION_BEHAVIOR_DELAYED)
     }
 
     @Test
@@ -195,6 +198,8 @@ class BiometricsSafetySourceIssueControllerTest {
         // Notification
         assertThat(issue.customNotification).isNotNull()
         assertThat(issue.customNotification!!.title.toString()).isEqualTo(expectedNotifTitle)
+        assertThat(issue.notificationBehavior)
+            .isEqualTo(SafetySourceIssue.NOTIFICATION_BEHAVIOR_DELAYED)
     }
 
     @Test
@@ -233,6 +238,8 @@ class BiometricsSafetySourceIssueControllerTest {
         // Notification
         assertThat(issue.customNotification).isNotNull()
         assertThat(issue.customNotification!!.title.toString()).isEqualTo(expectedNotifTitle)
+        assertThat(issue.notificationBehavior)
+            .isEqualTo(SafetySourceIssue.NOTIFICATION_BEHAVIOR_DELAYED)
     }
 
     @Test
