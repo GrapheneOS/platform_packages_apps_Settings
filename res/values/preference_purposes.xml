@@ -1062,4 +1062,10 @@
 
     <string name="personal_context_settings_purpose" translatable="false">Allows users to manage Proactive Assistance settings, including enabling or disabling the Proactive Assistance feature.</string>
     <string name="personal_context_main_switch_purpose" translatable="false">Whether the Proactive Assistance feature is enabled, allowing it to use screen content, notifications, and app data to show suggestions.</string>
+
+    <!-- Recently opened apps purposes -->
+    <string name="recently_opened_apps_screen_purpose" translatable="false">Provides information about recently opened applications and their usage statistics.</string>
+    <string name="recently_opened_apps_package_purpose" translatable="false">The package name of the recently opened application.</string>
+    <string name="recently_opened_apps_precondition" translatable="false">The application must be among the top recently opened apps by the user.</string>
+    <string name="recently_opened_apps_not_recent_reason" translatable="false">This application is not currently among the top recently opened applications.</string>
 </resources>
