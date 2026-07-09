@@ -90,6 +90,7 @@ open class MagnificationScreen : PreferenceScreenMixin {
                         metricsCategory = metricsCategory,
                     )
                     +MagnificationModePreference()
+                    +ShowPanelButtonSwitchPreference()
                     +MagnifyKeyboardSwitchPreference()
                     +FollowTypingSwitchPreference()
                     +FollowKeyboardSwitchPreference()
