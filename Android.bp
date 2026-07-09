@@ -149,7 +149,6 @@ android_library {
     libs: [
         "framework-virtualization.stubs.system",
         "telephony-common",
-        "ims-common",
     ],
     flags_packages: [
         "accessibility_flags",
