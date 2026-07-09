@@ -18,6 +18,7 @@ package com.android.settings.biometrics.fingerprint;
 
 import static android.hardware.biometrics.BiometricAuthenticator.TYPE_FINGERPRINT;
 import static android.hardware.biometrics.BiometricFingerprintConstants.FINGERPRINT_ACQUIRED_IMAGER_DIRTY;
+import static android.hardware.biometrics.BiometricFingerprintConstants.FINGERPRINT_ACQUIRED_INSUFFICIENT;
 import static android.text.Layout.HYPHENATION_FREQUENCY_NONE;
 
 import android.animation.Animator;
@@ -162,6 +163,7 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
     private FingerprintManager mFingerprintManager;
     private boolean mCanAssumeUdfps;
     private boolean mCanAssumeSfps;
+    private boolean mCanAssumeStandaloneFps;
     @Nullable private ProgressBar mProgressBar;
     @VisibleForTesting
     @Nullable
@@ -238,6 +240,8 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
                 mFingerprintManager.getSensorPropertiesInternal();
         mCanAssumeUdfps = props != null && props.size() == 1 && props.get(0).isAnyUdfpsType();
         mCanAssumeSfps = props != null && props.size() == 1 && props.get(0).isAnySidefpsType();
+        mCanAssumeStandaloneFps = props != null && props.size() == 1 && props.get(
+                0).isStandalone();
 
         mAccessibilityManager = getSystemService(AccessibilityManager.class);
         mIsAccessibilityEnabled = mAccessibilityManager.isEnabled();
@@ -837,6 +841,11 @@ public class FingerprintEnrollEnrolling extends BiometricsEnrollEnrolling {
         if (helpMsgId == FINGERPRINT_ACQUIRED_IMAGER_DIRTY && mCanAssumeUdfps) {
             featuredString = getResources().getString(
                     R.string.fingerprint_acquired_imager_dirty_udfps);
+        }
+
+        if (helpMsgId == FINGERPRINT_ACQUIRED_INSUFFICIENT && mCanAssumeStandaloneFps) {
+            featuredString = getResources().getString(
+                    R.string.security_settings_fingerprint_enroll_lift_touch_again);
         }
 
         if (!TextUtils.isEmpty(featuredString)) {
