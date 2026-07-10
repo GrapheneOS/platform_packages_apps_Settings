@@ -19,17 +19,29 @@ package com.android.settings.wifi;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.doReturn;
+import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import android.app.admin.DevicePolicyManager;
+import android.app.admin.DevicePolicyResourcesManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
+import android.app.admin.PolicyIdentifier;
 import android.content.Context;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
 
 import androidx.fragment.app.Fragment;
 import androidx.test.core.app.ApplicationProvider;
 
+import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedLockUtils;
+import com.android.settingslib.RestrictedPreferenceHelper;
 import com.android.wifitrackerlib.WifiEntry;
 
 import org.junit.Before;
@@ -49,12 +61,22 @@ public class LongPressWifiEntryPreferenceTest {
 
     @Rule
     public final MockitoRule mMockitoRule = MockitoJUnit.rule();
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     @Spy
     Context mContext = ApplicationProvider.getApplicationContext();
     @Mock
     Fragment mFragment;
     @Mock
     WifiEntry mWifiEntry;
+    @Mock
+    DevicePolicyManager mDevicePolicyManager;
+    @Mock
+    DevicePolicyResourcesManager mDevicePolicyResourcesManager;
+    @Mock
+    EnforcingAdmin mEnforcingAdmin;
+    @Mock
+    PolicyEnforcementInfo mPolicyEnforcementInfo;
 
     LongPressWifiEntryPreference mPreference;
 
@@ -66,50 +88,88 @@ public class LongPressWifiEntryPreferenceTest {
         when(mWifiEntry.isSaved()).thenReturn(false);
 
         mPreference = spy(new LongPressWifiEntryPreference(mContext, mWifiEntry, mFragment));
+
+        doReturn(mDevicePolicyManager).when(mContext).getSystemService(DevicePolicyManager.class);
+        doReturn(mDevicePolicyManager)
+                .when(mContext)
+                .getSystemService(Context.DEVICE_POLICY_SERVICE);
+        when(mDevicePolicyManager.getResources()).thenReturn(mDevicePolicyResourcesManager);
+        when(mDevicePolicyResourcesManager.getString(any(), any()))
+                .thenReturn("Blocked by IT admin");
     }
 
     @Test
-    public void shouldEnabled_canConnect_returnTrue() {
+    public void shouldBeEnabled_canConnect_returnTrue() {
         // Fake mWifiEntry as an available Wi-Fi network, and it's not connected.
         when(mWifiEntry.canConnect()).thenReturn(true);
 
-        assertThat(mPreference.shouldEnabled()).isTrue();
+        assertThat(mPreference.shouldBeEnabled()).isTrue();
     }
 
     @Test
-    public void shouldEnabled_canNotConnect_returnFalse() {
+    public void shouldBeEnabled_canNotConnect_returnFalse() {
         // Fake mWifiEntry as a restricted Wi-Fi network, and cannot connect.
         when(mWifiEntry.canConnect()).thenReturn(false);
 
-        assertThat(mPreference.shouldEnabled()).isFalse();
+        assertThat(mPreference.shouldBeEnabled()).isFalse();
     }
 
     @Test
-    public void shouldEnabled_canNotConnectButCanDisconnect_returnTrue() {
+    public void shouldBeEnabled_canNotConnectButCanDisconnect_returnTrue() {
         // Fake mWifiEntry as a connected Wi-Fi network without saved configuration.
         when(mWifiEntry.canConnect()).thenReturn(false);
         when(mWifiEntry.canDisconnect()).thenReturn(true);
 
-        assertThat(mPreference.shouldEnabled()).isTrue();
+        assertThat(mPreference.shouldBeEnabled()).isTrue();
     }
 
     @Test
-    public void shouldEnabled_canNotConnectButIsSaved_returnTrue() {
+    public void shouldBeEnabled_canNotConnectButIsConnecting_returnTrue() {
+        when(mWifiEntry.canConnect()).thenReturn(false);
+        when(mWifiEntry.canDisconnect()).thenReturn(false);
+        when(mWifiEntry.getConnectedState()).thenReturn(WifiEntry.CONNECTED_STATE_CONNECTING);
+
+        assertThat(mPreference.shouldBeEnabled()).isTrue();
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void shouldBeEnabled_canNotConnectButIsSaved_flagDisabled_returnTrue() {
         // Fake mWifiEntry as a saved Wi-Fi network
         when(mWifiEntry.canConnect()).thenReturn(false);
         when(mWifiEntry.isSaved()).thenReturn(true);
 
-        assertThat(mPreference.shouldEnabled()).isTrue();
+        assertThat(mPreference.shouldBeEnabled()).isTrue();
     }
 
     @Test
-    public void shouldEnabled_canNotConnectButCanDisconnectAndIsSaved_returnTrue() {
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void shouldBeEnabled_isSavedButHasAdminRestrictions_returnFalse() {
+        when(mWifiEntry.canConnect()).thenReturn(false);
+        when(mWifiEntry.isSaved()).thenReturn(true);
+        when(mWifiEntry.hasAdminRestrictions()).thenReturn(true);
+
+        assertThat(mPreference.shouldBeEnabled()).isFalse();
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void shouldBeEnabled_isSavedAndNoAdminRestrictions_returnTrue() {
+        when(mWifiEntry.canConnect()).thenReturn(false);
+        when(mWifiEntry.isSaved()).thenReturn(true);
+        when(mWifiEntry.hasAdminRestrictions()).thenReturn(false);
+
+        assertThat(mPreference.shouldBeEnabled()).isTrue();
+    }
+
+    @Test
+    public void shouldBeEnabled_canNotConnectButCanDisconnectAndIsSaved_returnTrue() {
         // Fake mWifiEntry as a connected Wi-Fi network
         when(mWifiEntry.canConnect()).thenReturn(false);
         when(mWifiEntry.canDisconnect()).thenReturn(true);
         when(mWifiEntry.isSaved()).thenReturn(true);
 
-        assertThat(mPreference.shouldEnabled()).isTrue();
+        assertThat(mPreference.shouldBeEnabled()).isTrue();
     }
 
     @Test
@@ -130,5 +190,35 @@ public class LongPressWifiEntryPreferenceTest {
 
         verify(mPreference, never()).setDisabledByAdmin(
                 any(RestrictedLockUtils.EnforcedAdmin.class));
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void checkRestrictionAndSetDisabled_policyEnforced_setDisabledByEnforcingAdmin() {
+        RestrictedPreferenceHelper mockHelper = mock(RestrictedPreferenceHelper.class);
+        doReturn(mockHelper).when(mPreference).getRestrictedPreferenceHelper();
+        when(mWifiEntry.hasAdminRestrictions()).thenReturn(true);
+        when(mWifiEntry.isManaged()).thenReturn(false);
+        when(mWifiEntry.isForceManagedWifiOnly()).thenReturn(true);
+
+        mPreference.checkRestrictionAndSetDisabled();
+
+        verify(mockHelper)
+                .setAdminPolicyRestriction(PolicyIdentifier.WIFI_NETWORK_SELECTION.getId());
+        verify(mPreference, never())
+                .setDisabledByAdmin(any(RestrictedLockUtils.EnforcedAdmin.class));
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void checkRestrictionAndSetDisabled_policyEnforced_flagDisabled_legacyAdmin() {
+        when(mContext.getUser()).thenReturn(null);
+        when(mWifiEntry.hasAdminRestrictions()).thenReturn(true);
+        when(mWifiEntry.hasWifiSelectionPolicyEnforced()).thenReturn(true);
+
+        mPreference.checkRestrictionAndSetDisabled();
+
+        verify(mPreference, never()).setDisabledByAdmin(any(EnforcingAdmin.class));
+        verify(mPreference).setDisabledByAdmin(any(RestrictedLockUtils.EnforcedAdmin.class));
     }
 }
