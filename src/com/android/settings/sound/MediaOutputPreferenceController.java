@@ -55,6 +55,7 @@ import java.util.List;
  * - Media stream captured by remote device
  * - During a call.
  */
+// LINT.IfChange
 public class MediaOutputPreferenceController extends AudioSwitchPreferenceController implements
         LocalMediaManager.DeviceCallback {
 
@@ -286,3 +287,4 @@ public class MediaOutputPreferenceController extends AudioSwitchPreferenceContro
                 && mLocalBluetoothLeBroadcast.isEnabled(null);
     }
 }
+// LINT.ThenChange(../notification/SoundApiScreen.kt)
