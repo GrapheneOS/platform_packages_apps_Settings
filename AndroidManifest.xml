@@ -389,6 +389,34 @@
         </activity>
 
         <activity
+            android:name=".Settings$AudioStreamsQrScanActivity"
+            android:label="@string/audio_streams_main_page_scan_qr_code_title"
+            android:exported="false">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.BLUETOOTH_AUDIO_STREAMS_QR_SCAN" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamsQrCodeScanFragment"/>
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_connected_devices"/>
+        </activity>
+
+        <activity
+            android:name=".Settings$AudioStreamDetailActivity"
+            android:label="@string/audio_streams_detail_page_title"
+            android:exported="false">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.BLUETOOTH_AUDIO_STREAM_DETAIL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamDetailsFragment"/>
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                android:value="@string/menu_key_connected_devices"/>
+        </activity>
+
+        <activity
             android:name=".Settings$AirplaneModeSettingsActivity"
             android:label="@string/airplane_mode"
             android:exported="true"

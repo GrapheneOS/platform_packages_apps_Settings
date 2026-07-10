@@ -92,7 +92,9 @@ import com.android.settings.connecteddevice.NfcAndPaymentFragment;
 import com.android.settings.connecteddevice.PreviouslyConnectedDeviceDashboardFragment;
 import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceDetailsFragment;
 import com.android.settings.connecteddevice.associateddevice.AssociatedDeviceListFragment;
+import com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamDetailsFragment;
 import com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamsDashboardFragment;
+import com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStreamsQrCodeScanFragment;
 import com.android.settings.connecteddevice.stylus.StylusUsiDetailsFragment;
 import com.android.settings.connecteddevice.usb.UsbDetailsFragment;
 import com.android.settings.datausage.DataSaverSummary;
@@ -444,6 +446,8 @@ public class SettingsGateway {
             AudioStreamsDashboardFragment.class.getName(),
             SystemHighlightPreferenceFragment.class.getName(),
             AppLockFragment.class.getName(),
+            AudioStreamsQrCodeScanFragment.class.getName(),
+            AudioStreamDetailsFragment.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
