@@ -64,11 +64,11 @@ class CatalystStateProviderConfigTest {
         assertThat(appInfo!!.enabled).isTrue()
         assertThat(appInfo.appFunctionTypes).containsExactly(DeviceStateAppFunctionType.GET_APPS)
 
-        // 5. AppLocalePickerApiFirstScreen (enabled, GET_APPS)
-        val appLocale = configsMap[AppLocalePickerApiFirstScreen.KEY]
-        assertThat(appLocale).isNotNull()
-        assertThat(appLocale!!.enabled).isTrue()
-        assertThat(appLocale.appFunctionTypes).containsExactly(DeviceStateAppFunctionType.GET_APPS)
+//        // 5. AppLocalePickerApiFirstScreen (enabled, GET_APPS)
+//        val appLocale = configsMap[AppLocalePickerApiFirstScreen.KEY]
+//        assertThat(appLocale).isNotNull()
+//        assertThat(appLocale!!.enabled).isTrue()
+//        assertThat(appLocale.appFunctionTypes).containsExactly(DeviceStateAppFunctionType.GET_APPS)
 
         // 6. SupervisionManageAllAppsScreen (enabled, GET_APPS)
         val supervisionManageAllApps = configsMap[SupervisionManageAllAppsScreen.KEY]
