@@ -30,7 +30,9 @@ import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
 
 import java.util.ArrayList;
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Set;
 
 /**
  * Maintain and update saved bluetooth devices(bonded but not connected)
@@ -60,8 +62,20 @@ public class SavedBluetoothDeviceUpdater extends BluetoothDeviceUpdater
         if (mBluetoothAdapter.isEnabled()) {
             final CachedBluetoothDeviceManager cachedManager =
                     mLocalManager.getCachedDeviceManager();
-            final List<BluetoothDevice> bluetoothDevices =
+            final Set<BluetoothDevice> bluetoothDevices = new LinkedHashSet<>();
+            final List<BluetoothDevice> mostRecentlyConnectedDevices =
                     mBluetoothAdapter.getMostRecentlyConnectedDevices();
+            if (mostRecentlyConnectedDevices != null) {
+                bluetoothDevices.addAll(mostRecentlyConnectedDevices);
+            }
+
+            // Some bonded devices without any metadata may not be in the most recently connected
+            // devices list.
+            final Set<BluetoothDevice> bondedDevices = mBluetoothAdapter.getBondedDevices();
+            if (bondedDevices != null) {
+                bluetoothDevices.addAll(bondedDevices);
+            }
+
             removePreferenceIfNecessary(bluetoothDevices, cachedManager);
             for (BluetoothDevice device : bluetoothDevices) {
                 final CachedBluetoothDevice cachedDevice = cachedManager.findDevice(device);
@@ -74,7 +88,7 @@ public class SavedBluetoothDeviceUpdater extends BluetoothDeviceUpdater
         }
     }
 
-    private void removePreferenceIfNecessary(List<BluetoothDevice> bluetoothDevices,
+    private void removePreferenceIfNecessary(Set<BluetoothDevice> bluetoothDevices,
             CachedBluetoothDeviceManager cachedManager) {
         for (BluetoothDevice device : new ArrayList<>(mPreferenceMap.keySet())) {
             if (!bluetoothDevices.contains(device)) {

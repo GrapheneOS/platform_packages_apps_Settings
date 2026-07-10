@@ -179,7 +179,7 @@ public class SearchResultTrampoline extends Activity {
         // to be in the same task to split them. NEW_TASK would break the split.
         intent.setFlags(intent.getFlags() & ~Intent.FLAG_ACTIVITY_NEW_TASK);
         final SettingsHomepageActivity homeActivity =
-                ((SettingsApplication) getApplicationContext()).getHomeActivity();
+                ((SettingsApplication) getApplicationContext()).getHomeActivity(getTaskId());
         if (homeActivity != null) {
             // Route the launch through SettingsHomepageActivity.
             // Because SearchResultTrampoline finishes instantly, launching directly from it

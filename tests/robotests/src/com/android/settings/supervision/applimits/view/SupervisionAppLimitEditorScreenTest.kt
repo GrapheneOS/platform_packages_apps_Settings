@@ -696,6 +696,145 @@ class SupervisionAppLimitEditorScreenTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onLimitPreferenceClick_whenNoLimit_hidesTimePicker() {
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)
+        val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorNoLimitPreference.KEY
+            }
+        val setLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorSetLimitPreference.KEY
+            }
+        val timePickerPreference = Preference(context)
+        val categoryPreference = Preference(context)
+        mockLifeCycleContext.stub {
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorNoLimitPreference.KEY)
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorSetLimitPreference.KEY)
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
+            } doReturn timePickerPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorScreen.TIME_LIMIT_CATEGORY_KEY)
+            } doReturn categoryPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        // Initially, no limit is set, so time picker is hidden
+        assertThat(timePickerPreference.isVisible).isFalse()
+
+        // Click "Set time limit" -> time picker becomes visible
+        setLimitPreference.onClick()
+        shadowOf(getMainLooper()).idle()
+        assertThat(timePickerPreference.isVisible).isTrue()
+
+        // Click "No limit" -> time picker becomes hidden again
+        noLimitPreference.onClick()
+        shadowOf(getMainLooper()).idle()
+        assertThat(timePickerPreference.isVisible).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
+    fun onLimitPreferenceClick_whenAlreadySetLimit_showsTimePicker() {
+        val limitPolicy =
+            PackageUsagePolicy.Builder(testPackageName, PackageUsagePolicy.TYPE_TIME_LIMIT)
+                .setTimeLimit(java.time.Duration.ofHours(2))
+                .build()
+        mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel, limitPolicy)
+        testFragment =
+            CatalystFragment().apply {
+                arguments =
+                    android.os.Bundle().apply {
+                        putString(SupervisionAppLimitEditorScreen.ARG_PACKAGE_NAME, testPackageName)
+                        putParcelable(SupervisionAppLimitEditorScreen.ARG_POLICY, limitPolicy)
+                    }
+            }
+        FragmentController.of(testFragment).create().start().resume()
+
+        val switchPreference = SwitchPreferenceCompat(context)
+        val noLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorNoLimitPreference.KEY
+            }
+        val setLimitPreference =
+            SelectorWithWidgetPreference(context).apply {
+                key = SupervisionAppLimitEditorSetLimitPreference.KEY
+            }
+        val timePickerPreference = Preference(context)
+        val categoryPreference = Preference(context)
+        mockLifeCycleContext.stub {
+            on { lifecycleOwner } doReturn testFragment
+            on { childFragmentManager } doReturn testFragment.childFragmentManager
+            on {
+                findPreference<SwitchPreferenceCompat>(
+                    SupervisionAppLimitEditorAllowSwitchPreference.KEY
+                )
+            } doReturn switchPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorNoLimitPreference.KEY
+                )
+            } doReturn noLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorNoLimitPreference.KEY)
+            } doReturn noLimitPreference
+            on {
+                findPreference<SelectorWithWidgetPreference>(
+                    SupervisionAppLimitEditorSetLimitPreference.KEY
+                )
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorSetLimitPreference.KEY)
+            } doReturn setLimitPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorTimePickerPreference.KEY)
+            } doReturn timePickerPreference
+            on {
+                findPreference<Preference>(SupervisionAppLimitEditorScreen.TIME_LIMIT_CATEGORY_KEY)
+            } doReturn categoryPreference
+        }
+
+        preferenceScreenCreator.onCreate(mockLifeCycleContext)
+        shadowOf(getMainLooper()).idle()
+
+        // Time limit is set, so setLimitPreference is checked but timePicker is initially hidden
+        assertThat(setLimitPreference.isChecked).isTrue()
+        assertThat(timePickerPreference.isVisible).isFalse()
+
+        // Click "Set time limit"
+        setLimitPreference.onClick()
+        shadowOf(getMainLooper()).idle()
+
+        // Time picker now becomes visible
+        assertThat(setLimitPreference.isChecked).isTrue()
+        assertThat(timePickerPreference.isVisible).isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_PACKAGE_USAGE_APIS)
     fun updatedPolicyFlow_updatesSummaryAndSetsResult() {
         runBlocking {
             mockInstalledApps(testPackageName, ColorDrawable(Color.RED), testLabel)

@@ -1289,6 +1289,12 @@
         <item name="android:lineHeight">@dimen/sc_line_height_medium</item>
     </style>
 
+    <style name="Theme.AuracastMic" parent="@style/Theme.Material3.DynamicColors.DayNight">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+
     <style name="SatelliteLandingPageTheme" parent="Theme.SubSettingsBase">
         <item name="android:forceDarkAllowed">true</item>
     </style>

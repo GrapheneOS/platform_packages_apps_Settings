@@ -285,11 +285,16 @@ constructor(
     }
 
     private fun updateSwitchEnablement() {
-        if (isSatelliteEnabledOrBeingEnabled) {
+        if (isSatelliteEnabledOrBeingEnabled || mIsAirplaneModeOn) {
             preference?.setSwitchEnabled(false)
         } else {
             preference?.setSwitchEnabled(true)
         }
+    }
+
+    override fun notifyAirplaneModeChanged(isAirplaneModeOn: Boolean) {
+        super.notifyAirplaneModeChanged(isAirplaneModeOn)
+        updateSwitchEnablement()
     }
 
     override fun handlePreferenceTreeClick(preference: Preference): Boolean {

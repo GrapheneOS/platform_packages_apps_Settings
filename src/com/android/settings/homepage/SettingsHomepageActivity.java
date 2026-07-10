@@ -186,6 +186,7 @@ public class SettingsHomepageActivity extends FragmentActivity implements
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        ((SettingsApplication) getApplication()).setHomeActivity(this);
 
         if (SettingsThemeHelper.isExpressiveTheme(this)) {
             setTheme(R.style.Theme_Settings_Home_Expressive);
@@ -311,7 +312,6 @@ public class SettingsHomepageActivity extends FragmentActivity implements
 
     @Override
     protected void onStart() {
-        ((SettingsApplication) getApplication()).setHomeActivity(this);
         super.onStart();
         if (mIsEmbeddingActivityEnabled) {
             final SplitController splitController = SplitController.getInstance(this);
@@ -330,6 +330,12 @@ public class SettingsHomepageActivity extends FragmentActivity implements
             mCallback = null;
             mSplitControllerAdapter = null;
         }
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        ((SettingsApplication) getApplication()).removeHomeActivity(this);
     }
 
     @Override

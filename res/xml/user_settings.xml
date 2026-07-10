@@ -57,12 +57,14 @@
         android:key="user_add"
         android:title="@string/user_add_user_or_profile_menu"
         android:icon="@drawable/ic_add_40dp"
+        settings:userRestriction="no_add_user"
         android:order="20"/>
 
     <com.android.settingslib.RestrictedPreference
         android:key="supervised_user_add"
         android:title="@*android:string/supervised_user_creation_label"
         android:icon="@drawable/ic_add_40dp"
+        settings:userRestriction="no_add_user"
         android:order="25"/>
 
     <PreferenceCategory
@@ -82,6 +84,7 @@
         android:key="guest_add"
         android:title="@string/guest_new_guest"
         android:icon="@drawable/ic_add_40dp"
+        settings:userRestriction="no_add_user"
         android:order="55"/>
 
     <com.android.settingslib.RestrictedSwitchPreference

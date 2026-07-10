@@ -611,4 +611,29 @@
     <dimen name="bluetooth_battery_indicator_battery_meter_height">16dp</dimen>
     <dimen name="bluetooth_battery_indicator_charging_icon_width">12dp</dimen>
     <dimen name="bluetooth_battery_indicator_charging_icon_height">16dp</dimen>
+
+    <!-- Auracast Mic Setup -->
+    <dimen name="auracast_mic_setup_card_corner_radius">28dp</dimen>
+    <dimen name="auracast_mic_setup_image_corner_radius">16dp</dimen>
+    <dimen name="auracast_mic_setup_button_corner_radius">8dp</dimen>
+    <dimen name="auracast_mic_setup_umo_image_size">80dp</dimen>
+    <dimen name="auracast_mic_setup_icon_size">24dp</dimen>
+    <dimen name="auracast_mic_setup_title_text_size">22sp</dimen>
+    <dimen name="auracast_mic_setup_subtitle_text_size">18sp</dimen>
+    <dimen name="auracast_mic_setup_input_text_size">16sp</dimen>
+    <dimen name="auracast_mic_setup_description_text_size">14sp</dimen>
+    <dimen name="auracast_mic_setup_error_text_size">12sp</dimen>
+    <dimen name="auracast_mic_setup_card_elevation">0dp</dimen>
+    <dimen name="auracast_mic_setup_card_stroke_width">0dp</dimen>
+    <dimen name="auracast_mic_setup_padding_tiny">4dp</dimen>
+    <dimen name="auracast_mic_setup_padding_xsmall">6dp</dimen>
+    <dimen name="auracast_mic_setup_padding_small">8dp</dimen>
+    <dimen name="auracast_mic_setup_padding_large">24dp</dimen>
+    <dimen name="auracast_mic_setup_margin_tiny">4dp</dimen>
+    <dimen name="auracast_mic_setup_margin_xsmall">6dp</dimen>
+    <dimen name="auracast_mic_setup_margin_small">8dp</dimen>
+    <dimen name="auracast_mic_setup_margin_normal">16dp</dimen>
+    <dimen name="auracast_mic_setup_margin_medium">20dp</dimen>
+    <dimen name="auracast_mic_setup_margin_large">24dp</dimen>
+    <dimen name="auracast_mic_setup_margin_xlarge">32dp</dimen>
 </resources>

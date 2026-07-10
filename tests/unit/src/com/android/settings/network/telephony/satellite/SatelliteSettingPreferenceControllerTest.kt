@@ -459,4 +459,31 @@ class SatelliteSettingPreferenceControllerTest {
 
         assertThat(preference.isSwitchEnabled).isTrue()
     }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun notifyAirplaneModeChanged_airplaneModeOn_disablesPreference() {
+        controller.initialize(TEST_SUB_ID)
+        controller.displayPreference(preferenceScreen)
+
+        controller.notifyAirplaneModeChanged(true)
+
+        assertThat(preference.isSwitchEnabled).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SATELLITE_TOGGLE)
+    fun notifyAirplaneModeChanged_airplaneModeOff_enablesPreference() {
+        controller.initialize(TEST_SUB_ID)
+        controller.displayPreference(preferenceScreen)
+
+        // Setup initial disabled state
+        controller.notifyAirplaneModeChanged(true)
+        assertThat(preference.isSwitchEnabled).isFalse()
+
+        // Turn off airplane mode
+        controller.notifyAirplaneModeChanged(false)
+
+        assertThat(preference.isSwitchEnabled).isTrue()
+    }
 }

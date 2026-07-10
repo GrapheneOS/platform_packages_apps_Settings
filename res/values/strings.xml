@@ -233,6 +233,37 @@
     <!-- Bluetooth audio codec related settings. Title of the default audio codec selection. [CHAR LIMIT=60] -->
     <string name="bluetooth_audio_codec_default_selection">Use System Selection (Default)</string>
 
+    <!-- LHDC playback quality titles -->
+    <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+        <item>64kbps (LOW 0)</item>
+        <item>160kbps (LOW 1)</item>
+        <item>192kbps (LOW 2)</item>
+        <item>256kbps (LOW 3)</item>
+        <item>320kbps (LOW 4)</item>
+        <item>400kbps (LOW)</item>
+        <item>500kbps (MID)</item>
+        <item>900kbps (HIGH)</item>
+        <item>1000kbps (HIGH 1)</item>
+        <item>Best Effort (Adaptive Bit Rate)</item>
+    </string-array>
+
+    <!-- LHDC playback quality summaries -->
+    <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+        <item>64kbps</item>
+        <item>160kbps</item>
+        <item>192kbps</item>
+        <item>256kbps</item>
+        <item>320kbps</item>
+        <item>400kbps</item>
+        <item>500kbps</item>
+        <item>900kbps</item>
+        <item>1000kbps</item>
+        <item>Best Effort</item>
+    </string-array>
+
+    <!-- Bluetooth audio playback quality preference title -->
+    <string name="bluetooth_select_a2dp_codec_playback_quality">Bluetooth Audio Playback Quality</string>
+
     <!--Bluetooth settings screen, summary text for Bluetooth device with no name -->
     <string name="bluetooth_device">Unnamed Bluetooth device</string>
     <!--Bluetooth settings screen, text that appears in heading bar when scanning for devices -->
@@ -16236,4 +16267,60 @@
     <string name="sim_protection_screen_lock_missing_title">Automatic unlock unavailable</string>
     <!-- Summary for the banner shown when screen lock is missing on SIM protection page [CHAR LIMIT=NONE] -->
     <string name="sim_protection_screen_lock_missing_summary">A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM.</string>
+
+    <!-- Auracast mic tile service -->
+    <!-- Title for the Quick Settings tile and setup screen for broadcasting voice via Auracast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_title">Voicecast</string>
+    <!-- Label for the button to add a custom image for the Voicecast broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_add_image_label">Add image</string>
+    <!-- Title for the setting to make the Voicecast broadcast private, requiring a password [CHAR LIMIT=30] -->
+    <string name="auracast_mic_private_channel">Private channel</string>
+    <!-- Summary for the setting to make the Voicecast broadcast private [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_private_channel_summary">Turning this on will require users to enter a password</string>
+    <!-- Label for the text field to enter a custom name for the Voicecast broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_broadcast_name_label">Broadcast Name</string>
+    <!-- Default name for a Voicecast broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_default_broadcast_name">Voicecast</string>
+    <!-- Label for the text field to enter a password for a private Voicecast broadcast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_password_label">Password</string>
+    <string name="auracast_mic_default_password" translatable="false">1234</string>
+    <!-- Name for the device's built-in microphone when used as an input source for Voicecast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_default_built_in_mic_name">Device Mic</string>
+    <!-- Name for a wired microphone when used as an input source for Voicecast [CHAR LIMIT=30] -->
+    <string name="auracast_mic_default_wired_mic_name">Wired Mic</string>
+    <!-- Text shown in the media player to indicate that the device is currently broadcasting [CHAR LIMIT=30] -->
+    <string name="auracast_mic_umo_artist">Broadcasting</string>
+    <!-- Error message shown when an invalid password is provided for a Voicecast broadcast [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_password_error">Your password must contain 4&#8211;16 characters and use only letters, numbers and symbols</string>
+    <!-- Label for the button to start the Voicecast broadcast [CHAR LIMIT=20] -->
+    <string name="auracast_mic_start_btn">Start</string>
+    <!-- Label for the button to end the current Voicecast broadcast [CHAR LIMIT=20] -->
+    <string name="auracast_mic_end_btn">End</string>
+    <!-- Label for the button to mute the microphone during a Voicecast broadcast [CHAR LIMIT=20] -->
+    <string name="auracast_mic_mute_btn">Mute</string>
+    <!-- Label for the button to unmute the microphone during a Voicecast broadcast [CHAR LIMIT=20] -->
+    <string name="auracast_mic_unmute_btn">Unmute</string>
+    <!-- Description for the button that toggles password visibility [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_show_password">Show password</string>
+    <!-- Subtitle for the Voicecast Quick Settings tile when Bluetooth is turned off [CHAR LIMIT=30] -->
+    <string name="auracast_mic_bt_off_subtitle">Bluetooth off</string>
+    <!-- Error message shown when adding an image to the Voicecast setup fails [CHAR LIMIT=NONE] -->
+    <string name="auracast_mic_add_image_error">Failed to select image</string>
+
+    <!-- Associated Device start -->
+    <!-- Dialog message for confirming that a user wishes to forget an associated device. -->
+    <string name="associated_device_unpair_dialog_body">Application <xliff:g id="app_name">%1$s</xliff:g> will no longer manage <xliff:g id="device_name">%2$s</xliff:g></string>
+    <!-- The title of the associated devices in connection preference page [CHAR LIMIT=50] -->
+    <string name="associated_device_title">Associated Devices</string>
+    <!-- The summary of the associated devices in connection preference page [CHAR LIMIT=50] -->
+    <string name="associated_devices_summary">Manage devices that are associated with your device.</string>
+    <!-- Title of UI Automation [CHAR LIMIT=20] -->
+    <string name="associated_device_screen_automation_title">UI Automation</string>
+    <!-- Summary of UI Automation [CHAR LIMIT=50] -->
+    <string name="associated_device_screen_automation_summary">Allow context aware AI automation</string>
+    <!-- Title of Personal Context Sync [CHAR LIMIT=30] -->
+    <string name="associated_device_proactive_assistance_title">Personal Context Sync</string>
+    <!-- Summary of Personal Context Sync [CHAR LIMIT=50] -->
+    <string name="associated_device_proactive_assistance_summary">Sync context data for personalized services</string>
+    <!-- Associated Device end -->
 </resources>

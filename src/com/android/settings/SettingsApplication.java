@@ -53,13 +53,15 @@ import com.android.settingslib.metadata.FixedArrayMap;
 import com.android.settingslib.metadata.PreferenceScreenMetadataFactory;
 import com.android.settingslib.metadata.PreferenceScreenRegistry;
 import com.android.settingslib.metadata.ProvidePreferenceScreenOptions;
+import com.android.settingslib.metadata.preferencesapi.adapter.ApiAdapterUtils;
 import com.android.settingslib.preference.PreferenceBindingFactory;
 import com.android.settingslib.spa.framework.common.SpaEnvironmentFactory;
-import com.android.settingslib.metadata.preferencesapi.adapter.ApiAdapterUtils;
 
 import com.google.android.setupcompat.util.WizardManagerHelper;
 
 import java.lang.ref.WeakReference;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 /** Settings application which sets up activity embedding rules for the large screen device. */
 @ProvidePreferenceScreenOptions(
@@ -69,6 +71,8 @@ public class SettingsApplication extends Application {
 
     private static final String TAG = "SettingsApplication";
     private WeakReference<SettingsHomepageActivity> mHomeActivity = new WeakReference<>(null);
+    private final Map<Integer, WeakReference<SettingsHomepageActivity>> mHomeActivities =
+            new ConcurrentHashMap<>();
     @Nullable volatile private BiometricsEnvironment mBiometricsEnvironment;
 
     @Override
@@ -165,12 +169,39 @@ public class SettingsApplication extends Application {
         SpaEnvironmentFactory.INSTANCE.reset(new SettingsSpaEnvironment(this));
     }
 
+    /** Sets the active SettingsHomepageActivity reference. */
     public void setHomeActivity(SettingsHomepageActivity homeActivity) {
         mHomeActivity = new WeakReference<>(homeActivity);
+        mHomeActivities.put(homeActivity.getTaskId(), mHomeActivity);
     }
 
+    /**
+     * Returns the most recently set SettingsHomepageActivity reference.
+     * Note: Prefer {@link #getHomeActivity(int)} when calling from an Activity so that the
+     * homepage associated with the current task ID is returned. This parameterless method serves
+     * as a fallback for non-Activity callers without a task ID (e.g., BroadcastReceivers).
+     */
+    @Nullable
     public SettingsHomepageActivity getHomeActivity() {
         return mHomeActivity.get();
+    }
+
+    /** Returns the SettingsHomepageActivity reference for the specified task ID. */
+    @Nullable
+    public SettingsHomepageActivity getHomeActivity(int taskId) {
+        WeakReference<SettingsHomepageActivity> ref = mHomeActivities.get(taskId);
+        return ref != null ? ref.get() : null;
+    }
+
+    /** Removes the reference to the specified SettingsHomepageActivity when destroyed. */
+    public void removeHomeActivity(@Nullable SettingsHomepageActivity homeActivity) {
+        if (homeActivity == null) {
+            return;
+        }
+        if (mHomeActivity.get() == homeActivity) {
+            mHomeActivity.clear();
+        }
+        mHomeActivities.remove(homeActivity.getTaskId());
     }
 
     @Nullable

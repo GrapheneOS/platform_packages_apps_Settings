@@ -125,7 +125,8 @@ public abstract class BaseBluetoothDialogPreference extends CustomDialogPreferen
 
     /** Method to get summary strings by index. */
     protected String generateSummary(int index) {
-        if (index > mSummaryStrings.size()) {
+        // Guard rebuilt or empty dialog state so summary refresh cannot crash on stale indexes.
+        if (index < 0 || index >= mSummaryStrings.size()) {
             Log.e(TAG, "Unable to get summary of " + index + ". Size is " + mSummaryStrings.size());
             return null;
         }

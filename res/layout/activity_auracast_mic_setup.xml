@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.FrameLayout"
+    tools:ignore="IconLocation,ContentDescription,ButtonStyle">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/auracast_mic_setup_margin_normal"
+        android:layout_marginEnd="@dimen/auracast_mic_setup_margin_normal"
+        app:cardBackgroundColor="?android:attr/colorBackground"
+        app:cardCornerRadius="@dimen/auracast_mic_setup_card_corner_radius"
+        app:cardElevation="@dimen/auracast_mic_setup_card_elevation"
+        app:strokeWidth="@dimen/auracast_mic_setup_card_stroke_width">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/auracast_mic_setup_padding_large">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/auracast_mic_title"
+            android:textColor="?android:attr/textColorPrimary"
+            android:gravity="center"
+            android:textSize="@dimen/auracast_mic_setup_title_text_size"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/auracast_mic_setup_margin_xlarge"/>
+
+        <!-- UMO Image Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="@dimen/auracast_mic_setup_margin_xlarge">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="@dimen/auracast_mic_setup_umo_image_size"
+                android:layout_height="@dimen/auracast_mic_setup_umo_image_size"
+                android:layout_marginEnd="@dimen/auracast_mic_setup_margin_normal"
+                app:cardBackgroundColor="?android:attr/colorButtonNormal"
+                app:cardCornerRadius="@dimen/auracast_mic_setup_image_corner_radius"
+                app:cardElevation="@dimen/auracast_mic_setup_card_elevation"
+                app:strokeWidth="@dimen/auracast_mic_setup_card_stroke_width">
+
+                <ImageView
+                    android:id="@+id/ivUmoImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/bg_umo_default"
+                    android:scaleType="centerCrop"/>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAddImage"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/auracast_mic_add_image_label"
+                    app:icon="@android:drawable/ic_input_add"
+                    android:paddingStart="@dimen/auracast_mic_setup_padding_small"
+                    android:paddingEnd="@dimen/auracast_mic_setup_padding_small"
+                    app:cornerRadius="@dimen/auracast_mic_setup_button_corner_radius"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Private Channel Switch Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="@dimen/auracast_mic_setup_margin_large">
+
+            <ImageView
+                android:layout_width="@dimen/auracast_mic_setup_icon_size"
+                android:layout_height="@dimen/auracast_mic_setup_icon_size"
+                android:src="@android:drawable/ic_secure"
+                android:tint="?android:attr/textColorSecondary"
+                android:layout_marginEnd="@dimen/auracast_mic_setup_margin_normal"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="@dimen/auracast_mic_setup_margin_normal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/auracast_mic_private_channel"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textSize="@dimen/auracast_mic_setup_subtitle_text_size"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/auracast_mic_private_channel_summary"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:textSize="@dimen/auracast_mic_setup_description_text_size"
+                    android:layout_marginTop="@dimen/auracast_mic_setup_margin_tiny"/>
+            </LinearLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/switchPrivate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:clickable="true"
+                android:focusable="true"
+                style="@style/SettingslibSwitchStyle.Expressive"/>
+        </LinearLayout>
+
+        <!-- Broadcast Name Section -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutName"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/auracast_mic_setup_margin_medium"
+            android:layout_marginEnd="@dimen/auracast_mic_setup_margin_medium"
+            android:layout_marginBottom="@dimen/auracast_mic_setup_margin_medium"
+            android:hint="@string/auracast_mic_broadcast_name_label"
+            app:endIconMode="clear_text">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etName"
+                style="@style/Widget.Material3.TextInputEditText.OutlinedBox"
+                android:background="@null"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:importantForAutofill="no"
+                android:text="@string/auracast_mic_default_broadcast_name"
+                android:textColor="?android:attr/textColorPrimary"
+                android:textSize="@dimen/auracast_mic_setup_input_text_size"
+                android:singleLine="true"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Dynamic Password Section -->
+        <LinearLayout
+            android:id="@+id/layoutPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="@dimen/auracast_mic_setup_margin_medium"
+            android:layout_marginEnd="@dimen/auracast_mic_setup_margin_medium"
+            android:visibility="visible"
+            android:layout_marginBottom="@dimen/auracast_mic_setup_margin_large">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/layoutCode"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/auracast_mic_password_label"
+                app:endIconMode="clear_text">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etCode"
+                    style="@style/Widget.Material3.TextInputEditText.OutlinedBox"
+                    android:background="@null"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPassword"
+                    android:importantForAutofill="no"
+                    android:text="@string/auracast_mic_default_password"
+                    android:textColor="?android:attr/textColorPrimary"
+                    android:textSize="@dimen/auracast_mic_setup_input_text_size"
+                    android:singleLine="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <CheckBox
+                android:id="@+id/cbShowPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/auracast_mic_show_password"
+                android:textColor="?android:attr/textColorSecondary"
+                android:buttonTint="?android:attr/colorAccent"
+                android:textSize="@dimen/auracast_mic_setup_description_text_size"
+                android:layout_marginTop="@dimen/auracast_mic_setup_margin_small"/>
+
+            <TextView
+                android:id="@+id/tvPasswordError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/auracast_mic_password_error"
+                android:textColor="?android:attr/colorError"
+                android:textSize="@dimen/auracast_mic_setup_error_text_size"
+                android:layout_marginTop="@dimen/auracast_mic_setup_margin_xsmall"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Bottom Action Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:paddingTop="@dimen/auracast_mic_setup_padding_small">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMute"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/auracast_mic_setup_margin_normal"
+                android:text="@string/auracast_mic_mute_btn"
+                android:visibility="gone"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/auracast_mic_setup_margin_normal"
+                android:text="@string/auracast_mic_start_btn"/>
+        </LinearLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</merge>

@@ -187,6 +187,7 @@ open class BiometricsSafetySourceIssueController @JvmOverloads constructor(
         )
             .setIssueCategory(SafetySourceIssue.ISSUE_CATEGORY_DEVICE)
             .setCustomNotification(customNotification)
+            .setNotificationBehavior(SafetySourceIssue.NOTIFICATION_BEHAVIOR_DELAYED)
             .setIssueActionability(SafetySourceIssue.ISSUE_ACTIONABILITY_MANUAL)
             .setOnDismissPendingIntent(onDismissPendingIntent)
 

@@ -223,11 +223,16 @@ class SatelliteSettingMainSwitchController(context: Context, key: String) :
     }
 
     private fun updateSwitchEnablement() {
-        if (isSatelliteEnabledOrBeingEnabled) {
+        if (isSatelliteEnabledOrBeingEnabled || mIsAirplaneModeOn) {
             switchPreference?.isEnabled = false
         } else {
             switchPreference?.isEnabled = true
         }
+    }
+
+    override fun notifyAirplaneModeChanged(isAirplaneModeOn: Boolean) {
+        super.notifyAirplaneModeChanged(isAirplaneModeOn)
+        updateSwitchEnablement()
     }
 
     companion object {

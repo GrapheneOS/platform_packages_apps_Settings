@@ -1053,4 +1053,11 @@
     <string name="contacts_search_preference_availability" translatable="false">Whether the functionality of work apps showing up in search is available or not.</string>
     <string name="contacts_search_set_precondition" translatable="false">Requirements for toggling whether work apps show up in personal apps search.</string>
     <string name="auto_rotate_preference_purpose" translatable="false">Whether automatic screen rotation is enabled.</string>
+
+    <!-- Associated Devices -->
+    <string name="associated_device_list_screen_purpose" translatable="false">Allows users to view a list of associated devices and manage their settings.</string>
+    <string name="associated_device_details_screen_purpose" translatable="false">Allows configuring trust settings and viewing details for a specific associated device, including enabling UI Automation and Personal Context Sync.</string>
+    <string name="associated_device_id_parameter_purpose" translatable="false">The unique association ID representing the specific associated device to be configured.</string>
+    <string name="associated_device_screen_automation_purpose" translatable="false">Whether the associated device is allowed to perform context-aware AI screen automation.</string>
+    <string name="associated_device_proactive_assistance_purpose" translatable="false">Whether the associated device is allowed to sync context data for personalized proactive assistance.</string>
 </resources>

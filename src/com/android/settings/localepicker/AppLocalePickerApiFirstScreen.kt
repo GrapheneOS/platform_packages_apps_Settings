@@ -38,7 +38,7 @@ import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import java.util.Locale
 
 // LINT.IfChange
-@ProvidePreferenceScreen(AppLocalePickerApiFirstScreen.KEY, parameterized = true)
+//@ProvidePreferenceScreen(AppLocalePickerApiFirstScreen.KEY, parameterized = true)
 class AppLocalePickerApiFirstScreen :
     PreferencesApiScreen(
         key = KEY,

@@ -511,6 +511,31 @@
       ]
     },
     {
+      "screenKey": "associated_device_details_screen",
+      "purpose": "Allows configuring trust settings and viewing details for a specific associated device, including enabling UI Automation and Personal Context Sync.",
+      "parameters": [
+        {
+          "name": "association_id",
+          "type": "AssociationId",
+          "purpose": "The unique association ID representing the specific associated device to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
+      "screenKey": "associated_devices",
+      "purpose": "Allows users to view a list of associated devices and manage their settings.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "At least one trusted associated device must be present."
+      ]
+    },
+    {
       "screenKey": "available_virtual_keyboard_screen",
       "purpose": "Allows users to enable and disable input method editors and to invoke settings activities specific to each input method editor.",
       "parameters": [],
@@ -803,23 +828,6 @@
       "sensitivity": "NoSensitivity",
       "permissions": [],
       "preconditions": []
-    },
-    {
-      "screenKey": "key_app_language_picker_page",
-      "purpose": "app_locale_picker",
-      "parameters": [
-        {
-          "name": "package",
-          "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "Language code of the selected language",
-          "required": false
-        }
-      ],
-      "sensitivity": "NoSensitivity",
-      "permissions": [],
-      "preconditions": [
-        "Allow to show the screen to setup the app's language."
-      ]
     },
     {
       "screenKey": "key_system_language_picker_page",
@@ -3461,6 +3469,52 @@
       }
     },
     {
+      "screenKey": "associated_device_details_screen",
+      "prefKey": "trust_proactive_assistance",
+      "type": "AnyBoolean",
+      "purpose": "Whether the associated device is allowed to sync context data for personalized proactive assistance.",
+      "parameters": [
+        {
+          "name": "association_id",
+          "type": "AssociationId",
+          "purpose": "The unique association ID representing the specific associated device to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
+      "screenKey": "associated_device_details_screen",
+      "prefKey": "trust_screen_automation",
+      "type": "AnyBoolean",
+      "purpose": "Whether the associated device is allowed to perform context-aware AI screen automation.",
+      "parameters": [
+        {
+          "name": "association_id",
+          "type": "AssociationId",
+          "purpose": "The unique association ID representing the specific associated device to be configured.",
+          "required": true
+        }
+      ],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": []
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": []
+      }
+    },
+    {
       "screenKey": "battery_info_screen",
       "prefKey": "prf_battery_info_cycle_count_value",
       "type": "AnyInt",
@@ -3853,33 +3907,6 @@
         "preconditions": [
           "The hearing device must be connected and support preset control.",
           "The selected preset must be one of the available programs supported by the hearing device."
-        ]
-      }
-    },
-    {
-      "screenKey": "key_app_language_picker_page",
-      "prefKey": "prf_app_language_selector",
-      "type": "GeneratedType:app_locale_picker_description",
-      "purpose": "Set the language for the selected app",
-      "parameters": [
-        {
-          "name": "package",
-          "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "Language code of the selected language",
-          "required": false
-        }
-      ],
-      "sensitivity": "RequiresConfirmation",
-      "get": {
-        "permissions": [],
-        "preconditions": [
-          "Allow to show the screen to setup the app's language."
-        ]
-      },
-      "set": {
-        "permissions": [],
-        "preconditions": [
-          "Allow to show the screen to setup the app's language."
         ]
       }
     },
