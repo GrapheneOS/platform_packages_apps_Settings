@@ -24,6 +24,7 @@ import static com.android.settings.network.telephony.satellite.SatelliteCarrierS
 import android.app.Activity;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.os.Bundle;
 import android.os.UserManager;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyCallback;
@@ -31,13 +32,18 @@ import android.telephony.TelephonyManager;
 import android.telephony.satellite.NtnSignalStrength;
 import android.telephony.satellite.SatelliteManager;
 import android.util.Log;
-
+import android.view.View;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.RestrictedDashboardFragment;
 import com.android.settings.flags.Flags;
+import com.android.settings.network.telephony.AirplaneModeRepository;
 import com.android.settings.overlay.FeatureFactory;
+
+import kotlin.Unit;
 
 import java.util.Arrays;
 import java.util.List;
@@ -100,6 +106,20 @@ public class SatelliteSetting extends RestrictedDashboardFragment {
         use(SatelliteSettingAccountInfoController.class).init(mSubId);
         use(SatelliteSettingFooterController.class).init(mSubId);
         use(SatelliteSettingIndicatorController.class).init(mSubId);
+    }
+
+    @Override
+    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(view, savedInstanceState);
+        new AirplaneModeRepository(requireContext())
+            .collectAirplaneModeChanged(getViewLifecycleOwner(),
+                (isAirplaneModeOn) -> {
+                    if (Flags.enableSatelliteToggle()) {
+                        use(SatelliteSettingMainSwitchController.class)
+                                .notifyAirplaneModeChanged(isAirplaneModeOn);
+                    }
+                    return Unit.INSTANCE;
+                });
     }
 
     @Override
