@@ -56,6 +56,10 @@ public class A2dpConfigStore {
         mChannelMode = channelMode;
     }
 
+    public long getCodecSpecific1Value() {
+        return mCodecSpecific1Value;
+    }
+
     public void setCodecSpecific1Value(long codecSpecific1Value) {
         mCodecSpecific1Value = codecSpecific1Value;
     }

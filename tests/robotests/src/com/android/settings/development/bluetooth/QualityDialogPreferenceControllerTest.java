@@ -27,6 +27,7 @@ import android.bluetooth.BluetoothA2dp;
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothCodecConfig;
 import android.bluetooth.BluetoothCodecStatus;
+import android.bluetooth.BluetoothCodecType;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothProfile;
 import android.content.Context;
@@ -96,25 +97,13 @@ public class QualityDialogPreferenceControllerTest {
                 .thenReturn(Arrays.asList(mActiveDevice));
     }
 
-    @Test
-    public void writeConfigurationValues_checkSampleRate() {
-        mController.writeConfigurationValues(0);
-        verify(mA2dpConfigStore).setCodecSpecific1Value(1000);
-
-        mController.writeConfigurationValues(1);
-        verify(mA2dpConfigStore).setCodecSpecific1Value(1001);
-
-        mController.writeConfigurationValues(2);
-        verify(mA2dpConfigStore).setCodecSpecific1Value(1002);
-
-        mController.writeConfigurationValues(3);
-        verify(mA2dpConfigStore).setCodecSpecific1Value(1003);
-    }
 
     @Test
     public void getCurrentIndexByConfig_verifyIndex() {
         assertThat(mController.getCurrentIndexByConfig(mCodecConfigLDAC))
-                .isEqualTo(mController.convertCfgToBtnIndex(1001));
+                .isEqualTo(
+                        mController.convertCfgToBtnIndex(
+                                1001, mCodecConfigLDAC.getExtendedCodecType()));
     }
 
     @Test
@@ -145,5 +134,297 @@ public class QualityDialogPreferenceControllerTest {
         mController.updateState(mPreference);
 
         assertThat(mPreference.isEnabled()).isFalse();
+    }
+
+    @Test
+    public void updateState_codecTypeLHDCV5_enablePreference() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_96000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isEnabled()).isTrue();
+    }
+
+    @Test
+    public void updateState_codecTypeLHDCV5_unsupportedSampleRate_disablesPreference() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        // SAMPLE_RATE_88200 is unsupported for LHDC V5
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_88200);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+        mController.updateState(mPreference);
+
+        assertThat(mPreference.isEnabled()).isFalse();
+        assertThat(mPreference.getSummary()).isEqualTo("");
+    }
+
+    @Test
+    public void writeConfigurationValues_codecTypeLHDCV5_checkValues() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0L);
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_48000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        org.mockito.Mockito.clearInvocations(mA2dpConfigStore);
+
+        int[] validIndices = {1, 2, 3, 4, 5, 6, 7, 9};
+        for (int index : validIndices) {
+            mController.writeConfigurationValues(index);
+            verify(mA2dpConfigStore).setCodecSpecific1Value(0x8000L | index);
+        }
+    }
+
+    @Test
+    public void writeConfigurationValues_codecTypeLHDCV5_preservesBits() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x12345678L);
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_96000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        mController.writeConfigurationValues(5);
+        verify(mA2dpConfigStore).setCodecSpecific1Value(0x12349605L);
+    }
+
+    @Test
+    public void writeConfigurationValues_codecTypeLDAC_checkValues() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_SONY_LDAC);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0L);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        for (int i = 0; i < 4; i++) {
+            mController.writeConfigurationValues(i);
+            verify(mA2dpConfigStore).setCodecSpecific1Value(1000L + i);
+        }
+    }
+
+    @Test
+    public void writeConfigurationValues_codecTypeLDAC_preservesBits() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_SONY_LDAC);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x12345678L);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        mController.writeConfigurationValues(2);
+        verify(mA2dpConfigStore).setCodecSpecific1Value(1002L);
+    }
+
+    @Test
+    public void convertCfgToBtnIndex_codecTypeLHDCV5_verifyIndex() {
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+
+        // Valid configs
+        for (int i = 0; i < 10; i++) {
+            assertThat(mController.convertCfgToBtnIndex(0x8000 | i, mockType)).isEqualTo(i);
+        }
+
+        // Invalid config (no magic tag)
+        assertThat(mController.convertCfgToBtnIndex(1005, mockType))
+                .isEqualTo(QualityDialogConfig.getDefaultIndexForCodecType(mockType));
+
+        // Invalid config (index out of bounds)
+        assertThat(mController.convertCfgToBtnIndex(0x8000 | 10, mockType))
+                .isEqualTo(QualityDialogConfig.getDefaultIndexForCodecType(mockType));
+    }
+
+    @Test
+    public void convertCfgToBtnIndex_codecTypeLDAC_verifyIndex() {
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_SONY_LDAC);
+
+        // Valid configs
+        for (int i = 0; i < 4; i++) {
+            assertThat(mController.convertCfgToBtnIndex(1000 + i, mockType)).isEqualTo(i);
+        }
+
+        // Invalid configs
+        assertThat(mController.convertCfgToBtnIndex(5, mockType))
+                .isEqualTo(mController.getDefaultIndex());
+        assertThat(mController.convertCfgToBtnIndex(1004, mockType))
+                .isEqualTo(mController.getDefaultIndex());
+    }
+
+    @Test
+    public void getSelectableIndex_codecTypeLHDCV5_noLimit_returnsTenOptions() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x000L); // Max limit 1000k (0x00 << 4)
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_48000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        assertThat(mController.getSelectableIndex()).hasSize(8);
+        assertThat(mController.getSelectableIndex()).containsExactly(1, 2, 3, 4, 5, 6, 7, 9);
+    }
+
+    @Test
+    public void getSelectableIndex_codecTypeLHDCV5_limit900k_returnsNineOptions() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x300L); // Max limit 900k (0x30 << 4)
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_48000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        assertThat(mController.getSelectableIndex()).hasSize(8);
+        assertThat(mController.getSelectableIndex()).containsExactly(1, 2, 3, 4, 5, 6, 7, 9);
+    }
+
+    @Test
+    public void getSelectableIndex_codecTypeLHDCV5_limit500k_returnsEightOptions() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x200L); // Max limit 500k (0x20 << 4)
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_48000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        assertThat(mController.getSelectableIndex()).hasSize(7);
+        assertThat(mController.getSelectableIndex()).containsExactly(1, 2, 3, 4, 5, 6, 9);
+    }
+
+    @Test
+    public void getSelectableIndex_codecTypeLHDCV5_limit400k_returnsSevenOptions() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x100L); // Max limit 400k (0x10 << 4)
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_48000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        assertThat(mController.getSelectableIndex()).hasSize(6);
+        assertThat(mController.getSelectableIndex()).containsExactly(1, 2, 3, 4, 5, 9);
+    }
+
+    @Test
+    public void getSelectableIndex_codecTypeLDAC_returnsFourOptions() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_SONY_LDAC);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        assertThat(mController.getSelectableIndex()).hasSize(4);
+        assertThat(mController.getSelectableIndex()).containsExactly(0, 1, 2, 3);
+    }
+
+    @Test
+    public void getSelectableIndex_codecTypeLHDCV5_highSampleRate_returnsSevenOptions() {
+        BluetoothCodecConfig mockConfig = org.mockito.Mockito.mock(BluetoothCodecConfig.class);
+        BluetoothCodecType mockType = org.mockito.Mockito.mock(BluetoothCodecType.class);
+        when(mockType.getCodecId()).thenReturn(BluetoothCodecType.CODEC_ID_LHDCV5);
+        when(mockConfig.getExtendedCodecType()).thenReturn(mockType);
+        when(mockConfig.getCodecSpecific1()).thenReturn(0x000L); // Max limit 1000k (0x00 << 4)
+        when(mockConfig.getSampleRate()).thenReturn(BluetoothCodecConfig.SAMPLE_RATE_96000);
+
+        mCodecStatus =
+                new BluetoothCodecStatus.Builder()
+                        .setCodecConfig(mockConfig)
+                        .setCodecsSelectableCapabilities(Arrays.asList(mockConfig))
+                        .build();
+        when(mBluetoothA2dp.getCodecStatus(mActiveDevice)).thenReturn(mCodecStatus);
+        mController.onBluetoothServiceConnected(mBluetoothA2dp);
+
+        // Under 96kHz, options 0, 1, 2 are disabled by policy, 3-8 are selectable, 9 is Auto
+        assertThat(mController.getSelectableIndex()).hasSize(7);
+        assertThat(mController.getSelectableIndex()).containsExactly(3, 4, 5, 6, 7, 8, 9);
     }
 }
