@@ -53,6 +53,9 @@
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.TETHER_PRIVILEGED" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.CLEAR_APP_USER_DATA" />
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
@@ -6428,6 +6431,36 @@
                 <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
+        </activity>
+
+        <receiver android:name="com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicTileReceiver"
+            android:enabled="true"
+            android:exported="false"
+            android:featureFlag="com.android.settings.flags.add_auracast_mic_qs_tile">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.bluetooth.adapter.action.STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <service android:name="com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicTileService"
+            android:label="@string/auracast_mic_title"
+            android:icon="@drawable/ic_voice_selection"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+        <service android:name="com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicService"
+            android:foregroundServiceType="microphone|connectedDevice"
+            android:exported="false">
+        </service>
+        <activity android:name="com.android.settings.bluetooth.quicksettings.auracast_mic.QsSetupActivity"
+                android:theme="@style/Theme.AuracastMic"
+                android:excludeFromRecents="true"
+                android:exported="false">
         </activity>
 
         <service

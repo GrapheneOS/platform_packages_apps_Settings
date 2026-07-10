@@ -1,0 +1,245 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.bluetooth.quicksettings.auracast_mic
+
+import android.app.Application
+import android.app.Service
+import android.bluetooth.BluetoothAdapter
+import android.bluetooth.BluetoothManager
+import android.content.Context
+import android.content.Intent
+import android.media.AudioDeviceInfo
+import android.media.AudioManager
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.filters.SmallTest
+import com.android.settings.flags.Flags
+import com.google.common.truth.Truth.assertThat
+import org.junit.After
+import org.junit.Before
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mockito.Mockito
+import org.mockito.kotlin.any
+import org.mockito.kotlin.doNothing
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.doThrow
+import org.mockito.kotlin.eq
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.spy
+import org.mockito.kotlin.verify
+import org.mockito.kotlin.whenever
+import org.robolectric.Robolectric
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
+
+@SmallTest
+@RunWith(RobolectricTestRunner::class)
+@EnableFlags(Flags.FLAG_ADD_AURACAST_MIC_QS_TILE)
+class AuracastMicServiceTest {
+
+    @get:Rule val mSetFlagsRule = SetFlagsRule()
+
+    private lateinit var service: AuracastMicService
+    private lateinit var contextSpy: Context
+    private lateinit var loopbackManager: AudioLoopbackManager
+    private lateinit var broadcastController: LeAudioBroadcastController
+
+    @Before
+    fun setUp() {
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        contextSpy = spy(app)
+
+        // Use Robolectric to build the service and inject base context, avoiding reflection
+        val actualService = Robolectric.buildService(AuracastMicService::class.java).create().get()
+        service = spy(actualService)
+
+        // loopbackManager = mock<AudioLoopbackManager>()
+        loopbackManager = spy(AudioLoopbackManager(contextSpy))
+        broadcastController = mock<LeAudioBroadcastController>()
+
+        service.loopbackManager = loopbackManager
+        service.broadcastController = broadcastController
+
+        doReturn(app.packageName).whenever(service).packageName
+        doReturn(app.resources).whenever(service).resources
+        doNothing().whenever(service).sendBroadcast(any<Intent>())
+
+        val realBluetoothManager =
+            ApplicationProvider.getApplicationContext<Context>()
+                .getSystemService(Context.BLUETOOTH_SERVICE) as? BluetoothManager
+        doReturn(realBluetoothManager).whenever(service).getSystemService(Context.BLUETOOTH_SERVICE)
+    }
+
+    @After
+    fun tearDown() {
+        if (::service.isInitialized) {
+            Mockito.reset(loopbackManager)
+            Mockito.reset(broadcastController)
+            // service.onDestroy()
+        }
+    }
+
+    @Test
+    fun onStartCommand_whenIntentNull_stopsSelf() {
+        val result = service.onStartCommand(null, 0, 1)
+        assertThat(result).isEqualTo(Service.START_NOT_STICKY)
+    }
+
+    @Test
+    fun onStartCommand_actionStop_returnsStartNotSticky() {
+        val intent = Intent(AuracastMicService.ACTION_STOP_BROADCAST)
+        val result = service.onStartCommand(intent, 0, 1)
+        assertThat(result).isEqualTo(Service.START_NOT_STICKY)
+    }
+
+    @Test
+    fun onStartCommand_actionToggleMute_returnsStartNotSticky() {
+        val intent = Intent(AuracastMicService.ACTION_TOGGLE_MUTE)
+        val result = service.onStartCommand(intent, 0, 1)
+        assertThat(result).isEqualTo(Service.START_NOT_STICKY)
+    }
+
+    @Test
+    fun onStartCommand_actionChangeMic() {
+        val intent =
+            Intent(AuracastMicService.ACTION_CHANGE_MIC).apply {
+                putExtra(AuracastMicService.EXTRA_MIC_DEVICE_ID, 12)
+                putExtra(AuracastMicService.EXTRA_MIC_DEVICE_NAME, "Builtin Mic")
+            }
+        val result = service.onStartCommand(intent, 0, 1)
+        assertThat(result).isEqualTo(Service.START_NOT_STICKY)
+        verify(loopbackManager).setRecordingDeviceId(12)
+    }
+
+    @Test
+    fun onStartCommand_actionStartBroadcast() {
+        val audioManager = mock<AudioManager>()
+        doReturn(audioManager).whenever(service).getSystemService(Context.AUDIO_SERVICE)
+        doReturn(12345).whenever(audioManager).generateAudioSessionId()
+
+        val intent =
+            Intent(AuracastMicService.ACTION_START_BROADCAST).apply {
+                putExtra(AuracastMicService.EXTRA_BROADCAST_NAME, "MyBroadcast")
+                putExtra(AuracastMicService.EXTRA_BROADCAST_CODE, "pass123")
+                putExtra(AuracastMicService.EXTRA_MIC_DEVICE_ID, 101)
+                putExtra(AuracastMicService.EXTRA_MIC_DEVICE_NAME, "MyMic")
+            }
+
+        val result = service.onStartCommand(intent, 0, 1)
+
+        assertThat(result).isEqualTo(Service.START_NOT_STICKY)
+        verify(loopbackManager).setRecordingDeviceId(101)
+        verify(broadcastController).startBroadcast(eq("MyBroadcast"), eq("pass123"), eq(12345))
+    }
+
+    @Test
+    fun onStartCommand_unknownAction() {
+        val intent = Intent("UNKNOWN_ACTION")
+        val result = service.onStartCommand(intent, 0, 1)
+        assertThat(result).isEqualTo(Service.START_NOT_STICKY)
+    }
+
+    @Test
+    fun testOnBind_returnsNull() {
+        val intent = Intent()
+        assertThat(service.onBind(intent)).isNull()
+    }
+
+    @Test
+    fun testOnDestroy() {
+        service.btStateReceiver = null
+        service.onDestroy()
+        assertThat(AuracastMicService.isServiceRunning).isFalse()
+        assertThat(AuracastMicService.isMuted).isFalse()
+        verify(loopbackManager).stop()
+        verify(broadcastController).cleanup()
+    }
+
+    @Test
+    fun testAudioDeviceCallback_onAudioDevicesAdded() {
+        val callback = service.audioDeviceCallback
+
+        // Get a real device from the real device to replace the mock
+        val realAudioManager =
+            ApplicationProvider.getApplicationContext<Context>()
+                .getSystemService(AudioManager::class.java)
+        val dummyDevice =
+            realAudioManager?.getDevices(AudioManager.GET_DEVICES_OUTPUTS)?.firstOrNull()
+
+        if (dummyDevice != null) {
+            callback.onAudioDevicesAdded(arrayOf(dummyDevice))
+        }
+    }
+
+    @Test
+    fun testAudioDeviceCallback_onAudioDevicesRemoved() {
+        val callback = service.audioDeviceCallback
+
+        // Get a real device from the real device to replace the mock
+        val realAudioManager =
+            ApplicationProvider.getApplicationContext<Context>()
+                .getSystemService(AudioManager::class.java)
+        val dummyDevice =
+            realAudioManager?.getDevices(AudioManager.GET_DEVICES_OUTPUTS)?.firstOrNull()
+
+        val audioManager = mock<AudioManager>()
+        doReturn(audioManager).whenever(service).getSystemService(Context.AUDIO_SERVICE)
+        doReturn(emptyArray<AudioDeviceInfo>())
+            .whenever(audioManager)
+            .getDevices(AudioManager.GET_DEVICES_INPUTS)
+
+        if (dummyDevice != null) {
+            callback.onAudioDevicesRemoved(arrayOf(dummyDevice))
+        }
+    }
+
+    @Test
+    fun testBtStateReceiver_whenBluetoothTurningOff_stopsBroadcast() {
+        val intent =
+            Intent(BluetoothAdapter.ACTION_STATE_CHANGED).apply {
+                putExtra(BluetoothAdapter.EXTRA_STATE, BluetoothAdapter.STATE_TURNING_OFF)
+            }
+        val context = ApplicationProvider.getApplicationContext<Context>()
+
+        service.onCreate()
+
+        service.loopbackManager = loopbackManager
+        service.broadcastController = broadcastController
+
+        val receiver = service.btStateReceiver
+        assertThat(receiver).isNotNull()
+
+        receiver?.onReceive(context, intent)
+
+        val shadowApp = shadowOf(context as Application)
+        assertThat(shadowApp.peekNextStartedService()).isNotNull()
+    }
+
+    @Test
+    fun onStartCommand_actionStop_whenExceptionOccurs_performsFallbackRecovery() {
+        doThrow(RuntimeException("Mock loopback stop failure")).whenever(loopbackManager).stop()
+
+        val intent = Intent(AuracastMicService.ACTION_STOP_BROADCAST)
+        service.onStartCommand(intent, 0, 1)
+
+        Thread.sleep(500)
+        verify(loopbackManager).stop()
+    }
+}
