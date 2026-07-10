@@ -29,6 +29,12 @@ class DesktopSettingsUtils {
                 context.resources.getBoolean(R.bool.config_show_top_level_device_category)
         }
 
+        /** Returns true if external display settings should be shown. */
+        @JvmStatic
+        fun shouldShowExternalDisplaySettings(context: Context): Boolean {
+            return shouldShowTopLevelDeviceCategory(context) || Flags.connectWirelessDisplay()
+        }
+
         /**
          * Returns true if the reorganized Connected Devices and Device & accessories categories
          * should be shown.
