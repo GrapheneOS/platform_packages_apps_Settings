@@ -15,6 +15,7 @@
  */
 package com.android.settings.connecteddevice.virtual;
 
+import android.companion.virtual.VirtualDeviceManager;
 import android.content.Context;
 import android.graphics.drawable.Icon;
 import android.os.Bundle;
@@ -170,8 +171,7 @@ public class VirtualDeviceListController extends BasePreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        if (!mContext.getResources().getBoolean(
-                com.android.internal.R.bool.config_enableVirtualDeviceManager)) {
+        if (mContext.getSystemService(VirtualDeviceManager.class) == null) {
             return UNSUPPORTED_ON_DEVICE;
         }
         return (mVirtualDeviceUpdater.mDevices.size() > 0) ? AVAILABLE : CONDITIONALLY_UNAVAILABLE;
