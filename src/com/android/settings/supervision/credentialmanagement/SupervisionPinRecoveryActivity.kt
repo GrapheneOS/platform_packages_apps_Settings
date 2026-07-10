@@ -65,15 +65,19 @@ class SupervisionPinRecoveryActivity : FragmentActivity() {
         super.onCreate(savedInstanceState)
         lifecycle.addObserver(HideNonSystemOverlayMixin(this))
 
-        val actionType = intent.action
-        when (actionType) {
-            ACTION_SETUP -> startRecoverySetup()
-            ACTION_SETUP_VERIFIED -> startConfirmPin()
-            ACTION_RECOVERY -> startVerification()
-            ACTION_UPDATE -> startConfirmPin()
-            ACTION_POST_SETUP_VERIFY -> startConfirmPin()
-            else ->
-                setResultCanceledAndFinish("PIN recovery result unknown actionType: $actionType")
+        if (!Flags.avoidDuplicatePinRecoveryActivity() || savedInstanceState == null) {
+            val actionType = intent.action
+            when (actionType) {
+                ACTION_SETUP -> startRecoverySetup()
+                ACTION_SETUP_VERIFIED -> startConfirmPin()
+                ACTION_RECOVERY -> startVerification()
+                ACTION_UPDATE -> startConfirmPin()
+                ACTION_POST_SETUP_VERIFY -> startConfirmPin()
+                else ->
+                    setResultCanceledAndFinish(
+                        "PIN recovery result unknown actionType: $actionType"
+                    )
+            }
         }
     }
 
