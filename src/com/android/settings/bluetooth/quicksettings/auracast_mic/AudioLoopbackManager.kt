@@ -36,6 +36,36 @@ open class AudioLoopbackManager(private val context: Context) {
     private var loopbackThread: Thread? = null
     @Volatile private var isRunning = false
     @Volatile private var audioRecord: AudioRecord? = null
+
+    private inline fun <T> withAppOpUpdate(action: () -> T): T {
+        synchronized(lock) {
+            val wasStarted = isRunning && !isMuted
+            val result = action()
+            val shouldBeStarted = isRunning && !isMuted
+
+            if (wasStarted != shouldBeStarted) {
+                val appOps = context.getSystemService(AppOpsManager::class.java)
+                if (shouldBeStarted) {
+                    appOps?.startOpNoThrow(
+                        AppOpsManager.OPSTR_RECORD_AUDIO,
+                        Process.myUid(),
+                        context.packageName,
+                        context.attributionTag,
+                        null,
+                    )
+                } else {
+                    appOps?.finishOp(
+                        AppOpsManager.OPSTR_RECORD_AUDIO,
+                        Process.myUid(),
+                        context.packageName,
+                        context.attributionTag,
+                    )
+                }
+            }
+            return result
+        }
+    }
+
     @Volatile private var audioTrack: AudioTrack? = null
     private var preferredRecordingDeviceId = 0
     private var preferredPlaybackDeviceId = 0
@@ -49,8 +79,13 @@ open class AudioLoopbackManager(private val context: Context) {
     @Volatile
     var isMuted = false
         set(value) {
-            Log.i(TAG, "isMuted changed: $value")
-            field = value
+            val shouldProceed = withAppOpUpdate {
+                if (field == value) return@withAppOpUpdate false
+                Log.i(TAG, "isMuted changed: $value")
+                field = value
+                true
+            }
+            if (!shouldProceed) return
             AuracastMicService.isMuted = value
             val stateIntent =
                 Intent(AuracastMicService.ACTION_SERVICE_STATE_CHANGED).apply {
@@ -85,9 +120,9 @@ open class AudioLoopbackManager(private val context: Context) {
 
     @Suppress("PLATFORM_CLASS_MAPPED_TO_KOTLIN")
     fun start() {
-        synchronized(lock) {
+        withAppOpUpdate {
             Log.i(TAG, "start, isRunning= $isRunning")
-            if (isRunning) return
+            if (isRunning) return@withAppOpUpdate
 
             // Wait for previous loopbackThread to completely finish
             while (loopbackThread != null) {
@@ -97,19 +132,11 @@ open class AudioLoopbackManager(private val context: Context) {
                 } catch (e: InterruptedException) {
                     Log.e(TAG, "Interrupted while waiting for previous thread", e)
                     Thread.currentThread().interrupt()
-                    return
+                    return@withAppOpUpdate
                 }
             }
 
             isRunning = true
-            val appOps = context.getSystemService(AppOpsManager::class.java)
-            appOps?.startOpNoThrow(
-                AppOpsManager.OPSTR_RECORD_AUDIO,
-                Process.myUid(),
-                context.packageName,
-                context.attributionTag,
-                null,
-            )
             loopbackThread =
                 Thread { runLoopbackThread() }
                     .apply {
@@ -120,16 +147,14 @@ open class AudioLoopbackManager(private val context: Context) {
     }
 
     open fun stop() {
-        val threadToJoin: Thread?
-        synchronized(lock) {
+        var threadToJoin: Thread? = null
+        withAppOpUpdate {
             Log.i(
                 TAG,
                 "stop, audioRecord=$audioRecord, audioTrack=$audioTrack, isRunning=$isRunning",
             )
-            if (!isRunning) return
+            if (!isRunning) return@withAppOpUpdate
             isRunning = false
-            val appOps = context.getSystemService(AppOpsManager::class.java)
-            appOps?.finishOp(AppOpsManager.OPSTR_RECORD_AUDIO, Process.myUid(), context.packageName)
             try {
                 audioRecord?.stop()
             } catch (e: Exception) {
@@ -185,7 +210,7 @@ open class AudioLoopbackManager(private val context: Context) {
         } catch (e: Exception) {
             Log.e(TAG, "Exception in runLoopbackThread", e)
         } finally {
-            synchronized(lock) {
+            withAppOpUpdate {
                 isRunning = false
                 loopbackThread = null
                 (lock as java.lang.Object).notifyAll()
@@ -346,16 +371,34 @@ open class AudioLoopbackManager(private val context: Context) {
                     Log.w(TAG, "Failed to get preferred recording device")
                 }
             }
-            audioRecord?.startRecording()
 
             // High-reliability audio read and anti-underrun playback loop
             while (isRunning) {
+                if (isMuted) {
+                    if (audioRecord?.recordingState == AudioRecord.RECORDSTATE_RECORDING) {
+                        Log.i(TAG, "Muted: stopping audioRecord to pause recording")
+                        audioRecord?.stop()
+                    }
+                    buffer.fill(0)
+                    val written = audioTrack?.write(buffer, 0, buffer.size) ?: 0
+                    if (written <= 0) {
+                        try {
+                            Thread.sleep(safeSleep.inWholeMilliseconds)
+                        } catch (e: InterruptedException) {
+                            Thread.currentThread().interrupt()
+                        }
+                    }
+                    continue
+                } else {
+                    if (audioRecord?.recordingState != AudioRecord.RECORDSTATE_RECORDING) {
+                        Log.i(TAG, "Unmuted: starting audioRecord")
+                        audioRecord?.startRecording()
+                    }
+                }
+
                 val read = audioRecord?.read(buffer, 0, buffer.size) ?: 0
                 if (read > 0) {
                     consecutiveErrorCount = 0
-                    if (isMuted) {
-                        buffer.fill(0)
-                    }
                     audioTrack?.write(buffer, 0, read)
                 } else {
                     consecutiveErrorCount++
