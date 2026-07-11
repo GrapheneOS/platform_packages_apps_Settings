@@ -16,8 +16,13 @@
 
 package com.android.settings.localepicker;
 
+import java.util.HashSet;
 import java.util.Objects;
 import java.util.Set;
+
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
 class NotificationInfo {
     private Set<Integer> mUidCollection;
@@ -76,6 +81,39 @@ class NotificationInfo {
 
     public void setNotificationId(int notificationId) {
         this.mNotificationId = notificationId;
+    }
+
+    JSONObject toJsonObject() throws JSONException {
+        JSONObject json = new JSONObject();
+        JSONArray uids = new JSONArray();
+        if (mUidCollection != null) {
+            for (Integer uid : mUidCollection) {
+                uids.put(uid);
+            }
+        }
+        json.put("uidCollection", uids);
+        json.put("notificationCount", mNotificationCount);
+        json.put("dismissCount", mDismissCount);
+        json.put("lastNotificationTimeMs", mLastNotificationTimeMs);
+        json.put("notificationId", mNotificationId);
+        return json;
+    }
+
+    static NotificationInfo fromJsonString(String jsonString) throws JSONException {
+        JSONObject json = new JSONObject(jsonString);
+        Set<Integer> uidCollection = new HashSet<>();
+        JSONArray uids = json.optJSONArray("uidCollection");
+        if (uids != null) {
+            for (int i = 0; i < uids.length(); i++) {
+                uidCollection.add(uids.getInt(i));
+            }
+        }
+        int notificationCount = json.optInt("notificationCount");
+        int dismissCount = json.optInt("dismissCount");
+        long lastNotificationTimeMs = json.optLong("lastNotificationTimeMs");
+        int notificationId = json.optInt("notificationId");
+        return new NotificationInfo(uidCollection, notificationCount, dismissCount,
+                lastNotificationTimeMs, notificationId);
     }
 
     @Override
