@@ -15,6 +15,7 @@
  */
 package com.android.settings.wifi;
 
+import android.app.admin.PolicyIdentifier;
 import android.content.Context;
 import android.os.UserManager;
 
@@ -22,6 +23,7 @@ import androidx.annotation.VisibleForTesting;
 import androidx.fragment.app.Fragment;
 import androidx.preference.PreferenceViewHolder;
 
+import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedLockUtils;
 import com.android.wifitrackerlib.WifiEntry;
 
@@ -51,27 +53,45 @@ public class LongPressWifiEntryPreference extends WifiEntryPreference {
     @Override
     public void refresh() {
         super.refresh();
-        setEnabled(shouldEnabled());
+        setEnabled(shouldBeEnabled());
     }
 
     @VisibleForTesting
-    boolean shouldEnabled() {
+    boolean shouldBeEnabled() {
         WifiEntry wifiEntry = getWifiEntry();
         if (wifiEntry == null) return false;
 
-        boolean enabled = wifiEntry.canConnect();
-        // If Wi-Fi is connected or saved network, leave it enabled to disconnect or configure.
-        if (!enabled && (wifiEntry.canDisconnect() || wifiEntry.isSaved())) {
-            enabled = true;
+        // If Wi-Fi can connect or connecting or connected, leave it enabled.
+        if (wifiEntry.canConnect()
+                || wifiEntry.canDisconnect()
+                || wifiEntry.getConnectedState() == WifiEntry.CONNECTED_STATE_CONNECTING) {
+            return true;
         }
-        return enabled;
+        if (wifiEntry.isSaved()) {
+            if (Flags.enableWifiCommercialNetworking()) {
+                return !wifiEntry.hasAdminRestrictions();
+            } else {
+                return true;
+            }
+        }
+        return false;
     }
 
     @VisibleForTesting
     void checkRestrictionAndSetDisabled() {
-        if (!getWifiEntry().hasAdminRestrictions()) {
+        WifiEntry wifiEntry = getWifiEntry();
+        if (wifiEntry == null || !wifiEntry.hasAdminRestrictions()) {
             return;
         }
+
+        if (Flags.enableWifiCommercialNetworking()) {
+            if (!wifiEntry.isManaged() && wifiEntry.isForceManagedWifiOnly()) {
+                getRestrictedPreferenceHelper().setAdminPolicyRestriction(
+                        PolicyIdentifier.WIFI_NETWORK_SELECTION.getId());
+                return;
+            }
+        }
+
         RestrictedLockUtils.EnforcedAdmin admin = null;
         Context context = getContext();
         if (context != null) {
