@@ -139,11 +139,12 @@ open class LeAudioBroadcastController(
     private fun checkAndExecutePendingBroadcast() {
         if (leBroadcaster == null || leAudio == null) return
 
-        pendingArgs?.let {
-            Log.i(TAG, "Executing pending startBroadcast with both profiles ready")
-            startBroadcast(it.broadcastName, it.broadcastCode, it.captureSessionId)
-            pendingArgs = null
-        }
+        val args = pendingArgs ?: return
+        Log.i(TAG, "Executing pending startBroadcast with both profiles ready")
+        // Note: intentionally not clearing pendingArgs here to prevent the anti-spam mechanism
+        // in startBroadcast from aborting the request. We clear it inside startBroadcast right
+        // before physical launch.
+        startBroadcast(args.broadcastName, args.broadcastCode, args.captureSessionId)
     }
 
     private val broadcastCallback =
@@ -174,16 +175,30 @@ open class LeAudioBroadcastController(
 
             override fun onBroadcastStopped(reason: Int, broadcastId: Int) {
                 Log.i(TAG, "onBroadcastStopped: reason=$reason, id=$broadcastId")
-                broadcastState = BroadcastState.STOPPED
-                currentBroadcastId = -1
-                mainHandler.post { stateCallback.onBroadcastStopped() }
+                if (broadcastId == currentBroadcastId) {
+                    broadcastState = BroadcastState.STOPPED
+                    currentBroadcastId = -1
+                    mainHandler.post { stateCallback.onBroadcastStopped() }
+                } else {
+                    Log.i(TAG, "External broadcast $broadcastId stopped.")
+                }
+                if (pendingArgs != null) {
+                    mainHandler.postDelayed({ checkAndExecutePendingBroadcast() }, 200)
+                }
             }
 
             override fun onBroadcastStopFailed(reason: Int) {
                 Log.e(TAG, "onBroadcastStopFailed: reason=$reason")
-                // If stop failed, update the state to STOPPED and triggering the teardown callback
-                broadcastState = BroadcastState.STOPPED
-                mainHandler.post { stateCallback.onBroadcastStopped() }
+                if (broadcastState == BroadcastState.STOPPING) {
+                    // If stop failed for our broadcast, we still tear down the local UI state
+                    broadcastState = BroadcastState.STOPPED
+                    mainHandler.post { stateCallback.onBroadcastStopped() }
+                } else if (pendingArgs != null) {
+                    Log.e(TAG, "Failed to stop existing broadcast, aborting pending live mic start")
+                    pendingArgs = null
+                    broadcastState = BroadcastState.STOPPED
+                    mainHandler.post { stateCallback.onBroadcastFailed(reason) }
+                }
             }
 
             override fun onPlaybackStarted(reason: Int, broadcastId: Int) {
@@ -262,13 +277,48 @@ open class LeAudioBroadcastController(
                 "captureSessionId=$captureSessionId",
         )
         isStopPending = false
-        if (leBroadcaster == null || leAudio == null) {
+        if (broadcastState == BroadcastState.STARTING && pendingArgs == null) {
+            Log.w(TAG, "Redundant start requested while physically starting. Ignoring.")
+            return
+        }
+
+        val broadcaster = leBroadcaster
+        if (broadcaster == null || leAudio == null) {
             Log.w(
                 TAG,
                 "Profiles not initialized, queueing request. " +
-                    "leBroadcaster=${leBroadcaster!=null}, leAudio=${leAudio!=null}",
+                    "leBroadcaster=${broadcaster!=null}, leAudio=${leAudio!=null}",
             )
             pendingArgs = PendingBroadcastArgs(broadcastName, broadcastCode, captureSessionId)
+            return
+        }
+
+        // Before starting our broadcast, check if there are other active LE audio broadcasts.
+        // The framework currently limits maximum concurrent broadcasts (usually to 1).
+        // If there's an active one, stop it first.
+        val existingBroadcasts = broadcaster.allBroadcastMetadata
+        if (existingBroadcasts.isNotEmpty()) {
+            Log.i(
+                TAG,
+                "Found ${existingBroadcasts.size} active broadcast(s). " +
+                    "Stopping them before starting live mic.",
+            )
+            pendingArgs = PendingBroadcastArgs(broadcastName, broadcastCode, captureSessionId)
+
+            if (broadcastState == BroadcastState.STARTING) {
+                Log.i(
+                    TAG,
+                    "Already STARTING and clearing existing broadcasts, avoid redundant stop call.",
+                )
+                return
+            }
+
+            broadcastState = BroadcastState.STARTING
+            for (metadata in existingBroadcasts) {
+                val id = metadata.broadcastId
+                Log.i(TAG, "Stopping existing broadcast: $id")
+                broadcaster.stopBroadcast(id)
+            }
             return
         }
 
@@ -320,7 +370,8 @@ open class LeAudioBroadcastController(
 
         Log.i(TAG, "Requesting leBroadcaster to startBroadcast")
         broadcastState = BroadcastState.STARTING
-        leBroadcaster?.startBroadcast(settingsBuilder.build())
+        pendingArgs = null
+        broadcaster.startBroadcast(settingsBuilder.build())
     }
 
     @RequiresPermission(
@@ -331,6 +382,7 @@ open class LeAudioBroadcastController(
         if (pendingArgs != null) {
             Log.i(TAG, "Cancelling pending broadcast start")
             pendingArgs = null
+            broadcastState = BroadcastState.STOPPED
             mainHandler.post { stateCallback.onBroadcastStopped() }
             return
         }
