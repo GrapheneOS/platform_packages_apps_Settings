@@ -110,7 +110,6 @@ public class ExternalDisplayTestBase {
                 .when(mMockedInjector)
                 .registerDisplayListener(any(DisplayManager.DisplayListener.class), anyBoolean());
         doReturn(mContext).when(mMockedInjector).getContext();
-        doReturn(new kotlin.Pair<>(40.0f, 40.0f)).when(mMockedInjector).getPhysicalDpi(anyInt());
 
         setupMockDpm();
     }
@@ -128,7 +127,8 @@ public class ExternalDisplayTestBase {
                         DisplayIsEnabled.YES,
                         /* isConnectedDisplay= */ false,
                         /* rotation= */ 0,
-                        /* isHdrSupported= */ true);
+                        /* isHdrSupported= */ true,
+                        new PhysicalDpi(40.0f, 40.0f));
         displays.addFirst(builtinDisplay);
         doReturn(builtinDisplay).when(mMockedInjector).getDisplay(DEFAULT_DISPLAY);
         updateDisplaysAndTopology(displays);
@@ -176,7 +176,8 @@ public class ExternalDisplayTestBase {
                 isEnabled,
                 /* isConnectedDisplay= */ true,
                 /* rotation= */ 0,
-                /* isHdrSupported= */ true);
+                /* isHdrSupported= */ true,
+                new PhysicalDpi(40.0f, 40.0f));
     }
 
     DisplayDevice createOverlayDisplay(DisplayIsEnabled isEnabled) {
@@ -190,7 +191,8 @@ public class ExternalDisplayTestBase {
                 isEnabled,
                 /* isConnectedDisplay= */ true,
                 /* rotation= */ 0,
-                /* isHdrSupported= */ true);
+                /* isHdrSupported= */ true,
+                new PhysicalDpi(40.0f, 40.0f));
     }
 
     void updateDisplaysAndTopology(List<DisplayDevice> displays) {
@@ -210,6 +212,7 @@ public class ExternalDisplayTestBase {
                                                 display.isConnectedDisplay(),
                                                 /* rotation= */ 0,
                                                 /* isHdrSupported= */ true,
+                                                display.getPhysicalDpi(),
                                                 /* connectionPreference= */ 0,
                                                 HDR_PREFERENCE_HDR_ALLOWED))
                         .toList();

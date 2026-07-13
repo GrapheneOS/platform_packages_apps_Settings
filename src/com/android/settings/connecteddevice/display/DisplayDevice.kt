@@ -29,6 +29,9 @@ enum class DisplayIsEnabled {
     UNKNOWN,
 }
 
+/** Represents the physical DPI of a display */
+@Keep data class PhysicalDpi(val dpiX: Float, val dpiY: Float)
+
 /**
  * Contains essential information from {@link android.view.Display} needed by the user to configure
  * a display.
@@ -44,6 +47,7 @@ open class DisplayDevice(
     val isConnectedDisplay: Boolean,
     val rotation: Int,
     val isHdrSupported: Boolean,
+    val physicalDpi: PhysicalDpi,
 )
 
 /** Extends [DisplayDevice] with additional information */
@@ -59,6 +63,7 @@ class DisplayDeviceAdditionalInfo(
     isConnectedDisplay: Boolean,
     rotation: Int,
     isHdrSupported: Boolean,
+    physicalDpi: PhysicalDpi,
     // Additional properties
     val connectionPreference: Int,
     val hdrPreference: Int,
@@ -73,4 +78,5 @@ class DisplayDeviceAdditionalInfo(
         isConnectedDisplay,
         rotation,
         isHdrSupported,
+        physicalDpi,
     )

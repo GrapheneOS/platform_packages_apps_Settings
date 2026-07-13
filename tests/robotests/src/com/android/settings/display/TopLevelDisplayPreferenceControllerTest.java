@@ -32,6 +32,7 @@ import com.android.settings.R;
 import com.android.settings.connecteddevice.display.ConnectedDisplayInjector;
 import com.android.settings.connecteddevice.display.DisplayDevice;
 import com.android.settings.connecteddevice.display.DisplayIsEnabled;
+import com.android.settings.connecteddevice.display.PhysicalDpi;
 import com.android.settings.testutils.shadow.SettingsShadowResources;
 import com.android.settings.testutils.shadow.ShadowDesktopSettingsUtils;
 
@@ -192,7 +193,7 @@ public class TopLevelDisplayPreferenceControllerTest {
             boolean isConnected) {
         List<DisplayDevice> displays = new ArrayList<>();
         DisplayDevice externalDisplay = new DisplayDevice(0, "test_id", "test_name", null,
-                new ArrayList<>(), isEnabled, isConnected, 0, false);
+                new ArrayList<>(), isEnabled, isConnected, 0, false, new PhysicalDpi(40.0f, 40.0f));
         displays.add(externalDisplay);
         return displays;
     }

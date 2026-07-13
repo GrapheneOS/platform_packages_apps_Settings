@@ -411,6 +411,7 @@ class SelectedDisplayPreferenceFragmentTest : ExternalDisplayTestBase() {
                 isConnectedDisplay = true,
                 rotation = 0,
                 isHdrSupported = false,
+                physicalDpi = PhysicalDpi(40.0f, 40.0f),
             )
         )
         updateDisplaysAndTopology(updatedEnabledDisplays)
