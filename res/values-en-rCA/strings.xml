@@ -951,6 +951,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Detail NFC logging is intended for development purposes only. Additional NFC data is included in bug reports, which may contain private information. Restart your device to change this setting."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Restart"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"External displays"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Built-in display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Move your mouse between displays"</string>
@@ -976,6 +986,14 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"No display connected"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"Connect an external display to get started, or try using a different cable"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"More options"</string>
+    <string name="external_display_navbar_mode_title" msgid="152523998502158993">"Navigation bar"</string>
+    <string name="external_display_navbar_mode_summary" msgid="2119895144842032778">"Manage when 3-button navigation shows on all external displays"</string>
+    <string name="external_display_navbar_mode_never" msgid="378055021130547894">"Never"</string>
+    <string name="external_display_navbar_mode_never_summary" msgid="3138926552920229725">"Don\'t show navigation buttons on any external displays"</string>
+    <string name="external_display_navbar_mode_always" msgid="8585496622077515701">"Always"</string>
+    <string name="external_display_navbar_mode_always_summary" msgid="436632930571395401">"Always show navigation buttons on all external displays"</string>
+    <string name="external_display_navbar_mode_auto" msgid="6881993176081000236">"Auto"</string>
+    <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Show based on trackpad and built-in display navigation settings"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pause hint text cycling animation"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Hold and drag to rearrange displays"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Tap to show navigation arrows"</string>
@@ -993,6 +1011,8 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"Display: %1$s moved down"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"Display: %1$s moved left"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"Display: %1$s moved right"</string>
+    <string name="down_arrow_expand" msgid="405887839835187596">"Expand settings"</string>
+    <string name="up_arrow_collapse" msgid="8578456707115424738">"Collapse settings"</string>
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"mirror"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Enable wireless display"</string>
@@ -1511,7 +1531,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM protection"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"You can protect your SIM card with a PIN, so it can’t be used if removed from this device"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM can’t be removed from this device"</string>
-    <string name="sim_protection_page_footer" msgid="6453512051595162963">"When you protect your SIM card with a PIN, it will automatically lock when you restart or factory reset your device, or remove the card from your device.\n\nAn eSIM can only be protected using manual unlock.\n\nEmergency calling is available even if your SIM is locked."</string>
+    <string name="sim_protection_page_footer" msgid="680509685772057073">"When you protect your SIM card with a PIN, it will lock when you restart, factory reset, or remove the SIM. By default, your device will automatically unlock your SIM when you unlock your device.\n\nYou can also choose to manually unlock your SIM card by having to enter a PIN. Manual protection is also available for eSIMs.\n\nEmergency calling is available even if your SIM is locked."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lock SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Change SIM PIN"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Set a new PIN for your SIM card"</string>
@@ -1528,6 +1548,8 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Can\'t turn off SIM lock"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Can\'t turn on SIM lock"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
+    <string name="sim_enter_continue" msgid="3152994480567589915">"Continue"</string>
+    <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirm"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancel"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Save PIN to password manager"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM protection settings"</string>
@@ -1548,9 +1570,9 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN managed by Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Require PIN to use phone"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Lockscreen required for automatic SIM protection, manual only available now"</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Enter PIN to turn on SIM lock"</string>
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Enter PIN to turn on SIM protection"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Enter your current SIM PIN to continue"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Enter PIN to turn off SIM lock"</string>
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Enter PIN to turn off SIM protection"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Use carrier default"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Choose SIM protection mode"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manual unlock"</string>
@@ -1560,9 +1582,12 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Set a new SIM PIN"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN must be 4 to 8 digits"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Re-enter your SIM PIN"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"PINs do not match. Confirm the new SIM PIN."</string>
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PINs don’t match"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Wrong PIN. # attempt left.}other{Wrong PIN. # attempts left.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Enter the SIM PIN"</string>
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Enter your SIM PIN"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Enter your new SIM PIN"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Re-enter your new SIM PIN"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Enter your current SIM PIN"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"First SIM card slot"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Second SIM card slot"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN reset to previous PIN"</string>
@@ -2825,6 +2850,8 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Adjusts how colors display to help with color vision deficiencies"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Correction types"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"Color correction modifies screen colors to help distinguish between different hues. This feature is designed for people with color vision deficiencies and is not intended for general-purpose display enhancement."</string>
+    <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Sample Photo"</string>
+    <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Sample Map"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Sample Email"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Good morning! Here is the &lt;a href=&gt;shared document&lt;/a&gt; for the project. Please review the &lt;font color=red&gt;urgent items&lt;/font&gt; marked in red and the &lt;font color=green&gt;completed items&lt;/font&gt; in green."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Red-green, green weak"</string>
@@ -6293,9 +6320,6 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"No time limit"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Set time limit (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"If you block this app, Android and other apps may no longer function as intended. Keep in mind, you can’t delete this app since it came pre-installed on this device. By blocking, you turn this app off and hide it on your device."</string>
-    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Block app"</string>
-    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancel"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"App details"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Changes to these app settings apply only to this device"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"System apps are always available &amp; cannot have time limits or be blocked"</string>
@@ -6505,9 +6529,23 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"App lock secures your apps with your biometrics or screen lock"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"App lock settings"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM security"</string>
-    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"You can require a PIN to unlock your SIM when it’s removed from this device"</string>
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Protect your SIM by requiring a PIN to unlock it when it’s removed from this device"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Back, Home, Recents."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
+    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <skip />
+    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <skip />
+    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
 </resources>

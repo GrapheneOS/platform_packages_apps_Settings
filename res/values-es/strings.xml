@@ -951,6 +951,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"El registro detallado de NFC solo se usa para fines de desarrollo. Además, se incluyen datos adicionales de NFC en los informes de errores, que pueden contener información privada. Reinicia tu dispositivo para cambiar este ajuste."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Reiniciar"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Pantallas externas"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Pantalla integrada"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Cursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Mueve el ratón entre pantallas"</string>
@@ -976,6 +986,22 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"No hay ninguna pantalla conectada"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"Conecta una pantalla externa para empezar o prueba con otro cable"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"Más opciones"</string>
+    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
+    <skip />
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausar animación del texto de sugerencia"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Mantén pulsadas y arrastra las pantallas para reorganizarlas"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Toca para mostrar las flechas de navegación"</string>
@@ -993,6 +1019,10 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"Pantalla: %1$s bajada"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"Pantalla: %1$s movida a la izquierda"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"Pantalla: %1$s movida a la derecha"</string>
+    <!-- no translation found for down_arrow_expand (405887839835187596) -->
+    <skip />
+    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
+    <skip />
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"proyectar"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Habilitar pantalla inalámbrica"</string>
@@ -1511,7 +1541,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Protección de la SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Puedes proteger tu tarjeta SIM con un PIN para que no se pueda usar si la quitas de este dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"La eSIM no se puede quitar de este dispositivo"</string>
-    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Si proteges tu tarjeta SIM con un PIN, se bloqueará automáticamente cuando reinicies o restablezcas los ajustes de fábrica de tu dispositivo, o cuando quites la tarjeta del dispositivo.\n\nUna eSIM solo se puede proteger mediante desbloqueo manual.\n\nLlamada de emergencia está disponible aunque la SIM esté bloqueada."</string>
+    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Cambiar PIN de la tarjeta SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Configura un PIN nuevo para tu tarjeta SIM"</string>
@@ -1528,6 +1559,10 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"No se puede desactivar el bloqueo de SIM"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"No se puede activar el bloqueo de SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"Aceptar"</string>
+    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
+    <skip />
+    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
+    <skip />
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancelar"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Guardar PIN en el gestor de contraseñas"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Ajustes de protección de la SIM"</string>
@@ -1548,9 +1583,11 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN de la SIM gestionado por Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Solicita el PIN para usar el teléfono"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Se necesita una pantalla de bloqueo para la protección automática de la SIM. Ahora solo está disponible la opción manual."</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Introduce el PIN para bloquear la SIM"</string>
+    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Introduce el PIN actual de tu SIM para continuar"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Introduce el PIN para desbloquear la SIM"</string>
+    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar el del operador"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Elige el modo de protección de la SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueo manual"</string>
@@ -1560,9 +1597,17 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Configura un nuevo PIN de la SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM debe tener entre 4 y 8 dígitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintroduce el PIN de la SIM"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Los PINs no coinciden. Confirma el nuevo PIN de la SIM."</string>
+    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
+    <skip />
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorrecto. Queda # intento.}other{PIN incorrecto. Quedan # intentos.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Introduce el PIN de la SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
+    <skip />
+    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
+    <skip />
+    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
+    <skip />
+    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Ranura para primera tarjeta SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Ranura para segunda tarjeta SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN de la SIM restablecido al PIN anterior"</string>
@@ -1980,7 +2025,7 @@
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"Inhabilita las animaciones al introducir el PIN"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"Mostrar el patrón del perfil"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"Vibrar al tocar"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Bloquear instantáneamente con botón de encendido"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"Bloquear al instante con el botón de encendido"</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"Salvo si <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> mantiene el dispositivo desbloqueado"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"Patrón de desbloqueo"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"Cambiar patrón desbloqueo"</string>
@@ -2825,6 +2870,10 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Ajusta cómo se muestran los colores para ayudar a las personas con deficiencias en la visión cromática"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Tipos de corrección"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"La corrección de color modifica los colores de la pantalla para ayudar a distinguir entre diferentes tonos. Esta función se ha diseñado para personas con deficiencias en la visión cromática y no para mejorar la visualización de la pantalla de forma general."</string>
+    <!-- no translation found for color_correction_preview_photo_title (4173292346780437725) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_map_title (7116748930246716317) -->
+    <skip />
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Correo electrónico de ejemplo"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"¡Buenos días! Aquí tienes el &lt;a href=&gt;documento compartido&lt;/a&gt; del proyecto. Revisa los &lt;font color=red&gt;elementos urgentes&lt;/font&gt; marcados en rojo y los &lt;font color=green&gt;elementos completados&lt;/font&gt; en verde."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Rojo-verde, percepción débil del verde"</string>
@@ -4030,14 +4079,14 @@
     <string name="status_bar_notification_icons_show_none" msgid="9208562166597915836">"Ninguno"</string>
     <string name="status_bar_notification_icons_show_all_summary" msgid="7657814667987597765">"Muestra todos los iconos de notificación"</string>
     <string name="status_bar_notification_icons_hide_silent_summary" msgid="8458442813922883870">"Muestra solo iconos de notificación prioritarios"</string>
-    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"No mostrar iconos de notificación"</string>
+    <string name="status_bar_notification_icons_show_none_summary" msgid="7361303283275468051">"No muestra iconos de notificación"</string>
     <string name="notification_icons_category" msgid="8289751970713488602">"Iconos de notificación"</string>
     <string name="system_icons_category" msgid="6383912646003882949">"Iconos del sistema"</string>
-    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Mostrar nivel de la batería"</string>
+    <string name="battery_percentage_summary_status_bar" msgid="3626401752228924701">"Muestra el nivel de la batería"</string>
     <string name="mute_icon_title_status_bar" msgid="3473214880947118067">"Silenciar"</string>
-    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Mostrar cuando el dispositivo esté silenciado"</string>
+    <string name="mute_icon_summary_status_bar" msgid="2076728506031865078">"Muestra que el dispositivo está silenciado"</string>
     <string name="vibrate_icon_title_status_bar" msgid="2705698561165945205">"Vibrar"</string>
-    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Se muestra cuando el dispositivo está en vibración"</string>
+    <string name="vibrate_icon_summary_status_bar" msgid="4677246160848986381">"Muestra que el dispositivo está en vibración"</string>
     <string name="notification_summarization_title" msgid="1516039882005781529">"Resúmenes de notificaciones"</string>
     <string name="notification_summarization_summary" msgid="1963425736716175590">"Obtén resúmenes rápidos de mensajes largos"</string>
     <string name="notification_summarization_main_control_title" msgid="3341727937605794607">"Usar resúmenes de notificaciones"</string>
@@ -4762,20 +4811,16 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Permitir que cambie la salida multimedia"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Permitir que esta app elija qué dispositivo conectado reproduce audio o vídeo desde otras apps. Si se permite, esta app puede acceder a una lista de dispositivos disponibles, como auriculares y altavoces, y elegir qué dispositivo de salida se utiliza para transmitir o enviar audio o vídeo."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Acceso a todos los archivos"</string>
-    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
-    <skip />
-    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
-    <skip />
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Gestionar audio del asistente"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"asistente, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Permitir gestionar el audio del asistente"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Permite que esta aplicación gestione el audio del asistente en este dispositivo."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Permitir gestionar todos los archivos"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Permite que esta aplicación lea, modifique y elimine todos los archivos de este dispositivo o de cualquier volumen de almacenamiento conectado. Si le das permiso, podrá acceder a archivos sin avisarte expresamente."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Puede acceder a todos los archivos"</string>
     <string name="computer_control_automation_page_title" msgid="8338485752259445405">"Automatización de pantalla"</string>
     <string name="computer_control_automation_page_summary" msgid="262882368989620318">"Permite que los asistentes digitales vean e interactúen con el contenido de la pantalla para ayudarte a completar tareas"</string>
-    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Si configuras una aplicación como tu asistente digital predeterminado, podrá ver el contenido de la pantalla de las aplicaciones que hayas autorizado e interactuar con él para ayudarte a completar tareas."</string>
+    <string name="computer_control_automation_agent_list_header" msgid="3361475487591797161">"Si configuras una aplicación como tu asistente digital predeterminado, podrá ver e interactuar con el contenido de la pantalla de las aplicaciones que hayas autorizado para ayudarte a completar tareas."</string>
     <string name="computer_control_automation_default_digital_assistant" msgid="1000543942933527763">"Asistente digital predeterminado"</string>
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Otros asistentes digitales"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Asistentes digitales"</string>
@@ -4852,7 +4897,7 @@
     <string name="users_summary" msgid="8473589474976307510">"Sesión iniciada como <xliff:g id="USER_NAME">%1$s</xliff:g>"</string>
     <string name="android_version_summary" msgid="7818952662015042768">"Actualizado a Android <xliff:g id="VERSION">%1$s</xliff:g>"</string>
     <string name="android_version_pending_update_summary" msgid="5404532347171027730">"Actualización disponible"</string>
-    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueado por política laboral"</string>
+    <string name="disabled_by_policy_title" msgid="6852347040813204503">"Bloqueado por política del trabajo"</string>
     <string name="disabled_by_policy_title_adjust_volume" msgid="1669689058213728099">"No se puede cambiar el volumen"</string>
     <string name="disabled_by_policy_title_outgoing_calls" msgid="400089720689494562">"No se puede llamar"</string>
     <string name="disabled_by_policy_title_sms" msgid="8951840850778406831">"No se pueden enviar SMS"</string>
@@ -6297,9 +6342,6 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Sin límite de tiempo"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Definir límite de tiempo (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Si bloqueas esta aplicación, puede que Android y otras aplicaciones no funcionen como deberían. Recuerda que no puedes eliminar esta aplicación, ya que estaba preinstalada en este dispositivo. Al bloquearla, desactivas la aplicación y la ocultas en tu dispositivo."</string>
-    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Bloquear aplicación"</string>
-    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Cancelar"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Información de la aplicación"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Los cambios en estos ajustes de la aplicación solo se aplican a este dispositivo"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Las aplicaciones del sistema siempre están disponibles y no se les pueden aplicar límites de tiempo ni se pueden bloquear"</string>
@@ -6509,9 +6551,24 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"El acceso protegido a aplicaciones mantiene seguras tus aplicaciones con tus datos biométricos o tu método de desbloqueo de pantalla"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Acceso protegido a apps"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Seguridad de la SIM"</string>
-    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Puedes solicitar un PIN para desbloquear tu SIM cuando se extraiga de este dispositivo"</string>
+    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
+    <skip />
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Atrás, Inicio y Recientes."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recientes, Inicio y Atrás."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desbloqueo automático no disponible"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Se necesita un bloqueo de pantalla para usar la protección de la SIM con desbloqueo automático. Puedes seguir usando el desbloqueo manual para proteger tu SIM."</string>
+    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <skip />
+    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <skip />
+    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
 </resources>
