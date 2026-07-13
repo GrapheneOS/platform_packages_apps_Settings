@@ -170,7 +170,7 @@ class NumberingSystemLocaleListApiFirstScreen :
 
     companion object {
         const val KEY = "regional_preference_numbering_system"
-        const val KEY_PREFERENCE: String = "numbering_system_preference"
+        const val KEY_PREFERENCE: String = "prf_numbering_system"
     }
 }
 // LINT.ThenChange(NumberingSystemFormatSelectionFragment.java)

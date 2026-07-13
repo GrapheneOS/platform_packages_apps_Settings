@@ -27,14 +27,14 @@
         settings:searchable="false"/>
 
     <com.android.settingslib.widget.MainSwitchPreference
-        android:key="prf_personal_context_main_switch"
+        android:key="prf_personal_context_enabled"
         android:title="@string/personal_context_main_switch_title"
         settings:controller="com.android.settings.personalcontext.PersonalContextMainSwitchPreferenceController"/>
 
     <PreferenceCategory
         android:key="personal_context_apps_category"
         android:title="@string/personal_context_apps_category_title"
-        settings:dependency="prf_personal_context_main_switch">
+        settings:dependency="prf_personal_context_enabled">
         <Preference
             android:key="personal_context_app_inclusion"
             android:title="@string/personal_context_app_inclusion_title"

@@ -78,7 +78,7 @@ class SystemDashboardApiScreen :
 
     companion object {
         const val KEY = "api_top_level_system"
-        const val USE_SEARCH_GESTURE_PRESS_HOLD = "search_gesture_press_hold"
+        const val USE_SEARCH_GESTURE_PRESS_HOLD = "prf_search_gesture_press_hold_enabled"
     }
 }
 // LINT.ThenChange(SystemDashboardFragment.java)

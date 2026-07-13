@@ -197,6 +197,6 @@ class NumberingSystemLocaleListApiFirstScreenTest {
     }
 
     companion object {
-        const val KEY_PREFERENCE: String = "numbering_system_preference"
+        const val KEY_PREFERENCE: String = "prf_numbering_system"
     }
 }

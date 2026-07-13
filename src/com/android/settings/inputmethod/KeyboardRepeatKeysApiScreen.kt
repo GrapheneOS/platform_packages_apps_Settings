@@ -135,9 +135,9 @@ class KeyboardRepeatKeysApiScreen :
 
     companion object {
         const val KEY = "repeat_keys_main_page"
-        const val KEY_REPEAT_KEYS_MAIN_SWITCH = "repeat_keys_main_switch"
-        const val KEY_REPEAT_KEYS_TIMEOUT_PREFERENCE = "repeat_keys_timeout_preference"
-        const val KEY_REPEAT_KEYS_DELAY_PREFERENCE = "repeat_keys_delay_preference"
+        const val KEY_REPEAT_KEYS_MAIN_SWITCH = "prf_repeat_keys_enabled"
+        const val KEY_REPEAT_KEYS_TIMEOUT_PREFERENCE = "prf_repeat_keys_timeout"
+        const val KEY_REPEAT_KEYS_DELAY_PREFERENCE = "prf_repeat_keys_delay"
     }
 }
 // LINT.ThenChange(KeyboardRepeatKeysMainFragment.java)

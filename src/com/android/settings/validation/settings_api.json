@@ -1864,7 +1864,7 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "prefKey": "battery_usage_background_time",
+      "prefKey": "prf_battery_usage_background_time",
       "type": "TimeDuration",
       "purpose": "Seconds the app spent active in background since the last full charge",
       "parameters": [
@@ -1884,7 +1884,7 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "prefKey": "battery_usage_percentage",
+      "prefKey": "prf_battery_usage_percentage",
       "type": "IntInRange:0:100:1",
       "purpose": "Percentage of battery used by an app",
       "parameters": [
@@ -1904,7 +1904,7 @@
     },
     {
       "screenKey": "advanced_power_usage_detail",
-      "prefKey": "battery_usage_screen_time",
+      "prefKey": "prf_battery_usage_screen_time",
       "type": "TimeDuration",
       "purpose": "Seconds the app has been used on screen since the last full charge",
       "parameters": [
@@ -2287,7 +2287,7 @@
     },
     {
       "screenKey": "api_bluetooth_switchbar_screen",
-      "prefKey": "bluetooth_auto_on_settings_toggle",
+      "prefKey": "prf_bluetooth_auto_on_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether Bluetooth will turn on automatically the next day.",
       "parameters": [],
@@ -2307,7 +2307,7 @@
     },
     {
       "screenKey": "api_bubble_notification_settings_screen",
-      "prefKey": "global_bubbles_toggle",
+      "prefKey": "prf_notification_bubbles_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows users to enable or disable notification bubbles, which let some conversations appear as floating icons on top of other apps.",
       "parameters": [],
@@ -2329,7 +2329,7 @@
     },
     {
       "screenKey": "api_button_navigation_settings_page",
-      "prefKey": "button_order",
+      "prefKey": "prf_navigation_button_order",
       "type": "CustomEnum:com.android.settings.gestures.ButtonNavigationSettingsApiScreen.ButtonNavigationOrder",
       "purpose": "Allows users to configure the button order displayed on the 3-button navigation bar.",
       "parameters": [],
@@ -2467,7 +2467,7 @@
     },
     {
       "screenKey": "api_connection_preferences",
-      "prefKey": "uwb_settings",
+      "prefKey": "prf_ultra_wideband_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls the device's ability to perform position ranging through UWB technology.",
       "parameters": [],
@@ -2847,7 +2847,7 @@
     },
     {
       "screenKey": "api_double_tap_power_screen",
-      "prefKey": "gesture_double_power_tap_app",
+      "prefKey": "prf_double_power_tap_app",
       "type": "CustomEnum:com.android.settings.gestures.PowerButtonLaunchApp",
       "purpose": "The action to be performed when using the double-press shortcut",
       "parameters": [],
@@ -3280,7 +3280,7 @@
     },
     {
       "screenKey": "api_personal_context_settings",
-      "prefKey": "prf_personal_context_main_switch",
+      "prefKey": "prf_personal_context_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the Proactive Assistance feature is enabled, allowing it to use screen content, notifications, and app data to show suggestions.",
       "parameters": [],
@@ -3463,7 +3463,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "data_network_type",
+      "prefKey": "prf_data_network_type",
       "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimNetworkType",
       "purpose": "The current radio technology being used for data connections (e.g., NR NSA, LTE).",
       "parameters": [
@@ -3483,7 +3483,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "iccid",
+      "prefKey": "prf_iccid",
       "type": "AnyString",
       "purpose": "The unique identifier of the SIM card (Integrated Circuit Card Identifier).",
       "parameters": [
@@ -3503,7 +3503,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "mobile_network_state",
+      "prefKey": "prf_mobile_network_state",
       "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimDataState",
       "purpose": "The current connection state of the mobile data network, such as connected, disconnected, connecting, or suspended.",
       "parameters": [
@@ -3525,7 +3525,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "network_provider",
+      "prefKey": "prf_network_provider",
       "type": "AnyString",
       "purpose": "The name of the cellular network provider or carrier currently in use by the SIM card.",
       "parameters": [
@@ -3547,7 +3547,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "phone_number",
+      "prefKey": "prf_phone_number",
       "type": "PhoneNumber",
       "purpose": "The phone number associated with the SIM card.",
       "parameters": [
@@ -3571,7 +3571,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "roaming",
+      "prefKey": "prf_roaming_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the device is currently roaming on another network.",
       "parameters": [
@@ -3591,7 +3591,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "service_state",
+      "prefKey": "prf_service_state",
       "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimServiceState",
       "purpose": "The current registration state of the SIM on the mobile network (e.g., In service, Emergency only).",
       "parameters": [
@@ -3611,7 +3611,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "signal_strength_asu",
+      "prefKey": "prf_signal_strength_asu",
       "type": "AnyInt",
       "purpose": "The current signal strength of the mobile network in ASU (Arbitrary Strength Unit).",
       "parameters": [
@@ -3631,7 +3631,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "signal_strength_dbm",
+      "prefKey": "prf_signal_strength_dbm",
       "type": "AnyInt",
       "purpose": "The current signal strength of the mobile network in dBm.",
       "parameters": [
@@ -3651,7 +3651,7 @@
     },
     {
       "screenKey": "api_sim_status",
-      "prefKey": "voice_network_type",
+      "prefKey": "prf_voice_network_type",
       "type": "CustomEnum:com.android.settings.deviceinfo.simstatus.SimNetworkType",
       "purpose": "The current radio technology being used for voice calls (e.g., LTE, UMTS).",
       "parameters": [
@@ -3671,7 +3671,7 @@
     },
     {
       "screenKey": "api_sound_screen",
-      "prefKey": "prf_media_output_data",
+      "prefKey": "prf_media_output",
       "type": "AnyString",
       "purpose": "The current media output device",
       "parameters": [],
@@ -3746,7 +3746,7 @@
     },
     {
       "screenKey": "api_top_level_system",
-      "prefKey": "search_gesture_press_hold",
+      "prefKey": "prf_search_gesture_press_hold_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether touch and hold of the home button or the navigation handle will enter circle to search mode.",
       "parameters": [],
@@ -3764,7 +3764,7 @@
     },
     {
       "screenKey": "app_bubble_notification_settings",
-      "prefKey": "app_bubble_setting",
+      "prefKey": "prf_app_bubble_notification",
       "type": "CustomEnum:com.android.settings.notification.app.AppBubbleNotificationSettingsApiScreen.BubbleOption",
       "purpose": "Whether notifications from a specific app should always bubble, never bubble, or selectively bubble.",
       "parameters": [
@@ -3847,7 +3847,7 @@
     },
     {
       "screenKey": "associated_device_details_screen",
-      "prefKey": "trust_proactive_assistance",
+      "prefKey": "prf_trust_proactive_assistance_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the associated device is allowed to sync context data for personalized proactive assistance.",
       "parameters": [
@@ -3874,7 +3874,7 @@
     },
     {
       "screenKey": "associated_device_details_screen",
-      "prefKey": "trust_screen_automation",
+      "prefKey": "prf_trust_screen_automation_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the associated device is allowed to perform context-aware AI screen automation.",
       "parameters": [
@@ -4230,7 +4230,7 @@
     },
     {
       "screenKey": "hearing_device_control",
-      "prefKey": "ambient_volume",
+      "prefKey": "prf_hearing_device_ambient_volume",
       "type": "IntInRange:0:100:1",
       "purpose": "Allows the user to view or adjust the current ambient volume level of the hearing device.",
       "parameters": [
@@ -4263,7 +4263,7 @@
     },
     {
       "screenKey": "hearing_device_control",
-      "prefKey": "preset",
+      "prefKey": "prf_hearing_device_preset",
       "type": "HearingDevicePreset",
       "purpose": "Allows the user to view or change the active preset program (e.g. Restaurant, Outdoors) currently running on the hearing device.",
       "parameters": [
@@ -4745,7 +4745,7 @@
     },
     {
       "screenKey": "power_background_usage_detail",
-      "prefKey": "background_usage_allowability_switch",
+      "prefKey": "prf_app_background_restriction_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether the app is allowed to perform background work. Apps with this toggle disabled may not work as expected. Notifications may be delayed.",
       "parameters": [
@@ -4797,7 +4797,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "prefKey": "privacy_camera_toggle",
+      "prefKey": "prf_privacy_camera_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether apps can access the device camera.",
       "parameters": [],
@@ -4819,7 +4819,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "prefKey": "privacy_mic_toggle",
+      "prefKey": "prf_privacy_microphone_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether apps can access the device microphone.",
       "parameters": [],
@@ -4841,7 +4841,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "prefKey": "show_clip_access_notification",
+      "prefKey": "prf_show_clipboard_access_notification_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether a notification is shown when an app accesses the clipboard.",
       "parameters": [],
@@ -4861,7 +4861,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "prefKey": "show_password",
+      "prefKey": "prf_show_password_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether passwords are shown briefly as you type them.",
       "parameters": [],
@@ -4883,7 +4883,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "prefKey": "show_secrets_physical",
+      "prefKey": "prf_show_secrets_physical_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether password characters are shown briefly as you type them on a physical keyboard.",
       "parameters": [],
@@ -4905,7 +4905,7 @@
     },
     {
       "screenKey": "privacy_controls_screen",
-      "prefKey": "show_secrets_touch",
+      "prefKey": "prf_show_secrets_touch_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether password characters are shown briefly as you type them on a touch screen.",
       "parameters": [],
@@ -4943,7 +4943,7 @@
     },
     {
       "screenKey": "regional_preference_measurement_system",
-      "prefKey": "measurement_system_item_preference",
+      "prefKey": "prf_measurement_system",
       "type": "CustomEnum:com.android.settings.regionalpreferences.MeasurementSystemApiFirstScreen.MeasurementSystemOptions",
       "purpose": "The preferred measurement system used by the device and apps",
       "parameters": [],
@@ -4959,7 +4959,7 @@
     },
     {
       "screenKey": "regional_preference_numbering_system",
-      "prefKey": "numbering_system_preference",
+      "prefKey": "prf_numbering_system",
       "type": "GeneratedType:numbering_system_description",
       "purpose": "Set the numbering system for the selected language",
       "parameters": [
@@ -5002,7 +5002,7 @@
     },
     {
       "screenKey": "repeat_keys_main_page",
-      "prefKey": "repeat_keys_delay_preference",
+      "prefKey": "prf_repeat_keys_delay",
       "type": "IntInRange:0:8:1",
       "purpose": "Controls the speed or rate at which a physical keyboard key repeats once it has started repeating.",
       "parameters": [],
@@ -5024,7 +5024,7 @@
     },
     {
       "screenKey": "repeat_keys_main_page",
-      "prefKey": "repeat_keys_main_switch",
+      "prefKey": "prf_repeat_keys_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether pressing and holding a key on a physical keyboard will repeatedly input that key.",
       "parameters": [],
@@ -5046,7 +5046,7 @@
     },
     {
       "screenKey": "repeat_keys_main_page",
-      "prefKey": "repeat_keys_timeout_preference",
+      "prefKey": "prf_repeat_keys_timeout",
       "type": "IntInRange:0:6:1",
       "purpose": "Controls the amount of time a physical keyboard key must be held down before it starts repeating.",
       "parameters": [],
@@ -5105,7 +5105,7 @@
     },
     {
       "screenKey": "screen_pinning_settings",
-      "prefKey": "use_app_pinning",
+      "prefKey": "prf_use_app_pinning_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether app pinning is enabled. When enabled, you can pin apps to keep them in view.",
       "parameters": [],
@@ -5120,7 +5120,7 @@
     },
     {
       "screenKey": "screen_pinning_settings",
-      "prefKey": "use_screen_lock",
+      "prefKey": "prf_use_screen_lock_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether to require unlocking the device (PIN, pattern, or password) before unpinning an app.",
       "parameters": [],
@@ -5176,7 +5176,7 @@
     },
     {
       "screenKey": "sound_work_screen",
-      "prefKey": "work_use_personal_sounds",
+      "prefKey": "prf_work_use_personal_sounds_enabled",
       "type": "AnyBoolean",
       "purpose": "Toggle whether the work profile uses the same sound settings (ringtones, notifications, alarms) as the personal profile.",
       "parameters": [],
@@ -5242,7 +5242,7 @@
     },
     {
       "screenKey": "status_bar_settings_notification_screen",
-      "prefKey": "notification_icons_status",
+      "prefKey": "prf_notification_icons_status",
       "type": "AnyInt",
       "purpose": "Control visibility of notification icons in the status bar (e.g. show all, hide silent, or show none).",
       "parameters": [],
@@ -5262,7 +5262,7 @@
     },
     {
       "screenKey": "status_bar_settings_system_screen",
-      "prefKey": "battery_percentage",
+      "prefKey": "prf_battery_percentage_enabled",
       "type": "AnyBoolean",
       "purpose": "Control whether the battery percentage text is shown next to the battery icon in the status bar.",
       "parameters": [],
@@ -5282,7 +5282,7 @@
     },
     {
       "screenKey": "status_bar_settings_system_screen",
-      "prefKey": "mute_icon",
+      "prefKey": "prf_mute_icon_enabled",
       "type": "AnyBoolean",
       "purpose": "Control visibility of the mute icon, which indicates if the phone is set to silent or mute.",
       "parameters": [],
@@ -5302,7 +5302,7 @@
     },
     {
       "screenKey": "status_bar_settings_system_screen",
-      "prefKey": "status_bar_agent_icon",
+      "prefKey": "prf_status_bar_agent_icon_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows users to allow or disallow the assistant agent showing updates for state and tasks in the Status Bar.",
       "parameters": [],
@@ -5322,7 +5322,7 @@
     },
     {
       "screenKey": "stylus_usi_details_api_screen",
-      "prefKey": "handwriting_switch",
+      "prefKey": "prf_handwriting_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the user can use a stylus to handwrite directly into standard text input fields across the system.",
       "parameters": [
@@ -5349,7 +5349,7 @@
     },
     {
       "screenKey": "stylus_usi_details_api_screen",
-      "prefKey": "ignore_button",
+      "prefKey": "prf_ignore_physical_button_enabled",
       "type": "AnyBoolean",
       "purpose": "Prevents accidental inputs by globally ignoring all physical button presses on the stylus.",
       "parameters": [
@@ -5462,7 +5462,7 @@
     },
     {
       "screenKey": "usb_details_fragment",
-      "prefKey": "usb_details_power_role",
+      "prefKey": "prf_usb_details_power_role_enabled",
       "type": "AnyBoolean",
       "purpose": "Allow this device to supply power to the connected USB device.",
       "parameters": [],
@@ -5484,7 +5484,7 @@
     },
     {
       "screenKey": "usb_details_fragment",
-      "prefKey": "usb_transcode_files",
+      "prefKey": "prf_usb_transcode_files_enabled",
       "type": "AnyBoolean",
       "purpose": "Allows users to convert videos to AVC format during USB transfer to ensure they can be played on more media players.",
       "parameters": [],
@@ -5721,7 +5721,7 @@
     },
     {
       "screenKey": "wifi_always_scanning_screen",
-      "prefKey": "wifi_scanning",
+      "prefKey": "prf_wifi_scanning_enabled",
       "type": "AnyBoolean",
       "purpose": "Let apps use Wi-Fi for more accurate location detection, even when Wi-Fi is off.",
       "parameters": [],

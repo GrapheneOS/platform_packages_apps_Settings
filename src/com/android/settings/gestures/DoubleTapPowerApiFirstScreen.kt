@@ -138,7 +138,7 @@ class DoubleTapPowerApiFirstScreen :
 
     companion object {
         const val KEY = "api_double_tap_power_screen"
-        internal const val RADIO_PREFERENCE_KEY = "gesture_double_power_tap_app"
+        internal const val RADIO_PREFERENCE_KEY = "prf_double_power_tap_app"
 
         internal const val CAMERA_LAUNCH_VALUE = 0
         internal const val WALLET_LAUNCH_VALUE = 1

@@ -120,7 +120,7 @@ class SoundWorkProfileSoundsApiScreenTest {
             1,
             workUserId
         )
-        assertThat(tester.get<Boolean>("work_use_personal_sounds")).isTrue()
+        assertThat(tester.get<Boolean>("prf_work_use_personal_sounds_enabled")).isTrue()
 
         Settings.Secure.putIntForUser(
             context.contentResolver,
@@ -128,7 +128,7 @@ class SoundWorkProfileSoundsApiScreenTest {
             0,
             workUserId
         )
-        assertThat(tester.get<Boolean>("work_use_personal_sounds")).isFalse()
+        assertThat(tester.get<Boolean>("prf_work_use_personal_sounds_enabled")).isFalse()
     }
 
     @Test
@@ -137,7 +137,7 @@ class SoundWorkProfileSoundsApiScreenTest {
         val workUserId = 10
         setUpWorkProfile(workUserId)
 
-        tester.set("work_use_personal_sounds", true)
+        tester.set("prf_work_use_personal_sounds_enabled", true)
         assertThat(
             Settings.Secure.getIntForUser(
                 context.contentResolver,
@@ -147,7 +147,7 @@ class SoundWorkProfileSoundsApiScreenTest {
             )
         ).isEqualTo(1)
 
-        tester.set("work_use_personal_sounds", false)
+        tester.set("prf_work_use_personal_sounds_enabled", false)
         assertThat(
             Settings.Secure.getIntForUser(
                 context.contentResolver,
@@ -165,7 +165,7 @@ class SoundWorkProfileSoundsApiScreenTest {
         setUpWorkProfile(workUserId)
 
         val screen = SoundWorkProfileSoundsApiScreen()
-        val preference = screen.preferences.first { it.key == "work_use_personal_sounds" } as ApiPreference<Boolean, Boolean>
+        val preference = screen.preferences.first { it.key == "prf_work_use_personal_sounds_enabled" } as ApiPreference<Boolean, Boolean>
         val opContext = ApiOperationContext(
             context = context,
             apiContext = SettingsApiContext(context),
@@ -198,7 +198,7 @@ class SoundWorkProfileSoundsApiScreenTest {
         setUpWorkProfile(workUserId)
 
         val screen = SoundWorkProfileSoundsApiScreen()
-        val preference = screen.preferences.first { it.key == "work_use_personal_sounds" } as ApiPreference<Boolean, Boolean>
+        val preference = screen.preferences.first { it.key == "prf_work_use_personal_sounds_enabled" } as ApiPreference<Boolean, Boolean>
         val opContext = ApiOperationContext(
             context = context,
             apiContext = SettingsApiContext(context),
@@ -233,7 +233,7 @@ class SoundWorkProfileSoundsApiScreenTest {
     fun workUsePersonalSounds_warning_onlyWhenTurningOn() {
         val screen = SoundWorkProfileSoundsApiScreen()
         val preference =
-            screen.preferences.first { it.key == "work_use_personal_sounds" } as ApiPreference<Boolean, Boolean>
+            screen.preferences.first { it.key == "prf_work_use_personal_sounds_enabled" } as ApiPreference<Boolean, Boolean>
         val setConfig = preference.set!!
         val warning = setConfig.warning!!
 
@@ -267,7 +267,7 @@ class SoundWorkProfileSoundsApiScreenTest {
         setUpWorkProfile(workUserId)
 
         // Verifies that when the setting is not explicitly set, it defaults to false (0)
-        assertThat(tester.get<Boolean>("work_use_personal_sounds")).isFalse()
+        assertThat(tester.get<Boolean>("prf_work_use_personal_sounds_enabled")).isFalse()
     }
 
     @Implements(AudioSystem::class)

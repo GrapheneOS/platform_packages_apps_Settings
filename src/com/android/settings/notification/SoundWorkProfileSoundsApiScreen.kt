@@ -60,7 +60,7 @@ class SoundWorkProfileSoundsApiScreen :
         }
 
         preference(
-            key = "work_use_personal_sounds",
+            key = "prf_work_use_personal_sounds_enabled",
             purpose = R.string.work_use_personal_sounds_purpose,
             type = AnyBoolean,
             introducedVersion = API_CINNAMON_BUN,

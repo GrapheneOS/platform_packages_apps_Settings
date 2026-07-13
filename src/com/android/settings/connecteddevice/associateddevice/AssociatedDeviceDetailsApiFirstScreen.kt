@@ -200,8 +200,8 @@ class AssociatedDeviceDetailsApiFirstScreen :
     companion object {
         const val KEY = "associated_device_details_screen"
         internal const val PARAM_ASSOCIATION_ID = "association_id"
-        internal const val KEY_TRUST_SCREEN_AUTOMATION = "trust_screen_automation"
-        internal const val KEY_TRUST_PROACTIVE_ASSISTANCE = "trust_proactive_assistance"
+        internal const val KEY_TRUST_SCREEN_AUTOMATION = "prf_trust_screen_automation_enabled"
+        internal const val KEY_TRUST_PROACTIVE_ASSISTANCE = "prf_trust_proactive_assistance_enabled"
         internal val TAG: String? = AssociatedDeviceDetailsApiFirstScreen::class.java.simpleName
     }
 }

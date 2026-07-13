@@ -100,6 +100,6 @@ class PersonalContextMainSwitchPreferenceControllerTest {
     }
 
     companion object {
-        private const val PREF_KEY = "prf_personal_context_main_switch"
+        private const val PREF_KEY = "prf_personal_context_enabled"
     }
 }

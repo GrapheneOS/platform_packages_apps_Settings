@@ -288,8 +288,8 @@ class HearingDeviceControlApiScreen :
     companion object {
         const val KEY = "hearing_device_control"
         const val PARAM_BT_ADDRESS = "device_address"
-        const val KEY_AMBIENT_VOLUME = "ambient_volume"
-        const val KEY_PRESET = "preset"
+        const val KEY_AMBIENT_VOLUME = "prf_hearing_device_ambient_volume"
+        const val KEY_PRESET = "prf_hearing_device_preset"
 
         private val BT_ADDRESS_MISSING =
             Custom(

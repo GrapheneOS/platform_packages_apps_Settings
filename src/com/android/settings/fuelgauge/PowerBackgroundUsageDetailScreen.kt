@@ -109,7 +109,7 @@ open class PowerBackgroundUsageDetailScreen :
 
     companion object {
         const val KEY = "power_background_usage_detail"
-        const val SWITCH_KEY = "background_usage_allowability_switch"
+        const val SWITCH_KEY = "prf_app_background_restriction_enabled"
     }
 }
 // LINT.ThenChange(PowerBackgroundUsageDetail.java)

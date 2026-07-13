@@ -44,7 +44,7 @@ class StatusBarSettingsNotificationApiScreen :
 
         // Notification Icons Tri-State
         preference(
-            key = "notification_icons_status",
+            key = "prf_notification_icons_status",
             type = AnyInt,
             purpose = R.string.notification_icons_status_visibility_toggle_purpose,
             introducedVersion = API_CINNAMON_BUN,

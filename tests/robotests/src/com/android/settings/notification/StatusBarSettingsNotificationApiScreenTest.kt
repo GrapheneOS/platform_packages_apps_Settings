@@ -110,14 +110,14 @@ class StatusBarSettingsNotificationApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_notificationIconsStatus_returnsDefault() {
-        val value = tester.get("notification_icons_status") as Int
+        val value = tester.get("prf_notification_icons_status") as Int
         assertThat(value).isEqualTo(1) // Default hide silent
     }
 
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun set_notificationIconsStatus_updatesSetting() {
-        tester.set("notification_icons_status", 2)
+        tester.set("prf_notification_icons_status", 2)
         val setting =
             Settings.Secure.getInt(
                 context.contentResolver,
@@ -142,6 +142,6 @@ class StatusBarSettingsNotificationApiScreenTest {
         shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
         dpm.setLockTaskFeatures(adminComponent, 0) // Disable notifications
 
-        assertFailsWith<EnterpriseRestrictionException> { tester.get("notification_icons_status") }
+        assertFailsWith<EnterpriseRestrictionException> { tester.get("prf_notification_icons_status") }
     }
 }

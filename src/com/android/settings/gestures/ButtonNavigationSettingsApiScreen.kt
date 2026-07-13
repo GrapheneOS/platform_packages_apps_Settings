@@ -48,7 +48,7 @@ class ButtonNavigationSettingsApiScreen :
         flag { Flags.catalystMigration26q3() }
 
         preference(
-            key = "button_order",
+            key = "prf_navigation_button_order",
             type =
                 CustomEnum(ButtonNavigationOrder::class, R.string.button_order_options_description),
             purpose = R.string.button_order_purpose,
