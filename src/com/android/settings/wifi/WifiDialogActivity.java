@@ -23,6 +23,7 @@ import static android.os.UserManager.DISALLOW_CONFIG_WIFI;
 import static com.android.wifitrackerlib.WifiEntry.CONNECTED_STATE_CONNECTED;
 
 import android.app.KeyguardManager;
+import android.app.StatusBarManager;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.pm.PackageManager;
@@ -219,6 +220,39 @@ public class WifiDialogActivity extends ObservableActivity implements WifiDialog
 
         if (mDialog2 != null || mDialog != null) {
             mLockScreenMonitor = new LockScreenMonitor(this);
+        }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (isFinishing()) {
+            return;
+        }
+        if (mDialog2 != null && !mDialog2.isShowing()) {
+            mDialog2.show();
+        }
+        if (mDialog != null && !mDialog.isShowing()) {
+            mDialog.show();
+        }
+    }
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        collapseShade();
+        if (mDialog2 != null && mDialog2.isShowing()) {
+            mDialog2.hide();
+        }
+        if (mDialog != null && mDialog.isShowing()) {
+            mDialog.hide();
+        }
+    }
+
+    private void collapseShade() {
+        StatusBarManager statusBarManager = getSystemService(StatusBarManager.class);
+        if (statusBarManager != null) {
+            statusBarManager.collapsePanels();
         }
     }
 

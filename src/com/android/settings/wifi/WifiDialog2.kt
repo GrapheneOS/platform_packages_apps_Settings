@@ -109,6 +109,11 @@ constructor(
         }
     }
 
+    override fun onStop() {
+        super.onStop()
+        controller.destroy()
+    }
+
     override fun onRestoreInstanceState(savedInstanceState: Bundle) {
         super.onRestoreInstanceState(savedInstanceState)
         controller.updatePassword()

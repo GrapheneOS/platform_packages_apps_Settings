@@ -20,6 +20,9 @@ import android.security.keystore.KeyProperties;
 import android.security.keystore2.AndroidKeyStoreLoadStoreParameter;
 import android.util.Log;
 
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
 import java.security.Key;
 import java.security.KeyStore;
 import java.security.KeyStoreException;
@@ -41,8 +44,11 @@ public class AndroidKeystoreAliasLoader {
 
     private static final String KEYSTORE_PROVIDER = "AndroidKeyStore";
 
-    private final Collection<String> mKeyCertAliases;
-    private final Collection<String> mCaCertAliases;
+    private final Collection<String> mKeyCertAliases = new ArrayList<>();
+    private final Collection<String> mCaCertAliases = new ArrayList<>();
+    @Nullable
+    private final Integer mNamespace;
+
     /**
      * This Constructor loads all aliases of asymmetric keys pairs and certificates in the
      * AndroidKeyStore within the given namespace.
@@ -55,15 +61,24 @@ public class AndroidKeystoreAliasLoader {
      *                  {@link KeyProperties#NAMESPACE_APPLICATION}, or null
      * @hide
      */
-    public AndroidKeystoreAliasLoader(Integer namespace) {
-        mKeyCertAliases = new ArrayList<>();
-        mCaCertAliases = new ArrayList<>();
+    public AndroidKeystoreAliasLoader(@Nullable Integer namespace) {
+        mNamespace = namespace;
+        refresh();
+    }
+
+    /**
+     * Updates the asymmetric keys pairs and certificates to reflect the
+     * current list of certificates in the Android Keystore.
+     */
+    public synchronized void refresh() {
+        mKeyCertAliases.clear();
+        mCaCertAliases.clear();
         final KeyStore keyStore;
         final Enumeration<String> aliases;
         try {
             keyStore = KeyStore.getInstance(KEYSTORE_PROVIDER);
-            if (namespace != null && namespace != KeyProperties.NAMESPACE_APPLICATION) {
-                keyStore.load(new AndroidKeyStoreLoadStoreParameter(namespace));
+            if (mNamespace != null && mNamespace != KeyProperties.NAMESPACE_APPLICATION) {
+                keyStore.load(new AndroidKeyStoreLoadStoreParameter(mNamespace));
             } else {
                 keyStore.load(null);
             }
@@ -99,22 +114,24 @@ public class AndroidKeystoreAliasLoader {
     }
 
     /**
-     * Returns the aliases of the key pairs and certificates stored in the Android KeyStore at the
-     * time the constructor was called.
+     * Returns the aliases of the key pairs and certificates stored in the
+     * Android KeyStore when refresh() was last called.
      * @return Collection of keystore aliases.
      * @hide
      */
-    public Collection<String> getKeyCertAliases() {
-        return mKeyCertAliases;
+    @NonNull
+    public synchronized Collection<String> getKeyCertAliases() {
+        return new ArrayList<>(mKeyCertAliases);
     }
 
     /**
-     * Returns the aliases of the trusted certificates stored in the Android KeyStore at the
-     * time the constructor was called.
+     * Returns the aliases of the trusted certificates stored in the Android
+     * KeyStore when refresh() was last called.
      * @return Collection of keystore aliases.
      * @hide
      */
-    public Collection<String> getCaCertAliases() {
-        return mCaCertAliases;
+    @NonNull
+    public synchronized Collection<String> getCaCertAliases() {
+        return new ArrayList<>(mCaCertAliases);
     }
 }
