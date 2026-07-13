@@ -846,6 +846,8 @@
     <string name="privacy_mic_toggle_purpose" translatable="false">Controls whether apps can access the device microphone.</string>
     <string name="show_clip_access_notification_purpose" translatable="false">Controls whether a notification is shown when an app accesses the clipboard.</string>
     <string name="show_password_purpose" translatable="false">Controls whether passwords are shown briefly as you type them.</string>
+    <string name="show_secrets_touch_purpose" translatable="false">Controls whether password characters are shown briefly as you type them on a touch screen.</string>
+    <string name="show_secrets_physical_purpose" translatable="false">Controls whether password characters are shown briefly as you type them on a physical keyboard.</string>
     <string name="health_connect_purpose" translatable="false">Links to Health Connect settings to manage health and fitness data sharing.</string>
     <string name="app_function_access_purpose" translatable="false">Links to App Function Access settings to manage app interaction with system functions.</string>
     <string name="location_data_sharing_updates_purpose" translatable="false">Links to updates about how apps share location data.</string>
