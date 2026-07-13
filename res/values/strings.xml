@@ -3687,7 +3687,7 @@
     <string name="provide_current_sim_pin_title">Enter PIN to turn on SIM protection</string>
     <!-- Enrollment into automatic SIM PIN management dialog or manual SIM PIN, text. [CHAR LIMIT=NONE] -->
     <string name="provide_current_sim_pin">Enter your current SIM PIN to continue</string>
-    <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=40] -->
+    <!-- Unenrollment from manual SIM PIN dialog, title. [CHAR LIMIT=60] -->
     <string name="turn_off_manual_sim_pin_title">Enter PIN to turn off SIM protection</string>
     <!-- Enrollment into automatic SIM PIN management dialog, button for using carrier default PIN. [CHAR LIMIT=25] -->
     <string name="use_carrier_default_pin">Use carrier default</string>

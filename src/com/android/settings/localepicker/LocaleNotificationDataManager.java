@@ -20,11 +20,14 @@ import android.content.Context;
 import android.content.SharedPreferences;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
+
+import android.util.Log;
 
 import com.android.settingslib.datastore.SharedPreferencesStorage;
 
-import com.google.gson.Gson;
+import org.json.JSONException;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -64,11 +67,17 @@ public class LocaleNotificationDataManager {
      * @param info   The notification metadata
      */
     public void putNotificationInfo(String locale, NotificationInfo info) {
-        Gson gson = new Gson();
-        String json = gson.toJson(info);
-        SharedPreferences.Editor editor = getSharedPreferences(mContext).edit();
-        editor.putString(locale, json);
-        editor.apply();
+        if (info == null) {
+            return;
+        }
+        try {
+            String json = info.toJsonObject().toString();
+            SharedPreferences.Editor editor = getSharedPreferences(mContext).edit();
+            editor.putString(locale, json);
+            editor.apply();
+        } catch (JSONException e) {
+            Log.e("LocaleNotificationDataManager", "Failed to serialize NotificationInfo", e);
+        }
     }
 
     /**
@@ -89,10 +98,18 @@ public class LocaleNotificationDataManager {
      * @param locale A locale which the application sets to
      * @return {@link NotificationInfo}
      */
+    @Nullable
     public NotificationInfo getNotificationInfo(String locale) {
-        Gson gson = new Gson();
         String json = getSharedPreferences(mContext).getString(locale, "");
-        return json.isEmpty() ? null : gson.fromJson(json, NotificationInfo.class);
+        if (json.isEmpty()) {
+            return null;
+        }
+        try {
+            return NotificationInfo.fromJsonString(json);
+        } catch (JSONException e) {
+            Log.e("LocaleNotificationDataManager", "Failed to parse NotificationInfo JSON", e);
+            return null;
+        }
     }
 
     /**
@@ -101,11 +118,14 @@ public class LocaleNotificationDataManager {
      * @return A map which maps the locale to the corresponding {@link NotificationInfo}
      */
     public Map<String, NotificationInfo> getLocaleNotificationInfoMap() {
-        Gson gson = new Gson();
         Map<String, String> map = (Map<String, String>) getSharedPreferences(mContext).getAll();
         Map<String, NotificationInfo> result = new HashMap<>(map.size());
         map.forEach((key, value) -> {
-            result.put(key, gson.fromJson(value, NotificationInfo.class));
+            try {
+                result.put(key, NotificationInfo.fromJsonString(value));
+            } catch (JSONException e) {
+                Log.e("LocaleNotificationDataManager", "Failed to parse NotificationInfo JSON", e);
+            }
         });
         return result;
     }

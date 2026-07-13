@@ -21,6 +21,9 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.Mockito.spy;
 
 import android.content.Context;
+import android.content.SharedPreferences;
+
+import com.android.settingslib.datastore.SharedPreferencesStorage;
 
 import org.junit.After;
 import org.junit.Before;
@@ -51,6 +54,13 @@ public class LocaleNotificationDataManagerTest {
     }
 
     @Test
+    public void testGetSharedPreferencesStorage() {
+        SharedPreferencesStorage storage =
+                LocaleNotificationDataManager.getSharedPreferencesStorage(mContext);
+        assertThat(storage).isNotNull();
+    }
+
+    @Test
     public void testPutGetNotificationInfo() {
         String locale = "en-US";
         Set<Integer> uidSet = Set.of(101);
@@ -66,6 +76,29 @@ public class LocaleNotificationDataManagerTest {
         assertThat(expected.getUidCollection()).isEqualTo(info.getUidCollection());
         assertThat(expected.getLastNotificationTimeMs()).isEqualTo(
                 info.getLastNotificationTimeMs());
+    }
+
+    @Test
+    public void testPutNotificationInfo_nullInfo_doesNothing() {
+        String locale = "en-US";
+        mDataManager.putNotificationInfo(locale, null);
+
+        assertThat(mDataManager.getNotificationInfo(locale)).isNull();
+    }
+
+    @Test
+    public void testGetNotificationInfo_nonExistentLocale_returnsNull() {
+        assertThat(mDataManager.getNotificationInfo("non-existent")).isNull();
+    }
+
+    @Test
+    public void testGetNotificationInfo_invalidJson_returnsNull() {
+        String locale = "broken-locale";
+        SharedPreferences prefs = mContext.getSharedPreferences(
+                LocaleNotificationDataManager.LOCALE_NOTIFICATION, Context.MODE_PRIVATE);
+        prefs.edit().putString(locale, "{invalid-json-content").apply();
+
+        assertThat(mDataManager.getNotificationInfo(locale)).isNull();
     }
 
     @Test
@@ -96,5 +129,35 @@ public class LocaleNotificationDataManagerTest {
         assertThat(map.size()).isEqualTo(2);
         assertThat(mDataManager.getNotificationInfo(enUS).equals(map.get(enUS))).isTrue();
         assertThat(mDataManager.getNotificationInfo(jaJP).equals(map.get(jaJP))).isTrue();
+    }
+
+    @Test
+    public void testGetNotificationMap_withInvalidJsonEntry_skipsInvalidEntry() {
+        String validLocale = "en-US";
+        NotificationInfo validInfo = new NotificationInfo(Set.of(101), 1, 1, 1000L, 1234);
+        mDataManager.putNotificationInfo(validLocale, validInfo);
+
+        SharedPreferences prefs = mContext.getSharedPreferences(
+                LocaleNotificationDataManager.LOCALE_NOTIFICATION, Context.MODE_PRIVATE);
+        prefs.edit().putString("broken-locale", "{invalid-json-content").apply();
+
+        Map<String, NotificationInfo> map = mDataManager.getLocaleNotificationInfoMap();
+
+        assertThat(map.size()).isEqualTo(1);
+        assertThat(map.get(validLocale)).isEqualTo(validInfo);
+        assertThat(map.containsKey("broken-locale")).isFalse();
+    }
+
+    @Test
+    public void testClearLocaleNotificationMap() {
+        String locale = "en-US";
+        NotificationInfo info = new NotificationInfo(Set.of(101), 1, 1, 100L, 1000);
+        mDataManager.putNotificationInfo(locale, info);
+        assertThat(mDataManager.getNotificationInfo(locale)).isNotNull();
+
+        mDataManager.clearLocaleNotificationMap();
+
+        assertThat(mDataManager.getNotificationInfo(locale)).isNull();
+        assertThat(mDataManager.getLocaleNotificationInfoMap()).isEmpty();
     }
 }

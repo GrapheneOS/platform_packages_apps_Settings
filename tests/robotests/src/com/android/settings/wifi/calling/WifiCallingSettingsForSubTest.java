@@ -329,7 +329,7 @@ public class WifiCallingSettingsForSubTest {
     @Test
     public void onSwitchChanged_enableSetting_shouldLaunchWfcDisclaimerFragment() {
         final ArgumentCaptor<Intent> intentCaptor = ArgumentCaptor.forClass(Intent.class);
-
+        mQueryImsState.setIsEnabledByUser(false);
         mFragment.onCheckedChanged(null, true);
 
         // Check the WFC disclaimer fragment is launched.
@@ -338,6 +338,16 @@ public class WifiCallingSettingsForSubTest {
         final Intent intent = intentCaptor.getValue();
         assertThat(intent.getStringExtra(EXTRA_SHOW_FRAGMENT))
                 .isEqualTo(WifiCallingDisclaimerFragment.class.getName());
+    }
+
+    @Test
+    public void onSwitchChanged_enableSettingButAlreadyEnabled_doNothing() {
+        mQueryImsState.setIsEnabledByUser(true);
+        mFragment.onCheckedChanged(null, true);
+
+        // Check the WFC disclaimer fragment is launched.
+        verify(mFragment, times(0)).startActivityForResult(any(),
+                eq(WifiCallingSettingsForSub.REQUEST_CHECK_WFC_DISCLAIMER));
     }
 
     @Test
