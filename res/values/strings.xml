@@ -16292,4 +16292,8 @@
     <!-- Summary of Personal Context Sync [CHAR LIMIT=50] -->
     <string name="associated_device_proactive_assistance_summary">Sync context data for personalized services</string>
     <!-- Associated Device end -->
+
+    <!-- Auracast Dialog Activity UX Strings -->
+    <!-- Fallback broadcast name format with ID for the Auracast Quick Settings tile [CHAR LIMIT=30] -->
+    <string name="auracast_broadcast_with_id">Broadcast ID: <xliff:g id="broadcast_id" example="123">%1$d</xliff:g></string>
 </resources>
