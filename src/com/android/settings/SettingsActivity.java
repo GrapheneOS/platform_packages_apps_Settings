@@ -16,9 +16,10 @@
 
 package com.android.settings;
 
+import static android.app.supervision.flags.Flags.enableSupervisionSettingsSessionUpdates;
+
 import static com.android.settings.activityembedding.EmbeddedDeepLinkUtils.tryStartMultiPaneDeepLink;
 import static com.android.settings.applications.appinfo.AppButtonsPreferenceController.KEY_REMOVE_TASK_WHEN_FINISHING;
-import static android.app.supervision.flags.Flags.enableSupervisionSettingsSessionUpdates;
 
 import android.app.ActionBar;
 import android.app.Activity;
@@ -503,17 +504,10 @@ public class SettingsActivity extends SettingsBaseActivity
     protected void onApplyThemeResource(Theme theme, int resid, boolean first) {
         theme.applyStyle(R.style.SetupWizardPartnerResource, true);
         super.onApplyThemeResource(theme, resid, first);
-    }
-
-    /** Returns the current theme and checks if needing to apply expressive theme. */
-    @Override
-    public Theme getTheme() {
-        Theme theme = super.getTheme();
         if (!WizardManagerHelper.isAnySetupWizard(getIntent())
                 && SettingsThemeHelper.isExpressiveTheme(this)) {
             theme.applyStyle(R.style.Theme_SubSettings_Expressive, true);
         }
-        return theme;
     }
 
     @Override
