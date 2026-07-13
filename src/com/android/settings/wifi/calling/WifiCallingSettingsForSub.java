@@ -493,6 +493,11 @@ public class WifiCallingSettingsForSub extends DashboardFragment
             return;
         }
 
+        if (queryImsState(mSubId).isEnabledByUser()) {
+            Log.d(TAG, "WFC is already enabled, ignoring switch change event");
+            return;
+        }
+
         // Launch disclaimer fragment before turning on WFC
         final Context context = getActivity();
         final Bundle args = new Bundle();
