@@ -152,14 +152,9 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
             case ActionRequest.PromptBiometrics promptBiometrics -> showAuthenticationDialog();
             case ActionRequest.ShowPinDialog showPinDialog -> handleShowPinDialogRequest();
             case ActionRequest.ShowInvalidPinFormatDialog showInvalidPinFormatDialog ->
-                    showPinEntryDialog(
-                            EnterSimPinDialogFragment.newEnterCurrentPinWithHint(
-                                    checkNotNull(mRequestKey)));
+                    handleShowInvalidPinFormatDialogRequest();
             case ActionRequest.ShowIncorrectPinDialog incorrectPinReq ->
-                    showPinEntryDialog(
-                            EnterSimPinDialogFragment.newEnterCurrentPin(
-                                    incorrectPinReq.getAttemptsRemaining(),
-                                    checkNotNull(mRequestKey)));
+                    handleShowIncorrectPinDialogRequest(incorrectPinReq.getAttemptsRemaining());
             case ActionRequest.ShowGeneratedPin generatedReq ->
                     showGeneratedPinDialog(generatedReq.getGeneratedPin());
             default -> Log.e(TAG, "Unknown action request received");
@@ -172,10 +167,46 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         }
 
         EnterSimPinDialogFragment df =
-                mViewModel.getActiveFlow() == SimPinToggleViewModel.ToggleFlow.TURNING_OFF_MANUAL
+                isTurningOffManualFlow()
                         ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff(mRequestKey)
                         : EnterSimPinDialogFragment.newEnterCurrentPin(mRequestKey);
         showPinEntryDialog(df);
+    }
+
+    private void handleShowInvalidPinFormatDialogRequest() {
+        if (mViewModel == null) {
+            return;
+        }
+
+        String requestKey = checkNotNull(mRequestKey);
+        EnterSimPinDialogFragment df =
+                isTurningOffManualFlow()
+                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOffWithHint(requestKey)
+                        : EnterSimPinDialogFragment.newEnterCurrentPinWithHint(requestKey);
+
+        showPinEntryDialog(df);
+    }
+
+    private void handleShowIncorrectPinDialogRequest(int attemptsRemaining) {
+        if (mViewModel == null) {
+            return;
+        }
+
+        String requestKey = checkNotNull(mRequestKey);
+        EnterSimPinDialogFragment df =
+                isTurningOffManualFlow()
+                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff(
+                                attemptsRemaining, requestKey)
+                        : EnterSimPinDialogFragment.newEnterCurrentPin(
+                                attemptsRemaining, requestKey);
+
+        showPinEntryDialog(df);
+    }
+
+    private boolean isTurningOffManualFlow() {
+        return mViewModel != null
+                && mViewModel.getActiveFlow()
+                        == SimPinToggleViewModel.ToggleFlow.TURNING_OFF_MANUAL;
     }
 
     private void handleFlowResult(

@@ -1339,7 +1339,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));

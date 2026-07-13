@@ -627,6 +627,86 @@ public class ProtectSimPrimaryScreenFragmentTest {
         android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
+    public void toggleState_disableManualPin_wrongPin_showsIncorrectPinDialogHint() {
+        forceManualOnlyFlow();
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sIccLockResultCode = PinResult.PIN_RESULT_TYPE_INCORRECT;
+        CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+                    assertManualOnlyToggle(fragment, /* expectedState= */ true);
+
+                    setManualOnlyToggle(fragment, /* newState= */ false);
+
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("1111"));
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Dialog pops back up indicating error state / remaining attempts
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
+                    assertManualOnlyToggle(fragment, /* expectedState= */ true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleState_disableManualPin_invalidFormat_showsSpecificHintString() {
+        forceManualOnlyFlow();
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+                    assertManualOnlyToggle(fragment, /* expectedState= */ true);
+
+                    setManualOnlyToggle(fragment, /* newState= */ false);
+
+                    // Enters PIN that is too short
+                    onView(withId(R.id.current_sim_pin))
+                            .inRoot(isDialog())
+                            .perform(replaceText("12"));
+                    onView(withText(R.string.sim_enter_continue))
+                            .inRoot(isDialog())
+                            .perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    // Dialog pops back up indicating error state and invalid format hint
+                    onView(withText(R.string.sim_invalid_pin_hint))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    assertManualOnlyToggle(fragment, /* expectedState= */ true);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
     public void toggleState_enableManualPin_wrongPin_showsIncorrectPinDialogHint() {
         forceManualOnlyFlow();
         CustomShadowTelephonyManager.sIccLockResultCode = PinResult.PIN_RESULT_TYPE_INCORRECT;
@@ -657,6 +737,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
                     assertManualOnlyToggle(fragment, /* expectedState= */ false);
                 });
     }
