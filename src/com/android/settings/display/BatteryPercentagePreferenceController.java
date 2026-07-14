@@ -18,6 +18,7 @@ package com.android.settings.display;
 import static android.provider.Settings.System.SHOW_BATTERY_PERCENT;
 
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
 import android.provider.Settings;
@@ -31,7 +32,6 @@ import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.core.PreferenceControllerMixin;
 import com.android.settings.overlay.FeatureFactory;
-import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedSwitchPreference;
 
 /**
@@ -80,14 +80,14 @@ public class BatteryPercentagePreferenceController extends BasePreferenceControl
         if (android.app.Flags.statusBarSettings()
                 && preference instanceof RestrictedSwitchPreference) {
             RestrictedSwitchPreference restrictedPref = (RestrictedSwitchPreference) preference;
-            EnforcedAdmin admin = Utils.checkIfLockTaskFeatureDisabled(
+            EnforcingAdmin admin = Utils.checkIfLockTaskFeatureDisabled(
                     mContext,
                     DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO,
                     mContext.getUserId());
             if (admin != null) {
                 restrictedPref.setDisabledByAdmin(admin);
             } else {
-                restrictedPref.setDisabledByAdmin((EnforcedAdmin) null);
+                restrictedPref.setDisabledByAdmin((EnforcingAdmin) null);
                 restrictedPref.setSummary(
                         com.android.settings.R.string.battery_percentage_summary_status_bar);
             }

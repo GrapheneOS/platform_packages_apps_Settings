@@ -17,9 +17,14 @@
 package com.android.settings.notification
 
 import android.app.Flags
+import android.app.admin.DevicePolicyIdentifiers
 import android.app.admin.DevicePolicyManager
+import android.app.admin.DpcAuthority
+import android.app.admin.EnforcingAdmin
+import android.app.admin.PolicyEnforcementInfo
 import android.content.ComponentName
 import android.content.Context
+import android.content.ContextWrapper
 import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -54,7 +59,15 @@ class StatusBarSettingsNotificationApiScreenTest {
 
     @Before
     fun setUp() {
-        context = ApplicationProvider.getApplicationContext()
+        val appContext = ApplicationProvider.getApplicationContext<Context>()
+        context =
+            object : ContextWrapper(appContext) {
+                override fun createContextAsUser(user: UserHandle, flags: Int): Context {
+                    return object : ContextWrapper(appContext) {
+                        override fun getUserId(): Int = user.identifier
+                    }
+                }
+            }
         dpm = context.getSystemService(DevicePolicyManager::class.java)!!
         shadowDpm = ShadowDevicePolicyManager.getShadow()
 
@@ -118,9 +131,15 @@ class StatusBarSettingsNotificationApiScreenTest {
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_notificationIconsStatus_restricted_throwsException() {
         val adminComponent = ComponentName("com.android.test", "TestAdminReceiver")
-        shadowDpm.setDeviceOwner(adminComponent)
-        shadowDpm.setDeviceOwnerComponentOnAnyUser(adminComponent)
-        shadowDpm.setDeviceOwnerUserId(UserHandle.myUserId())
+        val enforcingAdmin =
+            EnforcingAdmin(
+                adminComponent.packageName,
+                DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(UserHandle.myUserId()),
+                adminComponent,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
         dpm.setLockTaskFeatures(adminComponent, 0) // Disable notifications
 
         assertFailsWith<EnterpriseRestrictionException> { tester.get("notification_icons_status") }

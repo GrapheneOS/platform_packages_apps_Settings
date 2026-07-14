@@ -16,12 +16,16 @@
 package com.android.settings.display
 
 import android.app.Flags as PlatformFlags
+import android.app.admin.DevicePolicyIdentifiers
 import android.app.admin.DevicePolicyManager
+import android.app.admin.EnforcingAdmin
+import android.app.admin.PolicyEnforcementInfo
 import android.app.admin.flags.Flags as DpmFlags
 import android.content.ComponentName
 import android.content.Context
 import android.content.ContextWrapper
 import android.content.res.Resources
+import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
@@ -57,6 +61,12 @@ class BatteryPercentageSwitchPreferenceTest {
     private val context =
         object : ContextWrapper(appContext) {
             override fun getResources(): Resources = mockResources
+
+            override fun createContextAsUser(user: UserHandle, flags: Int): Context {
+                return object : ContextWrapper(appContext) {
+                    override fun getUserId(): Int = user.identifier
+                }
+            }
         }
 
     private val batteryPercentageSwitchPreference = BatteryPercentageSwitchPreference()
@@ -137,10 +147,16 @@ class BatteryPercentageSwitchPreferenceTest {
     @EnableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS, DpmFlags.FLAG_POLICY_STREAMLINING)
     fun isEnabled_restricted_policyStreamliningOn_shouldReturnFalse() {
         val componentName = ComponentName("test", "test")
-        shadowDpm.setDeviceOwner(componentName)
-        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
-        shadowDpm.setDeviceOwnerUserId(10)
-        dpm.setLockTaskFeatures(componentName, 0)
+        val enforcingAdmin =
+            EnforcingAdmin(
+                componentName.packageName,
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(10),
+                componentName,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
+        dpm.setLockTaskFeatures(null, 0)
 
         assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isFalse()
     }
@@ -150,10 +166,16 @@ class BatteryPercentageSwitchPreferenceTest {
     @DisableFlags(DpmFlags.FLAG_POLICY_STREAMLINING)
     fun isEnabled_restricted_policyStreamliningOff_shouldReturnFalse() {
         val componentName = ComponentName("test", "test")
-        shadowDpm.setDeviceOwner(componentName)
-        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
-        shadowDpm.setDeviceOwnerUserId(10)
-        dpm.setLockTaskFeatures(componentName, 0)
+        val enforcingAdmin =
+            EnforcingAdmin(
+                componentName.packageName,
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(10),
+                componentName,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
+        dpm.setLockTaskFeatures(null, 0)
 
         assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isFalse()
     }
@@ -162,10 +184,16 @@ class BatteryPercentageSwitchPreferenceTest {
     @EnableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
     fun isEnabled_notRestricted_shouldReturnTrue() {
         val componentName = ComponentName("test", "test")
-        shadowDpm.setDeviceOwner(componentName)
-        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
-        shadowDpm.setDeviceOwnerUserId(10)
-        dpm.setLockTaskFeatures(componentName, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO)
+        val enforcingAdmin =
+            EnforcingAdmin(
+                componentName.packageName,
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(10),
+                componentName,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
+        dpm.setLockTaskFeatures(null, DevicePolicyManager.LOCK_TASK_FEATURE_SYSTEM_INFO)
 
         assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isTrue()
     }
@@ -174,10 +202,16 @@ class BatteryPercentageSwitchPreferenceTest {
     @DisableFlags(PlatformFlags.FLAG_STATUS_BAR_SETTINGS)
     fun isEnabled_restricted_flagOff_shouldReturnTrue() {
         val componentName = ComponentName("test", "test")
-        shadowDpm.setDeviceOwner(componentName)
-        shadowDpm.setDeviceOwnerComponentOnAnyUser(componentName)
-        shadowDpm.setDeviceOwnerUserId(10)
-        dpm.setLockTaskFeatures(componentName, 0)
+        val enforcingAdmin =
+            EnforcingAdmin(
+                componentName.packageName,
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(10),
+                componentName,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
+        dpm.setLockTaskFeatures(null, 0)
 
         // Should return true because flag is off and restriction is not applied
         assertThat(batteryPercentageSwitchPreference.isEnabled(context)).isTrue()
