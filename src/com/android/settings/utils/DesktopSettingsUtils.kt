@@ -45,12 +45,5 @@ class DesktopSettingsUtils {
             return Flags.topLevelBluetooth() &&
                 context.resources.getBoolean(R.bool.config_show_top_level_bluetooth_category)
         }
-
-        /** Returns true if the print settings should be moved to device & accessories. */
-        @JvmStatic
-        fun shouldMovePrintSettingsToDeviceAccessories(context: Context): Boolean {
-            return Flags.movePrintSettingsToDeviceAccessories() &&
-                shouldShowTopLevelDeviceCategory(context)
-        }
     }
 }
