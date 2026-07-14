@@ -16,15 +16,18 @@
 
 package com.android.settings.bluetooth;
 
+import static android.bluetooth.BluetoothDevice.BOND_BONDED;
 import static android.bluetooth.BluetoothDevice.BOND_NONE;
 
 import static com.android.settings.bluetooth.BluetoothDetailsHearingDeviceSettingsController.KEY_HEARING_DEVICE_SETTINGS;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 import static org.robolectric.Shadows.shadowOf;
 import static org.robolectric.shadows.ShadowLooper.shadowMainLooper;
@@ -49,6 +52,7 @@ import com.android.settings.R;
 import com.android.settings.SubSettings;
 import com.android.settings.core.SubSettingLauncher;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
+import com.android.settingslib.bluetooth.BluetoothCallback;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.core.AbstractPreferenceController;
@@ -191,6 +195,29 @@ public class BluetoothDeviceDetailsFragmentTest {
                     mFragment.finishFragmentIfNecessary();
 
                     assertThat(mActivity.isFinishing()).isTrue();
+                });
+    }
+
+    @Test
+    public void finishFragmentIfNecessary_deviceIsBonded_doesNotFinishFragment() {
+        when(mCachedDevice.getBondState()).thenReturn(BOND_BONDED);
+
+        runFragmentTest(
+                () -> {
+                    mFragment.finishFragmentIfNecessary();
+
+                    assertThat(mActivity.isFinishing()).isFalse();
+                });
+    }
+
+    @Test
+    public void onDetach_unregistersBluetoothCallback() {
+        runFragmentTest(
+                () -> {
+                    mFragment.onDetach();
+
+                    verify(mLocalManager.getEventManager())
+                            .unregisterCallback(any(BluetoothCallback.class));
                 });
     }
 
