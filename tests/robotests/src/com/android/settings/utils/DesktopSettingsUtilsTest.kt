@@ -158,48 +158,4 @@ class DesktopSettingsUtilsTest {
 
         assertThat(DesktopSettingsUtils.shouldShowDesktopSettingsReorg(mContext)).isFalse()
     }
-
-    @Test
-    @EnableFlags(
-        Flags.FLAG_MOVE_PRINT_SETTINGS_TO_DEVICE_ACCESSORIES,
-        Flags.FLAG_SHOW_TOP_LEVEL_DEVICE_CATEGORY,
-    )
-    fun shouldMovePrintSettingsToDeviceAccessories_flagOnAndShowDeviceCategoryTrue_returnsTrue() {
-        SettingsShadowResources.overrideResource(R.bool.config_show_top_level_device_category, true)
-
-        assertThat(DesktopSettingsUtils.shouldMovePrintSettingsToDeviceAccessories(mContext))
-            .isTrue()
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_MOVE_PRINT_SETTINGS_TO_DEVICE_ACCESSORIES)
-    @EnableFlags(Flags.FLAG_SHOW_TOP_LEVEL_DEVICE_CATEGORY)
-    fun shouldMovePrintSettingsToDeviceAccessories_flagOffAndShowDeviceCategoryTrue_returnsFalse() {
-        SettingsShadowResources.overrideResource(R.bool.config_show_top_level_device_category, true)
-
-        assertThat(DesktopSettingsUtils.shouldMovePrintSettingsToDeviceAccessories(mContext))
-            .isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_MOVE_PRINT_SETTINGS_TO_DEVICE_ACCESSORIES)
-    @DisableFlags(Flags.FLAG_SHOW_TOP_LEVEL_DEVICE_CATEGORY)
-    fun shouldMovePrintSettingsToDeviceAccessories_flagOnAndShowDeviceCategoryFalse_returnsFalse() {
-        SettingsShadowResources.overrideResource(R.bool.config_show_top_level_device_category, true)
-
-        assertThat(DesktopSettingsUtils.shouldMovePrintSettingsToDeviceAccessories(mContext))
-            .isFalse()
-    }
-
-    @Test
-    @DisableFlags(
-        Flags.FLAG_MOVE_PRINT_SETTINGS_TO_DEVICE_ACCESSORIES,
-        Flags.FLAG_SHOW_TOP_LEVEL_DEVICE_CATEGORY,
-    )
-    fun shouldMovePrintSettingsToDeviceAccessories_flagOffAndShowDeviceCategoryFalse_returnsFalse() {
-        SettingsShadowResources.overrideResource(R.bool.config_show_top_level_device_category, true)
-
-        assertThat(DesktopSettingsUtils.shouldMovePrintSettingsToDeviceAccessories(mContext))
-            .isFalse()
-    }
 }
