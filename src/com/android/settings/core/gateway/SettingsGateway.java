@@ -207,6 +207,7 @@ import com.android.settings.security.MemtagPage;
 import com.android.settings.security.SecurityAdvancedSettings;
 import com.android.settings.security.SecuritySettings;
 import com.android.settings.security.simprotection.ControlAutoSimPinManagementFragment;
+import com.android.settings.security.simprotection.ProtectSimPrimaryScreenFragment;
 import com.android.settings.shortcut.CreateShortcut;
 import com.android.settings.sound.MediaControlsSettings;
 import com.android.settings.supervision.SupervisionDashboardFragment;
@@ -238,6 +239,7 @@ public class SettingsGateway {
      */
     public static final String[] ENTRY_FRAGMENTS = {
             ControlAutoSimPinManagementFragment.class.getName(),
+            ProtectSimPrimaryScreenFragment.class.getName(),
             AdvancedConnectedDeviceDashboardFragment.class.getName(),
             CreateShortcut.class.getName(),
             BluetoothPairingDetail.class.getName(),

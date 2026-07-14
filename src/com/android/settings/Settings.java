@@ -459,6 +459,7 @@ public class Settings extends SettingsActivity {
 
     public static class CellularSecuritySettingsActivity extends SettingsActivity { /* empty */ }
     public static class ControlAutoSimPinManagementActivity extends SettingsActivity { /* empty */ }
+    public static class ProtectSimPrimaryScreenActivity extends SettingsActivity { /* empty */ }
     public static class SatelliteSettingActivity extends SettingsActivity { /* empty */ }
     public static class ApnSettingsActivity extends SettingsActivity { /* empty */ }
     public static class WifiCallingSettingsActivity extends SettingsActivity { /* empty */ }

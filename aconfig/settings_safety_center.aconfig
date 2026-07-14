@@ -31,3 +31,13 @@ flag {
     purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+  name: "protect_sim_primary_screen"
+  namespace: "safety_center"
+  description: "Guards the protect SIM primary screen activity"
+  bug: "527359865"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}
