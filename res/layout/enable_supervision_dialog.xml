@@ -22,15 +22,6 @@
     android:layout_height="wrap_content"
     android:orientation="vertical">
 
-    <TextView android:id="@+id/supervision_activation_message"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingStart="24dp"
-        android:paddingEnd="24dp"
-        android:paddingTop="12dp"
-        android:paddingBottom="6dp"
-        android:gravity="center_vertical"/>
-
     <TextView android:id="@+id/supervision_activation_warning"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
