@@ -17,12 +17,8 @@
 package com.android.settings.security.simprotection;
 
 import android.app.Dialog;
-import android.content.Context;
 import android.content.DialogInterface;
 import android.os.Bundle;
-import android.text.SpannableString;
-import android.text.Spanned;
-import android.text.style.ForegroundColorSpan;
 import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -34,7 +30,6 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
 
 import com.android.settings.R;
-import com.android.settingslib.Utils;
 import com.android.settingslib.utils.StringUtil;
 
 /**
@@ -48,7 +43,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     private static final String KEY_REQUEST_KEY = "request_key";
     private static final String KEY_HINT = "dialog_hint";
     private static final String KEY_POSITIVE_BUTTON = "positive_button";
-    private static final String KEY_IS_ERROR = "is_error";
 
     /** Bundle key for returning the entered PIN. */
     public static final String BUNDLE_KEY_PIN = "entered_pin";
@@ -74,7 +68,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 dialogHintResource,
                 positiveButtonResource,
                 /* attemptsRemaining= */ 0,
-                /* isError= */ false,
                 requestKey);
     }
 
@@ -84,7 +77,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
             @Nullable Integer dialogHintResource,
             @Nullable Integer positiveButtonResource,
             int attemptsRemaining,
-            boolean isError,
             @Nullable String requestKey) {
         Bundle args = new Bundle();
         args.putInt(KEY_TITLE, dialogTitleResource);
@@ -98,7 +90,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
             args.putInt(KEY_POSITIVE_BUTTON, positiveButtonResource);
         }
         args.putInt(KEY_REMAINING_ATTEMPTS, attemptsRemaining);
-        args.putBoolean(KEY_IS_ERROR, isError);
         if (requestKey != null) {
             args.putString(KEY_REQUEST_KEY, requestKey);
         }
@@ -181,58 +172,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_invalid_pin_hint,
                 R.string.enter_current_sim_pin_hint,
                 R.string.sim_enter_continue,
-                /* attemptsRemaining= */ 0,
-                /* isError= */ true,
-                requestKey);
-    }
-
-    /**
-     * Returns a dialog requesting the user to enter the current SIM PIN when switching to automatic
-     * SIM PIN protection.
-     *
-     * @return a dialog instance.
-     */
-    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(String requestKey) {
-        return createFragmentWithArgs(
-                R.string.change_to_automatic_unlock_title,
-                R.string.enter_sim_pin_to_continue_message,
-                R.string.sim_enter_pin,
-                R.string.sim_enter_continue,
-                requestKey);
-    }
-
-    /**
-     * Same as {@code newEnterCurrentPinToAutomatic} but with a hint about the correct format of the
-     * PIN.
-     *
-     * @return a dialog instance.
-     */
-    static EnterSimPinDialogFragment newEnterCurrentPinToAutomaticWithHint(String requestKey) {
-        return createFragmentWithArgs(
-                R.string.change_to_automatic_unlock_title,
-                R.string.sim_invalid_pin_hint,
-                R.string.sim_enter_pin,
-                R.string.sim_enter_continue,
-                /* attemptsRemaining= */ 0,
-                /* isError= */ true,
-                requestKey);
-    }
-
-    /**
-     * Returns a dialog requesting the user to enter the current SIM PIN when switching to automatic
-     * SIM PIN protection after a mismatch.
-     *
-     * @return a dialog instance.
-     */
-    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(
-            int numAttemptsRemaining, String requestKey) {
-        return createFragmentWithArgs(
-                R.string.change_to_automatic_unlock_title,
-                R.string.enter_current_sim_pin_after_mismatch,
-                R.string.sim_enter_pin,
-                R.string.sim_enter_continue,
-                numAttemptsRemaining,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -250,7 +189,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.enter_current_sim_pin_hint,
                 R.string.sim_enter_continue,
                 numAttemptsRemaining,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -280,8 +218,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_invalid_pin_hint,
                 R.string.enter_current_sim_pin_hint_when_changing,
                 R.string.sim_enter_continue,
-                /* attemptsRemaining= */ 0,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -299,7 +235,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.enter_current_sim_pin_hint_when_changing,
                 R.string.sim_enter_continue,
                 numAttemptsRemaining,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -328,8 +263,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_invalid_pin_hint,
                 R.string.enter_new_sim_pin_hint,
                 R.string.sim_enter_continue,
-                /* attemptsRemaining= */ 0,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -359,8 +292,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.confirm_new_sim_pin_after_mismatch,
                 R.string.confirm_enter_new_sim_pin_hint,
                 R.string.sim_enter_confirm,
-                /* attemptsRemaining= */ 0,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -375,8 +306,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
                 R.string.sim_invalid_pin_hint,
                 R.string.confirm_enter_new_sim_pin_hint,
                 R.string.sim_enter_confirm,
-                /* attemptsRemaining= */ 0,
-                /* isError= */ true,
                 requestKey);
     }
 
@@ -387,7 +316,6 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         int dialogMessageResource = args.getInt(KEY_MESSAGE);
         int attemptsRemaining = args.getInt(KEY_REMAINING_ATTEMPTS);
         int positiveButtonResource = args.getInt(KEY_POSITIVE_BUTTON);
-        boolean isError = args.getBoolean(KEY_IS_ERROR, false);
 
         AlertDialog.Builder builder =
                 new AlertDialog.Builder(getActivity())
@@ -411,12 +339,15 @@ public class EnterSimPinDialogFragment extends DialogFragment {
         }
 
         if (dialogMessageResource != 0) {
-            builder.setMessage(
-                    getDialogMessage(
-                            builder.getContext(),
-                            dialogMessageResource,
-                            attemptsRemaining,
-                            isError));
+            if (attemptsRemaining == 0) {
+                // Zero attempts remaining isn't a real use case for a dialog, the device will have
+                // locked.
+                builder.setMessage(dialogMessageResource);
+            } else {
+                builder.setMessage(
+                        StringUtil.getIcuPluralsString(
+                                getContext(), attemptsRemaining, dialogMessageResource));
+            }
         }
 
         builder.setView(customView);
@@ -464,31 +395,5 @@ public class EnterSimPinDialogFragment extends DialogFragment {
 
         sendFragmentResult(result);
         dismiss();
-    }
-
-    private CharSequence getDialogMessage(
-            Context context, int dialogMessageResource, int attemptsRemaining, boolean isError) {
-        CharSequence messageText;
-        if (attemptsRemaining == 0) {
-            // Zero attempts remaining isn't a real use case for a dialog, the device will have
-            // locked.
-            messageText = context.getString(dialogMessageResource);
-        } else {
-            messageText = StringUtil.getIcuPluralsString(
-                    context, attemptsRemaining, dialogMessageResource);
-        }
-
-        if (isError) {
-            SpannableString spannable = new SpannableString(messageText);
-            int colorError = Utils.getColorErrorDefaultColor(context);
-            spannable.setSpan(
-                    new ForegroundColorSpan(colorError),
-                    0,
-                    messageText.length(),
-                    Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-            return spannable;
-        }
-
-        return messageText;
     }
 }

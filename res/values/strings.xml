@@ -3699,10 +3699,6 @@
     <string name="sim_pin_protection_mode_manual_summary">You set a SIM PIN and enter it to unlock your SIM card</string>
     <!-- Protecting SIM card via PIN, automatic management mode. [CHAR LIMIT=NONE] -->
     <string name="sim_pin_protection_mode_automatic">Automatic unlock</string>
-    <!-- Title of the dialog shown when the user switches their SIM protection to automatic mode [CHAR LIMIT=60] -->
-    <string name="change_to_automatic_unlock_title">Change to automatic unlock?</string>
-    <!-- Message in the dialog instructing the user to enter their current SIM PIN to authorize switching to automatic SIM protection [CHAR LIMIT=NONE] -->
-    <string name="enter_sim_pin_to_continue_message">Enter your SIM PIN to continue.</string>
     <!-- Summary of the automatic sim pin protection mode [CHAR LIMIT=NONE] -->
     <string name="sim_pin_protection_mode_automatic_summary">Your device sets a SIM PIN and unlocks the SIM card when you unlock the device</string>
     <!-- Dialog for entering the SIM PIN, title. [CHAR LIMIT=NONE] -->
