@@ -26,6 +26,7 @@ import android.view.View;
 import android.widget.TextView;
 
 import androidx.annotation.DrawableRes;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceViewHolder;
@@ -57,7 +58,7 @@ public class HighlightableTopLevelPreferenceAdapter extends RoundCornerPreferenc
     private SparseArray<PreferenceViewHolder> mViewHolders;
 
     public HighlightableTopLevelPreferenceAdapter(SettingsHomepageActivity homepageActivity,
-            PreferenceGroup preferenceGroup, RecyclerView recyclerView, String key,
+            PreferenceGroup preferenceGroup, RecyclerView recyclerView, @Nullable String key,
             boolean scrollNeeded) {
         super(preferenceGroup);
         mRecyclerView = recyclerView;
@@ -159,7 +160,7 @@ public class HighlightableTopLevelPreferenceAdapter extends RoundCornerPreferenc
      * A function that highlights a setting by specifying a preference key. Usually used whenever a
      * preference is clicked.
      */
-    public void highlightPreference(String key, boolean scrollNeeded) {
+    public void highlightPreference(@Nullable String key, boolean scrollNeeded) {
         mHighlightKey = key;
         mScrolled = !scrollNeeded;
         requestHighlight();

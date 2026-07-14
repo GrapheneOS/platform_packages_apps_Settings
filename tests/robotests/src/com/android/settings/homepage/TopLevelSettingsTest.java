@@ -135,4 +135,13 @@ public class TopLevelSettingsTest {
 
         verify(mHighlightMixin, never()).setHighlightPreferenceKey(PREF_KEY_SUPPORT);
     }
+
+    @Test
+    public void setHighlightPreferenceKey_supportIsNotTwoPane_clearsHighlight() {
+        when(mFeatureFactory.supportFeatureProvider.isSupportTwoPane(mContext)).thenReturn(false);
+
+        mSettings.setHighlightPreferenceKey(PREF_KEY_SUPPORT);
+
+        verify(mHighlightMixin).setHighlightPreferenceKey(null);
+    }
 }

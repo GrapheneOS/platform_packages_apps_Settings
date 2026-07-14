@@ -23,6 +23,7 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import android.util.Log;
 
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.PreferenceScreen;
 import androidx.recyclerview.widget.RecyclerView;
@@ -137,7 +138,7 @@ public class TopLevelHighlightMixin implements Parcelable, DialogInterface.OnSho
         mTopLevelAdapter.highlightPreference(mCurrentKey, /* scrollNeeded= */ true);
     }
 
-    void setHighlightPreferenceKey(String prefKey) {
+    void setHighlightPreferenceKey(@Nullable String prefKey) {
         if (mTopLevelAdapter != null) {
             ensureDialogDismissed();
             mPreviousKey = mCurrentKey;
