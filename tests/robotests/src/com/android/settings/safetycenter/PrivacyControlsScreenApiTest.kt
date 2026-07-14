@@ -16,22 +16,26 @@
 
 package com.android.settings.safetycenter
 
+import android.app.compat.CompatChanges
 import android.content.Context
 import android.hardware.SensorPrivacyManager
+import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import android.safetycenter.SafetyCenterManager
+import android.text.ShowSecretsSetting
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
 import com.android.settings.flags.Flags
-import com.android.settings.safetycenter.SafetyCenterTestUtils.EMPTY_SC_DATA
 import com.android.settings.safetycenter.SafetyCenterTestUtils.createEntry
 import com.android.settings.safetycenter.SafetyCenterTestUtils.createScData
 import com.android.settings.safetycenter.ui.PrivacyControlsScreenApi
+import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils2.ApiTester
-import com.android.settings.testutils2.FailedPreconditionException
+import com.android.settings.testutils2.DisabledByDeviceConfigurationException
 import com.android.settings.utils.SensorPrivacyManagerHelper
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
@@ -44,12 +48,20 @@ import org.mockito.Mockito.mock
 import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
 import org.robolectric.annotation.Config
+import org.robolectric.annotation.Implementation
+import org.robolectric.annotation.Implements
 import org.robolectric.shadow.api.Shadow
 import org.robolectric.shadows.ShadowSafetyCenterManager
 import org.robolectric.util.ReflectionHelpers
 
 @RunWith(AndroidJUnit4::class)
-@Config(shadows = [ShadowSafetyCenterManager::class])
+@Config(
+    shadows = [
+        ShadowSafetyCenterManager::class,
+        ShadowCompatChanges::class,
+        SettingsShadowResources::class,
+    ]
+)
 class PrivacyControlsScreenApiTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
 
@@ -58,8 +70,14 @@ class PrivacyControlsScreenApiTest {
     private lateinit var mockHelper: SensorPrivacyManagerHelper
     private lateinit var shadowSafetyCenterManager: ShadowSafetyCenterManager
 
+    private var originalShowPasswordSetting: String? = null
+    private var originalShowPasswordTouchSetting: String? = null
+    private var originalShowPasswordPhysicalSetting: String? = null
+
     @Before
     fun setUp() {
+        ShadowCompatChanges.reset()
+        SettingsShadowResources.reset()
         mockHelper = mock(SensorPrivacyManagerHelper::class.java)
         ReflectionHelpers.setStaticField(
             SensorPrivacyManagerHelper::class.java,
@@ -84,11 +102,33 @@ class PrivacyControlsScreenApiTest {
                     )
             )
         )
+
+        originalShowPasswordSetting = Settings.System.getString(
+            context.contentResolver, Settings.System.TEXT_SHOW_PASSWORD
+        )
+        originalShowPasswordTouchSetting = Settings.Secure.getString(
+            context.contentResolver, Settings.Secure.TEXT_SHOW_PASSWORD_TOUCH
+        )
+        originalShowPasswordPhysicalSetting = Settings.Secure.getString(
+            context.contentResolver, Settings.Secure.TEXT_SHOW_PASSWORD_PHYSICAL
+        )
     }
 
     @After
     fun tearDown() {
         ReflectionHelpers.setStaticField(SensorPrivacyManagerHelper::class.java, "sInstance", null)
+        ShadowCompatChanges.reset()
+        SettingsShadowResources.reset()
+
+        Settings.System.putString(
+            context.contentResolver, Settings.System.TEXT_SHOW_PASSWORD, originalShowPasswordSetting
+        )
+        Settings.Secure.putString(
+            context.contentResolver, Settings.Secure.TEXT_SHOW_PASSWORD_TOUCH, originalShowPasswordTouchSetting
+        )
+        Settings.Secure.putString(
+            context.contentResolver, Settings.Secure.TEXT_SHOW_PASSWORD_PHYSICAL, originalShowPasswordPhysicalSetting
+        )
     }
 
     @Test
@@ -162,6 +202,7 @@ class PrivacyControlsScreenApiTest {
     @Test
     @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI)
     fun showPasswordToggle_getAndSet_works() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_password, true)
         Settings.System.putInt(context.contentResolver, Settings.System.TEXT_SHOW_PASSWORD, 0)
         assertThat(tester.get<Boolean>("show_password")).isFalse()
 
@@ -172,4 +213,166 @@ class PrivacyControlsScreenApiTest {
             .isEqualTo(1)
     }
 
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI)
+    fun showPasswordToggle_preconditionFails_whenSplitEnabled() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_password, true)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            true,
+        )
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_password") }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI)
+    fun showPasswordToggle_preconditionFails_whenConfigDisabled() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_password, false)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            false,
+        )
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_password") }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_CATALYST_MIGRATION_26Q2,
+        Flags.FLAG_CATALYST_MIGRATION_26Q4,
+        Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI,
+    )
+    fun showSecretsTouchToggle_preconditionFails_whenSplitDisabled() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_secrets_touch, true)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            false,
+        )
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_touch") }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_CATALYST_MIGRATION_26Q2,
+        Flags.FLAG_CATALYST_MIGRATION_26Q4,
+        Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI,
+    )
+    fun showSecretsTouchToggle_preconditionFails_whenConfigDisabled() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_secrets_touch, false)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            true,
+        )
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_touch") }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_CATALYST_MIGRATION_26Q2,
+        Flags.FLAG_CATALYST_MIGRATION_26Q4,
+        Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI,
+    )
+    fun showSecretsPhysicalToggle_preconditionFails_whenSplitDisabled() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_secrets_physical, true)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            false,
+        )
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_physical") }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_CATALYST_MIGRATION_26Q2,
+        Flags.FLAG_CATALYST_MIGRATION_26Q4,
+        Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI,
+    )
+    fun showSecretsPhysicalToggle_preconditionFails_whenConfigDisabled() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_secrets_physical, false)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            true,
+        )
+        assertFailsWith<DisabledByDeviceConfigurationException> { tester.get<Boolean>("show_secrets_physical") }
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_CATALYST_MIGRATION_26Q2,
+        Flags.FLAG_CATALYST_MIGRATION_26Q4,
+        Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI,
+    )
+    fun showSecretsTouchToggle_getAndSet_works() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_secrets_touch, true)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            true,
+        )
+        ShowSecretsSetting.setShouldShowTouchInput(context, false)
+        assertThat(tester.get<Boolean>("show_secrets_touch")).isFalse()
+
+        tester.set("show_secrets_touch", true)
+        assertThat(ShowSecretsSetting.shouldShowTouchInput(context)).isTrue()
+    }
+
+    @Test
+    @EnableFlags(
+        Flags.FLAG_CATALYST_MIGRATION_26Q2,
+        Flags.FLAG_CATALYST_MIGRATION_26Q4,
+        Flags.FLAG_ENABLE_SAFETY_CENTER_NEW_UI,
+    )
+    fun showSecretsPhysicalToggle_getAndSet_works() {
+        SettingsShadowResources.overrideResource(R.bool.config_show_show_secrets_physical, true)
+        ShadowCompatChanges.setEnabled(
+            ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL,
+            true,
+        )
+        ShowSecretsSetting.setShouldShowPhysicalInput(context, false)
+        assertThat(tester.get<Boolean>("show_secrets_physical")).isFalse()
+
+        tester.set("show_secrets_physical", true)
+        assertThat(ShowSecretsSetting.shouldShowPhysicalInput(context)).isTrue()
+    }
+}
+
+/**
+ * Local custom shadow implementation for CompatChanges platform class, as there is
+ * no reusable global shadow for it in the settings testutils libraries.
+ */
+@Implements(CompatChanges::class)
+class ShadowCompatChanges {
+    companion object {
+        private val enabledChanges = mutableSetOf<Long>()
+
+        fun setEnabled(changeId: Long, enabled: Boolean) {
+            if (enabled) enabledChanges.add(changeId) else enabledChanges.remove(changeId)
+        }
+
+        fun reset() {
+            enabledChanges.clear()
+        }
+
+        @JvmStatic
+        @Implementation
+        fun isChangeEnabled(changeId: Long): Boolean {
+            return enabledChanges.contains(changeId)
+        }
+
+        @JvmStatic
+        @Implementation
+        fun isChangeEnabled(changeId: Long, packageName: String, user: UserHandle): Boolean {
+            return enabledChanges.contains(changeId)
+        }
+
+        @JvmStatic
+        @Implementation
+        fun isChangeEnabled(changeId: Long, user: UserHandle): Boolean {
+            return enabledChanges.contains(changeId)
+        }
+
+        @JvmStatic
+        @Implementation
+        fun isChangeEnabled(changeId: Long, packageName: String): Boolean {
+            return enabledChanges.contains(changeId)
+        }
+    }
 }

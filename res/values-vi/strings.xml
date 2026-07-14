@@ -951,6 +951,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Chế độ ghi nhật ký chi tiết về Giao tiếp phạm vi gần (NFC) chỉ dành cho mục đích phát triển. Dữ liệu bổ sung về NFC sẽ được đưa vào báo cáo lỗi. Dữ liệu này có thể chứa thông tin riêng tư. Hãy khởi động lại thiết bị để thay đổi chế độ cài đặt này."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Khởi động lại"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Màn hình bên ngoài"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Màn hình tích hợp"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Con trỏ đa năng"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Di chuyển chuột giữa các màn hình"</string>
@@ -976,6 +986,22 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"Chưa kết nối màn hình nào"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"Hãy kết nối màn hình ngoài để bắt đầu hoặc thử dùng một cáp khác"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"Lựa chọn khác"</string>
+    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
+    <skip />
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Tạm dừng ảnh động luân phiên của văn bản gợi ý"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Giữ và kéo để sắp xếp lại màn hình"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Nhấn để hiện mũi tên điều hướng"</string>
@@ -993,6 +1019,10 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"Màn hình: %1$s đã di chuyển xuống"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"Màn hình: %1$s đã di chuyển sang trái"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"Màn hình: %1$s đã di chuyển sang phải"</string>
+    <!-- no translation found for down_arrow_expand (405887839835187596) -->
+    <skip />
+    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
+    <skip />
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"phản chiếu"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Bật hiển thị không dây"</string>
@@ -1511,7 +1541,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Bảo vệ SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Bạn có thể bảo vệ thẻ SIM bằng mã PIN để người khác không thể sử dụng thẻ SIM nếu tháo khỏi thiết bị này"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Không thể xoá eSIM khỏi thiết bị này"</string>
-    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Khi bạn bảo vệ thẻ SIM bằng mã PIN, thẻ SIM sẽ tự động khoá khi bạn khởi động lại hoặc đặt lại thiết bị về trạng thái ban đầu, hoặc tháo thẻ SIM khỏi thiết bị.\n\neSIM chỉ được bảo vệ bằng cách mở khoá thủ công.\n\nBạn vẫn có thể gọi đến số khẩn cấp ngay cả khi thẻ SIM bị khoá."</string>
+    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Khoá SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Thay đổi mã PIN của SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Đặt mã PIN mới cho thẻ SIM"</string>
@@ -1528,6 +1559,10 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Không tắt được khoá SIM"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Không bật được khoá SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
+    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
+    <skip />
+    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
+    <skip />
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Hủy"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Lưu mã PIN vào trình quản lý mật khẩu"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Cài đặt tính năng bảo vệ SIM"</string>
@@ -1548,9 +1583,11 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Mã PIN của SIM do Android quản lý"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Cần có mã PIN để dùng điện thoại"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Cần có màn hình khoá để tự động bảo vệ SIM, hiện chỉ có tính năng bảo vệ thủ công"</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Nhập mã PIN để bật tính năng khoá SIM"</string>
+    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Nhập mã PIN hiện tại của SIM để tiếp tục"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"Nhập mã PIN để tắt tính năng khoá SIM"</string>
+    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Dùng PIN mặc định của nhà mạng"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Chọn chế độ bảo vệ SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Mở khoá thủ công"</string>
@@ -1560,9 +1597,17 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Đặt mã PIN mới cho SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Mã PIN của SIM phải có từ 4 đến 8 chữ số"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Nhập lại mã PIN của SIM"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Mã PIN không khớp. Hãy xác nhận mã PIN mới của SIM."</string>
+    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
+    <skip />
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Mã PIN không đúng. Bạn còn # lần thử.}other{Mã PIN không đúng. Bạn còn # lần thử.}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Nhập mã PIN của SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
+    <skip />
+    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
+    <skip />
+    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
+    <skip />
+    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Khe cắm thẻ SIM thứ nhất"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Khe cắm thẻ SIM thứ hai"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Đã đặt lại mã PIN của SIM thành mã PIN trước"</string>
@@ -2825,6 +2870,10 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Điều chỉnh cách hiển thị màu sắc để hỗ trợ người bị suy giảm khả năng nhận biết màu sắc"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Kiểu chỉnh màu"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"Tính năng chỉnh màu sẽ sửa đổi màu sắc trên màn hình để giúp phân biệt giữa các sắc độ khác nhau. Tính năng này được thiết kế cho những người bị suy giảm khả năng nhận biết màu sắc chứ không dùng để cải thiện màn hình cho mục đích chung."</string>
+    <!-- no translation found for color_correction_preview_photo_title (4173292346780437725) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_map_title (7116748930246716317) -->
+    <skip />
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Email mẫu"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Xin chào! Đây là &lt;a href=&gt;tài liệu dùng chung&lt;/a&gt; trong dự án này. Vui lòng xem xét các &lt;font color=red&gt;mục khẩn cấp&lt;/font&gt; được đánh dấu màu đỏ và các &lt;font color=green&gt;mục đã hoàn thành&lt;/font&gt; được đánh dấu màu xanh lục."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Đỏ – xanh lục, khó phân biệt xanh lục"</string>
@@ -4762,14 +4811,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Cho ứng dụng chuyển đổi đầu ra đa phương tiện"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Cho phép ứng dụng này chọn thiết bị được kết nối sẽ phát âm thanh hoặc video từ các ứng dụng khác. Nếu được cho phép, ứng dụng này sẽ truy cập được danh sách thiết bị hiện có (như tai nghe và loa), và có thể chọn thiết bị đầu ra nào sẽ được dùng để phát trực tuyến hoặc truyền âm thanh hoặc video."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Quyền truy cập vào mọi tệp"</string>
-    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
-    <skip />
-    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
-    <skip />
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Quản lý âm thanh của trợ lý"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"trợ lý, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Cho phép quản lý âm thanh của trợ lý"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Cho phép ứng dụng này quản lý âm thanh của trợ lý trên thiết bị này."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Cho phép truy cập để quản lý tất cả các tệp"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Cho phép ứng dụng này đọc, sửa đổi và xóa tất cả các tệp trên thiết bị này hoặc bất kỳ thiết bị lưu trữ nào đã kết nối. Nếu bạn cho phép, ứng dụng có thể truy cập vào các tệp mà không cần thông báo rõ ràng cho bạn."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Có thể truy cập vào tất cả các tệp"</string>
@@ -5991,7 +6036,7 @@
     <string name="bluetooth_details_audio_device_type_hearing_aid" msgid="6311786545025321187">"Thiết bị trợ thính"</string>
     <string name="bluetooth_details_audio_device_type_carkit" msgid="1866236563013629394">"Ô tô"</string>
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Khác"</string>
-    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Xem"</string>
+    <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Đồng hồ"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Chọn loại thiết bị"</string>
     <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Khi chọn đúng loại thiết bị, điện thoại này sẽ thực hiện logic tự động kết nối"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Giới hạn tốc độ tải xuống của mạng"</string>
@@ -6297,9 +6342,6 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Không có giới hạn thời gian"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Đặt giới hạn thời gian (HH:MM)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Nếu bạn chặn ứng dụng này, Android và các ứng dụng khác có thể không còn hoạt động như dự kiến. Lưu ý rằng bạn không thể xoá vì ứng dụng này được cài đặt trước trên thiết bị này. Khi chặn, bạn sẽ tắt và ẩn ứng dụng này trên thiết bị của mình."</string>
-    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Chặn ứng dụng"</string>
-    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Huỷ"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Chi tiết ứng dụng"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Các thay đổi đối với những chế độ cài đặt ứng dụng này chỉ áp dụng cho thiết bị này"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Các ứng dụng hệ thống luôn hoạt động và không thể bị chặn hoặc đặt giới hạn thời gian"</string>
@@ -6509,9 +6551,24 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Tính năng khoá ứng dụng giúp bảo mật các ứng dụng bằng dữ liệu sinh trắc học hoặc phương thức khoá màn hình của bạn"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Cài đặt khoá ứng dụng"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Bảo mật SIM"</string>
-    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Bạn có thể yêu cầu nhập mã PIN để mở khoá SIM khi SIM bị tháo khỏi thiết bị này"</string>
+    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
+    <skip />
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Quay lại, Màn hình chính, Gần đây."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Gần đây, Màn hình chính, Quay lại."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Không dùng được tính năng tự động mở khoá"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Bạn cần thiết lập phương thức khoá màn hình để sử dụng tính năng bảo vệ SIM bằng cách tự động mở khoá. Bạn vẫn có thể dùng tính năng mở khoá thủ công để bảo vệ SIM."</string>
+    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <skip />
+    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <skip />
+    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
 </resources>

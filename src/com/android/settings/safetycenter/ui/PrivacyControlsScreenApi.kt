@@ -16,17 +16,20 @@
 
 package com.android.settings.safetycenter.ui
 
+import android.app.compat.CompatChanges
 import android.hardware.SensorPrivacyManager
 import android.provider.Settings
+import android.text.ShowSecretsSetting
 import com.android.settings.R
+import com.android.settings.api.asSettings
+import com.android.settings.flags.Flags
 import com.android.settings.utils.SensorPrivacyManagerHelper
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
-import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
+import com.android.settingslib.metadata.preferencesapi.preconditions.DisabledByDeviceConfiguration
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 /**
@@ -140,10 +143,19 @@ class PrivacyControlsScreenApi :
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
+            precondition("The device must not support split show passwords settings.") {
+                if (CompatChanges.isChangeEnabled(ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL)) {
+                    DisabledByDeviceConfiguration("Split show passwords setting is enabled")
+                } else if (!apiContext.asSettings().context.resources.getBoolean(R.bool.config_show_show_password)) {
+                    DisabledByDeviceConfiguration("config_show_show_password is false")
+                } else {
+                    Allowed
+                }
+            }
             get {
                 execute {
                     Settings.System.getInt(
-                        context.contentResolver,
+                        apiContext.asSettings().context.contentResolver,
                         Settings.System.TEXT_SHOW_PASSWORD,
                         1,
                     ) != 0
@@ -152,10 +164,70 @@ class PrivacyControlsScreenApi :
             set {
                 execute { value ->
                     Settings.System.putInt(
-                        context.contentResolver,
+                        apiContext.asSettings().context.contentResolver,
                         Settings.System.TEXT_SHOW_PASSWORD,
                         if (value) 1 else 0,
                     )
+                }
+            }
+        }
+
+        // Show secrets (touch) toggle
+        preference(
+            key = "show_secrets_touch",
+            purpose = R.string.show_secrets_touch_purpose,
+            type = AnyBoolean,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
+
+            precondition("The device must support split show passwords settings.") {
+                if (!CompatChanges.isChangeEnabled(ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL)) {
+                    DisabledByDeviceConfiguration("Split show passwords setting is disabled")
+                } else if (!apiContext.asSettings().context.resources.getBoolean(R.bool.config_show_show_secrets_touch)) {
+                    DisabledByDeviceConfiguration("config_show_show_secrets_touch is false")
+                } else {
+                    Allowed
+                }
+            }
+            get {
+                execute {
+                    ShowSecretsSetting.shouldShowTouchInput(apiContext.asSettings().context)
+                }
+            }
+            set {
+                execute { value ->
+                    ShowSecretsSetting.setShouldShowTouchInput(apiContext.asSettings().context, value)
+                }
+            }
+        }
+
+        // Show secrets (physical) toggle
+        preference(
+            key = "show_secrets_physical",
+            purpose = R.string.show_secrets_physical_purpose,
+            type = AnyBoolean,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
+
+            precondition("The device must support split show passwords settings.") {
+                if (!CompatChanges.isChangeEnabled(ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL)) {
+                    DisabledByDeviceConfiguration("Split show passwords setting is disabled")
+                } else if (!apiContext.asSettings().context.resources.getBoolean(R.bool.config_show_show_secrets_physical)) {
+                    DisabledByDeviceConfiguration("config_show_show_secrets_physical is false")
+                } else {
+                    Allowed
+                }
+            }
+            get {
+                execute {
+                    ShowSecretsSetting.shouldShowPhysicalInput(apiContext.asSettings().context)
+                }
+            }
+            set {
+                execute { value ->
+                    ShowSecretsSetting.setShouldShowPhysicalInput(apiContext.asSettings().context, value)
                 }
             }
         }

@@ -321,7 +321,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         configureHelperToReturnIncorrectPin(2);
 
-        assertDialogShowsAndHasMessage("Wrong PIN. 2 attempts left.");
+        assertDialogShowsAndHasMessage(
+                R.string.provide_current_sim_pin_title, "Wrong PIN. 2 attempts left.");
     }
 
     @Test
@@ -332,7 +333,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         configureHelperToReturnIncorrectPin(1);
 
-        assertDialogShowsAndHasMessage("Wrong PIN. 1 attempt left.");
+        assertDialogShowsAndHasMessage(
+                R.string.provide_current_sim_pin_title, "Wrong PIN. 1 attempt left.");
     }
 
     @Test
@@ -396,7 +398,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         mViewModel.handlePinEntered("1234");
         shadowOf(Looper.getMainLooper()).idle();
 
-        assertDialogShowsAndHasMessage("Wrong PIN. 2 attempts left.");
+        assertDialogShowsAndHasMessage(
+                R.string.turn_off_manual_sim_pin_title, "Wrong PIN. 2 attempts left.");
     }
 
     @Test
@@ -488,14 +491,13 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         shadowOf(Looper.getMainLooper()).idle();
     }
 
-    private void assertDialogShowsAndHasMessage(String message) {
+    private void assertDialogShowsAndHasMessage(int titleResId, String message) {
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
         assertThat(shadowDialog.getMessage().toString()).isEqualTo(message);
         assertThat(shadowDialog.getTitle().toString())
-                .isEqualTo(
-                        mContext.getResources().getString(R.string.provide_current_sim_pin_title));
+                .isEqualTo(mContext.getResources().getString(titleResId));
     }
 
     @Test

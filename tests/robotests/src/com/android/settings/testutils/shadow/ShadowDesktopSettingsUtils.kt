@@ -26,10 +26,16 @@ import org.robolectric.annotation.Resetter
 class ShadowDesktopSettingsUtils {
     companion object {
         private var sShouldShow: Boolean? = null
+        private var sShouldMovePrint: Boolean? = null
 
         @JvmStatic
         fun setShouldShow(shouldShow: Boolean) {
             sShouldShow = shouldShow
+        }
+
+        @JvmStatic
+        fun setShouldMovePrint(shouldMovePrint: Boolean) {
+            sShouldMovePrint = shouldMovePrint
         }
     }
 
@@ -38,8 +44,14 @@ class ShadowDesktopSettingsUtils {
         return sShouldShow ?: true
     }
 
+    @Implementation
+    fun shouldMovePrintSettingsToDeviceAccessories(context: Context): Boolean {
+        return sShouldMovePrint ?: false
+    }
+
     @Resetter
     fun reset() {
         sShouldShow = null
+        sShouldMovePrint = null
     }
 }

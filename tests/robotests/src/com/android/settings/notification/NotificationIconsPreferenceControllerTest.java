@@ -22,9 +22,13 @@ import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
 import android.app.Flags;
+import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.os.UserHandle;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -45,6 +49,8 @@ import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.annotation.Config;
+
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowDevicePolicyManager.class})
@@ -70,8 +76,19 @@ public class NotificationIconsPreferenceControllerTest {
 
     @Before
     public void setUp() {
-        mContext = ApplicationProvider.getApplicationContext();
-        mDpm = mContext.getSystemService(DevicePolicyManager.class);
+        Context baseContext = ApplicationProvider.getApplicationContext();
+        mContext = new ContextWrapper(baseContext) {
+            @Override
+            public Context createContextAsUser(UserHandle user, int flags) {
+                return new ContextWrapper(getBaseContext()) {
+                    @Override
+                    public int getUserId() {
+                        return user.getIdentifier();
+                    }
+                };
+            }
+        };
+        mDpm = baseContext.getSystemService(DevicePolicyManager.class);
         mShadowDpm = ShadowDevicePolicyManager.getShadow();
 
         mAdminComponent = new ComponentName("test", "test");
@@ -179,6 +196,15 @@ public class NotificationIconsPreferenceControllerTest {
 
     @Test
     public void updateState_restricted_disablesPreferences() {
+        EnforcingAdmin enforcingAdmin = new EnforcingAdmin(
+                mAdminComponent.getPackageName(),
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(UserHandle.myUserId()),
+                mAdminComponent
+        );
+        PolicyEnforcementInfo info = new PolicyEnforcementInfo(List.of(enforcingAdmin));
+        mShadowDpm.setPolicyEnforcementInfoForPolicy(
+                DevicePolicyIdentifiers.LOCK_TASK_POLICY, info);
         mDpm.setLockTaskFeatures(mAdminComponent, 0); // Disable all features
 
         mController.updateState(null);
@@ -224,6 +250,15 @@ public class NotificationIconsPreferenceControllerTest {
 
     @Test
     public void updateState_restricted_setsDisabledSummary() {
+        EnforcingAdmin enforcingAdmin = new EnforcingAdmin(
+                mAdminComponent.getPackageName(),
+                android.app.admin.DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(UserHandle.myUserId()),
+                mAdminComponent
+        );
+        PolicyEnforcementInfo info = new PolicyEnforcementInfo(List.of(enforcingAdmin));
+        mShadowDpm.setPolicyEnforcementInfoForPolicy(
+                DevicePolicyIdentifiers.LOCK_TASK_POLICY, info);
         mDpm.setLockTaskFeatures(mAdminComponent, 0); // Disable all features
 
         mController.updateState(null);

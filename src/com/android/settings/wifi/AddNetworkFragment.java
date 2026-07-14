@@ -149,6 +149,14 @@ public class AddNetworkFragment extends InstrumentedFragment implements WifiConf
     }
 
     @Override
+    public void onDestroyView() {
+        if (mUIController != null) {
+            mUIController.destroy();
+        }
+        super.onDestroyView();
+    }
+
+    @Override
     public int getMode() {
         return WifiConfigUiBase2.MODE_CONNECT;
     }

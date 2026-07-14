@@ -51,6 +51,7 @@ import com.android.settings.supervision.ConfirmSupervisionCredentialsActivity.Co
 import com.android.settings.supervision.SupervisionSessionController.Companion.SUPERVISION_AUTH_SESSION_KEY
 import com.android.settings.testutils.MetricsRule
 import com.google.common.truth.Truth.assertThat
+import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -1020,11 +1021,10 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(fallbackOptions).isNotNull()
         assertThat(fallbackOptions).hasSize(1)
 
-        val forgotPinOption =
-            fallbackOptions.find {
-                it.getText().toString() ==
-                    mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-            }
+        val forgotPinOption = fallbackOptions.find {
+            it.getText().toString() ==
+                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
+        }
         assertThat(forgotPinOption).isNotNull()
         assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_ACCOUNT)
 
@@ -1052,11 +1052,10 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(fallbackOptions).isNotNull()
         assertThat(fallbackOptions).hasSize(1)
 
-        val forgotPinOption =
-            fallbackOptions.find {
-                it.getText().toString() ==
-                    mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
-            }
+        val forgotPinOption = fallbackOptions.find {
+            it.getText().toString() ==
+                mActivity.getString(R.string.supervision_auth_prompt_forgot_pin_button_label)
+        }
         assertThat(forgotPinOption).isNotNull()
         assertThat(forgotPinOption!!.getIconType()).isEqualTo(BiometricManager.ICON_TYPE_RESET)
 
@@ -1271,6 +1270,68 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(biometricPrompt.logoDescription)
             .isEqualTo(mActivity.getString(R.string.supervision_settings_title))
         assertThat(biometricPrompt.logoBitmap).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_FIX_SUPERVISION_BIOMETRIC_PROMPT_CRASH)
+    fun onForgotPinFallbackClicked_activityDestroyed_doesNotCrash() {
+        setupDefaultMocks()
+        mActivityController.setup()
+        mActivityController.destroy()
+        mActivity.onForgotPinFallbackClicked()
+
+        // Assert: No crash occurs, and no new activity is launched
+        assertThat(shadowActivity.nextStartedActivity).isNull()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_FIX_SUPERVISION_BIOMETRIC_PROMPT_CRASH)
+    fun onForgotPinFallbackClicked_activityDestroyed_crashes() {
+        setupDefaultMocks()
+        mActivityController.setup()
+        mActivityController.destroy()
+        assertThrows(IllegalStateException::class.java) { mActivity.onForgotPinFallbackClicked() }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_FIX_SUPERVISION_BIOMETRIC_PROMPT_CRASH)
+    fun onApprovalMethodsClicked_activityDestroyed_doesNotCrash() {
+        setupDefaultMocks()
+        mActivityController.setup()
+        val componentName = ComponentName("pkg", "test")
+        mActivityController.destroy()
+        mActivity.onApprovalMethodsClicked(componentName)
+
+        // Assert: No crash occurs, and no new activity is launched
+        assertThat(shadowActivity.nextStartedActivity).isNull()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_FIX_SUPERVISION_BIOMETRIC_PROMPT_CRASH)
+    fun onApprovalMethodsClicked_activityDestroyed_crashes() {
+        setupDefaultMocks()
+        mActivityController.setup()
+        val componentName = ComponentName("pkg", "test")
+        mActivityController.destroy()
+        assertThrows(IllegalStateException::class.java) {
+            mActivity.onApprovalMethodsClicked(componentName)
+        }
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_FIX_SUPERVISION_BIOMETRIC_PROMPT_CRASH)
+    fun onDestroy_cancelsBiometricPrompt() {
+        setupDefaultMocks()
+        mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn true }
+        mActivityController.setup()
+
+        assertThat(mActivity.mCancellationSignal).isNotNull()
+        assertThat(mActivity.mCancellationSignal!!.isCanceled).isFalse()
+
+        mActivityController.destroy()
+
+        // Assert: The signal should now be canceled to dismiss the orphaned prompt
+        assertThat(mActivity.mCancellationSignal!!.isCanceled).isTrue()
     }
 
     @Test

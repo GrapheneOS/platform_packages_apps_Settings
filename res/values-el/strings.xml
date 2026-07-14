@@ -951,6 +951,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Η καταγραφή των λεπτομερειών NFC προορίζεται μόνο για σκοπούς ανάπτυξης. Επιπλέον δεδομένα NFC περιλαμβάνονται στις αναφορές σφαλμάτων, οι οποίες ενδέχεται να περιέχουν ιδιωτικές πληροφορίες. Επανεκκινήστε τη συσκευή σας για να αλλάξετε αυτήν τη ρύθμιση."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Επανεκκίνηση"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Εξωτερικές οθόνες"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Ενσωμ. οθόνη"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Καθολικός δείκτης"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Μετακίνηση του ποντικιού μεταξύ οθονών"</string>
@@ -976,6 +986,22 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"Δεν υπάρχει συνδεδεμένη οθόνη"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"Συνδέστε μια εξωτερική οθόνη για να ξεκινήσετε ή δοκιμάστε να χρησιμοποιήσετε ένα άλλο καλώδιο"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"Περισσότερες επιλογές"</string>
+    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
+    <skip />
+    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
+    <skip />
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Παύση κινούμενης εικόνας της εναλλαγής κειμένου υπόδειξης"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Πατήστε παρατεταμένα και σύρετε για αναδιάταξη των οθονών"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Πατήστε για εμφάνιση των βελών πλοήγησης"</string>
@@ -993,6 +1019,10 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"Οθόνη: Η οθόνη %1$s μετακινήθηκε προς τα κάτω"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"Οθόνη: Η οθόνη %1$s μετακινήθηκε προς τα αριστερά"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"Οθόνη: Η οθόνη %1$s μετακινήθηκε προς τα δεξιά"</string>
+    <!-- no translation found for down_arrow_expand (405887839835187596) -->
+    <skip />
+    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
+    <skip />
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"κατοπτρισμός"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Ενεργοποίηση ασύρματης οθόνης"</string>
@@ -1511,7 +1541,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Προστασία SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Μπορείτε να προστατεύσετε την κάρτα SIM με ένα PIN, ώστε να μην μπορεί να χρησιμοποιηθεί αν αφαιρεθεί από αυτή τη συσκευή"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Δεν είναι δυνατή η κατάργηση της eSIM από αυτή τη συσκευή"</string>
-    <string name="sim_protection_page_footer" msgid="6453512051595162963">"Όταν προστατεύετε την κάρτα SIM με PIN, αυτή θα κλειδώνεται αυτόματα κάθε φορά που κάνετε επανεκκίνηση ή επαναφορά εργοστασιακών ρυθμίσεων στη συσκευή σας, καθώς και όταν αφαιρείτε την κάρτα από τη συσκευή.\n\nΗ προστασία μιας eSIM μπορεί να γίνει μόνο με μη αυτόματο ξεκλείδωμα.\n\nΟι κλήσεις έκτακτης ανάγκης είναι διαθέσιμες ακόμη και αν η κάρτα SIM είναι κλειδωμένη."</string>
+    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Κλείδωμα SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Αλλαγή αριθμού PIN κάρτας SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Ορίστε νέο PIN για την κάρτα SIM"</string>
@@ -1528,6 +1559,10 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Δεν είναι δυνατή η απενεργοποίηση του κλειδώματος SIM"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Δεν είναι δυνατή η ενεργοποίηση του κλειδώματος SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
+    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
+    <skip />
+    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
+    <skip />
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Ακύρωση"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Αποθήκευση PIN στη Διαχείριση κωδικών πρόσβασης"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Ρυθμίσεις προστασίας SIM"</string>
@@ -1548,9 +1583,11 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN κάρτας SIM που διαχειρίζεται από το Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Απαιτείται PIN για τη χρήση του τηλεφώνου"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Απαιτείται οθόνη κλειδώματος για την αυτόματη προστασία SIM, προς το παρόν διατίθεται μόνο η μη αυτόματη επιλογή"</string>
-    <string name="provide_current_sim_pin_title" msgid="6702084860551544121">"Εισαγάγετε PIN για ενερ. κλειδώματος SIM"</string>
+    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
+    <skip />
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Εισαγάγετε το τρέχον PIN της SIM για να συνεχίσετε"</string>
-    <string name="turn_off_manual_sim_pin_title" msgid="6463278440302842162">"PIN για απενεργοποίηση κλειδώματος SIM"</string>
+    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
+    <skip />
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Χρήση προεπιλογής εταιρείας κινητής τηλεφωνίας"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Επιλογή λειτουργίας προστασίας SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Μη αυτόματο ξεκλείδωμα"</string>
@@ -1560,9 +1597,17 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Ορισμός νέου PIN κάρτας SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Το PIN της SIM πρέπει να αποτελείται από 4 έως 8 ψηφία"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Εισαγάγετε ξανά το PIN της SIM"</string>
-    <string name="confirm_new_sim_pin_after_mismatch" msgid="8358717933025894071">"Τα PIN δεν ταιριάζουν. Επιβεβαιώστε το νέο PIN της κάρτας SIM."</string>
+    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
+    <skip />
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Λάθος PIN. Απομένει # προσπάθεια}other{Λάθος PIN. Απομένουν # προσπάθειες}}"</string>
-    <string name="enter_current_sim_pin_hint" msgid="919089742109201083">"Εισαγάγετε το PIN της SIM"</string>
+    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
+    <skip />
+    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
+    <skip />
+    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
+    <skip />
+    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
+    <skip />
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Υποδοχή πρώτης κάρτας SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Υποδοχή δεύτερης κάρτας SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"Έγινε επαναφορά του PIN της SIM στο προηγούμενο PIN"</string>
@@ -2487,7 +2532,7 @@
     <string name="accessibility_screen_magnification_follow_typing_summary" msgid="2678347754211619662">"Η μεγέθυνση ακολουθεί το κείμενο καθώς πληκτρολογείτε"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_title" msgid="3412060515554192262">"Ακολουθήστε την εστίαση πληκτρολογίου"</string>
     <string name="accessibility_screen_magnification_follow_keyboard_summary" msgid="2379353603675828805">"Η μεγέθυνση ακολουθεί το εστιασμένο στοιχείο, καθώς πλοηγείστε με το πληκτρολόγιο"</string>
-    <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Μεγιστοποίηση πληκτρολογίου"</string>
+    <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"Μεγέθυνση πληκτρολογίου"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"Το πληκτρολόγιο μεγεθύνεται για προβολή emoji και γραμμάτων κατα τη μεγιστοποίηση πλήρους οθόνης"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"Μη διαθέσ. όταν μεγιστοπ. ένα τμήμα"</string>
     <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"Ενεργός κατά την εναλλαγή εφαρμογών"</string>
@@ -2825,6 +2870,10 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Προσαρμόζει τον τρόπο εμφάνισης των χρωμάτων για να βοηθήσει σε περιπτώσεις χρωματικής ανεπάρκειας"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Τύποι διόρθωσης"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"Η διόρθωση χρωμάτων τροποποιεί τα χρώματα της οθόνης, για να βοηθήσει στη διάκριση μεταξύ διαφορετικών αποχρώσεων. Αυτή η λειτουργία έχει σχεδιαστεί για άτομα με δυσκολία στην αντίληψη των χρωμάτων και δεν προορίζεται για τη βελτίωση της οθόνης γενικής χρήσης."</string>
+    <!-- no translation found for color_correction_preview_photo_title (4173292346780437725) -->
+    <skip />
+    <!-- no translation found for color_correction_preview_map_title (7116748930246716317) -->
+    <skip />
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Δείγμα μηνύματος ηλεκτρονικού ταχυδρομείου"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Καλημέρα! Ακολουθεί το &lt;a href=&gt;κοινόχρηστο έγγραφο&lt;/a&gt; για το έργο. Ελέγξτε τα &lt;font color=red&gt;επείγοντα στοιχεία&lt;/font&gt; που επισημαίνονται με κόκκινο χρώμα και τα &lt;font color=green&gt;ολοκληρωμένα στοιχεία&lt;/font&gt; με πράσινο."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Κόκκινο-πράσινο, ασθενές πράσινο"</string>
@@ -4762,14 +4811,10 @@
     <string name="allow_media_routing_control" msgid="4907036637509360616">"Να επιτρέπεται η αλλαγή εξόδου μέσων"</string>
     <string name="allow_media_routing_description" msgid="8343709701298051207">"Να επιτρέπεται στην εφαρμογή να επιλέγει ποια συνδεδεμένη συσκευή θα αναπαράγει ήχο ή βίντεο από άλλες εφαρμογές. Αν επιτρέπεται, η εφαρμογή θα έχει πρόσβαση σε μια λίστα διαθέσιμων συσκευών, όπως ακουστικά και ηχεία και θα επιλέγει ποια συσκευή εξόδου θα χρησιμοποιείται για ροή ή μετάδοση ήχου ή βίντεο."</string>
     <string name="manage_external_storage_title" msgid="8024521099838816100">"Πρόσβαση σε όλα τα αρχεία"</string>
-    <!-- no translation found for manage_assistant_audio_title (7004031577684565235) -->
-    <skip />
-    <!-- no translation found for keywords_manage_assistant_audio (560527074921417030) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio (3206584003951861888) -->
-    <skip />
-    <!-- no translation found for allow_manage_assistant_audio_description (3090517177803003151) -->
-    <skip />
+    <string name="manage_assistant_audio_title" msgid="7004031577684565235">"Διαχείριση ήχου βοηθού"</string>
+    <string name="keywords_manage_assistant_audio" msgid="560527074921417030">"βοηθός, llm"</string>
+    <string name="allow_manage_assistant_audio" msgid="3206584003951861888">"Να επιτρέπεται η διαχείριση ήχου του βοηθού"</string>
+    <string name="allow_manage_assistant_audio_description" msgid="3090517177803003151">"Να επιτρέπεται σε αυτή την εφαρμογή να διαχειρίζεται τον ήχο του βοηθού σε αυτή τη συσκευή."</string>
     <string name="permit_manage_external_storage" msgid="6928847280689401761">"Να επιτρέπεται η πρόσβαση για τη διαχείριση όλων των αρχείων"</string>
     <string name="allow_manage_external_storage_description" msgid="5707948153603253225">"Να επιτρέπεται σε αυτή την εφαρμογή η ανάγνωση, η τροποποίηση και η διαγραφή όλων των αρχείων σε αυτή τη συσκευή και σε κάθε συνδεδεμένη μονάδα αποθήκευσης. Εάν εκχωρηθούν σχετικά δικαιώματα, η εφαρμογή μπορεί να έχει πρόσβαση σε αρχεία χωρίς να έχετε ενημερωθεί ρητά."</string>
     <string name="filter_manage_external_storage" msgid="6751640571715343804">"Με πρόσβαση σε όλα τα αρχεία"</string>
@@ -5993,7 +6038,7 @@
     <string name="bluetooth_details_audio_device_type_other" msgid="7019481234617207563">"Άλλο"</string>
     <string name="bluetooth_details_audio_device_type_watch" msgid="5922980846396429127">"Ρολόι"</string>
     <string name="bluetooth_pairing_device_type_info_title" msgid="8338658519440235469">"Επιλογή τύπου συσκευής"</string>
-    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Η επιλογή του σωστού τύπου συσκευής απλοποιεί τη λογική αυτόματης σύνδεσης για αυτό το τηλέφωνο"</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle" msgid="137606276127388721">"Ο καθορισμός του σωστού τύπου συσκευής βελτιώνει τη λογική αυτόματης σύνδεσης του τηλεφώνου"</string>
     <string name="ingress_rate_limit_title" msgid="2106694002836274350">"Όριο ρυθμού λήψης δικτύου"</string>
     <string name="ingress_rate_limit_summary" msgid="1097811019742438371">"Διαμορφώστε το όριο του ρυθμού εισόδου εύρους ζώνης του δικτύου που εφαρμόζεται σε όλα τα δίκτυα που παρέχουν συνδεσιμότητα στο διαδίκτυο."</string>
     <string name="ingress_rate_limit_dialog_title" msgid="5359461052422633789">"Διαμόρφωση ορίου ρυθμού λήψης δικτύου"</string>
@@ -6297,9 +6342,6 @@
     <string name="supervision_app_limit_editor_no_limit_title" msgid="8894858746036966014">"Χωρίς χρονικό όριο"</string>
     <string name="supervision_app_limit_editor_set_limit_title" msgid="720811373925213437">"Ορισμός χρονικού ορίου (ΩΩ:ΛΛ)"</string>
     <string name="supervision_time_picker_separator" msgid="7291431906117668574">":"</string>
-    <string name="supervision_app_blocking_dialog_text" msgid="5516525266855683683">"Εάν αποκλείσετε αυτή την εφαρμογή, η λειτουργία του Android και άλλων εφαρμογών ενδέχεται να μην είναι η αναμενόμενη. Λάβετε υπόψη ότι δεν είναι δυνατή η διαγραφή αυτής της εφαρμογής καθώς ήταν προεγκαταστημένη σε αυτή τη συσκευή. Με την απενεργοποίηση, αυτή η εφαρμογή θα πάψει να λειτουργεί και θα αποκρυφθεί στη συσκευή σας."</string>
-    <string name="supervision_app_blocking_dialog_positive" msgid="5414472127534881533">"Αποκλεισμός εφαρμογής"</string>
-    <string name="supervision_app_blocking_dialog_cancel" msgid="353655020758436786">"Ακύρωση"</string>
     <string name="supervision_app_limit_editor_app_details_title" msgid="3770336848127325170">"Λεπτομέρειες εφαρμογής"</string>
     <string name="supervision_app_limit_editor_footer_title" msgid="8323748599222347714">"Οι αλλαγές σε αυτές τις ρυθμίσεις εφαρμογών ισχύουν μόνο για αυτή τη συσκευή"</string>
     <string name="supervision_app_limit_editor_restricted_app_footer_title" msgid="5435416943194344854">"Οι εφαρμογές συστήματος είναι πάντα διαθέσιμες και δεν μπορούν να έχουν χρονικά όρια ή να αποκλειστούν"</string>
@@ -6509,9 +6551,24 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"Το Κλείδωμα εφαρμογής προστατεύει τις εφαρμογές με τα βιομετρικά στοιχεία ή το κλείδωμα οθόνης σας"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Ρυθμίσεις κλειδώματος εφαρμογής"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Ασφάλεια SIM"</string>
-    <string name="sim_protection_preference_summary" msgid="4560901484823571675">"Μπορείτε να απαιτήσετε PIN για το ξεκλείδωμα της SIM όταν αφαιρείται από αυτή τη συσκευή"</string>
+    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
+    <skip />
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Πίσω, Αρχική, Πρόσφατα."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Πρόσφατα, Αρχική, Πίσω."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Το αυτόματο ξεκλείδωμα δεν είναι διαθέσιμο"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Για τη χρήση της προστασίας SIM με αυτόματο ξεκλείδωμα, απαιτείται κλείδωμα οθόνης. Μπορείτε ακόμα να χρησιμοποιήσετε το μη αυτόματο ξεκλείδωμα για να προστατεύσετε τη SIM."</string>
+    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <skip />
+    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <skip />
+    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
+    <skip />
+    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
+    <skip />
+    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
 </resources>

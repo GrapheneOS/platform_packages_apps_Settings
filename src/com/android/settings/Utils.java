@@ -38,8 +38,8 @@ import android.app.IActivityManager;
 import android.app.KeyguardManager;
 import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
-import android.app.admin.LockTaskPolicy;
-import android.app.admin.PolicyIdentifier;
+import android.app.admin.EnforcingAdmin;
+import android.app.admin.PolicyEnforcementInfo;
 import android.content.ActivityNotFoundException;
 import android.content.ComponentName;
 import android.content.ContentResolver;
@@ -136,8 +136,6 @@ import com.android.settings.dashboard.profileselector.ProfileSelectFragment.Prof
 import com.android.settings.flags.Flags;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
-import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
-import com.android.settingslib.RestrictedLockUtilsInternal;
 import com.android.settingslib.widget.ActionBarShadowController;
 import com.android.settingslib.widget.AdaptiveIcon;
 
@@ -1821,7 +1819,7 @@ public final class Utils extends com.android.settingslib.Utils {
      * Checks whether a lock task feature is disabled by policy and returns the admin information.
      */
     @Nullable
-    public static EnforcedAdmin checkIfLockTaskFeatureDisabled(Context context,
+    public static EnforcingAdmin checkIfLockTaskFeatureDisabled(Context context,
             int lockTaskFeature, int userId) {
         DevicePolicyManager dpm = null;
         try {
@@ -1835,28 +1833,16 @@ public final class Utils extends com.android.settingslib.Utils {
         if (dpm == null) {
             return null;
         }
-        EnforcedAdmin admin = RestrictedLockUtilsInternal.getDeviceOwner(context);
-        if (admin == null) {
-            ComponentName profileOwner = dpm.getProfileOwnerAsUser(userId);
-            if (profileOwner != null) {
-                admin = new EnforcedAdmin(profileOwner, null, UserHandle.of(userId));
-            }
+        PolicyEnforcementInfo info = dpm.getEnforcingAdminsForPolicy(
+                DevicePolicyIdentifiers.LOCK_TASK_POLICY, userId);
+        if (!info.isEnforced()) {
+            return null;
         }
-        if (admin != null) {
-            int flags;
-            if (android.app.admin.flags.Flags.policyStreamlining()) {
-                LockTaskPolicy policy = dpm.getResolvedPerUserPolicy(
-                        new PolicyIdentifier<LockTaskPolicy>(
-                                DevicePolicyIdentifiers.LOCK_TASK_POLICY));
-                flags = (policy != null) ? policy.getFlags()
-                        : DevicePolicyManager.LOCK_TASK_FEATURE_NONE;
-            } else {
-                flags = dpm.getLockTaskFeatures(admin.component);
-            }
-            boolean isRestricted = (flags & lockTaskFeature) == 0;
-            if (isRestricted) {
-                return admin;
-            }
+        // Pass null to avoid SecurityException when querying across different profile users
+        int flags = dpm.getLockTaskFeatures(null);
+        boolean isRestricted = (flags & lockTaskFeature) == 0;
+        if (isRestricted) {
+            return info.getMostImportantEnforcingAdmin();
         }
         return null;
     }

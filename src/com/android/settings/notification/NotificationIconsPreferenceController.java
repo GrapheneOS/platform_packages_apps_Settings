@@ -18,6 +18,7 @@ package com.android.settings.notification;
 
 import android.app.Flags;
 import android.app.admin.DevicePolicyManager;
+import android.app.admin.EnforcingAdmin;
 import android.content.Context;
 import android.provider.Settings;
 
@@ -29,7 +30,6 @@ import androidx.preference.PreferenceScreen;
 import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
-import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedSelectorWithWidgetPreference;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
@@ -78,7 +78,7 @@ public class NotificationIconsPreferenceController extends BasePreferenceControl
         if (mShowNonePref != null) mShowNonePref.setChecked(state == 2);
 
         // Enterprise support
-        EnforcedAdmin admin = Utils.checkIfLockTaskFeatureDisabled(
+        EnforcingAdmin admin = Utils.checkIfLockTaskFeatureDisabled(
                 mContext,
                 DevicePolicyManager.LOCK_TASK_FEATURE_NOTIFICATIONS,
                 mContext.getUserId());

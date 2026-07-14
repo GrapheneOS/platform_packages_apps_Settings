@@ -18,6 +18,7 @@ package com.android.settings.wifi;
 
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.content.Intent;
 import android.content.res.Resources;
 import android.net.InetAddresses;
@@ -52,8 +53,8 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
 import android.widget.AdapterView;
 import android.widget.Button;
-import android.widget.Checkable;
 import android.widget.CheckBox;
+import android.widget.Checkable;
 import android.widget.CompoundButton;
 import android.widget.CompoundButton.OnCheckedChangeListener;
 import android.widget.EditText;
@@ -61,9 +62,13 @@ import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.Spinner;
 import android.widget.TextView;
+
+import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.lifecycle.DefaultLifecycleObserver;
+import androidx.lifecycle.LifecycleOwner;
 
 import com.android.net.module.util.NetUtils;
 import com.android.net.module.util.ProxyUtils;
@@ -103,9 +108,10 @@ import java.util.stream.Collectors;
  * The class for allowing UIs like {@link WifiDialog2} and {@link WifiConfigUiBase2} to
  * share the logic for controlling buttons, text fields, etc.
  */
-public class WifiConfigController2 implements TextWatcher,
-        AdapterView.OnItemSelectedListener, OnCheckedChangeListener,
-        TextView.OnEditorActionListener, View.OnKeyListener {
+public class WifiConfigController2 implements DefaultLifecycleObserver,
+        TextWatcher, AdapterView.OnItemSelectedListener,
+        OnCheckedChangeListener, TextView.OnEditorActionListener,
+        View.OnKeyListener {
     private static final String TAG = "WifiConfigController2";
     @VisibleForTesting
     static final String DEFAULT_ANONYMOUS_ID = "anonymous";
@@ -250,6 +256,8 @@ public class WifiConfigController2 implements TextWatcher,
     private WifiPasswordInput mPasswordInput;
 
     private final Context mContext;
+    @Nullable
+    private final LifecycleOwner mLifecycleOwner;
 
     @VisibleForTesting
     Integer[] mSecurityInPosition;
@@ -290,6 +298,10 @@ public class WifiConfigController2 implements TextWatcher,
             mIsNetworkEditable = WifiUtils.isNetworkEditable(mWifiEntry, mContext);
         }
         initWifiConfigController2(wifiEntry);
+        mLifecycleOwner = getLifecycleOwner(mContext);
+        if (mLifecycleOwner != null) {
+            mLifecycleOwner.getLifecycle().addObserver(this);
+        }
     }
 
     private void initWifiConfigController2(WifiEntry wifiEntry) {
@@ -2023,6 +2035,28 @@ public class WifiConfigController2 implements TextWatcher,
     }
 
     /**
+     * Automatically refresh certificates when the user returns to the UI.
+     * This handles the refresh after the user finishes the certificate
+     * installation.
+     */
+    @Override
+    public void onResume(@NonNull LifecycleOwner owner) {
+        mAndroidKeystoreAliasLoader.refresh();
+        showSecurityFields(/* refreshEapMethods */ false, /* refreshCertificates */ true);
+    }
+
+    /**
+     * Manually remove the lifecycle observer to prevent memory leaks,
+     * especially when hosted in Fragments or Dialogs where the host Activity
+     * outlives them.
+     */
+    public void destroy() {
+        if (mLifecycleOwner != null) {
+            mLifecycleOwner.getLifecycle().removeObserver(this);
+        }
+    }
+
+    /**
      * Make the characters of the password visible if show_password is checked.
      */
     public void updatePassword() {
@@ -2206,6 +2240,17 @@ public class WifiConfigController2 implements TextWatcher,
         }
         spinner.setAdapter(getSpinnerAdapter(stringArray));
         return spinner;
+    }
+
+    @Nullable
+    private LifecycleOwner getLifecycleOwner(Context context) {
+        if (context instanceof LifecycleOwner) {
+            return (LifecycleOwner) context;
+        }
+        if (context instanceof ContextWrapper) {
+            return getLifecycleOwner(((ContextWrapper) context).getBaseContext());
+        }
+        return null;
     }
 
     /**

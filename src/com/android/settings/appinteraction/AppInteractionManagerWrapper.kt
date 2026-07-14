@@ -45,7 +45,8 @@ class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManager
                 return@withContext false
             }
 
-            return@withContext appInteractionManager?.validAgents?.contains(packageName) ?: false
+            return@withContext appInteractionManager?.agentPackageNames?.contains(packageName)
+                ?: false
         }
 
     override suspend fun isValidTarget(packageName: String): Boolean =
@@ -54,6 +55,6 @@ class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManager
                 return@withContext false
             }
 
-            return@withContext appInteractionManager?.validTargets?.contains(packageName) ?: false
+            return@withContext appInteractionManager?.getTargetAccessFlags(packageName) != null
         }
 }

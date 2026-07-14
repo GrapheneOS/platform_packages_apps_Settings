@@ -19,9 +19,14 @@ package com.android.settings.notification
 import android.app.Application
 import android.app.Flags
 import android.app.StatusBarManager
+import android.app.admin.DevicePolicyIdentifiers
 import android.app.admin.DevicePolicyManager
+import android.app.admin.DpcAuthority
+import android.app.admin.EnforcingAdmin
+import android.app.admin.PolicyEnforcementInfo
 import android.content.ComponentName
 import android.content.Context
+import android.content.ContextWrapper
 import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -62,13 +67,22 @@ class StatusBarSettingsSystemApiScreenTest {
 
     @Before
     fun setUp() {
-        context = ApplicationProvider.getApplicationContext<Context>()
+        val appContext = ApplicationProvider.getApplicationContext<Context>()
 
         // Agent Icon setup
         statusBarManager = mock(StatusBarManager::class.java)
         whenever(statusBarManager.isAgentTaskFeatureSupported()).thenReturn(true)
-        shadowOf(context as Application)
+        shadowOf(appContext as Application)
             .setSystemService(Context.STATUS_BAR_SERVICE, statusBarManager)
+
+        context =
+            object : ContextWrapper(appContext) {
+                override fun createContextAsUser(user: UserHandle, flags: Int): Context {
+                    return object : ContextWrapper(appContext) {
+                        override fun getUserId(): Int = user.identifier
+                    }
+                }
+            }
 
         // Battery Percentage (DPM) setup
         dpm = context.getSystemService(DevicePolicyManager::class.java)!!
@@ -203,9 +217,15 @@ class StatusBarSettingsSystemApiScreenTest {
     @EnableFlags(Flags.FLAG_STATUS_BAR_SETTINGS)
     fun get_batteryPercentage_restricted_throwsException() {
         val admin = ComponentName("com.android.settings", "FakeAdmin")
-        shadowDpm.setDeviceOwner(admin)
-        shadowDpm.setDeviceOwnerComponentOnAnyUser(admin)
-        shadowDpm.setDeviceOwnerUserId(UserHandle.myUserId())
+        val enforcingAdmin =
+            EnforcingAdmin(
+                admin.packageName,
+                DpcAuthority.DPC_AUTHORITY,
+                UserHandle.of(UserHandle.myUserId()),
+                admin,
+            )
+        val info = PolicyEnforcementInfo(listOf(enforcingAdmin))
+        shadowDpm.setPolicyEnforcementInfoForPolicy(DevicePolicyIdentifiers.LOCK_TASK_POLICY, info)
         dpm.setLockTaskFeatures(admin, 0) // Disable system info
 
         assertFailsWith<EnterpriseRestrictionException> { tester.get("battery_percentage") }
@@ -234,8 +254,8 @@ class StatusBarSettingsSystemApiScreenTest {
     @Test
     @EnableFlags(Flags.FLAG_STATUS_BAR_AGENT_ICON)
     fun getAgentIconPreference_statusBarManagerNull_throwsDisabledByDeviceConfigurationException() {
-        shadowOf(context as Application)
-            .setSystemService(Context.STATUS_BAR_SERVICE, null)
+        val app = ApplicationProvider.getApplicationContext<Application>()
+        shadowOf(app).setSystemService(Context.STATUS_BAR_SERVICE, null)
         assertThrows(DisabledByDeviceConfigurationException::class.java) {
             tester.get<Boolean>("status_bar_agent_icon")
         }

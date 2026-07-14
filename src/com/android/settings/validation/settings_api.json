@@ -4466,12 +4466,58 @@
       "get": {
         "permissions": [],
         "preconditions": [
+          "The device must not support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
       },
       "set": {
         "permissions": [],
         "preconditions": [
+          "The device must not support split show passwords settings.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      }
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "prefKey": "show_secrets_physical",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether password characters are shown briefly as you type them on a physical keyboard.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support split show passwords settings.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support split show passwords settings.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      }
+    },
+    {
+      "screenKey": "privacy_controls_screen",
+      "prefKey": "show_secrets_touch",
+      "type": "AnyBoolean",
+      "purpose": "Controls whether password characters are shown briefly as you type them on a touch screen.",
+      "parameters": [],
+      "sensitivity": "RequiresConfirmation",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support split show passwords settings.",
+          "There must be safety information made available for this screen from on-device safety sources."
+        ]
+      },
+      "set": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support split show passwords settings.",
           "There must be safety information made available for this screen from on-device safety sources."
         ]
       }

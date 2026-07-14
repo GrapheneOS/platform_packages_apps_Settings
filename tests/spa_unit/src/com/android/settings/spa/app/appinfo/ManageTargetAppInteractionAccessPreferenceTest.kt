@@ -80,7 +80,9 @@ class ManageTargetAppInteractionAccessPreferenceTest {
                 .startMocking()
         whenever(context.getSystemService(Context.APP_INTERACTION_SERVICE))
             .thenReturn(appInteractionManager)
-        doReturn(listOf(PACKAGE_NAME)).whenever(appInteractionManager).validTargets
+        doReturn(mapOf(PACKAGE_NAME to 0))
+            .whenever(appInteractionManager)
+            .getTargetAccessFlags(any())
         whenever(context.packageManager).thenReturn(packageManager)
         doReturn(false).whenever(packageManager).hasSystemFeature(any())
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
@@ -129,7 +131,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
     @Test
     @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_invalidTarget_flagEnabled() {
-        doReturn(emptyList<String>()).whenever(appInteractionManager).validTargets
+        doReturn(null).whenever(appInteractionManager).getTargetAccessFlags(any())
 
         setContent()
 

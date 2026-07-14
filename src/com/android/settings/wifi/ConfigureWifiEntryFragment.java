@@ -97,11 +97,18 @@ public class ConfigureWifiEntryFragment extends InstrumentedFragment implements 
     }
 
     @Override
+    public void onDestroyView() {
+        if (mUiController != null) {
+            mUiController.destroy();
+        }
+        super.onDestroyView();
+    }
+
+    @Override
     public void onDestroy() {
         if (mWorkerThread != null) {
             mWorkerThread.quit();
         }
-
         super.onDestroy();
     }
 
