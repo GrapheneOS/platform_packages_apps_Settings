@@ -113,6 +113,28 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"알림"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"기본적으로 오디오 출력은 개별 앱에 의해 결정됩니다."</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"시스템 설정 사용(기본)"</string>
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
+    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
+    <skip />
     <string name="bluetooth_device" msgid="2217973503732544291">"이름이 없는 블루투스 기기"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"검색 중"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"근처에 블루투스 기기가 없습니다."</string>
@@ -951,16 +973,6 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"세부 NFC 로깅은 개발용으로만 사용됩니다. 추가 NFC 데이터는 버그 신고에 포함되며, 여기에는 개인 정보가 포함될 수 있습니다. 이 설정을 변경하려면 기기를 다시 시작하세요."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"다시 시작"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"외부 디스플레이"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"내장 디스플레이"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"범용 커서"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"디스플레이 간에 마우스 이동"</string>
@@ -986,22 +998,14 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"연결된 디스플레이 없음"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"시작하려면 외부 디스플레이를 연결하거나 다른 케이블을 사용해 보세요."</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"옵션 더보기"</string>
-    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
-    <skip />
+    <string name="external_display_navbar_mode_title" msgid="152523998502158993">"탐색 메뉴"</string>
+    <string name="external_display_navbar_mode_summary" msgid="2119895144842032778">"모든 외부 디스플레이에 3버튼 탐색이 표시되는 시점 관리"</string>
+    <string name="external_display_navbar_mode_never" msgid="378055021130547894">"표시 안 함"</string>
+    <string name="external_display_navbar_mode_never_summary" msgid="3138926552920229725">"모든 외부 디스플레이에 탐색 버튼 표시 안 함"</string>
+    <string name="external_display_navbar_mode_always" msgid="8585496622077515701">"항상"</string>
+    <string name="external_display_navbar_mode_always_summary" msgid="436632930571395401">"모든 외부 디스플레이에 항상 탐색 버튼 표시"</string>
+    <string name="external_display_navbar_mode_auto" msgid="6881993176081000236">"자동"</string>
+    <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"트랙패드 및 내장 디스플레이 탐색 설정에 따라 표시"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"힌트 텍스트 반복 애니메이션 일시중지"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"길게 터치한 후 드래그하여 디스플레이 재정렬"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"탭하여 탐색 화살표 표시"</string>
@@ -1019,10 +1023,8 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"디스플레이: %1$s 아래로 이동됨"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"디스플레이: %1$s 왼쪽으로 이동됨"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"디스플레이: %1$s 오른쪽으로 이동됨"</string>
-    <!-- no translation found for down_arrow_expand (405887839835187596) -->
-    <skip />
-    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
-    <skip />
+    <string name="down_arrow_expand" msgid="405887839835187596">"설정 펼치기"</string>
+    <string name="up_arrow_collapse" msgid="8578456707115424738">"설정 접기"</string>
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"미러링"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"무선 디스플레이 사용"</string>
@@ -1541,8 +1543,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 보호"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"이 기기에서 SIM 카드를 제거해도 사용할 수 없도록 PIN으로 SIM 카드를 보호할 수 있습니다"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"이 기기에서 eSIM을 삭제할 수 없습니다"</string>
-    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="680509685772057073">"PIN으로 SIM 카드를 보호하면 다시 시작하거나, 초기화하거나, SIM을 제거할 때 잠깁니다. 기본적으로 기기를 잠금 해제하면 기기에서 SIM을 자동으로 잠금 해제합니다.\n\nPIN을 입력하여 SIM 카드를 수동으로 잠금 해제하도록 선택할 수도 있습니다. eSIM에도 수동 보호 기능을 사용할 수 있습니다.\n\nSIM이 잠겨 있어도 긴급 전화 기능을 이용할 수 있습니다."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM 잠금"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN 변경"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM 카드의 새 PIN 설정"</string>
@@ -1559,10 +1560,8 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"SIM 잠금을 사용 중지할 수 없음"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"SIM 잠금을 사용 설정할 수 없음"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"확인"</string>
-    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
-    <skip />
-    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
-    <skip />
+    <string name="sim_enter_continue" msgid="3152994480567589915">"계속"</string>
+    <string name="sim_enter_confirm" msgid="6088854153396631919">"확인"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"취소"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"비밀번호 관리자에 PIN을 저장합니다"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM 보호 설정"</string>
@@ -1583,11 +1582,9 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"SIM PIN을 Android에서 관리함"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"휴대전화를 사용하려면 PIN 필요"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"자동 SIM 보호를 사용하려면 잠금 화면을 설정해야 하며, 현재는 수동으로만 설정할 수 있습니다."</string>
-    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"SIM 보호를 사용 설정하려면 PIN 입력"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"계속하려면 현재 SIM PIN을 입력하세요."</string>
-    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"PIN을 입력하여 SIM 보호 사용 중지"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"이동통신사 기본값 사용"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"SIM 보호 모드 선택"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"수동 잠금 해제"</string>
@@ -1597,17 +1594,12 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"새 SIM PIN 설정"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN은 4~8자리 숫자여야 합니다."</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"SIM PIN 다시 입력"</string>
-    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
-    <skip />
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN이 일치하지 않음"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}other{잘못된 PIN입니다. 시도 횟수가 #회 남았습니다.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
-    <skip />
-    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
-    <skip />
-    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
-    <skip />
-    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"SIM PIN을 입력하세요"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"새 SIM PIN을 입력하세요"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"새 SIM PIN을 다시 입력하세요"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"현재 SIM PIN을 입력하세요"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"첫 번째 SIM 카드 슬롯"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"두 번째 SIM 카드 슬롯"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"SIM PIN이 이전 PIN으로 재설정됨"</string>
@@ -2525,7 +2517,7 @@
     <string name="accessibility_magnification_cursor_following_continuous" msgid="1119319218662522794">"마우스 움직임에 따라 계속 화면이 이동합니다."</string>
     <string name="accessibility_magnification_cursor_following_center" msgid="3504798009192014460">"마우스를 화면 중앙에 유지한 상태로 화면 움직이기"</string>
     <string name="accessibility_magnification_cursor_following_edge" msgid="8675207762416655758">"마우스로 화면 가장자리를 터치할 경우 화면 움직이기"</string>
-    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"전체 화면으로 확대해서 사용 시 마우스 움직임에 따라 연속으로 화면을 움직입니다"</string>
+    <string name="accessibility_magnification_cursor_following_continuous_full_screen" msgid="1591218331856433133">"전체 화면으로 확대해서 사용 시 마우스 움직임에 따라 화면도 계속 움직입니다."</string>
     <string name="accessibility_magnification_cursor_following_center_full_screen" msgid="3538627346302616503">"전체 화면으로 확대해서 사용 시 마우스를 화면 중앙에 유지한 상태로 화면을 움직입니다"</string>
     <string name="accessibility_magnification_cursor_following_edge_full_screen" msgid="1917891800108847319">"전체 화면으로 확대해서 사용 시 마우스로 화면 가장자리를 터치하면 화면을 움직입니다"</string>
     <string name="accessibility_screen_magnification_follow_typing_title" msgid="494025442124701045">"입력 따라가기"</string>
@@ -2808,7 +2800,7 @@
     <string name="accessibility_shortcut_type_hardware" msgid="4834144210432451916">"볼륨 키를 길게 누르세요."</string>
     <string name="accessibility_shortcut_type_triple_tap" msgid="7717524216825494543">"세 번 탭하세요."</string>
     <string name="accessibility_shortcut_edit_screen_title" msgid="4494142067760961499">"접근성 바로가기 수정"</string>
-    <string name="accessibility_shortcut_edit_screen_prompt" msgid="5966054283114856682">"%1$s의 단축키를 선택하세요"</string>
+    <string name="accessibility_shortcut_edit_screen_prompt" msgid="5966054283114856682">"%1$s의 바로가기를 선택하세요"</string>
     <string name="a11y_button_shortcut_unassigned_setting_unavailable_summary" msgid="8268632664568192689">"이 기능을 사용하려면 접근성 기능 페이지에서 접근성 버튼 바로가기를 사용 설정하세요."</string>
     <string name="a11y_volume_keys_shortcut_unassigned_setting_unavailable_summary" msgid="2232737783140069174">"이 기능을 사용하려면 접근성 기능 페이지에서 볼륨 키 바로가기를 사용 설정하세요."</string>
     <string name="accessibility_hearingaid_instruction_continue_button" msgid="3367260988024430722">"계속"</string>
@@ -2870,10 +2862,8 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"색각 이상이 있는 사용자를 위해 색상 표시 방식을 조정합니다"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"보정 유형"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"색상 보정은 다양한 색조를 구별할 수 있도록 화면 색상을 수정합니다. 이 기능은 색각 이상이 있는 사용자를 위해 설계되었으며 범용 디스플레이 개선을 위한 것이 아닙니다."</string>
-    <!-- no translation found for color_correction_preview_photo_title (4173292346780437725) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_map_title (7116748930246716317) -->
-    <skip />
+    <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"샘플 사진"</string>
+    <string name="color_correction_preview_map_title" msgid="7116748930246716317">"샘플 지도"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"이메일 샘플"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"좋은 아침입니다! 프로젝트의 &lt;a href=&gt;공유 문서&lt;/a&gt;입니다. 빨간색으로 표시된 &lt;font color=red&gt;긴급 항목&lt;/font&gt;과 녹색으로 표시된 &lt;font color=green&gt;완료 항목&lt;/font&gt;을 검토해 주세요."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"적녹색약, 녹색약"</string>
@@ -4491,7 +4481,7 @@
     <string name="zen_mode_action_enable" msgid="1161480633223176531">"사용"</string>
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"규칙적인 일정을 따르는 모드를 설정합니다."</string>
     <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"캘린더 일정 및 초대 응답을 동기화하는 모드를 설정합니다."</string>
-    <string name="zen_mode_blurb_bedtime" msgid="6155075956151013457">"마음이 차분해지는 수면 루틴을 설계합니다. 알람을 설정하고, 화면을 어둡게 하고, 알림을 차단합니다."</string>
+    <string name="zen_mode_blurb_bedtime" msgid="6155075956151013457">"마음이 차분해지는 수면 루틴을 설계해 보세요. 알람을 설정하고, 화면을 어둡게 하고, 알림을 차단하세요."</string>
     <string name="zen_mode_blurb_driving" msgid="1316054379000667305">"도로에서의 안전을 위해 방해 요소 없이 운전에 집중하세요."</string>
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"기기의 방해 요소를 차단하여 집중력을 높입니다."</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"조용한 환경을 위해 모든 방해 요소를 제거합니다."</string>
@@ -4547,13 +4537,13 @@
     <string name="binary_transparency_title" msgid="3431998402074002481">"Android OS 확인"</string>
     <string name="binary_transparency_summary" msgid="4266308932196309959">"기기 빌드 번호 및 빌드 상태의 보안 확인"</string>
     <string name="keywords_binary_transparency" msgid="666546412238634712">"인증, 투명성, 바이너리, 보안, 빌드"</string>
-    <string name="abt_about_app" msgid="3992467552225931416">"Android OS 확인은 기기가 공식적이고 안전한 Android 버전을 실행 중인지 확인합니다.\n\n보안을 강화하려면 신뢰할 수 있는 보조 기기를 사용하여 독립적인 확인을 수행할 수 있습니다."</string>
+    <string name="abt_about_app" msgid="3992467552225931416">"Android OS 확인은 기기가 안전한 공식 Android 버전을 실행 중인지 확인합니다.\n\n보안을 강화하기 위해, 신뢰할 수 있는 다른 기기를 사용하여 추가 확인 작업을 진행할 수 있습니다."</string>
     <string name="abt_device_no_information_available" msgid="5375777991381545858">"사용할 수 있는 정보가 없습니다."</string>
     <string name="abt_official_certified_android_build_title" msgid="5827010316508799430">"Play 프로텍트 인증"</string>
     <string name="abt_official_certified_android_build_summary_positive" msgid="4607957072788960159">"인증됨"</string>
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"인증되지 않음"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"이 기기는 Android 호환성 테스트를 통과했으며 Google 및 Play 스토어의 앱을 안전하게 실행할 수 있습니다.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"기기가 Play 프로텍트 인증되어 있지 않으며 보안 위협으로부터 보호되지 않을 수 있습니다.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
+    <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"기기가 Play 프로텍트 인증을 받지 않았으며 보안 위협으로부터 보호되지 않을 수 있습니다.\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"Play 프로텍트 인증에 대해 자세히 알아보기"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"빌드 번호"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"널리 배포됨"</string>
@@ -4579,27 +4569,27 @@
     <string name="abt_boot_state_learn_more" msgid="830110524053726258">"부팅 상태에 대해 자세히 알아보기"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"다른 기기로 확인"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"자체 검사 부팅 해시"</string>
-    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"신뢰할 수 있는 다른 기기를 사용하여 Android 버전이 정품인지 재확인할 수 있습니다"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"신뢰할 수 있는 다른 기기를 사용하여 Android 버전이 공식 버전인지 다시 한번 확인할 수 있습니다"</string>
     <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"연결할 수 없음"</string>
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"Wi-Fi 또는 모바일 네트워크를 확인한 후 다시 시도하세요"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"기기를 인증할 수 없음"</string>
     <string name="abt_error_dialog_device_failure" msgid="6084749532365038419">"나중에 다시 시도해 보세요. 문제가 계속되면 기기 제조업체에 문의하세요"</string>
     <string name="abt_banner_no_issues_detected" msgid="3876184793838547031">"감지된 문제 없음"</string>
     <string name="abt_banner_risks_detected_title" msgid="5308982195790345788">"위험 감지됨"</string>
-    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"유해한 소프트웨어로부터의 보호를 약화시킬 수 있는 문제가 있습니다"</string>
+    <string name="abt_banner_risks_detected_summary" msgid="3303337079198354631">"유해한 소프트웨어에 대한 보호 수준을 저하시킬 수 있는 문제가 있습니다"</string>
     <string name="abt_banner_positive_button_text" msgid="4269885647449783608">"위험 검토"</string>
     <string name="abt_verify_what_you_need_title" msgid="7554819279301572890">"필요한 항목"</string>
     <string name="abt_verify_another_device_item_title" msgid="8106501528927899445">"브라우저가 있는 다른 기기"</string>
     <string name="abt_verify_another_device_item_desc" msgid="1906966748376066084">"신뢰할 수 있는 컴퓨터, 태블릿 또는 휴대전화를 사용하세요."</string>
-    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"다른 기기에서 다음 화면에 표시된 URL로 이동합니다."</string>
+    <string name="abt_verify_how_it_works_step_1" msgid="619582762402998519">"다른 기기에서 다음 화면에 표시되는 URL로 이동합니다."</string>
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"이 기기를 사용하여 다른 기기에 표시된 QR 코드를 스캔합니다."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"두 화면의 정보가 동일한지 확인합니다."</string>
-    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"인증 시작"</string>
+    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"시작하기"</string>
     <string name="abt_verify_step2_title" msgid="4720092395808221954">"다른 기기에서 이 웹 주소로 이동하세요"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"다른 기기를 사용하여 이 QR 코드를 스캔하거나 아래 웹 주소를 입력하세요. 안내에 따라 단계를 완료한 후 여기로 돌아와 계속 진행하세요"</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"웹 주소가 올바른지 확인하세요."</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"다른 기기에서 QR 코드를 스캔하세요"</string>
-    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"이렇게 하면 다른 기기에서 확인할 수 있도록 기기의 고유 정보(식별자라고 함)가 전송됩니다"</string>
+    <string name="abt_verify_step3_subtitle" msgid="5741400315417369405">"그러면 이 기기의 고유 정보(식별자)가 전송되어 다른 기기에서 확인할 수 있습니다"</string>
     <string name="abt_verify_step4_subtitle" msgid="7996558028539263528">"기기 정보를 전송하는 중…"</string>
     <string name="abt_verify_step4_desc" msgid="7217059002475749516">"몇 분 정도 걸릴 수 있습니다"</string>
     <string name="abt_verify_step5_title" msgid="4209086122992188715">"인증 완료"</string>
@@ -4829,7 +4819,7 @@
     <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 기본 디지털 어시스턴트로 설정되면 작업을 완료할 수 있도록 돕기 위해 사용자가 허용한 앱의 화면 콘텐츠를 보고 상호작용할 수 있습니다"</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"권한에서 &lt;strong&gt;항상 허용&lt;/strong&gt;을 선택한 앱이 여기에 표시됩니다. &lt;strong&gt;이번만 허용&lt;/strong&gt;을 선택했거나 허용하지 않은 앱은 표시되지 않습니다."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"이 화면에서 앱을 삭제해도 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결된 앱과 상호작용할 수 있습니다."</string>
-    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"앱에 대해 &lt;strong&gt;항상 확인&lt;/strong&gt; 또는 &lt;strong&gt;허용 안함&lt;/strong&gt;을 선택하더라도 해당 앱이 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결되어 있다면 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 앱과 계속 상호작용할 수 있습니다."</string>
+    <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"앱에 대해 &lt;strong&gt;항상 확인&lt;/strong&gt; 또는 &lt;strong&gt;허용 안함&lt;/strong&gt;을 선택하더라도 해당 앱이 다른 방식으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결된 상태라면 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 해당 앱과 계속 상호작용할 수도 있습니다."</string>
     <string name="computer_control_automation_automatable_app_list_header" msgid="1918303040236651331">"허용한 앱"</string>
     <string name="computer_control_automation_target_list_of_agent_empty_title" msgid="3366853103719143808">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> 앱이 화면 자동화를 사용하도록 사용자가 허용한 앱이 아직 없습니다."</string>
     <string name="computer_control_automation_footer_requirement" msgid="3058497842878431129">"기본 디지털 어시스턴트로 설정한 앱만 화면 자동화를 사용할 수 있습니다."</string>
@@ -4846,7 +4836,7 @@
     <string name="computer_control_automation_always_allow" msgid="6862319012006718706">"항상 허용"</string>
     <string name="computer_control_automation_dont_allow" msgid="5870733328332108204">"허용 안함"</string>
     <string name="computer_control_automation_target_app_sub_heading" msgid="3080405068213957107">"<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>에서 화면 자동화를 사용하려고 합니다"</string>
-    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"<xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>에서 사용자가 작업을 완료할 수 있도록 돕기 위해 <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>의 화면 콘텐츠를 보고 상호작용하도록 허용하세요"</string>
+    <string name="computer_control_automation_target_app_content_heading" msgid="626081962746129185">"사용자의 작업 완료를 돕기 위해 <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g>에서 <xliff:g id="TARGET_APP_NAME">%2$s</xliff:g>의 화면 콘텐츠를 보고 상호작용하도록 허용하세요"</string>
     <string name="computer_control_automation_target_app_footer_summary" msgid="3054966494571441743">"&lt;strong&gt;항상 확인&lt;/strong&gt; 또는 &lt;strong&gt;허용 안함&lt;/strong&gt;을 선택하더라도 해당 앱이 다른 방법으로 <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g>에 연결되어 있다면 <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g>에서 앱과 계속 상호작용할 수 있습니다."</string>
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{항상 허용되는 앱 1개}other{항상 허용되는 앱 #개}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{앱 1개 허용됨}other{앱 #개 허용됨}}"</string>
@@ -6551,12 +6541,47 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"앱 잠금은 생체 인식 데이터 또는 화면 잠금으로 앱을 보호합니다."</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"앱 잠금 설정"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"SIM 보안"</string>
-    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
-    <skip />
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"이 기기에서 SIM을 분리했을 때 PIN을 입력해야 SIM이 잠금 해제되도록 설정하여 SIM을 보호하세요."</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"뒤로, 홈, 최근 항목"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"최근 항목, 홈, 뒤로"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"자동 잠금 해제를 사용할 수 없음"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"자동 잠금 해제를 통해 SIM을 보호하려면 화면 잠금이 필요합니다. 수동 잠금 해제를 사용하여 SIM을 보호할 수 있습니다."</string>
+    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <skip />
+    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <skip />
+    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <skip />
+    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <skip />
+    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <skip />
+    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <skip />
+    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <skip />
+    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <skip />
+    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <skip />
+    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <skip />
+    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <skip />
+    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <skip />
+    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <skip />
+    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <skip />
     <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
     <skip />
     <!-- no translation found for associated_device_title (4751352027024582910) -->
@@ -6570,5 +6595,7 @@
     <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
     <skip />
     <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
+    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
     <skip />
 </resources>
