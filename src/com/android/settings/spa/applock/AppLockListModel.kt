@@ -18,10 +18,12 @@ package com.android.settings.spa.applock
 
 import android.content.Context
 import android.content.pm.ApplicationInfo
+import android.util.Log
 import androidx.compose.runtime.Composable
 import com.android.internal.app.AppLockActivity
 import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
+import com.android.settings.safetycenter.ui.applock.AppLockResultHelper
 import com.android.settings.spa.applock.SpinnerItem.Companion.toSpinnerItem
 import com.android.settings.spa.livedata.observeAsCallback
 import com.android.settingslib.spa.widget.ui.SpinnerOption
@@ -46,6 +48,7 @@ import kotlinx.coroutines.flow.map
  */
 data class AppLockRecord(
     override val app: ApplicationInfo,
+    val label: String,
     val controller: AppLockController,
     val lastTimeUsed: Long,
     val isAppLockEnabledInitially: Boolean = app.isAppLockEnabled,
@@ -86,8 +89,10 @@ class AppLockListModel(
         repository.getRecentAppsFlow(userIdFlow).combine(appListFlow) { recentApps, appList ->
             appList.mapNotNull { app ->
                 if (app.isAppLockSupported) {
+                    val label = app.loadLabel(context.packageManager).toString()
                     AppLockRecord(
                         app = app,
+                        label = label,
                         controller = AppLockController(repository, app),
                         lastTimeUsed = recentApps[app.packageName] ?: 0L,
                     )
@@ -168,13 +173,26 @@ class AppLockListModel(
                     if (reviewType != AppLockPermissionReviewActivity.REVIEW_TYPE_INVALID) {
                         launchAppPermissionReview(record, reviewType)
                     } else {
-                        record.controller.setEnabled(true)
+                        val success = record.controller.setEnabled(enabled = true)
+                        if (!success) {
+                            AppLockResultHelper.showEnablementFailureToast(context, label)
+                        }
                     }
                 } else {
-                    record.controller.setEnabled(false)
+                    val success = record.controller.setEnabled(false)
+                    if (!success) {
+                        // A failed disablement of App Lock is not reported, as this state is
+                        // considered impossible and indicates an implementation error.
+                        Log.w(TAG, "Failed to disable App Lock for ${record.app.packageName}, which"
+                                + " should not be possible.")
+                    }
                 }
             },
         )
+    }
+
+    companion object {
+        private const val TAG = "AppLockListModel"
     }
 }
 

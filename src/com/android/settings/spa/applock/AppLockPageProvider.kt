@@ -22,6 +22,7 @@ import android.content.Context
 import android.content.ContextWrapper
 import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricPrompt
+import android.os.Build
 import android.os.Bundle
 import android.os.CancellationSignal
 import android.util.Log
@@ -54,6 +55,8 @@ import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
 import com.android.settings.safetycenter.ui.applock.AppLockAuthHelper
 import com.android.settings.safetycenter.ui.applock.AppLockPreferenceController
+import com.android.settings.safetycenter.ui.applock.AppLockResultHelper
+import com.android.settings.safetycenter.ui.applock.PendingAppLockEnablement
 import com.android.settingslib.spa.framework.common.SettingsPageProvider
 import com.android.settingslib.spaprivileged.template.app.AppListPage
 import kotlin.coroutines.resume
@@ -116,14 +119,14 @@ fun AppLockListPage() {
             if (event == Lifecycle.Event.ON_START) {
                 val secure = keyguardManager?.isDeviceSecure(context.userId) ?: false
                 if (!secure) {
-                    Log.d(TAG_LIST_PAGE, "Device is insecure, finishing SPA page")
+                    logDebugListPage("Device is insecure, finishing SPA page")
                     activity?.finish()
                 }
             }
             if (event == Lifecycle.Event.ON_STOP) {
                 if (activity != null && !activity.isChangingConfigurations) {
                     if (!activity.isFinishing) {
-                        Log.d(TAG_LIST_PAGE, "ON_STOP: resetting auth (navigated away)")
+                        logDebugListPage("ON_STOP: resetting auth (navigated away)")
                         AppLockAuthTracker.isAuthed = false
                     }
                 }
@@ -178,7 +181,9 @@ private fun rememberAppLockListModel(
     context: Context,
     repository: AppLockRepository,
 ): AppLockListModel {
-    var pendingPackageToEnableAppLock by rememberSaveable { mutableStateOf<String?>(null) }
+    var pendingAppLockEnablement by rememberSaveable {
+        mutableStateOf<PendingAppLockEnablement?>(null)
+    }
     var pendingRecordToEnableAppLock by remember { mutableStateOf<AppLockRecord?>(null) }
 
     val launcher =
@@ -195,23 +200,34 @@ private fun rememberAppLockListModel(
                 // using the persisted package name.
                 val record = pendingRecordToEnableAppLock
                 if (record != null) {
-                    record.controller.setEnabled(true)
+                    val success = record.controller.setEnabled(enabled = true)
+                    if (!success) {
+                        AppLockResultHelper.showEnablementFailureToast(context, record.label)
+                    }
                 } else {
-                    pendingPackageToEnableAppLock?.let { pkgName ->
-                        context.packageManager.setPackageAppLockEnabled(
-                            pkgName,
-                            /* enabled = */ true,
-                        )
+                    pendingAppLockEnablement?.let { pending ->
+                        val success =
+                            context.packageManager.setPackageAppLockEnabled(
+                                pending.packageName,
+                                /* enabled= */ true,
+                            )
+                        if (!success) {
+                            AppLockResultHelper.showEnablementFailureToast(
+                                context,
+                                pending.packageLabel,
+                            )
+                        }
                     }
                 }
             }
-            pendingPackageToEnableAppLock = null
+            pendingAppLockEnablement = null
             pendingRecordToEnableAppLock = null
         }
 
     return remember(context, repository, launcher) {
         AppLockListModel(context, repository) { record, reviewType ->
-            pendingPackageToEnableAppLock = record.app.packageName
+            pendingAppLockEnablement =
+                PendingAppLockEnablement(record.app.packageName, record.label)
             pendingRecordToEnableAppLock = record
             val intent =
                 AppLockPermissionReviewActivity.createIntent(
@@ -252,7 +268,7 @@ private fun AppLockAuthScreen() {
     LaunchedEffect(triggerAuthCount) {
         if (triggerAuthCount == 0 || activity == null) return@LaunchedEffect
 
-        Log.d(TAG_AUTH_SCREEN, "Triggering auth (triggerCount=$triggerAuthCount)")
+        logDebugAuthScreen("Triggering auth (triggerCount=$triggerAuthCount)")
         val cancellationSignal = CancellationSignal()
         val result = suspendCancellableCoroutine { continuation ->
             val callback =
@@ -266,7 +282,7 @@ private fun AppLockAuthScreen() {
                     }
 
                     override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
-                        Log.d(TAG_AUTH_SCREEN, "onAuthenticationError: $errorCode ($errString)")
+                        logDebugAuthScreen("onAuthenticationError: $errorCode ($errString)")
                         if (continuation.isActive) {
                             if (errorCode == BiometricPrompt.BIOMETRIC_ERROR_CANCELED) {
                                 continuation.resume(AuthResult.SYSTEM_CANCELLED)
@@ -313,4 +329,16 @@ private fun Context.findActivity(): Activity? {
         context = context.baseContext
     }
     return null
+}
+
+private fun logDebugListPage(msg: String) {
+    if (Build.isDebuggable() && Log.isLoggable(TAG_LIST_PAGE, Log.DEBUG)) {
+        Log.d(TAG_LIST_PAGE, msg)
+    }
+}
+
+private fun logDebugAuthScreen(msg: String) {
+    if (Build.isDebuggable() && Log.isLoggable(TAG_AUTH_SCREEN, Log.DEBUG)) {
+        Log.d(TAG_AUTH_SCREEN, msg)
+    }
 }
