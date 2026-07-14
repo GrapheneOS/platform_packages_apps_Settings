@@ -1040,6 +1040,9 @@ public class UserSettings extends SettingsPreferenceFragment
                     this::startActivityForResult,
                     canCreateAdminUser(),
                     canEditUserInfo(),
+                    userType == USER_TYPE_RESTRICTED_PROFILE
+                            ? UserManager.USER_TYPE_FULL_RESTRICTED
+                            : UserManager.USER_TYPE_FULL_SECONDARY,
                     (userName, userIcon, iconPath, isAdmin) -> {
                         mPendingUserIcon = userIcon;
                         mPendingUserName = userName;
