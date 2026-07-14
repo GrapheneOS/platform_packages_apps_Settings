@@ -695,6 +695,8 @@ public class Settings extends SettingsActivity {
     public static class NotificationHighlightsActivity extends SettingsActivity { /* empty */ }
 
     public static class AudioStreamsDashboardActivity extends SettingsActivity { /* empty */ }
+    public static class AudioStreamsQrScanActivity extends SettingsActivity { /* empty */ }
+    public static class AudioStreamDetailActivity extends SettingsActivity { /* empty */ }
 
     /** Activity for Adaptive Connectivity Settings. */
     public static class AdaptiveConnectivitySettingsActivity extends CatalystSettingsActivity {
