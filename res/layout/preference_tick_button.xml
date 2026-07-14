@@ -13,12 +13,14 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<ImageView
+<RadioButton
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/check_icon"
-    android:src="@drawable/ic_check_24dp"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
+    android:id="@+id/tick_button"
+    android:button="@drawable/ic_check_24dp"
+    android:background="@null"
+    android:layout_width="24dp"
+    android:layout_height="24dp"
     android:layout_centerVertical="true"
     android:layout_marginHorizontal="16dp"
-    android:importantForAccessibility="no"/>
+    android:focusable="false"
+    android:clickable="false"/>
