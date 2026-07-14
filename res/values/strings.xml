@@ -16298,7 +16298,7 @@
     <string name="auracast_mic_end_btn">End</string>
     <!-- Label for the button to mute the microphone during a Voicecast broadcast [CHAR LIMIT=20] -->
     <string name="auracast_mic_mute_btn">Mute</string>
-    <!-- Label for the button to unmute the microphone during a Voicecast broadcast [CHAR LIMIT=20] -->
+    <!-- Label for the button to unmute the microphone during a Voicecast broadcast [CHAR LIMIT=30] -->
     <string name="auracast_mic_unmute_btn">Unmute</string>
     <!-- Description for the button that toggles password visibility [CHAR LIMIT=NONE] -->
     <string name="auracast_mic_show_password">Show password</string>
