@@ -113,12 +113,13 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
         switch (request) {
             case ActionRequest.PromptBiometrics promptBiometrics -> showAuthenticationDialog();
             case ActionRequest.ShowPinDialog showPinDialog ->
-                    showPinEntryDialog(getEnterCurrentPinDialog(mRequestKey));
+                    showPinEntryDialog(EnterSimPinDialogFragment.newEnterCurrentPin(mRequestKey));
             case ActionRequest.ShowInvalidPinFormatDialog showInvalidPinFormatDialog ->
-                    showPinEntryDialog(getEnterCurrentPinWithHintDialog(mRequestKey));
+                    showPinEntryDialog(
+                            EnterSimPinDialogFragment.newEnterCurrentPinWithHint(mRequestKey));
             case ActionRequest.ShowIncorrectPinDialog incorrectPinReq ->
                     showPinEntryDialog(
-                            getEnterCurrentPinDialog(
+                            EnterSimPinDialogFragment.newEnterCurrentPin(
                                     incorrectPinReq.getAttemptsRemaining(), mRequestKey));
             case ActionRequest.ShowGeneratedPin generatedReq ->
                     showGeneratedPinDialog(generatedReq.getGeneratedPin());
@@ -126,24 +127,11 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
         }
     }
 
-    protected EnterSimPinDialogFragment getEnterCurrentPinDialog(String requestKey) {
-        return EnterSimPinDialogFragment.newEnterCurrentPin(requestKey);
-    }
-
-    protected EnterSimPinDialogFragment getEnterCurrentPinWithHintDialog(String requestKey) {
-        return EnterSimPinDialogFragment.newEnterCurrentPinWithHint(requestKey);
-    }
-
-    protected EnterSimPinDialogFragment getEnterCurrentPinDialog(
-            int attemptsRemaining, String requestKey) {
-        return EnterSimPinDialogFragment.newEnterCurrentPin(attemptsRemaining, requestKey);
-    }
-
     private void showGeneratedPinDialog(@Nullable String generatedPin) {
         if (mFragment != null && generatedPin != null) {
             String title = mContext.getString(R.string.sim_display_platform_managed_pin);
-            String message =
-                    mContext.getString(R.string.sim_platform_managed_pin_value, generatedPin);
+            String message = mContext.getString(
+                    R.string.sim_platform_managed_pin_value, generatedPin);
             DisplaySimPinDialogFragment df =
                     DisplaySimPinDialogFragment.newInstance(title, message, generatedPin, mSubId);
             df.showNow(mFragment.getChildFragmentManager(), "PinShow");
