@@ -29,6 +29,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
 import androidx.lifecycle.AndroidViewModel;
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
@@ -114,6 +115,16 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         mTelephonyManager = application.getSystemService(TelephonyManager.class);
     }
 
+    @VisibleForTesting
+    public SimProtectionModeViewModel(
+            @NonNull Application application,
+            @NonNull AutoManagedSimPinHelper helper,
+            @NonNull TelephonyManager telephonyManager) {
+        super(application);
+        mHelper = helper;
+        mTelephonyManager = telephonyManager;
+    }
+
     /**
      * Gets the LiveData stream for requesting UI actions (Dialogs, Biometrics).
      *
@@ -169,9 +180,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
 
         mSubId = subId;
         mActiveFlow = ActiveFlow.ENABLING_AUTOMATIC;
-        mUiActionRequest.setValue(
-                new RoutedSimPinViewModelEvent<>(
-                        mActiveFlow, new ActionRequest.PromptBiometrics()));
+        enrollToAutoPinManagementWithPresetCheck();
     }
 
     private class CheckPinEntryAttemptsCallback implements FutureCallback<Boolean> {
@@ -207,32 +216,34 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                 new RoutedSimPinViewModelEvent<>(mActiveFlow, new ActionRequest.ShowPinDialog()));
     }
 
+    private void enrollToAutoPinManagementWithPresetCheck() {
+        mHelper.getCarrierPresetSimPin(
+                mSubId,
+                getApplication().getMainExecutor(),
+                new Consumer<String>() {
+                    @Override
+                    public void accept(@Nullable String defaultPin) {
+                        if (TextUtils.isEmpty(defaultPin)) {
+                            // No default PIN - show dialog.
+                            Log.d(TAG, "No default PIN, asking user.");
+                            requestShowPinDialog();
+                        } else {
+                            // Default PIN not empty - see if we can use it.
+                            ListenableFuture<Boolean> future =
+                                    mHelper.isNumberOfPinEntryAttemptsBelowMinimum(mSubId);
+                            Futures.addCallback(
+                                    future,
+                                    new CheckPinEntryAttemptsCallback(defaultPin),
+                                    getApplication().getMainExecutor());
+                        }
+                    }
+                });
+    }
+
     /** Responds to a successful biometric authentication from the UI layer. */
     public void handleAuthenticationSuccess() {
         if (mActiveFlow == ActiveFlow.ENABLING_MANUAL) {
             unenrollFromAutomaticPinManagement();
-        } else if (mActiveFlow == ActiveFlow.ENABLING_AUTOMATIC) {
-            mHelper.getCarrierPresetSimPin(
-                    mSubId,
-                    getApplication().getMainExecutor(),
-                    new Consumer<String>() {
-                        @Override
-                        public void accept(String defaultPin) {
-                            if (TextUtils.isEmpty(defaultPin)) {
-                                // No default PIN - show dialog.
-                                Log.d(TAG, "No default PIN, asking user.");
-                                requestShowPinDialog();
-                            } else {
-                                // Default PIN not empty - see if we can use it.
-                                ListenableFuture<Boolean> future =
-                                        mHelper.isNumberOfPinEntryAttemptsBelowMinimum(mSubId);
-                                Futures.addCallback(
-                                        future,
-                                        new CheckPinEntryAttemptsCallback(defaultPin),
-                                        getApplication().getMainExecutor());
-                            }
-                        }
-                    });
         }
     }
 

@@ -413,7 +413,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
         android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
-    public void toggleState_enableAutoPin_authenticatesAndEnrolls_success() {
+    public void toggleState_enableAutoPin_enrolls_success() {
         mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
         CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
 
@@ -426,10 +426,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     assertMainToggle(fragment, /* expectedState= */ false);
 
                     setMainToggle(fragment, /* newState= */ true);
-
-                    // Simulate biometric success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
 
                     // Verify intermediate PIN entry opens
                     onView(withText(R.string.provide_current_sim_pin_title))
@@ -476,10 +472,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
                     setMainToggle(fragment, /* newState= */ true);
 
-                    // Simulate biometric success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
-
                     // Assert generated pin dialog shows immediately (no PIN entry needed)
                     onView(withText(R.string.sim_display_platform_managed_pin))
                             .inRoot(isDialog())
@@ -515,10 +507,6 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     assertMainToggle(fragment, /* expectedState= */ false);
 
                     setMainToggle(fragment, /* newState= */ true);
-
-                    // Simulate biometric success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
 
                     // Falls back to PIN dialog
                     onView(withText(R.string.provide_current_sim_pin_title))
