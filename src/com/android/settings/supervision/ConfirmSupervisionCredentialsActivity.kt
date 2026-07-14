@@ -82,6 +82,7 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
 
     private lateinit var mSupervisingUser: UserHandle
     @VisibleForTesting var mProfileStarted = false
+    @VisibleForTesting var mCancellationSignal: CancellationSignal? = null
     private var mBiometricPromptShown = false
     private var mUserStateChangeReceiverRegistered = false
     private lateinit var mApprovalMethods: List<ResolveInfo>
@@ -312,6 +313,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
     @VisibleForTesting
     public override fun onDestroy() {
         super.onDestroy()
+        if (Flags.fixSupervisionBiometricPromptCrash()) {
+            // Ensure the prompt does not outlive the activity.
+            mCancellationSignal?.cancel()
+        }
         if (mUserStateChangeReceiverRegistered) {
             unregisterReceiver(userStateChangeReceiver)
         }
@@ -331,9 +336,13 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
 
     @RequiresPermission(allOf = [USE_BIOMETRIC_INTERNAL, SET_BIOMETRIC_DIALOG_ADVANCED])
     fun showBiometricPrompt(userId: Int) {
+        if (Flags.fixSupervisionBiometricPromptCrash()) {
+            mCancellationSignal = CancellationSignal()
+        }
         getBiometricPrompt()
             .authenticateUser(
-                CancellationSignal(),
+                if (Flags.fixSupervisionBiometricPromptCrash()) mCancellationSignal!!
+                else CancellationSignal(),
                 ContextCompat.getMainExecutor(this),
                 mAuthenticationCallback,
                 userId,
@@ -371,10 +380,9 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                 val activityInfo = resolveInfo.activityInfo
                 val componentName = ComponentName(activityInfo.packageName, activityInfo.name)
 
-                val listener =
-                    DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                        onApprovalMethodsClicked(componentName)
-                    }
+                val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                    onApprovalMethodsClicked(componentName)
+                }
                 // TODO(b/454404010): Use icon from resolveInfo once the arbitrary icon is
                 // supported.
                 builder.addFallbackOption(
@@ -395,10 +403,9 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             }
 
         if (supportSupervisionRecovery) {
-            val listener =
-                DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
-                    onForgotPinFallbackClicked()
-                }
+            val listener = DialogInterface.OnClickListener { _: DialogInterface?, _: Int ->
+                onForgotPinFallbackClicked()
+            }
 
             builder.addFallbackOption(
                 getString(R.string.supervision_auth_prompt_forgot_pin_button_label),
@@ -413,6 +420,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
 
     @VisibleForTesting
     fun onApprovalMethodsClicked(componentName: ComponentName) {
+        if (Flags.fixSupervisionBiometricPromptCrash() && (isFinishing || isDestroyed)) {
+            return
+        }
+
         val intent =
             Intent(ACTION_CONFIRM_SUPERVISION_APPROVAL)
                 .setComponent(componentName)
@@ -422,6 +433,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
 
     @VisibleForTesting
     fun onForgotPinFallbackClicked() {
+        if (Flags.fixSupervisionBiometricPromptCrash() && (isFinishing || isDestroyed)) {
+            return
+        }
+
         val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
         metricsFeatureProvider.action(
             this,
