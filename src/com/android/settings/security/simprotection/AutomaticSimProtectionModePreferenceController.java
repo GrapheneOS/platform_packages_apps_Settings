@@ -82,6 +82,23 @@ public class AutomaticSimProtectionModePreferenceController
         return mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(mSubId);
     }
 
+    @Override
+    protected EnterSimPinDialogFragment getEnterCurrentPinDialog(String requestKey) {
+        return EnterSimPinDialogFragment.newEnterCurrentPinToAutomatic(requestKey);
+    }
+
+    @Override
+    protected EnterSimPinDialogFragment getEnterCurrentPinWithHintDialog(String requestKey) {
+        return EnterSimPinDialogFragment.newEnterCurrentPinToAutomaticWithHint(requestKey);
+    }
+
+    @Override
+    protected EnterSimPinDialogFragment getEnterCurrentPinDialog(
+            int attemptsRemaining, String requestKey) {
+        return EnterSimPinDialogFragment.newEnterCurrentPinToAutomatic(
+                attemptsRemaining, requestKey);
+    }
+
     private boolean isDeviceSecure() {
         KeyguardManager keyguardManager = mContext.getSystemService(KeyguardManager.class);
         return keyguardManager != null ? keyguardManager.isDeviceSecure() : false;

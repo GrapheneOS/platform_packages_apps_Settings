@@ -193,6 +193,53 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     }
 
     /**
+     * Returns a dialog requesting the user to enter the current SIM PIN when switching to automatic
+     * SIM PIN protection.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(String requestKey) {
+        return createFragmentWithArgs(
+                R.string.change_to_automatic_unlock_title,
+                R.string.enter_sim_pin_to_continue_message,
+                R.string.sim_enter_pin,
+                R.string.sim_enter_continue,
+                requestKey);
+    }
+
+    /**
+     * Same as {@code newEnterCurrentPinToAutomatic} but with a hint about the correct format of the
+     * PIN.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPinToAutomaticWithHint(String requestKey) {
+        return createFragmentWithArgs(
+                R.string.change_to_automatic_unlock_title,
+                R.string.sim_invalid_pin_hint,
+                R.string.sim_enter_pin,
+                R.string.sim_enter_continue,
+                requestKey);
+    }
+
+    /**
+     * Returns a dialog requesting the user to enter the current SIM PIN when switching to automatic
+     * SIM PIN protection after a mismatch.
+     *
+     * @return a dialog instance.
+     */
+    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(
+            int numAttemptsRemaining, String requestKey) {
+        return createFragmentWithArgs(
+                R.string.change_to_automatic_unlock_title,
+                R.string.enter_current_sim_pin_after_mismatch,
+                R.string.sim_enter_pin,
+                R.string.sim_enter_continue,
+                numAttemptsRemaining,
+                requestKey);
+    }
+
+    /**
      * Returns a dialog requesting the user to enter the current SIM PIN when the user the process
      * of changing the SIM card's PIN.
      *
