@@ -80,7 +80,7 @@ class ManageAgentAppInteractionAccessPreferenceTest {
                 .startMocking()
         whenever(context.getSystemService(Context.APP_INTERACTION_SERVICE))
             .thenReturn(appInteractionManager)
-        doReturn(listOf(PACKAGE_NAME)).whenever(appInteractionManager).validAgents
+        doReturn(listOf(PACKAGE_NAME)).whenever(appInteractionManager).agentPackageNames
         whenever(context.packageManager).thenReturn(packageManager)
         doReturn(false).whenever(packageManager).hasSystemFeature(any())
         whenever(context.getSystemService(Context.USER_SERVICE)).thenReturn(userManager)
@@ -129,7 +129,7 @@ class ManageAgentAppInteractionAccessPreferenceTest {
     @Test
     @RequiresFlagsEnabled(Flags.FLAG_APP_INTERACTION_ACCESS_CONTROL_ENABLED)
     fun content_display_invalidAgent_flagEnabled() {
-        doReturn(emptyList<String>()).whenever(appInteractionManager).validAgents
+        doReturn(emptyList<String>()).whenever(appInteractionManager).agentPackageNames
 
         setContent()
 
