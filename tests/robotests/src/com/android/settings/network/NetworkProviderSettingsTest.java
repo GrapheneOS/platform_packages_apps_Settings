@@ -19,6 +19,7 @@ import static android.platform.test.flag.junit.SetFlagsRule.DefaultInitValueType
 
 import static com.android.settings.flags.Flags.FLAG_CATALYST_INTERNET_SETTINGS;
 import static com.android.settings.network.NetworkProviderSettings.MENU_FIX_CONNECTIVITY;
+import static com.android.settings.network.NetworkProviderSettings.MENU_ID_CONNECT;
 import static com.android.settings.network.NetworkProviderSettings.MENU_ID_DISCONNECT;
 import static com.android.settings.network.NetworkProviderSettings.MENU_ID_FORGET;
 import static com.android.settings.network.NetworkProviderSettings.MENU_ID_MODIFY;
@@ -395,6 +396,26 @@ public class NetworkProviderSettingsTest {
 
         verify(mContextMenu).add(anyInt(), eq(MENU_ID_FORGET), anyInt(), anyInt());
         verify(mContextMenu).add(anyInt(), eq(MENU_ID_DISCONNECT), anyInt(), anyInt());
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void onCreateContextMenu_canOnlyAutoConnect_flagEnabled_hidesConnectMenu() {
+        when(mWifiEntry.canConnect()).thenReturn(true);
+        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
+        createContextMenu();
+
+        verify(mContextMenu, never()).add(anyInt(), eq(MENU_ID_CONNECT), anyInt(), anyInt());
+    }
+
+    @Test
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_WIFI_COMMERCIAL_NETWORKING)
+    public void onCreateContextMenu_canOnlyAutoConnect_flagDisabled_showsConnectMenu() {
+        when(mWifiEntry.canConnect()).thenReturn(true);
+        when(mWifiEntry.canOnlyAutoConnect()).thenReturn(true);
+        createContextMenu();
+
+        verify(mContextMenu).add(anyInt(), eq(MENU_ID_CONNECT), anyInt(), anyInt());
     }
 
     @Test
