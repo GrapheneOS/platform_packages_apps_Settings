@@ -24,16 +24,27 @@ import android.provider.Settings
 import android.view.accessibility.Flags
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
+import com.android.settings.testutils.SettingsStoreRule
+import com.android.settingslib.datastore.SettingsSecureStore
+import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.mock
+import org.mockito.kotlin.never
+import org.mockito.kotlin.times
+import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.shadows.ShadowLooper
 
 /** Tests for [ColorFilterPreference]. */
 @RunWith(RobolectricTestRunner::class)
 class ColorFilterPreferenceTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
+    @get:Rule val settingsStoreRule = SettingsStoreRule()
 
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private val preference = ColorFilterPreference()
@@ -76,5 +87,48 @@ class ColorFilterPreferenceTest {
         val intent = preference.intent(appContext)
         assertThat(intent.action).isEqualTo(Settings.ACTION_ACCESSIBILITY_COLOR_FILTER_SETTINGS)
         assertThat(intent.`package`).isEqualTo(appContext.packageName)
+    }
+
+    @Test
+    fun getSummary_enabled_returnsOn() {
+        SettingsSecureStore.get(appContext).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        assertThat(preference.getSummary(appContext))
+            .isEqualTo(appContext.getString(R.string.color_filter_state_on))
+    }
+
+    @Test
+    fun getSummary_disabled_returnsOff() {
+        SettingsSecureStore.get(appContext).setBoolean(ColorFilterDataStore.KEY_ENABLED, false)
+        assertThat(preference.getSummary(appContext))
+            .isEqualTo(appContext.getString(R.string.color_filter_state_off))
+    }
+
+    @Test
+    fun onCreate_registersObserver_andNotifiesChange() {
+        val mockContext =
+            mock<PreferenceLifecycleContext> { on { applicationContext } doReturn appContext }
+
+        preference.onCreate(mockContext)
+
+        // Change setting to trigger observer
+        SettingsSecureStore.get(appContext).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        verify(mockContext).notifyPreferenceChange(preference.key)
+    }
+
+    @Test
+    fun onDestroy_unregistersObserver() {
+        val mockContext =
+            mock<PreferenceLifecycleContext> { on { applicationContext } doReturn appContext }
+
+        preference.onCreate(mockContext)
+        preference.onDestroy(mockContext)
+
+        // Change setting, should NOT notify because unregistered
+        SettingsSecureStore.get(appContext).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        ShadowLooper.runUiThreadTasksIncludingDelayedTasks()
+
+        verify(mockContext, never()).notifyPreferenceChange(preference.key)
     }
 }

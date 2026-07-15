@@ -21,8 +21,11 @@ import android.os.Bundle
 import android.view.View
 import com.android.settings.R
 import com.android.settings.dashboard.DashboardFragment
+import com.android.settings.search.BaseSearchIndexProvider
+import com.android.settingslib.search.SearchIndexable
 
 // LINT.IfChange
+@SearchIndexable
 open class ColorFilterFragment : DashboardFragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -36,12 +39,15 @@ open class ColorFilterFragment : DashboardFragment() {
 
     override fun getMetricsCategory(): Int = SettingsEnums.ACCESSIBILITY_COLOR_FILTER_SETTINGS
 
-    override fun getPreferenceScreenResId(): Int = 0
+    override fun getPreferenceScreenResId(): Int = R.xml.color_filter_settings
 
     override fun getLogTag(): String = TAG
 
     companion object {
         private const val TAG = "ColorFilterFragment"
+
+        @JvmField
+        val SEARCH_INDEX_DATA_PROVIDER = BaseSearchIndexProvider(R.xml.color_filter_settings)
     }
 }
 // LINT.ThenChange(ColorFilterApiScreen.kt)

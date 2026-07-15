@@ -16,18 +16,27 @@
 
 package com.android.settings.accessibility.colorfilter.ui
 
+import android.Manifest.permission.WRITE_SECURE_SETTINGS
+import android.app.Application
 import android.content.Context
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import android.view.accessibility.Flags
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.testutils.SettingsStoreRule
+import com.android.settings.testutils2.ApiTester
+import com.android.settings.testutils2.FailedFlagCheckException
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
+import org.junit.Assert.assertThrows
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 
 /** Tests for [ColorFilterApiScreen]. */
 @RunWith(RobolectricTestRunner::class)
@@ -35,7 +44,15 @@ class ColorFilterApiScreenTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
     @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext: Context = ApplicationProvider.getApplicationContext()
+    private val shadowApplication = shadowOf(appContext as Application)
     private val preferenceScreenCreator = ColorFilterApiScreen()
+    private val tester = ApiTester(preferenceScreenCreator)
+
+    @Before
+    fun setUp() {
+        shadowApplication.grantPermissions(WRITE_SECURE_SETTINGS)
+        SettingsSecureStore.get(appContext).setBoolean(ColorFilterDataStore.KEY_ENABLED, false)
+    }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
@@ -53,5 +70,35 @@ class ColorFilterApiScreenTest {
     fun getFragmentClass_returnCorrectFragmentClass() {
         assertThat(preferenceScreenCreator.fragmentClass())
             .isEqualTo(ColorFilterFragment::class.java)
+    }
+
+    @Test
+    fun enabledPreference_verifyMetadata() {
+        val enabledPref =
+            preferenceScreenCreator.preferences.firstOrNull {
+                it.key == ColorFilterApiScreen.KEY_COLOR_FILTER_ENABLED
+            }
+
+        assertThat(enabledPref).isNotNull()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun setEnabled_flagOn_updatesDataStore() {
+        tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_ENABLED, true)
+
+        val retrievedValue = tester.get<Boolean>(ColorFilterApiScreen.KEY_COLOR_FILTER_ENABLED)
+
+        assertThat(retrievedValue).isTrue()
+        assertThat(ColorFilterDataStore(appContext).getBoolean(ColorFilterDataStore.KEY_ENABLED))
+            .isTrue()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_COLOR_FILTER)
+    fun setEnabled_flagOff_throwsFailedFlagCheckException() {
+        assertThrows(FailedFlagCheckException::class.java) {
+            tester.set(ColorFilterApiScreen.KEY_COLOR_FILTER_ENABLED, true)
+        }
     }
 }
