@@ -32,7 +32,6 @@ import androidx.lifecycle.viewModelScope
 import com.android.settings.R
 import com.android.settings.core.instrumentation.SettingsStatsLog
 import com.android.settingslib.display.DisplayDensityConfiguration
-import kotlin.math.roundToInt
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.CoroutineDispatcher
@@ -534,11 +533,11 @@ constructor(
             allowedModes.values
                 .filter { it.hasSameResolutionAs(resolutionSelectedMode) }
                 .sortedWith(
-                    compareByDescending<Mode> { it.getNormalizedRefreshRateForDeduplication() }
+                    compareByDescending<Mode> { it.getNormalizedRefreshRate() }
                         .thenByDescending { it.modeId == resolutionSelectedMode.modeId }
                         .thenByDescending { it.refreshRate }
                 )
-                .distinctBy { it.getNormalizedRefreshRateForDeduplication() }
+                .distinctBy { it.getNormalizedRefreshRate() }
                 .map { it.toRefreshRateItem() }
         }
     }
@@ -577,7 +576,7 @@ constructor(
             ResolutionItem(this.physicalWidth, this.physicalHeight)
 
         private fun Mode.toRefreshRateItem(): RefreshRateItem =
-            RefreshRateItem(this.modeId, this.refreshRate)
+            RefreshRateItem(this.modeId, getNormalizedRefreshRate(this.refreshRate))
 
         private fun Mode.hasSameResolutionAs(other: Mode?): Boolean {
             if (other == null) return false
@@ -590,15 +589,18 @@ constructor(
                 this.physicalHeight == other.physicalHeight
         }
 
-        private fun Mode.getNormalizedRefreshRateForDeduplication(): Int {
-            // Ensure refresh rates are distinct for 2 decimal places
-            return (this.refreshRate * 100).roundToInt()
-        }
-
         private fun Mode.hasSameRefreshRateAs(other: Mode?): Boolean {
             if (other == null) return false
-            return this.getNormalizedRefreshRateForDeduplication() ==
-                other.getNormalizedRefreshRateForDeduplication()
+            return this.getNormalizedRefreshRate() == other.getNormalizedRefreshRate()
+        }
+
+        private fun Mode.getNormalizedRefreshRate(): Float {
+            return getNormalizedRefreshRate(this.refreshRate)
+        }
+
+        private fun getNormalizedRefreshRate(refreshRate: Float): Float {
+            // Format to 2 decimal places using US locale to ensure it can be parsed back to float.
+            return String.format(java.util.Locale.US, "%.2f", refreshRate).toFloat()
         }
 
         private const val TAG = "ResRefreshRatePref"
