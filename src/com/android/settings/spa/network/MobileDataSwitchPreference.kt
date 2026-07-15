@@ -16,7 +16,9 @@
 
 package com.android.settings.spa.network
 
+import android.app.admin.policy.DeviceConnectivityManagement
 import android.content.Context
+import android.os.UserManager
 import androidx.annotation.VisibleForTesting
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -35,6 +37,8 @@ import com.android.settingslib.spa.framework.compose.rememberContext
 import com.android.settingslib.spa.search.SearchablePage.SearchItem
 import com.android.settingslib.spa.widget.preference.SwitchPreference
 import com.android.settingslib.spa.widget.preference.SwitchPreferenceModel
+import com.android.settingslib.spaprivileged.model.enterprise.Restrictions
+import com.android.settingslib.spaprivileged.template.preference.RestrictedSwitchPreference
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 
@@ -69,16 +73,18 @@ fun MobileDataSwitchPreference(
     setMobileData: (newChecked: Boolean) -> Unit,
 ) {
     val mobileDataSummary = stringResource(id = R.string.mobile_data_settings_summary)
+
     val isMobileDataEnabled by
-    remember(subId) { mobileDataRepository.isMobileDataEnabledFlow(subId) }
-        .collectAsStateWithLifecycle(initialValue = null)
-    val satelliteStarted by remember {
-        satelliteRepository.getIsSessionStartedFlow()
-    }.collectAsStateWithLifecycle(initialValue = false)
-    val isAirplaneModeOn by remember {
-        airplaneModeRepository.airplaneModeChangedFlow()
-    }.collectAsStateWithLifecycle(initialValue = false)
-    SwitchPreference(
+        remember(subId) { mobileDataRepository.isMobileDataEnabledFlow(subId) }
+            .collectAsStateWithLifecycle(initialValue = null)
+    val satelliteStarted by
+        remember { satelliteRepository.getIsSessionStartedFlow() }
+            .collectAsStateWithLifecycle(initialValue = false)
+    val isAirplaneModeOn by
+        remember { airplaneModeRepository.airplaneModeChangedFlow() }
+            .collectAsStateWithLifecycle(initialValue = false)
+
+    val model =
         object : SwitchPreferenceModel {
             override val title = stringResource(id = R.string.mobile_data_settings_title)
             override val summary = { mobileDataSummary }
@@ -87,7 +93,25 @@ fun MobileDataSwitchPreference(
             override val changeable: () -> Boolean
                 get() = { !satelliteStarted && !isAirplaneModeOn }
         }
-    )
+
+    if (
+        android.app.admin.flags.Flags.policyStreamlining() &&
+            android.app.admin.flags.Flags.policyStreamliningCellularDataUsage()
+    ) {
+        val restrictions = remember {
+            Restrictions(
+                keys = listOf(UserManager.DISALLOW_CONFIG_MOBILE_NETWORKS),
+                policyIdentifiers = listOf(DeviceConnectivityManagement.CELLULAR_DATA_USAGE),
+            )
+        }
+        RestrictedSwitchPreference(
+            model = model,
+            restrictions = restrictions,
+            ifBlockedByAdminOverrideCheckedValueTo = false,
+        )
+    } else {
+        SwitchPreference(model = model)
+    }
 }
 
 @Composable
