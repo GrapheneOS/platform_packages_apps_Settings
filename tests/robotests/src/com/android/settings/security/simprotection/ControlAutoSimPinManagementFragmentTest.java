@@ -1323,6 +1323,25 @@ public class ControlAutoSimPinManagementFragmentTest {
                 });
     }
 
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void onCreate_showPinDialogExtraTrue_invalidSubId_doesNotFinishActivity() {
+        setupActiveSimCards(/* count= */ 0, /* isEmbedded= */ false);
+
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putInt(android.provider.Settings.EXTRA_SUB_ID, 1);
+
+        launchFragment(
+                args,
+                fragment -> {
+                    assertThat(fragment.getActivity().isFinishing()).isFalse();
+                });
+    }
+
     // ==========================================
     // Helper Methods
     // ==========================================
