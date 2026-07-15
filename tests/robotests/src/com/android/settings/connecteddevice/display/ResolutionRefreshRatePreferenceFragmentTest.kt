@@ -118,6 +118,7 @@ class ResolutionRefreshRatePreferenceFragmentTest : ExternalDisplayTestBase() {
                 true,
                 0,
                 isHdrSupported = externalDisplay.isHdrSupported,
+                physicalDpi = PhysicalDpi(40.0f, 40.0f),
             )
         updateDisplaysAndTopology(updatedEnabledDisplays)
         mListener.update(EXTERNAL_DISPLAY_ID)
@@ -179,6 +180,7 @@ class ResolutionRefreshRatePreferenceFragmentTest : ExternalDisplayTestBase() {
                 isConnectedDisplay = externalDisplay.isConnectedDisplay,
                 rotation = externalDisplay.rotation,
                 isHdrSupported = externalDisplay.isHdrSupported,
+                physicalDpi = PhysicalDpi(40.0f, 40.0f),
             )
         whenever(mMockedInjector.getDisplay(EXTERNAL_DISPLAY_ID))
             .thenReturn(displayWithDifferentInitialMode)

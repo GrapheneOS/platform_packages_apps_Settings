@@ -141,6 +141,7 @@ open class ConnectedDisplayInjector(open val context: Context) {
             isConnectedDisplay,
             displayInfo.rotation,
             supportedModes.any { !it.supportedHdrTypes.isEmpty() },
+            PhysicalDpi(displayInfo.physicalXDpi, displayInfo.physicalYDpi),
         )
     }
 
@@ -236,6 +237,7 @@ open class ConnectedDisplayInjector(open val context: Context) {
                             display.isConnectedDisplay,
                             display.rotation,
                             display.isHdrSupported,
+                            display.physicalDpi,
                             connectionPreference,
                             hdrPreference,
                         )
@@ -386,13 +388,6 @@ open class ConnectedDisplayInjector(open val context: Context) {
         val displayInfo = DisplayInfo()
         display.getDisplayInfo(displayInfo)
         return Size(displayInfo.logicalWidth, displayInfo.logicalHeight)
-    }
-
-    open fun getPhysicalDpi(displayId: Int): Pair<Float, Float> {
-        val display = displayManager?.getDisplay(displayId) ?: return Pair(0f, 0f)
-        val displayInfo = DisplayInfo()
-        display.getDisplayInfo(displayInfo)
-        return Pair(displayInfo.physicalXDpi, displayInfo.physicalYDpi)
     }
 
     open fun registerTopologyListener(listener: Consumer<DisplayTopology>) {

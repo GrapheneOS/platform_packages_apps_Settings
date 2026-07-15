@@ -75,8 +75,7 @@ constructor(
     private var peakWidth: Int = 0
     private var peakHeight: Int = 0
     private var peakRefreshRate: Int = 0
-    private var physicalXDpi: Float = 0f
-    private var physicalYDpi: Float = 0f
+    private var currentActivePhysicalDpi = PhysicalDpi(0f, 0f)
     private var currentActivePhysicalWidth: Int = 0
     private var currentActivePhysicalHeight: Int = 0
     private var isRefreshRateSyncEnabled: Boolean = false
@@ -216,6 +215,7 @@ constructor(
         }
         currentActivePhysicalWidth = currentActiveMode.physicalWidth
         currentActivePhysicalHeight = currentActiveMode.physicalHeight
+        currentActivePhysicalDpi = display.physicalDpi
         val supportedModes = display.supportedModes
         allowedModes =
             (supportedModes.filter { isAllowed(it, supportedModes) } +
@@ -269,8 +269,10 @@ constructor(
             logDebug("$mode width is above the allowed limit")
             return false
         }
-        val adjXDpi = mode.physicalWidth * physicalXDpi / currentActivePhysicalWidth
-        val adjYDpi = mode.physicalHeight * physicalYDpi / currentActivePhysicalHeight
+        val adjXDpi =
+            mode.physicalWidth * currentActivePhysicalDpi.dpiX / currentActivePhysicalWidth
+        val adjYDpi =
+            mode.physicalHeight * currentActivePhysicalDpi.dpiY / currentActivePhysicalHeight
 
         val densityForMode =
             DisplayDensityConfiguration.calculateBaseDensity(
@@ -369,9 +371,6 @@ constructor(
         isRefreshRateSyncEnabled =
             res.getBoolean(com.android.internal.R.bool.config_refreshRateSynchronizationEnabled) ||
                 (!ConnectedDisplayInjector.isRefreshRateFlagsEnabled())
-        val physicalDpi = injector.getPhysicalDpi(displayId)
-        physicalXDpi = physicalDpi.first
-        physicalYDpi = physicalDpi.second
         val resolutionsArray = res.getIntArray(R.array.config_resolutionsShownOnExternalDisplay)
         allowedResolutions =
             resolutionsArray
