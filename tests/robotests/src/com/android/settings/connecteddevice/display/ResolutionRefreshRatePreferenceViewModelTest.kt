@@ -496,15 +496,11 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
                 activeMode,
                 Mode(2, width, height, 59.94048f),
                 Mode(3, width, height, 59.940063f),
-                Mode(4, width, height, 50f),
+                Mode(4, width, height, 59.945f),
+                Mode(5, width, height, 50.955f),
             )
 
-        val displayWithSimilarModes =
-            createDisplayDevice(
-                displayId,
-                activeMode,
-                supportedModes,
-            )
+        val displayWithSimilarModes = createDisplayDevice(displayId, activeMode, supportedModes)
         updateDisplaysAndTopology(listOf(displayWithSimilarModes))
 
         setupViewModel(displayId)
@@ -512,10 +508,12 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
 
         val state = viewModel.uiState.value!!
         assertThat(state.refreshRateItems).hasSize(2)
+        // HALF_EVEN will round to the nearest even number, and modeId 4 is selected over 2 as we
+        // ensure highest refresh rate to be selected
         assertThat(state.refreshRateItems)
             .containsExactly(
-                RefreshRateItem(modeId = 2, refreshRate = 59.94048f),
-                RefreshRateItem(modeId = 4, refreshRate = 50f),
+                RefreshRateItem(modeId = 4, refreshRate = 59.94f),
+                RefreshRateItem(modeId = 5, refreshRate = 50.96f),
             )
             .inOrder()
     }
@@ -535,12 +533,7 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
                 Mode(5, width, height, 30f),
             )
 
-        val displayWithSimilarModes =
-            createDisplayDevice(
-                displayId,
-                activeMode,
-                supportedModes,
-            )
+        val displayWithSimilarModes = createDisplayDevice(displayId, activeMode, supportedModes)
         updateDisplaysAndTopology(listOf(displayWithSimilarModes))
 
         setupViewModel(displayId)
@@ -551,7 +544,7 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
         assertThat(state.refreshRateItems)
             .containsExactly(
                 RefreshRateItem(modeId = 2, refreshRate = 60f),
-                RefreshRateItem(modeId = 1, refreshRate = 50.942f),
+                RefreshRateItem(modeId = 1, refreshRate = 50.94f),
                 RefreshRateItem(modeId = 5, refreshRate = 30f),
             )
             .inOrder()
