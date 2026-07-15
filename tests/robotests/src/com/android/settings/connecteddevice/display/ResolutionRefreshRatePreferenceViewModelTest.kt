@@ -486,6 +486,78 @@ class ResolutionRefreshRatePreferenceViewModelTest : ExternalDisplayTestBase() {
     }
 
     @Test
+    fun onResolutionSelected_withSimilarRefreshRates_groupsRefreshRateItems() {
+        val displayId = 123
+        val width = 1200
+        val height = 800
+        val activeMode = Mode(1, 1920, 1080, 60f)
+        val supportedModes =
+            listOf(
+                activeMode,
+                Mode(2, width, height, 59.94048f),
+                Mode(3, width, height, 59.940063f),
+                Mode(4, width, height, 50f),
+            )
+
+        val displayWithSimilarModes =
+            createDisplayDevice(
+                displayId,
+                activeMode,
+                supportedModes,
+            )
+        updateDisplaysAndTopology(listOf(displayWithSimilarModes))
+
+        setupViewModel(displayId)
+        viewModel.onResolutionSelected(ResolutionItem(width, height))
+
+        val state = viewModel.uiState.value!!
+        assertThat(state.refreshRateItems).hasSize(2)
+        assertThat(state.refreshRateItems)
+            .containsExactly(
+                RefreshRateItem(modeId = 2, refreshRate = 59.94048f),
+                RefreshRateItem(modeId = 4, refreshRate = 50f),
+            )
+            .inOrder()
+    }
+
+    @Test
+    fun onResolutionSelected_withSimilarRefreshRatesAndActiveMode_deduplicatesCorrectly() {
+        val displayId = 123
+        val width = 1200
+        val height = 800
+        val activeMode = Mode(1, width, height, 50.942f)
+        val supportedModes =
+            listOf(
+                activeMode,
+                Mode(2, width, height, 60f),
+                Mode(3, width, height, 50.941f),
+                Mode(4, width, height, 50.943f),
+                Mode(5, width, height, 30f),
+            )
+
+        val displayWithSimilarModes =
+            createDisplayDevice(
+                displayId,
+                activeMode,
+                supportedModes,
+            )
+        updateDisplaysAndTopology(listOf(displayWithSimilarModes))
+
+        setupViewModel(displayId)
+        viewModel.onResolutionSelected(ResolutionItem(width, height))
+
+        val state = viewModel.uiState.value!!
+        assertThat(state.refreshRateItems).hasSize(3)
+        assertThat(state.refreshRateItems)
+            .containsExactly(
+                RefreshRateItem(modeId = 2, refreshRate = 60f),
+                RefreshRateItem(modeId = 1, refreshRate = 50.942f),
+                RefreshRateItem(modeId = 5, refreshRate = 30f),
+            )
+            .inOrder()
+    }
+
+    @Test
     fun init_withHighDpi_filtersOutLowDpResolutions() {
         // Mocking physical DPI so that calculateBaseDensity results in 320 DPI.
         // 320 DPI means 1 dp = 2 pixels.
