@@ -16,13 +16,21 @@
 
 package com.android.settings.wifi.details
 
+import android.Manifest.permission
+import android.net.wifi.WifiConfiguration
+import android.net.wifi.WifiManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settings.wifi.details.WifiNetworkDetailsFragment.KEY_CHOSEN_WIFIENTRY_KEY
 import com.android.settings.wifi.repository.SavedNetworkInfo
+import com.android.settingslib.datastore.Permissions.Companion.anyOf
 import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
+import com.android.settingslib.metadata.preferencesapi.types.AnyString
 
 /**
  * The [PreferencesApiScreen] for the Wifi Details screen.
@@ -37,6 +45,14 @@ class WifiDetailsScreenApi :
         fragment = WifiNetworkDetailsFragment::class,
         purpose = R.string.wifi_details_settings_purpose,
     ) {
+    private val repository
+        get() = featureFactory.wifiFeatureProvider.savedNetworkRepository
+
+    private val network: SavedNetworkInfo?
+        get() = keyParameters?.getTyped<SavedNetworkInfo>(PARAMETER_KEY)
+
+    private val wifiConfiguration: WifiConfiguration?
+        get() = network?.let { repository.getWifiConfiguration(it.lookupKey) }
 
     init {
         flag { Flags.catalystMigration26q2() }
@@ -55,11 +71,85 @@ class WifiDetailsScreenApi :
                 extras.putString(KEY_CHOSEN_WIFIENTRY_KEY, savedNetwork.key)
             }
         }
+
+        preference(
+            key = SSID_PREF_KEY,
+            purpose = R.string.wifi_network_name_purpose,
+            type = AnyString,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(WIFI_READ_PERMISSIONS)
+                execute { wifiConfiguration?.SSID?.removeSurrounding("\"") ?: network?.ssid ?: "" }
+            }
+        }
+
+        preference(
+            key = IS_CONNECTED_PREF_KEY,
+            purpose = R.string.wifi_is_connected_purpose,
+            type = AnyBoolean,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(WIFI_READ_PERMISSIONS)
+                execute {
+                    val wifiManager = context.getSystemService(WifiManager::class.java)
+                    val currentWifiInfo = wifiManager?.connectionInfo
+                    val config = wifiConfiguration
+                    if (currentWifiInfo != null && config != null) {
+                        currentWifiInfo.networkId == config.networkId &&
+                            currentWifiInfo.networkId != WifiConfiguration.INVALID_NETWORK_ID &&
+                            currentWifiInfo.ssid?.removeSurrounding("\"") == network?.ssid
+                    } else {
+                        false
+                    }
+                }
+            }
+        }
+
+        preference(
+            key = AUTO_CONNECT_PREF_KEY,
+            purpose = R.string.wifi_auto_connect_purpose,
+            type = AnyBoolean,
+        ) {
+            flag { Flags.catalystMigration26q4() }
+            sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
+            get {
+                permissions(WIFI_READ_PERMISSIONS)
+                execute { wifiConfiguration?.allowAutojoin ?: false }
+            }
+            set {
+                permissions(WIFI_WRITE_PERMISSIONS)
+                execute { value ->
+                    network?.let {
+                        repository.setWifiConfiguration(it.lookupKey) { config ->
+                            config.allowAutojoin = value
+                        }
+                    }
+                }
+            }
+        }
     }
 
     companion object {
         private const val TAG = "WifiDetailsScreenApi"
         const val KEY = "wifi_details_settings"
         const val PARAMETER_KEY = "PARAMETER_KEY"
+
+        const val SSID_PREF_KEY = "ssid"
+        const val IS_CONNECTED_PREF_KEY = "is_connected"
+        const val AUTO_CONNECT_PREF_KEY = "auto_connect"
+
+        private val WIFI_READ_PERMISSIONS =
+            anyOf(permission.READ_WIFI_CREDENTIAL, permission.NETWORK_SETTINGS)
+        private val WIFI_WRITE_PERMISSIONS =
+            anyOf(
+                permission.NETWORK_SETTINGS,
+                permission.NETWORK_SETUP_WIZARD,
+                permission.NETWORK_STACK,
+                permission.OVERRIDE_WIFI_CONFIG,
+            )
     }
 }
