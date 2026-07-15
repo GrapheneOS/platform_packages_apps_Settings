@@ -175,8 +175,9 @@ public class AvailableMediaDeviceGroupController extends BasePreferenceControlle
                         @NonNull BluetoothLeBroadcastReceiveState state) {}
             };
 
-    public AvailableMediaDeviceGroupController(Context context) {
-        super(context, KEY);
+    public AvailableMediaDeviceGroupController(
+            @NonNull Context context, @NonNull String preferenceKey) {
+        super(context, preferenceKey);
         mBtManager = Utils.getLocalBtManager(mContext);
         mExecutor = Executors.newSingleThreadExecutor();
         if (BluetoothUtils.isAudioSharingUIAvailable(mContext)) {
@@ -245,7 +246,7 @@ public class AvailableMediaDeviceGroupController extends BasePreferenceControlle
     public void displayPreference(PreferenceScreen screen) {
         super.displayPreference(screen);
 
-        mPreferenceGroup = screen.findPreference(KEY);
+        mPreferenceGroup = screen.findPreference(getPreferenceKey());
         if (mPreferenceGroup != null) {
             mPreferenceGroup.setVisible(false);
         }
@@ -263,11 +264,6 @@ public class AvailableMediaDeviceGroupController extends BasePreferenceControlle
         return mContext.getPackageManager().hasSystemFeature(PackageManager.FEATURE_BLUETOOTH)
                 ? AVAILABLE_UNSEARCHABLE
                 : UNSUPPORTED_ON_DEVICE;
-    }
-
-    @Override
-    public String getPreferenceKey() {
-        return KEY;
     }
 
     @Override

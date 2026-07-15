@@ -198,7 +198,7 @@ public class AudioSharingDevicePreferenceControllerTest {
         mPreferenceGroup = spy(new PreferenceCategory(mContext));
         doReturn(mPreferenceManager).when(mPreferenceGroup).getPreferenceManager();
         when(mScreen.findPreference(KEY)).thenReturn(mPreferenceGroup);
-        mController = new AudioSharingDevicePreferenceController(mContext);
+        mController = new AudioSharingDevicePreferenceController(mContext, KEY);
         mController.init(mFragment);
         mController.setBluetoothDeviceUpdater(mBluetoothDeviceUpdater);
         mController.setDialogHandler(mDialogHandler);
@@ -686,5 +686,36 @@ public class AudioSharingDevicePreferenceControllerTest {
                         mCachedDevice,
                         /* showDeviceWithoutNames= */ false,
                         BluetoothDevicePreference.SortType.TYPE_DEFAULT);
+    }
+
+    @Test
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    public void getPreferenceKey_flagDisabled_returnsFixedKey() {
+        AudioSharingDevicePreferenceController controller =
+                new AudioSharingDevicePreferenceController(mContext, "custom_key");
+
+        assertThat(controller.getPreferenceKey()).isEqualTo("custom_key");
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    public void getPreferenceKey_flagEnabled_returnsCustomKey() {
+        AudioSharingDevicePreferenceController controller =
+                new AudioSharingDevicePreferenceController(mContext, "custom_key");
+
+        assertThat(controller.getPreferenceKey()).isEqualTo("custom_key");
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_TOP_LEVEL_BLUETOOTH)
+    public void displayPreference_flagEnabled_findsCustomKey() {
+        AudioSharingDevicePreferenceController controller =
+                new AudioSharingDevicePreferenceController(mContext, "custom_key");
+        PreferenceScreen screen = mock(PreferenceScreen.class);
+        when(screen.findPreference("custom_key")).thenReturn(mPreferenceGroup);
+
+        controller.displayPreference(screen);
+
+        verify(screen, org.mockito.Mockito.atLeastOnce()).findPreference("custom_key");
     }
 }
