@@ -28,6 +28,12 @@ import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 
+import androidx.annotation.NonNull;
+import androidx.lifecycle.ViewModel;
+import androidx.lifecycle.ViewModelProvider;
+import androidx.lifecycle.ViewModelStore;
+import androidx.lifecycle.viewmodel.CreationExtras;
+
 import com.android.settings.dashboard.DashboardFragment;
 
 import org.mockito.Mock;
@@ -47,6 +53,35 @@ public abstract class BaseSimProtectionControllerTest {
     protected List<SubscriptionInfo> mSubscriptionInfoList;
 
     public static class SimPinTestFragment extends DashboardFragment {
+        private final ViewModelStore mViewModelStore = new ViewModelStore();
+        private ViewModelProvider.Factory mFactory;
+
+        @NonNull
+        @Override
+        public ViewModelStore getViewModelStore() {
+            return mViewModelStore;
+        }
+
+        @NonNull
+        @Override
+        public ViewModelProvider.Factory getDefaultViewModelProviderFactory() {
+            if (mFactory != null) {
+                return mFactory;
+            }
+            return super.getDefaultViewModelProviderFactory();
+        }
+
+        @NonNull
+        @Override
+        public CreationExtras getDefaultViewModelCreationExtras() {
+            super.getDefaultViewModelCreationExtras();
+            return CreationExtras.Empty.INSTANCE;
+        }
+
+        public void setViewModelProviderFactory(ViewModelProvider.Factory factory) {
+            mFactory = factory;
+        }
+
         @Override
         protected int getPreferenceScreenResId() {
             return 0;
