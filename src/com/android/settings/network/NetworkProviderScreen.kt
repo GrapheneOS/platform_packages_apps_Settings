@@ -28,7 +28,6 @@ import com.android.settings.restriction.PreferenceRestrictionMixin
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settings.wifi.WifiDataUsagePreference
 import com.android.settings.wifi.WifiSwitchPreference
-import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiScreen
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceCategory
@@ -99,7 +98,6 @@ open class NetworkProviderScreen :
                 purpose = R.string.wifi_ext_category_purpose,
             ) +=
                 {
-                    +SavedAccessPointsWifiScreen.KEY
                     +WifiDataUsagePreference(context)
                 }
         }

@@ -298,7 +298,7 @@ import com.android.settings.wifi.details.WifiDetailsScreenApi
 import com.android.settings.wifi.details.WifiNetworkDetailsScreen
 import com.android.settings.wifi.details2.WifiPrivacyScreenApi
 import com.android.settings.wifi.p2p.WifiDirectApiScreen
-import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiScreen
+import com.android.settings.wifi.savedaccesspoints2.SavedAccessPointsWifiApiScreen
 import com.android.settings.wifi.tether.WifiHotspotScreen
 import com.android.settings.wifi.tether.WifiHotspotSecurityApiScreen
 import com.android.settings.wifi.tether.WifiHotspotSpeedApiScreen
@@ -908,7 +908,7 @@ private fun getCatalystScreenConfigs() =
         PerScreenCatalystConfig(enabled = true, screenKey = ButtonNavigationSettingsScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
-            screenKey = SavedAccessPointsWifiScreen.KEY,
+            screenKey = SavedAccessPointsWifiApiScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_MOBILE_DATA),
         ),
         PerScreenCatalystConfig(
