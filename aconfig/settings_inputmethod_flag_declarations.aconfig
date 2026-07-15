@@ -1,0 +1,12 @@
+package: "com.android.settings.flags"
+container: "system_ext"
+
+flag {
+  name: "hide_touchpad_settings_for_touch_nav"
+  namespace: "android_settings"
+  description: "Updates the isTouchpad() method to filter out any touchpads that also use touch navigation"
+  bug: "471496877"
+  metadata {
+    purpose: PURPOSE_BUGFIX
+  }
+}
