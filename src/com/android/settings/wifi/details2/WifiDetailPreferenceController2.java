@@ -50,8 +50,8 @@ import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
 import android.text.TextUtils;
 import android.util.Log;
-import android.widget.Toast;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.core.text.BidiFormatter;
@@ -64,6 +64,7 @@ import com.android.net.module.util.Inet4AddressUtils;
 import com.android.settings.R;
 import com.android.settings.Utils;
 import com.android.settings.core.PreferenceControllerMixin;
+import com.android.settings.flags.Flags;
 import com.android.settings.network.SubscriptionUtil;
 import com.android.settings.wifi.WifiDialog2;
 import com.android.settings.wifi.WifiDialog2.WifiDialog2Listener;
@@ -742,8 +743,11 @@ public class WifiDetailPreferenceController2 extends AbstractPreferenceControlle
     private void refreshButtons() {
         final boolean canForgetNetwork = canForgetNetwork();
         final boolean showCaptivePortalButton = updateCaptivePortalButton();
-        final boolean canConnectDisconnectNetwork = mWifiEntry.canConnect()
-                || mWifiEntry.canDisconnect();
+        final boolean canConnectDisconnectNetwork =
+                ((mWifiEntry.canConnect()
+                                && (!Flags.enableWifiCommercialNetworking()
+                                        || !mWifiEntry.canOnlyAutoConnect()))
+                        || mWifiEntry.canDisconnect());
         final boolean canShareNetwork = canShareNetwork();
 
         mButtonsPref.setButton1Visible(canForgetNetwork);
