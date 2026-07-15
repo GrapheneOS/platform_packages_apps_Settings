@@ -32,6 +32,7 @@ import androidx.lifecycle.viewModelScope
 import com.android.settings.R
 import com.android.settings.core.instrumentation.SettingsStatsLog
 import com.android.settingslib.display.DisplayDensityConfiguration
+import kotlin.math.roundToInt
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.CoroutineDispatcher
@@ -331,7 +332,7 @@ constructor(
             // respected, and we ignore its counterpart mode.
             if (
                 mode.hasSameResolutionAs(activeMode) &&
-                    mode.refreshRate == activeMode.refreshRate &&
+                    mode.hasSameRefreshRateAs(activeMode) &&
                     mode.modeId != activeMode.modeId
             ) {
                 return@filter false
@@ -351,7 +352,7 @@ constructor(
                         hdrModes.any {
                             it.modeId != mode.modeId &&
                                 it.hasSameResolutionAs(mode) &&
-                                it.refreshRate == mode.refreshRate
+                                it.hasSameRefreshRateAs(mode)
                         }
                     if (hasHdrAlternative) {
                         return@filter false
@@ -528,10 +529,16 @@ constructor(
                 RefreshRateItem(resolutionSelectedMode.modeId, resolutionSelectedMode.refreshRate)
             )
         } else {
+            // Ensure the selected mode is prioritized over other modes with the same refresh rate
+            // during deduplication.
             allowedModes.values
                 .filter { it.hasSameResolutionAs(resolutionSelectedMode) }
-                .sortedByDescending { it.refreshRate }
-                .distinctBy { it.refreshRate }
+                .sortedWith(
+                    compareByDescending<Mode> { it.getNormalizedRefreshRateForDeduplication() }
+                        .thenByDescending { it.modeId == resolutionSelectedMode.modeId }
+                        .thenByDescending { it.refreshRate }
+                )
+                .distinctBy { it.getNormalizedRefreshRateForDeduplication() }
                 .map { it.toRefreshRateItem() }
         }
     }
@@ -581,6 +588,17 @@ constructor(
         private fun Mode.hasSameResolutionAs(other: ResolutionItem): Boolean {
             return this.physicalWidth == other.physicalWidth &&
                 this.physicalHeight == other.physicalHeight
+        }
+
+        private fun Mode.getNormalizedRefreshRateForDeduplication(): Int {
+            // Ensure refresh rates are distinct for 2 decimal places
+            return (this.refreshRate * 100).roundToInt()
+        }
+
+        private fun Mode.hasSameRefreshRateAs(other: Mode?): Boolean {
+            if (other == null) return false
+            return this.getNormalizedRefreshRateForDeduplication() ==
+                other.getNormalizedRefreshRateForDeduplication()
         }
 
         private const val TAG = "ResRefreshRatePref"
