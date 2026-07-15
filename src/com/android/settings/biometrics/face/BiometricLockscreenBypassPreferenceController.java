@@ -18,7 +18,6 @@ package com.android.settings.biometrics.face;
 
 import android.content.Context;
 
-import com.android.settings.Utils;
 
 /**
  * Preference controller that controls whether unlocking directly to home.
@@ -31,11 +30,18 @@ public class BiometricLockscreenBypassPreferenceController extends
 
     @Override
     public int getAvailabilityStatus() {
-        // When the device supports multiple biometrics auth, this preference will be shown
-        // in face unlock category.
-        if (Utils.isMultipleBiometricsSupported(mContext)) {
-            return AVAILABLE;
+        android.os.UserManager userManager =
+                mContext.getSystemService(android.os.UserManager.class);
+        if (userManager != null && userManager.isManagedProfile(getUserId())) {
+            return UNSUPPORTED_ON_DEVICE;
         }
-        return UNSUPPORTED_ON_DEVICE;
+        android.hardware.face.FaceManager faceManager =
+                mContext.getSystemService(android.hardware.face.FaceManager.class);
+        if (faceManager != null && faceManager.isHardwareDetected()) {
+            return faceManager.hasEnrolledTemplates(getUserId())
+                    ? AVAILABLE : DISABLED_DEPENDENT_SETTING;
+        } else {
+            return UNSUPPORTED_ON_DEVICE;
+        }
     }
 }
