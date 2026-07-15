@@ -214,8 +214,10 @@ public class BluetoothDeviceDetailsFragment extends BluetoothDetailsConfigurable
     @Override
     public void onDetach() {
         super.onDetach();
-        localBluetoothManager.getEventManager().unregisterCallback(mBluetoothCallback);
-        if (BluetoothUtils.isBluetoothDiagnosisAvailable(getContext())) {
+        if (localBluetoothManager != null) {
+            localBluetoothManager.getEventManager().unregisterCallback(mBluetoothCallback);
+        }
+        if (cachedDevice != null && BluetoothUtils.isBluetoothDiagnosisAvailable(getContext())) {
             cachedDevice.unregisterCallback(mConnectionFailureCallback);
         }
     }
@@ -263,7 +265,7 @@ public class BluetoothDeviceDetailsFragment extends BluetoothDetailsConfigurable
 
     @VisibleForTesting
     void finishFragmentIfNecessary() {
-        if (cachedDevice.getBondState() == BOND_NONE) {
+        if (cachedDevice != null && cachedDevice.getBondState() == BOND_NONE) {
             finish();
             return;
         }
