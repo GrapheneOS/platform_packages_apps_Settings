@@ -16335,4 +16335,36 @@
     <!-- Auracast Dialog Activity UX Strings -->
     <!-- Fallback broadcast name format with ID for the Auracast Quick Settings tile [CHAR LIMIT=30] -->
     <string name="auracast_broadcast_with_id">Broadcast ID: <xliff:g id="broadcast_id" example="123">%1$d</xliff:g></string>
+    <!-- Title for the Auracast audio streams section [CHAR LIMIT=30] -->
+    <string name="auracast_audio_stream">Audio Stream</string>
+    <!-- Description instructing the user to tap to listen to Auracast on LE Audio earbuds [CHAR LIMIT=60] -->
+    <string name="auracast_tap_to_listen">Tap to listen to Auracast on LE Audio earbuds</string>
+    <!-- Status message shown when no Auracast audio streams are found nearby [CHAR LIMIT=45] -->
+    <string name="auracast_no_streams_nearby">No audio streams nearby</string>
+    <!-- Hint or label for the password field [CHAR LIMIT=20] -->
+    <string name="auracast_password">Password</string>
+    <!-- Error message shown when an incorrect password is entered [CHAR LIMIT=30] -->
+    <string name="auracast_incorrect_password">Incorrect password</string>
+    <!-- Message explaining that the user needs to connect LE Audio headphones to listen [CHAR LIMIT=120] -->
+    <string name="auracast_no_headphones_message">To listen to an audio stream, first connect headphones that support LE Audio to this device.</string>
+    <!-- Label for Announcement metadata type [CHAR LIMIT=30] -->
+    <string name="auracast_metadata_announcement">Announcement</string>
+    <!-- Label for Media Broadcast metadata type [CHAR LIMIT=30] -->
+    <string name="auracast_metadata_media_broadcast">Media Broadcast</string>
+    <!-- Subtitle for the Auracast Quick Settings tile when Bluetooth is off [CHAR LIMIT=30] -->
+    <string name="auracast_bluetooth_off">Bluetooth is off</string>
+    <!-- Subtitle for the Auracast Quick Settings tile when listening to a specific stream [CHAR LIMIT=30] -->
+    <string name="auracast_qs_tile_listening_to">Listening to <xliff:g id="stream_name" example="Google TV">%1$s</xliff:g></string>
+    <!-- Subtitle for the Auracast Quick Settings tile when listening to an unnamed stream [CHAR LIMIT=30] -->
+    <string name="auracast_qs_tile_listening">Listening</string>
+    <!-- Error message shown when the user is unable to launch the settings page [CHAR LIMIT=45] -->
+    <string name="auracast_could_not_launch_settings">Could not launch settings</string>
+    <!-- Error message shown when an error occurs [CHAR LIMIT=30] -->
+    <string name="auracast_error">Error</string>
+    <!-- Toast message shown when audio stream added [CHAR LIMIT=40] -->
+    <string name="auracast_toast_stream_added">Audio stream added</string>
+    <!-- Toast message shown when audio stream stopped [CHAR LIMIT=40] -->
+    <string name="auracast_toast_stream_stopped">Audio stream stopped</string>
+    <!-- Toast message shown when audio stream ended [CHAR LIMIT=40] -->
+    <string name="auracast_toast_stream_ended">Audio stream ended</string>
 </resources>
