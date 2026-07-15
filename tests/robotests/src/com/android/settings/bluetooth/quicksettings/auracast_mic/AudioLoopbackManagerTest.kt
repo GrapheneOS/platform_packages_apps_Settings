@@ -16,6 +16,7 @@
 
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
+import android.app.AppOpsManager
 import android.content.Context
 import android.content.Intent
 import android.media.AudioDeviceInfo
@@ -29,7 +30,9 @@ import org.junit.runner.RunWith
 import org.mockito.Mockito.spy
 import org.mockito.Mockito.verify
 import org.mockito.kotlin.any
+import org.mockito.kotlin.anyOrNull
 import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
@@ -145,10 +148,89 @@ class AudioLoopbackManagerTest {
     }
 
     @Test
+    fun testLoopbackSession_toggleMuteWhileRunning() {
+        manager.start()
+        Thread.sleep(200)
+
+        // Mute - should pause AudioRecord
+        manager.isMuted = true
+        Thread.sleep(300)
+
+        // Unmute - should resume AudioRecord
+        manager.isMuted = false
+        Thread.sleep(300)
+
+        manager.stop()
+    }
+
+    @Test
+    fun testAppOpsManager_calledOnStartMuteStop() {
+        val appOpsManager = mock<AppOpsManager>()
+        doReturn(appOpsManager).whenever(context).getSystemService(AppOpsManager::class.java)
+
+        manager.start()
+        Thread.sleep(100)
+        verify(appOpsManager)
+            .startOpNoThrow(
+                eq(AppOpsManager.OPSTR_RECORD_AUDIO),
+                any<Int>(),
+                any<String>(),
+                anyOrNull<String>(),
+                anyOrNull<String>(),
+            )
+
+        manager.isMuted = true
+        Thread.sleep(100)
+        verify(appOpsManager)
+            .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
+
+        manager.isMuted = false
+        Thread.sleep(100)
+        verify(appOpsManager, org.mockito.Mockito.times(2))
+            .startOpNoThrow(
+                eq(AppOpsManager.OPSTR_RECORD_AUDIO),
+                any<Int>(),
+                any<String>(),
+                anyOrNull<String>(),
+                anyOrNull<String>(),
+            )
+
+        manager.stop()
+        verify(appOpsManager, org.mockito.Mockito.times(2))
+            .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
+    }
+
+    @Test
     fun testLoopbackSession_invalidSessionId_catchesException() {
         manager.audioSessionId = -999
         manager.start()
         Thread.sleep(100)
         manager.stop()
+    }
+
+    @Test
+    fun testAppOpsManager_stopWhileMuted_doesNotCallFinishOpAnExtraTime() {
+        val appOpsManager = mock<AppOpsManager>()
+        doReturn(appOpsManager).whenever(context).getSystemService(AppOpsManager::class.java)
+
+        manager.start()
+        Thread.sleep(100)
+        verify(appOpsManager)
+            .startOpNoThrow(
+                eq(AppOpsManager.OPSTR_RECORD_AUDIO),
+                any<Int>(),
+                any<String>(),
+                anyOrNull(),
+                anyOrNull(),
+            )
+
+        manager.isMuted = true
+        Thread.sleep(100)
+        verify(appOpsManager, org.mockito.Mockito.times(1))
+            .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
+
+        manager.stop()
+        verify(appOpsManager, org.mockito.Mockito.times(1))
+            .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
     }
 }

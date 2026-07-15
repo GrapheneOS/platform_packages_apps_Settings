@@ -75,8 +75,7 @@ constructor(
     private var peakWidth: Int = 0
     private var peakHeight: Int = 0
     private var peakRefreshRate: Int = 0
-    private var physicalXDpi: Float = 0f
-    private var physicalYDpi: Float = 0f
+    private var currentActivePhysicalDpi = PhysicalDpi(0f, 0f)
     private var currentActivePhysicalWidth: Int = 0
     private var currentActivePhysicalHeight: Int = 0
     private var isRefreshRateSyncEnabled: Boolean = false
@@ -216,6 +215,7 @@ constructor(
         }
         currentActivePhysicalWidth = currentActiveMode.physicalWidth
         currentActivePhysicalHeight = currentActiveMode.physicalHeight
+        currentActivePhysicalDpi = display.physicalDpi
         val supportedModes = display.supportedModes
         allowedModes =
             (supportedModes.filter { isAllowed(it, supportedModes) } +
@@ -269,8 +269,10 @@ constructor(
             logDebug("$mode width is above the allowed limit")
             return false
         }
-        val adjXDpi = mode.physicalWidth * physicalXDpi / currentActivePhysicalWidth
-        val adjYDpi = mode.physicalHeight * physicalYDpi / currentActivePhysicalHeight
+        val adjXDpi =
+            mode.physicalWidth * currentActivePhysicalDpi.dpiX / currentActivePhysicalWidth
+        val adjYDpi =
+            mode.physicalHeight * currentActivePhysicalDpi.dpiY / currentActivePhysicalHeight
 
         val densityForMode =
             DisplayDensityConfiguration.calculateBaseDensity(
@@ -329,7 +331,7 @@ constructor(
             // respected, and we ignore its counterpart mode.
             if (
                 mode.hasSameResolutionAs(activeMode) &&
-                    mode.refreshRate == activeMode.refreshRate &&
+                    mode.hasSameRefreshRateAs(activeMode) &&
                     mode.modeId != activeMode.modeId
             ) {
                 return@filter false
@@ -349,7 +351,7 @@ constructor(
                         hdrModes.any {
                             it.modeId != mode.modeId &&
                                 it.hasSameResolutionAs(mode) &&
-                                it.refreshRate == mode.refreshRate
+                                it.hasSameRefreshRateAs(mode)
                         }
                     if (hasHdrAlternative) {
                         return@filter false
@@ -369,9 +371,6 @@ constructor(
         isRefreshRateSyncEnabled =
             res.getBoolean(com.android.internal.R.bool.config_refreshRateSynchronizationEnabled) ||
                 (!ConnectedDisplayInjector.isRefreshRateFlagsEnabled())
-        val physicalDpi = injector.getPhysicalDpi(displayId)
-        physicalXDpi = physicalDpi.first
-        physicalYDpi = physicalDpi.second
         val resolutionsArray = res.getIntArray(R.array.config_resolutionsShownOnExternalDisplay)
         allowedResolutions =
             resolutionsArray
@@ -529,10 +528,16 @@ constructor(
                 RefreshRateItem(resolutionSelectedMode.modeId, resolutionSelectedMode.refreshRate)
             )
         } else {
+            // Ensure the selected mode is prioritized over other modes with the same refresh rate
+            // during deduplication.
             allowedModes.values
                 .filter { it.hasSameResolutionAs(resolutionSelectedMode) }
-                .sortedByDescending { it.refreshRate }
-                .distinctBy { it.refreshRate }
+                .sortedWith(
+                    compareByDescending<Mode> { it.getNormalizedRefreshRate() }
+                        .thenByDescending { it.modeId == resolutionSelectedMode.modeId }
+                        .thenByDescending { it.refreshRate }
+                )
+                .distinctBy { it.getNormalizedRefreshRate() }
                 .map { it.toRefreshRateItem() }
         }
     }
@@ -571,7 +576,7 @@ constructor(
             ResolutionItem(this.physicalWidth, this.physicalHeight)
 
         private fun Mode.toRefreshRateItem(): RefreshRateItem =
-            RefreshRateItem(this.modeId, this.refreshRate)
+            RefreshRateItem(this.modeId, getNormalizedRefreshRate(this.refreshRate))
 
         private fun Mode.hasSameResolutionAs(other: Mode?): Boolean {
             if (other == null) return false
@@ -582,6 +587,20 @@ constructor(
         private fun Mode.hasSameResolutionAs(other: ResolutionItem): Boolean {
             return this.physicalWidth == other.physicalWidth &&
                 this.physicalHeight == other.physicalHeight
+        }
+
+        private fun Mode.hasSameRefreshRateAs(other: Mode?): Boolean {
+            if (other == null) return false
+            return this.getNormalizedRefreshRate() == other.getNormalizedRefreshRate()
+        }
+
+        private fun Mode.getNormalizedRefreshRate(): Float {
+            return getNormalizedRefreshRate(this.refreshRate)
+        }
+
+        private fun getNormalizedRefreshRate(refreshRate: Float): Float {
+            // Format to 2 decimal places using US locale to ensure it can be parsed back to float.
+            return String.format(java.util.Locale.US, "%.2f", refreshRate).toFloat()
         }
 
         private const val TAG = "ResRefreshRatePref"

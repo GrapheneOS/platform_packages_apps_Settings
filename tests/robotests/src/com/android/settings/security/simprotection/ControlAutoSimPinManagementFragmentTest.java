@@ -704,12 +704,8 @@ public class ControlAutoSimPinManagementFragmentTest {
                 fragment -> {
                     clickAutomaticRadio(fragment);
 
-                    // Prompt biometric -> Success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
-
                     // Prompt current PIN to disable manual lock
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -765,10 +761,6 @@ public class ControlAutoSimPinManagementFragmentTest {
                 fragment -> {
                     clickAutomaticRadio(fragment);
 
-                    // Prompt biometric -> Success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
-
                     // Dialog for generated PIN should be shown immediately
                     // because default PIN flow enrolled successfully
                     onView(withText(R.string.sim_display_platform_managed_pin))
@@ -807,44 +799,10 @@ public class ControlAutoSimPinManagementFragmentTest {
                 fragment -> {
                     clickAutomaticRadio(fragment);
 
-                    // Prompt biometric -> Success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
-
                     // Because the default PIN failed to work, we fall back to showing a PIN dialog.
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
-                });
-    }
-
-    @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
-    public void switchManualToAutomatic_biometricFail_doesNotChangeState() {
-        CustomShadowTelephonyManager.sEnrollmentStatus =
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
-
-        launchFragment(
-                fragment -> {
-                    clickAutomaticRadio(fragment);
-
-                    // Prompt biometric -> Fail
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
-                            BiometricPrompt.BIOMETRIC_ERROR_CANCELED, "Canceled");
-                    ShadowLooper.idleMainLooper();
-
-                    // State remains Manual
-                    assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, true);
-                    assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, false);
-
-                    // Verify no PIN dialog is shown on biometric failure
-                    Fragment dialog =
-                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
-                    assertThat(dialog).isNull();
                 });
     }
 
@@ -923,17 +881,13 @@ public class ControlAutoSimPinManagementFragmentTest {
                 fragment -> {
                     clickAutomaticRadio(fragment);
 
-                    // Prompt biometric -> Success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
-
                     // Prompt current PIN to disable manual lock.
                     // Initially mock wrong PIN (attempts remaining = 2).
                     CustomShadowTelephonyManager.sIccLockResultCode =
                             PinResult.PIN_RESULT_TYPE_INCORRECT;
                     CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
 
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -945,7 +899,7 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     // Verify incorrect PIN warning with attempts remaining is shown
-                    onView(withText(R.string.provide_current_sim_pin_title))
+                    onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withSubstring("2")).inRoot(isDialog()).check(matches(isDisplayed()));
@@ -1084,10 +1038,6 @@ public class ControlAutoSimPinManagementFragmentTest {
                 fragment -> {
                     setMainToggle(fragment, true);
 
-                    // Biometric Prompt -> Success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
-
                     // Prompt PIN entry
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
@@ -1153,36 +1103,6 @@ public class ControlAutoSimPinManagementFragmentTest {
     @Test
     @EnableFlags({
         android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
-    public void toggleOn_toAutomaticMode_biometricFail_doesNotChangeState() {
-        // SIM protection is off
-        CustomShadowTelephonyManager.sEnrollmentStatus =
-                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
-        mShadowTelephonyManager.setIccLockEnabled(false, UNUSED_PIN);
-
-        launchFragment(
-                fragment -> {
-                    setMainToggle(fragment, true);
-
-                    // Prompt biometric -> Fail
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
-                            BiometricPrompt.BIOMETRIC_ERROR_CANCELED, "Canceled");
-                    ShadowLooper.idleMainLooper();
-
-                    // Toggle remains unchecked (reverts to off)
-                    assertMainToggleChecked(fragment, false);
-
-                    // Verify no PIN dialog is shown on biometric failure
-                    Fragment dialog =
-                            fragment.getChildFragmentManager().findFragmentByTag("CurrentPin");
-                    assertThat(dialog).isNull();
-                });
-    }
-
-    @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI,
         android.security.Flags.FLAG_SIM_PIN_AUTO_MANAGEMENT_ADDITIONS
     })
@@ -1196,10 +1116,6 @@ public class ControlAutoSimPinManagementFragmentTest {
         launchFragment(
                 fragment -> {
                     setMainToggle(fragment, true);
-
-                    // Biometric Prompt -> Success
-                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
-                    ShadowLooper.idleMainLooper();
 
                     // Prompt PIN entry.
                     // Initially mock wrong PIN during enrollment (attempts remaining = 2).

@@ -201,6 +201,7 @@ constructor(
                     display.isConnectedDisplay,
                     display.rotation,
                     display.isHdrSupported,
+                    display.physicalDpi,
                     display.connectionPreference,
                     preference,
                 )

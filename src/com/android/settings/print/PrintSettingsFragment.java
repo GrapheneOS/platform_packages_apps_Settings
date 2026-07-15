@@ -35,6 +35,7 @@ import android.print.PrintJobInfo;
 import android.print.PrintManager;
 import android.print.PrintManager.PrintJobStateChangeListener;
 import android.printservice.PrintServiceInfo;
+import android.provider.SearchIndexableResource;
 import android.provider.Settings;
 import android.text.TextUtils;
 import android.text.format.DateUtils;
@@ -58,6 +59,7 @@ import com.android.settings.R;
 import com.android.settings.flags.Flags;
 import com.android.settings.search.BaseSearchIndexProvider;
 import com.android.settings.spa.SpaActivity;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.search.Indexable;
 import com.android.settingslib.search.SearchIndexable;
 import com.android.settingslib.widget.AppPreference;
@@ -121,7 +123,9 @@ public class PrintSettingsFragment extends ProfileSettingsPreferenceFragment
 
     @Override
     protected int getPreferenceScreenResId() {
-        return R.xml.print_settings;
+        return DesktopSettingsUtils.shouldMovePrintSettingsToDeviceAccessories(getContext())
+                ? R.xml.print_settings_accessories
+                : R.xml.print_settings;
     }
 
     @Override
@@ -546,6 +550,22 @@ public class PrintSettingsFragment extends ProfileSettingsPreferenceFragment
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.print_settings);
+            new BaseSearchIndexProvider() {
+                @Override
+                public List<SearchIndexableResource> getXmlResourcesToIndex(
+                        Context context, boolean enabled) {
+                    final List<SearchIndexableResource> result = new ArrayList<>();
+                    boolean shouldMoveToAccessories = DesktopSettingsUtils
+                            .shouldMovePrintSettingsToDeviceAccessories(context);
+                    final SearchIndexableResource sir = new SearchIndexableResource(context);
+                    if (shouldMoveToAccessories) {
+                        sir.xmlResId = R.xml.print_settings_accessories;
+                    } else {
+                        sir.xmlResId = R.xml.print_settings;
+                    }
+                    result.add(sir);
+                    return result;
+                }
+            };
 }
 // LINT.ThenChange(PrintSettingsApiScreen.kt)

@@ -94,6 +94,7 @@ class DisplayTopologyPreferenceTest {
                         /* isConnectedDisplay= */ true,
                         /* rotation= */ 0,
                         /* isHdrSupported= */ true,
+                        physicalDpi = PhysicalDpi(40.0f, 40.0f),
                     )
                 }
                 .toList()

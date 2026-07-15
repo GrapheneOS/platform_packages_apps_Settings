@@ -19,8 +19,6 @@ package com.android.settings.widget;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
-import android.view.accessibility.AccessibilityNodeInfo;
-import android.widget.ImageView;
 import android.widget.RadioButton;
 
 import androidx.annotation.NonNull;
@@ -32,19 +30,8 @@ import com.android.settingslib.widget.TwoTargetPreference;
 
 /** A preference with tick icon. */
 public class TickButtonPreference extends TwoTargetPreference {
-    private ImageView mCheckIcon;
+    private RadioButton mTickButton;
     private boolean mIsSelected = false;
-    private final View.AccessibilityDelegate mAccessibilityDelegate =
-            new View.AccessibilityDelegate() {
-                @Override
-                public void onInitializeAccessibilityNodeInfo(
-                        View host, AccessibilityNodeInfo info) {
-                    super.onInitializeAccessibilityNodeInfo(host, info);
-                    info.setClassName(RadioButton.class.getName());
-                    info.setCheckable(true);
-                    info.setChecked(mIsSelected);
-                }
-            };
 
     public TickButtonPreference(Context context) {
         super(context);
@@ -64,26 +51,26 @@ public class TickButtonPreference extends TwoTargetPreference {
         if (divider != null) {
             divider.setVisibility(View.GONE);
         }
-        mCheckIcon = (ImageView) holder.findViewById(R.id.check_icon);
+        mTickButton = (RadioButton) holder.findViewById(R.id.tick_button);
         setSelected(mIsSelected);
-        holder.itemView.setAccessibilityDelegate(mAccessibilityDelegate);
     }
 
-    /** Set icon state.*/
+    /** Set selected state. */
     public void setSelected(boolean isSelected) {
-        if (mCheckIcon != null) {
-            mCheckIcon.setVisibility(isSelected ? View.VISIBLE : View.INVISIBLE);
+        if (mTickButton != null) {
+            mTickButton.setChecked(isSelected);
+            mTickButton.setButtonDrawable(isSelected ? R.drawable.ic_check_24dp : 0);
         }
         mIsSelected = isSelected;
     }
 
-    /** Return state of presenting icon. */
+    /** Return selected state. */
     public boolean isSelected() {
         return mIsSelected;
     }
 
     @Override
     protected int getSecondTargetResId() {
-        return R.layout.preference_check_icon;
+        return R.layout.preference_tick_button;
     }
 }

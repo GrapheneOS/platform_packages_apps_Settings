@@ -180,6 +180,29 @@ public class ActionDisabledByAdminDialogTest {
         assertEquals(expectedAdmin, mDialog.getEnforcingAdmin(intent));
     }
 
+    @EnableFlags({Flags.FLAG_POLICY_TRANSPARENCY_REFACTOR_ENABLED,
+            Flags.FLAG_ENFORCING_ADMIN_EXTRA_ENABLED})
+    @Test
+    public void testGetEnforcingAdmin_dpmPolicyTransparencyRefactorEnabled_policyIdentifierRestriction() {
+        final int userId = 123;
+        final String restriction = DevicePolicyIdentifiers.MAX_TIME_TO_LOCK_POLICY;
+        final EnforcingAdmin expectedAdmin = new EnforcingAdmin("test.pkg", new UnknownAuthority(),
+                UserHandle.of(userId));
+        final PolicyEnforcementInfo policyEnforcementInfo = new PolicyEnforcementInfo(
+                List.of(expectedAdmin));
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(
+                DevicePolicyIdentifiers.getIdentifierForUserRestriction(restriction),
+                userId)).thenThrow(new IllegalArgumentException());
+        when(mDevicePolicyManager.getEnforcingAdminsForPolicy(
+                restriction, userId)).thenReturn(policyEnforcementInfo);
+        final Intent intent = new Intent(ACTION_SHOW_ADMIN_SUPPORT_DETAILS);
+        intent.putExtra(Intent.EXTRA_USER_ID, userId);
+        intent.putExtra(DevicePolicyManager.EXTRA_RESTRICTION, restriction);
+        intent.putExtra(DevicePolicyManager.EXTRA_ENFORCING_ADMIN, expectedAdmin);
+
+        assertEquals(expectedAdmin, mDialog.getEnforcingAdmin(intent));
+    }
+
     @Test
     public void testGetEnforcingAdmin_fromNullRestriction_isNull() {
         assertEquals(null,

@@ -19,6 +19,7 @@ package com.android.settings.security.simprotection;
 import android.content.Context;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
 
@@ -29,6 +30,14 @@ public class ManualSimProtectionModePreferenceController
     public ManualSimProtectionModePreferenceController(
             @NonNull Context context, @NonNull String preferenceKey) {
         super(context, preferenceKey);
+    }
+
+    @VisibleForTesting
+    public ManualSimProtectionModePreferenceController(
+            @NonNull Context context,
+            @NonNull String preferenceKey,
+            @NonNull AutoManagedSimPinHelper helper) {
+        super(context, preferenceKey, helper);
     }
 
     @Override

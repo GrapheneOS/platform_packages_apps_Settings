@@ -17,7 +17,6 @@ package com.android.settings.biometrics.face;
 
 import android.content.Context;
 
-import com.android.settings.Utils;
 import com.android.settings.core.BasePreferenceController;
 
 /**
@@ -31,6 +30,6 @@ public class FaceUnlockCategoryPreferenceController extends BasePreferenceContro
 
     @Override
     public int getAvailabilityStatus() {
-        return Utils.isMultipleBiometricsSupported(mContext) ? UNSUPPORTED_ON_DEVICE : AVAILABLE;
+        return UNSUPPORTED_ON_DEVICE;
     }
 }

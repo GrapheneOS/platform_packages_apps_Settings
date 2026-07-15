@@ -230,6 +230,18 @@ public class NetworkProviderWorkerTest {
 
     @Test
     @UiThreadTest
+    public void onActiveDataSubscriptionIdChanged_notifyTelephonyCallback_callUpdateSlice() {
+        mMockNetworkProviderWorker.onSlicePinned();
+        mMockNetworkProviderWorker.receiveNotification(false);
+        mMockNetworkProviderWorker.setDefaultDataSubscriptionId(2);
+
+        mMockNetworkProviderWorker.mTelephonyCallback.onActiveDataSubscriptionIdChanged(2);
+
+        assertThat(mMockNetworkProviderWorker.hasNotification()).isTrue();
+    }
+
+    @Test
+    @UiThreadTest
     public void onDataConnectionStateChanged_notifyTelephonyCallback_callUpdateSlice() {
         mMockNetworkProviderWorker.onSlicePinned();
         mMockNetworkProviderWorker.receiveNotification(false);

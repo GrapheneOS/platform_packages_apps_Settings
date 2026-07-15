@@ -19,8 +19,12 @@ package com.android.settings.biometrics.face;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.Mockito.spy;
+import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.eq;
+import static org.mockito.ArgumentMatchers.anyInt;
 
 import android.content.Context;
+import android.hardware.face.FaceManager;
 
 import com.android.settings.testutils.shadow.ShadowUtils;
 
@@ -28,21 +32,33 @@ import org.junit.After;
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.Mock;
+import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.annotation.Config;
+import org.robolectric.util.ReflectionHelpers;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowUtils.class})
 public class BiometricLockscreenBypassPreferenceControllerTest {
+
+    @Mock
+    private FaceManager mFaceManager;
 
     private Context mContext;
     private BiometricLockscreenBypassPreferenceController mController;
 
     @Before
     public void setUp() {
+        MockitoAnnotations.initMocks(this);
+        ShadowUtils.setFaceManager(mFaceManager);
+
         mContext = spy(RuntimeEnvironment.application);
+        when(mContext.getSystemService(eq(Context.FACE_SERVICE))).thenReturn(mFaceManager);
+
         mController = spy(new BiometricLockscreenBypassPreferenceController(mContext, "test_key"));
+        ReflectionHelpers.setField(mController, "mFaceManager", mFaceManager);
     }
 
     @After
@@ -53,6 +69,8 @@ public class BiometricLockscreenBypassPreferenceControllerTest {
     @Test
     public void isAvailable_multipleBiometricsSupported_shouldReturnAvailable() {
         ShadowUtils.setIsMultipleBiometricsSupported(true);
+        when(mFaceManager.isHardwareDetected()).thenReturn(true);
+        when(mFaceManager.hasEnrolledTemplates(anyInt())).thenReturn(true);
 
         assertThat(mController.isAvailable()).isTrue();
     }

@@ -234,9 +234,7 @@ public class FaceSettings extends DashboardFragment {
                     R.string.private_space_face_unlock_title));
         }
 
-        mLockscreenController = Utils.isMultipleBiometricsSupported(context)
-                ? use(BiometricLockscreenBypassPreferenceController.class)
-                : use(FaceSettingsLockscreenBypassPreferenceController.class);
+        mLockscreenController = use(BiometricLockscreenBypassPreferenceController.class);
         mLockscreenController.setUserId(mUserId);
 
         final int descriptionResId = FeatureFactory.getFeatureFactory()

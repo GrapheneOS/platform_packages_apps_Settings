@@ -1,0 +1,91 @@
+/*
+ * Copyright (C) 2026 The Android Open Source Project
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package com.android.settings.print
+
+import android.content.Context
+import androidx.test.core.app.ApplicationProvider
+import com.android.settings.R
+import com.android.settings.testutils.shadow.ShadowDesktopSettingsUtils
+import com.android.settings.testutils.shadow.ShadowThreadUtils
+import com.google.common.truth.Truth.assertThat
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mockito.kotlin.doReturn
+import org.mockito.kotlin.spy
+import org.mockito.kotlin.stub
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+import org.robolectric.util.ReflectionHelpers
+
+@RunWith(RobolectricTestRunner::class)
+@Config(shadows = [ShadowThreadUtils::class, ShadowDesktopSettingsUtils::class])
+class PrintSettingsFragmentTest {
+
+    private lateinit var context: Context
+
+    @Before
+    fun setUp() {
+        context = ApplicationProvider.getApplicationContext()
+    }
+
+    @Test
+    fun getPreferenceScreenResId_movePrintingTrue_returnsAccessoriesXml() {
+        ShadowDesktopSettingsUtils.setShouldMovePrint(true)
+        val fragment = spy(PrintSettingsFragment())
+        fragment.stub { on { context } doReturn context }
+
+        val resId = ReflectionHelpers.callInstanceMethod<Int>(fragment, "getPreferenceScreenResId")
+        assertThat(resId).isEqualTo(R.xml.print_settings_accessories)
+    }
+
+    @Test
+    fun getPreferenceScreenResId_movePrintingFalse_returnsNormalXml() {
+        ShadowDesktopSettingsUtils.setShouldMovePrint(false)
+        val fragment = spy(PrintSettingsFragment())
+        fragment.stub { on { context } doReturn context }
+
+        val resId = ReflectionHelpers.callInstanceMethod<Int>(fragment, "getPreferenceScreenResId")
+        assertThat(resId).isEqualTo(R.xml.print_settings)
+    }
+
+    @Test
+    fun searchIndexDataProvider_movePrintingTrue_returnsAccessoriesXml() {
+        ShadowDesktopSettingsUtils.setShouldMovePrint(true)
+        val resources =
+            PrintSettingsFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(
+                context,
+                true, /* enabled */
+            )
+
+        assertThat(resources).hasSize(1)
+        assertThat(resources[0].xmlResId).isEqualTo(R.xml.print_settings_accessories)
+    }
+
+    @Test
+    fun searchIndexDataProvider_movePrintingFalse_returnsNormalXml() {
+        ShadowDesktopSettingsUtils.setShouldMovePrint(false)
+        val resources =
+            PrintSettingsFragment.SEARCH_INDEX_DATA_PROVIDER.getXmlResourcesToIndex(
+                context,
+                true, /* enabled */
+            )
+
+        assertThat(resources).hasSize(1)
+        assertThat(resources[0].xmlResId).isEqualTo(R.xml.print_settings)
+    }
+}

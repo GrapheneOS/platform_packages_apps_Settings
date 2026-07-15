@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright (C) 2022 The Android Open Source Project
+<!-- Copyright (C) 2026 The Android Open Source Project
 
      Licensed under the Apache License, Version 2.0 (the "License");
      you may not use this file except in compliance with the License.
@@ -13,12 +13,22 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<ImageView
+
+<PreferenceScreen
     xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/check_icon"
-    android:src="@drawable/ic_check_24dp"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_centerVertical="true"
-    android:layout_marginHorizontal="16dp"
-    android:importantForAccessibility="no"/>
+    xmlns:settings="http://schemas.android.com/apk/res-auto"
+    android:key="print_settings"
+    android:title="@string/print_settings_accessories"
+    settings:keywords="@string/keywords_printing_accessories">
+
+    <PreferenceCategory
+        android:key="print_jobs_category"
+        android:title="@string/print_print_jobs"
+        android:order="0" />
+
+    <PreferenceCategory
+        android:key="print_services_category"
+        android:title="@string/print_settings_title"
+        android:order="1" />
+
+</PreferenceScreen>

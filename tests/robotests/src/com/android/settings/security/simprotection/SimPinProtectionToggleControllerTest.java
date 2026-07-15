@@ -560,7 +560,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         mController.setChecked(true);
         shadowOf(Looper.getMainLooper()).idle();
 
-        verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(any());
+        verify(mAutoManagedSimPinHelper)
+                .getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
     }
 
     @Test

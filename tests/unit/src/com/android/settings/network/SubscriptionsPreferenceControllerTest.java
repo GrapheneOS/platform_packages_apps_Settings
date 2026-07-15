@@ -455,6 +455,82 @@ public class SubscriptionsPreferenceControllerTest {
 
     @Test
     @UiThreadTest
+    public void onTelephonyDisplayInfoChanged_activeDataSubIdDifferentFromDefault_acceptsUpdate() {
+        final String networkType = "5G";
+        final List<SubscriptionInfo> sub = setupMockSubscriptions(2);
+        final TelephonyDisplayInfo telephonyDisplayInfo =
+                new TelephonyDisplayInfo(TelephonyManager.NETWORK_TYPE_LTE,
+                        TelephonyDisplayInfo.OVERRIDE_NETWORK_TYPE_NR_NSA);
+        doReturn(sub.get(0)).when(mSubscriptionManager).getDefaultDataSubscriptionInfo();
+        doReturn(sub.get(1)).when(mSubscriptionManager).getActiveSubscriptionInfo(2);
+        doReturn(true).when(mSubscriptionManager).isSubscriptionVisible(sub.get(1));
+        when(sub.get(1).isOpportunistic()).thenReturn(true);
+        when(sInjector.getDefaultDataSubscriptionId()).thenReturn(1);
+        when(sInjector.getActiveDataSubscriptionId()).thenReturn(2);
+        setupGetIconConditions(2, true, true, true, ServiceState.STATE_IN_SERVICE);
+        doReturn(mock(MobileMappings.Config.class)).when(sInjector).getConfig(mContext);
+        doReturn(networkType)
+                .when(sInjector).getNetworkType(any(), any(), any(), anyInt(), eq(false),
+                        eq(false));
+        when(mTelephonyManager.isDataEnabled()).thenReturn(true);
+
+        mController.onResume();
+        mController.displayPreference(mPreferenceScreen);
+        mController.onTelephonyDisplayInfoChanged(2, telephonyDisplayInfo);
+
+        assertThat(mPreferenceCategory.getPreference(0).getSummary().toString())
+                .isEqualTo("Connected / 5G");
+    }
+
+    @Test
+    @UiThreadTest
+    public void getMobilePreferenceSummary_autoDataSwitchNonDds_displaysTemporarilyConnected() {
+        final String networkType = "5G";
+        final List<SubscriptionInfo> sub = setupMockSubscriptions(2);
+        doReturn(sub.get(0)).when(mSubscriptionManager).getDefaultDataSubscriptionInfo();
+        doReturn(sub.get(1)).when(mSubscriptionManager).getActiveSubscriptionInfo(2);
+        doReturn(true).when(mSubscriptionManager).isSubscriptionVisible(sub.get(1));
+        when(sub.get(1).isOpportunistic()).thenReturn(false);
+        when(sInjector.getDefaultDataSubscriptionId()).thenReturn(1);
+        when(sInjector.getActiveDataSubscriptionId()).thenReturn(2);
+        setupGetIconConditions(1, true, true, true, ServiceState.STATE_IN_SERVICE);
+        doReturn(mock(MobileMappings.Config.class)).when(sInjector).getConfig(mContext);
+        doReturn(networkType)
+                .when(sInjector).getNetworkType(any(), any(), any(), anyInt(), eq(false),
+                        eq(false));
+        when(mTelephonyManager.isDataEnabled()).thenReturn(true);
+
+        mController.onResume();
+        mController.displayPreference(mPreferenceScreen);
+
+        assertThat(mPreferenceCategory.getPreference(0).getSummary().toString())
+                .isEqualTo("Temporarily connected / 5G");
+    }
+
+    @Test
+    @UiThreadTest
+    public void onActiveDataSubscriptionIdChanged_callsUpdate() {
+        final String networkType = "LTE";
+        final List<SubscriptionInfo> sub = setupMockSubscriptions(2);
+        doReturn(sub.get(0)).when(mSubscriptionManager).getDefaultDataSubscriptionInfo();
+        setupGetIconConditions(sub.get(0).getSubscriptionId(), true, true,
+                true, ServiceState.STATE_IN_SERVICE);
+        doReturn(mock(MobileMappings.Config.class)).when(sInjector).getConfig(mContext);
+        doReturn(networkType)
+                .when(sInjector).getNetworkType(any(), any(), any(), anyInt(), eq(false),
+                        eq(false));
+        when(mTelephonyManager.isDataEnabled()).thenReturn(true);
+
+        mController.onResume();
+        mController.displayPreference(mPreferenceScreen);
+        mController.onActiveDataSubscriptionIdChanged(2);
+
+        assertThat(mPreferenceCategory.getPreference(0).getSummary().toString())
+                .isEqualTo("Connected / LTE");
+    }
+
+    @Test
+    @UiThreadTest
     public void onAirplaneModeChanged_providerAndHasSim_noPreference() {
         setupMockSubscriptions(1);
         mController.onResume();
@@ -571,7 +647,7 @@ public class SubscriptionsPreferenceControllerTest {
         final int subId = subs.get(0).getSubscriptionId();
         setupGetIconConditions(subId, false, false, false, ServiceState.STATE_OUT_OF_SERVICE);
 
-        mController.getIcon(subId);
+        mController.getIcon(subId, false /* isShownAutoSwitch */);
 
         verify(sInjector).getNoInternetIcon(any(), anyInt());
     }
@@ -588,7 +664,7 @@ public class SubscriptionsPreferenceControllerTest {
         when(mWifiPickerTrackerHelper.isCarrierNetworkActive()).thenReturn(false);
         when(mWifiPickerTrackerHelper.getCarrierNetworkLevel()).thenReturn(WIFI_LEVEL_MAX);
 
-        mController.getIcon(SUB_ID);
+        mController.getIcon(SUB_ID, false /* isShownAutoSwitch */);
 
         verify(sInjector).getIcon(any(), eq(SIGNAL_STRENGTH_GOOD), anyInt(), anyBoolean(),
                 anyBoolean());
@@ -606,7 +682,7 @@ public class SubscriptionsPreferenceControllerTest {
         when(mWifiPickerTrackerHelper.isCarrierNetworkActive()).thenReturn(true);
         when(mWifiPickerTrackerHelper.getCarrierNetworkLevel()).thenReturn(WIFI_LEVEL_MAX);
 
-        mController.getIcon(SUB_ID);
+        mController.getIcon(SUB_ID, false /* isShownAutoSwitch */);
 
         verify(sInjector).getIcon(any(), eq(WIFI_LEVEL_MAX), anyInt(), anyBoolean(), anyBoolean());
     }
@@ -626,7 +702,7 @@ public class SubscriptionsPreferenceControllerTest {
         when(mWifiPickerTrackerHelper.isCarrierNetworkActive()).thenReturn(true);
         when(mWifiPickerTrackerHelper.getCarrierNetworkLevel()).thenReturn(WIFI_LEVEL_MAX);
 
-        mController.getIcon(SUB_ID);
+        mController.getIcon(SUB_ID, false /* isShownAutoSwitch */);
 
         verify(sInjector).getIcon(any(), eq(WIFI_LEVEL_MAX + 1), eq(WIFI_LEVEL_MAX + 2),
                 anyBoolean(), anyBoolean());
@@ -733,7 +809,7 @@ public class SubscriptionsPreferenceControllerTest {
     }
 
     private List<SubscriptionInfo> setupMockSubscriptions(int count) {
-        return setupMockSubscriptions(count, 0, true);
+        return setupMockSubscriptions(count, 1, true);
     }
 
     /**
@@ -750,6 +826,7 @@ public class SubscriptionsPreferenceControllerTest {
             boolean mobileDataEnabled) {
         if (defaultDataSubId != INVALID_SUBSCRIPTION_ID) {
             when(sInjector.getDefaultDataSubscriptionId()).thenReturn(defaultDataSubId);
+            when(sInjector.getActiveDataSubscriptionId()).thenReturn(defaultDataSubId);
         }
         final ArrayList<SubscriptionInfo> infos = new ArrayList<>();
         for (int i = 0; i < count; i++) {
@@ -763,6 +840,7 @@ public class SubscriptionsPreferenceControllerTest {
             }
             when(info.getSubscriptionId()).thenReturn(subscriptionId);
             when(info.getDisplayName()).thenReturn("sub" + (subscriptionId));
+            doReturn(info).when(mSubscriptionManager).getActiveSubscriptionInfo(subscriptionId);
             doReturn(mgrForSub).when(mTelephonyManager).createForSubscriptionId(eq(subscriptionId));
             when(mgrForSub.getSignalStrength()).thenReturn(signalStrength);
             when(signalStrength.getLevel()).thenReturn(SIGNAL_STRENGTH_GOOD);

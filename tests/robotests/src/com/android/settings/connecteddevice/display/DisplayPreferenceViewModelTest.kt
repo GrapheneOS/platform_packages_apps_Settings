@@ -251,6 +251,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
                 /* isConnectedDisplay= */ false,
                 /* rotation= */ 0,
                 /* isHdrSupported= */ true,
+                PhysicalDpi(40.0f, 40.0f),
             )
         )
         updateDisplaysAndTopology(updatedEnabledDisplays)
@@ -281,6 +282,7 @@ class DisplayPreferenceViewModelTest : ExternalDisplayTestBase() {
                 /* isConnectedDisplay= */ true,
                 /* rotation= */ 0,
                 /* isHdrSupported= */ true,
+                PhysicalDpi(40.0f, 40.0f),
             )
         )
         updateDisplaysAndTopology(updatedEnabledDisplays)

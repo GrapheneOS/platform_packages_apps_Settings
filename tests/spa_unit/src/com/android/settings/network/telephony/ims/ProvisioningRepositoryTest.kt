@@ -46,6 +46,7 @@ class ProvisioningRepositoryTest {
 
     private val mockProvisioningManager =
         mock<ProvisioningManager> {
+            on { getProvisioningStatusForCapability(CAPABILITY, TECH) } doReturn true
             on { registerFeatureProvisioningChangedCallback(any(), any()) } doAnswer
                 {
                     callback = it.arguments[1] as FeatureProvisioningCallback

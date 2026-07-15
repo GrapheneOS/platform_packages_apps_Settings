@@ -33,6 +33,7 @@ import android.os.Bundle;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.security.advancedprotection.AdvancedProtectionManager;
+import android.util.Log;
 
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
@@ -46,6 +47,8 @@ import com.android.settingslib.widget.theme.flags.Flags;
 
 public class ActionDisabledByAdminDialog extends Activity
         implements DialogInterface.OnDismissListener {
+
+    private static final String TAG = "ActionDisabledByAdminDialog";
 
     private ActionDisabledByAdminDialogHelper mDialogHelper;
 
@@ -163,9 +166,32 @@ public class ActionDisabledByAdminDialog extends Activity
         final int userId = getUserIdFromIntent(intent);
 
         if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()) {
-            PolicyEnforcementInfo policyEnforcementInfo = dpm.getEnforcingAdminsForPolicy(
-                    DevicePolicyIdentifiers.getIdentifierForUserRestriction(restriction), userId);
-            return policyEnforcementInfo.getMostImportantEnforcingAdmin();
+            try {
+                PolicyEnforcementInfo policyEnforcementInfo = dpm.getEnforcingAdminsForPolicy(
+                        DevicePolicyIdentifiers.getIdentifierForUserRestriction(restriction),
+                        userId);
+                return policyEnforcementInfo.getMostImportantEnforcingAdmin();
+            } catch (IllegalArgumentException e) {
+                // This exception can be thrown because of the assumption that restriction is a
+                // user restriction as it was the main use case in the past. However, for new
+                // code paths, the dialog can be fired for policy identifiers. When the dialog is
+                // fired for a policy identifier, the caller should attach the EnforcingAdmin
+                // information to the intent as an extra (if the enforcingAdminExtraEnabled flag
+                // is enabled). Until the flag is enabled, we'll check for policy identifier as
+                // fallback.
+                if (!android.app.admin.flags.Flags.enforcingAdminExtraEnabled()) {
+                    // In most of the cases, the restriction is a user restriction. But in case it's
+                    // a policy identifier, try to check for policy identifier.
+                    try {
+                        PolicyEnforcementInfo policyEnforcementInfo =
+                                dpm.getEnforcingAdminsForPolicy(restriction, userId);
+                        return policyEnforcementInfo.getMostImportantEnforcingAdmin();
+                    } catch (IllegalArgumentException e2) {
+                        Log.w(TAG, "Unknown restriction or policy: " + restriction, e2);
+                        return null;
+                    }
+                }
+            }
         }
 
         return dpm.getEnforcingAdmin(userId, restriction);
