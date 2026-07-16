@@ -25,6 +25,7 @@
         android:id="@+id/preview_pager"
         android:layout_width="match_parent"
         android:layout_height="@dimen/accessibility_preview_height"
+        android:theme="@style/PreviewPagerFocusTheme"
         android:contentDescription="@string/screen_zoom_preview_title"
         android:nestedScrollingEnabled="true"
         android:clipChildren="true"
