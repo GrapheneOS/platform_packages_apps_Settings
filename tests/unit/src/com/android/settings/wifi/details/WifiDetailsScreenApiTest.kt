@@ -122,7 +122,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun getSsid_returnsCorrectSsid() = runTest {
         val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         screen.initializeParameters(allParameters)
@@ -133,7 +133,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun getIsConnected_whenConnected_returnsTrue() = runTest {
         mockWifiInfo.stub {
             on { networkId } doReturn TEST_NETWORK_ID
@@ -149,7 +149,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun getIsConnected_whenNotConnected_returnsFalse() = runTest {
         mockWifiInfo.stub {
             on { networkId } doReturn OTHER_NETWORK_ID
@@ -165,7 +165,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun getAutoConnect_valueIsTrue_returnsTrue() = runTest {
         wifiConfiguration.allowAutojoin = true
         val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
@@ -177,7 +177,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun getAutoConnect_valueIsFalse_returnsFalse() = runTest {
         wifiConfiguration.allowAutojoin = false
         val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
@@ -189,7 +189,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun setAutoConnect_valueIsTrue_setWifiConfiguration() = runTest {
         val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         screen.initializeParameters(allParameters)
@@ -200,7 +200,7 @@ class WifiDetailsScreenApiTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2, Flags.FLAG_CATALYST_MIGRATION_26Q4)
     fun setAutoConnect_valueIsFalse_setWifiConfiguration() = runTest {
         val allParameters = screen.getAllPossibleParameters(context, settingsApiContext).first()
         screen.initializeParameters(allParameters)
