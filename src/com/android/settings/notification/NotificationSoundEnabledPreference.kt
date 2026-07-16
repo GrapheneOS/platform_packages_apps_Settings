@@ -17,6 +17,7 @@ package com.android.settings.notification
 
 import android.content.Context
 import com.android.settings.R
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
@@ -41,6 +42,12 @@ class NotificationSoundEnabledPreference :
 
     override val availabilityDescription: String
         get() = "Enabled by com.android.systemui.shared.notification_sound_enabled_preference"
+
+    override val bindingKey: String
+        get() = STORAGE_KEY
+
+    override val storageKey: String
+        get() = STORAGE_KEY
 
     override fun tags(context: Context) = arrayOf(KEY)
 
@@ -69,10 +76,14 @@ class NotificationSoundEnabledPreference :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = android.provider.Settings.System.NOTIFICATION_SOUND_ENABLED
+        const val KEY = "prf_notification_sound_enabled"
+        const val STORAGE_KEY = android.provider.Settings.System.NOTIFICATION_SOUND_ENABLED
 
         private val Context.dataStore: KeyValueStore
-            get() = SettingsSystemStore.get(this).apply { setDefaultValue(KEY, false) }
+            get() =
+                SettingsSystemStore.get(this)
+                    .apply { setDefaultValue(STORAGE_KEY, false) }
+                    .withKeyMapping(KEY, STORAGE_KEY)
     }
 }
 // LINT.ThenChange(NotificationSoundEnabledPreferenceController.java)

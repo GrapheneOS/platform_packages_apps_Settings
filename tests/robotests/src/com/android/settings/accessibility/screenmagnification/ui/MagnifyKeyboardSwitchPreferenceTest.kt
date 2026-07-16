@@ -54,6 +54,12 @@ class MagnifyKeyboardSwitchPreferenceTest {
     @Test
     fun key() {
         assertThat(preference.key)
+            .isEqualTo("prf_magnification_magnify_nav_and_ime_enabled")
+    }
+
+    @Test
+    fun storageKey() {
+        assertThat(preference.storageKey)
             .isEqualTo(Settings.Secure.ACCESSIBILITY_MAGNIFICATION_MAGNIFY_NAV_AND_IME)
     }
 

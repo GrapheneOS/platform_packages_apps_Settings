@@ -21,6 +21,7 @@ import android.provider.Settings
 import com.android.internal.accessibility.AccessibilityShortcutController
 import com.android.settings.R
 import com.android.settings.accessibility.shared.data.ToggleFeatureDataStore
+import com.android.settings.utils.withKeyMapping
 import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
@@ -38,9 +39,12 @@ class ColorInversionMainSwitchPreference(context: Context) :
     private val storage by lazy {
         ToggleFeatureDataStore(
             AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME,
-            SettingsSecureStore.get(context).apply { setDefaultValue(KEY, false) },
-        )
+            SettingsSecureStore.get(context).apply { setDefaultValue(STORAGE_KEY, false) },
+        ).withKeyMapping(KEY, STORAGE_KEY)
     }
+
+    override val storageKey
+        get() = STORAGE_KEY
 
     override fun storage(context: Context) = storage
 
@@ -59,6 +63,7 @@ class ColorInversionMainSwitchPreference(context: Context) :
         get() = SensitivityLevel.NO_SENSITIVITY
 
     companion object {
-        const val KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_INVERSION_ENABLED
+        const val KEY = "prf_color_inversion_enabled"
+        const val STORAGE_KEY = Settings.Secure.ACCESSIBILITY_DISPLAY_INVERSION_ENABLED
     }
 }

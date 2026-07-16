@@ -48,7 +48,7 @@ class MainlineModuleVersionPreference :
     private var moduleVersion: String? = null
 
     override val key: String
-        get() = "module_version"
+        get() = "prf_module_version"
 
     override val purpose: Int
         get() = R.string.module_version_purpose
