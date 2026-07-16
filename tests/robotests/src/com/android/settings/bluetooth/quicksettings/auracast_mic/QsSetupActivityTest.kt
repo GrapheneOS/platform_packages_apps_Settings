@@ -37,7 +37,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import com.android.settings.flags.Flags
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.materialswitch.MaterialSwitch
-import com.google.android.material.textfield.TextInputEditText
+import com.google.android.material.textfield.TextInputLayout
 import com.google.common.truth.Truth.assertThat
 import java.io.ByteArrayInputStream
 import org.junit.After
@@ -120,7 +120,7 @@ class QsSetupActivityTest {
             .get()
             .let { activity ->
                 ShadowLooper.idleMainLooper()
-                val etName = activity.findViewByName<TextInputEditText>("etName")!!
+                val etName = activity.findViewByName<TextInputLayout>("layoutName")!!.editText!!
                 val btnStart = activity.findViewByName<MaterialButton>("btnStart")!!
 
                 assertThat(etName).isNotNull()
@@ -144,7 +144,7 @@ class QsSetupActivityTest {
             .get()
             .let { activity ->
                 ShadowLooper.idleMainLooper()
-                val etName = activity.findViewByName<TextInputEditText>("etName")!!
+                val etName = activity.findViewByName<TextInputLayout>("layoutName")!!.editText!!
                 val btnStart = activity.findViewByName<MaterialButton>("btnStart")!!
 
                 etName.setText("123") // Length 3, invalid
@@ -172,8 +172,8 @@ class QsSetupActivityTest {
             .get()
             .let { dummy ->
                 dummy.let { activity ->
-                    val etName = activity.findViewByName<TextInputEditText>("etName")!!
-                    val etCode = activity.findViewByName<TextInputEditText>("etCode")!!
+                    val etName = activity.findViewByName<TextInputLayout>("layoutName")!!.editText!!
+                    val etCode = activity.findViewByName<TextInputLayout>("layoutCode")!!.editText!!
                     val switchPrivate = activity.findViewByName<MaterialSwitch>("switchPrivate")!!
                     val btnStart = activity.findViewByName<MaterialButton>("btnStart")!!
                     val tvPasswordError = activity.findViewByName<View>("tvPasswordError")!!
@@ -223,7 +223,7 @@ class QsSetupActivityTest {
                 )
             ActivityScenario.launch<QsSetupActivity>(intent).use { scenario ->
                 scenario.onActivity { activity ->
-                    val etName = activity.findViewByName<TextInputEditText>("etName")!!
+                    val etName = activity.findViewByName<TextInputLayout>("layoutName")!!.editText!!
                     val btnStart = activity.findViewByName<MaterialButton>("btnStart")!!
 
                     etName.setText("LiveAuracast")
@@ -367,6 +367,8 @@ class QsSetupActivityTest {
                     ShadowLooper.idleMainLooper()
                     assertThat(btnStart.text.toString())
                         .isEqualTo(activity.getStringByName("auracast_mic_end_btn"))
+                    assertThat(activity.findViewByName<View>("layoutName")!!.isEnabled).isFalse()
+                    assertThat(activity.findViewByName<View>("layoutCode")!!.isEnabled).isFalse()
 
                     // 2. BluetoothAdapter.ACTION_STATE_CHANGED with STATE_OFF
                     val btIntent =
@@ -377,6 +379,8 @@ class QsSetupActivityTest {
                     assertThat(AuracastMicService.isServiceRunning).isFalse()
                     assertThat(btnStart.text.toString())
                         .isEqualTo(activity.getStringByName("auracast_mic_start_btn"))
+                    assertThat(activity.findViewByName<View>("layoutName")!!.isEnabled).isTrue()
+                    assertThat(activity.findViewByName<View>("layoutCode")!!.isEnabled).isTrue()
                 }
             }
     }
@@ -398,7 +402,7 @@ class QsSetupActivityTest {
                 scenario.onActivity { activity ->
                     val switchPrivate = activity.findViewByName<MaterialSwitch>("switchPrivate")!!
                     val layoutPassword = activity.findViewByName<View>("layoutPassword")!!
-                    val etCode = activity.findViewByName<TextInputEditText>("etCode")!!
+                    val etCode = activity.findViewByName<TextInputLayout>("layoutCode")!!.editText!!
 
                     assertThat(switchPrivate.isChecked).isTrue()
                     assertThat(layoutPassword.visibility).isEqualTo(View.VISIBLE)
@@ -589,8 +593,8 @@ class QsSetupActivityTest {
             .get()
             .let { dummy ->
                 dummy.let { activity ->
-                    val etName = activity.findViewByName<TextInputEditText>("etName")!!
-                    val etCode = activity.findViewByName<TextInputEditText>("etCode")!!
+                    val etName = activity.findViewByName<TextInputLayout>("layoutName")!!.editText!!
+                    val etCode = activity.findViewByName<TextInputLayout>("layoutCode")!!.editText!!
                     val switchPrivate = activity.findViewByName<MaterialSwitch>("switchPrivate")!!
                     val btnStart = activity.findViewByName<MaterialButton>("btnStart")!!
 

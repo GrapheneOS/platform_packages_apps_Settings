@@ -42,13 +42,13 @@ import androidx.core.net.toUri
 import com.android.settings.R
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.materialswitch.MaterialSwitch
-import com.google.android.material.textfield.TextInputEditText
+import com.google.android.material.textfield.TextInputLayout
 import kotlin.time.Duration.Companion.seconds
 
 open class QsSetupActivity : Activity() {
 
-    private lateinit var etName: TextInputEditText
-    private lateinit var etCode: TextInputEditText
+    private lateinit var layoutName: TextInputLayout
+    private lateinit var layoutCode: TextInputLayout
     private lateinit var btnStart: MaterialButton
     private lateinit var btnMute: MaterialButton
     private lateinit var switchPrivate: MaterialSwitch
@@ -89,8 +89,8 @@ open class QsSetupActivity : Activity() {
     }
 
     private fun initViews() {
-        etName = findViewById(R.id.etName)
-        etCode = findViewById(R.id.etCode)
+        layoutName = findViewById(R.id.layoutName)
+        layoutCode = findViewById(R.id.layoutCode)
         btnStart = findViewById(R.id.btnStart)
         btnMute = findViewById(R.id.btnMute)
         switchPrivate = findViewById(R.id.switchPrivate)
@@ -147,8 +147,8 @@ open class QsSetupActivity : Activity() {
                     validateForm()
                 }
             }
-        etName.addTextChangedListener(textWatcher)
-        etCode.addTextChangedListener(textWatcher)
+        layoutName.editText?.addTextChangedListener(textWatcher)
+        layoutCode.editText?.addTextChangedListener(textWatcher)
 
         val imm = getSystemService(InputMethodManager::class.java)
         switchPrivate.setOnCheckedChangeListener { _, isChecked ->
@@ -163,23 +163,24 @@ open class QsSetupActivity : Activity() {
                 val codeToSet =
                     if (!savedCode.isNullOrEmpty()) savedCode
                     else getString(R.string.auracast_mic_default_password)
-                etCode.setText(codeToSet)
-                etCode.setSelection(etCode.text?.length ?: 0)
+                layoutCode.editText?.setText(codeToSet)
+                layoutCode.editText?.setSelection(layoutCode.editText?.text?.length ?: 0)
             } else {
                 layoutPassword.visibility = View.GONE
-                etCode.setText("")
-                imm?.hideSoftInputFromWindow(etCode.windowToken, 0)
+                layoutCode.editText?.setText("")
+                imm?.hideSoftInputFromWindow(layoutCode.editText?.windowToken, 0)
             }
             validateForm()
         }
 
         cbShowPassword.setOnCheckedChangeListener { _, isChecked ->
             if (isChecked) {
-                etCode.transformationMethod = null
+                layoutCode.editText?.transformationMethod = null
             } else {
-                etCode.transformationMethod = PasswordTransformationMethod.getInstance()
+                layoutCode.editText?.transformationMethod =
+                    PasswordTransformationMethod.getInstance()
             }
-            etCode.setSelection(etCode.text?.length ?: 0)
+            layoutCode.editText?.setSelection(layoutCode.editText?.text?.length ?: 0)
         }
 
         btnStart.setOnClickListener { onStartButtonClicked() }
@@ -190,7 +191,7 @@ open class QsSetupActivity : Activity() {
         // Debounce locking mechanism: disable button immediately upon click
         // to prevent rapid multi-tap race conditions
         btnStart.isEnabled = false
-        btnStart.alpha = 0.5f
+        btnStart.alpha = ALPHA_DISABLED
         btnStart.postDelayed({ validateForm() }, 1.5.seconds.inWholeMilliseconds)
 
         if (AuracastMicService.isServiceRunning) {
@@ -206,8 +207,13 @@ open class QsSetupActivity : Activity() {
             return
         }
 
-        val name = etName.text.toString().trim()
-        val code = if (switchPrivate.isChecked) etCode.text.toString().trim() else ""
+        val name = layoutName.editText?.text?.toString()?.trim() ?: ""
+        val code =
+            if (switchPrivate.isChecked) {
+                layoutCode.editText?.text?.toString()?.trim() ?: ""
+            } else {
+                ""
+            }
 
         val broadcastName = name
 
@@ -329,29 +335,36 @@ open class QsSetupActivity : Activity() {
             } catch (e: Exception) {
                 null
             }
-        val cleanCode = if (secureCode == null) etCode.text.toString() else secureCode
+        val cleanCode =
+            if (secureCode == null) {
+                layoutCode.editText?.text?.toString() ?: ""
+            } else {
+                secureCode
+            }
         val isEncrypted = cleanCode.isNotEmpty()
 
-        etName.setText(cleanName)
+        layoutName.editText?.setText(cleanName)
         switchPrivate.isChecked = isEncrypted
         if (isEncrypted) {
             layoutPassword.visibility = View.VISIBLE
-            etCode.setText(cleanCode)
+            layoutCode.editText?.setText(cleanCode)
         } else {
             layoutPassword.visibility = View.GONE
-            etCode.setText("")
+            layoutCode.editText?.setText("")
         }
 
         updateServiceStateUi(AuracastMicService.isServiceRunning)
     }
 
     private fun updateServiceStateUi(active: Boolean) {
-        etName.isEnabled = !active
-        etCode.isEnabled = !active
+        Log.i(TAG, "Updating UI state, active=$active")
+        layoutName.isEnabled = !active
+        layoutCode.isEnabled = !active
         switchPrivate.isEnabled = !active
         btnAddImage.isEnabled = !active
-        btnAddImage.alpha = if (!active) 1.0f else 0.5f
+        btnAddImage.alpha = if (!active) ALPHA_ENABLED else ALPHA_DISABLED
         cbShowPassword.isEnabled = !active
+        cbShowPassword.alpha = if (!active) ALPHA_ENABLED else ALPHA_DISABLED
 
         if (active) {
             btnStart.text = getString(R.string.auracast_mic_end_btn)
@@ -400,22 +413,23 @@ open class QsSetupActivity : Activity() {
     }
 
     private fun validateForm() {
+        Log.v(TAG, "Validating form, isServiceRunning=${AuracastMicService.isServiceRunning}")
         if (AuracastMicService.isServiceRunning) {
             btnStart.isEnabled = true
-            btnStart.alpha = 1.0f
+            btnStart.alpha = ALPHA_ENABLED
             tvPasswordError.visibility = View.GONE
             return
         }
 
-        val name = etName.text.toString().trim()
+        val name = layoutName.editText?.text?.toString()?.trim() ?: ""
         val isValidName = name.length in 4..32
 
         if (!switchPrivate.isChecked) {
             tvPasswordError.visibility = View.GONE
             btnStart.isEnabled = isValidName
-            btnStart.alpha = if (btnStart.isEnabled) 1.0f else 0.5f
+            btnStart.alpha = if (btnStart.isEnabled) ALPHA_ENABLED else ALPHA_DISABLED
         } else {
-            val code = etCode.text.toString()
+            val code = layoutCode.editText?.text?.toString() ?: ""
             val codeBytes = code.toByteArray(Charsets.UTF_8)
             // Must contain 4-16 characters
             // and use only letters, numbers and symbols (no whitespace or control chars)
@@ -431,7 +445,7 @@ open class QsSetupActivity : Activity() {
                 tvPasswordError.visibility = View.GONE
                 btnStart.isEnabled = isValidName
             }
-            btnStart.alpha = if (btnStart.isEnabled) 1.0f else 0.5f
+            btnStart.alpha = if (btnStart.isEnabled) ALPHA_ENABLED else ALPHA_DISABLED
         }
     }
 
@@ -485,5 +499,7 @@ open class QsSetupActivity : Activity() {
         private const val TAG = "QsSetupActivity"
         private const val REQUEST_CODE_MIC = 101
         private const val REQUEST_CODE_PICK_IMAGE = 102
+        private const val ALPHA_ENABLED = 1.0f
+        private const val ALPHA_DISABLED = 0.5f
     }
 }
