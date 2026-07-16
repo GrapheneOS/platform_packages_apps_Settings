@@ -263,5 +263,15 @@
             android:name="classname"
             android:value="com.android.settings.Settings$ManageAssistantAudioActivity" />
     </Preference>
+    <Preference
+        android:key="manage_contacts"
+        android:title="@string/manage_contacts_title"
+        android:fragment="com.android.settings.applications.manageapplications.ManageApplications"
+        settings:keywords="@string/keywords_manage_contacts"
+        settings:controller="com.android.settings.applications.specialaccess.ManageContactsPreferenceController">
+        <extra
+            android:name="classname"
+            android:value="com.android.settings.Settings$ManageContactsActivity" />
+    </Preference>
 
 </PreferenceScreen>
