@@ -16,6 +16,7 @@
 
 package com.android.settings.wifi.details2
 
+import android.app.Activity
 import android.content.Context
 import android.net.wifi.WifiConfiguration
 import android.platform.test.annotations.DisableFlags
@@ -36,12 +37,15 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
+import org.mockito.ArgumentMatchers.any;
+import org.mockito.Mockito.never
 import org.mockito.Mockito.verify
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
 import org.mockito.kotlin.stub
 import org.mockito.kotlin.whenever
+import org.robolectric.Robolectric
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
@@ -159,6 +163,36 @@ class WifiSharedPreferenceControllerTest {
         ShadowLooper.idleMainLooper()
 
         assertThat(dialog?.isShowing()).isFalse()
+        verify(mockWifiEntry, never()).connect(any())
+    }
+
+    @Test
+    fun setChecked_conflictingEntry_showsAlertDialog_clickPositiveButton() {
+        val activity = Robolectric.buildActivity(Activity::class.java).setup().get()
+        activity.setTheme(R.style.Theme_Settings_Home)
+        val controllerWithActivity = WifiSharedPreferenceController(
+            activity,
+            "share_configuration",
+            mockWifiPickerTrackerHelper,
+            mockWifiEntry
+        )
+
+        mockWifiConfig.shared = true
+        mockWifiPickerTrackerHelper.stub {
+            on { getWifiPickerTracker() } doReturn mockWifiPickerTracker
+        }
+        whenever(mockWifiPickerTracker.wifiEntries).thenReturn(listOf(mockWifiEntry))
+        ShadowAlertDialogCompat.reset()
+
+        controllerWithActivity.setChecked(true)
+
+        val dialog: AlertDialog? = ShadowAlertDialogCompat.getLatestAlertDialog()
+        assertThat(dialog).isNotNull()
+        dialog?.getButton(AlertDialog.BUTTON_POSITIVE)?.performClick()
+        ShadowLooper.idleMainLooper()
+
+        verify(mockWifiEntry).connect(any())
+        assertThat(activity.isFinishing).isTrue()
     }
 
     @Test

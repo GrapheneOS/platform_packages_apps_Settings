@@ -54,11 +54,7 @@ class WifiSharedPreferenceController(
         val matchingWifiConfiguration: WifiConfiguration? =
             matchingWifiEntry?.getWifiConfiguration()
         if (matchingWifiEntry != null && matchingWifiConfiguration != null) {
-            showAlertDialog(
-                matchingWifiEntry.ssid ?: "",
-                matchingWifiConfiguration.shared,
-                matchingWifiEntry.getKey(),
-            )
+            showAlertDialog(matchingWifiEntry, matchingWifiConfiguration)
             return true
         }
 
@@ -70,7 +66,17 @@ class WifiSharedPreferenceController(
         return R.string.menu_key_network
     }
 
-    private fun showAlertDialog(ssid: String, shared: Boolean, key: String) {
+    private fun showAlertDialog(
+        matchingWifiEntry: WifiEntry,
+        matchingWifiConfiguration: WifiConfiguration
+    ) {
+        val ssid = matchingWifiEntry.ssid
+        if (ssid.isNullOrEmpty()) {
+            return
+        }
+
+        val shared = matchingWifiConfiguration.shared
+        val key = matchingWifiEntry.getKey()
         val title =
             if (shared) mContext.getString(R.string.wifi_share_conflict_dialog_title)
             else mContext.getString(R.string.wifi_private_conflict_dialog_title)
@@ -83,7 +89,9 @@ class WifiSharedPreferenceController(
             .setPositiveButton(mContext.getString(R.string.wifi_conflict_dialog_switch)) {
                 dialog: DialogInterface,
                 which: Int ->
+                matchingWifiEntry.connect(null)
                 launchNetworkDetailsPage(mContext, key, metricsCategory)
+                (mContext as? android.app.Activity)?.finish()
             }
             .setNegativeButton(mContext.getString(R.string.wifi_conflict_dialog_cancel)) {
                 dialog: DialogInterface,
