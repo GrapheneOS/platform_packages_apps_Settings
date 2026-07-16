@@ -371,8 +371,12 @@ public class BatteryUtils {
      * @return instance of the proto class parsed from the string
      */
     @SuppressWarnings("unchecked")
+    @Nullable
     public static <T extends MessageLite> T parseProtoFromString(
             String serializedProto, T protoClass) {
+        if (protoClass == null) {
+            return null;
+        }
         if (serializedProto == null || serializedProto.isEmpty()) {
             return (T) protoClass.getDefaultInstanceForType();
         }
@@ -381,7 +385,7 @@ public class BatteryUtils {
                     protoClass
                             .getParserForType()
                             .parseFrom(Base64.decode(serializedProto, Base64.DEFAULT));
-        } catch (InvalidProtocolBufferException e) {
+        } catch (InvalidProtocolBufferException | NullPointerException e) {
             Log.e(TAG, "Failed to deserialize proto class", e);
             return (T) protoClass.getDefaultInstanceForType();
         }

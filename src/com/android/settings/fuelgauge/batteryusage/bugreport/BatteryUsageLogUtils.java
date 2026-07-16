@@ -97,8 +97,10 @@ public final class BatteryUsageLogUtils {
     }
 
     private static BatteryUsageHistoricalLog parseLogFromString(String storedLogs) {
-        return BatteryUtils.parseProtoFromString(
-                storedLogs, BatteryUsageHistoricalLog.getDefaultInstance());
+        final BatteryUsageHistoricalLog parsedLog =
+                BatteryUtils.parseProtoFromString(
+                        storedLogs, BatteryUsageHistoricalLog.getDefaultInstance());
+        return parsedLog != null ? parsedLog : BatteryUsageHistoricalLog.newBuilder().build();
     }
 
     private static String toString(BatteryUsageHistoricalLogEntry entry) {

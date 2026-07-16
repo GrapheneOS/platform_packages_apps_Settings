@@ -241,5 +241,6 @@ object AppOptModeSharedPreferencesUtils {
         encodedProtoString: String,
     ): AppOptimizationModeEvent {
         return BatteryUtils.parseProtoFromString(encodedProtoString, defaultInstance)
+            ?: defaultInstance
     }
 }
