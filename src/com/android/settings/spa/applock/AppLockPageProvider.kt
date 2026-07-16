@@ -53,6 +53,7 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.android.internal.app.AppLockPermissionReviewActivity
 import com.android.settings.R
+import com.android.settings.safetycenter.ui.applock.AppLockActivityHelper
 import com.android.settings.safetycenter.ui.applock.AppLockAuthHelper
 import com.android.settings.safetycenter.ui.applock.AppLockPreferenceController
 import com.android.settings.safetycenter.ui.applock.AppLockResultHelper
@@ -111,16 +112,22 @@ fun AppLockListPage() {
             return@DisposableEffect onDispose {}
         }
 
-        // Secure the host activity against screenshot capture in the Recents screen
-        // while this sensitive SPA page is active.
-        activity?.setRecentsScreenshotEnabled(false)
-
+        // Secure the host activity against screenshot capture and customize Recents colors while
+        // this sensitive page is active. Privacy is restored in both ON_STOP and onDispose:
+        // 1. ON_STOP handles the app being backgrounded (e.g., user goes Home), ensuring the
+        // Recents switcher appearance is restored.
+        // 2. onDispose handles internal navigation, preventing these privacy settings from
+        // leaking to other pages sharing the same host Activity.
+        // Note: Restoration is skipped during configuration changes (rotation) to prevent UI
+        // flickering.
         val observer = LifecycleEventObserver { _, event ->
             if (event == Lifecycle.Event.ON_START) {
                 val secure = keyguardManager?.isDeviceSecure(context.userId) ?: false
                 if (!secure) {
                     logDebugListPage("Device is insecure, finishing SPA page")
                     activity?.finish()
+                } else if (activity != null) {
+                    AppLockActivityHelper.setupRecentsPrivacy(activity)
                 }
             }
             if (event == Lifecycle.Event.ON_STOP) {
@@ -129,14 +136,16 @@ fun AppLockListPage() {
                         logDebugListPage("ON_STOP: resetting auth (navigated away)")
                         AppLockAuthTracker.isAuthed = false
                     }
+                    AppLockActivityHelper.restoreRecentsPrivacy(activity)
                 }
             }
         }
         lifecycleOwner.lifecycle.addObserver(observer)
         onDispose {
             lifecycleOwner.lifecycle.removeObserver(observer)
-            // Restore screenshot capability for the host activity.
-            activity?.setRecentsScreenshotEnabled(true)
+            if (activity != null && !activity.isChangingConfigurations) {
+                AppLockActivityHelper.restoreRecentsPrivacy(activity)
+            }
         }
     }
 

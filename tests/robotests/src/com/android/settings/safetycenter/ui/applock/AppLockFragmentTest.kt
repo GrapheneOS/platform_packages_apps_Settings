@@ -16,7 +16,10 @@
 
 package com.android.settings.safetycenter.ui.applock
 
+import android.app.ActivityClient
+import android.app.ActivityManager.TaskDescription
 import android.app.Application
+import android.app.IActivityClientController
 import android.app.KeyguardManager
 import android.app.settings.SettingsEnums
 import android.content.ComponentName
@@ -68,6 +71,7 @@ import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settings.testutils.shadow.ShadowAppLockAuthHelper
 import com.android.settings.testutils.shadow.ShadowApplicationPackageManager
 import com.android.settings.testutils.shadow.ShadowUtils
+import com.android.settingslib.Utils.getColorAttrDefaultColor
 import com.android.settingslib.applications.ApplicationsState
 import com.android.settingslib.core.AbstractPreferenceController
 import com.android.settingslib.widget.BannerMessagePreference
@@ -83,10 +87,14 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.any
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
+import org.mockito.Mockito.atLeastOnce
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.times
+import org.mockito.Mockito.verify
 import org.mockito.MockitoAnnotations
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestParameterInjector
@@ -159,6 +167,7 @@ class AppLockFragmentTest {
         ShadowUtils.reset()
         ShadowAppLockAuthHelper.reset()
         AppLockAuthTracker.resetForTesting()
+        ActivityClient.setActivityClientController(null)
         closeable.close()
     }
 
@@ -207,6 +216,53 @@ class AppLockFragmentTest {
     fun getMetricsCategory_returnsAppLockSettings() {
         val fragment = AppLockFragment()
         assertThat(fragment.metricsCategory).isEqualTo(SettingsEnums.APP_LOCK_SETTINGS)
+    }
+
+    @Test
+    fun onStart_configuresRecentsPrivacy() {
+        val mockController = mock(IActivityClientController::class.java)
+        ActivityClient.setActivityClientController(mockController)
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.moveToState(Lifecycle.State.STARTED)
+
+        var expectedBgColor = 0
+        scenario.onFragment { fragment ->
+            expectedBgColor =
+                getColorAttrDefaultColor(fragment.requireContext(), android.R.attr.colorBackground)
+        }
+
+        val captor = ArgumentCaptor.forClass(TaskDescription::class.java)
+        verify(mockController, atLeastOnce()).setTaskDescription(any(), captor.capture())
+
+        val customTd = captor.allValues.find { it.backgroundColor == expectedBgColor }
+        assertThat(customTd).isNotNull()
+        assertThat(customTd!!.statusBarColor).isEqualTo(expectedBgColor)
+        scenario.close()
+    }
+
+    @Test
+    fun onStop_navigatingAway_restoresRecentsPrivacy() {
+        val mockController = mock(IActivityClientController::class.java)
+        ActivityClient.setActivityClientController(mockController)
+
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(themeResId = R.style.Theme_Settings)
+        scenario.moveToState(Lifecycle.State.STARTED)
+
+        // Simulate stopping (navigating away, not rotation)
+        scenario.moveToState(Lifecycle.State.CREATED)
+
+        val captor = ArgumentCaptor.forClass(TaskDescription::class.java)
+        verify(mockController, atLeastOnce()).setTaskDescription(any(), captor.capture())
+        val restoredTd = captor.allValues.last()
+        assertThat(restoredTd).isNotNull()
+        // Verify TaskDescription statusBarColor is reset to 0/transparent
+        // (represented as NEAR_TRANSPARENT_STATUS_BAR_COLOR)
+        assertThat(restoredTd.statusBarColor)
+            .isEqualTo(AppLockActivityHelper.NEAR_TRANSPARENT_STATUS_BAR_COLOR)
+        scenario.close()
     }
 
     @Test
