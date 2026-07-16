@@ -84,6 +84,7 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
     @VisibleForTesting var mProfileStarted = false
     @VisibleForTesting var mCancellationSignal: CancellationSignal? = null
     private var mBiometricPromptShown = false
+    private var mPendingShowBiometricPrompt = false
     private var mUserStateChangeReceiverRegistered = false
     private lateinit var mApprovalMethods: List<ResolveInfo>
 
@@ -115,8 +116,17 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                             mProfileStarted = true
                         }
                         if (!mBiometricPromptShown) {
-                            showBiometricPrompt(mSupervisingUser.identifier)
-                            mBiometricPromptShown = true
+                            if (Flags.showBiometricPromptWhenActivityGainsWindowFocus()) {
+                                if (this@ConfirmSupervisionCredentialsActivity.hasWindowFocus()) {
+                                    showBiometricPrompt(mSupervisingUser.identifier)
+                                    mBiometricPromptShown = true
+                                } else {
+                                    mPendingShowBiometricPrompt = true
+                                }
+                            } else {
+                                showBiometricPrompt(mSupervisingUser.identifier)
+                                mBiometricPromptShown = true
+                            }
                         }
                     }
                 }
@@ -234,6 +244,13 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             mProfileStarted = savedInstanceState.getBoolean(KEY_PROFILE_STARTED, mProfileStarted)
             mBiometricPromptShown =
                 savedInstanceState.getBoolean(KEY_BIOMETRIC_PROMPT_SHOWN, mBiometricPromptShown)
+            if (Flags.showBiometricPromptWhenActivityGainsWindowFocus()) {
+                mPendingShowBiometricPrompt =
+                    savedInstanceState.getBoolean(
+                        KEY_PENDING_SHOW_BIOMETRIC_PROMPT,
+                        mPendingShowBiometricPrompt,
+                    )
+            }
             if (
                 Flags.fixSupervisionBiometricPromptCrash() &&
                     mBiometricPromptShown &&
@@ -303,8 +320,17 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                     }
                     val isUserRunning = activityManager.isUserRunning(mSupervisingUser.identifier)
                     if (isUserRunning) {
-                        showBiometricPrompt(mSupervisingUser.identifier)
-                        mBiometricPromptShown = true
+                        if (Flags.showBiometricPromptWhenActivityGainsWindowFocus()) {
+                            if (hasWindowFocus()) {
+                                showBiometricPrompt(mSupervisingUser.identifier)
+                                mBiometricPromptShown = true
+                            } else {
+                                mPendingShowBiometricPrompt = true
+                            }
+                        } else {
+                            showBiometricPrompt(mSupervisingUser.identifier)
+                            mBiometricPromptShown = true
+                        }
                     }
                 } else {
                     Log.i(TAG, "Bypassing authentication due to active session")
@@ -318,7 +344,22 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
     override fun onSaveInstanceState(outState: Bundle) {
         outState.putBoolean(KEY_PROFILE_STARTED, mProfileStarted)
         outState.putBoolean(KEY_BIOMETRIC_PROMPT_SHOWN, mBiometricPromptShown)
+        outState.putBoolean(KEY_PENDING_SHOW_BIOMETRIC_PROMPT, mPendingShowBiometricPrompt)
         super.onSaveInstanceState(outState)
+    }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (
+            Flags.showBiometricPromptWhenActivityGainsWindowFocus() &&
+                hasFocus &&
+                mPendingShowBiometricPrompt &&
+                !mBiometricPromptShown
+        ) {
+            mPendingShowBiometricPrompt = false
+            showBiometricPrompt(mSupervisingUser.identifier)
+            mBiometricPromptShown = true
+        }
     }
 
     @RequiresPermission(anyOf = [INTERACT_ACROSS_USERS_FULL, MANAGE_USERS])
@@ -543,5 +584,6 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
         // Whether the supervising profile was started by this activity
         const val KEY_PROFILE_STARTED = "profile_started"
         const val KEY_BIOMETRIC_PROMPT_SHOWN = "biometric_prompt_shown"
+        const val KEY_PENDING_SHOW_BIOMETRIC_PROMPT = "pending_show_biometric_prompt"
     }
 }

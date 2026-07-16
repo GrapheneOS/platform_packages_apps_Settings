@@ -204,6 +204,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
     fun onCreate_userIsRunning_savesPromptShownState() {
         setupDefaultMocks()
         mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn true }
@@ -216,6 +217,25 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(
                 outState.getBoolean(
                     ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN
+                )
+            )
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
+    fun onCreate_userIsRunning_savesPromptPendingState() {
+        setupDefaultMocks()
+        mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn true }
+
+        mActivityController.setup()
+        assertThat(mActivity.isFinishing).isFalse()
+
+        val outState = Bundle()
+        mActivityController.saveInstanceState(outState)
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
                 )
             )
             .isTrue()
@@ -318,6 +338,61 @@ class ConfirmSupervisionCredentialsActivityTest {
         assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
         assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
             .isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
+    fun onCreate_withoutWindowFocus_setsPendingBiometricPrompt() {
+        setupDefaultMocks()
+        mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn true }
+
+        // Setup activity without calling visible() so it doesn't gain window focus yet
+        mActivityController.create().start().resume()
+        assertThat(mActivity.isFinishing).isFalse()
+
+        val outState = Bundle()
+        mActivityController.saveInstanceState(outState)
+
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN
+                )
+            )
+            .isFalse()
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
+                )
+            )
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
+    fun onWindowFocusChanged_withPendingPrompt_showsBiometricPrompt() {
+        setupDefaultMocks()
+        mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn true }
+
+        // Setup activity without calling visible() so it doesn't gain window focus yet
+        mActivityController.create().start().resume()
+
+        mActivity.onWindowFocusChanged(true)
+
+        val outState = Bundle()
+        mActivityController.saveInstanceState(outState)
+
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN
+                )
+            )
+            .isTrue()
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
+                )
+            )
+            .isFalse()
     }
 
     @Test
@@ -924,6 +999,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
+    @DisableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
     fun userStateChangeReceiver_receivesUserStopped_restartsProfileAndShowsPrompt() {
         // Arrange: Set up activity but ensure prompt is not shown in onCreate
         setupDefaultMocks()
@@ -952,6 +1028,98 @@ class ConfirmSupervisionCredentialsActivityTest {
                 )
             )
             .isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
+    fun userStateChangeReceiver_receivesUserStopped_withoutWindowFocus_setsPendingState() {
+        setupDefaultMocks()
+        mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn false }
+
+        // Setup activity without calling visible() so it doesn't gain window focus yet
+        mActivityController.create().start().resume()
+
+        val intent =
+            Intent(Intent.ACTION_USER_STOPPED)
+                .putExtra(Intent.EXTRA_USER_HANDLE, SUPERVISING_USER_ID)
+        shadowOf(ApplicationProvider.getApplicationContext<Application>())
+            .getReceiversForIntent(intent)
+            .first()
+            .onReceive(context, intent)
+
+        // Profile is restarted, but prompt is pending due to lack of focus
+        verify(mockActivityManager, times(2)).startProfile(SUPERVISING_USER_HANDLE)
+        assertThat(mActivity.mProfileStarted).isTrue()
+        assertThat(mActivity.isFinishing).isFalse()
+
+        val outState = Bundle()
+        mActivityController.saveInstanceState(outState)
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN
+                )
+            )
+            .isFalse()
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
+                )
+            )
+            .isTrue()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
+    fun userStateChangeReceiver_receivesUserStopped_withWindowFocus_setsPromptShownState() {
+        setupDefaultMocks()
+        mockActivityManager.stub { on { isUserRunning(SUPERVISING_USER_ID) } doReturn false }
+
+        // Setup activity without calling visible() so it doesn't gain window focus yet
+        mActivityController.create().start().resume()
+
+        val intent =
+            Intent(Intent.ACTION_USER_STOPPED)
+                .putExtra(Intent.EXTRA_USER_HANDLE, SUPERVISING_USER_ID)
+        shadowOf(ApplicationProvider.getApplicationContext<Application>())
+            .getReceiversForIntent(intent)
+            .first()
+            .onReceive(context, intent)
+
+        // Profile is restarted, but prompt is pending due to lack of focus
+        verify(mockActivityManager, times(2)).startProfile(SUPERVISING_USER_HANDLE)
+        assertThat(mActivity.mProfileStarted).isTrue()
+        assertThat(mActivity.isFinishing).isFalse()
+
+        val outState = Bundle()
+        mActivityController.saveInstanceState(outState)
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN
+                )
+            )
+            .isFalse()
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
+                )
+            )
+            .isTrue()
+
+        mActivity.onWindowFocusChanged(true)
+
+        mActivityController.saveInstanceState(outState)
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN
+                )
+            )
+            .isTrue()
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
+                )
+            )
+            .isFalse()
     }
 
     @Test
@@ -1408,6 +1576,7 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_SHOW_BIOMETRIC_PROMPT_WHEN_ACTIVITY_GAINS_WINDOW_FOCUS)
     fun onCreate_withSavedInstanceState_restoresStateAndBypassesPrompt() {
         // Arrange
         setupDefaultMocks()
@@ -1415,6 +1584,10 @@ class ConfirmSupervisionCredentialsActivityTest {
             Bundle().apply {
                 putBoolean(ConfirmSupervisionCredentialsActivity.KEY_PROFILE_STARTED, true)
                 putBoolean(ConfirmSupervisionCredentialsActivity.KEY_BIOMETRIC_PROMPT_SHOWN, true)
+                putBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT,
+                    false,
+                )
             }
 
         // Act: Create activity with savedInstanceState
@@ -1428,6 +1601,15 @@ class ConfirmSupervisionCredentialsActivityTest {
         // Assert: State is restored and startProfile is not called again
         assertThat(mActivity.mProfileStarted).isTrue()
         verify(mockActivityManager, never()).startProfile(any())
+
+        val outState = Bundle()
+        mActivityController.saveInstanceState(outState)
+        assertThat(
+                outState.getBoolean(
+                    ConfirmSupervisionCredentialsActivity.KEY_PENDING_SHOW_BIOMETRIC_PROMPT
+                )
+            )
+            .isFalse()
     }
 
     @Test
