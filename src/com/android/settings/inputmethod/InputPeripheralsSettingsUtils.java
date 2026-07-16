@@ -39,6 +39,7 @@ import android.view.inputmethod.InputMethodSubtype;
 import androidx.annotation.StringRes;
 
 import com.android.settings.R;
+import com.android.settings.flags.Flags;
 
 import java.util.Arrays;
 import java.util.Comparator;
@@ -82,6 +83,12 @@ public class InputPeripheralsSettingsUtils {
             }
             if ((device.getSources() & InputDevice.SOURCE_TOUCHPAD)
                     == InputDevice.SOURCE_TOUCHPAD) {
+                if (Flags.hideTouchpadSettingsForTouchNav()
+                        && (device.getSources() & InputDevice.SOURCE_TOUCH_NAVIGATION)
+                        == InputDevice.SOURCE_TOUCH_NAVIGATION) {
+                    // Do not consider devices using touch navigation as a valid touchpad.
+                    continue;
+                }
                 return true;
             }
         }
