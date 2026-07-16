@@ -32,7 +32,6 @@
     <string name="user_summary_not_set_up" msgid="4602868481732886115">"Non configurée"</string>
     <string name="guest_category_title" msgid="5562663588315329152">"Invitée (Vous)"</string>
     <string name="user_remove_last_admin_message" msgid="1144142132714186560">"Vous êtes la seule administratrice sur cet appareil. Vous ne pouvez donc pas supprimer votre profil utilisateur. Si vous souhaitez supprimer votre profil utilisateur, vous pouvez désigner un autre utilisateur comme administrateur ou effacer toutes les données de l\'appareil en accédant à Système &gt; Options de réinitialisation &gt; Effacer toutes les données (rétablir la configuration d\'usine)."</string>
-    <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Je suis prête"</string>
     <string name="users_summary" msgid="8473589474976307510">"Connectée en tant que \"<xliff:g id="USER_NAME">%1$s</xliff:g>\""</string>
     <string name="credman_confirmation_message_new_ui" msgid="6126274509951156460">"&lt;b&gt;Désactiver tous les services ?&lt;/b&gt; &lt;br/&gt; &lt;br/&gt; Les mots de passe, clés d\'accès ainsi que d\'autres informations sauvegardées ne seront pas disponibles pour la saisie automatique lorsque vous serez connectée"</string>
     <string name="zen_suggestion_summary" msgid="1984990920503217">"Suspendre les notifications pour rester concentrée"</string>

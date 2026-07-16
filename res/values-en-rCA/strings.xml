@@ -113,6 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Notifications"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"By default, audio output is determined by individual apps"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Use System Selection (Default)"</string>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64kbps (LOW 0)"</item>
+    <item msgid="3289906567183034685">"160kbps (LOW 1)"</item>
+    <item msgid="3419056377199422857">"192kbps (LOW 2)"</item>
+    <item msgid="163135169357309452">"256kbps (LOW 3)"</item>
+    <item msgid="186826465089604406">"320kbps (LOW 4)"</item>
+    <item msgid="6990815510931634606">"400kbps (LOW)"</item>
+    <item msgid="3177616454603843139">"500kbps (MID)"</item>
+    <item msgid="4053722053042592239">"900kbps (HIGH)"</item>
+    <item msgid="2624343354064845834">"1000kbps (HIGH 1)"</item>
+    <item msgid="6089902233351530920">"Best Effort (Adaptive Bit Rate)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1000kbps"</item>
+    <item msgid="5100791392830935494">"Best Effort"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Bluetooth Audio Playback Quality"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"Unnamed Bluetooth device"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"Searching"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"No nearby Bluetooth devices were found."</string>
@@ -951,16 +976,6 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Detail NFC logging is intended for development purposes only. Additional NFC data is included in bug reports, which may contain private information. Restart your device to change this setting."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Restart"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"External displays"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Built-in display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Move your mouse between displays"</string>
@@ -6534,18 +6549,31 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recents, Home, Back."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatic unlock unavailable"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"A screen lock is required to use SIM protection with automatic unlock. You can still use manual unlock to protect your SIM."</string>
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
-    <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
-    <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Add image"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Private channel"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Turning this on will require users to enter a password"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Broadcast Name"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"Password"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Device Mic"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Wired Mic"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Broadcasting"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"Your password must contain 4–16 characters and use only letters, numbers and symbols"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Start"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"End"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Mute"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Unmute"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"Show password"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth off"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Failed to select image"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Application <xliff:g id="APP_NAME">%1$s</xliff:g> will no longer manage <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"Associated Devices"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"Manage devices that are associated with your device."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI Automation"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Allow context aware AI automation"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Personal Context Sync"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sync context data for personalized services"</string>
+    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
     <skip />
 </resources>
