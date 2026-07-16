@@ -96,8 +96,9 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        if (mAutoManagedSimPinHelper.getSubscriptionIdForSlot(mSlotIndex)
-                == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+        if (!isShowPinDialogRequested()
+                && mAutoManagedSimPinHelper.getSubscriptionIdForSlot(mSlotIndex)
+                        == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             finishActivityIfAlive();
             return;
         }
@@ -115,16 +116,21 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
         }
     }
 
-    private void showPinDialogIfNeeded() {
+    private boolean isShowPinDialogRequested() {
         Bundle args = getArguments();
-        if (args == null || !args.getBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, false)) {
+        return args != null && args.getBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, false);
+    }
+
+    private void showPinDialogIfNeeded() {
+        if (!isShowPinDialogRequested()) {
             return;
         }
 
         int subId =
-                args.getInt(
-                        android.provider.Settings.EXTRA_SUB_ID,
-                        SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+                getArguments()
+                        .getInt(
+                                android.provider.Settings.EXTRA_SUB_ID,
+                                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
         if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
             return;
         }

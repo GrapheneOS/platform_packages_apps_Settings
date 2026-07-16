@@ -113,6 +113,28 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Notificações"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Por padrão, a saída de áudio é determinada por apps individuais"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Usar seleção do sistema (padrão)"</string>
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
+    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
+    <skip />
     <string name="bluetooth_device" msgid="2217973503732544291">"Dispositivo Bluetooth sem nome"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"Pesquisar"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"Nenhum dispositivo Bluetooth encontrado."</string>
@@ -951,16 +973,6 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"O registro detalhado de NFC é destinado apenas a fins de desenvolvimento. Dados NFC extras estão incluídos em relatórios de bugs, que podem conter informações particulares. Reinicie o dispositivo para mudar essa configuração."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Reiniciar"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Monitores externos"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Tela integrada"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Cursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Mova o mouse entre as telas"</string>
@@ -986,22 +998,14 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"Nenhuma tela conectada"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"Conecte uma tela externa para começar ou tente usar um cabo diferente"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"Mais opções"</string>
-    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
-    <skip />
+    <string name="external_display_navbar_mode_title" msgid="152523998502158993">"Barra de navegação"</string>
+    <string name="external_display_navbar_mode_summary" msgid="2119895144842032778">"Gerenciar quando a navegação com três botões aparece em todas as telas externas"</string>
+    <string name="external_display_navbar_mode_never" msgid="378055021130547894">"Nunca"</string>
+    <string name="external_display_navbar_mode_never_summary" msgid="3138926552920229725">"Não mostrar botões de navegação em telas externas"</string>
+    <string name="external_display_navbar_mode_always" msgid="8585496622077515701">"Sempre"</string>
+    <string name="external_display_navbar_mode_always_summary" msgid="436632930571395401">"Sempre mostrar botões de navegação em todas as telas externas"</string>
+    <string name="external_display_navbar_mode_auto" msgid="6881993176081000236">"Automático"</string>
+    <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Mostrar botões com base nas configurações de navegação do trackpad e da tela integrada"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausar a animação de texto de dica"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Pressione e arraste para reorganizar as telas"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Toque para mostrar as setas de navegação"</string>
@@ -1019,10 +1023,8 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"Tela: %1$s movida para baixo"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"Tela: %1$s movida para a esquerda"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"Tela: %1$s movida para a direita"</string>
-    <!-- no translation found for down_arrow_expand (405887839835187596) -->
-    <skip />
-    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
-    <skip />
+    <string name="down_arrow_expand" msgid="405887839835187596">"Abrir configurações"</string>
+    <string name="up_arrow_collapse" msgid="8578456707115424738">"Fechar configurações"</string>
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"espelho"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Ativar tela sem fio"</string>
@@ -1541,8 +1543,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Proteção do chip"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Proteja seu chip com um PIN para que ele não possa ser usado se for removido deste dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Não é possível remover o eSIM deste dispositivo"</string>
-    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="680509685772057073">"Quando você ativa a proteção com PIN, o chip é bloqueado ao reiniciar, fazer a redefinição de fábrica ou remover o chip do dispositivo. Por padrão, o chip é desbloqueado de modo automático quando você desbloqueia o aparelho.\n\nVocê também pode escolher o desbloqueio manual do chip, configurando o sistema para sempre solicitar o PIN. Essa proteção manual também está disponível para eSIMs.\n\nÉ possível fazer chamadas de emergência mesmo com o chip bloqueado."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear chip"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Alterar PIN do chip"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Defina um novo PIN para seu chip"</string>
@@ -1559,10 +1560,8 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Não é possível desativar o bloqueio do chip"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Não é possível ativar o bloqueio do chip"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
-    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
-    <skip />
-    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
-    <skip />
+    <string name="sim_enter_continue" msgid="3152994480567589915">"Continuar"</string>
+    <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirmar"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancelar"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Salvar PIN no gerenciador de senhas"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Configurações da proteção do chip"</string>
@@ -1583,11 +1582,9 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN do chip gerenciado pelo Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Exigir PIN para usar o telefone"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"A tela de bloqueio é necessária para a proteção automática do chip. No momento, só é possível usar a manual"</string>
-    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Digite o PIN para ativar a proteção do chip"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Digite o PIN atual do chip para continuar"</string>
-    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Digite o PIN para desativar a proteção do chip"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar padrão da operadora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escolha o modo de proteção do chip"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueio manual"</string>
@@ -1597,17 +1594,12 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Definir um novo PIN do chip"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"O PIN do chip precisa ter de 4 a 8 dígitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Digite o PIN do chip de novo"</string>
-    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
-    <skip />
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Os PINs são diferentes"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorreto. # tentativa restante.}one{PIN incorreto. # tentativa restante.}other{PIN incorreto. # tentativas restantes.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
-    <skip />
-    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
-    <skip />
-    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
-    <skip />
-    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Digite o PIN do chip"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Digite o novo PIN do chip"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Digite o novo PIN do chip mais uma vez"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Digite o PIN atual do chip"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primeiro slot do chip"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segundo slot do chip"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN do chip redefinido para o PIN anterior"</string>
@@ -2807,7 +2799,7 @@
     <string name="accessibility_shortcut_type_software_gesture" msgid="5608959693931019059">"Deslizar de baixo para cima com dois dedos"</string>
     <string name="accessibility_shortcut_type_hardware" msgid="4834144210432451916">"Mantenha as teclas de volume pressionadas"</string>
     <string name="accessibility_shortcut_type_triple_tap" msgid="7717524216825494543">"Tocar na tela três vezes"</string>
-    <string name="accessibility_shortcut_edit_screen_title" msgid="4494142067760961499">"Editar atalhos de acessibilidade"</string>
+    <string name="accessibility_shortcut_edit_screen_title" msgid="4494142067760961499">"Edit. atalhos de acessibilidade"</string>
     <string name="accessibility_shortcut_edit_screen_prompt" msgid="5966054283114856682">"Escolha o atalho para %1$s"</string>
     <string name="a11y_button_shortcut_unassigned_setting_unavailable_summary" msgid="8268632664568192689">"Para usar essa ferramenta, ative o atalho do botão de acessibilidade na página de um recurso de acessibilidade"</string>
     <string name="a11y_volume_keys_shortcut_unassigned_setting_unavailable_summary" msgid="2232737783140069174">"Para usar essa ferramenta, ative o atalho de teclas de volume na página de um recurso de acessibilidade"</string>
@@ -2870,10 +2862,8 @@
     <string name="color_correction_main_switch_summary" msgid="1701659341179678156">"Ajusta a exibição das cores para ajudar pessoas com deficiência na visualização de cores"</string>
     <string name="color_correction_type_title" msgid="4441249620682402155">"Tipos de correção"</string>
     <string name="color_correction_footer_description" msgid="3958869461309708701">"A correção de cor altera as cores da tela para ajudar a distinguir diferentes tons. Este recurso foi criado para pessoas com deficiência na visualização de cores e não se destina ao aprimoramento da exibição para uso geral."</string>
-    <!-- no translation found for color_correction_preview_photo_title (4173292346780437725) -->
-    <skip />
-    <!-- no translation found for color_correction_preview_map_title (7116748930246716317) -->
-    <skip />
+    <string name="color_correction_preview_photo_title" msgid="4173292346780437725">"Foto de exemplo"</string>
+    <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Mapa de exemplo"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Exemplo de e-mail"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Bom dia! Este é o &lt;a href=&gt;documento compartilhado&lt;/a&gt; do projeto. Analise os &lt;font color=red&gt;itens urgentes&lt;/font&gt; marcados em vermelho e os &lt;font color=green&gt;itens concluídos&lt;/font&gt; em verde."</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Vermelho e verde, dificuldade com a cor verde"</string>
@@ -4595,7 +4585,7 @@
     <string name="abt_verify_how_it_works_step_2" msgid="4793392724346629168">"Use este dispositivo para ler o QR code que aparece no outro."</string>
     <string name="abt_verify_how_it_works_step_3" msgid="5038801709136714964">"Verifique se as informações nas duas telas são idênticas."</string>
     <string name="abt_verify_im_ready_button" msgid="1454778680779453535">"Tudo pronto"</string>
-    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Acesse este endereço da web com seu outro dispositivo"</string>
+    <string name="abt_verify_step2_title" msgid="4720092395808221954">"Acesse este endereço da web no seu outro dispositivo"</string>
     <string name="abt_verify_step2_subtitle" msgid="4412685660925386347">"No outro dispositivo, leia este QR code ou insira o endereço da web abaixo. Siga as instruções e volte aqui para continuar."</string>
     <string name="abt_verify_step2_warning" msgid="5163842912854893503">"Verifique se você está no endereço da web correto"</string>
     <string name="abt_verify_step3_title" msgid="8416263387112336330">"Leia o QR code no outro dispositivo"</string>
@@ -4825,8 +4815,8 @@
     <string name="computer_control_automation_other_digital_assistants" msgid="6688427612561941996">"Outros assistentes digitais"</string>
     <string name="computer_control_automation_digital_assistants" msgid="7750833327785497551">"Assistentes digitais"</string>
     <string name="computer_control_automation_agent_list_empty_title" msgid="3764525755697911537">"Você não tem apps que podem usar a automação de tela"</string>
-    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"O <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pode acessar e interagir com o conteúdo da tela dos apps que você autorizou a te ajudar nas suas atividades."</string>
-    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Quando <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> é definido como seu assistente digital padrão, ele pode acessar e interagir com o conteúdo da tela de apps que você autorizou a te ajudar nas suas atividades."</string>
+    <string name="computer_control_automation_sub_heading" msgid="2677487096287090960">"O <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> pode te ajudar em diversas atividades acessando e interagindo com o conteúdo da tela dos apps que você autorizou."</string>
+    <string name="computer_control_automation_sub_heading_non_default_assistant" msgid="4859965351191667364">"Quando <xliff:g id="AGENT_APP_NAME">%1$s</xliff:g> é definido como seu assistente digital padrão, ele pode acessar e interagir com o conteúdo da tela dos apps que você autorizou para te ajudar em diversas atividades."</string>
     <string name="computer_control_automation_footer_info" msgid="3763944064782921476">"Os apps com a opção &lt;strong&gt;Sempre permitir&lt;/strong&gt; escolhida nas permissões aparecem aqui. Os apps que você permitiu &lt;strong&gt;Apenas esta vez&lt;/strong&gt; ou não permitiu não são exibidos."</string>
     <string name="computer_control_automation_footer_summary" msgid="4638056529580305912">"Quando você remove um app nesta tela, <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com apps conectados a <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras maneiras."</string>
     <string name="computer_control_automation_footer_summary_flag_per_app_consent_v2" msgid="7568335589988153019">"Mesmo que você escolha &lt;strong&gt;Perguntar sempre&lt;/strong&gt; ou &lt;strong&gt;Não permitir&lt;/strong&gt; para um app, o <xliff:g id="AGENT_APP_NAME_0">%1$s</xliff:g> ainda pode interagir com ele se estiver conectado ao <xliff:g id="AGENT_APP_NAME_1">%1$s</xliff:g> de outras formas."</string>
@@ -6551,12 +6541,47 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"O bloqueio de app protege os aplicativos com uma biometria ou um bloqueio de tela"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Configurações de bloqueio de app"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Segurança do chip"</string>
-    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
-    <skip />
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Solicite o PIN para desbloquear o chip se ele for retirado deste dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Voltar, Início, Recentes."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Início, Voltar."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"O desbloqueio automático não está disponível"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necessário ter um bloqueio de tela para usar a proteção do chip com desbloqueio automático. Você ainda pode usar o desbloqueio manual para proteger o chip."</string>
+    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <skip />
+    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <skip />
+    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <skip />
+    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <skip />
+    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <skip />
+    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <skip />
+    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <skip />
+    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <skip />
+    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <skip />
+    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <skip />
+    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <skip />
+    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <skip />
+    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <skip />
+    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <skip />
     <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
     <skip />
     <!-- no translation found for associated_device_title (4751352027024582910) -->
@@ -6570,5 +6595,7 @@
     <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
     <skip />
     <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
+    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
     <skip />
 </resources>

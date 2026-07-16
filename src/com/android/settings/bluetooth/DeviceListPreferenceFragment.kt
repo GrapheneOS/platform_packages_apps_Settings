@@ -34,6 +34,7 @@ import androidx.preference.PreferenceCategory
 import androidx.preference.PreferenceGroup
 import com.android.settings.R
 import com.android.settings.dashboard.RestrictedDashboardFragment
+import com.android.settings.flags.Flags
 import com.android.settingslib.bluetooth.BluetoothCallback
 import com.android.settingslib.bluetooth.BluetoothDeviceFilter
 import com.android.settingslib.bluetooth.BluetoothUtils
@@ -57,42 +58,32 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
     RestrictedDashboardFragment(restrictedKey), BluetoothCallback {
 
     enum class ScanType {
-        CLASSIC, LE
+        CLASSIC,
+        LE,
     }
 
     private var scanType = ScanType.CLASSIC
     private var filter: BluetoothDeviceFilter.Filter = BluetoothDeviceFilter.ALL_FILTER
     private var leScanFilters: List<ScanFilter>? = null
 
-    @JvmField
-    @VisibleForTesting
-    var mScanEnabled = false
+    @JvmField @VisibleForTesting var mScanEnabled = false
 
-    @JvmField
-    var mSelectedDevice: BluetoothDevice? = null
+    @JvmField var mSelectedDevice: BluetoothDevice? = null
 
-    @JvmField
-    var mBluetoothAdapter: BluetoothAdapter? = null
+    @JvmField var mBluetoothAdapter: BluetoothAdapter? = null
 
-    @JvmField
-    var mLocalManager: LocalBluetoothManager? = null
+    @JvmField var mLocalManager: LocalBluetoothManager? = null
 
-    @JvmField
-    var mCachedDeviceManager: CachedBluetoothDeviceManager? = null
+    @JvmField var mCachedDeviceManager: CachedBluetoothDeviceManager? = null
 
-    @JvmField
-    @VisibleForTesting
-    var mDeviceListGroup: PreferenceGroup? = null
+    @JvmField @VisibleForTesting var mDeviceListGroup: PreferenceGroup? = null
 
     @VisibleForTesting
-    val devicePreferenceMap =
-        ConcurrentHashMap<CachedBluetoothDevice, BluetoothDevicePreference>()
+    val devicePreferenceMap = ConcurrentHashMap<CachedBluetoothDevice, BluetoothDevicePreference>()
 
-    @JvmField
-    val mSelectedList: MutableList<BluetoothDevice> = ArrayList()
+    @JvmField val mSelectedList: MutableList<BluetoothDevice> = ArrayList()
 
-    @VisibleForTesting
-    var lifecycleScope: CoroutineScope? = null
+    @VisibleForTesting var lifecycleScope: CoroutineScope? = null
 
     private var showDevicesWithoutNames = false
 
@@ -121,14 +112,13 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
         }
         mBluetoothAdapter = BluetoothAdapter.getDefaultAdapter()
         mCachedDeviceManager = mLocalManager!!.cachedDeviceManager
-        showDevicesWithoutNames = SystemProperties.getBoolean(
-            BLUETOOTH_SHOW_DEVICES_WITHOUT_NAMES_PROPERTY, false
-        )
+        showDevicesWithoutNames =
+            SystemProperties.getBoolean(BLUETOOTH_SHOW_DEVICES_WITHOUT_NAMES_PROPERTY, false)
         initPreferencesFromPreferenceScreen()
         mDeviceListGroup = findPreference<Preference>(deviceListKey) as PreferenceCategory
     }
 
-    /** find and update preference that already existed in preference screen  */
+    /** find and update preference that already existed in preference screen */
     protected abstract fun initPreferencesFromPreferenceScreen()
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
@@ -158,13 +148,27 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
         mDeviceListGroup!!.removeAll()
     }
 
+    /**
+     * Whether discovery relevance filtering is enabled for this fragment.
+     *
+     * By default, it returns [Flags.enableBluetoothDeviceFiltering]. Subclasses can override
+     * this to return false to opt-out of filtering.
+     */
+    open val isDiscoveryRelevanceFilteringEnabled: Boolean
+        get() = Flags.enableBluetoothDeviceFiltering()
+
     @JvmOverloads
     fun addCachedDevices(filterForCachedDevices: BluetoothDeviceFilter.Filter? = null) {
         lifecycleScope?.launch {
             withContext(Dispatchers.Default) {
-                mCachedDeviceManager!!.cachedDevicesCopy
+                val relevanceFilter =
+                    BluetoothDiscoveryRelevanceFilter.takeIf { isDiscoveryRelevanceFilteringEnabled }
+                mCachedDeviceManager!!
+                    .cachedDevicesCopy
                     .filter {
-                        filterForCachedDevices == null || filterForCachedDevices.matches(it.device)
+                        (filterForCachedDevices == null ||
+                            filterForCachedDevices.matches(it.device)) &&
+                            (relevanceFilter == null || relevanceFilter.matches(it.device))
                     }
                     .forEach(::onDeviceAdded)
             }
@@ -191,9 +195,7 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
     }
 
     override fun onDeviceAdded(cachedDevice: CachedBluetoothDevice) {
-        lifecycleScope?.launch {
-            addDevice(cachedDevice)
-        }
+        lifecycleScope?.launch { addDevice(cachedDevice) }
     }
 
     private suspend fun addDevice(cachedDevice: CachedBluetoothDevice) =
@@ -204,13 +206,20 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
             }
             // LE filters was already applied at scan time. We just need to check if the classic
             // filter matches
-            if (scanType == ScanType.LE
-                || (scanType == ScanType.CLASSIC && filter.matches(cachedDevice.device) == true)) {
+            val matchesFilter = when {
+                scanType == ScanType.LE -> true
+                isDiscoveryRelevanceFilteringEnabled ->
+                    filter.matches(cachedDevice.device) &&
+                        BluetoothDiscoveryRelevanceFilter.matches(cachedDevice.device)
+                else -> filter.matches(cachedDevice.device)
+            }
+            if (matchesFilter) {
                 createDevicePreference(cachedDevice)
             }
         }
 
-    private suspend fun createDevicePreference(cachedDevice: CachedBluetoothDevice) {
+    @VisibleForTesting
+    protected open suspend fun createDevicePreference(cachedDevice: CachedBluetoothDevice) {
         if (mDeviceListGroup == null) {
             Log.w(
                 TAG,
@@ -218,26 +227,29 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
             )
             return
         }
-        if (cachedDevice.device.bondState == BluetoothDevice.BOND_BONDED
-            && BluetoothUtils.isExclusivelyManagedBluetoothDevice(
-                prefContext, cachedDevice.device)) {
+        if (
+            cachedDevice.device.bondState == BluetoothDevice.BOND_BONDED &&
+                BluetoothUtils.isExclusivelyManagedBluetoothDevice(prefContext, cachedDevice.device)
+        ) {
             Log.d(TAG, "Trying to create preference for a exclusively managed device")
             return
         }
         // Only add device preference when it's not found in the map and there's no other state
         // message showing in the list
-        val preference = devicePreferenceMap.computeIfAbsent(cachedDevice) {
-            BluetoothDevicePreference(
-                prefContext,
-                cachedDevice,
-                showDevicesWithoutNames,
-                BluetoothDevicePreference.SortType.TYPE_FIFO,
-            ).apply {
-                key = cachedDevice.device.address
-                //Set hideSecondTarget is true if it's bonded device.
-                hideSecondTarget(true)
+        val preference =
+            devicePreferenceMap.computeIfAbsent(cachedDevice) {
+                BluetoothDevicePreference(
+                        prefContext,
+                        cachedDevice,
+                        showDevicesWithoutNames,
+                        BluetoothDevicePreference.SortType.TYPE_FIFO,
+                    )
+                    .apply {
+                        key = cachedDevice.device.address
+                        // Set hideSecondTarget is true if it's bonded device.
+                        hideSecondTarget(true)
+                    }
             }
-        }
         withContext(Dispatchers.Main) {
             mDeviceListGroup!!.addPreference(preference)
             initDevicePreference(preference)
@@ -251,16 +263,15 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
     @VisibleForTesting
     fun updateFooterPreference(myDevicePreference: Preference) {
         val bidiFormatter = BidiFormatter.getInstance()
-        myDevicePreference.title = getString(
-            R.string.bluetooth_footer_mac_message,
-            bidiFormatter.unicodeWrap(mBluetoothAdapter!!.address)
-        )
+        myDevicePreference.title =
+            getString(
+                R.string.bluetooth_footer_mac_message,
+                bidiFormatter.unicodeWrap(mBluetoothAdapter!!.address),
+            )
     }
 
     override fun onDeviceDeleted(cachedDevice: CachedBluetoothDevice) {
-        devicePreferenceMap.remove(cachedDevice)?.let {
-            mDeviceListGroup!!.removePreference(it)
-        }
+        devicePreferenceMap.remove(cachedDevice)?.let { mDeviceListGroup!!.removePreference(it) }
     }
 
     @VisibleForTesting
@@ -286,9 +297,7 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
         }
     }
 
-    /**
-     * Return the key of the [PreferenceGroup] that contains the bluetooth devices
-     */
+    /** Return the key of the [PreferenceGroup] that contains the bluetooth devices */
     abstract val deviceListKey: String
 
     @VisibleForTesting
@@ -321,27 +330,27 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
         }
     }
 
-    private val leScanCallback = object : ScanCallback() {
-        override fun onScanResult(callbackType: Int, result: ScanResult) {
-            handleLeScanResult(result)
-        }
-
-        override fun onBatchScanResults(results: MutableList<ScanResult>?) {
-            for (result in results.orEmpty()) {
+    private val leScanCallback =
+        object : ScanCallback() {
+            override fun onScanResult(callbackType: Int, result: ScanResult) {
                 handleLeScanResult(result)
+            }
+
+            override fun onBatchScanResults(results: MutableList<ScanResult>?) {
+                for (result in results.orEmpty()) {
+                    handleLeScanResult(result)
+                }
+            }
+
+            override fun onScanFailed(errorCode: Int) {
+                Log.w(TAG, "BLE Scan failed with error code $errorCode")
             }
         }
 
-        override fun onScanFailed(errorCode: Int) {
-            Log.w(TAG, "BLE Scan failed with error code $errorCode")
-        }
-    }
-
     private fun startLeScanning() {
         val scanner = mBluetoothAdapter!!.bluetoothLeScanner
-        val settings = ScanSettings.Builder()
-            .setScanMode(ScanSettings.SCAN_MODE_LOW_LATENCY)
-            .build()
+        val settings =
+            ScanSettings.Builder().setScanMode(ScanSettings.SCAN_MODE_LOW_LATENCY).build()
         scanner!!.startScan(leScanFilters, settings, leScanCallback)
     }
 
@@ -354,8 +363,9 @@ abstract class DeviceListPreferenceFragment(restrictedKey: String?) :
         lifecycleScope?.launch {
             withContext(Dispatchers.Default) {
                 val device = result.device
-                val cachedDevice = mCachedDeviceManager!!.findDevice(device)
-                    ?: mCachedDeviceManager!!.addDevice(device, leScanFilters)
+                val cachedDevice =
+                    mCachedDeviceManager!!.findDevice(device)
+                        ?: mCachedDeviceManager!!.addDevice(device, leScanFilters)
                 addDevice(cachedDevice)
             }
         }

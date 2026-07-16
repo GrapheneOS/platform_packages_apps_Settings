@@ -65,6 +65,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Dp
 import com.android.settings.R
+import com.android.settingslib.spa.framework.common.SpaEnvironmentFactory
 import com.android.settingslib.spa.framework.compose.rememberDrawablePainter
 import com.android.settingslib.spa.framework.theme.SettingsDimension
 import com.android.settingslib.spa.framework.theme.SettingsRadius
@@ -87,6 +88,7 @@ import kotlinx.coroutines.flow.Flow
 internal const val PACKAGE_NAME = "rt_packageName"
 internal const val USER_ID = "rt_userId"
 internal const val TARGET_PACKAGE_NAME = "rt_targetPackageName"
+const val FEATURE_COMPUTER_CONTROL = "com.android.extensions.computercontrol"
 
 /** Represents an app record for computer control automation, holding its [ApplicationInfo]. */
 data class ComputerControlAgentRecord(
@@ -166,7 +168,10 @@ internal class ComputerControlConsentController(
 }
 
 fun <T> T.runIfComputerControlEnabled(block: T.() -> T): T {
-    if (android.companion.virtualdevice.flags.Flags.computerControlAccess()) {
+    if (!SpaEnvironmentFactory.isReady()) return this
+    val context = SpaEnvironmentFactory.instance.appContext
+    val hasFeature = context.packageManager.hasSystemFeature(FEATURE_COMPUTER_CONTROL)
+    if (android.companion.virtualdevice.flags.Flags.computerControlAccess() && hasFeature) {
         return block()
     }
     return this

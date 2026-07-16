@@ -184,10 +184,5 @@ public class SavedAccessPointsWifiSettings2 extends DashboardFragment
         use(SubscribedAccessPointsPreferenceController2.class)
                 .displayPreference(screen, mSavedNetworkTracker.getSubscriptionWifiEntries());
     }
-
-    @Override
-    public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {
-        return SavedAccessPointsWifiScreen.KEY;
-    }
 }
-// LINT.ThenChange(SavedAccessPointsWifiScreen.kt)
+// LINT.ThenChange(SavedAccessPointsWifiApiScreen.kt)

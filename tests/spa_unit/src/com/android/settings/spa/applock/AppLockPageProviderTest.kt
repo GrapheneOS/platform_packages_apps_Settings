@@ -16,6 +16,8 @@
 
 package com.android.settings.spa.applock
 
+import android.app.Activity
+import android.app.ActivityManager.TaskDescription
 import android.app.KeyguardManager
 import android.content.Context
 import android.os.UserManager
@@ -26,6 +28,9 @@ import android.security.applock.AppLockManager
 import android.security.applock.IAppLockManager
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -35,12 +40,18 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.testing.TestLifecycleOwner
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
+import com.android.settings.safetycenter.ui.applock.AppLockActivityHelper
+import com.android.settingslib.Utils.getColorAttrDefaultColor
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.ArgumentCaptor
+import org.mockito.Mockito.atLeastOnce
+import org.mockito.Mockito.times
+import org.mockito.Mockito.verify
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
@@ -220,5 +231,56 @@ class AppLockPageProviderTest {
         // Verifies that the device secure check correctly uses the context's user ID
         // by asserting the observable outcome (activity finishes when the device is insecure).
         assertThat(realActivity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun appLockListPage_onStart_setsRecentsPrivacy() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) { AppLockListPage() }
+        }
+        composeTestRule.waitForIdle()
+
+        val spyActivity = context as Activity
+        val captor = ArgumentCaptor.forClass(TaskDescription::class.java)
+        verify(spyActivity, atLeastOnce()).setTaskDescription(captor.capture())
+
+        val expectedBgColor = getColorAttrDefaultColor(realActivity, android.R.attr.colorBackground)
+        val customTd = captor.allValues.find { it.backgroundColor == expectedBgColor }
+        assertThat(customTd).isNotNull()
+        assertThat(customTd!!.statusBarColor).isEqualTo(expectedBgColor)
+    }
+
+    @Test
+    fun appLockListPage_onDispose_restoresRecentsPrivacy() {
+        whenever(mockKeyguardManager.isDeviceSecure(any())).thenReturn(true)
+        var showPage by mutableStateOf(true)
+
+        composeTestRule.setContent {
+            CompositionLocalProvider(LocalContext provides context) {
+                if (showPage) {
+                    AppLockListPage()
+                }
+            }
+        }
+        composeTestRule.waitForIdle()
+
+        showPage = false
+        composeTestRule.waitForIdle()
+
+        val spyActivity = context as Activity
+        val captor = ArgumentCaptor.forClass(TaskDescription::class.java)
+        verify(spyActivity, atLeastOnce()).setTaskDescription(captor.capture())
+
+        val expectedBgColor = getColorAttrDefaultColor(realActivity, android.R.attr.colorBackground)
+        val customTd = captor.allValues.find { it.backgroundColor == expectedBgColor }
+        assertThat(customTd).isNotNull()
+        assertThat(customTd!!.statusBarColor).isEqualTo(expectedBgColor)
+
+        val restoredTd = captor.allValues.last()
+        assertThat(restoredTd.backgroundColor).isEqualTo(expectedBgColor)
+        assertThat(restoredTd.statusBarColor)
+            .isEqualTo(AppLockActivityHelper.NEAR_TRANSPARENT_STATUS_BAR_COLOR)
     }
 }

@@ -61,6 +61,7 @@ class ColorCorrectionPreviewHelper(
 
             viewPager.setBackgroundResource(R.drawable.accessibility_color_correction_preview)
             viewPager.clipToOutline = true
+            viewPager.descendantFocusability = ViewGroup.FOCUS_BLOCK_DESCENDANTS
             viewPager.adapter = PreviewAdapter(context, peekDetector)
 
             viewPager.addOnAttachStateChangeListener(

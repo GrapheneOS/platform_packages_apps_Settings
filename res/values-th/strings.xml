@@ -113,6 +113,28 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"การแจ้งเตือน"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"เอาต์พุตเสียงจะกำหนดตามแต่ละแอปโดยค่าเริ่มต้น"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"ใช้การเลือกของระบบ (ค่าเริ่มต้น)"</string>
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
+    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
+    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
+    <skip />
     <string name="bluetooth_device" msgid="2217973503732544291">"อุปกรณ์บลูทูธที่ไม่มีชื่อ"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"กำลังค้นหา"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"ไม่พบอุปกรณ์บลูทูธในบริเวณใกล้เคียง"</string>
@@ -951,16 +973,6 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"การบันทึกรายละเอียดของ NFC มีไว้เพื่อการพัฒนาเท่านั้น ข้อมูลเพิ่มเติมของ NFC จะรวมอยู่ในรายงานข้อบกพร่อง ซึ่งอาจมีข้อมูลส่วนตัว รีสตาร์ทอุปกรณ์เพื่อเปลี่ยนการตั้งค่านี้"</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"รีสตาร์ท"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"จอแสดงผลภายนอก"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"จอแสดงผลในตัว"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"เคอร์เซอร์ส่วนกลาง"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"เลื่อนเมาส์ระหว่างจอแสดงผล"</string>
@@ -986,22 +998,14 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"ไม่มีจอแสดงผลเชื่อมต่ออยู่"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"เชื่อมต่อจอแสดงผลภายนอกเพื่อเริ่มต้นใช้งาน หรือลองใช้สายเคเบิลอื่น"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"ตัวเลือกเพิ่มเติม"</string>
-    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
-    <skip />
+    <string name="external_display_navbar_mode_title" msgid="152523998502158993">"แถบนำทาง"</string>
+    <string name="external_display_navbar_mode_summary" msgid="2119895144842032778">"จัดการเวลาที่จะแสดงการไปยังส่วนต่างๆ แบบ 3 ปุ่มในจอแสดงผลภายนอกทั้งหมด"</string>
+    <string name="external_display_navbar_mode_never" msgid="378055021130547894">"ไม่เลย"</string>
+    <string name="external_display_navbar_mode_never_summary" msgid="3138926552920229725">"ไม่แสดงปุ่มการนำทางในจอแสดงผลภายนอก"</string>
+    <string name="external_display_navbar_mode_always" msgid="8585496622077515701">"เสมอ"</string>
+    <string name="external_display_navbar_mode_always_summary" msgid="436632930571395401">"แสดงปุ่มการนำทางในจอแสดงผลภายนอกทั้งหมดเสมอ"</string>
+    <string name="external_display_navbar_mode_auto" msgid="6881993176081000236">"อัตโนมัติ"</string>
+    <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"แสดงตามการตั้งค่าการไปยังส่วนต่างๆ ของแทร็กแพดและจอแสดงผลในตัว"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"หยุดภาพเคลื่อนไหวแบบวนรอบของข้อความคำแนะนำชั่วคราว"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"กดค้างแล้วลากเพื่อจัดเรียงจอแสดงผลใหม่"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"แตะเพื่อแสดงลูกศรนำทาง"</string>
@@ -1019,10 +1023,8 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"จอแสดงผล: %1$s เลื่อนลงแล้ว"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"จอแสดงผล: %1$s เลื่อนไปทางซ้ายแล้ว"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"จอแสดงผล: %1$s เลื่อนไปทางขวาแล้ว"</string>
-    <!-- no translation found for down_arrow_expand (405887839835187596) -->
-    <skip />
-    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
-    <skip />
+    <string name="down_arrow_expand" msgid="405887839835187596">"ขยายการตั้งค่า"</string>
+    <string name="up_arrow_collapse" msgid="8578456707115424738">"ยุบการตั้งค่า"</string>
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"มิเรอร์"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"เปิดใช้การแสดงผลแบบไร้สาย"</string>
@@ -1541,8 +1543,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"การป้องกันซิม"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"คุณสามารถปกป้องซิมการ์ดด้วย PIN เพื่อไม่ให้ผู้อื่นนำไปใช้ได้หากนำออกจากอุปกรณ์นี้"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"นำ eSIM ออกจากอุปกรณ์นี้ไม่ได้"</string>
-    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="680509685772057073">"เมื่อปกป้องซิมการ์ดด้วย PIN ระบบจะล็อกเมื่อคุณรีสตาร์ท รีเซ็ตเป็นค่าเริ่มต้น หรือนำซิมออก โดยค่าเริ่มต้น อุปกรณ์จะปลดล็อกซิมโดยอัตโนมัติเมื่อคุณปลดล็อกอุปกรณ์\n\nคุณยังเลือกปลดล็อกซิมการ์ดด้วยตนเองได้โดยต้องป้อน PIN นอกจากนี้ยังมีการปกป้องด้วยตนเองสำหรับ eSIM ด้วย\n\nการโทรหาหมายเลขฉุกเฉินจะใช้งานได้แม้ว่าซิมจะล็อกอยู่"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ล็อกซิม"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"เปลี่ยน PIN ของซิม"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"ตั้งค่า PIN ใหม่สำหรับซิมการ์ด"</string>
@@ -1559,10 +1560,8 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"ปิดใช้การล็อกซิมไม่ได้"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"เปิดใช้การล็อกซิมไม่ได้"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"ตกลง"</string>
-    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
-    <skip />
-    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
-    <skip />
+    <string name="sim_enter_continue" msgid="3152994480567589915">"ดำเนินการต่อ"</string>
+    <string name="sim_enter_confirm" msgid="6088854153396631919">"ยืนยัน"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"ยกเลิก"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"บันทึก PIN ลงในเครื่องมือจัดการรหัสผ่าน"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"การตั้งค่าการป้องกันซิม"</string>
@@ -1583,11 +1582,9 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"Android จัดการ PIN ของซิม"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"ต้องมี PIN เพื่อใช้โทรศัพท์"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"การปกป้องซิมอัตโนมัติต้องใช้การล็อกหน้าจอ ตอนนี้ใช้ได้เฉพาะการปกป้องด้วยตนเอง"</string>
-    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"ป้อน PIN เพื่อเปิดการป้องกันซิม"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"ป้อน PIN ของซิมปัจจุบันเพื่อดำเนินการต่อ"</string>
-    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"ป้อน PIN เพื่อปิดการป้องกันซิม"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"ใช้ค่าเริ่มต้นของผู้ให้บริการ"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"เลือกโหมดการปกป้องซิม"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ปลดล็อกด้วยตนเอง"</string>
@@ -1597,17 +1594,12 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ตั้งค่า PIN ใหม่ของซิม"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN ของซิมต้องเป็นตัวเลข 4 ถึง 8 หลัก"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"ป้อน PIN ของซิมอีกครั้ง"</string>
-    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
-    <skip />
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN ไม่ตรงกัน"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}other{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
-    <skip />
-    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
-    <skip />
-    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
-    <skip />
-    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"ป้อน PIN ของซิม"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"ป้อน PIN ใหม่ของซิม"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"ป้อน PIN ใหม่ของซิมอีกครั้ง"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"ป้อน PIN ของซิมปัจจุบัน"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"ช่องซิมการ์ดแรก"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"ช่องใส่ซิมการ์ดที่ 2"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"รีเซ็ต PIN ของซิมเป็น PIN ก่อนหน้าแล้ว"</string>
@@ -4552,7 +4544,7 @@
     <string name="abt_official_certified_android_build_summary_negative" msgid="5422486427257752260">"ไม่ผ่านการรับรอง"</string>
     <string name="abt_official_certified_android_build_summary_explanation_positive" msgid="2328168329580048045">"อุปกรณ์นี้ผ่านการทดสอบความเข้ากันได้กับ Android และสามารถเรียกใช้แอปจาก Google และ Play Store ได้อย่างปลอดภัย\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
     <string name="abt_official_certified_android_build_summary_explanation_negative" msgid="6776994406538129121">"อุปกรณ์ของคุณไม่ได้รับการรับรองจาก Play Protect และอาจไม่มีการป้องกันภัยคุกคามด้านความปลอดภัย\n\n<xliff:g id="LEARN_MORE_LINK">%s</xliff:g>"</string>
-    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"ดูข้อมูลเพิ่มเติมเกี่ยวกับการรับรอง Play Protect"</string>
+    <string name="abt_official_certified_android_build_learn_more" msgid="6482030276309961380">"ดูข้อมูลเพิ่มเติมเกี่ยวกับใบรับรอง Play Protect"</string>
     <string name="abt_build_prevalence_title" msgid="1522669810689602462">"หมายเลขบิลด์"</string>
     <string name="abt_build_prevalence_summary_positive" msgid="8938557846872025292">"มีการใช้งานอย่างแพร่หลาย"</string>
     <string name="abt_build_prevalence_summary_negative" msgid="8845977170636390047">"ไม่ค่อยมีการใช้งานแพร่หลาย"</string>
@@ -4577,7 +4569,7 @@
     <string name="abt_boot_state_learn_more" msgid="830110524053726258">"ดูข้อมูลเพิ่มเติมเกี่ยวกับสถานะการเปิดเครื่อง"</string>
     <string name="abt_verify_another_device_title" msgid="2665713999023719408">"ยืนยันด้วยอุปกรณ์อื่น"</string>
     <string name="abt_device_information_verified_boot_hash" msgid="8254047516747318501">"แฮชการเปิดเครื่องที่ได้รับการยืนยัน"</string>
-    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"คุณตรวจสอบอีกครั้งว่าเวอร์ชัน Android เป็นของแท้หรือไม่โดยใช้อุปกรณ์ที่เชื่อถือได้อีกเครื่องหนึ่ง"</string>
+    <string name="abt_verify_another_device_subtitle" msgid="4917305770310174363">"คุณสามารถตรวจสอบว่าเวอร์ชัน Android เป็นของแท้หรือไม่โดยใช้อุปกรณ์ที่เชื่อถือได้อีกเครื่องหนึ่ง"</string>
     <string name="abt_error_dialog_network_error_title" msgid="1893614993598515907">"เชื่อมต่อไม่ได้"</string>
     <string name="abt_error_dialog_network_error" msgid="657031789079932594">"โปรดตรวจสอบ Wi-Fi หรือเครือข่ายมือถือแล้วลองอีกครั้ง"</string>
     <string name="abt_error_dialog_device_failure_title" msgid="3800906363982199408">"ยืนยันอุปกรณ์ไม่ได้"</string>
@@ -6549,12 +6541,47 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"การล็อกแอปจะรักษาความปลอดภัยของแอปด้วยข้อมูลไบโอเมตริกหรือการล็อกหน้าจอ"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"การตั้งค่าการล็อกแอป"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"ความปลอดภัยของซิม"</string>
-    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
-    <skip />
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"ปกป้องซิมด้วยการกำหนดให้ต้องใช้ PIN เพื่อปลดล็อกเมื่อนำออกจากอุปกรณ์นี้"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"ย้อนกลับ หน้าแรก ล่าสุด"</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"ล่าสุด หน้าแรก ย้อนกลับ"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"การปลดล็อกอัตโนมัติไม่พร้อมใช้งาน"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ต้องมีการล็อกหน้าจอเพื่อใช้การปกป้องซิมที่มีระบบปลดล็อกอัตโนมัติ คุณยังคงใช้การปลดล็อกด้วยตนเองเพื่อปกป้องซิมได้"</string>
+    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <skip />
+    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <skip />
+    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <skip />
+    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <skip />
+    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <skip />
+    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <skip />
+    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <skip />
+    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <skip />
+    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <skip />
+    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <skip />
+    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <skip />
+    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <skip />
+    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <skip />
+    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <skip />
+    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <skip />
+    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <skip />
     <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
     <skip />
     <!-- no translation found for associated_device_title (4751352027024582910) -->
@@ -6568,5 +6595,7 @@
     <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
     <skip />
     <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <skip />
+    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
     <skip />
 </resources>

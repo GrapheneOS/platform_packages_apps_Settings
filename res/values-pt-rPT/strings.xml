@@ -113,6 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Notificações"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Por predefinição, a saída de áudio é determinada por apps individuais"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Usar seleção do sistema (predefinição)"</string>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64 kbps (BAIXA 0)"</item>
+    <item msgid="3289906567183034685">"160 kbps (BAIXA 1)"</item>
+    <item msgid="3419056377199422857">"192 kbps (BAIXA 2)"</item>
+    <item msgid="163135169357309452">"256 kbps (BAIXA 3)"</item>
+    <item msgid="186826465089604406">"320 kbps (BAIXA 4)"</item>
+    <item msgid="6990815510931634606">"400 kbps (BAIXA)"</item>
+    <item msgid="3177616454603843139">"500 kbps (MÉDIA)"</item>
+    <item msgid="4053722053042592239">"900 kbps (ALTA)"</item>
+    <item msgid="2624343354064845834">"1000 kbps (ALTA 1)"</item>
+    <item msgid="6089902233351530920">"Melhores resultados (taxa de bits adaptável)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64 kbps"</item>
+    <item msgid="9059306779973859459">"160 kbps"</item>
+    <item msgid="6800099209099575100">"192 kbps"</item>
+    <item msgid="3888769705196508362">"256 kbps"</item>
+    <item msgid="1896440738923036171">"320 kbps"</item>
+    <item msgid="6913460762631802428">"400 kbps"</item>
+    <item msgid="3227019052088824665">"500 kbps"</item>
+    <item msgid="7660801138282536088">"900 kbps"</item>
+    <item msgid="7099036041579846792">"1000 kbps"</item>
+    <item msgid="5100791392830935494">"Melhores resultados"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Qualidade de reprodução de áudio Bluetooth"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"Aparelho Bluetooth sem nome"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"A pesquisar"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"Nenhum aparelho Bluetooth nas proximid."</string>
@@ -951,16 +976,6 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"O registo detalhado de NFC destina-se apenas a fins de programação. Os dados de NFC são incluídos em relatórios de erros, que podem conter informações privadas. Reinicie o seu dispositivo para alterar esta definição."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Reiniciar"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Ecrãs externos"</string>
-    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
-    <skip />
-    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
-    <skip />
-    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
-    <skip />
-    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
-    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Ecrã integrado"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Cursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Mova o rato entre ecrãs"</string>
@@ -986,22 +1001,14 @@
     <string name="external_display_no_display_connected_screen_title" msgid="4854597444155430591">"Nenhum ecrã ligado"</string>
     <string name="external_display_no_display_connected_screen_summary" msgid="3114991534614756600">"Ligue um ecrã externo para começar ou experimente usar um cabo diferente"</string>
     <string name="external_display_more_options_title" msgid="1222751990705118774">"Mais opções"</string>
-    <!-- no translation found for external_display_navbar_mode_title (152523998502158993) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_summary (2119895144842032778) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never (378055021130547894) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_never_summary (3138926552920229725) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always (8585496622077515701) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_always_summary (436632930571395401) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto (6881993176081000236) -->
-    <skip />
-    <!-- no translation found for external_display_navbar_mode_auto_summary (7528125189821901167) -->
-    <skip />
+    <string name="external_display_navbar_mode_title" msgid="152523998502158993">"Barra de navegação"</string>
+    <string name="external_display_navbar_mode_summary" msgid="2119895144842032778">"Faça a gestão do momento em que a navegação com 3 botões é apresentada em todos os ecrãs externos"</string>
+    <string name="external_display_navbar_mode_never" msgid="378055021130547894">"Nunca"</string>
+    <string name="external_display_navbar_mode_never_summary" msgid="3138926552920229725">"Não mostrar botões de navegação em ecrãs externos"</string>
+    <string name="external_display_navbar_mode_always" msgid="8585496622077515701">"Sempre"</string>
+    <string name="external_display_navbar_mode_always_summary" msgid="436632930571395401">"Mostrar sempre os botões de navegação em todos os ecrãs externos"</string>
+    <string name="external_display_navbar_mode_auto" msgid="6881993176081000236">"Automático"</string>
+    <string name="external_display_navbar_mode_auto_summary" msgid="7528125189821901167">"Mostrar com base nas definições de navegação do trackpad e do ecrã integrado"</string>
     <string name="external_display_pause_topology_hint" msgid="1128908588539457600">"Pausar animação cíclica do texto da instrução"</string>
     <string name="external_display_topology_hint" msgid="885396727047321347">"Toque sem soltar e arraste para reorganizar os ecrãs"</string>
     <string name="external_display_tap_to_show_arrows" msgid="5173026632711056564">"Toque para mostrar as setas de navegação"</string>
@@ -1019,10 +1026,8 @@
     <string name="external_display_topology_a11y_display_moved_down" msgid="6028544722984648702">"Ecrã: %1$s movido para baixo"</string>
     <string name="external_display_topology_a11y_display_moved_left" msgid="5308110789317472437">"Ecrã: %1$s movido para a esquerda"</string>
     <string name="external_display_topology_a11y_display_moved_right" msgid="3802527156765844475">"Ecrã: %1$s movido para a direita"</string>
-    <!-- no translation found for down_arrow_expand (405887839835187596) -->
-    <skip />
-    <!-- no translation found for up_arrow_collapse (8578456707115424738) -->
-    <skip />
+    <string name="down_arrow_expand" msgid="405887839835187596">"Expandir definições"</string>
+    <string name="up_arrow_collapse" msgid="8578456707115424738">"Reduzir definições"</string>
     <string name="wifi_display_settings_title" msgid="2622548133505158832">"Google Cast"</string>
     <string name="keywords_wifi_display_settings" msgid="5753883229564422679">"espelhar"</string>
     <string name="wifi_display_enable_menu_item" msgid="7391841780777318134">"Ativar display sem fios"</string>
@@ -1541,8 +1546,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Proteção do SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Pode proteger o seu cartão SIM com um PIN para que não possa ser usado se for removido deste dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Não é possível remover o eSIM deste dispositivo"</string>
-    <!-- no translation found for sim_protection_page_footer (680509685772057073) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="680509685772057073">"Quando protege o cartão SIM com um PIN, este é bloqueado quando reinicia ou faz uma reposição de fábrica, ou quando remove o SIM. Por predefinição, o dispositivo desbloqueia automaticamente o SIM quando desbloqueia o dispositivo.\n\nTambém pode optar por desbloquear manualmente o cartão SIM introduzindo um PIN. A proteção manual também está disponível para eSIMs.\n\nAs chamadas de emergência estão disponíveis mesmo que o SIM esteja bloqueado."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Altere o PIN do SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Defina um novo PIN para o seu cartão SIM"</string>
@@ -1559,10 +1563,8 @@
     <string name="sim_pin_disable_failed" msgid="8731005351944984576">"Não é possível desativar o bloqueio do SIM"</string>
     <string name="sim_pin_enable_failed" msgid="8807386611979994982">"Não é possível ativar o bloqueio do SIM"</string>
     <string name="sim_enter_ok" msgid="3401715290135787531">"OK"</string>
-    <!-- no translation found for sim_enter_continue (3152994480567589915) -->
-    <skip />
-    <!-- no translation found for sim_enter_confirm (6088854153396631919) -->
-    <skip />
+    <string name="sim_enter_continue" msgid="3152994480567589915">"Continuar"</string>
+    <string name="sim_enter_confirm" msgid="6088854153396631919">"Confirmar"</string>
     <string name="sim_enter_cancel" msgid="2001859323724961490">"Cancelar"</string>
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"Guardar PIN no gestor de palavras-passe"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"Definições de proteção do SIM"</string>
@@ -1583,11 +1585,9 @@
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN do SIM gerido pelo Android"</string>
     <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Exigir o PIN para usar o telemóvel"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"O ecrã de bloqueio é necessário para a proteção automática do SIM. Atualmente, só está disponível a opção manual"</string>
-    <!-- no translation found for provide_current_sim_pin_title (974974294931331911) -->
-    <skip />
+    <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Introduza o PIN para ativar a proteção do SIM"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Introduza o PIN do SIM para continuar"</string>
-    <!-- no translation found for turn_off_manual_sim_pin_title (3522852792966098162) -->
-    <skip />
+    <string name="turn_off_manual_sim_pin_title" msgid="3522852792966098162">"Introduza PIN e desative proteção do SIM"</string>
     <string name="use_carrier_default_pin" msgid="4777399918806287607">"Usar predef. da operadora"</string>
     <string name="choose_sim_pin_protection_mode" msgid="3008087116785955704">"Escolha o modo de proteção do SIM"</string>
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueio manual"</string>
@@ -1597,17 +1597,12 @@
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Defina um novo PIN do SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"O PIN do SIM tem de ter entre 4 e 8 dígitos"</string>
     <string name="confirm_new_sim_pin_title" msgid="5725484600354572377">"Reintroduza o PIN do SIM"</string>
-    <!-- no translation found for confirm_new_sim_pin_after_mismatch (8450153486212676643) -->
-    <skip />
+    <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Os PINs não correspondem"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorreto. # tentativa restante.}other{PIN incorreto. # tentativas restantes.}}"</string>
-    <!-- no translation found for enter_current_sim_pin_hint (4584217048377826423) -->
-    <skip />
-    <!-- no translation found for enter_new_sim_pin_hint (6300970498645807909) -->
-    <skip />
-    <!-- no translation found for confirm_enter_new_sim_pin_hint (4501784457361094117) -->
-    <skip />
-    <!-- no translation found for enter_current_sim_pin_hint_when_changing (6231111091919048577) -->
-    <skip />
+    <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Introduza o PIN do SIM"</string>
+    <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Introduza o novo PIN do SIM"</string>
+    <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Reintroduza o novo PIN do SIM"</string>
+    <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Introduza o PIN atual do SIM"</string>
     <string name="first_sim_card_slot_title" msgid="3356479839445380506">"Primeira ranhura para cartão SIM"</string>
     <string name="second_sim_card_slot_title" msgid="3633426789926751040">"Segunda ranhura para cartão SIM"</string>
     <string name="sim_pin_reset_to_original_success" msgid="8846298655251634781">"PIN do SIM reposto para o PIN anterior"</string>
@@ -6549,24 +6544,36 @@
     <string name="app_lock_settings_promo_card_description_missing_lock" msgid="6858385596831530929">"O bloqueio de apps protege as suas apps com os seus dados biométricos ou o bloqueio de ecrã"</string>
     <string name="app_lock_promo_card_action_label" msgid="972305205068039309">"Definições de bloqueio de apps"</string>
     <string name="sim_security_category_title" msgid="4735020574255896556">"Segurança do SIM"</string>
-    <!-- no translation found for sim_protection_preference_summary (6987897142917123579) -->
-    <skip />
+    <string name="sim_protection_preference_summary" msgid="6987897142917123579">"Proteja o seu SIM exigindo um PIN para o desbloquear quando este for removido deste dispositivo"</string>
     <string name="button_order_option_back_home_recents" msgid="1944111492644189255">"Anterior, Ecrã principal e Recentes."</string>
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Recentes, Ecrã principal e Anterior."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Desbloqueio automático indisponível"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"É necessário um bloqueio de ecrã para usar a proteção do SIM com o desbloqueio automático. Continua a poder usar o desbloqueio manual para proteger o SIM."</string>
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
-    <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
-    <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Adicionar imagem"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Canal privado"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Se ativar esta opção, os utilizadores têm de introduzir uma palavra-passe"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Nome da transmissão"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"Palavra-passe"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Microfone do dispositivo"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Microfone com fios"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"A transmitir"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"A sua palavra-passe tem de conter entre 4 e 16 carateres e usar apenas letras, números e símbolos"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Iniciar"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Terminar"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Desativar som"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Reativar som"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"Mostrar palavra-passe"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth desativado"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Falha ao selecionar a imagem"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"A aplicação <xliff:g id="APP_NAME">%1$s</xliff:g> vai deixar de gerir o dispositivo <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"Dispositivos associados"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"Faça gestão de disposit. associados ao seu disposit."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"Automatização da IU"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Permita a automatização de IA sensível ao contexto"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Sincroniz. Experiência pessoal"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincron. dados de contexto para serviços personal."</string>
+    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
     <skip />
 </resources>

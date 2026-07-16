@@ -1360,19 +1360,16 @@ public class NetworkProviderSettings extends RestrictedDashboardFragment
                         ? R.string.wifi_configure_settings_preference_summary_wakeup_on
                         : R.string.wifi_configure_settings_preference_summary_wakeup_off));
 
-        if (!isCatalystEnabled()) {
-            final int numSavedNetworks = mWifiPickerTracker == null ? 0 :
-                    mWifiPickerTracker.getNumSavedNetworks();
-            final int numSavedSubscriptions = mWifiPickerTracker == null ? 0 :
-                    mWifiPickerTracker.getNumSavedSubscriptions();
-            if (numSavedNetworks + numSavedSubscriptions > 0) {
-                mSavedNetworksPreference.setVisible(true);
-                mSavedNetworksPreference.setSummary(
-                        getSavedNetworkSettingsSummaryText(numSavedNetworks,
-                                numSavedSubscriptions));
-            } else {
-                mSavedNetworksPreference.setVisible(false);
-            }
+        final int numSavedNetworks = mWifiPickerTracker == null ? 0 :
+                mWifiPickerTracker.getNumSavedNetworks();
+        final int numSavedSubscriptions = mWifiPickerTracker == null ? 0 :
+                mWifiPickerTracker.getNumSavedSubscriptions();
+        if (numSavedNetworks + numSavedSubscriptions > 0) {
+            mSavedNetworksPreference.setVisible(true);
+            mSavedNetworksPreference.setSummary(
+                    getSavedNetworkSettingsSummaryText(numSavedNetworks, numSavedSubscriptions));
+        } else {
+            mSavedNetworksPreference.setVisible(false);
         }
     }
 
