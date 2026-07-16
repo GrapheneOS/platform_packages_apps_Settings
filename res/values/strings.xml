@@ -6663,6 +6663,8 @@
     <string name="color_correction_preview_email_title">Sample Email</string>
     <!-- Body text for the email preview page, containing HTML tags for links and colored alert text [CHAR LIMIT=NONE] -->
     <string name="color_correction_preview_email_body">Good morning! Here is the &lt;a href=""&gt;shared document&lt;/a&gt; for the project. Please review the &lt;font color="red"&gt;urgent items&lt;/font&gt; marked in red and the &lt;font color="green"&gt;completed items&lt;/font&gt; in green.</string>
+    <!-- Action description announced by accessibility services for hold-to-preview feature in color correction preview [CHAR LIMIT=60] -->
+    <string name="color_correction_preview_hold_action_description">see original colors</string>
     <!-- Title shown for deuteranomaly (red-green color blindness) [CHAR LIMIT=45] -->
     <string name="daltonizer_mode_deuteranomaly_title">Red-green, green weak</string>
     <string name="color_correction_deuteranomaly_title">Red-green (Deuteranomaly)</string>

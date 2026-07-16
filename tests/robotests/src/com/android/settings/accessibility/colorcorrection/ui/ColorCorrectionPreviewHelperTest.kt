@@ -18,23 +18,26 @@ package com.android.settings.accessibility.colorcorrection.ui
 
 import android.content.Context
 import android.os.SystemClock
+import android.provider.Settings
 import android.view.LayoutInflater
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
 import android.view.ViewGroup
+import android.view.accessibility.AccessibilityNodeInfo
 import android.widget.ImageButton
 import android.widget.TextView
 import androidx.fragment.app.FragmentActivity
 import androidx.fragment.app.testing.EmptyFragmentActivity
 import androidx.lifecycle.ViewModelProvider
 import androidx.test.core.app.ActivityScenario
-import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
 import com.android.settings.accessibility.shared.utils.PreviewPagerViewModel
 import com.android.settings.widget.DotsPageIndicator
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
+import com.google.testing.junit.testparameterinjector.TestParameter
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
@@ -45,10 +48,11 @@ import org.mockito.kotlin.mock
 import org.mockito.kotlin.never
 import org.mockito.kotlin.times
 import org.mockito.kotlin.verify
+import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowLooper
 
-@RunWith(AndroidJUnit4::class)
+@RunWith(RobolectricTestParameterInjector::class)
 class ColorCorrectionPreviewHelperTest {
     private lateinit var scenario: ActivityScenario<EmptyFragmentActivity>
     private lateinit var activity: FragmentActivity
@@ -411,6 +415,66 @@ class ColorCorrectionPreviewHelperTest {
         )
 
         verify(peekingCallback, never()).invoke(any())
+    }
+
+    @Test
+    fun setup_colorCorrectionState_setsAccessibleHoldActionOnPreviewPages(
+        @TestParameter isEnabled: Boolean
+    ) {
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, isEnabled)
+
+        helper.setup(headerView)
+        val page = viewPager.adapter?.instantiateItem(viewPager, 0) as View
+
+        verifyA11yHoldActionExisting(page, expectedExisting = isEnabled)
+    }
+
+    @Test
+    fun observer_colorCorrectionStateChanged_updatesAccessibleHoldActionOnPreviewPages(
+        @TestParameter wasEnabled: Boolean
+    ) {
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, wasEnabled)
+        helper.setup(headerView)
+        val page = viewPager.adapter?.instantiateItem(viewPager, 0) as View
+
+        val newEnabled = !wasEnabled
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, newEnabled)
+        ShadowLooper.idleMainLooper()
+
+        verifyA11yHoldActionExisting(page, expectedExisting = newEnabled)
+    }
+
+    @Test
+    fun detached_unregistersObserver() {
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, false)
+        helper.setup(headerView)
+        val page = viewPager.adapter?.instantiateItem(viewPager, 0) as View
+
+        (viewPager.parent as ViewGroup).removeView(viewPager)
+
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, true)
+        ShadowLooper.idleMainLooper()
+
+        // Because the observer was unregistered on detach, the page action list is unchanged
+        verifyA11yHoldActionExisting(page, expectedExisting = false)
+    }
+
+    private fun verifyA11yHoldActionExisting(page: View, expectedExisting: Boolean) {
+        val info = AccessibilityNodeInfo.obtain()
+        page.onInitializeAccessibilityNodeInfo(info)
+        val hasHoldAction =
+            info.actionList.any {
+                it.id == AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK.id &&
+                    it.label ==
+                        context.getString(R.string.color_correction_preview_hold_action_description)
+            }
+
+        assertThat(hasHoldAction).isEqualTo(expectedExisting)
     }
 
     private fun layoutView(view: View, width: Int, height: Int) {

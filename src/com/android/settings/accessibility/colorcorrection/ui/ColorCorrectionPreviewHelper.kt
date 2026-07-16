@@ -20,7 +20,9 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.os.Handler
 import android.os.Looper
+import android.provider.Settings
 import android.text.Html
+import android.view.HapticFeedbackConstants
 import android.view.LayoutInflater
 import android.view.MotionEvent
 import android.view.View
@@ -28,11 +30,16 @@ import android.view.ViewConfiguration
 import android.view.ViewGroup
 import android.widget.ImageButton
 import android.widget.TextView
+import androidx.core.view.ViewCompat
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import androidx.viewpager.widget.PagerAdapter
 import androidx.viewpager.widget.ViewPager
 import com.android.settings.R
 import com.android.settings.accessibility.shared.utils.PreviewPagerController
 import com.android.settings.widget.DotsPageIndicator
+import com.android.settingslib.datastore.HandlerExecutor
+import com.android.settingslib.datastore.KeyedObserver
+import com.android.settingslib.datastore.SettingsSecureStore
 import kotlin.math.abs
 
 /** Helper class to set up and manage the rich preview ViewPager for Color Correction. */
@@ -54,8 +61,11 @@ class ColorCorrectionPreviewHelper(
             val peekDetector =
                 PeekGestureDetector(
                     context = context,
-                    onPeekStart = { onPeekingChanged(true) },
-                    onPeekEnd = { onPeekingChanged(false) },
+                    onPeekStart = { touchedView ->
+                        onPeekingChanged(true)
+                        touchedView.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+                    },
+                    onPeekEnd = { _ -> onPeekingChanged(false) },
                 )
             viewPager.setOnTouchListener(peekDetector)
 
@@ -70,6 +80,7 @@ class ColorCorrectionPreviewHelper(
                     override fun onViewDetachedFromWindow(v: View) {
                         onPeekingChanged(false)
                         peekDetector.reset()
+                        (viewPager.adapter as? PreviewAdapter)?.destroy()
                     }
                 }
             )
@@ -102,6 +113,25 @@ class ColorCorrectionPreviewHelper(
         private val context: Context,
         private val peekDetector: View.OnTouchListener,
     ) : PagerAdapter() {
+        private val pages = mutableListOf<View>()
+        private val longClickActionLabel: CharSequence? =
+            context.getString(R.string.color_correction_preview_hold_action_description)
+        private val observer =
+            KeyedObserver<String> { _, _ -> pages.forEach { updatePageAccessibilityAction(it) } }
+
+        init {
+            SettingsSecureStore.get(context)
+                .addObserver(
+                    Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED,
+                    observer,
+                    HandlerExecutor.main,
+                )
+        }
+
+        fun destroy() {
+            SettingsSecureStore.get(context)
+                .removeObserver(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, observer)
+        }
 
         override fun instantiateItem(container: ViewGroup, position: Int): Any {
             val page =
@@ -128,6 +158,8 @@ class ColorCorrectionPreviewHelper(
                 }
             page.contentDescription = getPageTitle(position)
             page.setOnTouchListener(peekDetector)
+            updatePageAccessibilityAction(page)
+            pages.add(page)
             container.addView(page)
             return page
         }
@@ -135,7 +167,27 @@ class ColorCorrectionPreviewHelper(
         override fun destroyItem(container: ViewGroup, position: Int, `object`: Any) {
             val page = `object` as View
             page.setOnTouchListener(null)
+            pages.remove(page)
             container.removeView(page)
+        }
+
+        private fun updatePageAccessibilityAction(page: View) {
+            val isColorCorrectionEnabled =
+                SettingsSecureStore.get(context)
+                    .getBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED) == true
+            if (isColorCorrectionEnabled) {
+                ViewCompat.replaceAccessibilityAction(
+                    page,
+                    AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_LONG_CLICK,
+                    longClickActionLabel,
+                    null,
+                )
+            } else {
+                ViewCompat.removeAccessibilityAction(
+                    page,
+                    AccessibilityNodeInfoCompat.AccessibilityActionCompat.ACTION_LONG_CLICK.id,
+                )
+            }
         }
 
         override fun getCount(): Int = PreviewPage.count
@@ -185,8 +237,8 @@ class ColorCorrectionPreviewHelper(
 @SuppressLint("ClickableViewAccessibility")
 private class PeekGestureDetector(
     context: Context,
-    private val onPeekStart: () -> Unit,
-    private val onPeekEnd: () -> Unit,
+    private val onPeekStart: (View) -> Unit,
+    private val onPeekEnd: (View) -> Unit,
 ) : View.OnTouchListener {
     private val handler = Handler(Looper.getMainLooper())
     private var runnable: Runnable? = null
@@ -205,7 +257,7 @@ private class PeekGestureDetector(
                 runnable?.let { handler.removeCallbacks(it) }
                 val peekRunnable = Runnable {
                     originallyTriggered = true
-                    onPeekStart()
+                    onPeekStart(v)
                 }
                 runnable = peekRunnable
                 handler.postDelayed(peekRunnable, ViewConfiguration.getLongPressTimeout().toLong())
@@ -221,7 +273,7 @@ private class PeekGestureDetector(
             MotionEvent.ACTION_CANCEL -> {
                 cancel()
                 if (originallyTriggered) {
-                    onPeekEnd()
+                    onPeekEnd(v)
                     originallyTriggered = false
                 }
             }
