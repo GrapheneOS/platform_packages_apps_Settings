@@ -20,6 +20,8 @@ import android.app.Dialog;
 import android.app.settings.SettingsEnums;
 import android.app.timedetector.TimeDetectorHelper;
 import android.content.Context;
+import android.content.res.Configuration;
+import android.view.View;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -145,6 +147,15 @@ public class DateTimeSettings extends DashboardFragment
     @Override
     public void showDatePicker() {
         showDialog(DatePreferenceController.DIALOG_DATEPICKER);
+    }
+
+    @Override
+    public void onConfigurationChanged(@NonNull Configuration newConfig) {
+        super.onConfigurationChanged(newConfig);
+        View view = getView();
+        if (view != null) {
+            view.clearFocus();
+        }
     }
 
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
