@@ -718,7 +718,7 @@
     <string name="dream_setup_description" product="default" msgid="8438386366154615008">"Chọn nội dung bạn sẽ thấy trên màn hình khi máy tính bảng được gắn vào đế sạc. Thiết bị có thể tiêu hao nhiều năng lượng hơn khi bạn dùng trình bảo vệ màn hình."</string>
     <string name="dream_setup_description" product="desktop" msgid="5397812906934631491">"Chọn nội dung bạn sẽ thấy trên màn hình khi thiết bị được gắn vào đế sạc. Thiết bị có thể tiêu hao nhiều năng lượng hơn khi bạn dùng trình bảo vệ màn hình."</string>
     <string name="display_settings" product="default" msgid="3387606354749476666">"Màn hình"</string>
-    <string name="sound_settings" product="default" msgid="1962377912191328861">"Âm thanh và chế độ rung"</string>
+    <string name="sound_settings" product="default" msgid="1962377912191328861">"Âm thanh và kiểu rung"</string>
     <string name="sound_settings" product="desktop" msgid="9077346630096747379">"Âm thanh"</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="default" msgid="4756935885820420260">"Cho phép mở khoá bằng khuôn mặt"</string>
     <string name="security_settings_face_enroll_consent_introduction_title" product="desktop" msgid="7194334858085778245">"Cho phép mở khoá bằng khuôn mặt"</string>
