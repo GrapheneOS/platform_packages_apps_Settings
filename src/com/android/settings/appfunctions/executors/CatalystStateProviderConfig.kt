@@ -175,7 +175,6 @@ import com.android.settings.inputmethod.SpellCheckerApiScreen
 import com.android.settings.inputmethod.UserDictionaryListApiScreen
 import com.android.settings.language.LanguageAndRegionApiFirstScreen
 import com.android.settings.language.LanguageAndRegionScreen
-import com.android.settings.localepicker.AppLocalePickerApiFirstScreen
 import com.android.settings.localepicker.SystemLocalePickerApiFirstScreen
 import com.android.settings.localepicker.TermsOfAddressApiFirstScreen
 import com.android.settings.location.BluetoothScanningApiScreen
@@ -228,6 +227,7 @@ import com.android.settings.notification.modes.ZenModeNotifVisApiScreen
 import com.android.settings.notification.modes.ZenModeOtherApiScreen
 import com.android.settings.notification.modes.ZenModesListApiScreen
 import com.android.settings.notification.modes.ZenModesListScreen
+import com.android.settings.personalcontext.PersonalContextSettingsApiScreen
 import com.android.settings.print.PrintJobScreenApi
 import com.android.settings.print.PrintServiceApiScreen
 import com.android.settings.print.PrintSettingsApiScreen
@@ -530,11 +530,11 @@ private fun getCatalystScreenConfigs() =
             screenKey = AppInfoScreenApiFirst.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-//        PerScreenCatalystConfig(
-//            enabled = true,
-//            screenKey = AppLocalePickerApiFirstScreen.KEY,
-//            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
-//        ),
+        //        PerScreenCatalystConfig(
+        //            enabled = true,
+        //            screenKey = AppLocalePickerApiFirstScreen.KEY,
+        //            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        //        ),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = SupervisionManageAllAppsScreen.KEY,
@@ -1028,4 +1028,5 @@ private fun getCatalystScreenConfigs() =
             screenKey = AssociatedDeviceDetailsApiFirstScreen.KEY,
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = AssociatedDeviceListScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = PersonalContextSettingsApiScreen.KEY),
     )

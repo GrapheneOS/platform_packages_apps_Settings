@@ -346,6 +346,16 @@
       ]
     },
     {
+      "screenKey": "api_personal_context_settings",
+      "purpose": "Allows users to manage Proactive Assistance settings, including enabling or disabling the Proactive Assistance feature.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support Proactive Assistance"
+      ]
+    },
+    {
       "screenKey": "api_power_usage_summary_screen",
       "purpose": "Allows users to monitor current battery level and status, view detailed usage statistics, and manage power-saving and battery health features such as Battery Saver and Adaptive Charging.",
       "parameters": [],
@@ -2980,6 +2990,28 @@
         "preconditions": [
           "Night Light must be enabled.",
           "The device must support the Night Light feature."
+        ]
+      }
+    },
+    {
+      "screenKey": "api_personal_context_settings",
+      "prefKey": "prf_personal_context_main_switch",
+      "type": "AnyBoolean",
+      "purpose": "Whether the Proactive Assistance feature is enabled, allowing it to use screen content, notifications, and app data to show suggestions.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support Proactive Assistance"
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.PERSONAL_CONTEXT_WRITE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support Proactive Assistance"
         ]
       }
     },

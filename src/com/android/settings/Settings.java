@@ -830,4 +830,9 @@ public class Settings extends SettingsActivity {
             }
         }
     }
+
+    /**
+     * Activity for Personal Context settings.
+     */
+    public static class PersonalContextSettingsActivity extends SettingsActivity { /* empty */ }
 }

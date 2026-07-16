@@ -16367,4 +16367,20 @@
     <string name="auracast_toast_stream_stopped">Audio stream stopped</string>
     <!-- Toast message shown when audio stream ended [CHAR LIMIT=40] -->
     <string name="auracast_toast_stream_ended">Audio stream ended</string>
+
+    <!-- PersonalContext Settings -->
+    <!-- Title for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=40] -->
+    <string name="personal_context_dashboard_title">Proactive Assistance</string>
+
+    <!-- Summary for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_summary">Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment.</string>
+
+    <!-- Title for the PersonalContext / Proactive Assistance settings main switch [CHAR LIMIT=NONE] -->
+    <string name="personal_context_main_switch_title">Use Proactive Assistance</string>
+
+    <!-- Precondition description for the PersonalContext / Proactive Assistance settings [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_preconditions">The device must support Proactive Assistance</string>
+
+    <!-- Error message shown when PersonalContext / Proactive Assistance is unavailable [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_unavailable">Proactive Assistance is not available on this device</string>
 </resources>

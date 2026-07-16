@@ -25,7 +25,6 @@
     <uses-permission android:name="android.permission.UPDATE_APP_OPS_STATS" />
     <uses-permission android:name="android.permission.WRITE_DEVICE_CONFIG" />
     <uses-permission android:name="com.android.settings.BATTERY_DATA" />
-    <uses-permission android:name="android.permission.PERSONAL_CONTEXT_READ_SETTINGS" />
     <uses-permission android:name="android.permission.QUERY_ADVANCED_PROTECTION_MODE" />
 
     <permission android:name="com.android.settings.BATTERY_DATA" tools:node="remove" />
