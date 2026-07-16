@@ -282,9 +282,8 @@ open class QsSetupActivity : Activity() {
                             state == BluetoothAdapter.STATE_TURNING_OFF ||
                                 state == BluetoothAdapter.STATE_OFF
                         ) {
-                            Log.i(TAG, "Bluetooth turning off detected, resetting UI to start")
-                            AuracastMicService.isServiceRunning = false
-                            updateServiceStateUi(false)
+                            Log.i(TAG, "Bluetooth turning off detected, destroy activity")
+                            finish()
                         }
                     }
                 }

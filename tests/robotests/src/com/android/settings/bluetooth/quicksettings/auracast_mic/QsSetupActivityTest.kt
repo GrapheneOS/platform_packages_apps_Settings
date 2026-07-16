@@ -376,11 +376,8 @@ class QsSetupActivityTest {
                             putExtra(BluetoothAdapter.EXTRA_STATE, BluetoothAdapter.STATE_OFF)
                         }
                     receiver.onReceive(activity, btIntent)
-                    assertThat(AuracastMicService.isServiceRunning).isFalse()
-                    assertThat(btnStart.text.toString())
-                        .isEqualTo(activity.getStringByName("auracast_mic_start_btn"))
-                    assertThat(activity.findViewByName<View>("layoutName")!!.isEnabled).isTrue()
-                    assertThat(activity.findViewByName<View>("layoutCode")!!.isEnabled).isTrue()
+                    // With the updated logic, the activity should immediately finish independently.
+                    assertThat(activity.isFinishing).isTrue()
                 }
             }
     }
