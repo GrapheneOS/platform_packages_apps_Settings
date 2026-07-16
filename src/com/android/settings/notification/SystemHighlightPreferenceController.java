@@ -16,7 +16,7 @@
 
 package com.android.settings.notification;
 
-import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.Flags.highlightsSectionUi;
 import static android.app.NotificationRule.RESERVED_ID_IMPORTANT_NOTIFICATIONS;
 
 import android.content.Context;
@@ -44,7 +44,7 @@ public class SystemHighlightPreferenceController extends TogglePreferenceControl
     public int getAvailabilityStatus() {
         return mBackend.isNotificationRulesKeySupported()
                 && mBackend.isNotificationRulesKeyEnabled(mContext.getUserId())
-                && nmContextualDisplayLaunch()
+                && highlightsSectionUi()
                 ? AVAILABLE
                 : CONDITIONALLY_UNAVAILABLE;
     }

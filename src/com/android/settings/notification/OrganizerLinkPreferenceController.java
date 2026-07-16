@@ -16,11 +16,10 @@
 
 package com.android.settings.notification;
 
-import static android.app.Flags.nmContextualDisplayLaunch;
+import static android.app.Flags.highlightsSectionUi;
 
 import android.content.Context;
 
-import com.android.settings.R;
 import com.android.settings.core.BasePreferenceController;
 
 /**
@@ -40,13 +39,8 @@ public class OrganizerLinkPreferenceController extends BasePreferenceController 
         return mBackend.getAllowedNotificationAssistant() != null
                 && (mBackend.isNotificationBundlingSupported()
                 || mBackend.isNotificationRulesKeySupported())
-                && nmContextualDisplayLaunch()
+                && highlightsSectionUi()
                 ? AVAILABLE
                 : CONDITIONALLY_UNAVAILABLE;
-    }
-
-    @Override
-    public CharSequence getSummary() {
-        return mContext.getString(R.string.notification_organizer_summary);
     }
 }
