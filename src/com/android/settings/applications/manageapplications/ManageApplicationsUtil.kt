@@ -27,6 +27,7 @@ import com.android.settings.Settings.GamesStorageActivity
 import com.android.settings.Settings.HighPowerApplicationsActivity
 import com.android.settings.Settings.LongBackgroundTasksActivity
 import com.android.settings.Settings.ManageAssistantAudioActivity
+import com.android.settings.Settings.ManageContactsActivity
 import com.android.settings.Settings.ManageExternalSourcesActivity
 import com.android.settings.Settings.ManageExternalStorageActivity
 import com.android.settings.Settings.MediaManagementAppsActivity
@@ -52,6 +53,7 @@ import com.android.settings.applications.manageapplications.ManageApplications.L
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_LONG_BACKGROUND_TASKS
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_MAIN
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_MANAGE_ASSISTANT_AUDIO
+import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_MANAGE_CONTACTS
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_MANAGE_SOURCES
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_MEDIA_MANAGEMENT_APPS
 import com.android.settings.applications.manageapplications.ManageApplications.LIST_TYPE_NFC_TAG_APPS
@@ -75,6 +77,7 @@ import com.android.settings.spa.app.specialaccess.DisplayOverOtherAppsAppListPro
 import com.android.settings.spa.app.specialaccess.InstallUnknownAppsListProvider
 import com.android.settings.spa.app.specialaccess.LongBackgroundTasksAppListProvider
 import com.android.settings.spa.app.specialaccess.ManageAssistantAudioAppListProvider
+import com.android.settings.spa.app.specialaccess.ManageContactsAppListProvider
 import com.android.settings.spa.app.specialaccess.MediaManagementAppsAppListProvider
 import com.android.settings.spa.app.specialaccess.ModifySystemSettingsAppListProvider
 import com.android.settings.spa.app.specialaccess.NfcTagAppsSettingsProvider
@@ -108,6 +111,7 @@ object ManageApplicationsUtil {
             ChangeNfcTagAppsActivity::class to LIST_TYPE_NFC_TAG_APPS,
             TurnScreenOnSettingsActivity::class to LIST_TYPE_TURN_SCREEN_ON,
             ManageAssistantAudioActivity::class to LIST_TYPE_MANAGE_ASSISTANT_AUDIO,
+            ManageContactsActivity::class to LIST_TYPE_MANAGE_CONTACTS,
             UserAspectRatioAppListActivity::class to LIST_TYPE_USER_ASPECT_RATIO_APPS,
             NotificationExcludeSummarizationActivity::class to
                 LIST_TYPE_NOTIFICATION_EXCLUDE_SUMMARIZATION,
@@ -141,6 +145,7 @@ object ManageApplicationsUtil {
             LIST_TYPE_TURN_SCREEN_ON -> TurnScreenOnAppsAppListProvider.getAppListRoute()
             LIST_TYPE_MANAGE_ASSISTANT_AUDIO ->
                 ManageAssistantAudioAppListProvider.getAppListRoute()
+            LIST_TYPE_MANAGE_CONTACTS -> ManageContactsAppListProvider.getAppListRoute()
             LIST_TYPE_USAGE_ACCESS -> UsageDataAppListProvider.getAppListRoute()
             // TODO(b/292165031) enable once sorting is supported
             // LIST_TYPE_STORAGE -> StorageAppListPageProvider.Apps.name

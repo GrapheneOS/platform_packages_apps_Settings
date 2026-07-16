@@ -11844,6 +11844,10 @@
     <string name="manage_contacts_title">Manage contacts</string>
     <!-- Keywords for Manage Contacts special app access [CHAR LIMIT=NONE] -->
     <string name="keywords_manage_contacts">contacts, people, address book</string>
+    <!-- Label for a setting which controls whether an app can manage contacts [CHAR LIMIT=60] -->
+    <string name="allow_manage_contacts">Allow access to manage all contacts</string>
+    <!-- Description for a setting which controls whether an app can manage contacts [CHAR LIMIT=NONE] -->
+    <string name="allow_manage_contacts_description">Allow this app to read, modify and delete all contacts on this device, including connected storage volumes. This app may also access information about your connected people which have been provided from apps. If granted, this app may access contacts at any time.</string>
     <!-- Label for a setting which controls whether an app can manage external storage [CHAR LIMIT=45] -->
     <string name="permit_manage_external_storage">Allow access to manage all files</string>
     <!-- Description for a setting which controls whether an app can manage external storage
