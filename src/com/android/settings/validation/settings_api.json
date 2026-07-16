@@ -1239,6 +1239,16 @@
       ]
     },
     {
+      "screenKey": "saved_networks",
+      "purpose": "Displays a list of Wi-Fi networks that the device has previously connected to and remembered, allowing users to view, manage, or forget them.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "User must not be guest and there must be at least a saved network available."
+      ]
+    },
+    {
       "screenKey": "screen_pinning_settings",
       "purpose": "Allows users to configure app pinning, which locks the device to a single app to prevent access to other apps and data.",
       "parameters": [],
@@ -4694,6 +4704,21 @@
           "Physical keyboard must be attached."
         ]
       }
+    },
+    {
+      "screenKey": "saved_networks",
+      "prefKey": "saved_networks_list",
+      "type": "List(SavedNetwork)",
+      "purpose": "Displays a list of Wi-Fi networks that the device has previously connected to and remembered, allowing users to view, manage, or forget them.",
+      "parameters": [],
+      "sensitivity": "DoNotExpose",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "User must not be guest and there must be at least a saved network available."
+        ]
+      },
+      "set": null
     },
     {
       "screenKey": "screen_pinning_settings",
