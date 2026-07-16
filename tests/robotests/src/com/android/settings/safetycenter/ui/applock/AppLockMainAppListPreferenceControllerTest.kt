@@ -981,23 +981,84 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
-    fun onPermissionReviewResult_permissionReviewSuccess_enablesAppLock() {
-        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
+    fun onPermissionReviewResult_withPackageNameFromResult_enablesSpecifiedPackageAndUpdatesUi() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val capturedPrefs = captureAddedPreferences()
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
 
-        mController.onPermissionReviewResult(Activity.RESULT_OK)
+        val prefA =
+            assertNotNull(
+                capturedPrefs.find {
+                    it.key == AppLockMainAppListPreferenceController.APP_LOCK_PREFIX + TEST_PKG_A
+                }
+            )
+        assertThat(prefA.isChecked).isFalse()
+
+        mController.onPermissionReviewResult(Activity.RESULT_OK, TEST_PKG_A)
 
         verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_A, true)
+        assertThat(prefA.isChecked).isTrue()
+    }
+
+    @Test
+    fun onPermissionReviewResult_packageNameMatchesPending_clearsPendingState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
+        mController.onPermissionReviewResult(Activity.RESULT_OK, TEST_PKG_A)
+
+        verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_A, true)
+
+        // Verify state is cleared by simulating a subsequent callback with no package specified.
+        clearInvocations(mSpyPackageManager)
+        mController.onPermissionReviewResult(Activity.RESULT_OK, null)
+        verify(mSpyPackageManager, never()).setPackageAppLockEnabled(anyString(), anyBoolean())
+    }
+
+    @Test
+    fun onPermissionReviewResult_packageDoesNotMatchPending_preservesPendingState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_B, TEST_PKG_B)
+        mController.onPermissionReviewResult(Activity.RESULT_OK, TEST_PKG_A)
+
+        verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_A, true)
+
+        // Verify the pending target was not cleared when a different package's review finished.
+        clearInvocations(mSpyPackageManager)
+        mController.onPermissionReviewResult(Activity.RESULT_OK, null)
+        verify(mSpyPackageManager).setPackageAppLockEnabled(TEST_PKG_B, true)
+    }
+
+    @Test
+    fun onPermissionReviewResult_cancelledMatchingPackage_clearsPendingAndDoesNotEnable() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
+
+        mController.onPermissionReviewResult(Activity.RESULT_CANCELED, TEST_PKG_A)
+
+        verify(mSpyPackageManager, never()).setPackageAppLockEnabled(anyString(), anyBoolean())
         assertThat(mController.pendingAppLockEnablement).isNull()
     }
 
     @Test
-    fun onPermissionReviewResult_permissionReviewCancelled_doesNotEnableAppLock() {
-        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_A, TEST_PKG_A)
+    fun onPermissionReviewResult_cancelledWithDifferentPackageName_preservesPendingState() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
+        mController.pendingAppLockEnablement = PendingAppLockEnablement(TEST_PKG_B, TEST_PKG_B)
 
-        mController.onPermissionReviewResult(Activity.RESULT_CANCELED)
+        // Verify that cancelling a review for a different package does not clear the pending
+        // target.
+        mController.onPermissionReviewResult(Activity.RESULT_CANCELED, TEST_PKG_A)
 
-        verify(mSpyPackageManager, never()).setPackageAppLockEnabled(TEST_PKG_A, true)
-        assertThat(mController.pendingAppLockEnablement).isNull()
+        verify(mSpyPackageManager, never()).setPackageAppLockEnabled(anyString(), anyBoolean())
+        assertThat(mController.pendingAppLockEnablement?.packageName).isEqualTo(TEST_PKG_B)
     }
 
     @Test
