@@ -134,13 +134,12 @@ class WifiDetailsScreenApi :
     }
 
     companion object {
-        private const val TAG = "WifiDetailsScreenApi"
         const val KEY = "wifi_details_settings"
         const val PARAMETER_KEY = "PARAMETER_KEY"
 
-        const val SSID_PREF_KEY = "ssid"
-        const val IS_CONNECTED_PREF_KEY = "is_connected"
-        const val AUTO_CONNECT_PREF_KEY = "auto_connect"
+        const val SSID_PREF_KEY = "prf_ssid_data"
+        const val IS_CONNECTED_PREF_KEY = "prf_is_connected"
+        const val AUTO_CONNECT_PREF_KEY = "prf_auto_connect_enabled"
 
         private val WIFI_READ_PERMISSIONS =
             anyOf(permission.READ_WIFI_CREDENTIAL, permission.NETWORK_SETTINGS)
