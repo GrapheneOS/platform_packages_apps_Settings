@@ -1884,9 +1884,7 @@
       },
       "set": {
         "permissions": [],
-        "preconditions": [
-          "Whether the app can use mobile data in the background"
-        ]
+        "preconditions": []
       }
     },
     {
@@ -1912,30 +1910,9 @@
       "set": {
         "permissions": [],
         "preconditions": [
-          "Unrestricted mobile data usage requires background data to be enabled first",
-          "Whether the app can use mobile data without restrictions when Data Saver is on"
+          "Unrestricted mobile data usage requires background data to be enabled first"
         ]
       }
-    },
-    {
-      "screenKey": "api_app_data_usage_screen",
-      "prefKey": "prf_immutable_background_data_saver_footer",
-      "type": "AnyString",
-      "purpose": "Provides a detailed breakdown of mobile data and Wi-Fi consumption for a specific app, and allows users to manage background data permissions and data saver exceptions.",
-      "parameters": [
-        {
-          "name": "app",
-          "type": "InstalledPackageName:no-permissions:non-system",
-          "purpose": "The package name of the app",
-          "required": true
-        }
-      ],
-      "sensitivity": "DoNotExpose",
-      "get": {
-        "permissions": [],
-        "preconditions": []
-      },
-      "set": null
     },
     {
       "screenKey": "api_app_storage_settings",
