@@ -20,6 +20,7 @@ import android.content.Context
 import android.content.pm.PackageManager
 import android.net.NetworkPolicyManager
 import android.os.Process
+import android.os.SystemConfigManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.google.common.truth.Truth.assertThat
@@ -265,5 +266,67 @@ class DataUsageRepositoryTest {
         repository.setPolicy(uid, policyAllow)
 
         verify(policyManager).setUidPolicy(uid, policyAllow)
+    }
+
+    @Test
+    fun isImmutableBackgroundAndDataSaver_isImmutable_returnsTrue() = runTest {
+        val mockSystemConfigManager = org.mockito.Mockito.mock(SystemConfigManager::class.java)
+        val spyContext = spy(ApplicationProvider.getApplicationContext<Context>())
+        spyContext.stub {
+            on { applicationContext } doReturn spyContext
+            on { packageManager } doReturn packageManager
+            on { getSystemService(NetworkPolicyManager::class.java) } doReturn policyManager
+            on {
+                getSystemService(SystemConfigManager::class.java)
+            } doReturn mockSystemConfigManager
+        }
+        mockSystemConfigManager.stub {
+            on { getImmutableBackgroundAndDataSaverPackages() } doReturn listOf(packageName)
+        }
+        val customRepository = DataUsageRepository(spyContext)
+
+        val result = customRepository.isImmutableBackgroundAndDataSaver(packageName)
+
+        assertThat(result).isTrue()
+    }
+
+    @Test
+    fun isImmutableBackgroundAndDataSaver_notImmutable_returnsFalse() = runTest {
+        val mockSystemConfigManager = org.mockito.Mockito.mock(SystemConfigManager::class.java)
+        val spyContext = spy(ApplicationProvider.getApplicationContext<Context>())
+        spyContext.stub {
+            on { applicationContext } doReturn spyContext
+            on { packageManager } doReturn packageManager
+            on { getSystemService(NetworkPolicyManager::class.java) } doReturn policyManager
+            on {
+                getSystemService(SystemConfigManager::class.java)
+            } doReturn mockSystemConfigManager
+        }
+        mockSystemConfigManager.stub {
+            on { getImmutableBackgroundAndDataSaverPackages() } doReturn listOf("other.package")
+        }
+        val customRepository = DataUsageRepository(spyContext)
+
+        val result = customRepository.isImmutableBackgroundAndDataSaver(packageName)
+
+        assertThat(result).isFalse()
+    }
+
+    @Test
+    fun isImmutableBackgroundAndDataSaver_nullSystemConfigManager_returnsFalse() = runTest {
+        val noManagerContext = spy(ApplicationProvider.getApplicationContext<Context>())
+        noManagerContext.stub {
+            on { applicationContext } doReturn noManagerContext
+            on { packageManager } doReturn packageManager
+            on { getSystemService(NetworkPolicyManager::class.java) } doReturn policyManager
+        }
+        org.mockito.Mockito.doReturn(null)
+            .`when`(noManagerContext)
+            .getSystemService(SystemConfigManager::class.java)
+        val noManagerRepository = DataUsageRepository(noManagerContext)
+
+        val result = noManagerRepository.isImmutableBackgroundAndDataSaver(packageName)
+
+        assertThat(result).isFalse()
     }
 }
