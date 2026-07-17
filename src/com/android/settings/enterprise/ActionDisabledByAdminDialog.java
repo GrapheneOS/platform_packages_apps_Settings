@@ -148,7 +148,7 @@ public class ActionDisabledByAdminDialog extends Activity
                 && ACTION_SHOW_SUSPENDED_PACKAGE_ADMIN_SUPPORT_DETAILS.equals(intent.getAction())) {
             return getEnforcingAdminForSuspendedPackage(intent);
         }
-        if (android.app.admin.flags.Flags.enforcingAdminExtraEnabled()
+        if (android.app.admin.flags.Flags.policyTransparencyRefactorEnabled()
                 && intent.hasExtra(DevicePolicyManager.EXTRA_ENFORCING_ADMIN)) {
             return intent.getParcelableExtra(DevicePolicyManager.EXTRA_ENFORCING_ADMIN,
                     EnforcingAdmin.class);
