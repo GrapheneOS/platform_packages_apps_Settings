@@ -102,6 +102,8 @@
     <string name="sound_work_profiles_use_personal_sounds_hardware_unsupported" translatable="false">This device uses a single volume stream.</string>
     <string name="sound_work_profiles_use_personal_sounds_warning_value_precondition" translatable="false">Show warning only when turning on personal profile sounds usage.</string>
     <string name="sound_work_profiles_use_personal_sounds_warning_not_showing" translatable="false">Turning off personal profile sounds usage does not trigger this warning.</string>
+    <string name="sound_media_output_precondition" translatable="false">The device must not be in an ongoing call.</string>
+    <string name="sound_media_output_unsupported" translatable="false">Media output cannot be changed during an ongoing call.</string>
     <string name="notification_badging_precondition" translatable="false">This device must support notification badging.</string>
     <string name="notification_badging_unsupported" translatable="false">Notification badging is not supported on this device.</string>
     <string name="notification_assistant_precondition" translatable="false">A default notification assistant must be configured.</string>

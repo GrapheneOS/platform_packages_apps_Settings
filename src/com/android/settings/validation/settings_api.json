@@ -3376,6 +3376,23 @@
     },
     {
       "screenKey": "api_sound_screen",
+      "prefKey": "prf_media_output",
+      "type": "AnyString",
+      "purpose": "The current media output device",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.BLUETOOTH_CONNECT"
+        ],
+        "preconditions": [
+          "The device must not be in an ongoing call."
+        ]
+      },
+      "set": null
+    },
+    {
+      "screenKey": "api_sound_screen",
       "prefKey": "prf_vibrate_icon_enabled",
       "type": "AnyBoolean",
       "purpose": "Controls whether a vibration indicator icon appears in the status bar when the device is set to vibrate.",
