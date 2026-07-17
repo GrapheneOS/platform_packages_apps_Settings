@@ -44,9 +44,11 @@ public class PersonalContextAppPreferenceController {
         }
 
         final PersonalContextManager personalContextManager =
-                mContext.getSystemService(PersonalContextManager.class);
+                PersonalContextHelperKt.getPersonalContextManager(mContext);
 
-        personalContextManager.setPersonalContextModeEnabled(mPackageName, value);
+        if (personalContextManager != null) {
+            personalContextManager.setPersonalContextModeEnabled(mPackageName, value);
+        }
     }
 
     /**
@@ -58,9 +60,10 @@ public class PersonalContextAppPreferenceController {
         }
 
         final PersonalContextManager personalContextManager =
-                mContext.getSystemService(PersonalContextManager.class);
+                PersonalContextHelperKt.getPersonalContextManager(mContext);
 
-        return personalContextManager.isPersonalContextModeEnabled(mPackageName);
+        return personalContextManager != null
+                && personalContextManager.isPersonalContextModeEnabled(mPackageName);
     }
 
     /**
@@ -72,17 +75,15 @@ public class PersonalContextAppPreferenceController {
         }
 
         final PersonalContextManager personalContextManager =
-                mContext.getSystemService(PersonalContextManager.class);
+                PersonalContextHelperKt.getPersonalContextManager(mContext);
 
-        return personalContextManager.isEnabled();
+        return personalContextManager != null && personalContextManager.isEnabled();
     }
 
     /**
      * Returns whether personal context is available on this device.
      */
     public boolean isPersonalContextAvailable() {
-        return mContext.getResources().getBoolean(
-                com.android.internal.R.bool.config_enablePersonalContextManagerService
-        ) && mContext.getSystemService(PersonalContextManager.class) != null;
+        return PersonalContextHelperKt.isPersonalContextAvailable(mContext);
     }
 }
