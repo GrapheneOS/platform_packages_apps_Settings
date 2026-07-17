@@ -953,7 +953,6 @@
     <string name="app_version_purpose" translatable="false">The version name of the application</string>
     <string name="app_package_purpose" translatable="false">The package name of the application</string>
     <string name="battery_saver_reminders_purpose" translatable="false">Whether or not Battery Saver reminders are enabled</string>
-    <string name="global_notification_bubbles_purpose" translatable="false">Whether or not notification bubbles are enabled globally</string>
     <string name="lock_screen_notification_global_pref_purpose" translatable="false">Whether notifications are shown on the lock screen</string>
     <string name="has_managed_profile_purpose" translatable="false">Whether the device has a managed profile</string>
     <string name="media_output_purpose" translatable="false">The current media output device</string>
@@ -963,7 +962,6 @@
     <string name="mobile_data_usage_background_purpose" translatable="false">The background mobile data usage for the current cycle</string>
     <string name="sim_enabled_purpose" translatable="false">Whether the SIM is enabled</string>
     <string name="mobile_data_used_purpose" translatable="false">The amount of mobile data used on this SIM</string>
-    <string name="notification_history_enabled_purpose" translatable="false">Whether notification history is enabled, which allows users to view a list of recently dismissed notifications and see where they came from.</string>
     <string name="app_notifications_enabled_purpose" translatable="false">Whether notifications are enabled for the application</string>
     <string name="app_last_notification_time_purpose" translatable="false">The time since the last notification was received from the application</string>
     <string name="app_last_used_time_purpose" translatable="false">The time since the application was last used</string>
@@ -973,7 +971,6 @@
     <string name="wifi_auto_connect_purpose" translatable="false">Whether the device automatically connects to this Wi-Fi network</string>
     <string name="zen_mode_dnd_active_purpose" translatable="false">Whether Do Not Disturb mode is active</string>
     <string name="zen_mode_bedtime_active_purpose" translatable="false">Whether Bedtime mode is active</string>
-    <string name="nfc_enabled_purpose" translatable="false">Whether NFC is enabled</string>
     <string name="mobile_network_data_roaming_enabled_purpose" translatable="false">Whether data roaming is enabled for the mobile network.</string>
     <string name="auto_select_network_purpose" translatable="false">Whether the device automatically selects the best available mobile network or requires the user to manually choose one.</string>
     <string name="billing_cycle_pref_screen_api_purpose" translatable="false">Allows users to configure mobile data usage cycles, set data usage warnings, and establish hard data limits to manage cellular data consumption.</string>

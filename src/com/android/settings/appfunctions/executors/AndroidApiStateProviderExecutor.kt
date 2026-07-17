@@ -21,21 +21,17 @@ import android.content.Context
 import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
-import com.android.settings.appfunctions.stateprovidersources.AdaptiveBrightnessStateSource
 import com.android.settings.appfunctions.stateprovidersources.AppsStateSource
 import com.android.settings.appfunctions.stateprovidersources.AppsStorageStateSource
 import com.android.settings.appfunctions.stateprovidersources.BatterySaverStateSource
 import com.android.settings.appfunctions.stateprovidersources.BatteryStatusStateSource
-import com.android.settings.appfunctions.stateprovidersources.BubblesStateSource
 import com.android.settings.appfunctions.stateprovidersources.DeviceStateSource
 import com.android.settings.appfunctions.stateprovidersources.LockScreenStateSource
 import com.android.settings.appfunctions.stateprovidersources.ManagedProfileStateSource
 import com.android.settings.appfunctions.stateprovidersources.MediaOutputStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileDataUsageStateSource
 import com.android.settings.appfunctions.stateprovidersources.MobileNetworkStateSource
-import com.android.settings.appfunctions.stateprovidersources.NotificationHistoryStateSource
 import com.android.settings.appfunctions.stateprovidersources.NotificationsStateSource
-import com.android.settings.appfunctions.stateprovidersources.OpenByDefaultStateSource
 import com.android.settings.appfunctions.stateprovidersources.RecentAppsStateSource
 import com.android.settings.appfunctions.stateprovidersources.ScreenTimeoutStateSource
 import com.android.settings.appfunctions.stateprovidersources.SharedDeviceStateData
@@ -61,19 +57,15 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
     // List of all active DeviceStateSource
     private val settingStates: List<DeviceStateSource> =
         listOf(
-            AdaptiveBrightnessStateSource(),
             AppsStorageStateSource(),
             BatterySaverStateSource(),
             BatteryStatusStateSource(),
-            BubblesStateSource(),
             LockScreenStateSource(),
             ManagedProfileStateSource(),
             MediaOutputStateSource(),
             MobileDataUsageStateSource(),
             MobileNetworkStateSource(),
-            NotificationHistoryStateSource(),
             NotificationsStateSource(),
-            OpenByDefaultStateSource(),
             RecentAppsStateSource(),
             ScreenTimeoutStateSource(),
             WifiStatusStateSource(),
