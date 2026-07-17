@@ -73,13 +73,13 @@ open class VibrationScreen : PreferenceScreenMixin, PreferenceAvailabilityProvid
             +CallVibrationPreferenceCategory("toggle_vibration_category_call") += {
                 +RingVibrationIntensitySwitchPreference(
                     context,
-                    "toggle_ring_vibration_intensity",
+                    "prf_ring_vibration_intensity_enabled",
                     R.string.toggle_ring_vibration_intensity_purpose,
                     MAIN_SWITCH_KEY,
                 )
                 +RampingRingerVibrationSwitchPreference(
                     context,
-                    key = "toggle_apply_ramping_ringer",
+                    key = "prf_apply_ramping_ringer_enabled",
                     purpose = R.string.toggle_apply_ramping_ringer_purpose,
                     ringPreferenceKey = "toggle_ring_vibration_intensity",
                 )
@@ -91,13 +91,13 @@ open class VibrationScreen : PreferenceScreenMixin, PreferenceAvailabilityProvid
                 {
                     +NotificationVibrationIntensitySwitchPreference(
                         context,
-                        "toggle_notification_vibration_intensity",
+                        "prf_notification_vibration_intensity_enabled",
                         R.string.toggle_notification_vibration_intensity_purpose,
                         MAIN_SWITCH_KEY,
                     )
                     +AlarmVibrationIntensitySwitchPreference(
                         context,
-                        "toggle_alarm_vibration_intensity",
+                        "prf_alarm_vibration_intensity_enabled",
                         R.string.toggle_alarm_vibration_intensity_purpose,
                         MAIN_SWITCH_KEY,
                     )
@@ -105,25 +105,25 @@ open class VibrationScreen : PreferenceScreenMixin, PreferenceAvailabilityProvid
             +InteractiveHapticsPreferenceCategory("toggle_vibration_category_haptics") += {
                 +TouchVibrationIntensitySwitchPreference(
                     context,
-                    "toggle_haptic_feedback_intensity",
+                    "prf_haptic_feedback_intensity_enabled",
                     R.string.toggle_haptic_feedback_intensity_purpose,
                     MAIN_SWITCH_KEY,
                 )
                 +MediaVibrationIntensitySwitchPreference(
                     context,
-                    "toggle_media_vibration_intensity",
+                    "prf_media_vibration_intensity_enabled",
                     R.string.toggle_media_vibration_intensity_purpose,
                     MAIN_SWITCH_KEY,
                 )
                 +KeyboardVibrationSwitchPreference(
                     context,
-                    "toggle_keyboard_vibration_enabled",
+                    "prf_keyboard_vibration_enabled",
                     R.string.toggle_keyboard_vibration_enabled_purpose,
                     MAIN_SWITCH_KEY,
                 )
                 +KeyboardVibrationIntensitySwitchPreference(
                     context,
-                    "toggle_keyboard_vibration_intensity",
+                    "prf_keyboard_vibration_intensity_enabled",
                     R.string.toggle_keyboard_vibration_intensity_purpose,
                     MAIN_SWITCH_KEY,
                 )
@@ -135,7 +135,7 @@ open class VibrationScreen : PreferenceScreenMixin, PreferenceAvailabilityProvid
 
     companion object {
         const val KEY = "vibration_screen"
-        const val MAIN_SWITCH_KEY = "toggle_vibrate_on"
+        const val MAIN_SWITCH_KEY = "prf_vibration_enabled"
     }
 }
 

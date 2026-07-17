@@ -54,7 +54,7 @@ class VibrationMainSwitchPreference(override val key: String, override val purpo
 
     override fun tags(context: Context) = arrayOf(KEY_VIBRATION_HAPTICS)
 
-    override fun storage(context: Context): KeyValueStore = VibrationMainSwitchStore(context, key)
+    override fun storage(context: Context): KeyValueStore = VibrationMainSwitchStore(context, bindingKey)
 
     override fun getReadPermissions(context: Context) = SettingsSystemStore.getReadPermissions()
 
@@ -83,7 +83,8 @@ class VibrationMainSwitchPreference(override val key: String, override val purpo
             // Play a haptic as preview for the main toggle only when touch feedback is enabled.
             preference.context.playVibrationSettingsPreview(VibrationAttributes.USAGE_TOUCH)
         }
-        return false // value has been updated
+        storage(preference.context).setBoolean(bindingKey, isChecked)
+        return true
     }
 
     companion object {

@@ -114,6 +114,9 @@ class VibrationIntensitySettingsStore(
     override fun onFirstObserverAdded() {
         // observe the underlying storage key
         keyValueStoreDelegate.addObserver(settingsProviderKey, this, HandlerExecutor.main)
+        if (settingsProviderKey != VIBRATE_ON) {
+            keyValueStoreDelegate.addObserver(VIBRATE_ON, this, HandlerExecutor.main)
+        }
         if (!hasRingerModeDependency) {
             return
         }
@@ -133,6 +136,9 @@ class VibrationIntensitySettingsStore(
 
     override fun onLastObserverRemoved() {
         keyValueStoreDelegate.removeObserver(settingsProviderKey, this)
+        if (settingsProviderKey != VIBRATE_ON) {
+            keyValueStoreDelegate.removeObserver(VIBRATE_ON, this)
+        }
         ringerModeBroadcastReceiver?.let { context.unregisterReceiver(it) }
     }
 

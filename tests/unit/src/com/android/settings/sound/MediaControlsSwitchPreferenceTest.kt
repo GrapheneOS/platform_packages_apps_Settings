@@ -23,7 +23,6 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.sound.MediaControlsSwitchPreference.Companion.mediaControlsDataStore
 
-import com.android.settingslib.datastore.SettingsSecureStore
 import com.android.settingslib.preference.createAndBindWidget
 import com.google.common.truth.Truth.assertThat
 
@@ -38,7 +37,7 @@ class MediaControlsSwitchPreferenceTest {
     private val appContext: Context = ApplicationProvider.getApplicationContext()
     private var originalValue: Boolean? = null
     private val store = appContext.mediaControlsDataStore
-    private val key = MediaControlsSwitchPreference.KEY
+    private val key = MediaControlsSwitchPreference.STORAGE_KEY
 
     private val preference = MediaControlsSwitchPreference(store)
 

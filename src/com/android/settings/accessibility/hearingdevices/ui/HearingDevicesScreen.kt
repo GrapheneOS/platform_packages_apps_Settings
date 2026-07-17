@@ -176,6 +176,7 @@ open class HearingDevicesScreen(context: Context) :
                 +HearingDeviceRoutingPreferenceCategory() += {
                     +HearingDeviceAudioRoutingSwitchPreference(
                         context,
+                        "prf_hearing_aids_notification_routing_enabled",
                         "hearing_device_notification_routing",
                         Settings.Secure.HEARING_AID_NOTIFICATION_ROUTING,
                         R.string.accessibility_hearing_device_notification_routing_title,
@@ -186,6 +187,7 @@ open class HearingDevicesScreen(context: Context) :
                     )
                     +HearingDeviceAudioRoutingSwitchPreference(
                         context,
+                        "prf_hearing_aids_ringtone_routing_enabled",
                         "hearing_device_ringtone_alarm_routing",
                         Settings.Secure.HEARING_AID_RINGTONE_ROUTING,
                         R.string.accessibility_hearing_device_ringtone_alarm_routing_title,
@@ -197,6 +199,7 @@ open class HearingDevicesScreen(context: Context) :
                     if (Flags.hearingDevicesGranularOutputRoutingMedia()) {
                         +HearingDeviceAudioRoutingSwitchPreference(
                             context,
+                            "prf_hearing_aids_media_routing_enabled",
                             "hearing_device_media_routing",
                             Settings.Secure.HEARING_AID_MEDIA_ROUTING,
                             R.string.accessibility_hearing_device_media_routing_title,
@@ -306,13 +309,16 @@ open class HearingDevicesScreen(context: Context) :
     class HearingDeviceShortcutPreference(context: Context, metricsCategory: Int) :
         AccessibilityShortcutPreference(
             context = context,
-            key = "hearing_aids_shortcut_preference",
+            key = "prf_hearing_aids_shortcut_enabled",
             purpose = R.string.hearing_aids_shortcut_preference_purpose,
             title = R.string.accessibility_hearing_device_shortcut_title,
             componentName = ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME,
             featureName = R.string.accessibility_hearingaid_title,
             metricsCategory = metricsCategory,
         ) {
+        override val bindingKey: String
+            get() = "hearing_aids_shortcut_preference"
+
         override val sensitivityLevel = SensitivityLevel.DEEP_LINK_ONLY
     }
 

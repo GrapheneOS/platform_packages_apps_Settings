@@ -28,10 +28,12 @@ class RingVibrationIntensitySliderPreference(context: Context) :
     VibrationIntensitySliderPreference(
         context = context,
         key = KEY,
+        storageKey = STORAGE_KEY,
         purpose = R.string.ring_vibration_intensity_purpose,
         vibrationUsage = VibrationAttributes.USAGE_RINGTONE,
         title = R.string.accessibility_ring_vibration_title,
     ) {
+
     override val keywords: Int
         get() = R.string.keywords_ring_vibration
 
@@ -40,8 +42,11 @@ class RingVibrationIntensitySliderPreference(context: Context) :
 
     override fun tags(context: Context) = arrayOf(HERO_SET)
 
+    override fun dependencies(context: Context) = arrayOf("prf_vibration_enabled")
+
     companion object {
-        const val KEY = Settings.System.RING_VIBRATION_INTENSITY
+        const val KEY = "prf_ring_vibration_intensity"
+        const val STORAGE_KEY = Settings.System.RING_VIBRATION_INTENSITY
     }
 }
 // LINT.ThenChange(RingVibrationIntensityPreferenceController.java)

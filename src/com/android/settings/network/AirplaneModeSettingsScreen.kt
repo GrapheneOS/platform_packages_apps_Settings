@@ -93,17 +93,17 @@ open class AirplaneModeSettingsScreen(context: Context) :
         if (isEntryPoint(context)) {
             val observer =
                 KeyedObserver<String?> { key, _ ->
-                    if (key == AirplaneModePreference.KEY) context.notifyPreferenceChange(KEY)
+                    if (key == AirplaneModePreference.STORAGE_KEY) context.notifyPreferenceChange(KEY)
                 }
             airplaneModeObserver = observer
-            storage.addObserver(AirplaneModePreference.KEY, observer, HandlerExecutor.main)
+            storage.addObserver(AirplaneModePreference.STORAGE_KEY, observer, HandlerExecutor.main)
         }
     }
 
     override fun onDestroy(context: PreferenceLifecycleContext) {
         if (isEntryPoint(context)) {
             airplaneModeObserver?.let {
-                storage.removeObserver(AirplaneModePreference.KEY, it)
+                storage.removeObserver(AirplaneModePreference.STORAGE_KEY, it)
                 airplaneModeObserver = null
             }
         }
