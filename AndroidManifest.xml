@@ -2887,6 +2887,27 @@
         </activity>
 
         <activity
+            android:name="Settings$AccessibilityColorFilterSettingsActivity"
+            android:exported="true"
+            android:featureFlag="android.view.accessibility.enable_color_filter"
+            android:label="@string/accessibility_display_color_filter_preference_title">
+            <intent-filter android:priority="1">
+                <action android:name="com.android.settings.ACCESSIBILITY_COLOR_FILTER_SETTINGS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                android:value="com.android.settings.accessibility.colorfilter.ui.ColorFilterFragment" />
+            <meta-data android:name="com.android.settings.HIGHLIGHT_MENU_KEY"
+                       android:value="@string/menu_key_accessibility"/>
+            <meta-data android:name="com.android.settings.PRIMARY_PROFILE_CONTROLLED"
+                android:value="true" />
+        </activity>
+
+        <activity
             android:name="Settings$ReduceBrightColorsSettingsActivity"
             android:exported="true"
             android:label="@string/reduce_bright_colors_preference_title">

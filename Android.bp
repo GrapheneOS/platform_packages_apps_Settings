@@ -163,6 +163,7 @@ android_library {
         "android.provider.flags-aconfig",
         "android.security.flags-aconfig",
         "android.service.personalcontext.flags-aconfig",
+        "android.view.accessibility.flags-aconfig",
         "android.view.contentprotection.flags-aconfig",
         "connectivity_flags",
         "device_policy_aconfig_flags",
@@ -219,6 +220,7 @@ android_app {
     flags_packages: [
         "android.app.flags-aconfig",
         "android.location.flags-aconfig",
+        "android.view.accessibility.flags-aconfig",
     ],
 }
 
