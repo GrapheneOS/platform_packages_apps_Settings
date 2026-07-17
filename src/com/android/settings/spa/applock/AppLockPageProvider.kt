@@ -20,7 +20,6 @@ import android.app.Activity
 import android.app.KeyguardManager
 import android.content.Context
 import android.content.ContextWrapper
-import android.content.Intent
 import android.content.pm.PackageManager
 import android.hardware.biometrics.BiometricPrompt
 import android.os.Build
@@ -200,51 +199,38 @@ private fun rememberAppLockListModel(
         rememberLauncherForActivityResult(
             contract = ActivityResultContracts.StartActivityForResult()
         ) { result ->
-            val pendingEnablement = pendingAppLockEnablement
-            // Prefer the package name returned in the result Intent over pendingAppLockEnablement
-            // to prevent race conditions if multiple permission review flows were initiated
-            // rapidly.
-            val packageName = result.data?.getStringExtra(Intent.EXTRA_PACKAGE_NAME)
-                ?.takeIf { it.isNotEmpty() } ?: pendingEnablement?.packageName
-            val record = pendingRecordToEnableAppLock
-            // Clear the pending state only if the review that just completed matches the pending
-            // target.
-            if (pendingEnablement != null && packageName == pendingEnablement.packageName) {
-                pendingAppLockEnablement = null
-                pendingRecordToEnableAppLock = null
-            }
-            if (packageName != null && result.resultCode == Activity.RESULT_OK) {
+            if (result.resultCode == Activity.RESULT_OK) {
                 // pendingRecordToEnableAppLock uses [remember], which is scoped to the current
                 // composition and is lost during configuration changes (e.g., screen rotation). In
-                // contrast, pendingAppLockEnablement uses [rememberSaveable], which persists
-                // across configuration changes. Furthermore, [packageName] is extracted directly
-                // from the result data. If [record] is null due to a screen rotation while the
-                // review dialog was open, OR if [record] points to a different app because the user
-                // rapidly toggled multiple apps in succession while the review dialog was open, we
+                // contrast, pendingPackageToEnableAppLock uses [rememberSaveable], which persists
+                // across configuration changes. If the user rotates the screen while the permission
+                // review dialog is open, pendingRecordToEnableAppLock becomes null, and we
                 // gracefully fall back to enabling App Lock directly via [setPackageAppLockEnabled]
-                // for the specific [packageName] returned in the result data (or using the
-                // persisted package name if the result data is not available).
-                if (record != null && record.app.packageName == packageName) {
+                // using the persisted package name.
+                val record = pendingRecordToEnableAppLock
+                if (record != null) {
                     val success = record.controller.setEnabled(enabled = true)
                     if (!success) {
                         AppLockResultHelper.showEnablementFailureToast(context, record.label)
                     }
                 } else {
-                    val success =
-                        context.packageManager.setPackageAppLockEnabled(
-                            packageName,
-                            /* enabled= */ true,
-                        )
-                    if (!success && pendingEnablement != null &&
-                        packageName == pendingEnablement.packageName
-                    ) {
-                        AppLockResultHelper.showEnablementFailureToast(
-                            context,
-                            pendingEnablement.packageLabel,
-                        )
+                    pendingAppLockEnablement?.let { pending ->
+                        val success =
+                            context.packageManager.setPackageAppLockEnabled(
+                                pending.packageName,
+                                /* enabled= */ true,
+                            )
+                        if (!success) {
+                            AppLockResultHelper.showEnablementFailureToast(
+                                context,
+                                pending.packageLabel,
+                            )
+                        }
                     }
                 }
             }
+            pendingAppLockEnablement = null
+            pendingRecordToEnableAppLock = null
         }
 
     return remember(context, repository, launcher) {
