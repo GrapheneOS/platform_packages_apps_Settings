@@ -1298,4 +1298,8 @@
     <style name="SatelliteLandingPageTheme" parent="Theme.SubSettingsBase">
         <item name="android:forceDarkAllowed">true</item>
     </style>
+    <style name="PreviewPagerFocusTheme">
+        <item name="focusRingsRadius" android:featureFlag="com.android.settingslib.flags.enable_focus_rings_read_only">@dimen/accessibility_preview_radius</item>
+    </style>
+
 </resources>
