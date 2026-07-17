@@ -48,6 +48,7 @@ import android.util.Log;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
 
 import com.android.internal.util.FrameworkStatsLog;
 import com.android.internal.widget.LockPatternUtils;
@@ -58,6 +59,7 @@ import com.android.settings.biometrics.combination.CombinedBiometricStatusUtils;
 import com.android.settings.biometrics.metrics.BiometricsLogger;
 import com.android.settings.biometrics.metrics.OnboardingEvent;
 import com.android.settings.core.InstrumentedActivity;
+import com.android.settings.flags.Flags;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.ChooseLockGeneric;
 import com.android.settings.password.ChooseLockPattern;
@@ -434,9 +436,18 @@ public class BiometricEnrollActivity extends InstrumentedActivity {
             final boolean fpConsentRequired = ParentalControlsUtils
                     .parentConsentRequired(this, BiometricAuthenticator.TYPE_FINGERPRINT) != null;
 
+            boolean hasEnrolledFace = false;
+            if (Flags.requestFaceConsentIfEnrolled()) {
+                final FaceManager faceManager = getSystemService(FaceManager.class);
+                hasEnrolledFace = faceManager != null
+                        && !faceManager.getEnrolledFaces(mUserId).isEmpty();
+            }
+
+            // Request consent if face is enrollable OR if a face is already enrolled
+            // (to prevent lockout) when requestFaceConsentIfEnrolled flag is enabled.
             final boolean requestFaceConsent = faceConsentRequired
                     && mHasFeatureFace
-                    && mIsFaceEnrollable;
+                    && (mIsFaceEnrollable || hasEnrolledFace);
             final boolean requestFpConsent = fpConsentRequired && mHasFeatureFingerprint;
 
             Log.d(TAG, "faceConsentRequired: " + faceConsentRequired
@@ -444,7 +455,8 @@ public class BiometricEnrollActivity extends InstrumentedActivity {
                     + ", hasFeatureFace: " + mHasFeatureFace
                     + ", hasFeatureFingerprint: " + mHasFeatureFingerprint
                     + ", faceEnrollable: " + mIsFaceEnrollable
-                    + ", fpEnrollable: " + mIsFingerprintEnrollable);
+                    + ", fpEnrollable: " + mIsFingerprintEnrollable
+                    + ", hasEnrolledFace: " + hasEnrolledFace);
 
             mParentalConsentHelper.setConsentRequirement(requestFaceConsent, requestFpConsent);
 
@@ -836,5 +848,11 @@ public class BiometricEnrollActivity extends InstrumentedActivity {
                 Log.d(BiometricsLogger.TAG, getClass().getSimpleName() + ": add Event:" + event);
             }
         }
+    }
+
+    @VisibleForTesting
+    @Nullable
+    ParentalConsentHelper getParentalConsentHelper() {
+        return mParentalConsentHelper;
     }
 }
