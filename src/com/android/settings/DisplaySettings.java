@@ -22,7 +22,9 @@ import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.preference.PreferenceFragmentCompat;
+import androidx.annotation.VisibleForTesting;
+import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceScreen;
 
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.display.BrightnessLevelPreferenceController;
@@ -48,6 +50,9 @@ import java.util.List;
 public class DisplaySettings extends DashboardFragment {
     private static final String TAG = "DisplaySettings";
 
+    @VisibleForTesting
+    static final String KEY_CATEGORY_OTHER = "category_other";
+
     @Override
     public int getMetricsCategory() {
         return SettingsEnums.DISPLAY;
@@ -69,6 +74,12 @@ public class DisplaySettings extends DashboardFragment {
     }
 
     @Override
+    public void onResume() {
+        super.onResume();
+        updatePreferenceCategoryVisibility(KEY_CATEGORY_OTHER);
+    }
+
+    @Override
     protected List<AbstractPreferenceController> createPreferenceControllers(Context context) {
         final List<AbstractPreferenceController> controllers =
                 buildPreferenceControllers(context, getSettingsLifecycle());
@@ -84,6 +95,30 @@ public class DisplaySettings extends DashboardFragment {
     @Override
     public int getHelpResource() {
         return R.string.help_uri_display;
+    }
+
+    @VisibleForTesting
+    void updatePreferenceCategoryVisibility(String categoryKey) {
+        final PreferenceScreen preferenceScreen = getPreferenceScreen();
+        if (preferenceScreen == null) {
+            return;
+        }
+
+        final PreferenceCategory category = preferenceScreen.findPreference(categoryKey);
+        if (category == null) {
+            return;
+        }
+
+        // Check if at least one child preference is visible
+        boolean visible = false;
+        final int preferenceCount = category.getPreferenceCount();
+        for (int i = 0; i < preferenceCount; i++) {
+            if (category.getPreference(i).isVisible()) {
+                visible = true;
+                break;
+            }
+        }
+        category.setVisible(visible);
     }
 
     private static List<AbstractPreferenceController> buildPreferenceControllers(
