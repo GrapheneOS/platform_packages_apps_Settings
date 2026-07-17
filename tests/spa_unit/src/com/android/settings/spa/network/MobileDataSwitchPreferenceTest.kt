@@ -77,6 +77,7 @@ class MobileDataSwitchPreferenceTest {
             mockDevicePolicyManager.getEnforcingAdminsForPolicy(
                 any<PolicyIdentifier<*>>(),
                 any<Int>(),
+                any<Boolean>(),
             )
         ).thenReturn(emptyPolicyState)
 
@@ -254,6 +255,7 @@ class MobileDataSwitchPreferenceTest {
             mockDevicePolicyManager.getEnforcingAdminsForPolicy(
                 any<PolicyIdentifier<*>>(),
                 any<Int>(),
+                any<Boolean>(),
             )
         ).thenReturn(policyState)
 

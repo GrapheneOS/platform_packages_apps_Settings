@@ -25,7 +25,7 @@ class PersonalContextMainSwitchPreferenceController(context: Context, key: Strin
     TogglePreferenceController(context, key) {
 
     private val personalContextManager: PersonalContextManager? =
-        context.getPersonalContextManager()
+        context.getSystemService(PersonalContextManager::class.java)
 
     override fun getAvailabilityStatus(): Int =
         if (mContext.isPersonalContextAvailable()) AVAILABLE else UNSUPPORTED_ON_DEVICE

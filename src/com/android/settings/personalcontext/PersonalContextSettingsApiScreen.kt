@@ -18,6 +18,7 @@ package com.android.settings.personalcontext
 
 import android.Manifest.permission.PERSONAL_CONTEXT_WRITE_SETTINGS
 import android.service.personalcontext.Flags
+import android.service.personalcontext.PersonalContextManager
 import com.android.settings.R
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -55,14 +56,14 @@ class PersonalContextSettingsApiScreen :
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
-                    val manager = context.getPersonalContextManager()
+                    val manager = context.getSystemService(PersonalContextManager::class.java)
                     manager?.isEnabled == true
                 }
             }
             set {
                 permissions(PERSONAL_CONTEXT_WRITE_SETTINGS)
                 execute { value ->
-                    val manager = context.getPersonalContextManager()
+                    val manager = context.getSystemService(PersonalContextManager::class.java)
                     manager?.isEnabled = value
                 }
             }

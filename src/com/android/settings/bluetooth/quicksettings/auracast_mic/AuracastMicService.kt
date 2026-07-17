@@ -56,18 +56,15 @@ open class AuracastMicService : Service() {
     private var lastBroadcastName = ""
     private var lastMicDeviceName = ""
 
-    @get:VisibleForTesting @set:VisibleForTesting var btStateReceiver: BroadcastReceiver? = null
-    @get:VisibleForTesting @set:VisibleForTesting lateinit var loopbackManager: AudioLoopbackManager
-    @get:VisibleForTesting
-    @set:VisibleForTesting
-    lateinit var broadcastController: LeAudioBroadcastController
+    @VisibleForTesting internal var btStateReceiver: BroadcastReceiver? = null
+    @VisibleForTesting internal lateinit var loopbackManager: AudioLoopbackManager
+    @VisibleForTesting internal lateinit var broadcastController: LeAudioBroadcastController
 
     private var isBroadcasting = false
-    private var isBroadcastProfileReady = false
     private var isLoopbackStarted = false
 
     @get:VisibleForTesting
-    val audioDeviceCallback =
+    internal val audioDeviceCallback =
         object : AudioDeviceCallback() {
             override fun onAudioDevicesAdded(addedDevices: Array<out AudioDeviceInfo>?) {
                 super.onAudioDevicesAdded(addedDevices)
@@ -142,14 +139,14 @@ open class AuracastMicService : Service() {
     }
 
     private fun checkAndStartLoopback() {
-        if (isBroadcastProfileReady && !isLoopbackStarted) {
+        if (isBroadcasting && !isLoopbackStarted) {
             Log.i(TAG, "Both Preconditions met! Starting AudioLoopbackManager...")
             isLoopbackStarted = true
             loopbackManager.start()
         } else {
             Log.d(
                 TAG,
-                "checkAndStartLoopback: isBroadcastProfileReady=$isBroadcastProfileReady, " +
+                "checkAndStartLoopback: isBroadcasting=$isBroadcasting, " +
                     "isLoopbackStarted=$isLoopbackStarted. Not starting loopback.",
             )
         }
@@ -181,7 +178,10 @@ open class AuracastMicService : Service() {
                             Log.i(TAG, "BT turning off detected during live session, self stopping")
                             val stopIntent =
                                 Intent(this@AuracastMicService, AuracastMicService::class.java)
-                                    .apply { setAction(ACTION_STOP_BROADCAST) }
+                                    .apply {
+                                        setAction(ACTION_STOP_BROADCAST)
+                                        putExtra(EXTRA_FORCE_STOP, true)
+                                    }
                             startService(stopIntent)
                         }
                     }
@@ -200,8 +200,6 @@ open class AuracastMicService : Service() {
                     override fun onBroadcastStarted(broadcastId: Int) {
                         Log.i(TAG, "BroadcastStarted ID: $broadcastId")
                         isBroadcasting = true
-
-                        isBroadcastProfileReady = true
                         checkAndStartLoopback()
                     }
 
@@ -245,18 +243,28 @@ open class AuracastMicService : Service() {
         Log.i(TAG, "onStartCommand, intent action: ${intent.action}")
 
         if (intent.action == ACTION_STOP_BROADCAST) {
+            val forceStop = intent.getBooleanExtra(EXTRA_FORCE_STOP, false)
             Log.i(
                 TAG,
                 "Received STOP intent, executing teardown asynchronously in background thread " +
-                    "to prevent Main Thread ANR",
+                    "to prevent Main Thread ANR, forceStop=$forceStop",
             )
             serviceExecutor.execute {
-                try {
-                    loopbackManager.stop()
-                    broadcastController.stopBroadcast()
-                } catch (e: Exception) {
-                    Log.e(TAG, "Error during asynchronous broadcast teardown", e)
-                    // Fallback recovery teardown in case of active controller crash
+                loopbackManager.stop()
+                val hasError =
+                    try {
+                        broadcastController.stopBroadcast()
+                        false
+                    } catch (e: Exception) {
+                        Log.e(TAG, "Error during asynchronous broadcast teardown", e)
+                        true
+                    }
+
+                if (forceStop || hasError) {
+                    Log.i(
+                        TAG,
+                        "Tear-down execution complete, stopping foreground and self",
+                    )
                     stopForeground(STOP_FOREGROUND_REMOVE)
                     stopSelf()
                 }
@@ -587,7 +595,6 @@ open class AuracastMicService : Service() {
         if (this::broadcastController.isInitialized) {
             broadcastController.cleanup()
         }
-        isBroadcastProfileReady = false
         isLoopbackStarted = false
         isBroadcasting = false
         serviceExecutor.shutdownNow()
@@ -618,6 +625,7 @@ open class AuracastMicService : Service() {
         const val EXTRA_BROADCAST_CODE = "extra_broadcast_code"
         const val EXTRA_MIC_DEVICE_ID = "extra_mic_device_id"
         const val EXTRA_MIC_DEVICE_NAME = "extra_mic_device_name"
+        const val EXTRA_FORCE_STOP = "extra_force_stop"
 
         private const val CHANNEL_ID = "AuracastMicChannel"
         val NOTIFICATION_ID = R.string.auracast_mic_title

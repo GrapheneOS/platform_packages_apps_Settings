@@ -300,6 +300,7 @@ public class PrintServiceSettingsFragment extends SettingsPreferenceFragment
         if (service == null) {
             // The print service was uninstalled
             finishFragment();
+            return;
         }
 
         mServiceEnabled = service.isEnabled();
@@ -766,4 +767,4 @@ public class PrintServiceSettingsFragment extends SettingsPreferenceFragment
         }
     }
 }
-// LINT.ThenChange(PrintServiceSettingsApiScreen.kt)
+// LINT.ThenChange(PrintServiceApiScreen.kt)

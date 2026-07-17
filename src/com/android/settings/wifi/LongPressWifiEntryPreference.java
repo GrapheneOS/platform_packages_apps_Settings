@@ -15,7 +15,7 @@
  */
 package com.android.settings.wifi;
 
-import android.app.admin.PolicyIdentifier;
+import android.app.admin.policy.DeviceConnectivityManagement.Wifi;
 import android.content.Context;
 import android.os.UserManager;
 
@@ -86,8 +86,8 @@ public class LongPressWifiEntryPreference extends WifiEntryPreference {
 
         if (Flags.enableWifiCommercialNetworking()) {
             if (!wifiEntry.isManaged() && wifiEntry.isForceManagedWifiOnly()) {
-                getRestrictedPreferenceHelper().setAdminPolicyRestriction(
-                        PolicyIdentifier.WIFI_NETWORK_SELECTION.getId());
+                getRestrictedPreferenceHelper()
+                        .setAdminPolicyRestriction(Wifi.WIFI_NETWORK_SELECTION.getId());
                 return;
             }
         }

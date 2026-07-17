@@ -43,6 +43,7 @@ import org.mockito.kotlin.doThrow
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.spy
+import org.mockito.kotlin.timeout
 import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import org.robolectric.Robolectric
@@ -229,17 +230,36 @@ class AuracastMicServiceTest {
         receiver?.onReceive(context, intent)
 
         val shadowApp = shadowOf(context as Application)
-        assertThat(shadowApp.peekNextStartedService()).isNotNull()
+        val nextService = shadowApp.peekNextStartedService()
+        assertThat(nextService).isNotNull()
+        assertThat(nextService.getBooleanExtra(AuracastMicService.EXTRA_FORCE_STOP, false)).isTrue()
     }
 
     @Test
     fun onStartCommand_actionStop_whenExceptionOccurs_performsFallbackRecovery() {
-        doThrow(RuntimeException("Mock loopback stop failure")).whenever(loopbackManager).stop()
+        doThrow(RuntimeException("Mock broadcast stop failure"))
+            .whenever(broadcastController).stopBroadcast()
 
         val intent = Intent(AuracastMicService.ACTION_STOP_BROADCAST)
         service.onStartCommand(intent, 0, 1)
 
-        Thread.sleep(500)
-        verify(loopbackManager).stop()
+        verify(loopbackManager, timeout(TEST_TIMEOUT_MS)).stop()
+        verify(service, timeout(TEST_TIMEOUT_MS)).stopForeground(Service.STOP_FOREGROUND_REMOVE)
+        verify(service, timeout(TEST_TIMEOUT_MS)).stopSelf()
+    }
+
+    @Test
+    fun onStartCommand_actionStop_withForceStop_stopsService() {
+        val intent = Intent(AuracastMicService.ACTION_STOP_BROADCAST)
+        intent.putExtra(AuracastMicService.EXTRA_FORCE_STOP, true)
+        service.onStartCommand(intent, 0, 1)
+
+        verify(loopbackManager, timeout(TEST_TIMEOUT_MS)).stop()
+        verify(service, timeout(TEST_TIMEOUT_MS)).stopForeground(Service.STOP_FOREGROUND_REMOVE)
+        verify(service, timeout(TEST_TIMEOUT_MS)).stopSelf()
+    }
+
+    companion object {
+        private const val TEST_TIMEOUT_MS = 5000L
     }
 }

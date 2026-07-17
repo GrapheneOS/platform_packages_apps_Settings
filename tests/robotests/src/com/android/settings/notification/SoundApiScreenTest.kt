@@ -16,6 +16,8 @@
 
 package com.android.settings.notification
 
+import android.Manifest.permission.BLUETOOTH_CONNECT
+import android.app.Application
 import android.app.admin.DevicePolicyIdentifiers
 import android.app.admin.DevicePolicyManager
 import android.app.admin.DpcAuthority
@@ -24,6 +26,8 @@ import android.app.admin.PolicyEnforcementInfo
 import android.content.ComponentName
 import android.content.Context
 import android.content.ContextWrapper
+import android.content.pm.PackageManager
+import android.media.AudioManager
 import android.os.UserHandle
 import android.os.Vibrator
 import android.platform.test.annotations.DisableFlags
@@ -32,10 +36,13 @@ import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings.Secure
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.testutils2.ApiTester
 import com.android.settings.testutils2.EnterpriseRestrictionException
+import com.android.settings.testutils2.FailedPreconditionException
 import com.android.settings.testutils2.HardwareUnsupportedException
+import com.android.settings.testutils2.MissingPermissionException
 import com.google.common.truth.Truth.assertThat
 import kotlin.test.assertFailsWith
 import org.junit.Before
@@ -48,6 +55,7 @@ import org.mockito.kotlin.mock
 import org.mockito.kotlin.whenever
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowAudioManager
 import org.robolectric.shadows.ShadowVibrator
 
 @RunWith(AndroidJUnit4::class)
@@ -57,6 +65,16 @@ class SoundApiScreenTest {
     private lateinit var context: Context
     private lateinit var tester: ApiTester
     private lateinit var dpm: DevicePolicyManager
+
+    private fun grantPermission(permission: String) {
+        val application = ApplicationProvider.getApplicationContext<Application>()
+        shadowOf(application).grantPermissions(permission)
+    }
+
+    private fun denyPermission(permission: String) {
+        val application = ApplicationProvider.getApplicationContext<Application>()
+        shadowOf(application).denyPermissions(permission)
+    }
 
     @Before
     fun setUp() {
@@ -87,6 +105,7 @@ class SoundApiScreenTest {
                 }
             }
         Secure.putInt(context.contentResolver, Secure.STATUS_BAR_SHOW_VIBRATE_ICON, 0)
+        grantPermission(BLUETOOTH_CONNECT)
         tester = ApiTester(SoundApiScreen(), context)
     }
 
@@ -175,6 +194,89 @@ class SoundApiScreenTest {
 
         assertFailsWith<EnterpriseRestrictionException> {
             tester.get<Boolean>("prf_vibrate_icon_enabled")
+        }
+    }
+
+    @Test
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_whenNotOnCall_returnsSummary() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_NORMAL
+
+        val summary = tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
+        assertThat(summary).isEqualTo(context.getString(R.string.media_output_default_summary))
+    }
+
+    @Test
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_whenOnCall_throwsFailedPreconditionException() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_IN_CALL
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
+        }
+    }
+
+    @Test
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_whenRingtoneMode_throwsFailedPreconditionException() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_RINGTONE
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
+        }
+    }
+
+    @Test
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_whenInCommunicationMode_throwsFailedPreconditionException() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_IN_COMMUNICATION
+
+        assertFailsWith<FailedPreconditionException> {
+            tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
+        }
+    }
+
+    @Test
+    @EnableFlags(
+        com.android.media.flags.Flags.FLAG_ENABLE_AUDIO_INPUT_DEVICE_ROUTING_AND_VOLUME_CONTROL
+    )
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_whenOnCallAndIsDesktop_returnsSummary() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_IN_CALL
+        shadowOf(context.packageManager).setSystemFeature(PackageManager.FEATURE_PC, true)
+
+        val summary = tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
+        assertThat(summary).isEqualTo(context.getString(R.string.media_output_default_summary))
+    }
+
+    @Test
+    @EnableFlags(
+        com.android.media.flags.Flags.FLAG_ENABLE_AUDIO_INPUT_DEVICE_ROUTING_AND_VOLUME_CONTROL
+    )
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_whenNotOnCallAndIsDesktop_returnsSummary() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_NORMAL
+        shadowOf(context.packageManager).setSystemFeature(PackageManager.FEATURE_PC, true)
+
+        val summary = tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
+        assertThat(summary).isEqualTo(context.getString(R.string.media_output_default_summary))
+    }
+
+    @Test
+    @Config(shadows = [ShadowAudioManager::class])
+    fun get_mediaOutput_withoutPermission_throwsMissingPermissionException() {
+        val audioManager = context.getSystemService(AudioManager::class.java)
+        audioManager?.mode = AudioManager.MODE_NORMAL
+        denyPermission(BLUETOOTH_CONNECT)
+
+        assertFailsWith<MissingPermissionException> {
+            tester.get<String>(SoundApiScreen.KEY_MEDIA_OUTPUT)
         }
     }
 }

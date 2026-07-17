@@ -30,7 +30,7 @@ import android.app.admin.DevicePolicyManager;
 import android.app.admin.DevicePolicyResourcesManager;
 import android.app.admin.EnforcingAdmin;
 import android.app.admin.PolicyEnforcementInfo;
-import android.app.admin.PolicyIdentifier;
+import android.app.admin.policy.DeviceConnectivityManagement.Wifi;
 import android.content.Context;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
@@ -203,8 +203,7 @@ public class LongPressWifiEntryPreferenceTest {
 
         mPreference.checkRestrictionAndSetDisabled();
 
-        verify(mockHelper)
-                .setAdminPolicyRestriction(PolicyIdentifier.WIFI_NETWORK_SELECTION.getId());
+        verify(mockHelper).setAdminPolicyRestriction(Wifi.WIFI_NETWORK_SELECTION.getId());
         verify(mPreference, never())
                 .setDisabledByAdmin(any(RestrictedLockUtils.EnforcedAdmin.class));
     }

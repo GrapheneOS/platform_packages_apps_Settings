@@ -7782,7 +7782,7 @@
         the app <xliff:g id="app_name">%1$s</xliff:g> to perform the
         following operations:</string>
     <!-- Warning message about policies a SUPERVISION role holder can use -->
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent">This device will be managed and monitored by
+    <string name="supervision_role_holder_warning">This device will be managed and monitored by
         <xliff:g id="app_name" example="Example Supervisor">%1$s</xliff:g>.
         \n\n<xliff:g id="app_name" example="Example Supervisor">%1$s</xliff:g> will be able to
         manage parental controls settings, such as app blocking and content restrictions.</string>
@@ -15681,7 +15681,7 @@
     <string name="supervision_app_limits_summary_with_limits">App limits set</string>
     <!-- Summary for app limits entry when no apps are blocked or have a time limit set [CHAR LIMIT=40] -->
     <string name="supervision_app_limits_summary_no_limits">None</string>
-    <!-- Summary for app limits entry when supervision is disabled [CHAR LIMIT=40] -->
+    <!-- Summary for app limits entry when supervision is disabled [CHAR LIMIT=46] -->
     <string name="supervision_app_limits_summary_supervision_disabled">Block apps &amp; set limits</string>
     <!-- Title for supervision app sorting option to sort apps by name. [CHAR LIMIT=30] -->
     <string name="supervision_manage_all_apps_sort_by_name">Name</string>

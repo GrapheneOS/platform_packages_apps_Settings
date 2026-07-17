@@ -377,7 +377,7 @@ open class LeAudioBroadcastController(
     @RequiresPermission(
         allOf = [Manifest.permission.BLUETOOTH_CONNECT, Manifest.permission.BLUETOOTH_PRIVILEGED]
     )
-    fun stopBroadcast() {
+    open fun stopBroadcast() {
         Log.i(TAG, "stopBroadcast, currentState=$broadcastState")
         if (pendingArgs != null) {
             Log.i(TAG, "Cancelling pending broadcast start")

@@ -4,6 +4,9 @@ import static com.google.common.truth.Truth.assertThat;
 
 import android.content.Context;
 
+import androidx.preference.Preference;
+import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceScreen;
 import androidx.test.core.app.ApplicationProvider;
 
 import com.android.settings.display.ExternalDisplayPreferenceController;
@@ -13,6 +16,7 @@ import com.android.settingslib.core.AbstractPreferenceController;
 
 import org.junit.Test;
 import org.junit.runner.RunWith;
+import org.mockito.Mockito;
 import org.robolectric.RobolectricTestRunner;
 
 import java.util.ArrayList;
@@ -44,6 +48,42 @@ public class DisplaySettingsTest {
         }
 
         assertThat(preferenceScreenKeys).containsAtLeastElementsIn(preferenceKeys);
+    }
+
+    @Test
+    public void updatePreferenceCategoryVisibility_childVisible_categoryVisible() {
+        final DisplaySettings fragment = Mockito.spy(new DisplaySettings());
+        final PreferenceScreen mockScreen = Mockito.mock(PreferenceScreen.class);
+        final PreferenceCategory mockCategory = Mockito.mock(PreferenceCategory.class);
+        final Preference mockPreference = Mockito.mock(Preference.class);
+        Mockito.doReturn(mockScreen).when(fragment).getPreferenceScreen();
+        Mockito.doReturn(mockCategory).when(mockScreen)
+                .findPreference(DisplaySettings.KEY_CATEGORY_OTHER);
+        Mockito.doReturn(1).when(mockCategory).getPreferenceCount();
+        Mockito.doReturn(mockPreference).when(mockCategory).getPreference(0);
+        Mockito.doReturn(true).when(mockPreference).isVisible();
+
+        fragment.updatePreferenceCategoryVisibility(DisplaySettings.KEY_CATEGORY_OTHER);
+
+        Mockito.verify(mockCategory).setVisible(true);
+    }
+
+    @Test
+    public void updatePreferenceCategoryVisibility_childInvisible_categoryHidden() {
+        final DisplaySettings fragment = Mockito.spy(new DisplaySettings());
+        final PreferenceScreen mockScreen = Mockito.mock(PreferenceScreen.class);
+        final PreferenceCategory mockCategory = Mockito.mock(PreferenceCategory.class);
+        final Preference mockPreference = Mockito.mock(Preference.class);
+        Mockito.doReturn(mockScreen).when(fragment).getPreferenceScreen();
+        Mockito.doReturn(mockCategory).when(mockScreen)
+                .findPreference(DisplaySettings.KEY_CATEGORY_OTHER);
+        Mockito.doReturn(1).when(mockCategory).getPreferenceCount();
+        Mockito.doReturn(mockPreference).when(mockCategory).getPreference(0);
+        Mockito.doReturn(false).when(mockPreference).isVisible();
+
+        fragment.updatePreferenceCategoryVisibility(DisplaySettings.KEY_CATEGORY_OTHER);
+
+        Mockito.verify(mockCategory).setVisible(false);
     }
 }
 // LINT.ThenChange(com.android.settings.display.DisplayScreenTest.kt,

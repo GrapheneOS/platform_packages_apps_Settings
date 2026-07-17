@@ -38,6 +38,7 @@
 
     <!-- Height of the accessibility preview ViewPager -->
     <dimen name="accessibility_preview_height">240dp</dimen>
+    <dimen name="accessibility_preview_radius">28dp</dimen>
 
     <dimen name="ring_progress_bar_thickness">4dp</dimen>
 

@@ -525,11 +525,11 @@ private fun getCatalystScreenConfigs() =
             screenKey = AllAppsScreen.KEY,
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
         ),
-        PerScreenCatalystConfig(
-            enabled = true,
-            screenKey = AppInfoScreenApiFirst.KEY,
-            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
-        ),
+        //        PerScreenCatalystConfig(
+        //            enabled = true,
+        //            screenKey = AppInfoScreenApiFirst.KEY,
+        //            appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_APPS),
+        //        ),
         //        PerScreenCatalystConfig(
         //            enabled = true,
         //            screenKey = AppLocalePickerApiFirstScreen.KEY,
