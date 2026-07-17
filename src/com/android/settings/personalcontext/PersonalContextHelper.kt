@@ -17,12 +17,26 @@
 package com.android.settings.personalcontext
 
 import android.content.Context
+import android.os.ServiceManager.ServiceNotFoundException
 import android.service.personalcontext.PersonalContextManager
+
+/** Helper extension to get Personal Context manager service, catching exceptions if not found. */
+fun Context.getPersonalContextManager(): PersonalContextManager? {
+    if (
+        !resources.getBoolean(
+            com.android.internal.R.bool.config_enablePersonalContextManagerService
+        )
+    ) {
+        return null
+    }
+    return try {
+        getSystemService(PersonalContextManager::class.java)
+    } catch (e: ServiceNotFoundException) {
+        null
+    }
+}
 
 /** Helper extension to check if Personal Context service is available on the device. */
 fun Context.isPersonalContextAvailable(): Boolean {
-    val manager = getSystemService(PersonalContextManager::class.java)
-    return resources.getBoolean(
-        com.android.internal.R.bool.config_enablePersonalContextManagerService
-    ) && manager != null
+    return getPersonalContextManager() != null
 }
