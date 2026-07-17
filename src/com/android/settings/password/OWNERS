@@ -1,14 +1,9 @@
 # The Android Biometric team should approve all changes to password subdirectories.
+# Bug component: 879035
 set noparent
 
 # Default reviewers for this and subdirectories.
-graciecheng@google.com
-ilyamaty@google.com
-jbolinger@google.com
-joshmccloskey@google.com
-rubinxu@google.com
-diyab@google.com
-austindelgado@google.com
-wenhuiy@google.com
+include platform/frameworks/base:/services/core/java/com/android/server/biometrics/OWNERS
 
 # Emergency approvers in case the above are not available
+rubinxu@google.com
