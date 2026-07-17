@@ -29,6 +29,7 @@ import static org.mockito.Mockito.when;
 import android.app.Activity;
 import android.app.usage.NetworkStatsManager;
 import android.content.Context;
+import android.content.Intent;
 import android.net.NetworkPolicyManager;
 import android.os.Bundle;
 import android.platform.test.annotations.DisableFlags;
@@ -45,6 +46,7 @@ import com.android.settings.flags.Flags;
 import com.android.settings.testutils.shadow.ShadowEntityHeaderController;
 import com.android.settings.widget.EntityHeaderController;
 import com.android.settingslib.core.AbstractPreferenceController;
+import com.android.settingslib.drawer.Tile;
 import com.android.settingslib.metadata.CatalystFlagProvider;
 import com.android.settingslib.metadata.CatalystFlagProviderFactory;
 import com.android.settingslib.metadata.ValidatedKeyParameters;
@@ -211,6 +213,33 @@ public class MobileNetworkSettingsTest {
         assertThat(keyParameters.get(Settings.EXTRA_SUB_ID)).isEqualTo(
                 String.valueOf(SUBSCRIPTION_ID)
         );
+    }
+
+    @Test
+    public void displayTile_invalidSubId_returnsFalse() {
+        final Tile tile = mock(Tile.class);
+
+        // Verifies that displayTile returns false when mSubId is INVALID_SUBSCRIPTION_ID.
+        // Note: mSubId is INVALID_SUBSCRIPTION_ID by default before createPreferenceControllers
+        // is called.
+        assertThat(mFragment.displayTile(tile)).isFalse();
+    }
+
+    @Test
+    public void displayTile_validSubId_returnsTrueAndPutsExtra() {
+        final Tile tile = mock(Tile.class);
+        final Intent intent = new Intent();
+        when(tile.getIntent()).thenReturn(intent);
+
+        // Initialize mSubId to SUBSCRIPTION_ID by invoking createPreferenceControllers
+        mFragment.createPreferenceControllers(mContext);
+
+        // Verifies that displayTile returns true and adds EXTRA_SUB_ID to the tile's intent
+        // when a valid subscription ID is present.
+        final boolean result = mFragment.displayTile(tile);
+
+        assertThat(result).isTrue();
+        assertThat(intent.getIntExtra(Settings.EXTRA_SUB_ID, -1)).isEqualTo(SUBSCRIPTION_ID);
     }
 
     private void setCatalystUseKeyParameters(boolean value) {
