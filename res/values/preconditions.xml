@@ -247,4 +247,7 @@
     <string name="smart_auto_rotate_precondition_no_permission" translatable="false">Face Detection requires camera permission.</string>
     <string name="pcc_dashboard_preconditions" translatable="false">The private compute core audit log dashboard activity must be resolved.</string>
     <string name="pcc_dashboard_activity_unsupported" translatable="false">Private compute core audit log dashboard activity is not resolved.</string>
+    <string name="security_settings_face_pref_screen_precondition" translatable="false">Face unlock hardware must be detected on the device.</string>
+    <string name="security_settings_face_hardware_unsupported" translatable="false">Face unlock hardware is not available on this device.</string>
+    <string name="security_settings_face_unsupported_user" translatable="false">Face unlock is not supported for this user profile.</string>
 </resources>

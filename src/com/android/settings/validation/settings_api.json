@@ -1375,6 +1375,18 @@
       ]
     },
     {
+      "screenKey": "security_settings_face",
+      "purpose": "Allows users to set up and manage face unlock settings, such as unlocking the device, authenticating within apps (if supported), requiring attention or confirmation, and skipping the lockscreen.",
+      "parameters": [],
+      "sensitivity": "DeepLinkOnly",
+      "permissions": [],
+      "preconditions": [
+        "Disabled by admin",
+        "Face unlock hardware must be detected on the device.",
+        "Face unlock is not supported for this user profile."
+      ]
+    },
+    {
       "screenKey": "sim_lock_settings",
       "purpose": "Allows users to manage the SIM card lock settings, including enabling or disabling the SIM PIN and changing the PIN code.",
       "parameters": [],

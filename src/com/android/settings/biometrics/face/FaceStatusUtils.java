@@ -24,6 +24,7 @@ import android.hardware.biometrics.BiometricAuthenticator;
 import android.hardware.face.FaceManager;
 import android.os.UserManager;
 
+import androidx.annotation.Keep;
 import androidx.annotation.Nullable;
 
 import com.android.settings.R;
@@ -33,9 +34,9 @@ import com.android.settings.biometrics.ParentalControlsUtils;
 import com.android.settings.flags.Flags;
 import com.android.settingslib.RestrictedLockUtils.EnforcedAdmin;
 import com.android.settingslib.RestrictedLockUtilsInternal;
-import androidx.annotation.Keep;
 
 /** Utilities for face details shared between Security Settings and Safety Center. */
+// LINT.IfChange
 @Keep
 public class FaceStatusUtils {
 
@@ -149,3 +150,4 @@ public class FaceStatusUtils {
                 DevicePolicyManager.KEYGUARD_DISABLE_FACE, mUserId) != null;
     }
 }
+// LINT.ThenChange(FaceSettingsApiScreen.kt)
