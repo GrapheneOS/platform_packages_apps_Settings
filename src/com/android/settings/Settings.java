@@ -79,40 +79,99 @@ import com.google.android.setupdesign.util.ThemeHelper;
 
 import java.util.Objects;
 
-/**
- * Top-level Settings activity
- */
+/** Top-level Settings activity */
 public class Settings extends SettingsActivity {
 
     /*
-    * Settings subclasses for launching independently.
-    */
+     * Settings subclasses for launching independently.
+     */
 
-    public static class MemtagPageActivity extends SettingsActivity { /* empty */}
-    public static class BluetoothSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class BluetoothDashboardActivity extends SettingsActivity { /* empty */ }
-    public static class CreateShortcutActivity extends SettingsActivity { /* empty */ }
-    public static class FaceSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class MemtagPageActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BluetoothSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BluetoothDashboardActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class CreateShortcutActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class FaceSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Container for {@link FaceSettings} to use with a pre-defined task affinity. */
-    public static class FaceSettingsInternalActivity extends SettingsActivity { /* empty */ }
-    public static class FingerprintSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class FingerprintSettingsActivityV2 extends SettingsActivity { /* empty */ }
-    public static class CombinedBiometricSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class CombinedBiometricProfileSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class TetherSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiTetherSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class FaceSettingsInternalActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class FingerprintSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class FingerprintSettingsActivityV2 extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class CombinedBiometricSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class CombinedBiometricProfileSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class TetherSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiTetherSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class PrivateSpaceBiometricSettingsActivity extends SettingsActivity {
         /* empty */
     }
-    public static class VpnSettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class VpnSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for Data saver settings. */
-    public static class DataSaverSummaryActivity extends SettingsActivity { /* empty */ }
-    public static class DateTimeSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class PrivateVolumeForgetActivity extends SettingsActivity { /* empty */ }
-    public static class PublicVolumeSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NetworkProviderSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NetworkSelectActivity extends SettingsActivity { /* empty */ }
+    public static class DataSaverSummaryActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DateTimeSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PrivateVolumeForgetActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PublicVolumeSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NetworkProviderSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NetworkSelectActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the Wi-Fi network details settings. */
     public static class WifiDetailsSettingsActivity extends SettingsActivity {
         @Override
@@ -126,30 +185,86 @@ public class Settings extends SettingsActivity {
             super.createUiFromIntent(savedState, intent);
         }
     }
-    public static class WifiP2pSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AvailableVirtualKeyboardActivity extends SettingsActivity { /* empty */ }
-    public static class KeyboardLayoutPickerActivity extends SettingsActivity { /* empty */ }
-    public static class PhysicalKeyboardActivity extends SettingsActivity { /* empty */ }
+
+    public static class WifiP2pSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AvailableVirtualKeyboardActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class KeyboardLayoutPickerActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PhysicalKeyboardActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class PhysicalKeyboardLayoutPickerActivity extends SettingsActivity {
         /* empty */
     }
-    public static class GameControllerActivity extends SettingsActivity { /* empty */ }
-    public static class InputMethodAndSubtypeEnablerActivity extends SettingsActivity { /* empty */ }
-    public static class SpellCheckersSettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class GameControllerActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class InputMethodAndSubtypeEnablerActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class SpellCheckersSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the language settings. */
-    public static class LocalePickerActivity extends SettingsActivity { /* empty */ }
-    public static class LanguageAndRegionSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class SystemLanguageSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppLanguageSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class LocalePickerActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class LanguageAndRegionSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class SystemLanguageSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppLanguageSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the regional preferences settings. */
-    public static class RegionSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class TemperatureUnitSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class FirstDayOfWeekSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class MeasurementSystemSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NumberingSystemSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class KeyboardSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class RegionSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class TemperatureUnitSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class FirstDayOfWeekSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class MeasurementSystemSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NumberingSystemSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class KeyboardSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the navigation mode settings. */
-    public static class NavigationModeSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class NavigationModeSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the notifications and quick settings panels settings. */
     public static class ShadeSettingsActivity extends SettingsActivity {
         @Override
@@ -162,53 +277,138 @@ public class Settings extends SettingsActivity {
             }
         }
     }
-    public static class UserDictionarySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class DarkThemeSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class DisplaySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NightDisplaySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NightDisplaySuggestionActivity extends NightDisplaySettingsActivity { /* empty */ }
-    public static class SmartAutoRotateSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class MyDeviceInfoActivity extends SettingsActivity { /* empty */ }
+
+    public static class UserDictionarySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DarkThemeSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DisplaySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NightDisplaySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NightDisplaySuggestionActivity extends NightDisplaySettingsActivity {
+        /* empty */
+    }
+
+    public static class SmartAutoRotateSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class MyDeviceInfoActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class FirmwareVersionActivity extends CatalystSettingsActivity {
         public FirmwareVersionActivity() {
             super(FirmwareVersionScreen.KEY);
         }
     }
-    public static class ModuleLicensesActivity extends SettingsActivity { /* empty */ }
-    public static class ApplicationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ManageApplicationsActivity extends SettingsActivity { /* empty */ }
+
+    public static class ModuleLicensesActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ApplicationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageApplicationsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class AppStorageSettingsActivity extends CatalystSettingsActivity {
         public AppStorageSettingsActivity() {
             super(AppInfoStorageScreen.KEY, AppStorageSettings.class);
         }
     }
-    public static class HighPowerApplicationsActivity extends SettingsActivity { /* empty */ }
-    public static class BackgroundCheckSummaryActivity extends SettingsActivity { /* empty */ }
-    public static class StorageUseActivity extends SettingsActivity { /* empty */ }
-    public static class DevelopmentSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccessibilitySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccessibilityDetailsSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class CaptioningSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccessibilityInversionSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccessibilityContrastSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccessibilityDaltonizerSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccessibilityColorFilterSettingsActivity
-            extends SettingsActivity { /* empty */ }
+
+    public static class HighPowerApplicationsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BackgroundCheckSummaryActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class StorageUseActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DevelopmentSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccessibilitySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccessibilityDetailsSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class CaptioningSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccessibilityInversionSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccessibilityContrastSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccessibilityDaltonizerSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccessibilityColorFilterSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for lockscreen settings. */
-    public static class LockScreenSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class LockScreenSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for notifications on lockscreen settings. */
-    public static class LockScreenNotificationsSettingsActivity
-            extends SettingsActivity { /* empty */ }
+    public static class LockScreenNotificationsSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for bluetooth pairing settings. */
-    public static class BlueToothPairingActivity extends SettingsActivity { /* empty */ }
+    public static class BlueToothPairingActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for Reduce Bright Colors. */
-    public static class ReduceBrightColorsSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class ReduceBrightColorsSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for text reading settings. */
-    public static class TextReadingSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class TextReadingSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for text color and motion settings. */
-    public static class ColorAndMotionActivity extends SettingsActivity { /* empty */ }
+    public static class ColorAndMotionActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for color contrast settings. */
-    public static class ColorContrastActivity extends SettingsActivity { /* empty */ }
+    public static class ColorContrastActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the security dashboard. */
     public static class SecurityDashboardActivity extends SettingsActivity {
 
@@ -259,15 +459,18 @@ public class Settings extends SettingsActivity {
             final SecuritySettingsFeatureProvider securitySettingsFeatureProvider =
                     FeatureFactory.getFeatureFactory().getSecuritySettingsFeatureProvider();
             if (securitySettingsFeatureProvider.hasAlternativeSecuritySettingsFragment()) {
-                alternativeFragmentClassname = securitySettingsFeatureProvider
-                        .getAlternativeSecuritySettingsFragmentClassname();
+                alternativeFragmentClassname =
+                        securitySettingsFeatureProvider
+                                .getAlternativeSecuritySettingsFragmentClassname();
             }
             return alternativeFragmentClassname;
         }
     }
+
     /** Activity for the Advanced security settings. */
     public static class SecurityAdvancedSettings extends SettingsActivity {
         private static final String TAG = "SecurityAdvancedSettings";
+
         @Override
         protected void onCreate(Bundle savedState) {
             super.onCreate(savedState);
@@ -293,13 +496,32 @@ public class Settings extends SettingsActivity {
             }
         }
     }
+
     /** Activity for the More settings page. */
-    public static class MoreSecurityPrivacySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class UsageAccessSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppUsageAccessSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class LocationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ScanningSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiScanningSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class MoreSecurityPrivacySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class UsageAccessSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppUsageAccessSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class LocationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ScanningSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiScanningSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity for the privacy dashboard. */
     public static class PrivacyDashboardActivity extends SettingsActivity {
 
@@ -325,11 +547,21 @@ public class Settings extends SettingsActivity {
                     finish();
                 }
             }
-
         }
     }
-    public static class PrivacyControlsActivity extends SettingsActivity { /* empty */ }
-    public static class PrivacySettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class PrivacyControlsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PccDashboardActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PrivacySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class FactoryResetActivity extends SettingsActivity {
         @Override
         protected void onCreate(Bundle savedState) {
@@ -343,6 +575,7 @@ public class Settings extends SettingsActivity {
             return false;
         }
     }
+
     public static class FactoryResetConfirmActivity extends SettingsActivity {
         @Override
         protected void onCreate(Bundle savedState) {
@@ -356,24 +589,65 @@ public class Settings extends SettingsActivity {
             return false;
         }
     }
-    public static class RunningServicesActivity extends SettingsActivity { /* empty */ }
-    public static class BatterySaverSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class BatterySaverScheduleSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccountSyncSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AccountSyncSettingsInAddAccountActivity extends SettingsActivity { /* empty */ }
-    public static class DeviceAdminSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class DataUsageSummaryActivity extends SettingsActivity { /* empty */ }
-    public static class MobileDataUsageListActivity extends SettingsActivity { /* empty */ }
+
+    public static class RunningServicesActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BatterySaverSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BatterySaverScheduleSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccountSyncSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AccountSyncSettingsInAddAccountActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DeviceAdminSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DataUsageSummaryActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class MobileDataUsageListActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class BillingCycleActivity extends CatalystSettingsActivity {
         public BillingCycleActivity() {
             super(BillingCycleScreen.KEY, BillingCycleSettings.class);
         }
     }
-    public static class ConfigureWifiSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class SavedAccessPointsSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class TextToSpeechSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiDisplaySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class DreamSettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class ConfigureWifiSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class SavedAccessPointsSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class TextToSpeechSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiDisplaySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DreamSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity to manage communal settings */
     public static class CommunalSettingsActivity extends SettingsActivity {
         @Override
@@ -384,28 +658,93 @@ public class Settings extends SettingsActivity {
             }
         }
     }
-    public static class NotificationStationActivity extends SettingsActivity { /* empty */ }
-    public static class UserSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationAccessSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationAccessDetailsActivity extends SettingsActivity { /* empty */ }
-    public static class ManageAdaptiveNotificationsActivity extends SettingsActivity { /* empty */ }
-    public static class VrListenersSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class PremiumSmsAccessActivity extends SettingsActivity { /* empty */ }
-    public static class PictureInPictureSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class TurnScreenOnSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppTurnScreenOnSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppPictureInPictureSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ZenAccessSettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class NotificationStationActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class UserSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationAccessSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationAccessDetailsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageAdaptiveNotificationsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class VrListenersSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PremiumSmsAccessActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PictureInPictureSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class TurnScreenOnSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppTurnScreenOnSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppPictureInPictureSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ZenAccessSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class ZenAccessDetailSettingsActivity extends SettingsActivity {}
-    public static class ConditionProviderSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class UsbSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class UsbDetailsActivity extends SettingsActivity { /* empty */ }
-    public static class TrustedCredentialsSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class PaymentSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class PrintSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class PrintJobSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ModeSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ModesSettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class ConditionProviderSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class UsbSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class UsbDetailsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class TrustedCredentialsSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PaymentSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PrintSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PrintJobSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ModeSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ModesSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     private static class DndBaseSettingsActivity extends SettingsActivity {
         @Override
         public Intent getIntent() {
@@ -413,98 +752,277 @@ public class Settings extends SettingsActivity {
             return super.getIntent().putExtra(EXTRA_AUTOMATIC_ZEN_RULE_ID, MANUAL_RULE_ID);
         }
     }
-    public static class DndDisplaySettingsActivity extends DndBaseSettingsActivity { /* empty */ }
-    public static class DndPeopleSettingsActivity extends DndBaseSettingsActivity { /* empty */ }
-    public static class DndCallsSettingsActivity extends DndBaseSettingsActivity { /* empty */ }
-    public static class SoundSettingsActivity extends SettingsActivity { /* empty */ }
+
+    public static class DndDisplaySettingsActivity extends DndBaseSettingsActivity {
+        /* empty */
+    }
+
+    public static class DndPeopleSettingsActivity extends DndBaseSettingsActivity {
+        /* empty */
+    }
+
+    public static class DndCallsSettingsActivity extends DndBaseSettingsActivity {
+        /* empty */
+    }
+
+    public static class SoundSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class VibrationSettingsActivity extends CatalystSettingsActivity {
         public VibrationSettingsActivity() {
             super(VibrationScreen.KEY, VibrationSettings.class);
         }
     }
+
     public static class VibrationIntensitySettingsActivity extends CatalystSettingsActivity {
         public VibrationIntensitySettingsActivity() {
             super(VibrationIntensityScreen.KEY, VibrationIntensitySettingsFragment.class);
         }
     }
-    public static class ConfigureNotificationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ConversationListSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppBubbleNotificationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class BubbleNotificationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationAssistantSettingsActivity extends SettingsActivity{ /* empty */ }
-    public static class NotificationAppListActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationExcludeSummarizationActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationExcludeClassificationActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationExcludeSystemHighlightActivity extends SettingsActivity { /* empty */ }
+
+    public static class ConfigureNotificationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ConversationListSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppBubbleNotificationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BubbleNotificationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationAssistantSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationAppListActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationExcludeSummarizationActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationExcludeClassificationActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationExcludeSystemHighlightActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity to manage Cloned Apps page */
-    public static class ClonedAppsListActivity extends SettingsActivity { /* empty */ }
+    public static class ClonedAppsListActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity to manage Aspect Ratio app list page */
-    public static class UserAspectRatioAppListActivity extends SettingsActivity { /* empty */ }
+    public static class UserAspectRatioAppListActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity to manage Aspect Ratio app page */
-    public static class UserAspectRatioAppActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationReviewPermissionsActivity extends SettingsActivity { /* empty */ }
-    public static class AppNotificationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ChannelNotificationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ChannelGroupNotificationSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ManageDomainUrlsActivity extends SettingsActivity { /* empty */ }
-    public static class AutomaticStorageManagerSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class GamesStorageActivity extends SettingsActivity { /* empty */ }
-    public static class GestureNavigationSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class UserAspectRatioAppActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationReviewPermissionsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppNotificationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ChannelNotificationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ChannelGroupNotificationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageDomainUrlsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AutomaticStorageManagerSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class GamesStorageActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class GestureNavigationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     /** Activity to manage 2-/3-button navigation configuration. */
-    public static class ButtonNavigationSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class ButtonNavigationSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class InteractAcrossProfilesSettingsActivity extends SettingsActivity {
         /* empty */
     }
+
     public static class AppInteractAcrossProfilesSettingsActivity extends SettingsActivity {
         /* empty */
     }
 
-    public static class CellularSecuritySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ControlAutoSimPinManagementActivity extends SettingsActivity { /* empty */ }
-    public static class ProtectSimPrimaryScreenActivity extends SettingsActivity { /* empty */ }
-    public static class SatelliteSettingActivity extends SettingsActivity { /* empty */ }
-    public static class ApnSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiCallingSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class MemorySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppMemoryUsageActivity extends SettingsActivity { /* empty */ }
-    public static class OverlaySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ManageExternalStorageActivity extends SettingsActivity { /* empty */ }
-    public static class ManageAssistantAudioActivity extends SettingsActivity { /* empty */ }
-    public static class ManageContactsActivity extends SettingsActivity { /* empty */ }
-    public static class AppManageExternalStorageActivity extends SettingsActivity { /* empty */ }
-    public static class MediaManagementAppsActivity extends SettingsActivity { /* empty */ }
-    public static class AppMediaManagementAppsActivity extends SettingsActivity { /* empty */ }
-    public static class WriteSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ChangeWifiStateActivity extends SettingsActivity { /* empty */ }
-    /** Activity to manage NFC Tag applications. */
-    public static class ChangeNfcTagAppsActivity extends SettingsActivity { /* empty */ }
-    public static class AppDrawOverlaySettingsActivity extends SettingsActivity { /* empty */ }
-    public static class AppWriteSettingsActivity extends SettingsActivity { /* empty */ }
-    /** Activity to manage app battery usage details. */
-    public static class AppBatteryUsageActivity extends SettingsActivity { /* empty */ }
+    public static class CellularSecuritySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    public static class ManageExternalSourcesActivity extends SettingsActivity {/* empty */ }
-    public static class ManageAppExternalSourcesActivity extends SettingsActivity { /* empty */ }
-    public static class WallpaperSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ManagedProfileSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class DeletionHelperActivity extends SettingsActivity { /* empty */ }
+    public static class ControlAutoSimPinManagementActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ProtectSimPrimaryScreenActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class SatelliteSettingActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ApnSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiCallingSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class MemorySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppMemoryUsageActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class OverlaySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageExternalStorageActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageAssistantAudioActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageContactsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppManageExternalStorageActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class MediaManagementAppsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppMediaManagementAppsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WriteSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ChangeWifiStateActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    /** Activity to manage NFC Tag applications. */
+    public static class ChangeNfcTagAppsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppDrawOverlaySettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AppWriteSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    /** Activity to manage app battery usage details. */
+    public static class AppBatteryUsageActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageExternalSourcesActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManageAppExternalSourcesActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WallpaperSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ManagedProfileSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class DeletionHelperActivity extends SettingsActivity {
+        /* empty */
+    }
 
     /** Activity to manage apps with {@link android.Manifest.permission#SCHEDULE_EXACT_ALARM} */
-    public static class AlarmsAndRemindersActivity extends SettingsActivity {/* empty */ }
-    /** App specific version of {@link AlarmsAndRemindersActivity} */
-    public static class AlarmsAndRemindersAppActivity extends SettingsActivity {/* empty */ }
+    public static class AlarmsAndRemindersActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    public static class ApnEditorActivity extends SettingsActivity { /* empty */ }
-    public static class ChooseAccountActivity extends SettingsActivity { /* empty */ }
-    public static class IccLockSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class TestingSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiAPITestActivity extends SettingsActivity { /* empty */ }
-    public static class WifiInfoActivity extends SettingsActivity { /* empty */ }
+    /** App specific version of {@link AlarmsAndRemindersActivity} */
+    public static class AlarmsAndRemindersAppActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ApnEditorActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ChooseAccountActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class IccLockSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class TestingSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiAPITestActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiInfoActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class EnterprisePrivacySettingsActivity extends SettingsActivity {
         @Override
         public void onCreate(Bundle savedInstanceState) {
             super.onCreate(savedInstanceState);
-            if (FeatureFactory.getFeatureFactory().getEnterprisePrivacyFeatureProvider()
+            if (FeatureFactory.getFeatureFactory()
+                    .getEnterprisePrivacyFeatureProvider()
                     .showParentalControls()) {
                 finish();
             } else if (!EnterprisePrivacySettings.isPageEnabled(this)) {
@@ -512,16 +1030,43 @@ public class Settings extends SettingsActivity {
             }
         }
     }
-    public static class WebViewAppPickerActivity extends SettingsActivity { /* empty */ }
-    public static class AdvancedConnectedDeviceActivity extends SettingsActivity { /* empty */ }
-    public static class NfcSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class BluetoothDeviceDetailActivity extends SettingsActivity { /* empty */ }
-    public static class StylusUsiDetailsActivity extends SettingsActivity { /* empty */ }
-    public static class BluetoothBroadcastActivity extends SettingsActivity { /* empty */ }
-    public static class BluetoothFindBroadcastsActivity extends SettingsActivity { /* empty */ }
-    public static class WifiCallingDisclaimerActivity extends SettingsActivity { /* empty */ }
+
+    public static class WebViewAppPickerActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AdvancedConnectedDeviceActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NfcSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BluetoothDeviceDetailActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class StylusUsiDetailsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BluetoothBroadcastActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class BluetoothFindBroadcastsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class WifiCallingDisclaimerActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class MobileNetworkListActivity extends SettingsActivity {}
+
     public static class PowerMenuSettingsActivity extends SettingsActivity {}
+
     public static class MobileNetworkActivity extends SettingsActivity {
         private static final String MOBILE_NETWORK_FRAGMENT_NAME =
                 "com.android.settings.network.telephony.MobileNetworkSettings";
@@ -570,8 +1115,8 @@ public class Settings extends SettingsActivity {
 
         public static boolean doesIntentContainOptInAction(Intent intent) {
             String intentAction = (intent != null ? intent.getAction() : null);
-            return TextUtils.equals(intentAction,
-                    ImsRcsManager.ACTION_SHOW_CAPABILITY_DISCOVERY_OPT_IN);
+            return TextUtils.equals(
+                    intentAction, ImsRcsManager.ACTION_SHOW_CAPABILITY_DISCOVERY_OPT_IN);
         }
 
         private static boolean isTargetIsMobileNetwork(@NonNull Intent intent) {
@@ -587,26 +1132,34 @@ public class Settings extends SettingsActivity {
                 return false;
             }
 
-            return intent.getIntExtra(android.provider.Settings.EXTRA_SUB_ID,
-                    SubscriptionManager.INVALID_SUBSCRIPTION_ID) == cachedIntent.getIntExtra(
-                    android.provider.Settings.EXTRA_SUB_ID,
-                    SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+            return intent.getIntExtra(
+                            android.provider.Settings.EXTRA_SUB_ID,
+                            SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+                    == cachedIntent.getIntExtra(
+                            android.provider.Settings.EXTRA_SUB_ID,
+                            SubscriptionManager.INVALID_SUBSCRIPTION_ID);
         }
     }
 
     /** Activity to manage apps with {@link android.Manifest.permission#RUN_USER_INITIATED_JOBS} */
-    public static class LongBackgroundTasksActivity extends SettingsActivity { /* empty */ }
-    /** App specific version of {@link LongBackgroundTasksActivity} */
-    public static class LongBackgroundTasksAppActivity extends SettingsActivity { /* empty */ }
+    public static class LongBackgroundTasksActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    /**
-     * Activity for BugReportHandlerPicker.
-     */
-    public static class BugReportHandlerPickerActivity extends SettingsActivity { /* empty */ }
+    /** App specific version of {@link LongBackgroundTasksActivity} */
+    public static class LongBackgroundTasksAppActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    /** Activity for BugReportHandlerPicker. */
+    public static class BugReportHandlerPickerActivity extends SettingsActivity {
+        /* empty */
+    }
 
     // Top level categories for new IA
     public static class NetworkDashboardActivity extends SettingsActivity {
         private static final String TAG = "NetworkDashboardActivity";
+
         @Override
         protected void onCreate(Bundle savedState) {
             super.onCreate(savedState);
@@ -627,80 +1180,132 @@ public class Settings extends SettingsActivity {
             }
         }
     }
+
     public static class ConnectedDeviceDashboardActivity extends SettingsActivity {}
-    public static class PowerUsageSummaryActivity extends SettingsActivity { /* empty */ }
-    public static class PowerUsageAdvancedActivity extends SettingsActivity { /* empty */ }
+
+    public static class PowerUsageSummaryActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class PowerUsageAdvancedActivity extends SettingsActivity {
+        /* empty */
+    }
+
     public static class StorageDashboardActivity extends SettingsActivity {}
+
     public static class AccountDashboardActivity extends SettingsActivity {}
+
     public static class AccountsAndBackupDashboardActivity extends CatalystSettingsActivity {
         public AccountsAndBackupDashboardActivity() {
             super(AccountsAndBackupScreen.KEY, AccountsAndBackupDashboardFragment.class);
         }
     }
+
     public static class ManageAccountsDashboardActivity extends CatalystSettingsActivity {
         public ManageAccountsDashboardActivity() {
             super(ManageAccountsScreen.KEY, ManageAccountsDashboardFragment.class);
         }
     }
+
     public static class EmergencyDashboardActivity extends CatalystSettingsActivity {
         public EmergencyDashboardActivity() {
             super(EmergencyDashboardScreen.KEY, EmergencyDashboardFragment.class);
         }
     }
+
     public static class SystemDashboardActivity extends SettingsActivity {}
+
     public static class ResetDashboardActivity extends CatalystSettingsActivity {
         public ResetDashboardActivity() {
             super(ResetDashboardScreen.KEY, ResetDashboardFragment.class);
         }
     }
 
-    /**
-     * Activity for MediaControlsSettings
-     */
+    /** Activity for MediaControlsSettings */
     public static class MediaControlsSettingsActivity extends SettingsActivity {}
 
-    /**
-     * Activity for AppDashboard.
-     */
+    /** Activity for AppDashboard. */
     public static class AppDashboardActivity extends SettingsActivity {}
 
-    public static class AdaptiveBrightnessActivity extends SettingsActivity { /* empty */ }
+    public static class AdaptiveBrightnessActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    /**
-     * Activity for OneHandedSettings
-     */
-    public static class OneHandedSettingsActivity extends SettingsActivity { /* empty */ }
+    /** Activity for OneHandedSettings */
+    public static class OneHandedSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    /**
-     * Activity for Double Tap Power Settings
-     */
-    public static class DoubleTapPowerSettingsActivity extends SettingsActivity { /* empty */ }
+    /** Activity for Double Tap Power Settings */
+    public static class DoubleTapPowerSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    public static class PreviouslyConnectedDeviceActivity extends SettingsActivity { /* empty */ }
+    public static class PreviouslyConnectedDeviceActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    public static class ScreenTimeoutActivity extends SettingsActivity { /* empty */ }
+    public static class ScreenTimeoutActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    /**
-     * Activity for Associated Device List Settings
-     */
-    public static class AssociatedDeviceListActivity extends SettingsActivity { /* empty */ }
+    /** Activity for Associated Device List Settings */
+    public static class AssociatedDeviceListActivity extends SettingsActivity {
+        /* empty */
+    }
 
     /** Activity for the Reset mobile network settings. */
-    public static class ResetMobileNetworkSettingsActivity extends SettingsActivity { /* empty */ }
+    public static class ResetMobileNetworkSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    public static class HearingDevicesActivity extends SettingsActivity { /* empty */ }
-    public static class HearingDevicesPairingActivity extends SettingsActivity { /* empty */ }
-    public static class ContactsStorageSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class ContentProtectionSettingsActivity extends SettingsActivity { /* empty */ }
-    public static class MagnificationActivity extends SettingsActivity { /* empty */ }
-    public static class FlashNotificationsActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationBundlesActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationSummarizationActivity extends SettingsActivity { /* empty */ }
-    public static class NotificationHighlightsActivity extends SettingsActivity { /* empty */ }
+    public static class HearingDevicesActivity extends SettingsActivity {
+        /* empty */
+    }
 
-    public static class AudioStreamsDashboardActivity extends SettingsActivity { /* empty */ }
-    public static class AudioStreamsQrScanActivity extends SettingsActivity { /* empty */ }
-    public static class AudioStreamDetailActivity extends SettingsActivity { /* empty */ }
+    public static class HearingDevicesPairingActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ContactsStorageSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class ContentProtectionSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class MagnificationActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class FlashNotificationsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationBundlesActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationSummarizationActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class NotificationHighlightsActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AudioStreamsDashboardActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AudioStreamsQrScanActivity extends SettingsActivity {
+        /* empty */
+    }
+
+    public static class AudioStreamDetailActivity extends SettingsActivity {
+        /* empty */
+    }
 
     /** Activity for Adaptive Connectivity Settings. */
     public static class AdaptiveConnectivitySettingsActivity extends CatalystSettingsActivity {
@@ -766,8 +1371,8 @@ public class Settings extends SettingsActivity {
                 Log.d(TAG, "Redirecting to Privacy controls subpage");
                 new SubSettingLauncher(this)
                         .setDestination(PrivacyControlsFragment.class.getName())
-                        .setArguments(SafetyCenterSessionUtils.INSTANCE
-                                .createSessionArgs(mSessionId))
+                        .setArguments(
+                                SafetyCenterSessionUtils.INSTANCE.createSessionArgs(mSessionId))
                         .setSourceMetricsCategory(Instrumentable.METRICS_CATEGORY_UNKNOWN)
                         .launch();
 
@@ -834,8 +1439,8 @@ public class Settings extends SettingsActivity {
         }
     }
 
-    /**
-     * Activity for Personal Context settings.
-     */
-    public static class PersonalContextSettingsActivity extends SettingsActivity { /* empty */ }
+    /** Activity for Personal Context settings. */
+    public static class PersonalContextSettingsActivity extends SettingsActivity {
+        /* empty */
+    }
 }
