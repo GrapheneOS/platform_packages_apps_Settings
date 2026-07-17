@@ -34,7 +34,6 @@ import android.text.style.BulletSpan
 import android.util.Log
 import android.view.View
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.annotation.VisibleForTesting
 import androidx.core.net.toUri
 import androidx.core.text.HtmlCompat
 import com.android.internal.widget.LockPatternUtils
@@ -84,7 +83,8 @@ class AppLockFragment : DashboardFragment() {
      */
     private val permissionReviewLauncher =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-            onPermissionReviewResult(result.resultCode, result.data)
+            use(AppLockMainAppListPreferenceController::class.java)
+                ?.onPermissionReviewResult(result.resultCode)
         }
 
     private val isDeviceSecure: Boolean
@@ -595,16 +595,6 @@ class AppLockFragment : DashboardFragment() {
         controller?.getDisplayedPackageOrder()?.let {
             outState.putStringArrayList(KEY_DISPLAYED_PACKAGE_ORDER, ArrayList(it))
         }
-    }
-
-    @VisibleForTesting
-    internal fun onPermissionReviewResult(resultCode: Int, data: Intent?) {
-        // Extract EXTRA_PACKAGE_NAME from result data to identify exactly which app's review
-        // finished, ensuring accurate state updates when multiple reviews are triggered rapidly.
-        val packageName =
-            data?.getStringExtra(Intent.EXTRA_PACKAGE_NAME)?.takeIf { it.isNotEmpty() }
-        use(AppLockMainAppListPreferenceController::class.java)
-            ?.onPermissionReviewResult(resultCode, packageName)
     }
 
     private fun logDebug(msg: String) {
