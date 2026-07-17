@@ -16,8 +16,10 @@
 
 package com.android.settings.security;
 
+import static android.content.pm.PackageItemInfo.DEFAULT_MAX_LABEL_SIZE_PX;
+import static android.text.TextUtils.SAFE_STRING_FLAG_FIRST_LINE;
+import static android.text.TextUtils.SAFE_STRING_FLAG_TRIM;
 import static com.google.common.truth.Truth.assertThat;
-
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.doReturn;
@@ -27,14 +29,18 @@ import static org.mockito.Mockito.when;
 import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
 import android.content.Intent;
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.UserHandle;
 import android.security.AppUriAuthenticationPolicy;
 import android.security.Credentials;
 import android.security.IKeyChainService;
 import android.security.KeyChain;
+import android.text.TextUtils;
 import android.widget.Button;
 import android.widget.LinearLayout;
+import android.widget.TextView;
 
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -47,6 +53,7 @@ import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
 
 @RunWith(RobolectricTestRunner.class)
 public class RequestManageCredentialsTest {
@@ -66,6 +73,12 @@ public class RequestManageCredentialsTest {
 
     @Mock
     private IKeyChainService mKeyChainService;
+
+    @Mock
+    private PackageManager mPackageManager;
+
+    @Mock
+    private ApplicationInfo mApplicationInfo;
 
     @Before
     public void setUp() {
@@ -172,6 +185,64 @@ public class RequestManageCredentialsTest {
         assertThat((LinearLayout) mActivity.findViewById(R.id.button_panel)).isNotNull();
         assertThat((Button) mActivity.findViewById(R.id.allow_button)).isNotNull();
         assertThat((Button) mActivity.findViewById(R.id.dont_allow_button)).isNotNull();
+    }
+
+    @Config(qualifiers = "land")
+    @Test
+    public void onCreate_inLandscape_loadsHeaderWithSafeLabel() throws Exception {
+        final String packageName = "com.example.credapp";
+        final CharSequence appLabel = "My Credential App";
+        setupActivityForManageCredentials(packageName);
+
+        when(mPackageManager.getApplicationInfo(packageName, 0)).thenReturn(mApplicationInfo);
+        when(mApplicationInfo.loadSafeLabel(
+                mPackageManager,
+                DEFAULT_MAX_LABEL_SIZE_PX,
+                SAFE_STRING_FLAG_TRIM | SAFE_STRING_FLAG_FIRST_LINE))
+                .thenReturn(appLabel);
+
+        mActivity.onCreate(null);
+
+        // Verify that the title text is set correctly with the safe label.
+        final TextView titleView = mActivity.findViewById(R.id.credential_management_app_title);
+        final CharSequence expectedTitle = TextUtils.expandTemplate(
+                mActivity.getText(R.string.request_manage_credentials_title),
+                appLabel);
+        assertThat(titleView.getText()).isEqualTo(expectedTitle);
+    }
+
+    @Config(qualifiers = "land")
+    @Test
+    public void onCreate_inLandscape_packageManagerNameNotFound_setsPackageNameInTitle()
+            throws Exception {
+        final String packageName = "com.example.credapp";
+        setupActivityForManageCredentials(packageName);
+
+        when(mPackageManager.getApplicationInfo(packageName, 0))
+                .thenThrow(new PackageManager.NameNotFoundException());
+
+        mActivity.onCreate(null);
+
+        // Verify that the title text is set with the package name as a fallback.
+        final TextView titleView = mActivity.findViewById(R.id.credential_management_app_title);
+        final CharSequence expectedTitle = TextUtils.expandTemplate(
+                mActivity.getText(R.string.request_manage_credentials_title),
+                packageName);
+        assertThat(titleView.getText()).isEqualTo(expectedTitle);
+    }
+
+    private void setupActivityForManageCredentials(String packageName) throws Exception {
+        final Intent intent = new Intent(Credentials.ACTION_MANAGE_CREDENTIALS);
+        intent.putExtra(KeyChain.EXTRA_AUTHENTICATION_POLICY, AUTHENTICATION_POLICY);
+        setupActivityWithAction(intent);
+
+        // Mock package manager
+        doReturn(mPackageManager).when(mActivity).getPackageManager();
+
+        // Mock other dependencies for onCreate to succeed.
+        when(mDevicePolicyManager.getDeviceOwnerUser()).thenReturn(null);
+        when(mDevicePolicyManager.getProfileOwner()).thenReturn(null);
+        when(mActivity.getLaunchedFromPackage()).thenReturn(packageName);
     }
 
     private void setupActivityWithAction(Intent intent) throws Exception {
