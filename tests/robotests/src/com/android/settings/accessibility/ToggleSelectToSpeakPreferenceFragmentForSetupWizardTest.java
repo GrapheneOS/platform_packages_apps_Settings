@@ -41,22 +41,20 @@ import java.util.List;
 
 /** Tests for {@link ToggleSelectToSpeakPreferenceFragmentForSetupWizard}. */
 @RunWith(RobolectricTestRunner.class)
-public class ToggleSelectToSpeakPreferenceFragmentForSetupWizardTest extends
-        BaseShortcutInteractionsInSuwTestCases<
+public class ToggleSelectToSpeakPreferenceFragmentForSetupWizardTest
+        extends BaseShortcutInteractionsInSuwTestCases<
                 ToggleSelectToSpeakPreferenceFragmentForSetupWizard> {
     private static final String PLACEHOLDER_PACKAGE_NAME = "com.placeholder.example";
     private static final String A11Y_SERVICE_CLASS_NAME = "fakeA11yServiceClass";
     private static final ComponentName PLACEHOLDER_A11Y_SERVICE =
             new ComponentName(PLACEHOLDER_PACKAGE_NAME, A11Y_SERVICE_CLASS_NAME);
     private static final String DEFAULT_INTRO = "default intro";
-    private static final String SHORTCUT_PREF_KEY = "service_shortcut";
-
+    private static final String SHORTCUT_PREF_KEY = "prf_service_shortcut_enabled";
 
     @Test
     public void getMetricsCategory() {
-        assertThat(
-                new ToggleSelectToSpeakPreferenceFragmentForSetupWizard().getMetricsCategory()
-        ).isEqualTo(SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SELECT_TO_SPEAK);
+        assertThat(new ToggleSelectToSpeakPreferenceFragmentForSetupWizard().getMetricsCategory())
+                .isEqualTo(SettingsEnums.SUW_ACCESSIBILITY_TOGGLE_SELECT_TO_SPEAK);
     }
 
     @NonNull
@@ -69,10 +67,11 @@ public class ToggleSelectToSpeakPreferenceFragmentForSetupWizardTest extends
     @Override
     public ToggleSelectToSpeakPreferenceFragmentForSetupWizard launchFragment() {
         AccessibilityServiceInfo a11yServiceInfo =
-                spy(AccessibilityTestUtils.createAccessibilityServiceInfo(
-                        getContext(),
-                        PLACEHOLDER_A11Y_SERVICE,
-                        /* isAlwaysOnService= */ true));
+                spy(
+                        AccessibilityTestUtils.createAccessibilityServiceInfo(
+                                getContext(),
+                                PLACEHOLDER_A11Y_SERVICE,
+                                /* isAlwaysOnService= */ true));
         when(a11yServiceInfo.loadIntro(any())).thenReturn(DEFAULT_INTRO);
         getA11yManager().setInstalledAccessibilityServiceList(List.of(a11yServiceInfo));
         getA11yManager().setAccessibilityServiceWarningExempted(a11yServiceInfo.getComponentName());
@@ -102,8 +101,7 @@ public class ToggleSelectToSpeakPreferenceFragmentForSetupWizardTest extends
     @Override
     public Bundle getFragmentArgs() {
         Bundle bundle = new Bundle();
-        bundle.putParcelable(
-                AccessibilitySettings.EXTRA_COMPONENT_NAME, getFeatureComponent());
+        bundle.putParcelable(AccessibilitySettings.EXTRA_COMPONENT_NAME, getFeatureComponent());
         return bundle;
     }
 }

@@ -120,6 +120,6 @@ open class LockScreenPreferenceScreen(private val context: Context) :
     }
 
     companion object {
-        const val KEY = "lockscreen_from_display_settings"
+        const val KEY = "scr_lockscreen_from_display_settings"
     }
 }
