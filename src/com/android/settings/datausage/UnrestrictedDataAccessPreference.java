@@ -48,7 +48,6 @@ public class UnrestrictedDataAccessPreference extends AppSwitchPreference implem
     private final DashboardFragment mParentFragment;
     private final RestrictedPreferenceHelper mHelper;
     private Drawable mCacheIcon;
-    private boolean mIsImmutableBackgroundAndDataSaver;
 
     public UnrestrictedDataAccessPreference(final Context context, AppEntry entry,
             ApplicationsState applicationsState, DataSaverBackend dataSaverBackend,
@@ -195,19 +194,11 @@ public class UnrestrictedDataAccessPreference extends AppSwitchPreference implem
         mHelper.checkEcmRestrictionAndSetDisabled(ECM_SETTING_IDENTIFIER, packageName);
     }
 
-    public void setImmutableBackgroundAndDataSaver(boolean isImmutable) {
-        if (mIsImmutableBackgroundAndDataSaver != isImmutable) {
-            mIsImmutableBackgroundAndDataSaver = isImmutable;
-            updateState();
-        }
-    }
-
     // Sets UI state based on allowlist/denylist status.
     public void updateState() {
         setTitle(mEntry.label);
         if (mDataUsageState != null) {
-            setChecked(mIsImmutableBackgroundAndDataSaver
-                    || mDataUsageState.isDataSaverAllowlisted);
+            setChecked(mDataUsageState.isDataSaverAllowlisted);
             if (isDisabledByAdmin()) {
                 setSummary(com.android.settingslib.widget.restricted.R.string.disabled_by_admin);
             } else if (mDataUsageState.isDataSaverDenylisted) {
@@ -216,11 +207,6 @@ public class UnrestrictedDataAccessPreference extends AppSwitchPreference implem
             } else if (!isDisabledByEcm()) {
                 setSummary("");
             }
-        } else if (mIsImmutableBackgroundAndDataSaver) {
-            setChecked(true);
-        }
-        if (mIsImmutableBackgroundAndDataSaver) {
-            setEnabled(false);
         }
         notifyChanged();
     }

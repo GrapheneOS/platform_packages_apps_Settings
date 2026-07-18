@@ -141,6 +141,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
         object : AuthenticationCallback() {
             override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
                 Log.w(TAG, "onAuthenticationError(errorCode=$errorCode, errString=$errString)")
+                if (Flags.fixSupervisionBiometricPromptCrash() && isChangingConfigurations) {
+                    Log.i(TAG, "Ignoring authentication error due to configuration change")
+                    return
+                }
                 setResult(RESULT_CANCELED)
                 finish()
             }
@@ -212,24 +216,32 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
             mUserStateChangeReceiverRegistered = true
         }
 
+        mApprovalMethods =
+            if (Flags.enableSupervisionSettingsUiUpdates()) {
+                val binder = ServiceManager.getService("supervision")
+                val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
+                val allMethods = supervisionManager.querySupervisionApprovalActivities(userId)
+                if (Flags.allowRestrictedApprovalMethods() && restrictToCaller) {
+                    allMethods.filter { it.activityInfo.packageName == callingPackage }
+                } else {
+                    allMethods
+                }
+            } else {
+                emptyList()
+            }
+
         if (savedInstanceState != null) {
             mProfileStarted = savedInstanceState.getBoolean(KEY_PROFILE_STARTED, mProfileStarted)
             mBiometricPromptShown =
                 savedInstanceState.getBoolean(KEY_BIOMETRIC_PROMPT_SHOWN, mBiometricPromptShown)
+            if (
+                Flags.fixSupervisionBiometricPromptCrash() &&
+                    mBiometricPromptShown &&
+                    isSupervisingCredentialSet
+            ) {
+                showBiometricPrompt(mSupervisingUser.identifier)
+            }
         } else {
-            mApprovalMethods =
-                if (Flags.enableSupervisionSettingsUiUpdates()) {
-                    val binder = ServiceManager.getService("supervision")
-                    val supervisionManager = ISupervisionManager.Stub.asInterface(binder)
-                    val allMethods = supervisionManager.querySupervisionApprovalActivities(userId)
-                    if (Flags.allowRestrictedApprovalMethods() && restrictToCaller) {
-                        allMethods.filter { it.activityInfo.packageName == callingPackage }
-                    } else {
-                        allMethods
-                    }
-                } else {
-                    emptyList()
-                }
             if (!isSupervisingCredentialSet) {
                 // --- SUPERVISION CREDENTIAL NOT SET ---
                 if (!Flags.enableSupervisionSettingsUiUpdates()) {

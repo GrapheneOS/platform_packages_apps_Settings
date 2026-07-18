@@ -55,10 +55,6 @@ class SettingsApiGeneratorTest {
         val mockUsbRepository = mock(UsbDetailsRepository::class.java)
         doReturn(mockUsbRepository).`when`(mockUsbProvider).usbDetailsRepository
         fakeFeatureFactory.mUsbFeatureProvider = mockUsbProvider
-
-        val mockWifiProvider = fakeFeatureFactory.mWifiFeatureProvider
-        val mockDataUsageRepository = mock(com.android.settings.wifi.repository.DataUsageRepository::class.java)
-        doReturn(mockDataUsageRepository).`when`(mockWifiProvider).dataUsageRepository
     }
 
     @Test

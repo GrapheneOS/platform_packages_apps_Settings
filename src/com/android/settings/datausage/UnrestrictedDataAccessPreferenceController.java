@@ -18,9 +18,7 @@ import static com.android.settingslib.RestrictedLockUtilsInternal.checkIfMetered
 import android.app.Application;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
-import android.os.SystemConfigManager;
 import android.os.UserHandle;
-import android.util.ArraySet;
 
 import androidx.annotation.VisibleForTesting;
 import androidx.preference.Preference;
@@ -137,13 +135,6 @@ public class UnrestrictedDataAccessPreferenceController extends BasePreferenceCo
         AppUtils.preloadTopIcons(mContext, apps,
                 mContext.getResources().getInteger(R.integer.config_num_visible_app_icons));
 
-        final SystemConfigManager sysConfigManager =
-                mContext.getSystemService(SystemConfigManager.class);
-        final Set<String> immutablePackages = sysConfigManager != null
-                ? new ArraySet<>(
-                        sysConfigManager.getImmutableBackgroundAndDataSaverPackages())
-                : new ArraySet<>();
-
         // Create apps key set for removing useless preferences
         final Set<String> appsKeySet = new TreeSet<>();
         // Add or update preferences
@@ -153,8 +144,6 @@ public class UnrestrictedDataAccessPreferenceController extends BasePreferenceCo
             if (!shouldAddPreference(entry)) {
                 continue;
             }
-            final boolean isImmutableBackgroundAndDataSaver =
-                    immutablePackages.contains(entry.info.packageName);
             final String prefkey = UnrestrictedDataAccessPreference.generateKey(entry);
             appsKeySet.add(prefkey);
             UnrestrictedDataAccessPreference preference =
@@ -162,14 +151,12 @@ public class UnrestrictedDataAccessPreferenceController extends BasePreferenceCo
             if (preference == null) {
                 preference = new UnrestrictedDataAccessPreference(mScreen.getContext(), entry,
                         mApplicationsState, mDataSaverBackend, mParentFragment);
-                preference.setImmutableBackgroundAndDataSaver(isImmutableBackgroundAndDataSaver);
                 preference.setOnPreferenceChangeListener(this);
                 mScreen.addPreference(preference);
             } else {
                 preference.setDisabledByAdmin(checkIfMeteredDataUsageUserControlDisabled(mContext,
                         entry.info.packageName, UserHandle.getUserId(entry.info.uid)));
                 preference.checkEcmRestrictionAndSetDisabled(entry.info.packageName);
-                preference.setImmutableBackgroundAndDataSaver(isImmutableBackgroundAndDataSaver);
                 preference.updateState();
             }
             preference.setOrder(i);

@@ -19,9 +19,13 @@ package com.android.settings.datetime.timezone;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
 import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.when;
 
+import android.app.Activity;
+import android.content.Intent;
 import android.widget.Filter;
 import android.widget.LinearLayout;
 
@@ -39,9 +43,11 @@ import org.junit.runner.RunWith;
 import org.robolectric.Robolectric;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 import org.robolectric.annotation.Implementation;
 import org.robolectric.annotation.Implements;
+import org.robolectric.shadows.ShadowActivity;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -55,6 +61,8 @@ import java.util.Locale;
     }
 )
 public class RegionSearchPickerTest {
+
+    private static final int REQUEST_CODE_ZONE_PICKER = 1;
 
     @Test
     public void createAdapter_matchRegionName() {
@@ -98,6 +106,51 @@ public class RegionSearchPickerTest {
         // Assert that the adapter should have been updated with no item
         assertEquals(0, adapter.getItemCount());
         viewHolder.itemView.performClick(); // This should not crash
+    }
+
+    @Test
+    public void onActivityResult_zonePickerResultOk_shouldFinishActivity() {
+        RegionSearchPicker picker = new RegionSearchPicker();
+        Intent data = new Intent();
+
+        // Simulate receiving RESULT_OK from the zone picker
+        picker.onActivityResult(REQUEST_CODE_ZONE_PICKER, Activity.RESULT_OK, data);
+
+        FragmentActivity activity = picker.getActivity();
+        ShadowActivity shadowActivity = Shadows.shadowOf(activity);
+
+        // Verify that the result is set correctly and the activity is finishing
+        assertEquals(Activity.RESULT_OK, shadowActivity.getResultCode());
+        assertEquals(data, shadowActivity.getResultIntent());
+        assertTrue(activity.isFinishing());
+    }
+
+    @Test
+    public void onActivityResult_zonePickerResultCanceled_shouldNotFinishActivity() {
+        RegionSearchPicker picker = new RegionSearchPicker();
+        Intent data = new Intent();
+
+        // Simulate receiving RESULT_CANCELED from the zone picker (e.g., user pressed back)
+        picker.onActivityResult(REQUEST_CODE_ZONE_PICKER, Activity.RESULT_CANCELED, data);
+
+        FragmentActivity activity = picker.getActivity();
+
+        // Verify that the activity is not finishing
+        assertFalse(activity.isFinishing());
+    }
+
+    @Test
+    public void onActivityResult_otherRequestCode_shouldNotFinishActivity() {
+        RegionSearchPicker picker = new RegionSearchPicker();
+        Intent data = new Intent();
+
+        // Simulate receiving a result from an unknown request code
+        picker.onActivityResult(2 /* Unknown request code */, Activity.RESULT_OK, data);
+
+        FragmentActivity activity = picker.getActivity();
+
+        // Verify that the activity is not finishing
+        assertFalse(activity.isFinishing());
     }
 
     // FilterResults is a protected inner class. Use FilterWrapper to create an empty FilterResults
