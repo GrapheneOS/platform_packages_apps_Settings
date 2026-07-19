@@ -26,4 +26,7 @@
         android:summary="@string/color_filter_main_switch_summary"
         settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterMainSwitchPreferenceController"/>
 
+    <com.android.settings.accessibility.AccessibilityFooterPreference
+        android:key="color_filter_footer"
+        settings:controller="com.android.settings.accessibility.colorfilter.ui.ColorFilterFooterPreferenceController"/>
 </PreferenceScreen>
