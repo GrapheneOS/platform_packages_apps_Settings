@@ -121,6 +121,14 @@ class ColorFilterMainSwitchPreferenceControllerTest {
         return preference
     }
 
+    @Test
+    fun isChecked_featureOff_whenPeeking_returnsTrue() {
+        setColorFilterStateInSetting(enable = false)
+        controller.isPeeking = true
+
+        assertThat(controller.isChecked).isTrue()
+    }
+
     private fun setColorFilterStateInSetting(enable: Boolean) {
         Settings.Secure.putInt(
             context.contentResolver,

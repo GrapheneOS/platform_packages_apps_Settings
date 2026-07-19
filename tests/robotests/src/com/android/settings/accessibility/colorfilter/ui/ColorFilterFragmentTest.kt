@@ -23,6 +23,8 @@ import androidx.fragment.app.testing.FragmentScenario
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.R
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
+import com.android.settingslib.datastore.SettingsSecureStore
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
@@ -124,6 +126,47 @@ class ColorFilterFragmentTest {
             assertThat(existingPager).isNull() // Pinned header should not be present
         }
     }
+
+    @Test
+    fun startsPeeking_disablesSettings() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+
+        fragment?.setPeeking(context, true)
+
+        assertThat(isSettingEnabled()).isEqualTo(false)
+    }
+
+    @Test
+    fun startsPeeking_colorFilterOff_doesNotEnablePeeking() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, false)
+
+        fragment?.setPeeking(context, true)
+
+        assertThat(isSettingEnabled()).isEqualTo(false)
+    }
+
+    @Test
+    fun endsPeeking_restoresSettings() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        fragment?.setPeeking(context, true)
+
+        fragment?.setPeeking(context, false)
+
+        assertThat(isSettingEnabled()).isEqualTo(true)
+    }
+
+    @Test
+    fun onStop_isPeeking_endsPeekingAndRestoresSettings() {
+        SettingsSecureStore.get(context).setBoolean(ColorFilterDataStore.KEY_ENABLED, true)
+        fragment?.setPeeking(context, true)
+
+        fragScenario?.moveToState(Lifecycle.State.CREATED)
+
+        assertThat(isSettingEnabled()).isEqualTo(true)
+    }
+
+    private fun isSettingEnabled(): Boolean? =
+        SettingsSecureStore.get(context).getBoolean(ColorFilterDataStore.KEY_ENABLED)
 
     private class TestFragment : ColorFilterFragment() {
         fun testGetPreferenceScreenResId(): Int = getPreferenceScreenResId()

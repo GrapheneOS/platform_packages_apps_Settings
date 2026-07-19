@@ -32,6 +32,7 @@ class ColorFilterMainSwitchPreferenceController(context: Context, key: String) :
 
     private val dataStore = ColorFilterDataStore(context)
     private var preference: Preference? = null
+    var isPeeking = false
 
     override fun displayPreference(screen: PreferenceScreen) {
         super.displayPreference(screen)
@@ -56,9 +57,8 @@ class ColorFilterMainSwitchPreferenceController(context: Context, key: String) :
 
     override fun getSliceHighlightMenuRes(): Int = R.string.menu_key_accessibility
 
-    override fun isChecked(): Boolean {
-        return dataStore.getBoolean(preferenceKey) ?: false
-    }
+    override fun isChecked(): Boolean =
+        isPeeking || dataStore.getBoolean(preferenceKey) == true
 
     override fun setChecked(isChecked: Boolean): Boolean {
         dataStore.setBoolean(preferenceKey, isChecked)
