@@ -1546,7 +1546,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM protection"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"You can protect your SIM card with a PIN, so it can’t be used if removed from this device"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM can’t be removed from this device"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"When you protect your SIM card with a PIN, it will lock when you restart, factory reset, or remove the SIM. By default, your device will automatically unlock your SIM when you unlock your device.\n\nYou can also choose to manually unlock your SIM card by having to enter a PIN. Manual protection is also available for eSIMs.\n\nEmergency calling is available even if your SIM is locked."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"When you protect your SIM card with a PIN, it will lock when you restart, factory reset, or remove the SIM. By default, your device will automatically unlock your SIM when you unlock your device.\n\nYou can also choose to manually unlock your SIM card by entering a PIN. Manual protection is also available for eSIMs.\n\nEmergency calling is available even if your SIM is locked."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lock SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Change SIM PIN"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Set a new PIN for your SIM card"</string>
@@ -1593,6 +1593,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manual unlock"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"You set a SIM PIN and enter it to unlock your SIM card"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Automatic unlock"</string>
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Change to automatic unlock?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Enter your SIM PIN to continue."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Your device sets a SIM PIN and unlocks the SIM card when you unlock the device"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Set a new SIM PIN"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN must be 4 to 8 digits"</string>
@@ -2869,6 +2871,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Sample Map"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Sample Email"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Good morning! Here is the &lt;a href=&gt;shared document&lt;/a&gt; for the project. Please review the &lt;font color=red&gt;urgent items&lt;/font&gt; marked in red and the &lt;font color=green&gt;completed items&lt;/font&gt; in green."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Red-green, green weak"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Red-green (Deuteranomaly)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Red-green, red weak"</string>
@@ -2966,6 +2970,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"dexterity, motor, senior, arthritis, rsi, stroke, tremor, multiple sclerosis, cerebral palsy, shaking, repetitive strain injury, hand"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"delay, dexterity, senior"</string>
     <string name="print_settings" msgid="8519810615863882491">"Printing"</string>
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Print"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"print, printing, printer"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Off"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 print service on}other{# print services on}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 print job}other{# print jobs}}"</string>
@@ -3331,7 +3337,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Activate this device admin app"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Device admin"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Activating this admin app will allow the app <xliff:g id="APP_NAME">%1$s</xliff:g> to perform the following operations:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"This device will be managed and monitored by <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> will be able to manage parental controls settings, such as app blocking and content restrictions."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"This device will be managed and monitored by <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> will be able to manage parental controls settings, such as app blocking and content restrictions."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> will help manage this device and have access to parental controls settings like app and device usage, app blocking, and content restrictions"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"This device will be managed and monitored by <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"This admin app is active and allows the app <xliff:g id="APP_NAME">%1$s</xliff:g> to perform the following operations:"</string>
@@ -3731,7 +3737,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Device &amp; accessories"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, keyboard, display, sound"</string>
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, keyboard, display, sound, print"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brightness, color, dark theme, lock screen, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brightness, color, dark theme, lock screen, text, touch"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Brightness, color, dark theme, lock screen, text, connected display"</string>
@@ -6574,6 +6580,26 @@
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Allow context aware AI automation"</string>
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Personal Context Sync"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sync context data for personalized services"</string>
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
-    <skip />
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Audio Stream"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Tap to listen to Auracast on LE Audio earbuds"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No audio streams nearby"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Password"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Incorrect password"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"To listen to an audio stream, first connect headphones that support LE Audio to this device."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Announcement"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Media Broadcast"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth is off"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Listening to <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Listening"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Could not launch settings"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audio stream added"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio stream stopped"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio stream ended"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive Assistance"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Use Proactive Assistance"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"The device must support Proactive Assistance"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactive Assistance is not available on this device"</string>
 </resources>

@@ -1546,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Proteksyon sa SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Puwede mong protektahan ang iyong SIM card gamit ang PIN, para hindi ito magamit kung aalisin sa device na ito"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Hindi maaalis ang eSIM sa device na ito"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"Kapag pinrotektahan mo ang iyong SIM card gamit ang PIN, magla-lock ito kapag ni-restart, na-factory reset, o inalis mo ang SIM. Bilang default, awtomatikong ia-unlock ng iyong device ang SIM mo kapag na-unlock mo ang iyong device.\n\nPuwede mo ring piliing manual na i-unlock ang iyong SIM card sa pamamagitan ng paglalagay ng PIN. Available rin ang manual na proteksyon para sa mga eSIM.\n\nAvailable ang emergency na pagtawag kahit naka-lock ang iyong SIM."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"I-lock ang SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Palitan ang PIN ng SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Magtakda ng bagong PIN para sa iyong SIM card"</string>
@@ -1593,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manual na pag-unlock"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Nagtakda ka ng PIN ng SIM at inilagay mo ito para i-unlock ang iyong SIM card"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Awtomatikong pag-unlock"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Magtatakda ang iyong device ng PIN ng SIM at ia-unlock nito ang SIM card kapag na-unlock mo ang device"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Magtakda ng bagong PIN ng SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Dapat 4 hanggang 8 digit ang PIN ng SIM"</string>
@@ -2869,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Sample na Mapa"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Sample na Email"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Magandang umaga! Narito ang &lt;a href=&gt;naka-share na dokumento&lt;/a&gt; para sa proyekto. Suriin ang &lt;kulay ng font=red&gt;mga urgent na item&lt;/font&gt; na minarkahan ng pula at ang &lt;kulay ng font=green&gt;mga nakumpletong item&lt;/font&gt; na minarkahan ng berde."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Pula at berde, mahina sa berde"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Pula-berde (Deuteranomaly)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Pula at berde, mahina sa pula"</string>
@@ -2966,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"kagalingan sa paggalaw, paggalaw, nakatatanda, arthritis, rsi, stroke, tremor, multiple sclerosis, cerebral palsy, panginginig, paulit-ulit na pinsala sa kalamnan, kamay"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"pagkaantala, kagalingan sa paggalaw, nakatatanda"</string>
     <string name="print_settings" msgid="8519810615863882491">"Pag-print"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Naka-off"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{May 1 serbisyo ng pag-print na naka-on}one{May # serbisyo ng pag-print na naka-on}other{May # na serbisyo ng pag-print na naka-on}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 pag-print}one{# pag-print}other{# na pag-print}}"</string>
@@ -3331,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"I-activate ang app ng admin ng device na ito"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Admin ng device"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Bibigyang-daan ng pag-activate ng app ng admin na ito na isagawa ng app na <xliff:g id="APP_NAME">%1$s</xliff:g> ang mga sumusunod na pagpapatakbo:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Pamamahalaan at susubaybayan ng <xliff:g id="APP_NAME_0">%1$s</xliff:g> ang device na ito. Mapapamahalaan ng \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ang mga setting ng parental controls, gaya ng pag-block ng app at mga paghihigpit sa content."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Pamamahalaan at susubaybayan ng <xliff:g id="APP_NAME_0">%1$s</xliff:g> ang device na ito. Mapapamahalaan ng \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ang mga setting ng parental controls, gaya ng pag-block ng app at mga paghihigpit sa content."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"Tutulong ang <xliff:g id="APP_NAME">%1$s</xliff:g> na pamahalaan ang device na ito at magkakaroon ito ng access sa mga setting ng parental controls gaya ng paggamit ng app at device, pag-block ng app, at mga paghihigpit sa content"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Pamamahalaan at susubaybayan ng <xliff:g id="APP_NAME">%1$s</xliff:g> ang device na ito."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ang app ng admin na ito ay aktibo at nagpapahintulot sa app na <xliff:g id="APP_NAME">%1$s</xliff:g> na isagawa ang mga sumusunod na pagpapatakbo:"</string>
@@ -3731,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Device at mga accessory"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Touchpad, keyboard, display, tunog"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Liwanag, kulay, dark theme, lock screen, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Liwanag, kulay, dark theme, lock screen, text, pagpindot"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Liwanag, kulay, dark theme, lock screen, text, nakakonektang display"</string>
@@ -6574,6 +6586,47 @@
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Payagan ang AI automation na aware sa konteksto"</string>
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Pag-sync ng Personal Context"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"I-sync ang data ng konteksto para naka-personalize"</string>
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Broadcast ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
+    <skip />
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
+    <skip />
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
+    <skip />
+    <!-- no translation found for auracast_password (3575326031431054652) -->
+    <skip />
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
+    <skip />
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
+    <skip />
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
+    <skip />
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
+    <skip />
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
+    <skip />
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
+    <skip />
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
+    <skip />
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
+    <skip />
+    <!-- no translation found for auracast_error (4710924875107357346) -->
+    <skip />
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
+    <skip />
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
+    <skip />
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
+    <skip />
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
+    <skip />
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

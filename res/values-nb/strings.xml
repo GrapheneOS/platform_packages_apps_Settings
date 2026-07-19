@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Varsler"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Som standard blir lydutgangen valgt av enkeltapper"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Bruk systemvalget (standard)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64 kbps (LAV 0)"</item>
+    <item msgid="3289906567183034685">"160 kbps (LAV 1)"</item>
+    <item msgid="3419056377199422857">"192 kbps (LAV 2)"</item>
+    <item msgid="163135169357309452">"256 kbps (LAV 3)"</item>
+    <item msgid="186826465089604406">"320 kbps (LAV 4)"</item>
+    <item msgid="6990815510931634606">"400 kbps (LAV)"</item>
+    <item msgid="3177616454603843139">"500 kbps (MID)"</item>
+    <item msgid="4053722053042592239">"900 kbps (HØY)"</item>
+    <item msgid="2624343354064845834">"1000 kbps (HØY 1)"</item>
+    <item msgid="6089902233351530920">"Best mulig (tilpasset bithastighet)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64 kbps"</item>
+    <item msgid="9059306779973859459">"160 kbps"</item>
+    <item msgid="6800099209099575100">"192 kbps"</item>
+    <item msgid="3888769705196508362">"256 kbps"</item>
+    <item msgid="1896440738923036171">"320 kbps"</item>
+    <item msgid="6913460762631802428">"400 kbps"</item>
+    <item msgid="3227019052088824665">"500 kbps"</item>
+    <item msgid="7660801138282536088">"900 kbps"</item>
+    <item msgid="7099036041579846792">"1000 kbps"</item>
+    <item msgid="5100791392830935494">"Best mulig"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Avspillingskvalitet for Bluetooth-lyd"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"Bluetooth-enhet uten navn"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"Søker"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"Finner ingen Bluetooth-enheter."</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM-kortbeskyttelse"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Du kan beskytte SIM-kortet med en PIN-kode, slik at det ikke kan brukes hvis det fjernes fra denne enheten"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-kortet kan ikke fjernes fra denne enheten"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"Når du beskytter SIM-kortet med en PIN-kode, låses det når du starter enheten på nytt, tilbakestiller den til fabrikkstandard eller fjerner SIM-kortet. Som standard låser enheten opp SIM-kortet automatisk når du låser opp enheten.\n\nDu kan også velge å låse opp SIM-kortet manuelt ved å måtte angi en PIN-kode. Manuell beskyttelse er også tilgjengelig for eSIM-kort.\n\nNødanrop er tilgjengelige selv om SIM-kortet er låst."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Lås SIM-kortet"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Endre PIN-koden for SIM-kortet"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Angi en ny PIN-kode for SIM-kortet"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Manuell opplåsing"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Du angir en PIN-kode for SIM-kortet og skriver den inn for å låse opp SIM-kortet"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Automatisk opplåsing"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Enheten angir en PIN-kode for SIM-kortet og låser opp SIM-kortet når du låser opp enheten"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Angi en ny PIN-kode for SIM-kortet"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN-koden for SIM-kortet må bestå av 4–8 sifre"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Eksempelkart"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"E-posteksempel"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"God morgen! Her er &lt;a href=&gt;det delte dokumentet&lt;/a&gt; for prosjektet. Gjennomgå elementene som &lt;font color=red&gt;haster&lt;/font&gt; og er merket med rødt, og de &lt;font color=green&gt;fullførte&lt;/font&gt; elementene som er merket med grønt."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Rød-grønn – grønn er svak"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Rød-grønn (deuteranomali)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Rød-grønn – rød er svak"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"førlighet, motorikk, eldre, artritt, musesyke, slag, risting, multippel sklerose, cerebral parese, skjelving, hånd"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"forsinkelse, førlighet, eldre"</string>
     <string name="print_settings" msgid="8519810615863882491">"Utskrift"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Av"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 utskriftstjeneste er på}other{# utskriftstjenester er på}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 utskriftsjobb}other{# utskriftsjobber}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Aktiver administratorappen på denne enheten"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Enhetsadministrator"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Hvis du aktiverer denne administratorappen, får appen <xliff:g id="APP_NAME">%1$s</xliff:g> tillatelse til å utføre følgende handlinger:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Denne enheten blir administrert og overvåket av <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kan administrere innstillinger for foreldrekontroll, for eksempel blokkering av apper og innholdsbegrensninger."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Denne enheten blir administrert og overvåket av <xliff:g id="APP_NAME_0">%1$s</xliff:g>. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> kan administrere innstillinger for foreldrekontroll, for eksempel blokkering av apper og innholdsbegrensninger."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> hjelper til med å administrere denne enheten og har tilgang til innstillinger for foreldrekontroll, for eksempel app- og enhetsbruk, blokkering av apper og innholdsbegrensninger"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Denne enheten blir administrert og overvåket av <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Denne administratorappen er aktiv og gir appen <xliff:g id="APP_NAME">%1$s</xliff:g> tillatelse til å utføre følgende handlinger:"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Enhet og tilbehør"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Styreflate, tastatur, skjerm, lyd"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Lysstyrke, farge, mørkt tema, låseskjerm, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Lysstyrke, farge, mørkt tema, låseskjerm, tekst, trykk"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Lysstyrke, farge, mørkt tema, låseskjerm, tekst, tilkoblet skjerm"</string>
@@ -6546,56 +6561,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nylige, Hjem, Tilbake."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatisk opplåsing er utilgjengelig"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Du må ha en skjermlås for å bruke SIM-beskyttelse med automatisk opplåsing. Du kan fortsatt bruke manuell opplåsing for å beskytte SIM-kortet."</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Talecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Legg til bilde"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privat kanal"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Hvis du slår på dette, må brukerne oppgi et passord"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Kringkastingsnavn"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Talecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"Passord"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Enhetsmikrofon"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Mikrofon med ledning"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Kringkaster"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"Passordet må inneholde 4–16 tegn og bare bokstaver, tall og symboler"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Start"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Avslutt"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Kutt lyden"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Slå på lyden"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"Vis passordet"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth er av"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Kunne ikke velge bildet"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Appen <xliff:g id="APP_NAME">%1$s</xliff:g> kommer ikke lenger til å administrere <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"Tilknyttede enheter"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"Administrer enheter som er tilknyttet enheten din."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI-automatisering"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Tillat kontekstsensitiv AI-automatisering"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Synkr. av personlig kontekst"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Synkroniser kontekstdata for tilpassede tjenester"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Kringkastings-ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

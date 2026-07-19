@@ -1546,7 +1546,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Protecció de la SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Pots protegir la targeta SIM amb un PIN, de manera que no es pugui utilitzar si es treu d\'aquest dispositiu"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"L\'eSIM no es pot suprimir d\'aquest dispositiu"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"Quan protegeixis la targeta SIM amb un PIN, es bloquejarà quan reiniciïs el dispositiu, en restableixis les dades de fàbrica o en treguis la targeta. De manera predeterminada, el dispositiu desbloquejarà automàticament la SIM quan el desbloquegis.\n\nTambé pots triar desbloquejar manualment la targeta SIM introduint un PIN. La protecció manual també està disponible per a les eSIM.\n\nLes trucades d\'emergència estan disponibles encara que la SIM estigui bloquejada."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Quan protegeixis la targeta SIM amb un PIN, es bloquejarà quan reiniciïs el dispositiu, en restableixis les dades de fàbrica o en treguis la targeta. De manera predeterminada, el dispositiu desbloquejarà automàticament la SIM quan el desbloquegis.\n\nTambé pots triar desbloquejar manualment la targeta SIM introduint un PIN. La protecció manual també està disponible per a les eSIM.\n\nLes trucades d\'emergència estan disponibles encara que la SIM estigui bloquejada."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloqueja la SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Canvia el PIN de la SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Defineix un PIN nou per a la targeta SIM"</string>
@@ -1593,6 +1593,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueig manual"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Defineixes un PIN per a la targeta SIM i l\'introdueixes per desbloquejar-la"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Desbloqueig automàtic"</string>
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Vols canviar al desbloqueig automàtic?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Introdueix el PIN de la SIM per continuar."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"El dispositiu defineix un PIN per a la SIM i desbloqueja la targeta SIM quan desbloqueges el dispositiu"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Defineix un nou PIN de la SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM ha de tenir entre 4 i 8 dígits"</string>
@@ -2871,6 +2873,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Mapa de mostra"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Correu electrònic de mostra"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Bon dia! Aquí tens el &lt;a href=&gt;document compartit&lt;/a&gt; del projecte. Revisa els &lt;font color=red&gt;elements urgents&lt;/font&gt; marcats en vermell i els &lt;font color=green&gt;elements completats&lt;/font&gt; en verd."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Vermell-verd, percepció dèbil del verd"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Vermell-verd (deuteranomalia)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Vermell-verd, percepció dèbil del vermell"</string>
@@ -2968,6 +2972,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"destresa, motricitat, sènior, artritis, rsi, accident cerebrovascular, tremolor, esclerosi múltiple, paràlisi cerebral, tremolors, lesió per moviment repetitiu, mà"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"retard, destresa, sènior"</string>
     <string name="print_settings" msgid="8519810615863882491">"Impressió"</string>
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Imprimeix"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"imprimir, impressió, impressora"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Desactivat"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 servei d\'impressió activat}other{# serveis d\'impressió activats}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 tasca d\'impressió}other{# tasques d\'impressió}}"</string>
@@ -3333,7 +3339,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Activa l\'app d\'administració del dispositiu"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administrador del dispositiu"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"En activar aquesta aplicació d\'administració, l\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> podrà dur a terme les operacions següents:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> gestionarà i supervisarà aquest dispositiu. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> podrà gestionar la configuració dels controls parentals, com ara el bloqueig d\'aplicacions i les restriccions de contingut."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g> gestionarà i supervisarà aquest dispositiu. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> podrà gestionar la configuració dels controls parentals, com ara el bloqueig d\'aplicacions i les restriccions de contingut."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ajudarà a gestionar aquest dispositiu i tindrà accés a la configuració dels controls parentals, com ara l\'ús d\'aplicacions i de dispositius, el bloqueig d\'aplicacions i les restriccions de contingut"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Aquest dispositiu estarà gestionat i supervisat per <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Aquesta aplicació d\'administració està activa i permet a l\'aplicació <xliff:g id="APP_NAME">%1$s</xliff:g> dur a terme les operacions següents:"</string>
@@ -3733,7 +3739,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto i NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth i Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositius i accessoris"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Ratolí tàctil, teclat, pantalla, so"</string>
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Ratolí tàctil, teclat, pantalla, so, impressió"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brillantor, color, tema fosc, pantalla de bloqueig, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brillantor, color, tema fosc, pantalla de bloqueig, text, funció tàctil"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Brillantor, color, tema fosc, pantalla de bloqueig, text, pantalla connectada"</string>
@@ -6576,6 +6582,31 @@
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Permet l\'automatització amb IA adaptada"</string>
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Sincron. de Context personal"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronitza les dades contextuals per obtenir serveis personalitzats"</string>
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Identificador de l\'emissió: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Flux d\'àudio"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Toca per escoltar Auracast amb auriculars LE Audio"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No hi ha cap flux d\'àudio a prop"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Contrasenya"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Contrasenya incorrecta"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Per escoltar un flux d\'àudio, primer connecta a aquest dispositiu auriculars que admetin LE Audio."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Anunci"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Difusió de cont. multimèdia"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth desactivat"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"S\'està escoltant <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"S\'està escoltant"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"No s\'ha pogut obrir la configuració"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"S\'ha afegit un flux d\'àudio"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"El flux d\'àudio s\'ha aturat"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"El flux d\'àudio ha finalitzat"</string>
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
+    <skip />
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>
