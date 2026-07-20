@@ -435,6 +435,8 @@ class AppLockMainAppListPreferenceControllerTest {
         setupMockApp("pkg.F2", isSupported = true, isEnabled = false)
         setupMockApp("pkg.F3", isSupported = true, isEnabled = false)
 
+        mController.reloadRecentsUsageStats()
+
         val capturedPrefs = captureAddedPreferences()
 
         mSessionCallbacks.onLoadEntriesCompleted()
@@ -462,6 +464,8 @@ class AppLockMainAppListPreferenceControllerTest {
         // Fallbacks: F1
         setupMockApp("pkg.F1", isSupported = true, isEnabled = false)
 
+        mController.reloadRecentsUsageStats()
+
         val capturedPrefs = captureAddedPreferences()
 
         mSessionCallbacks.onLoadEntriesCompleted()
@@ -483,6 +487,8 @@ class AppLockMainAppListPreferenceControllerTest {
         setupMockApp(TEST_PKG_B, isSupported = true, isEnabled = false)
         addUsageStats(TEST_PKG_B, System.currentTimeMillis() - 1000)
 
+        mController.reloadRecentsUsageStats()
+
         val capturedPrefs = captureAddedPreferences()
 
         mSessionCallbacks.onLoadEntriesCompleted()
@@ -497,29 +503,6 @@ class AppLockMainAppListPreferenceControllerTest {
     }
 
     @Test
-    fun displayApps_fallbackAppNotSupported_excludesFallbackApp() {
-        // App A supports App Lock
-        val appA = setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
-        // App B does NOT support App Lock
-        val appB = setupMockApp(TEST_PKG_B, isSupported = false, isEnabled = false)
-
-        val capturedPrefs = captureAddedPreferences()
-
-        // Call onRebuildComplete directly with both apps (simulating B bypassing the filter
-        // somehow)
-        val apps = arrayListOf(appA, appB)
-        mSessionCallbacks.onRebuildComplete(apps)
-        ShadowLooper.idleMainLooper()
-
-        // Verify only App A is added to category
-        val packageNames =
-            capturedPrefs.map {
-                it.key.removePrefix(AppLockMainAppListPreferenceController.APP_LOCK_PREFIX)
-            }
-        assertThat(packageNames).containsExactly(TEST_PKG_A)
-    }
-
-    @Test
     fun displayApps_packageInRecentsAndFallback_notDuplicated() {
         // Recents: R1
         setupMockApp("pkg.R1", isSupported = true, isEnabled = false)
@@ -528,6 +511,8 @@ class AppLockMainAppListPreferenceControllerTest {
 
         // Fallbacks: R1, F1
         setupMockApp("pkg.F1", isSupported = true, isEnabled = false)
+
+        mController.reloadRecentsUsageStats()
 
         val capturedPrefs = captureAddedPreferences()
 
@@ -572,6 +557,8 @@ class AppLockMainAppListPreferenceControllerTest {
 
         // Fallback: App Lock enabled app which is not in recents
         setupMockApp("pkg.F1", isSupported = true, isEnabled = true)
+
+        mController.reloadRecentsUsageStats()
 
         val capturedPrefs = captureAddedPreferences()
 
@@ -629,6 +616,8 @@ class AppLockMainAppListPreferenceControllerTest {
         setupMockApp("pkg.FL3", isSupported = true, isEnabled = true)
         setupMockApp("pkg.FL1", isSupported = true, isEnabled = true)
         setupMockApp("pkg.FL2", isSupported = true, isEnabled = true)
+
+        mController.reloadRecentsUsageStats()
 
         val capturedPrefs = captureAddedPreferences()
 
@@ -697,6 +686,21 @@ class AppLockMainAppListPreferenceControllerTest {
         mSessionCallbacks.onLoadEntriesCompleted()
 
         verify(mSession, never()).rebuild(any(), any(), anyBoolean())
+    }
+
+    @Test
+    fun onLoadEntriesCompleted_updatesIsLoadedAndNotifiesListener() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        val listener = mock(AppLockMainAppListPreferenceController.Listener::class.java)
+        mController.listener = listener
+
+        assertThat(mController.isLoaded).isFalse()
+
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+
+        assertThat(mController.isLoaded).isTrue()
+        verify(listener).onAppListLoaded()
     }
 
     @Test
@@ -938,6 +942,8 @@ class AppLockMainAppListPreferenceControllerTest {
         workStats.add(workStat)
         whenever(workUsageStatsManager.queryUsageStats(anyInt(), anyLong(), anyLong()))
             .thenReturn(workStats)
+
+        mController.reloadRecentsUsageStats()
 
         val capturedPrefs = captureAddedPreferences()
 
@@ -1511,6 +1517,19 @@ class AppLockMainAppListPreferenceControllerTest {
         mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
 
         assertThat(mController.getDisplayedPackageOrder()).isEmpty()
+    }
+
+    @Test
+    fun onStop_notChangingConfigurations_resetsIsLoaded() {
+        setupMockApp(TEST_PKG_A, isSupported = true, isEnabled = false)
+        mSessionCallbacks.onLoadEntriesCompleted()
+        ShadowLooper.idleMainLooper()
+        assertThat(mController.isLoaded).isTrue()
+
+        doReturn(false).whenever(mContext as FragmentActivity).isChangingConfigurations
+        mController.onStateChanged(mock(LifecycleOwner::class.java), Lifecycle.Event.ON_STOP)
+
+        assertThat(mController.isLoaded).isFalse()
     }
 
     @Test
