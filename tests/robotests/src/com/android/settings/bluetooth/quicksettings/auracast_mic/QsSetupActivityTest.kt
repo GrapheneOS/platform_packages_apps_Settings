@@ -19,6 +19,7 @@ package com.android.settings.bluetooth.quicksettings.auracast_mic
 import android.Manifest
 import android.app.Activity
 import android.app.Application
+import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.content.Context
 import android.content.Intent
@@ -35,6 +36,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.filters.SmallTest
 import androidx.test.platform.app.InstrumentationRegistry
 import com.android.settings.flags.Flags
+import com.android.settings.testutils.FakeFeatureFactory
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.materialswitch.MaterialSwitch
 import com.google.android.material.textfield.TextInputLayout
@@ -45,6 +47,9 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.mockito.kotlin.any
+import org.mockito.kotlin.eq
+import org.mockito.kotlin.verify
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.Shadows.shadowOf
@@ -70,8 +75,11 @@ class QsSetupActivityTest {
 
     @get:Rule val mSetFlagsRule = SetFlagsRule()
 
+    private lateinit var featureFactory: FakeFeatureFactory
+
     @Before
     fun setUp() {
+        featureFactory = FakeFeatureFactory.setupForTest()
         AuracastMicService.isServiceRunning = false
         // Adopt shell permission to write secure settings for test initialization
         shadowOf(ApplicationProvider.getApplicationContext<Application>())
@@ -618,6 +626,13 @@ class QsSetupActivityTest {
                             startedIntent.getStringExtra(AuracastMicService.EXTRA_BROADCAST_CODE)
                         )
                         .isEqualTo("P@ssW0rd123!")
+
+                    verify(featureFactory.metricsFeatureProvider)
+                        .action(
+                            any(),
+                            eq(SettingsEnums.ACTION_AURACAST_LIVE_MIC_START_CLICK),
+                            any<Int>(),
+                        )
                 }
             }
     }

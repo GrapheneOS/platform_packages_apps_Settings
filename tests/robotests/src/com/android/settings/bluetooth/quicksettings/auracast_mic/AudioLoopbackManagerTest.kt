@@ -17,23 +17,27 @@
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.app.AppOpsManager
+import android.app.settings.SettingsEnums
+import android.bluetooth.BluetoothStatusCodes
 import android.content.Context
 import android.content.Intent
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.filters.SmallTest
+import com.android.settings.testutils.FakeFeatureFactory
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.mockito.Mockito.spy
-import org.mockito.Mockito.verify
 import org.mockito.kotlin.any
 import org.mockito.kotlin.anyOrNull
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.eq
 import org.mockito.kotlin.mock
+import org.mockito.kotlin.spy
+import org.mockito.kotlin.times
+import org.mockito.kotlin.verify
 import org.mockito.kotlin.whenever
 import org.robolectric.RobolectricTestRunner
 
@@ -43,9 +47,11 @@ class AudioLoopbackManagerTest {
 
     private lateinit var manager: AudioLoopbackManager
     private lateinit var context: Context
+    private lateinit var featureFactory: FakeFeatureFactory
 
     @Before
     fun setUp() {
+        featureFactory = FakeFeatureFactory.setupForTest()
         context = spy(ApplicationProvider.getApplicationContext<Context>())
         manager = AudioLoopbackManager(context)
     }
@@ -186,7 +192,7 @@ class AudioLoopbackManagerTest {
 
         manager.isMuted = false
         Thread.sleep(100)
-        verify(appOpsManager, org.mockito.Mockito.times(2))
+        verify(appOpsManager, times(2))
             .startOpNoThrow(
                 eq(AppOpsManager.OPSTR_RECORD_AUDIO),
                 any<Int>(),
@@ -196,7 +202,7 @@ class AudioLoopbackManagerTest {
             )
 
         manager.stop()
-        verify(appOpsManager, org.mockito.Mockito.times(2))
+        verify(appOpsManager, times(2))
             .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
     }
 
@@ -206,6 +212,13 @@ class AudioLoopbackManagerTest {
         manager.start()
         Thread.sleep(100)
         manager.stop()
+
+        verify(featureFactory.metricsFeatureProvider)
+            .action(
+                any(),
+                eq(SettingsEnums.ACTION_AURACAST_LIVE_MIC_FAIL),
+                eq(BluetoothStatusCodes.ERROR_UNKNOWN),
+            )
     }
 
     @Test
@@ -226,11 +239,21 @@ class AudioLoopbackManagerTest {
 
         manager.isMuted = true
         Thread.sleep(100)
-        verify(appOpsManager, org.mockito.Mockito.times(1))
+        verify(appOpsManager, times(1))
             .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
 
         manager.stop()
-        verify(appOpsManager, org.mockito.Mockito.times(1))
+        verify(appOpsManager, times(1))
             .finishOp(eq(AppOpsManager.OPSTR_RECORD_AUDIO), any<Int>(), any<String>(), anyOrNull())
+    }
+
+    @Test
+    fun testLoopbackSession_successMetric() {
+        manager.start()
+        Thread.sleep(1000)
+        manager.stop()
+
+        verify(featureFactory.metricsFeatureProvider)
+            .action(any(), eq(SettingsEnums.ACTION_AURACAST_LIVE_MIC_SUCCESS), any<Int>())
     }
 }
