@@ -198,8 +198,7 @@ class ManageTargetAppInteractionAccessPreferenceTest {
 
         val intent =
             argumentCaptor { verify(context).startActivityAsUser(capture(), any()) }.firstValue
-        assertThat(intent.action)
-            .isEqualTo(AppInteractionManager.ACTION_MANAGE_TARGET_APP_INTERACTION_ACCESS)
+        assertThat(intent.action).isEqualTo(AppInteractionManager.ACTION_MANAGE_TARGET_ACCESS)
         assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
     }
 

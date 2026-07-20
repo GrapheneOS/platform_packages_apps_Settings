@@ -162,8 +162,7 @@ class ManageAgentAppInteractionAccessPreferenceControllerTest {
         val intentCaptor: ArgumentCaptor<Intent> = ArgumentCaptor.forClass(Intent::class.java)
         verify(context).startActivityAsUser(intentCaptor.capture(), any())
         val intent: Intent = intentCaptor.value
-        assertThat(intent.action)
-            .isEqualTo(AppInteractionManager.ACTION_MANAGE_AGENT_APP_INTERACTION_ACCESS)
+        assertThat(intent.action).isEqualTo(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
         assertThat(intent.getStringExtra(Intent.EXTRA_PACKAGE_NAME)).isEqualTo(PACKAGE_NAME)
     }
 
