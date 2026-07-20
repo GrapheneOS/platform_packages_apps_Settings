@@ -16560,6 +16560,9 @@
     <!-- Summary for the PersonalContext / Proactive Assistance settings screen [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_summary">Proactive Assistance uses what\'s on your screen, your notifications, and info from apps you choose to show you suggestions at the right moment.</string>
 
+    <!-- Text for link to learn more about the PersonalContext / Proactive Assistance [CHAR LIMIT=NONE] -->
+    <string name="personal_context_settings_learn_more">Learn more about features that use Proactive Assistance</string>
+
     <!-- Title for the PersonalContext / Proactive Assistance settings main switch [CHAR LIMIT=NONE] -->
     <string name="personal_context_main_switch_title">Use Proactive Assistance</string>
 
@@ -16568,4 +16571,12 @@
 
     <!-- Error message shown when PersonalContext / Proactive Assistance is unavailable [CHAR LIMIT=NONE] -->
     <string name="personal_context_settings_unavailable">Proactive Assistance is not available on this device</string>
+
+    <!-- Title for the personal context app inclusion settings screen [CHAR LIMIT=35] -->
+    <string name="personal_context_app_inclusion_title">Connected apps</string>
+    <!-- Description for the personal context app inclusion settings screen [CHAR LIMIT=NONE] -->
+    <string name="personal_context_app_inclusion_summary">Choose which apps Proactive Assistance can use for suggestions</string>
+
+    <!-- Category title for Personal Context app inclusion [CHAR LIMIT=60] -->
+    <string name="personal_context_apps_category_title">Apps that Proactive Assistance can use</string>
 </resources>
