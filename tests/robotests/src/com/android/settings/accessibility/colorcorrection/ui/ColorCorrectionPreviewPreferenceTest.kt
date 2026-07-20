@@ -95,7 +95,10 @@ class ColorCorrectionPreviewPreferenceTest {
     fun onBindViewHolder_setsUpViewPager_triggerPeek_notifiesCallback() {
         val viewPagerPreference = ViewPagerPreviewPreference(appContext)
         var peekingResult: Boolean? = null
-        viewPagerPreference.onPeekingChanged = { peekingResult = it }
+        viewPagerPreference.onPeekingChanged = { peeking ->
+            peekingResult = peeking
+            peeking
+        }
 
         val inflater = LayoutInflater.from(appContext)
         val view = inflater.inflate(R.layout.color_correction_preview, null)
