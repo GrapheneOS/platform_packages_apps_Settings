@@ -8325,13 +8325,13 @@
     <!-- User (self) removal confirmation title [CHAR LIMIT=30] -->
     <string name="user_confirm_remove_self_title">Delete yourself?</string>
     <!-- User removal confirmation title [CHAR LIMIT=25] -->
-    <string name="user_confirm_remove_title">Delete this user?</string>
+    <string name="user_confirm_remove_title">Delete user?</string>
     <!-- Profile removal confirmation title [CHAR LIMIT=25] -->
     <string name="user_profile_confirm_remove_title">Remove this profile?</string>
     <!-- Work profile removal confirmation title [CHAR LIMIT=25] -->
     <string name="work_profile_confirm_remove_title">Remove work profile?</string>
     <!-- User removal confirmation message [CHAR LIMIT=none] -->
-    <string name="user_confirm_remove_message">All apps and data will be deleted.</string>
+    <string name="user_confirm_remove_message">All apps and data will be permanently deleted</string>
     <!-- Work profile removal confirmation message [CHAR LIMIT=none] -->
     <string name="work_profile_confirm_remove_message">All apps and data in this profile will be deleted if you continue.</string>
     <!-- Work profile removal confirmation message mentioning eSIM [CHAR LIMIT=none] -->
