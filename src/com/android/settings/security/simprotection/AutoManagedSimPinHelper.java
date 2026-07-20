@@ -217,8 +217,7 @@ public class AutoManagedSimPinHelper {
     }
 
     /** Gets the display name for the given subscription, and includes fallback logic if empty. */
-    public CharSequence getSubscriptionName(
-            @Nullable SubscriptionInfo info, int slotIndex) {
+    public CharSequence getSubscriptionName(@Nullable SubscriptionInfo info, int slotIndex) {
         if (info != null) {
             // 1. Try getDisplayName
             CharSequence displayName = info.getDisplayName();
@@ -239,6 +238,7 @@ public class AutoManagedSimPinHelper {
 
     /**
      * Returns the phone number associated with the subscription.
+     *
      * @param subId the Subscription ID.
      * @return the phone number.
      */
@@ -277,52 +277,61 @@ public class AutoManagedSimPinHelper {
         return ThreadUtils.postOnBackgroundThread(setIccLockState);
     }
 
-    private static final class CheckIccPinAttemptsRemaining implements Callable<Boolean> {
-        private final int mSubId;
-        private final TelephonyManager mTelephonyManager;
-
-        CheckIccPinAttemptsRemaining(int subId, TelephonyManager telephonyManager) {
-            mSubId = subId;
-            mTelephonyManager = telephonyManager;
+    private static int getIccPinAttemptsRemainingInternal(
+            int subId, TelephonyManager telephonyManager) {
+        TelephonyManager tm = telephonyManager.createForSubscriptionId(subId);
+        if (tm == null) {
+            return -1;
         }
-
-        @Override
-        public Boolean call() throws Exception {
-            TelephonyManager tm = mTelephonyManager.createForSubscriptionId(mSubId);
-            if (tm == null) {
-                return true;
-            }
-            return tm.supplyIccLockPin("").getAttemptsRemaining() <= MINIMAL_NUM_ATTEMPTS_REMAINING;
-        }
+        return tm.supplyIccLockPin("").getAttemptsRemaining();
     }
 
     /**
-     * Returns a future which will return true if the number of PIN entries left is below
-     * {@code MINIMAL_NUM_ATTEMPTS_REMAINING}.
-     * During enrollment into automatic SIM PIN management, if the number of remaining PIN entry
-     * attempts is at or below the minimum (the listenable future will be called with true),
-     * the system should not try the carrier-default SIM PIN on behalf of the user.
+     * Returns a future which will return the number of PIN entries left, or -1 if the
+     * TelephonyManager is unavailable.
      *
      * @param subId The subscription ID of the SIM card to check.
-     * @return Listenable future that will be called with true if the number of PIN entries left
-     *         is below the minimum, false otherwise.
+     * @return Listenable future that will be called with the number of PIN entries left, or -1 if
+     *     the TelephonyManager is unavailable.
      */
-    public ListenableFuture<Boolean> isNumberOfPinEntryAttemptsBelowMinimum(int subId) {
-        Callable<Boolean> getIccPinAttemptsRemaining = new CheckIccPinAttemptsRemaining(
-                subId, mTelephonyManager);
-        return ThreadUtils.postOnBackgroundThread(getIccPinAttemptsRemaining);
+    public ListenableFuture<Integer> getPinAttemptsRemaining(int subId) {
+        TelephonyManager telephonyManager = mTelephonyManager;
+        return ThreadUtils.postOnBackgroundThread(
+                () -> getIccPinAttemptsRemainingInternal(subId, telephonyManager));
     }
 
     /**
-     * Provides the carrier-default SIM PIN for the SIM card identified by the subscription ID,
-     * or an empty string/null if not known.
+     * Returns a future which will return true if the number of PIN entries left is below {@code
+     * MINIMAL_NUM_ATTEMPTS_REMAINING}. During enrollment into automatic SIM PIN management, if the
+     * number of remaining PIN entry attempts is at or below the minimum (the listenable future will
+     * be called with true), the system should not try the carrier-default SIM PIN on behalf of the
+     * user.
+     *
+     * @param subId The subscription ID of the SIM card to check.
+     * @return Listenable future that will be called with true if the number of PIN entries left is
+     *     below the minimum, false otherwise.
+     */
+    public ListenableFuture<Boolean> isNumberOfPinEntryAttemptsBelowMinimum(int subId) {
+        TelephonyManager telephonyManager = mTelephonyManager;
+        return ThreadUtils.postOnBackgroundThread(
+                () -> {
+                    // Check evaluates to true when TelephonyManager is unavailable (-1 attempts
+                    // returned)
+                    return getIccPinAttemptsRemainingInternal(subId, telephonyManager)
+                            <= MINIMAL_NUM_ATTEMPTS_REMAINING;
+                });
+    }
+
+    /**
+     * Provides the carrier-default SIM PIN for the SIM card identified by the subscription ID, or
+     * an empty string/null if not known.
      *
      * @param subscriptionId The subscription ID of the SIM card.
      * @param executor The executor for the callback.
      * @param callback The callback to provide the default SIM PIN to, or null if not known.
      */
-    public void getCarrierPresetSimPin(int subscriptionId, Executor executor,
-            Consumer<String> callback) {
+    public void getCarrierPresetSimPin(
+            int subscriptionId, Executor executor, Consumer<String> callback) {
         mSubscriptionManager.getCarrierPresetSimPin(subscriptionId, executor, callback);
     }
 }
