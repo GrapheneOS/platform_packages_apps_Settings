@@ -28,7 +28,12 @@ import com.android.settingslib.datastore.SettingsSecureStore
 /**
  * DataStore for accessibility color filter modes.
  *
- * Provides type-safe read and write access to color filter predefined mode settings.
+ * Provides type-safe read and write access to color filter settings, handling base color and
+ * intensity (persisted in the alpha channel of the system color filter setting).
+ *
+ * Note: Base color 0 is reserved as a sentinel meaning 'no mode selected'. It should not be used as
+ * a valid color in R.array.color_filter_type_values. When base color is 0, we still pack intensity
+ * to preserve the user's intensity preference when toggling modes.
  *
  * @param context The application context used to access system resources and secure settings.
  */
@@ -62,46 +67,66 @@ open class ColorFilterDataStore(private val context: Context) :
             secureStore.setInt(KEY_COLOR_FILTER, value)
         }
 
+    protected fun getStoredBaseColor(): Int {
+        val currentValue = colorFilterValue ?: return 0
+        return getBaseColor(currentValue)
+    }
+
+    protected fun getStoredIntensity(): Int {
+        val currentValue = colorFilterValue ?: return DEFAULT_INTENSITY
+        return getIntensity(currentValue)
+    }
+
+    /**
+     * Combines the base color with the intensity. Correctly packs intensity (20-100) into the alpha
+     * channel (0x14 to 0x64).
+     */
+    protected fun getCombinedColorFilterValue(baseColor: Int, intensity: Int): Int {
+        // Base color 0 is allowed to preserve intensity when no mode is selected.
+        // Allow 0 to pass through without clamping to preserve 'default' sentinel.
+        val packedIntensity =
+            if (intensity == 0) 0 else intensity.coerceIn(MIN_INTENSITY, MAX_INTENSITY)
+        return ((packedIntensity and MASK_ALPHA_CHANNEL) shl SHIFT_ALPHA) or
+            (baseColor and MASK_RGB_COLOR)
+    }
+
     protected fun getBaseColor(combinedValue: Int): Int {
         return combinedValue and MASK_RGB_COLOR
     }
 
-    /**
-     * Checks whether the given key is supported by this data store.
-     *
-     * @param key The setting or mode key to check.
-     * @return `true` if the key is supported, `false` otherwise.
-     */
-    override fun contains(key: String): Boolean {
-        return modeColorMap.containsKey(key)
+    /** Extracts alpha. Falls back to [DEFAULT_INTENSITY] if alpha is 0. */
+    protected fun getIntensity(combinedValue: Int): Int {
+        val intensity = (combinedValue ushr SHIFT_ALPHA) and MASK_ALPHA_CHANNEL
+        return if (intensity == 0) DEFAULT_INTENSITY else intensity
     }
 
-    /**
-     * Returns the default value for the specified setting or mode key.
-     *
-     * @param key The setting or mode key to retrieve the default value for.
-     * @param valueType The expected type class of the return value.
-     * @return The default value cast to [T], or `null` if the key is unsupported or type
-     *   mismatches.
-     */
+    protected fun updateSystemColorFilter(baseColor: Int, intensity: Int) {
+        colorFilterValue = getCombinedColorFilterValue(baseColor, intensity)
+    }
+
+    override fun contains(key: String): Boolean {
+        return key == KEY_INTENSITY || modeColorMap.containsKey(key)
+    }
+
     @Suppress("UNCHECKED_CAST")
     override fun <T : Any> getDefaultValue(key: String, valueType: Class<T>): T? {
+        if (key == KEY_INTENSITY) {
+            return DEFAULT_INTENSITY as? T
+        }
         if (modeColorMap.containsKey(key)) {
             return (modeColorMap[key] == DEFAULT_COLOR) as? T
         }
         return null
     }
 
-    /**
-     * Retrieves the current persisted value for the specified setting or mode key.
-     *
-     * @param key The setting or mode key to retrieve.
-     * @param valueType The expected type class of the return value.
-     * @return The current value cast to [T], or `null` if unsupported or not set.
-     */
     @Suppress("UNCHECKED_CAST")
     override fun <T : Any> getValue(key: String, valueType: Class<T>): T? {
         val currentValue = colorFilterValue
+        if (key == KEY_INTENSITY) {
+            if (currentValue == null) return null
+            val intensity = getIntensity(currentValue)
+            return intensity.coerceIn(MIN_INTENSITY, MAX_INTENSITY) as? T
+        }
         if (modeColorMap.containsKey(key)) {
             if (currentValue == null) return null
             val baseColor = getBaseColor(currentValue)
@@ -113,27 +138,29 @@ open class ColorFilterDataStore(private val context: Context) :
         return null
     }
 
-    /**
-     * Sets or updates the value for the specified setting or mode key.
-     *
-     * @param key The setting or mode key to modify.
-     * @param valueType The expected type class of the value being set.
-     * @param value The new value to persist.
-     */
     override fun <T : Any> setValue(key: String, valueType: Class<T>, value: T?) {
+        if (key == KEY_INTENSITY) {
+            if (value == null) {
+                updateSystemColorFilter(getStoredBaseColor(), DEFAULT_INTENSITY)
+                return
+            }
+            if (value !is Int) return
+            updateSystemColorFilter(getStoredBaseColor(), value)
+            return
+        }
         if (modeColorMap.containsKey(key)) {
             if (value == null || value == false) {
                 val currentValue = colorFilterValue
                 val currentBaseColor =
                     if (currentValue != null) getBaseColor(currentValue) else DEFAULT_COLOR
                 if (currentBaseColor == modeColorMap[key]) {
-                    colorFilterValue = 0
+                    updateSystemColorFilter(0, getStoredIntensity())
                 }
                 return
             }
             if (value !is Boolean) return
             val selectedBaseColor = modeColorMap[key] ?: 0
-            colorFilterValue = selectedBaseColor
+            updateSystemColorFilter(selectedBaseColor, getStoredIntensity())
             return
         }
         Log.w(TAG, "Unsupported key: $key")
@@ -146,13 +173,24 @@ open class ColorFilterDataStore(private val context: Context) :
 
         // Bitmask for extracting the 24-bit RGB base color from a combined color filter value.
         internal const val MASK_RGB_COLOR = 0x00FFFFFF
+        // Bitmask for extracting the 8-bit alpha/intensity channel.
+        internal const val MASK_ALPHA_CHANNEL = 0xFF
+        // Bit shift amount for the alpha/intensity channel in an ARGB integer.
+        internal const val SHIFT_ALPHA = 24
         // Bitmask to set the alpha channel to opaque (255).
         internal const val MASK_OPAQUE_ALPHA = 0xFF000000.toInt()
 
         // TODO (b/531454847): Move to default in config, now using local value for default color
         // for accessibility color filter (Blue, 0x0000FF).
         private const val DEFAULT_COLOR = 0x0000FF
+        // TODO (b/531454847): Move to default in config, now using local value for intensity level
+        // for accessibility color filter (40%).
+        internal const val DEFAULT_INTENSITY = 40
+
+        internal const val MIN_INTENSITY = 20
+        internal const val MAX_INTENSITY = 100
 
         internal const val KEY_COLOR_FILTER = Settings.Secure.ACCESSIBILITY_COLOR_FILTER
+        internal const val KEY_INTENSITY = "color_filter_intensity"
     }
 }
