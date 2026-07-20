@@ -18,6 +18,7 @@ package com.android.settings.wifi.savedaccesspoints2
 import android.content.Context
 import android.net.wifi.WifiConfiguration
 import android.net.wifi.WifiManager
+import android.os.Looper
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.overlay.FeatureFactory
@@ -30,6 +31,7 @@ import org.junit.Assert.assertThrows
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Shadows
 import org.robolectric.annotation.Config
 import org.robolectric.shadow.api.Shadow
 
@@ -65,6 +67,7 @@ class SavedAccessPointsWifiApiScreenTest {
         runBlocking {
             FeatureFactory.featureFactory.wifiFeatureProvider.savedNetworkRepository.refresh()
         }
+        Shadows.shadowOf(Looper.getMainLooper()).idle()
 
         val intent = tester.getLaunchIntent()
         assertThat(intent).isNotNull()
@@ -80,6 +83,7 @@ class SavedAccessPointsWifiApiScreenTest {
         runBlocking {
             FeatureFactory.featureFactory.wifiFeatureProvider.savedNetworkRepository.refresh()
         }
+        Shadows.shadowOf(Looper.getMainLooper()).idle()
 
         val result = tester.get<List<*>>(SavedAccessPointsWifiApiScreen.PREFERENCE_KEY_SAVED_NETWORKS_LIST)
         assertThat(result).isNotNull()
