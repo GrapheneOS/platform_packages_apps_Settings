@@ -19,14 +19,18 @@ import android.content.Context
 import android.media.AudioManager
 import android.os.VibrationAttributes
 import android.os.Vibrator
+import android.platform.test.annotations.EnableFlags
+import android.platform.test.flag.junit.SetFlagsRule
 import android.provider.Settings
 import androidx.core.content.getSystemService
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.accessibility.AccessibilityUtil.State
+import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.shadow.ShadowAudioManager
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.google.common.truth.Truth.assertThat
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -34,6 +38,10 @@ import org.robolectric.annotation.Config
 @RunWith(AndroidJUnit4::class)
 @Config(shadows = [ShadowAudioManager::class])
 class VibrationIntensitySettingsStoreTest {
+
+    @get:Rule
+    val setFlagsRule = SetFlagsRule()
+
     private companion object {
         const val TOUCH_KEY: String = Settings.System.HAPTIC_FEEDBACK_INTENSITY
         const val TOUCH_USAGE: Int = VibrationAttributes.USAGE_TOUCH
@@ -248,6 +256,19 @@ class VibrationIntensitySettingsStoreTest {
 
         assertThat(touchStore.getBoolean(TOUCH_KEY)).isFalse()
         assertThat(touchStore.getInt(TOUCH_KEY)).isEqualTo(Vibrator.VIBRATION_INTENSITY_OFF)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_SYNC_VIBRATE_WHEN_RINGING_SETTING)
+    fun getValue_vibrateWhenRingingDisabled_returnsIntensityOff() {
+        settingsStore.setInt(
+            Settings.System.RING_VIBRATION_INTENSITY,
+            Vibrator.VIBRATION_INTENSITY_HIGH,
+        )
+        setVibrateWhenRinging(false)
+
+        assertThat(ringStore.getBoolean(RINGTONE_KEY)).isFalse()
+        assertThat(ringStore.getInt(RINGTONE_KEY)).isEqualTo(Vibrator.VIBRATION_INTENSITY_OFF)
     }
 
     @Test
