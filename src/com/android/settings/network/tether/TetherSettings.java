@@ -514,6 +514,7 @@ public class TetherSettings extends RestrictedDashboardFragment
         } else if (usbAvailable) {
             mUsbTether.setEnabled(!mDataSaverEnabled);
         } else {
+            mUsbTether.setChecked(false);
             mUsbTether.setEnabled(false);
         }
     }

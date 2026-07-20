@@ -25,6 +25,7 @@ import com.android.settings.Settings.ColorAndMotionActivity
 import com.android.settings.accessibility.ColorAndMotionFragment
 import com.android.settings.accessibility.FeedbackManager
 import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionScreen
+import com.android.settings.accessibility.colorfilter.ui.ColorFilterPreference
 import com.android.settings.accessibility.colorinversion.ui.ColorInversionScreen
 import com.android.settings.accessibility.shared.ui.FeedbackButtonPreference
 import com.android.settings.core.PreferenceScreenMixin
@@ -34,8 +35,8 @@ import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(ColorAndMotionScreen.KEY)
 open class ColorAndMotionScreen : PreferenceScreenMixin {
@@ -71,6 +72,7 @@ open class ColorAndMotionScreen : PreferenceScreenMixin {
         preferenceHierarchy(context) {
             if (ColorDisplayManager.isColorTransformAccelerated(context)) {
                 +ColorCorrectionScreen.KEY
+                +ColorFilterPreference()
                 +ColorInversionScreen.KEY
                 +DarkModeScreenOnAccessibility.KEY
                 +BlurSwitchPreference()
@@ -87,6 +89,7 @@ open class ColorAndMotionScreen : PreferenceScreenMixin {
                 ) +=
                     {
                         +ColorCorrectionScreen.KEY
+                        +ColorFilterPreference()
                         +RemoveAnimationsPreference()
                         +TextCursorBlinkRatePreference(context)
                     }

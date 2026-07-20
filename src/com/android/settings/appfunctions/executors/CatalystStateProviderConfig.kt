@@ -37,6 +37,7 @@ import com.android.settings.accessibility.captionpreferences.ui.CaptioningProper
 import com.android.settings.accessibility.colorandmotion.ui.ColorAndMotionScreen
 import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionApiFirstScreen
 import com.android.settings.accessibility.colorcorrection.ui.ColorCorrectionScreen
+import com.android.settings.accessibility.colorfilter.ui.ColorFilterApiScreen
 import com.android.settings.accessibility.colorinversion.ui.ColorInversionScreen
 import com.android.settings.accessibility.extradim.ui.ExtraDimScreen
 import com.android.settings.accessibility.flashnotifications.ui.FlashNotificationsScreen
@@ -258,7 +259,6 @@ import com.android.settings.spa.app.appcompat.UserAspectRatioAppsApiScreen
 import com.android.settings.spa.app.battery.AppBatteryUsageListApiScreen
 import com.android.settings.spa.app.catalyst.AllAppsScreen
 import com.android.settings.spa.app.catalyst.AppInfoScreen
-import com.android.settings.spa.app.catalyst.AppInfoScreenApiFirst
 import com.android.settings.spa.app.catalyst.AppInfoStorageScreen
 import com.android.settings.spa.app.catalyst.AppStorageAppListScreen
 import com.android.settings.spa.app.specialaccess.LongBackgroundTasksAppsApiScreen
@@ -1029,4 +1029,5 @@ private fun getCatalystScreenConfigs() =
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = AssociatedDeviceListScreen.KEY),
         PerScreenCatalystConfig(enabled = true, screenKey = PersonalContextSettingsApiScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = ColorFilterApiScreen.KEY),
     )

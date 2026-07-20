@@ -27,6 +27,7 @@ import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
+import static org.mockito.Mockito.atLeastOnce;
 import static org.mockito.Mockito.doNothing;
 import static org.mockito.Mockito.doReturn;
 import static org.mockito.Mockito.mock;
@@ -341,7 +342,7 @@ public class TetherSettingsTest {
         mTetherSettings.updateUsbState(new String[0]);
 
         verify(tetheringPreference).setEnabled(false);
-        verify(tetheringPreference).setChecked(false);
+        verify(tetheringPreference, atLeastOnce()).setChecked(false);
     }
 
     @Test
@@ -372,6 +373,7 @@ public class TetherSettingsTest {
         receiver.onReceive(mockActivity, usbStateChanged);
 
         verify(tetheringPreference).setEnabled(false);
+        verify(tetheringPreference).setChecked(false);
     }
 
     @Test
@@ -386,6 +388,7 @@ public class TetherSettingsTest {
         receiver.onReceive(mockActivity, mediaIsShared);
 
         verify(tetheringPreference).setEnabled(false);
+        verify(tetheringPreference).setChecked(false);
     }
 
     @Test

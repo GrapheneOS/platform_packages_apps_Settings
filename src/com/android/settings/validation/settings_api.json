@@ -179,6 +179,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_color_filter_settings",
+      "purpose": "Allows users to configure color filter settings",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_color_mode_settings",
       "purpose": "The color profile of the display. This will adjust how colors are rendered on the screen. May be set to Natural or Adaptive.",
       "parameters": [],
