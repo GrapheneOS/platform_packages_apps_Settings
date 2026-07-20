@@ -257,6 +257,20 @@ class MobileNetworkDataTest {
         verify(mockTelephonyManager, never()).setAllowedNetworkTypesForReason(any(), any())
     }
 
+    @Test
+    fun registerActiveSubscriptionChanged_refreshesAllData() = runBlocking {
+        mobileNetworkData = MobileNetworkData(context, testScope, 0)
+        mobileNetworkData.registerActiveSubscriptionChanged()
+        delay(500)
+
+        val phoneNumberData = mobileNetworkData.phoneNumberDataFlow.value
+        assertThat(phoneNumberData.isAvailable).isTrue()
+        assertThat(phoneNumberData.summary).isEqualTo(FORMATTED_PHONE_NUMBER)
+
+        val enabledNetworkModeData = mobileNetworkData.enabledNetworkModeFlow.value
+        assertThat(enabledNetworkModeData.isAvailable).isTrue()
+    }
+
     companion object {
         private const val MCC = "310"
         private const val PHONE_NUMBER = "8881234567"
