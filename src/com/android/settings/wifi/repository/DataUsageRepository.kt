@@ -19,6 +19,7 @@ package com.android.settings.wifi.repository
 import android.content.Context
 import android.content.pm.PackageManager
 import android.net.NetworkPolicyManager
+import android.os.SystemConfigManager
 import android.os.Process
 import android.util.Log
 import kotlinx.coroutines.Dispatchers
@@ -31,6 +32,9 @@ open class DataUsageRepository(context: Context) {
     protected val packageManager: PackageManager = appContext.packageManager
     protected val networkPolicyManager: NetworkPolicyManager? =
         appContext.getSystemService(NetworkPolicyManager::class.java)
+    protected val systemConfigManager: SystemConfigManager? =
+        appContext.getSystemService(SystemConfigManager::class.java)
+    private var cachedImmutablePackages: List<String>? = null
 
     /**
      * Gets the UID for the given package name.
@@ -64,6 +68,20 @@ open class DataUsageRepository(context: Context) {
      * @return True if background data is restricted, false otherwise.
      */
     open fun isPolicyReject(uid: Int): Boolean = (getPolicy(uid) and POLICY_REJECT) != 0
+
+    /**
+     * Returns whether the package is immutable for background data and data saver toggles.
+     *
+     * @param packageName The name of the package.
+     * @return True if immutable, false otherwise.
+     */
+    open fun isImmutableBackgroundAndDataSaver(packageName: String): Boolean {
+        if (cachedImmutablePackages == null) {
+            cachedImmutablePackages =
+                systemConfigManager?.getImmutableBackgroundAndDataSaverPackages()
+        }
+        return cachedImmutablePackages?.contains(packageName) ?: false
+    }
 
     /**
      * Updates the background data restricted policy for the package name.
