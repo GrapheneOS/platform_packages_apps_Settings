@@ -18,8 +18,16 @@ package com.android.settings.users;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.robolectric.Shadows.shadowOf;
+
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.os.UserHandle;
+import android.text.TextUtils;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+
+import androidx.preference.PreferenceViewHolder;
 
 import com.android.settingslib.RestrictedPreferenceHelper;
 
@@ -57,5 +65,40 @@ public class UserPreferenceTest {
     public void testShouldHideSecondTarget_hasEditClickListener_shouldShow() {
         mUserPreference.setOnEditClickListener((view) -> {});
         assertThat(mUserPreference.shouldHideSecondTarget()).isFalse();
+    }
+
+    @Test
+    public void testOnBindViewHolder_desktopDevice_setsSingleLineAndTooltip() {
+        shadowOf(mContext.getPackageManager()).setSystemFeature(PackageManager.FEATURE_PC, true);
+        mUserPreference.setTitle("Very Long User Name That Truncates");
+        LinearLayout container = new LinearLayout(mContext);
+        TextView titleView = new TextView(mContext);
+        titleView.setId(android.R.id.title);
+        container.addView(titleView);
+
+        PreferenceViewHolder holder = PreferenceViewHolder.createInstanceForTests(container);
+
+        mUserPreference.onBindViewHolder(holder);
+
+        assertThat(titleView.isSingleLine()).isTrue();
+        assertThat(titleView.getEllipsize()).isEqualTo(TextUtils.TruncateAt.END);
+        assertThat(container.getTooltipText()).isEqualTo("Very Long User Name That Truncates");
+    }
+
+    @Test
+    public void testOnBindViewHolder_nonDesktopDevice_doesNotSetSingleLineOrTooltip() {
+        shadowOf(mContext.getPackageManager()).setSystemFeature(PackageManager.FEATURE_PC, false);
+        mUserPreference.setTitle("Very Long User Name That Truncates");
+        LinearLayout container = new LinearLayout(mContext);
+        TextView titleView = new TextView(mContext);
+        titleView.setId(android.R.id.title);
+        container.addView(titleView);
+
+        PreferenceViewHolder holder = PreferenceViewHolder.createInstanceForTests(container);
+
+        mUserPreference.onBindViewHolder(holder);
+
+        assertThat(titleView.isSingleLine()).isFalse();
+        assertThat(container.getTooltipText()).isNull();
     }
 }

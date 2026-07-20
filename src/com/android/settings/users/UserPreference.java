@@ -17,12 +17,15 @@
 package com.android.settings.users;
 
 import android.content.Context;
+import android.content.pm.PackageManager;
 import android.graphics.drawable.Drawable;
 import android.os.UserHandle;
 import android.os.UserManager;
+import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.view.View.OnClickListener;
 import android.widget.ImageView;
+import android.widget.TextView;
 
 import androidx.annotation.Nullable;
 import androidx.preference.PreferenceViewHolder;
@@ -99,6 +102,18 @@ public class UserPreference extends RestrictedPreference {
         final ImageView editButton = (ImageView) view.findViewById(R.id.edit_button);
         if (editButton != null) {
             editButton.setOnClickListener(mEditClickListener);
+        }
+
+        final boolean isDesktop = getContext().getPackageManager()
+                .hasSystemFeature(PackageManager.FEATURE_PC);
+        if (isDesktop) {
+            final TextView titleView = (TextView) view.findViewById(android.R.id.title);
+            if (titleView != null) {
+                titleView.setSingleLine(true);
+                titleView.setEllipsize(TextUtils.TruncateAt.END);
+            }
+
+            view.itemView.setTooltipText(getTitle());
         }
     }
 
