@@ -122,6 +122,21 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
                                     incorrectPinReq.getAttemptsRemaining(), mRequestKey));
             case ActionRequest.ShowGeneratedPin generatedReq ->
                     showGeneratedPinDialog(generatedReq.getGeneratedPin());
+            case ActionRequest.ShowNewPinDialog showNewPinDialog ->
+                    showPinEntryDialog(EnterSimPinDialogFragment.newEnterNewPin(mRequestKey));
+            case ActionRequest.ShowNewPinWithHintDialog showNewPinWithHintDialog ->
+                    showPinEntryDialog(
+                            EnterSimPinDialogFragment.newEnterNewPinWithHint(mRequestKey));
+            case ActionRequest.ShowConfirmNewPinDialog showConfirmNewPinDialog ->
+                    showPinEntryDialog(EnterSimPinDialogFragment.newConfirmNewPin(mRequestKey));
+            case ActionRequest.ShowConfirmNewPinAfterMismatchDialog mismatchDialog ->
+                    showPinEntryDialog(
+                            EnterSimPinDialogFragment.newConfirmNewPinAfterMismatch(
+                                    mRequestKey));
+            case ActionRequest.ShowConfirmNewPinWithHintDialog confirmWithHintDialog ->
+                    showPinEntryDialog(
+                            EnterSimPinDialogFragment.newConfirmNewPinInstanceWithHint(
+                                    mRequestKey));
             default -> Log.e(TAG, "Unknown action request received");
         }
     }

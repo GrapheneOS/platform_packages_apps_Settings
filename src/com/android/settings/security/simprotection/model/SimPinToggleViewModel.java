@@ -330,7 +330,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                         new OutcomeReceiver<
                                 String, TelephonyManager.SimAutoPinManagementException>() {
                             @Override
-                            public void onResult(String generatedPin) {
+                            public void onResult(@NonNull String generatedPin) {
                                 mUiActionRequest.setValue(
                                         new SimPinViewModelEvent<>(
                                                 new ActionRequest.ShowGeneratedPin(generatedPin)));
@@ -367,7 +367,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                         new OutcomeReceiver<
                                 Void, TelephonyManager.SimAutoPinManagementException>() {
                             @Override
-                            public void onResult(Void result) {
+                            public void onResult(@Nullable Void result) {
                                 Log.d(TAG, "Unenrollment successful.");
                                 Toast.makeText(getApplication(),
                                         R.string.sim_pin_reset_to_original_success,

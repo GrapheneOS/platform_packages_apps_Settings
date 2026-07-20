@@ -86,4 +86,20 @@ public abstract sealed class ActionRequest {
 
     /** Action to indicate failure in fetching the platform-managed PIN. */
     public static final class ShowFetchPinErrorDialog extends ActionRequest {}
+
+    /** Action to prompt the user to enter a new SIM PIN. */
+    public static final class ShowNewPinDialog extends ActionRequest {}
+
+    /** Action to prompt the user to enter a new SIM PIN with a hint (invalid format). */
+    public static final class ShowNewPinWithHintDialog extends ActionRequest {}
+
+    /** Action to prompt the user to confirm the new SIM PIN. */
+    public static final class ShowConfirmNewPinDialog extends ActionRequest {}
+
+    /** Action to prompt the user to confirm the new SIM PIN after a mismatch. */
+    public static final class ShowConfirmNewPinAfterMismatchDialog extends ActionRequest {}
+
+    /** Action to prompt the user to confirm the new SIM PIN with a hint (invalid format). */
+    public static final class ShowConfirmNewPinWithHintDialog extends ActionRequest {}
 }
+
