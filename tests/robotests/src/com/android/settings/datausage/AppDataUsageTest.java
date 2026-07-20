@@ -47,6 +47,9 @@ import android.telephony.SubscriptionManager;
 import android.telephony.TelephonyManager;
 import android.util.ArraySet;
 import android.util.FeatureFlagUtils;
+import android.os.SystemConfigManager;
+import com.android.settingslib.widget.FooterPreference;
+import java.util.Collections;
 
 import androidx.fragment.app.FragmentActivity;
 import androidx.preference.PreferenceManager;
@@ -275,6 +278,72 @@ public class AppDataUsageTest {
 
         verify(restrictBackgroundPref).setDisabledByAdmin(any(EnforcedAdmin.class));
         verify(unrestrictedDataPref).setDisabledByAdmin(any(EnforcedAdmin.class));
+    }
+
+    @Test
+    @Config(shadows = ShadowFragment.class)
+    public void updatePrefs_isImmutable_shouldDisablePreferencesAndAddFooter() throws Exception {
+        mFragment = spy(new TestFragment());
+        final int testUid = 123123;
+        final String testPackage = "foo.bar";
+        final AppItem appItem = new AppItem(testUid);
+        final RestrictedSwitchPreference restrictBackgroundPref
+                = mock(RestrictedSwitchPreference.class);
+        final RestrictedSwitchPreference unrestrictedDataPref
+                = mock(RestrictedSwitchPreference.class);
+        final DataSaverBackend dataSaverBackend = mock(DataSaverBackend.class);
+        final NetworkPolicyManager networkPolicyManager = mock(NetworkPolicyManager.class);
+        final SystemConfigManager systemConfigManager = mock(SystemConfigManager.class);
+        final PreferenceScreen preferenceScreen = mock(PreferenceScreen.class);
+        final Context context = spy(RuntimeEnvironment.application);
+        doReturn(mPackageManager).when(context).getPackageManager();
+        ReflectionHelpers.setField(mFragment, "mAppItem", appItem);
+        ReflectionHelpers.setField(mFragment, "mPackageName", testPackage);
+        ReflectionHelpers.setField(mFragment, "mRestrictBackground", restrictBackgroundPref);
+        ReflectionHelpers.setField(mFragment, "mUnrestrictedData", unrestrictedDataPref);
+        ReflectionHelpers.setField(mFragment, "mDataSaverBackend", dataSaverBackend);
+        ReflectionHelpers.setField(mFragment.services, "mPolicyManager", networkPolicyManager);
+        ReflectionHelpers.setField(mFragment, "mPackageManager", mPackageManager);
+        ReflectionHelpers.setField(mFragment, "mContext", context);
+        when(mFragment.getListView()).thenReturn(mock(RecyclerView.class));
+        when(mFragment.getPreferenceScreen()).thenReturn(preferenceScreen);
+        final FragmentActivity activity = spy(Robolectric.setupActivity(FragmentActivity.class));
+        doReturn(mPackageManager).when(activity).getPackageManager();
+        doReturn(activity).when(mFragment).getActivity();
+        final PreferenceManager preferenceManager = mock(PreferenceManager.class);
+        when(preferenceManager.getContext()).thenReturn(context);
+        when(preferenceManager.getPreferenceScreen()).thenReturn(preferenceScreen);
+        when(mFragment.getPreferenceManager()).thenReturn(preferenceManager);
+        when(context.getSystemService(SystemConfigManager.class)).thenReturn(systemConfigManager);
+        when(systemConfigManager.getImmutableBackgroundAndDataSaverPackages())
+                .thenReturn(Collections.singletonList(testPackage));
+        when(networkPolicyManager.getUidPolicy(testUid))
+                .thenReturn(NetworkPolicyManager.POLICY_NONE);
+
+        final ApplicationInfo appInfo = new ApplicationInfo();
+        appInfo.metaData = new Bundle();
+        final int resId = 12345;
+        appInfo.metaData.putInt(
+                AppDataUsageScreenApi.METADATA_IMMUTABLE_BACKGROUND_DATA_SAVER_STRING, resId);
+        when(mPackageManager.getApplicationInfo(eq(testPackage), anyInt())).thenReturn(appInfo);
+
+        final Resources appResources = mock(Resources.class);
+        final String exemptText = "This app is exempt from data saver";
+        when(appResources.getString(resId)).thenReturn(exemptText);
+        when(mPackageManager.getResourcesForApplication(testPackage)).thenReturn(appResources);
+
+        mFragment.updatePrefs();
+
+        verify(restrictBackgroundPref).setChecked(true);
+        verify(restrictBackgroundPref).setEnabled(false);
+
+        verify(unrestrictedDataPref).setChecked(true);
+        verify(unrestrictedDataPref).setEnabled(false);
+
+        ArgumentCaptor<FooterPreference> footerCaptor =
+                ArgumentCaptor.forClass(FooterPreference.class);
+        verify(preferenceScreen).addPreference(footerCaptor.capture());
+        assertThat(footerCaptor.getValue().getTitle().toString()).isEqualTo(exemptText);
     }
 
     @Test
