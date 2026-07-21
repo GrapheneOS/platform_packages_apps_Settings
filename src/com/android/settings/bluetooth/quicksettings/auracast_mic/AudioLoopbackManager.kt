@@ -17,6 +17,8 @@
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.app.AppOpsManager
+import android.app.settings.SettingsEnums
+import android.bluetooth.BluetoothStatusCodes
 import android.content.Context
 import android.content.Intent
 import android.media.AudioAttributes
@@ -28,7 +30,9 @@ import android.media.AudioRouting
 import android.media.AudioTrack
 import android.media.MediaRecorder
 import android.os.Process
+import android.os.SystemClock
 import android.util.Log
+import com.android.settings.overlay.FeatureFactory
 import kotlin.math.max
 import kotlin.time.Duration.Companion.milliseconds
 
@@ -67,6 +71,8 @@ open class AudioLoopbackManager(private val context: Context) {
     }
 
     @Volatile private var audioTrack: AudioTrack? = null
+    private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
+    private var successfulStartTimeMillis: Long = 0L
     private var preferredRecordingDeviceId = 0
     private var preferredPlaybackDeviceId = 0
     private val lock = Any()
@@ -361,6 +367,7 @@ open class AudioLoopbackManager(private val context: Context) {
                 TAG,
                 "AudioTrack DMA primed PlaybackHeadPosition=$headPos, Polls=$playbackHeadPollCount",
             )
+            successfulStartTimeMillis = SystemClock.elapsedRealtime()
 
             if (preferredRecordingDeviceId != 0) {
                 val inDevice =
@@ -418,13 +425,35 @@ open class AudioLoopbackManager(private val context: Context) {
                     // Fatal error escape hatch (approx. 1 second of consecutive failures > 100)
                     if (consecutiveErrorCount > CONSECUTIVE_READ_ERRORS_MAX) {
                         Log.e(TAG, "Fatal: AudioRecord HAL seems dead. Aborting loopback.")
+                        metricsFeatureProvider.action(
+                            context,
+                            SettingsEnums.ACTION_AURACAST_LIVE_MIC_FAIL,
+                            BluetoothStatusCodes.ERROR_HARDWARE_GENERIC,
+                        )
                         break
                     }
                 }
             }
         } catch (e: Exception) {
             Log.e(TAG, "Error in audio loopback session", e)
+            metricsFeatureProvider.action(
+                context,
+                SettingsEnums.ACTION_AURACAST_LIVE_MIC_FAIL,
+                BluetoothStatusCodes.ERROR_UNKNOWN,
+            )
         } finally {
+            if (successfulStartTimeMillis > 0L) {
+                val durationSeconds =
+                    ((SystemClock.elapsedRealtime() - successfulStartTimeMillis) / 1000).toInt()
+                if (durationSeconds >= 0) {
+                    metricsFeatureProvider.action(
+                        context,
+                        SettingsEnums.ACTION_AURACAST_LIVE_MIC_SUCCESS,
+                        durationSeconds,
+                    )
+                }
+                successfulStartTimeMillis = 0L
+            }
             synchronized(lock) {
                 Log.i(TAG, "Tearing down session tracks...")
                 audioTrack?.let {

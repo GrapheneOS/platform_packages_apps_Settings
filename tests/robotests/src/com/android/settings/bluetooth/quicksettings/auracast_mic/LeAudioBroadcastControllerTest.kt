@@ -16,6 +16,7 @@
 
 package com.android.settings.bluetooth.quicksettings.auracast_mic
 
+import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothLeBroadcast
 import android.bluetooth.BluetoothManager
@@ -23,6 +24,7 @@ import android.bluetooth.BluetoothProfile
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.filters.SmallTest
+import com.android.settings.testutils.FakeFeatureFactory
 import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
@@ -46,9 +48,11 @@ class LeAudioBroadcastControllerTest {
     private lateinit var controller: LeAudioBroadcastController
     private lateinit var stateCallback: LeAudioBroadcastController.StateCallback
     private lateinit var contextSpy: Context
+    private lateinit var featureFactory: FakeFeatureFactory
 
     @Before
     fun setUp() {
+        featureFactory = FakeFeatureFactory.setupForTest()
         // 1. Provide a real Context to let the business logic naturally obtain
         // the device's real BluetoothAdapter (or null).
         // We do not use mock(), completely avoiding the "Cannot mock final class" crash.
@@ -190,6 +194,20 @@ class LeAudioBroadcastControllerTest {
         assertThat(controller.broadcastState)
             .isEqualTo(LeAudioBroadcastController.BroadcastState.STOPPED)
         verify(stateCallback).onBroadcastFailed(2)
+    }
+
+    @Test
+    fun testBroadcastCallback_onBroadcastStartFailed_logsMetric() {
+        val broadcastCallback = captureBroadcastCallback()
+
+        broadcastCallback.onBroadcastStartFailed(2)
+        ShadowLooper.idleMainLooper()
+
+        assertThat(controller.broadcastState)
+            .isEqualTo(LeAudioBroadcastController.BroadcastState.STOPPED)
+        verify(stateCallback).onBroadcastFailed(2)
+        verify(featureFactory.metricsFeatureProvider)
+            .action(any(), eq(SettingsEnums.ACTION_AURACAST_LIVE_MIC_FAIL), eq(2))
     }
 
     private data class MockProfiles(
