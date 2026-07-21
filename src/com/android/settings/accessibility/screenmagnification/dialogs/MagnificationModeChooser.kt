@@ -46,7 +46,7 @@ class MagnificationModeChooser : InstrumentedDialogFragment() {
         super.onCreate(savedInstanceState)
         requestKey = requireArguments().getString(ARG_REQUEST_KEY, "")
         modeInfos =
-            listOf(
+            listOfNotNull(
                 MagnificationModeInfo(
                     title =
                         getText(
@@ -62,15 +62,21 @@ class MagnificationModeChooser : InstrumentedDialogFragment() {
                     drawableId = R.drawable.accessibility_magnification_mode_window,
                     mode = MagnificationMode.WINDOW,
                 ),
-                MagnificationModeInfo(
-                    title = getText(R.string.accessibility_magnification_mode_dialog_option_switch),
-                    summary =
-                        getText(
-                            R.string.accessibility_magnification_area_settings_mode_switch_summary
-                        ),
-                    drawableId = R.drawable.accessibility_magnification_mode_switch,
-                    mode = MagnificationMode.ALL,
-                ),
+                if (!Flags.enableMagnificationNewSettingsPage()) {
+                    MagnificationModeInfo(
+                        title =
+                            getText(R.string.accessibility_magnification_mode_dialog_option_switch),
+                        summary =
+                            getText(
+                                R.string
+                                    .accessibility_magnification_area_settings_mode_switch_summary
+                            ),
+                        drawableId = R.drawable.accessibility_magnification_mode_switch,
+                        mode = MagnificationMode.ALL,
+                    )
+                } else {
+                    null
+                },
             )
     }
 

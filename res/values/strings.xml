@@ -5899,6 +5899,14 @@
     <string name="accessibility_screen_magnification_footer_learn_more_content_description">Learn more about magnification</string>
     <!-- Title for the accessibility preference screen to edit magnification area. [CHAR LIMIT=35] -->
     <string name="accessibility_magnification_mode_title">Magnification type</string>
+    <!-- Title for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
+    <string name="accessibility_screen_magnification_show_panel_button_title">Show floating settings panel</string>
+    <!-- Purpose text for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
+    <string name="accessibility_screen_magnification_show_panel_button_purpose">Shows a button to quickly switch magnification settings</string>
+    <!-- Summary for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=NONE] -->
+    <string name="accessibility_screen_magnification_show_panel_button_summary">Show panel on top of content you are magnifying</string>
+    <!-- Summary for the accessibility magnifier preference that allows the user to show or hide the floating panel button. [CHAR LIMIT=none] -->
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary">Unavailable while only magnifying part of the screen</string>
     <!-- Message for the accessibility preference screen to edit magnification area dialog. [CHAR LIMIT=none] -->
     <string name="accessibility_magnification_area_settings_message">Magnify your full screen, a specific area, or switch between both options</string>
     <!-- Summary for the accessibility preference screen to edit full screen. [CHAR LIMIT=none] -->
