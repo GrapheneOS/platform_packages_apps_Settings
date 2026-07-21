@@ -5409,7 +5409,7 @@
     },
     {
       "screenKey": "wifi_details_settings",
-      "prefKey": "auto_connect",
+      "prefKey": "prf_auto_connect_enabled",
       "type": "AnyBoolean",
       "purpose": "Whether the device automatically connects to this Wi-Fi network",
       "parameters": [
@@ -5440,7 +5440,7 @@
     },
     {
       "screenKey": "wifi_details_settings",
-      "prefKey": "is_connected",
+      "prefKey": "prf_is_connected",
       "type": "AnyBoolean",
       "purpose": "Whether the device is currently connected to this Wi-Fi network",
       "parameters": [
@@ -5463,7 +5463,7 @@
     },
     {
       "screenKey": "wifi_details_settings",
-      "prefKey": "ssid",
+      "prefKey": "prf_ssid_data",
       "type": "AnyString",
       "purpose": "The name of the Wi-Fi network",
       "parameters": [
