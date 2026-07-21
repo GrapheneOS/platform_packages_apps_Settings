@@ -25,6 +25,7 @@ import android.content.pm.ApplicationInfo
 import android.icu.text.ListFormatter
 import android.view.accessibility.AccessibilityManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_FILTER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
@@ -116,6 +117,17 @@ class AccessibilityShortcutUtilsTest {
         val feature = COLOR_INVERSION_COMPONENT_NAME.flattenToString()
         val expectedTitle =
             context.getString(R.string.accessibility_display_inversion_shortcut_title)
+
+        val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
+
+        assertThat(result.first).isEqualTo(expectedTitle)
+        assertThat(result.second).isNull()
+    }
+
+    @Test
+    fun getTitlesForShortcutTargets_colorFilterFeature_returnsCorrectTitle() {
+        val feature = COLOR_FILTER_COMPONENT_NAME.flattenToString()
+        val expectedTitle = context.getString(R.string.accessibility_color_filter_shortcut_title)
 
         val result = AccessibilityShortcutUtils.getTitlesForShortcutTargets(context, setOf(feature))
 

@@ -20,6 +20,7 @@ import android.content.ComponentName
 import android.content.Context
 import com.android.internal.accessibility.AccessibilityShortcutController.ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.AUTOCLICK_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_FILTER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_CONTROLLER_NAME
@@ -80,6 +81,8 @@ val FRAMEWORK_ACCESSIBILITY_FEATURE_NAME =
             R.string.accessibility_hearingaid_title,
         COLOR_INVERSION_COMPONENT_NAME.flattenToString() to
             R.string.accessibility_display_inversion_preference_title,
+        COLOR_FILTER_COMPONENT_NAME.flattenToString() to
+            R.string.accessibility_display_color_filter_preference_title,
         DALTONIZER_COMPONENT_NAME.flattenToString() to
             SettingsLibR.string.accessibility_display_daltonizer_preference_title,
         MAGNIFICATION_CONTROLLER_NAME to R.string.accessibility_screen_magnification_title,

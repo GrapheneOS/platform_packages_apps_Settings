@@ -21,6 +21,7 @@ import android.icu.text.ListFormatter
 import android.util.Log
 import com.android.internal.accessibility.AccessibilityShortcutController.ACCESSIBILITY_HEARING_AIDS_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.AUTOCLICK_COMPONENT_NAME
+import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_FILTER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.COLOR_INVERSION_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.internal.accessibility.AccessibilityShortcutController.MAGNIFICATION_COMPONENT_NAME
@@ -41,6 +42,8 @@ object AccessibilityShortcutUtils {
                 R.string.accessibility_hearing_device_shortcut_title,
             COLOR_INVERSION_COMPONENT_NAME.flattenToString() to
                 R.string.accessibility_display_inversion_shortcut_title,
+            COLOR_FILTER_COMPONENT_NAME.flattenToString() to
+                R.string.accessibility_color_filter_shortcut_title,
             DALTONIZER_COMPONENT_NAME.flattenToString() to
                 R.string.accessibility_daltonizer_shortcut_title,
             MAGNIFICATION_CONTROLLER_NAME to
