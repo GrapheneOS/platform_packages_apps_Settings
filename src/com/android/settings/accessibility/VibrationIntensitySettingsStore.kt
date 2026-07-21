@@ -195,6 +195,14 @@ class VibrationIntensitySettingsStore(
                     return intensityToValue(valueType, VIBRATION_INTENSITY_OFF)
                 }
             }
+            RING_VIBRATION_INTENSITY -> {
+                if (
+                    Flags.syncVibrateWhenRingingSetting() &&
+                        keyValueStoreDelegate.getBoolean(VIBRATE_WHEN_RINGING) == false
+                ) {
+                    return intensityToValue(valueType, VIBRATION_INTENSITY_OFF)
+                }
+            }
         }
         return null
     }

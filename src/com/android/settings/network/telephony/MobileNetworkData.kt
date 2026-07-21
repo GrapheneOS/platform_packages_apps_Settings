@@ -167,7 +167,7 @@ open class MobileNetworkData(
             withContext(Dispatchers.Default) {
                 SubscriptionRepository(context).activeSubscriptionIdListFlow().collect {
                     Log.d(TAG, "subId=$subId,activeSubscriptionIdListFlow changed")
-                    refreshImeiData()
+                    refresh()
                 }
             }
         }

@@ -115,7 +115,8 @@ class MagnificationModeChooserTest {
     }
 
     @Test
-    fun launchDialog_verifyListAdapterData() {
+    @DisableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_NEW_SETTINGS_PAGE)
+    fun launchDialog_flagDisabled_verifyListAdapterData() {
         val alertDialog = launchDialog()
         val listView: ListView = getListViewInDialog(alertDialog)
 
@@ -132,6 +133,25 @@ class MagnificationModeChooserTest {
         assertFullScreenModeInfo(modeFullScreen)
         assertWindowModeInfo(modeWindow)
         assertAllModeInfo(modeAll)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_MAGNIFICATION_NEW_SETTINGS_PAGE)
+    fun launchDialog_flagEnabled_verifyListAdapterData() {
+        val alertDialog = launchDialog()
+        val listView: ListView = getListViewInDialog(alertDialog)
+
+        val adapter = listView.adapter
+        val headerCounts = listView.headerViewsCount
+        val optionsCount = 2
+
+        assertThat(adapter.count).isEqualTo(headerCounts + optionsCount)
+
+        val modeFullScreen = adapter.getItem(headerCounts) as MagnificationModeInfo
+        val modeWindow = adapter.getItem(headerCounts + 1) as MagnificationModeInfo
+
+        assertFullScreenModeInfo(modeFullScreen)
+        assertWindowModeInfo(modeWindow)
     }
 
     private fun assertAllModeInfo(info: MagnificationModeInfo) {

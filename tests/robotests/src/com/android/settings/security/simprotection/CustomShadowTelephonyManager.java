@@ -84,6 +84,16 @@ public class CustomShadowTelephonyManager extends ShadowTelephonyManager {
     }
 
     @Implementation
+    protected void unenrollSimFromAutoPinManagement(
+            String newPin, Executor executor, OutcomeReceiver<Void, ?> receiver) {
+        sEnrollmentStatus = TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        setIccLockEnabled(false, newPin);
+        if (executor != null && receiver != null) {
+            executor.execute(() -> receiver.onResult(null));
+        }
+    }
+
+    @Implementation
     protected boolean isIccLockEnabled() {
         return sIccLockEnabled;
     }

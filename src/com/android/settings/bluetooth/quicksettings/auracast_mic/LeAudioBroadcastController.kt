@@ -18,6 +18,7 @@ package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.Manifest
 import android.annotation.RequiresPermission
+import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothCsipSetCoordinator
 import android.bluetooth.BluetoothLeAudio
@@ -33,6 +34,7 @@ import android.os.Handler
 import android.os.Looper
 import android.util.Log
 import androidx.annotation.VisibleForTesting
+import com.android.settings.overlay.FeatureFactory
 import java.util.concurrent.Executors
 
 open class LeAudioBroadcastController(
@@ -56,6 +58,7 @@ open class LeAudioBroadcastController(
     private val mainHandler = Handler(Looper.getMainLooper())
     private val bluetoothAdapter: BluetoothAdapter? =
         context.getSystemService(BluetoothManager::class.java)?.adapter
+    private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
 
     private var leBroadcaster: BluetoothLeBroadcast? = null
     private var leAudio: BluetoothLeAudio? = null
@@ -168,6 +171,11 @@ open class LeAudioBroadcastController(
 
             override fun onBroadcastStartFailed(reason: Int) {
                 Log.e(TAG, "onBroadcastStartFailed: reason=$reason")
+                metricsFeatureProvider.action(
+                    context,
+                    SettingsEnums.ACTION_AURACAST_LIVE_MIC_FAIL,
+                    reason,
+                )
                 isStopPending = false
                 broadcastState = BroadcastState.STOPPED
                 mainHandler.post { stateCallback.onBroadcastFailed(reason) }

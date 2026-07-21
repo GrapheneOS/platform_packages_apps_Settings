@@ -56,7 +56,7 @@ class ColorCorrectionPreviewPreference : PreferenceMetadata, PreferenceBinding {
 
 class ViewPagerPreviewPreference(context: Context) : Preference(context) {
     private var controllerRef: WeakReference<PreviewPagerController>? = null
-    var onPeekingChanged: ((Boolean) -> Unit)? = null
+    var onPeekingChanged: ((Boolean) -> Boolean)? = null
 
     init {
         layoutResource = R.layout.color_correction_preview
@@ -73,7 +73,7 @@ class ViewPagerPreviewPreference(context: Context) : Preference(context) {
                 controller?.destroy()
                 controller =
                     ColorCorrectionPreviewHelper(context) { peeking ->
-                            onPeekingChanged?.invoke(peeking)
+                            onPeekingChanged?.invoke(peeking) ?: false
                         }
                         .setup(headerView)
                 controllerRef = WeakReference(controller)

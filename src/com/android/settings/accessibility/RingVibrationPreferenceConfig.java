@@ -52,4 +52,14 @@ public class RingVibrationPreferenceConfig extends VibrationPreferenceConfig {
 
         return success;
     }
+
+    @Override
+    public int readIntensity() {
+        if (Flags.syncVibrateWhenRingingSetting()
+                && Settings.System.getInt(mContentResolver, Settings.System.VIBRATE_WHEN_RINGING,
+                        ON) == OFF) {
+            return Vibrator.VIBRATION_INTENSITY_OFF;
+        }
+        return super.readIntensity();
+    }
 }

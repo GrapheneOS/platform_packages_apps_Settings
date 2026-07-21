@@ -45,9 +45,6 @@ import org.junit.runner.RunWith
 import org.mockito.kotlin.any
 import org.mockito.kotlin.doThrow
 import org.mockito.kotlin.mock
-import org.mockito.kotlin.never
-import org.mockito.kotlin.times
-import org.mockito.kotlin.verify
 import org.robolectric.RobolectricTestParameterInjector
 import org.robolectric.annotation.Config
 import org.robolectric.shadows.ShadowLooper
@@ -64,14 +61,21 @@ class ColorCorrectionPreviewHelperTest {
     private lateinit var leftButton: ImageButton
     private lateinit var rightButton: ImageButton
 
-    private val peekingCallback = mock<(Boolean) -> Unit>()
+    private var lastPeekingArg: Boolean? = null
+    private lateinit var peekingCallback: (Boolean) -> Boolean
 
     @Before
     fun setUp() {
+        lastPeekingArg = null
         scenario = ActivityScenario.launch(EmptyFragmentActivity::class.java)
         scenario.onActivity { act ->
             activity = act
             context = act
+            peekingCallback = { peeking ->
+                lastPeekingArg = peeking
+                SettingsSecureStore.get(context)
+                    .getBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED) == true
+            }
             helper = ColorCorrectionPreviewHelper(context, peekingCallback)
 
             // Inflate the real redesign preview layout
@@ -300,7 +304,7 @@ class ColorCorrectionPreviewHelperTest {
             java.util.concurrent.TimeUnit.MILLISECONDS,
         )
 
-        verify(peekingCallback, times(1)).invoke(true)
+        assertThat(lastPeekingArg).isEqualTo(true)
     }
 
     @Test
@@ -328,7 +332,41 @@ class ColorCorrectionPreviewHelperTest {
         upEvent.recycle()
         ShadowLooper.idleMainLooper()
 
-        verify(peekingCallback, times(1)).invoke(false)
+        assertThat(lastPeekingArg).isEqualTo(false)
+    }
+
+    @Test
+    fun touchPeek_secondPointerDown_cancelsPeekingStart() {
+        helper.setup(headerView)
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+
+        // Second finger touches down before long press timeout
+        val pointerDownEvent =
+            MotionEvent.obtain(
+                downTime,
+                downTime + 100,
+                MotionEvent.ACTION_POINTER_DOWN,
+                centerX,
+                centerY,
+                0,
+            )
+        viewPager.dispatchTouchEvent(pointerDownEvent)
+        pointerDownEvent.recycle()
+
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        assertThat(lastPeekingArg).isNull()
     }
 
     @Test
@@ -348,7 +386,7 @@ class ColorCorrectionPreviewHelperTest {
             ViewConfiguration.getLongPressTimeout().toLong(),
             java.util.concurrent.TimeUnit.MILLISECONDS,
         )
-        verify(peekingCallback, times(1)).invoke(true)
+        assertThat(lastPeekingArg).isEqualTo(true)
 
         // Detach the view pager from its parent view group
         val parent = viewPager.parent as ViewGroup
@@ -356,7 +394,7 @@ class ColorCorrectionPreviewHelperTest {
         ShadowLooper.idleMainLooper()
 
         // Verify that it automatically triggered peeking end
-        verify(peekingCallback, times(1)).invoke(false)
+        assertThat(lastPeekingArg).isEqualTo(false)
     }
 
     @Test
@@ -379,7 +417,7 @@ class ColorCorrectionPreviewHelperTest {
             java.util.concurrent.TimeUnit.MILLISECONDS,
         )
 
-        verify(peekingCallback, times(1)).invoke(true)
+        assertThat(lastPeekingArg).isEqualTo(true)
     }
 
     @Test
@@ -414,7 +452,7 @@ class ColorCorrectionPreviewHelperTest {
             java.util.concurrent.TimeUnit.MILLISECONDS,
         )
 
-        verify(peekingCallback, never()).invoke(any())
+        assertThat(lastPeekingArg).isNull()
     }
 
     @Test
@@ -427,7 +465,7 @@ class ColorCorrectionPreviewHelperTest {
         helper.setup(headerView)
         val page = viewPager.adapter?.instantiateItem(viewPager, 0) as View
 
-        verifyA11yHoldActionExisting(page, expectedExisting = isEnabled)
+        verifyA11yHoldActionExisting(viewPager, expectedExisting = isEnabled)
     }
 
     @Test
@@ -461,6 +499,56 @@ class ColorCorrectionPreviewHelperTest {
         ShadowLooper.idleMainLooper()
 
         // Because the observer was unregistered on detach, the page action list is unchanged
+        verifyA11yHoldActionExisting(page, expectedExisting = false)
+    }
+
+    @Test
+    fun touchPeek_activePeeking_keepsAccessibleHoldActionAttached() {
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, true)
+        helper.setup(headerView)
+        val page = viewPager.adapter?.instantiateItem(viewPager, 0) as View
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        // During peek hold, setting is temporarily set to false, but action remains attached
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, false)
+        ShadowLooper.idleMainLooper()
+
+        verifyA11yHoldActionExisting(page, expectedExisting = true)
+    }
+
+    @Test
+    fun touchPeek_colorCorrectionDisabled_doesNotStartPeekingOrAttachHoldAction() {
+        SettingsSecureStore.get(context)
+            .setBoolean(Settings.Secure.ACCESSIBILITY_DISPLAY_DALTONIZER_ENABLED, false)
+        helper.setup(headerView)
+        val page = viewPager.adapter?.instantiateItem(viewPager, 0) as View
+
+        val centerX = viewPager.width / 2f
+        val centerY = viewPager.height / 2f
+        val downTime = SystemClock.uptimeMillis()
+        val downEvent =
+            MotionEvent.obtain(downTime, downTime, MotionEvent.ACTION_DOWN, centerX, centerY, 0)
+        viewPager.dispatchTouchEvent(downEvent)
+        downEvent.recycle()
+        ShadowLooper.idleMainLooper(
+            ViewConfiguration.getLongPressTimeout().toLong(),
+            java.util.concurrent.TimeUnit.MILLISECONDS,
+        )
+
+        assertThat(peekingCallback(true)).isFalse()
         verifyA11yHoldActionExisting(page, expectedExisting = false)
     }
 

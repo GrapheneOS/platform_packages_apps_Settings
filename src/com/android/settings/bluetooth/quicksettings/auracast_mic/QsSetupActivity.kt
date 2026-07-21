@@ -18,6 +18,7 @@ package com.android.settings.bluetooth.quicksettings.auracast_mic
 
 import android.Manifest
 import android.app.Activity
+import android.app.settings.SettingsEnums
 import android.bluetooth.BluetoothAdapter
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -40,12 +41,14 @@ import android.widget.ImageView
 import android.widget.Toast
 import androidx.core.net.toUri
 import com.android.settings.R
+import com.android.settings.overlay.FeatureFactory
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.materialswitch.MaterialSwitch
 import com.google.android.material.textfield.TextInputLayout
 import kotlin.time.Duration.Companion.seconds
 
 open class QsSetupActivity : Activity() {
+    private val metricsFeatureProvider = FeatureFactory.featureFactory.metricsFeatureProvider
 
     private lateinit var layoutName: TextInputLayout
     private lateinit var layoutCode: TextInputLayout
@@ -226,6 +229,13 @@ open class QsSetupActivity : Activity() {
             requestPermissions(arrayOf(Manifest.permission.RECORD_AUDIO), REQUEST_CODE_MIC)
             return
         }
+
+        val micType = targetDevice?.type ?: 0
+        metricsFeatureProvider.action(
+            applicationContext,
+            SettingsEnums.ACTION_AURACAST_LIVE_MIC_START_CLICK,
+            micType,
+        )
 
         Log.i(TAG, "Starting AuracastMicService name=$broadcastName, hasCode=${code.isNotEmpty()}")
 

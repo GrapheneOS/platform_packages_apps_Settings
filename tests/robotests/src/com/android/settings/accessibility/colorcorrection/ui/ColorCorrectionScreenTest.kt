@@ -560,7 +560,7 @@ class ColorCorrectionScreenTest {
         val hierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
 
-        preferenceScreenCreator.setPeeking(appContext, true)
+        assertThat(preferenceScreenCreator.setPeeking(appContext, true)).isTrue()
 
         val newSettingsValue =
             SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
@@ -594,7 +594,7 @@ class ColorCorrectionScreenTest {
         val hierarchy =
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
 
-        preferenceScreenCreator.setPeeking(appContext, true)
+        assertThat(preferenceScreenCreator.setPeeking(appContext, true)).isFalse()
 
         val newSettingsValue =
             SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)
@@ -629,7 +629,7 @@ class ColorCorrectionScreenTest {
             preferenceScreenCreator.getPreferenceHierarchy(appContext, mockCoroutineScope)
         preferenceScreenCreator.setPeeking(appContext, true)
 
-        preferenceScreenCreator.setPeeking(appContext, false)
+        assertThat(preferenceScreenCreator.setPeeking(appContext, false)).isFalse()
 
         val newSettingsValue =
             SettingsSecureStore.get(appContext).getBoolean(ColorCorrectionScreen.SETTING_KEY)

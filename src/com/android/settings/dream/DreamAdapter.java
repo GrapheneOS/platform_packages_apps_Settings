@@ -197,6 +197,11 @@ public class DreamAdapter<DreamItemT extends IDreamItem>
                 return;
             }
 
+            if (Flags.enableFocusRings()) {
+                previewButton.setForeground(
+                        mContext.getDrawable(R.drawable.dream_preview_button_foreground));
+            }
+
             // Show preview button if dream is active and enabled
             previewButton.setVisibility(
                     item.isActive() && mEnabled ? View.VISIBLE : View.GONE);
