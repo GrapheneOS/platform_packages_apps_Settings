@@ -20,9 +20,11 @@ import static android.content.Intent.EXTRA_USER_ID;
 
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.os.Bundle;
 import android.os.UserHandle;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.R;
 import com.android.settings.dashboard.DashboardFragment;
@@ -64,7 +66,8 @@ public class LinuxTerminalDashboardFragment extends DashboardFragment {
         // Initialize mUserId and mUserAwareContext before super.onAttach(),
         // so createPreferenceControllers() can be called with proper values from super.onAttach().
         int currentUserId = UserHandle.myUserId();
-        mUserId = getArguments().getInt(EXTRA_USER_ID, currentUserId);
+        Bundle args = getArguments();
+        mUserId = (args != null) ? args.getInt(EXTRA_USER_ID, currentUserId) : currentUserId;
         mUserAwareContext =
                 (currentUserId == mUserId)
                         ? context
@@ -83,12 +86,25 @@ public class LinuxTerminalDashboardFragment extends DashboardFragment {
         return list;
     }
 
-    public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.linux_terminal_settings) {
+    public static final LinuxTerminalSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
+            new LinuxTerminalSearchIndexProvider(R.xml.linux_terminal_settings);
 
-                @Override
-                protected boolean isPageSearchEnabled(Context context) {
-                    return DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context);
-                }
-            };
+    /** Search index provider for Linux terminal preference. */
+    public static class LinuxTerminalSearchIndexProvider extends BaseSearchIndexProvider {
+        public LinuxTerminalSearchIndexProvider(int xmlRes) {
+            super(xmlRes);
+        }
+
+        @Override
+        protected boolean isPageSearchEnabled(@NonNull Context context) {
+            return DevelopmentSettingsEnabler.isDevelopmentSettingsEnabled(context)
+                    && getPreferenceUtils().isAvailable(context);
+        }
+
+        @VisibleForTesting
+        @NonNull
+        LinuxTerminalPreferenceUtils getPreferenceUtils() {
+            return LinuxTerminalPreferenceUtils.getInstance();
+        }
+    }
 }
