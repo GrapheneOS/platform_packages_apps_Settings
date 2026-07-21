@@ -61,7 +61,7 @@ public class ShowAutoManagedSimPinViewModel extends AndroidViewModel {
                         getApplication().getMainExecutor(),
                         new OutcomeReceiver<>() {
                             @Override
-                            public void onResult(String result) {
+                            public void onResult(@NonNull String result) {
                                 mActionRequest.setValue(
                                         new SimPinViewModelEvent<>(
                                                 new ActionRequest.ShowGeneratedPin(result)));

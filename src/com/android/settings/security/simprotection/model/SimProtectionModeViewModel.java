@@ -57,6 +57,7 @@ import java.util.function.Consumer;
 public class SimProtectionModeViewModel extends AndroidViewModel {
     private static final String TAG = "SimProtectionModeVM";
 
+    @SuppressWarnings({"RequiresNullabilityAnnotation"})
     public enum ActiveFlow {
         NONE,
         ENABLING_MANUAL,
@@ -98,6 +99,16 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
     private int mSubId;
     private final AutoManagedSimPinHelper mHelper;
     private final TelephonyManager mTelephonyManager;
+
+    @SuppressWarnings({"RequiresNullabilityAnnotation"})
+    private enum ManualFlowState {
+        NONE,
+        ENTER_NEW_PIN,
+        CONFIRM_NEW_PIN
+    }
+
+    private ManualFlowState mManualFlowState = ManualFlowState.NONE;
+    @Nullable private String mNewPin;
 
     private final MutableLiveData<RoutedSimPinViewModelEvent<ActionRequest>> mUiActionRequest =
             new MutableLiveData<>();
@@ -158,6 +169,8 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
 
         mSubId = subId;
         mActiveFlow = ActiveFlow.ENABLING_MANUAL;
+        mManualFlowState = ManualFlowState.NONE;
+        mNewPin = null;
         if (mHelper.isPinAutoManagedForSubscription(mSubId)) {
             mUiActionRequest.setValue(
                     new RoutedSimPinViewModelEvent<>(
@@ -243,7 +256,10 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
     /** Responds to a successful biometric authentication from the UI layer. */
     public void handleAuthenticationSuccess() {
         if (mActiveFlow == ActiveFlow.ENABLING_MANUAL) {
-            unenrollFromAutomaticPinManagement();
+            mManualFlowState = ManualFlowState.ENTER_NEW_PIN;
+            mUiActionRequest.setValue(
+                    new RoutedSimPinViewModelEvent<>(
+                            mActiveFlow, new ActionRequest.ShowNewPinDialog()));
         }
     }
 
@@ -255,21 +271,81 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
     /** Handles the pin entered by the user. */
     public void handlePinEntered(@Nullable String pin) {
         if (!AutoManagedSimPinHelper.isPinValid(pin)) {
-            mUiActionRequest.setValue(
-                    new RoutedSimPinViewModelEvent<>(
-                            mActiveFlow, new ActionRequest.ShowInvalidPinFormatDialog()));
+            handleInvalidPinFormat();
             return;
         }
 
         checkNotNull(pin); // we know it's not null, it'd be invalid if it was
+
+        switch (mActiveFlow) {
+            case ENABLING_MANUAL -> handleManualFlowPinEntry(pin);
+            case ENABLING_AUTOMATIC -> handleAutomaticFlowPinEntry(pin);
+            default -> Log.w(TAG, "PIN entered but no flow is active");
+        }
+    }
+
+    private void handleInvalidPinFormat() {
         if (mActiveFlow == ActiveFlow.ENABLING_MANUAL) {
-            enableIccLock(pin);
-        } else if (mActiveFlow == ActiveFlow.ENABLING_AUTOMATIC) {
-            if (mHelper.isIccLockEnabled(mSubId)) {
-                disableIccLockAndEnroll(pin);
-            } else {
-                enrollToAutoPinManagement(pin);
+            switch (mManualFlowState) {
+                case ENTER_NEW_PIN -> {
+                    mUiActionRequest.setValue(
+                            new RoutedSimPinViewModelEvent<>(
+                                    mActiveFlow, new ActionRequest.ShowNewPinWithHintDialog()));
+                    return;
+                }
+                case CONFIRM_NEW_PIN -> {
+                    mUiActionRequest.setValue(
+                            new RoutedSimPinViewModelEvent<>(
+                                    mActiveFlow,
+                                    new ActionRequest.ShowConfirmNewPinWithHintDialog()));
+                    return;
+                }
+                case NONE -> {}
             }
+        }
+
+        mUiActionRequest.setValue(
+                new RoutedSimPinViewModelEvent<>(
+                        mActiveFlow, new ActionRequest.ShowInvalidPinFormatDialog()));
+    }
+
+    private void handleManualFlowPinEntry(@NonNull String pin) {
+        switch (mManualFlowState) {
+            case ENTER_NEW_PIN -> processNewPinEntry(pin);
+            case CONFIRM_NEW_PIN -> processConfirmPinEntry(pin);
+            default -> {
+                // Verifying the current PIN (e.g. from an incorrect PIN fallback)
+                enableIccLock(pin);
+            }
+        }
+    }
+
+    private void processNewPinEntry(@NonNull String pin) {
+        mNewPin = pin;
+        mManualFlowState = ManualFlowState.CONFIRM_NEW_PIN;
+        mUiActionRequest.setValue(
+                new RoutedSimPinViewModelEvent<>(
+                        mActiveFlow, new ActionRequest.ShowConfirmNewPinDialog()));
+    }
+
+    private void processConfirmPinEntry(@NonNull String pin) {
+        if (!pin.equals(mNewPin)) {
+            mUiActionRequest.setValue(
+                    new RoutedSimPinViewModelEvent<>(
+                            mActiveFlow,
+                            new ActionRequest.ShowConfirmNewPinAfterMismatchDialog()));
+            return;
+        }
+
+        mManualFlowState = ManualFlowState.NONE;
+        unenrollFromAutomaticPinManagement(pin);
+    }
+
+    private void handleAutomaticFlowPinEntry(@NonNull String pin) {
+        if (mHelper.isIccLockEnabled(mSubId)) {
+            disableIccLockAndEnroll(pin);
+        } else {
+            enrollToAutoPinManagement(pin);
         }
     }
 
@@ -280,29 +356,37 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
 
     private void failFlow() {
         ActiveFlow failedFlow = mActiveFlow;
-        mActiveFlow = ActiveFlow.NONE;
+        resetFlowState();
         mFlowResult.setValue(
-                new RoutedSimPinViewModelEvent<>(failedFlow, new FlowResult(failedFlow, false)));
+                new RoutedSimPinViewModelEvent<>(
+                        failedFlow, new FlowResult(failedFlow, false)));
     }
 
     private void finishFlow() {
         ActiveFlow completedFlow = mActiveFlow;
-        mActiveFlow = ActiveFlow.NONE;
+        resetFlowState();
         mFlowResult.setValue(
                 new RoutedSimPinViewModelEvent<>(
                         completedFlow, new FlowResult(completedFlow, true)));
     }
 
-    private void unenrollFromAutomaticPinManagement() {
+    private void resetFlowState() {
+        mActiveFlow = ActiveFlow.NONE;
+        mManualFlowState = ManualFlowState.NONE;
+        mNewPin = null;
+    }
+
+    private void unenrollFromAutomaticPinManagement(@NonNull String newPin) {
         mTelephonyManager
                 .createForSubscriptionId(mSubId)
                 .unenrollSimFromAutoPinManagement(
+                        newPin,
                         getApplication().getMainExecutor(),
                         new OutcomeReceiver<
                                 Void, TelephonyManager.SimAutoPinManagementException>() {
                             @Override
-                            public void onResult(Void result) {
-                                requestShowPinDialog();
+                            public void onResult(@Nullable Void result) {
+                                enableIccLock(newPin);
                             }
 
                             @Override
@@ -390,7 +474,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                         new OutcomeReceiver<
                                 String, TelephonyManager.SimAutoPinManagementException>() {
                             @Override
-                            public void onResult(String generatedPin) {
+                            public void onResult(@NonNull String generatedPin) {
                                 mUiActionRequest.setValue(
                                         new RoutedSimPinViewModelEvent<>(
                                                 mActiveFlow,
