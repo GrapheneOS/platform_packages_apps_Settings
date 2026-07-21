@@ -23,6 +23,7 @@ import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_U
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
@@ -76,17 +77,18 @@ public class ManualSimProtectionModePreferenceControllerTest
         when(mScreen.findPreference(PREFERENCE_KEY)).thenReturn(mPreference);
 
         Application app = (Application) mContext.getApplicationContext();
-        SimProtectionModeViewModel viewModel = new SimProtectionModeViewModel(
-                app, mAutoManagedSimPinHelper, mTelephonyManager);
+        SimProtectionModeViewModel viewModel =
+                new SimProtectionModeViewModel(app, mAutoManagedSimPinHelper, mTelephonyManager);
 
-        mParent.setViewModelProviderFactory(new ViewModelProvider.Factory() {
-            @NonNull
-            @Override
-            @SuppressWarnings("unchecked")
-            public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
-                return (T) viewModel;
-            }
-        });
+        mParent.setViewModelProviderFactory(
+                new ViewModelProvider.Factory() {
+                    @NonNull
+                    @Override
+                    @SuppressWarnings("unchecked")
+                    public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
+                        return (T) viewModel;
+                    }
+                });
 
         FragmentController.setupFragment(
                 mParent, FragmentActivity.class, /* containerViewId= */ 0, /* bundle= */ null);
@@ -94,6 +96,8 @@ public class ManualSimProtectionModePreferenceControllerTest
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(0))).thenReturn(SUBSCRIPTION_ID);
         when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
                 .thenReturn(true);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
 
         mController =
                 new ManualSimProtectionModePreferenceController(
@@ -178,25 +182,25 @@ public class ManualSimProtectionModePreferenceControllerTest
         // Enter new PIN
         Bundle newPinBundle = new Bundle();
         newPinBundle.putString(EnterSimPinDialogFragment.BUNDLE_KEY_PIN, "1234");
-        mParent.getChildFragmentManager().setFragmentResult(
-                mController.mRequestKey, newPinBundle);
+        mParent.getChildFragmentManager().setFragmentResult(mController.mRequestKey, newPinBundle);
 
         // Confirm new PIN (match)
         Bundle confirmPinBundle = new Bundle();
         confirmPinBundle.putString(EnterSimPinDialogFragment.BUNDLE_KEY_PIN, "1234");
-        mParent.getChildFragmentManager().setFragmentResult(
-                mController.mRequestKey, confirmPinBundle);
+        mParent.getChildFragmentManager()
+                .setFragmentResult(mController.mRequestKey, confirmPinBundle);
 
         // Verify unenrollment from auto SIM PIN management with the new PIN is called
         ArgumentCaptor<OutcomeReceiver<Void, TelephonyManager.SimAutoPinManagementException>>
                 unenrollCaptor = ArgumentCaptor.forClass(OutcomeReceiver.class);
-        verify(mTelephonyManager).unenrollSimFromAutoPinManagement(
-                eq("1234"), any(), unenrollCaptor.capture());
+        verify(mTelephonyManager)
+                .unenrollSimFromAutoPinManagement(eq("1234"), any(), unenrollCaptor.capture());
 
         // Capture unenroll success and mock setIccLockState callback value
         when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(true), eq(SUBSCRIPTION_ID)))
-                .thenReturn(Futures.immediateFuture(
-                        new PinResult(PinResult.PIN_RESULT_TYPE_SUCCESS, 3)));
+                .thenReturn(
+                        Futures.immediateFuture(
+                                new PinResult(PinResult.PIN_RESULT_TYPE_SUCCESS, 3)));
 
         // Call the success onResult
         unenrollCaptor.getValue().onResult(null);
@@ -222,17 +226,15 @@ public class ManualSimProtectionModePreferenceControllerTest
         // Enter new PIN
         Bundle newPinBundle = new Bundle();
         newPinBundle.putString(EnterSimPinDialogFragment.BUNDLE_KEY_PIN, "1234");
-        mParent.getChildFragmentManager().setFragmentResult(
-                mController.mRequestKey, newPinBundle);
+        mParent.getChildFragmentManager().setFragmentResult(mController.mRequestKey, newPinBundle);
 
         // Confirm new PIN (mismatch)
         Bundle confirmPinBundle = new Bundle();
         confirmPinBundle.putString(EnterSimPinDialogFragment.BUNDLE_KEY_PIN, "5678");
-        mParent.getChildFragmentManager().setFragmentResult(
-                mController.mRequestKey, confirmPinBundle);
+        mParent.getChildFragmentManager()
+                .setFragmentResult(mController.mRequestKey, confirmPinBundle);
 
         // Verify that unenrollSimFromAutoPinManagement is NOT called
-        verify(mTelephonyManager, never()).unenrollSimFromAutoPinManagement(
-                any(), any(), any());
+        verify(mTelephonyManager, never()).unenrollSimFromAutoPinManagement(any(), any(), any());
     }
 }

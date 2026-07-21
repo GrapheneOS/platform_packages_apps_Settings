@@ -37,6 +37,8 @@ import android.telephony.TelephonyManager;
 
 import com.android.settings.security.simprotection.model.ShowAutoManagedSimPinViewModel;
 
+import com.google.common.util.concurrent.Futures;
+
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -125,6 +127,8 @@ public class ShowAutoManagedSimPinControllerTest {
     public void showPinDialog_validSubId_triggersAuthenticationPromptAndSetsCorrectSubId() {
         ReflectionHelpers.setField(
                 mController, "mAutoManagedSimPinHelper", mAutoManagedSimPinHelper);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
         int newSubId = 5678;
         ArgumentCaptor<BiometricPrompt.AuthenticationCallback> callbackCaptor =
                 ArgumentCaptor.forClass(BiometricPrompt.AuthenticationCallback.class);

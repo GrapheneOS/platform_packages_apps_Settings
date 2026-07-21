@@ -418,6 +418,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
 
                     // Submit valid PIN
                     onView(withId(R.id.current_sim_pin))
@@ -498,6 +501,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("2 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                 });
     }
 
@@ -549,6 +555,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1234"));
@@ -582,6 +591,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withText(R.string.turn_off_manual_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1234"));
@@ -596,6 +608,61 @@ public class ProtectSimPrimaryScreenFragmentTest {
 
     @Test
     @EnableFlags({
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleState_disableManualPin_attemptsRemainingError_showsFallbackPinDialog() {
+        forceManualOnlyFlow();
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sIccLockAttemptsRemaining = -1;
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+                    assertManualOnlyToggle(fragment, /* expectedState= */ true);
+
+                    setManualOnlyToggle(fragment, /* newState= */ false);
+
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("attempts left")).inRoot(isDialog()).check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void toggleState_disableManualPin_modemThrowsException_showsFallbackPinDialog() {
+        forceManualOnlyFlow();
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sSupplyIccLockPinException =
+                new RuntimeException("Modem failed");
+
+        launchFragment(
+                fragment -> {
+                    assertToggleVisibility(
+                            fragment,
+                            /* expectMainToggle= */ false,
+                            /* expectManualOnlyToggle= */ true);
+                    assertManualOnlyToggle(fragment, /* expectedState= */ true);
+
+                    setManualOnlyToggle(fragment, /* newState= */ false);
+
+                    onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("attempts left")).inRoot(isDialog()).check(doesNotExist());
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleState_disableManualPin_wrongPin_showsIncorrectPinDialogHint() {
@@ -615,6 +682,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     setManualOnlyToggle(fragment, /* newState= */ false);
 
                     onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -694,6 +764,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     setManualOnlyToggle(fragment, /* newState= */ true);
 
                     onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("2 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -798,6 +871,9 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     setManualOnlyToggle(fragment, /* newState= */ true);
 
                     onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
 

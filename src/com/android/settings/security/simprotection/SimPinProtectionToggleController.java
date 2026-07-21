@@ -150,7 +150,8 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
 
         switch (request) {
             case ActionRequest.PromptBiometrics promptBiometrics -> showAuthenticationDialog();
-            case ActionRequest.ShowPinDialog showPinDialog -> handleShowPinDialogRequest();
+            case ActionRequest.ShowEnterCurrentPinDialog showPinDialog ->
+                    handleShowPinDialogRequest(showPinDialog.getAttemptsRemaining());
             case ActionRequest.ShowInvalidPinFormatDialog showInvalidPinFormatDialog ->
                     handleShowInvalidPinFormatDialogRequest();
             case ActionRequest.ShowIncorrectPinDialog incorrectPinReq ->
@@ -161,15 +162,17 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         }
     }
 
-    private void handleShowPinDialogRequest() {
-        if (mViewModel == null) {
+    private void handleShowPinDialogRequest(int attemptsRemaining) {
+        if (mViewModel == null || mRequestKey == null) {
             return;
         }
 
         EnterSimPinDialogFragment df =
                 isTurningOffManualFlow()
-                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff(mRequestKey)
-                        : EnterSimPinDialogFragment.newEnterCurrentPin(mRequestKey);
+                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff(
+                                attemptsRemaining, checkNotNull(mRequestKey))
+                        : EnterSimPinDialogFragment.newEnterCurrentPin(
+                                attemptsRemaining, checkNotNull(mRequestKey));
         showPinEntryDialog(df);
     }
 
@@ -195,9 +198,9 @@ public class SimPinProtectionToggleController extends TogglePreferenceController
         String requestKey = checkNotNull(mRequestKey);
         EnterSimPinDialogFragment df =
                 isTurningOffManualFlow()
-                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOff(
+                        ? EnterSimPinDialogFragment.newEnterCurrentPinToTurnOffAfterMismatch(
                                 attemptsRemaining, requestKey)
-                        : EnterSimPinDialogFragment.newEnterCurrentPin(
+                        : EnterSimPinDialogFragment.newEnterCurrentPinAfterMismatch(
                                 attemptsRemaining, requestKey);
 
         showPinEntryDialog(df);

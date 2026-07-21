@@ -83,11 +83,6 @@ public class AutomaticSimProtectionModePreferenceController
     }
 
     @Override
-    protected EnterSimPinDialogFragment getEnterCurrentPinDialog(String requestKey) {
-        return EnterSimPinDialogFragment.newEnterCurrentPinToAutomatic(requestKey);
-    }
-
-    @Override
     protected EnterSimPinDialogFragment getEnterCurrentPinWithHintDialog(String requestKey) {
         return EnterSimPinDialogFragment.newEnterCurrentPinToAutomaticWithHint(requestKey);
     }
@@ -96,6 +91,13 @@ public class AutomaticSimProtectionModePreferenceController
     protected EnterSimPinDialogFragment getEnterCurrentPinDialog(
             int attemptsRemaining, String requestKey) {
         return EnterSimPinDialogFragment.newEnterCurrentPinToAutomatic(
+                attemptsRemaining, requestKey);
+    }
+
+    @Override
+    protected EnterSimPinDialogFragment getEnterCurrentPinDialogAfterMismatch(
+            int attemptsRemaining, String requestKey) {
+        return EnterSimPinDialogFragment.newEnterCurrentPinToAutomaticAfterMismatch(
                 attemptsRemaining, requestKey);
     }
 

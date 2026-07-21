@@ -3732,6 +3732,20 @@
     </string>
     <!-- Accessibility hint - tell the user they should be entering their SIM card PIN. [CHAR LIMIT=NONE] -->
     <string name="enter_current_sim_pin_hint">Enter your SIM PIN</string>
+
+    <!-- Message shown to the user indicating how many attempts they have left to correctly enter their SIM PIN before the SIM card locks. [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_attempts_left">{count, plural,
+        =1 {# attempt left}
+        other {# attempts left}
+        }
+    </string>
+    <!-- Message shown to the user prompting entering SIM PIN, with attempts left. [CHAR LIMIT=NONE] -->
+    <string name="enter_sim_pin_to_continue_attempts_left">{count, plural,
+        =1 {Enter your SIM PIN to continue (# attempt left).}
+        other {Enter your SIM PIN to continue (# attempts left).}
+        }
+    </string>
+
     <!-- Accessibility hint - tell the user they should be entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
     <string name="enter_new_sim_pin_hint">Enter your new SIM PIN</string>
     <!-- Accessibility hint - tell the user they should be re-entering a new SIM card PIN. [CHAR LIMIT=NONE] -->

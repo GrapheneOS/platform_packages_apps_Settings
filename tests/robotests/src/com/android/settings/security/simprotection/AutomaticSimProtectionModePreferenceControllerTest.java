@@ -42,7 +42,10 @@ import androidx.preference.PreferenceScreen;
 import com.android.settings.R;
 import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
+import com.android.settingslib.utils.StringUtil;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
+
+import com.google.common.util.concurrent.Futures;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -81,17 +84,18 @@ public class AutomaticSimProtectionModePreferenceControllerTest
         when(mScreen.findPreference(PREFERENCE_KEY)).thenReturn(mPreference);
 
         Application app = (Application) mContext.getApplicationContext();
-        SimProtectionModeViewModel viewModel = new SimProtectionModeViewModel(
-                app, mAutoManagedSimPinHelper, mTelephonyManager);
+        SimProtectionModeViewModel viewModel =
+                new SimProtectionModeViewModel(app, mAutoManagedSimPinHelper, mTelephonyManager);
 
-        parent.setViewModelProviderFactory(new ViewModelProvider.Factory() {
-            @NonNull
-            @Override
-            @SuppressWarnings("unchecked")
-            public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
-                return (T) viewModel;
-            }
-        });
+        parent.setViewModelProviderFactory(
+                new ViewModelProvider.Factory() {
+                    @NonNull
+                    @Override
+                    @SuppressWarnings("unchecked")
+                    public <T extends ViewModel> T create(@NonNull Class<T> modelClass) {
+                        return (T) viewModel;
+                    }
+                });
 
         FragmentController.setupFragment(
                 parent, FragmentActivity.class, /* containerViewId= */ 0, /* bundle= */ null);
@@ -100,6 +104,8 @@ public class AutomaticSimProtectionModePreferenceControllerTest
         when(mAutoManagedSimPinHelper.isAutoPinAllowed(SUBSCRIPTION_ID)).thenReturn(true);
         when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
                 .thenReturn(true);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
 
         mController =
                 new AutomaticSimProtectionModePreferenceController(
@@ -175,8 +181,7 @@ public class AutomaticSimProtectionModePreferenceControllerTest
                 .thenReturn(false);
 
         mController.onRadioButtonClicked(null);
-        verify(mAutoManagedSimPinHelper)
-                .getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
+        verify(mAutoManagedSimPinHelper).getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
     }
 
     @Test
@@ -197,8 +202,8 @@ public class AutomaticSimProtectionModePreferenceControllerTest
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
         assertThat(shadowDialog.getMessage().toString())
                 .isEqualTo(
-                        mContext.getResources()
-                                .getString(R.string.enter_sim_pin_to_continue_message));
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.enter_sim_pin_to_continue_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources()
