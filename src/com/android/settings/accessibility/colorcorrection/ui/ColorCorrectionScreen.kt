@@ -211,8 +211,12 @@ class ColorCorrectionScreen :
      * correction filter to show the original colors in the preview. This method freezes the display
      * state of dependent preferences to prevent them from flashing or hiding during this
      * comparison.
+     *
+     * @param peeking requested peeking state (`true` to start peeking, `false` to end peeking)
+     * @return the resulting active peeking state (`true` if peeking is active after this call,
+     *   `false` if peeking is inactive or was rejected)
      */
-    fun setPeeking(context: Context, peeking: Boolean) {
+    fun setPeeking(context: Context, peeking: Boolean): Boolean {
         if (peeking) {
             val isEnabled = SettingsSecureStore.get(context).getBoolean(SETTING_KEY) == true
             if (isEnabled) {
@@ -225,7 +229,9 @@ class ColorCorrectionScreen :
                 // implicitly supports peeking because the main switch state is frozen to true here.
                 mainSwitchPreference?.isPeeking = true
                 intensityPreference?.isPeeking = true
+                return true
             }
+            return false
         } else {
             this.isPeeking = false
             if (enabledBeforePeeking) {
@@ -234,6 +240,7 @@ class ColorCorrectionScreen :
             }
             mainSwitchPreference?.isPeeking = false
             intensityPreference?.isPeeking = false
+            return false
         }
     }
 
