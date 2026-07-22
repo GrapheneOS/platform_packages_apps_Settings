@@ -953,7 +953,6 @@
     <!-- App Functions State Sources purposes -->
     <string name="app_version_purpose" translatable="false">The version name of the application</string>
     <string name="app_package_purpose" translatable="false">The package name of the application</string>
-    <string name="battery_saver_reminders_purpose" translatable="false">Whether or not Battery Saver reminders are enabled</string>
     <string name="lock_screen_notification_global_pref_purpose" translatable="false">Whether notifications are shown on the lock screen</string>
     <string name="has_managed_profile_purpose" translatable="false">Whether the device has a managed profile</string>
     <string name="media_output_purpose" translatable="false">The current media output device</string>
