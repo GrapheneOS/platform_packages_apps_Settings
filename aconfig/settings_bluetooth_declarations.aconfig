@@ -114,3 +114,13 @@ flag {
       purpose: PURPOSE_BUGFIX
   }
 }
+
+flag {
+  name: "enable_le_audio_sharing_discovery_first"
+  namespace: "bluetooth"
+  description: "Gates whether to scan and show nearby Auracast streams even without connected LE Audio device."
+  bug: "534418794"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+  }
+}
