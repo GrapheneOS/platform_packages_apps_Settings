@@ -28,7 +28,6 @@ import static java.util.stream.Collectors.toMap;
 
 import android.app.settings.SettingsEnums;
 import android.bluetooth.BluetoothAdapter;
-import android.bluetooth.BluetoothManager;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
@@ -48,12 +47,14 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.settings.R;
-import com.android.settings.flags.Flags;
+import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment;
 import com.android.settings.bluetooth.Utils;
 import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment;
 import com.android.settings.connecteddevice.audiosharing.AudioSharingUtils;
 import com.android.settings.core.BasePreferenceController;
 import com.android.settings.core.SubSettingLauncher;
+import com.android.settings.flags.Flags;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.bluetooth.BluetoothCallback;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
@@ -839,9 +840,12 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                         mContext.getString(R.string.audio_streams_dialog_no_le_device_button))
                 .setRightButtonOnClickListener(
                         dialog -> {
+                            String destination =
+                                    DesktopSettingsUtils.isTopLevelBluetoothEnabled()
+                                            ? TopLevelBluetoothDashboardFragment.class.getName()
+                                            : ConnectedDeviceDashboardFragment.class.getName();
                             new SubSettingLauncher(mContext)
-                                    .setDestination(
-                                            ConnectedDeviceDashboardFragment.class.getName())
+                                    .setDestination(destination)
                                     .setSourceMetricsCategory(
                                             SettingsEnums.DIALOG_AUDIO_STREAM_MAIN_NO_LE_DEVICE)
                                     .launch();
