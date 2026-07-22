@@ -32,6 +32,8 @@ import android.hardware.biometrics.BiometricEnrollmentStatus
 import android.hardware.biometrics.BiometricManager
 import android.hardware.biometrics.BiometricPrompt
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.os.UserHandle
 import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
@@ -89,6 +91,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.ArgumentCaptor
 import org.mockito.ArgumentMatchers.any
+import org.mockito.ArgumentMatchers.anyBoolean
 import org.mockito.ArgumentMatchers.anyInt
 import org.mockito.Mock
 import org.mockito.Mockito.atLeastOnce
@@ -129,9 +132,22 @@ class AppLockFragmentTest {
 
     @Before
     fun setUp() {
-        // Reset ApplicationsState singleton to avoid using a stale instance from previous tests,
-        // similar to RecentAppStatsMixinTest.
-        ReflectionHelpers.setStaticField(ApplicationsState::class.java, "sInstance", null)
+        val mockApplicationsState = mock(ApplicationsState::class.java)
+        val mockSession = mock(ApplicationsState.Session::class.java)
+        whenever(mockApplicationsState.newSession(any(), any())).thenAnswer { invocation ->
+            val callbacks = invocation.getArgument<ApplicationsState.Callbacks>(0)
+            whenever(mockSession.rebuild(any(), any(), anyBoolean())).thenAnswer {
+                callbacks.onRebuildComplete(ArrayList())
+                null
+            }
+            Handler(Looper.getMainLooper()).post { callbacks.onLoadEntriesCompleted() }
+            mockSession
+        }
+        ReflectionHelpers.setStaticField(
+            ApplicationsState::class.java,
+            /* fieldName= */ "sInstance",
+            mockApplicationsState,
+        )
 
         ShadowUtils.reset()
         closeable = MockitoAnnotations.openMocks(this)
@@ -164,6 +180,11 @@ class AppLockFragmentTest {
 
     @After
     fun tearDown() {
+        ReflectionHelpers.setStaticField(
+            ApplicationsState::class.java,
+            /* fieldName= */ "sInstance",
+            null,
+        )
         ShadowUtils.reset()
         ShadowAppLockAuthHelper.reset()
         AppLockAuthTracker.resetForTesting()
@@ -1222,6 +1243,38 @@ class AppLockFragmentTest {
         scenario.close()
     }
 
+    @Test
+    fun launch_deviceSecure_appListNotLoaded_showsLoadingSpinner() {
+        shadowKeyguardManager.setIsDeviceSecure(UserHandle.myUserId(), /* secure= */ true)
+
+        // Custom mock setup for this test: we do NOT call onLoadEntriesCompleted immediately,
+        // so the app list remains in loading state.
+        val mockApplicationsState = mock(ApplicationsState::class.java)
+        val mockSession = mock(ApplicationsState.Session::class.java)
+        whenever(mockApplicationsState.newSession(any(), any())).thenReturn(mockSession)
+        ReflectionHelpers.setStaticField(
+            ApplicationsState::class.java,
+            /* fieldName= */ "sInstance",
+            mockApplicationsState,
+        )
+
+        val args = Bundle().apply { putBoolean(AppLockFragment.KEY_PRE_AUTHED, /* value= */ true) }
+        val scenario =
+            launchFragmentInContainer<AppLockFragment>(
+                fragmentArgs = args,
+                themeResId = R.style.Theme_Settings,
+            )
+        scenario.onFragment { fragment ->
+            ShadowLooper.idleMainLooper()
+            val loadingContainer = fragment.view?.findViewById<View>(R.id.loading_container)
+            val recyclerView = fragment.view?.findViewById<View>(R.id.recycler_view)
+
+            assertThat(loadingContainer?.visibility).isEqualTo(View.VISIBLE)
+            assertThat(recyclerView?.visibility).isEqualTo(View.INVISIBLE)
+        }
+        scenario.close()
+    }
+
     private fun AppLockFragment.findBanner(): BannerMessagePreference? {
         return preferenceScreen.findPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
     }
@@ -1235,6 +1288,10 @@ class AppLockFragmentTest {
             return
         }
         assertThat(banner.isVisible).isTrue()
+
+        scrollToPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
+        ShadowLooper.idleMainLooper()
+
         assertThat(banner.title)
             .isEqualTo(application.getString(R.string.app_lock_missing_lskf_banner_title))
 
@@ -1263,6 +1320,10 @@ class AppLockFragmentTest {
             return
         }
         assertThat(banner.isVisible).isTrue()
+
+        scrollToPreference(AppLockFragment.KEY_APP_LOCK_BANNER)
+        ShadowLooper.idleMainLooper()
+
         assertThat(banner.title)
             .isEqualTo(application.getString(R.string.app_lock_promote_biometrics_banner_title))
 

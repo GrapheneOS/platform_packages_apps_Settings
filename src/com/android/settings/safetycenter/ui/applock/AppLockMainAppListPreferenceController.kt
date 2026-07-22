@@ -26,6 +26,7 @@ import android.os.Build
 import android.util.Log
 import androidx.activity.result.ActivityResultLauncher
 import androidx.annotation.MainThread
+import androidx.annotation.VisibleForTesting
 import androidx.annotation.WorkerThread
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
@@ -47,6 +48,7 @@ import com.android.settingslib.applications.ApplicationsState
 import com.android.settingslib.utils.StringUtil
 import com.android.settingslib.utils.ThreadUtils
 import com.android.settingslib.widget.ZeroStatePreference
+import java.util.concurrent.CompletableFuture
 import java.util.concurrent.Executor
 
 /**
@@ -92,6 +94,7 @@ constructor(
     private val appPreferences = mutableMapOf<String, SwitchPreferenceCompat>()
     private val supportedAppFilter = AppLockSupportedAppFilter()
     private val enabledAndAlphaComparator = AppLockEnabledAndAlphaComparator()
+    private var recentsUsageMapFuture: CompletableFuture<Map<String, Long>>? = null
 
     internal var packageMonitor: PackageMonitor? = null
     private val sessionCallbacks = AppSessionCallbacks()
@@ -110,6 +113,22 @@ constructor(
     private val displayedApps = mutableListOf<ApplicationsState.AppEntry>()
     internal var pendingAppLockEnablement: PendingAppLockEnablement? = null
     internal var initialPackageOrder: List<String>? = null
+
+    /**
+     * Whether the app list has completed its initial load. The setter is private to ensure this
+     * state is only modified internally by the controller.
+     */
+    var isLoaded = false
+        private set
+
+    /** Listener to monitor the loading state of the app list. */
+    interface Listener {
+        /** Called when the app list is loaded and ready to be displayed. */
+        fun onAppListLoaded()
+    }
+
+    /** Listener for app list loading events. */
+    var listener: Listener? = null
 
     override fun getAvailabilityStatus(): Int = AVAILABLE_UNSEARCHABLE
 
@@ -154,6 +173,8 @@ constructor(
                 val isChangingConfig = activity?.isChangingConfigurations ?: false
                 if (!isChangingConfig) {
                     synchronized(displayedApps) { displayedApps.clear() }
+                    isLoaded = false
+                    recentsUsageMapFuture = null
                 }
             }
             Lifecycle.Event.ON_DESTROY -> {
@@ -238,6 +259,9 @@ constructor(
         if (session == null) {
             session = applicationsState.newSession(sessionCallbacks, lifecycleOwner.lifecycle)
         }
+        if (recentsUsageMapFuture == null) {
+            recentsUsageMapFuture = fetchRecentsUsageMapFuture()
+        }
     }
 
     private fun unregisterPackageMonitor() {
@@ -261,7 +285,36 @@ constructor(
             logDebug("refreshUi: device is insecure, skipping rebuild")
             return
         }
-        session?.rebuild(supportedAppFilter, enabledAndAlphaComparator, /* foreground= */ false)
+        val future = recentsUsageMapFuture
+        if (future != null && !future.isDone) {
+            future
+                .exceptionally { throwable ->
+                    Log.e(TAG, "Failed to load recent app stats", throwable)
+                    emptyMap()
+                }
+                .thenAcceptAsync(
+                    { map ->
+                        enabledAndAlphaComparator.recentsUsageMap = map
+                        session?.rebuild(
+                            supportedAppFilter,
+                            enabledAndAlphaComparator,
+                            /* foreground= */ false,
+                        )
+                    },
+                    backgroundExecutor,
+                )
+        } else {
+            if (future != null) {
+                enabledAndAlphaComparator.recentsUsageMap =
+                    try {
+                        future.getNow(emptyMap())
+                    } catch (e: Exception) {
+                        Log.e(TAG, "Failed to get recent app stats", e)
+                        emptyMap()
+                    }
+            }
+            session?.rebuild(supportedAppFilter, enabledAndAlphaComparator, /* foreground= */ false)
+        }
     }
 
     @WorkerThread
@@ -278,10 +331,7 @@ constructor(
         val restoredOrder = initialPackageOrder
         if (restoredOrder != null && apps.isNotEmpty()) {
             val appsByPackageName = apps.associateBy { it.info?.packageName }
-            val restoredApps =
-                restoredOrder
-                    .mapNotNull { appsByPackageName[it] }
-                    .filter { it.info?.isAppLockSupported == true }
+            val restoredApps = restoredOrder.mapNotNull { appsByPackageName[it] }
             if (restoredApps.isNotEmpty()) {
                 synchronized(displayedApps) {
                     displayedApps.clear()
@@ -293,24 +343,7 @@ constructor(
             initialPackageOrder = null
         }
 
-        // Step 1: Load recently used apps stats to build a usage map
-        val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
-        recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
-        val recentsUsageMap =
-            recentAppStatsMixin.recentApps.associate {
-                it.mUsageStats.packageName to it.mUsageStats.lastTimeUsed
-            }
-
-        // Step 2: Filter for supported apps, sort them, and take the top SHOW_APP_COUNT
-        val sortedApps =
-            apps
-                .filter { it.info?.isAppLockSupported == true }
-                .sortedWith(
-                    compareByDescending<ApplicationsState.AppEntry> { it.info.isAppLockEnabled }
-                        .thenByDescending { recentsUsageMap[it.info.packageName] ?: 0L }
-                        .then(ApplicationsState.ALPHA_COMPARATOR)
-                )
-                .take(SHOW_APP_COUNT)
+        val sortedApps = apps.take(SHOW_APP_COUNT)
 
         synchronized(displayedApps) {
             displayedApps.clear()
@@ -365,6 +398,8 @@ constructor(
         val isEmpty = appsList.isEmpty()
         zeroStatePref?.isVisible = isEmpty
         appsCategory?.isVisible = !isEmpty
+        isLoaded = true
+        listener?.onAppListLoaded()
     }
 
     @MainThread
@@ -571,17 +606,25 @@ constructor(
      * them alphabetically by their label.
      */
     private class AppLockEnabledAndAlphaComparator : Comparator<ApplicationsState.AppEntry> {
+        @Volatile var recentsUsageMap: Map<String, Long> = emptyMap()
+
         override fun compare(
             app1: ApplicationsState.AppEntry,
             app2: ApplicationsState.AppEntry,
         ): Int {
             val enabled1 = app1.info?.isAppLockEnabled ?: false
             val enabled2 = app2.info?.isAppLockEnabled ?: false
-            return if (enabled1 != enabled2) {
-                if (enabled1) -1 else 1
-            } else {
-                ApplicationsState.ALPHA_COMPARATOR.compare(app1, app2)
+            if (enabled1 != enabled2) {
+                return if (enabled1) -1 else 1
             }
+
+            val lastTimeUsed1 = recentsUsageMap[app1.info?.packageName] ?: 0L
+            val lastTimeUsed2 = recentsUsageMap[app2.info?.packageName] ?: 0L
+            if (lastTimeUsed1 != lastTimeUsed2) {
+                return if (lastTimeUsed1 > lastTimeUsed2) -1 else 1
+            }
+
+            return ApplicationsState.ALPHA_COMPARATOR.compare(app1, app2)
         }
     }
 
@@ -630,6 +673,24 @@ constructor(
         override fun onPackageListChanged() {
             synchronized(displayedApps) { displayedApps.clear() }
         }
+    }
+
+    private fun fetchRecentsUsageMapFuture(): CompletableFuture<Map<String, Long>> {
+        return CompletableFuture.supplyAsync(
+            {
+                val recentAppStatsMixin = RecentAppStatsWithAppLockMixin(mContext, SHOW_APP_COUNT)
+                recentAppStatsMixin.loadDisplayableRecentApps(SHOW_APP_COUNT)
+                recentAppStatsMixin.recentApps.associate {
+                    it.mUsageStats.packageName to it.mUsageStats.lastTimeUsed
+                }
+            },
+            backgroundExecutor,
+        )
+    }
+
+    @VisibleForTesting
+    fun reloadRecentsUsageStats() {
+        recentsUsageMapFuture = fetchRecentsUsageMapFuture()
     }
 
     private fun getAppLockPreferenceKey(packageName: String): String {
