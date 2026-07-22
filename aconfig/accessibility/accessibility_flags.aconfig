@@ -108,14 +108,3 @@ flag {
         purpose: PURPOSE_BUGFIX
     }
 }
-
-flag {
-    name: "sync_vibrate_when_ringing_setting"
-    namespace: "accessibility"
-    description: "Syncs the new ring vibration intensity with the legacy vibrate when ringing setting"
-    bug: "510991479"
-    metadata {
-        purpose: PURPOSE_BUGFIX
-    }
-}
-
