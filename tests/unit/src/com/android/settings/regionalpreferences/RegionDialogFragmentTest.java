@@ -77,7 +77,7 @@ public class RegionDialogFragmentTest {
                 mRegionDialogFragment.getRegionDialogController(mContext, mRegionDialogFragment);
         Bundle arguments = mRegionDialogFragment.getArguments();
         LocaleStore.LocaleInfo localeInfo =
-                (LocaleStore.LocaleInfo) arguments.getSerializable(ARG_TARGET_LOCALE);
+                arguments.getSerializable(ARG_TARGET_LOCALE, LocaleStore.LocaleInfo.class);
 
         updateSelectedLocale(localeInfo.getLocale());
         String resultForDefaultLocale = Locale.getDefault().toLanguageTag();
@@ -98,7 +98,7 @@ public class RegionDialogFragmentTest {
                 mRegionDialogFragment.getRegionDialogController(mContext, mRegionDialogFragment);
         Bundle arguments = mRegionDialogFragment.getArguments();
         LocaleStore.LocaleInfo localeInfo =
-                (LocaleStore.LocaleInfo) arguments.getSerializable(ARG_TARGET_LOCALE);
+                arguments.getSerializable(ARG_TARGET_LOCALE, LocaleStore.LocaleInfo.class);
 
         updateSelectedLocale(localeInfo.getLocale());
         String resultForDefaultLocale = Locale.getDefault().toLanguageTag();

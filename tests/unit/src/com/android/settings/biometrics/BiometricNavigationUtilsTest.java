@@ -294,7 +294,8 @@ public class BiometricNavigationUtilsTest {
     private void assertBlockedByAdminDialogIntent(Intent intent) {
         assertThat(intent.getAction()).isEqualTo(Settings.ACTION_SHOW_ADMIN_SUPPORT_DETAILS);
         assertThat(
-                (ComponentName) intent.getParcelableExtra(DevicePolicyManager.EXTRA_DEVICE_ADMIN))
+                intent.getParcelableExtra(
+                        DevicePolicyManager.EXTRA_DEVICE_ADMIN, ComponentName.class))
                 .isEqualTo(COMPONENT_NAME);
     }
 
@@ -302,8 +303,8 @@ public class BiometricNavigationUtilsTest {
             EnforcingAdmin enforcingAdmin) {
         assertThat(intent.getAction()).isEqualTo(Settings.ACTION_SHOW_ADMIN_SUPPORT_DETAILS);
         assertThat(
-                (EnforcingAdmin) intent.getParcelableExtra(
-                        DevicePolicyManager.EXTRA_ENFORCING_ADMIN))
+                intent.getParcelableExtra(
+                        DevicePolicyManager.EXTRA_ENFORCING_ADMIN, EnforcingAdmin.class))
                 .isEqualTo(enforcingAdmin);
         assertThat(intent.getStringExtra(DevicePolicyManager.EXTRA_RESTRICTION))
                 .isEqualTo(UserManager.DISALLOW_BIOMETRIC);
