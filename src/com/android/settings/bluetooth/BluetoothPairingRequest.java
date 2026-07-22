@@ -27,6 +27,7 @@ import android.text.TextUtils;
 import android.util.Log;
 
 import com.android.settingslib.bluetooth.BluetoothUtils;
+import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 
 /**
@@ -64,6 +65,12 @@ public final class BluetoothPairingRequest extends BroadcastReceiver {
                     + mBluetoothManager.getCachedDeviceManager().isOngoingPairByCsip(device)
                     + " isLateBonding="
                     + mBluetoothManager.getCachedDeviceManager().isLateBonding(device));
+
+            CachedBluetoothDevice cachedDevice =
+                    mBluetoothManager.getCachedDeviceManager().findDevice(device);
+            if (cachedDevice != null) {
+                cachedDevice.setPairingVariant(pairingVariant);
+            }
 
             if (pairingContext == BluetoothDevice.PAIRING_CONTEXT_REPAIRING
                     && BluetoothUtils.isExclusivelyManagedBluetoothDevice(context, device)) {
