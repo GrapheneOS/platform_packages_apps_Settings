@@ -34,7 +34,6 @@ import com.android.settings.appfunctions.stateprovidersources.NotificationsState
 import com.android.settings.appfunctions.stateprovidersources.RecentAppsStateSource
 import com.android.settings.appfunctions.stateprovidersources.ScreenTimeoutStateSource
 import com.android.settings.appfunctions.stateprovidersources.SharedDeviceStateData
-import com.android.settings.appfunctions.stateprovidersources.ZenModesStateSource
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.async
@@ -65,7 +64,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
             NotificationsStateSource(),
             RecentAppsStateSource(),
             ScreenTimeoutStateSource(),
-            ZenModesStateSource(),
             AppsStateSource(),
             // Add other sources instances here
         )
