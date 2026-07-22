@@ -32,6 +32,10 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.TextView;
 
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
+import android.platform.test.flag.junit.SetFlagsRule;
+
 import androidx.appcompat.app.AlertDialog;
 import androidx.preference.Preference;
 import androidx.test.core.app.ApplicationProvider;
@@ -60,6 +64,7 @@ import org.robolectric.shadows.ShadowLooper;
         })
 public class SyncedStateTest {
     @Rule public final MockitoRule mMockitoRule = MockitoJUnit.rule();
+    @Rule public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
     private static final String INVALID_PASSWORD = "PAS";
     private static final String VALID_PASSWORD = "PASSWORD";
     private static final String ENCRYPTED_METADATA =
@@ -106,6 +111,7 @@ public class SyncedStateTest {
     }
 
     @Test
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
     public void testGetOnClickListener_isNotEncrypted_handleSourceAddRequest() {
         Preference.OnPreferenceClickListener listener =
                 mInstance.getOnClickListener(mMockController);
@@ -117,6 +123,38 @@ public class SyncedStateTest {
         AlertDialog dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
         assertThat(dialog).isNull();
         verify(mMockController).handleSourceAddRequest(mMockPreference, mMockMetadata);
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
+    public void testGetOnClickListener_flagEnabled_hasConnectedDevice_handleSourceAddRequest() {
+        Preference.OnPreferenceClickListener listener =
+                mInstance.getOnClickListener(mMockController);
+        when(mMockPreference.getAudioStreamMetadata()).thenReturn(mMockMetadata);
+        when(mMockController.hasLeAudioDeviceConnected()).thenReturn(true);
+
+        listener.onPreferenceClick(mMockPreference);
+        shadowMainLooper().idle();
+
+        AlertDialog dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
+        assertThat(dialog).isNull();
+        verify(mMockController).handleSourceAddRequest(mMockPreference, mMockMetadata);
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
+    public void testGetOnClickListener_flagEnabled_noConnectedDevice_showNoLeAudioDeviceDialog() {
+        Preference.OnPreferenceClickListener listener =
+                mInstance.getOnClickListener(mMockController);
+        when(mMockPreference.getAudioStreamMetadata()).thenReturn(mMockMetadata);
+        when(mMockController.hasLeAudioDeviceConnected()).thenReturn(false);
+
+        listener.onPreferenceClick(mMockPreference);
+        shadowMainLooper().idle();
+
+        AlertDialog dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
+        assertThat(dialog).isNull();
+        verify(mMockController).showNoLeAudioDeviceDialog();
     }
 
     @Test
