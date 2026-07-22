@@ -382,6 +382,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_screen_timeout",
+      "purpose": "Allows users to configure how long the screen stays on before automatically turning off, including options for time-based intervals and intelligent features that monitor usage or attention.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_screensaver",
       "purpose": "Allows users to manage the device's screensaver (Dream) settings, including when the screensaver is shown, what content is displayed, and low-light mode options.",
       "parameters": [],

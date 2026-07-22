@@ -133,6 +133,7 @@ import com.android.settings.display.HdrBrightnessApiScreen
 import com.android.settings.display.NightDisplayApiScreen
 import com.android.settings.display.NightDisplayScreen
 import com.android.settings.display.ScreenResolutionApiScreen
+import com.android.settings.display.ScreenTimeoutApiScreen
 import com.android.settings.display.ScreenTimeoutScreen
 import com.android.settings.display.SmartAutoRotateApiScreen
 import com.android.settings.display.darkmode.DarkModeApiFirstScreen
@@ -458,6 +459,7 @@ private fun getCatalystScreenConfigs() =
             appFunctionTypes = setOf(DeviceStateAppFunctionType.GET_BATTERY),
         ),
         PerScreenCatalystConfig(enabled = true, screenKey = ScreenTimeoutScreen.KEY),
+        PerScreenCatalystConfig(enabled = true, screenKey = ScreenTimeoutApiScreen.KEY),
         PerScreenCatalystConfig(
             enabled = true,
             screenKey = SoundScreen.KEY,
