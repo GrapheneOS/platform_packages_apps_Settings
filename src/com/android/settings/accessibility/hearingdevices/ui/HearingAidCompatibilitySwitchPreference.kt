@@ -16,19 +16,22 @@
 
 package com.android.settings.accessibility.hearingdevices.ui
 
+import android.app.Dialog
+import android.app.settings.SettingsEnums
 import android.content.Context
+import android.os.Bundle
 import android.provider.Settings
 import android.telephony.TelephonyManager
 import android.text.TextUtils
+import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.FragmentManager
 import androidx.preference.Preference
 import com.android.settings.R
-import com.android.settings.accessibility.HearingAidCompatibilityPreferenceController.HacDisclaimerDialog
 import com.android.settings.accessibility.hearingdevices.data.HearingAidCompatibilityDataStore
+import com.android.settings.core.instrumentation.InstrumentedDialogFragment
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
-import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceMetadata
@@ -37,6 +40,7 @@ import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.SwitchPreference
 import com.android.settingslib.metadata.WarningInfo
+import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.preference.SwitchPreferenceBinding
 
 class HearingAidCompatibilitySwitchPreference(private val context: Context) :
@@ -99,8 +103,7 @@ class HearingAidCompatibilitySwitchPreference(private val context: Context) :
         preference.onPreferenceChangeListener = this
     }
 
-    override val availabilityDescription =
-        "The device must support hearing aid compatibility."
+    override val availabilityDescription = "The device must support hearing aid compatibility."
 
     override fun getAvailabilityStability() = PreconditionStability.STABLE_UNTIL_APK_UPDATE
 
@@ -121,5 +124,24 @@ class HearingAidCompatibilitySwitchPreference(private val context: Context) :
 
     companion object {
         const val KEY = Settings.System.HEARING_AID_COMPATIBILITY
+    }
+
+    class HacDisclaimerDialog : InstrumentedDialogFragment() {
+        override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+            return AlertDialog.Builder(requireActivity())
+                .setMessage(R.string.hac_disclaimer_message)
+                .setPositiveButton(android.R.string.ok, null)
+                .create()
+        }
+
+        override fun getMetricsCategory(): Int {
+            return SettingsEnums.DIALOG_HAC_DISCLAIMER
+        }
+
+        companion object {
+            fun newInstance(): HacDisclaimerDialog {
+                return HacDisclaimerDialog()
+            }
+        }
     }
 }
