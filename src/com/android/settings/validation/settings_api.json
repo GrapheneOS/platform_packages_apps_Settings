@@ -3384,7 +3384,7 @@
     },
     {
       "screenKey": "api_sound_screen",
-      "prefKey": "prf_media_output",
+      "prefKey": "prf_media_output_data",
       "type": "AnyString",
       "purpose": "The current media output device",
       "parameters": [],
