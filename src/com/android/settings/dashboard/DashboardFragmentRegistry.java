@@ -25,6 +25,7 @@ import com.android.settings.accounts.AccountDetailDashboardFragment;
 import com.android.settings.applications.AppDashboardFragment;
 import com.android.settings.applications.specialaccess.SpecialAccessSettings;
 import com.android.settings.backup.AccountsAndBackupDashboardFragment;
+import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment;
 import com.android.settings.communal.CommunalDashboardFragment;
 import com.android.settings.connecteddevice.AdvancedConnectedDeviceDashboardFragment;
 import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment;
@@ -57,6 +58,7 @@ import com.android.settings.security.SecuritySettings;
 import com.android.settings.sound.MediaControlsSettings;
 import com.android.settings.supervision.SupervisionDashboardFragment;
 import com.android.settings.system.SystemDashboardFragment;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settingslib.drawer.CategoryKey;
 
 import java.util.Map;
@@ -86,6 +88,10 @@ public class DashboardFragmentRegistry {
                 NetworkDashboardFragment.class.getName(), CategoryKey.CATEGORY_NETWORK);
         PARENT_TO_CATEGORY_KEY_MAP.put(MobileNetworkSettings.class.getName(),
                 CategoryKey.CATEGORY_MOBILE_NETWORK);
+        if (DesktopSettingsUtils.isTopLevelBluetoothEnabled()) {
+            PARENT_TO_CATEGORY_KEY_MAP.put(TopLevelBluetoothDashboardFragment.class.getName(),
+                    CategoryKey.CATEGORY_BLUETOOTH);
+        }
         PARENT_TO_CATEGORY_KEY_MAP.put(ConnectedDeviceDashboardFragment.class.getName(),
                 CategoryKey.CATEGORY_CONNECT);
         PARENT_TO_CATEGORY_KEY_MAP.put(AdvancedConnectedDeviceDashboardFragment.class.getName(),

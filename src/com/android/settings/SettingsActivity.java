@@ -72,6 +72,7 @@ import com.android.settings.homepage.SettingsHomepageActivity;
 import com.android.settings.homepage.TopLevelSettings;
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.PasswordUtils;
+import com.android.settings.utils.DesktopSettingsUtils;
 import com.android.settings.wfd.WifiDisplaySettings;
 import com.android.settings.widget.SettingsMainSwitchBar;
 import com.android.settingslib.RestrictedPreferenceHelper;
@@ -839,6 +840,8 @@ public class SettingsActivity extends SettingsBaseActivity
         PackageManager pm = getPackageManager();
         final UserManager um = UserManager.get(this);
         final boolean isAdmin = um.isAdminUser();
+        final boolean showTopLevelBluetooth =
+                DesktopSettingsUtils.isTopLevelBluetoothEnabled();
         boolean somethingChanged = false;
         final String packageName = getPackageName();
         final StringBuilder changedList = new StringBuilder();
@@ -848,8 +851,13 @@ public class SettingsActivity extends SettingsBaseActivity
 
         somethingChanged = setTileEnabled(changedList, new ComponentName(packageName,
                         Settings.BluetoothSettingsActivity.class.getName()),
-                pm.hasSystemFeature(PackageManager.FEATURE_BLUETOOTH), isAdmin)
-                || somethingChanged;
+                pm.hasSystemFeature(PackageManager.FEATURE_BLUETOOTH) && !showTopLevelBluetooth,
+                isAdmin) || somethingChanged;
+
+        somethingChanged = setTileEnabled(changedList, new ComponentName(packageName,
+                        Settings.BluetoothSettingsDesktopActivity.class.getName()),
+                pm.hasSystemFeature(PackageManager.FEATURE_BLUETOOTH) && showTopLevelBluetooth,
+                isAdmin) || somethingChanged;
 
         // Enable DataUsageSummaryActivity if the data plan feature flag is turned on otherwise
         // enable DataPlanUsageSummaryActivity.
@@ -933,12 +941,42 @@ public class SettingsActivity extends SettingsBaseActivity
             ActivityInfo ai = getPackageManager().getActivityInfo(getComponentName(),
                     PackageManager.GET_META_DATA);
             if (ai == null || ai.metaData == null) return;
-            mFragmentClass = ai.metaData.getString(META_DATA_KEY_FRAGMENT_CLASS);
-            mHighlightMenuKey = ai.metaData.getString(META_DATA_KEY_HIGHLIGHT_MENU_KEY);
+            setFragmentClass(configureFragmentClass(ai));
+            setHighlightMenuKey(configureHighlightMenuKey(ai));
         } catch (NameNotFoundException nnfe) {
             // No recovery
             Log.d(LOG_TAG, "Cannot get Metadata for: " + getComponentName().toString());
         }
+    }
+
+    /**
+     * Configures the fragment class. Subclasses can override this to provide
+     * a custom fragment class.
+     *
+     * @param ai The ActivityInfo containing metadata.
+     * @return The fragment class name to be used.
+     */
+    protected String configureFragmentClass(ActivityInfo ai) {
+        return ai.metaData.getString(META_DATA_KEY_FRAGMENT_CLASS);
+    }
+
+    /**
+     * Configures the highlight menu key. Subclasses can override this to provide
+     * a custom key.
+     *
+     * @param ai The ActivityInfo containing metadata.
+     * @return The highlight menu key to be used.
+     */
+    protected String configureHighlightMenuKey(ActivityInfo ai) {
+        return ai.metaData.getString(META_DATA_KEY_HIGHLIGHT_MENU_KEY);
+    }
+
+    protected final void setFragmentClass(String fragmentClassName) {
+        mFragmentClass = fragmentClassName;
+    }
+
+    protected final void setHighlightMenuKey(String highlightMenuKey) {
+        mHighlightMenuKey = highlightMenuKey;
     }
 
     // give subclasses access to the Next button
