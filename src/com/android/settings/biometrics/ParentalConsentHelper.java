@@ -31,6 +31,7 @@ import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.overlay.FeatureFactory;
 import com.android.settings.password.ChooseLockSettingsHelper;
@@ -76,6 +77,11 @@ public class ParentalConsentHelper {
     public void setConsentRequirement(boolean requireFace, boolean requireFingerprint) {
         mRequireFace = requireFace;
         mRequireFingerprint = requireFingerprint;
+    }
+
+    @VisibleForTesting
+    public boolean isFaceConsentRequired() {
+        return mRequireFace;
     }
 
     /**

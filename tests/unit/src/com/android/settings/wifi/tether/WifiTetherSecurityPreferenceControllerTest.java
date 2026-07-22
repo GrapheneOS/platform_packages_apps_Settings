@@ -96,7 +96,8 @@ public class WifiTetherSecurityPreferenceControllerTest {
         when(context.getSystemService(DevicePolicyManager.class)).thenReturn(mDevicePolicyManager);
         when(mDevicePolicyManager.getResolvedDeviceWidePolicy(any()))
                 .thenReturn(
-                        DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_ANY);
+                        DeviceConnectivityManagement.Wifi
+                                .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_ANY);
         when(mWifiManager.getSoftApConfiguration()).thenReturn(mConfig);
         WifiHotspotRepository repository = mock(WifiHotspotRepository.class);
         when(repository.isSpeedFeatureAvailable()).thenReturn(false);
@@ -250,9 +251,9 @@ public class WifiTetherSecurityPreferenceControllerTest {
     })
     public void updateDisplay_withPolicyRestriction_shouldAddRestrictedItem() {
         when(mDevicePolicyManager.getResolvedDeviceWidePolicy(
-                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                        DeviceConnectivityManagement.Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
                 .thenReturn(
-                        DeviceConnectivityManagement
+                        DeviceConnectivityManagement.Wifi
                                 .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
 
         mController.updateDisplay();
@@ -267,8 +268,8 @@ public class WifiTetherSecurityPreferenceControllerTest {
     })
     public void updateDisplay_withPolicyAny_shouldNotAddRestrictedItem() {
         when(mDevicePolicyManager.getResolvedDeviceWidePolicy(
-                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
-                .thenReturn(DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_ANY);
+                DeviceConnectivityManagement.Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                .thenReturn(DeviceConnectivityManagement.Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_ANY);
 
         mController.updateDisplay();
 
@@ -281,10 +282,10 @@ public class WifiTetherSecurityPreferenceControllerTest {
     })
     public void updateDisplay_withFlagsDisabled_shouldNotAddRestrictedItem() {
         when(mDevicePolicyManager.getResolvedDeviceWidePolicy(
-                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                DeviceConnectivityManagement.Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
                 .thenReturn(
                         DeviceConnectivityManagement
-                                .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
+                                .Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
 
         mController.updateDisplay();
 

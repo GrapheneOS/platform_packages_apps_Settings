@@ -1186,6 +1186,25 @@
       ]
     },
     {
+      "screenKey": "recently_opened_apps_screen",
+      "purpose": "Provides information about recently opened applications and their usage statistics.",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:all",
+          "purpose": "The package name of the recently opened application.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "permissions": [
+        "android.permission.PACKAGE_USAGE_STATS"
+      ],
+      "preconditions": [
+        "The application must be among the top recently opened apps by the user."
+      ]
+    },
+    {
       "screenKey": "regional_preference_first_day_of_week",
       "purpose": "Allows users to choose which day is considered the first day of the week for apps and system features.",
       "parameters": [],
@@ -3384,7 +3403,7 @@
     },
     {
       "screenKey": "api_sound_screen",
-      "prefKey": "prf_media_output",
+      "prefKey": "prf_media_output_data",
       "type": "AnyString",
       "purpose": "The current media output device",
       "parameters": [],
@@ -4611,6 +4630,30 @@
           "There must be safety information made available for this screen from on-device safety sources."
         ]
       }
+    },
+    {
+      "screenKey": "recently_opened_apps_screen",
+      "prefKey": "last_used_time",
+      "type": "TimeDuration",
+      "purpose": "The time since the application was last used",
+      "parameters": [
+        {
+          "name": "package",
+          "type": "InstalledPackageName:no-permissions:all",
+          "purpose": "The package name of the recently opened application.",
+          "required": true
+        }
+      ],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [
+          "android.permission.PACKAGE_USAGE_STATS"
+        ],
+        "preconditions": [
+          "The application must be among the top recently opened apps by the user."
+        ]
+      },
+      "set": null
     },
     {
       "screenKey": "regional_preference_first_day_of_week",

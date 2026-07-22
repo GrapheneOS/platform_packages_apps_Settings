@@ -61,3 +61,13 @@ flag {
   description: "This flag controls the AOSP biometrics nudge features, including lockscreen severity elevation, individual face/fingerprint safety warning issues, and notifications."
   bug: "512295748"
 }
+
+flag {
+  name: "request_face_consent_if_enrolled"
+  namespace: "biometrics_integration"
+  description: "This flag controls whether face consent is requested when a face model is already enrolled"
+  bug: "528913268"
+  metadata {
+      purpose: PURPOSE_BUGFIX
+  }
+}

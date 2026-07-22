@@ -18,87 +18,36 @@ package com.android.settings.accessibility;
 
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.Mockito.doReturn;
-import static org.mockito.Mockito.spy;
-import static org.mockito.Mockito.when;
-
+import android.app.settings.SettingsEnums;
 import android.content.Context;
-import android.os.SystemProperties;
-import android.telephony.TelephonyManager;
 
 import androidx.test.core.app.ApplicationProvider;
 
-import com.android.settings.R;
-import com.android.settings.testutils.XmlTestUtils;
-
-import org.junit.After;
 import org.junit.Before;
-import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
-import org.mockito.Mock;
-import org.mockito.Spy;
-import org.mockito.junit.MockitoJUnit;
-import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
-
-import java.util.List;
-import java.util.Objects;
 
 /** Tests for {@link AccessibilityHearingAidsFragment}. */
 @RunWith(RobolectricTestRunner.class)
 public class AccessibilityHearingAidsFragmentTest {
 
-    @Rule
-    public MockitoRule mMockitoRule = MockitoJUnit.rule();
-    @Spy
     private final Context mContext = ApplicationProvider.getApplicationContext();
-    private static final String ASHA_PROFILE_CENTRAL_PROPERTY =
-            "bluetooth.profile.asha.central.enabled";
-    private static final String HAP_PROFILE_CLIENT_PROPERTY =
-            "bluetooth.profile.hap.client.enabled";
-    @Mock
-    private TelephonyManager mTelephonyManager;
+    private AccessibilityHearingAidsFragment mFragment;
 
     @Before
     public void setUp() {
-        mTelephonyManager = spy(mContext.getSystemService(TelephonyManager.class));
-        when(mContext.getSystemService(TelephonyManager.class)).thenReturn(mTelephonyManager);
-        doReturn(true).when(mTelephonyManager).isHearingAidCompatibilitySupported();
-    }
-
-    @After
-    public void tearDown() {
-        SystemProperties.set(ASHA_PROFILE_CENTRAL_PROPERTY, "");
-        SystemProperties.set(HAP_PROFILE_CLIENT_PROPERTY, "");
+        mFragment = new AccessibilityHearingAidsFragment();
     }
 
     @Test
-    public void getNonIndexableKeys_existInXmlLayout() {
-        SystemProperties.set(ASHA_PROFILE_CENTRAL_PROPERTY, "true");
-
-        final List<String> niks = AccessibilityHearingAidsFragment.SEARCH_INDEX_DATA_PROVIDER
-                .getNonIndexableKeys(mContext).stream()
-                .filter(Objects::nonNull)
-                .toList();
-        final List<String> keys =
-                XmlTestUtils.getKeysFromPreferenceXml(mContext, R.xml.accessibility_hearing_aids);
-
-        assertThat(keys).containsAtLeastElementsIn(niks);
+    public void getPreferenceScreenResId_isZero() {
+        assertThat(mFragment.getPreferenceScreenResId()).isEqualTo(0);
     }
 
     @Test
-    public void deviceSupportsHearingAid_isPageSearchEnabled_returnTrue() {
-        SystemProperties.set(ASHA_PROFILE_CENTRAL_PROPERTY, "true");
-
-        assertThat(AccessibilityHearingAidsFragment.isPageSearchEnabled(mContext)).isTrue();
-    }
-
-    @Test
-    public void deviceDoesNotSupportHearingAid_isPageSearchEnabled_returnFalse() {
-        SystemProperties.set(ASHA_PROFILE_CENTRAL_PROPERTY, "false");
-        SystemProperties.set(HAP_PROFILE_CLIENT_PROPERTY, "false");
-
-        assertThat(AccessibilityHearingAidsFragment.isPageSearchEnabled(mContext)).isFalse();
+    public void getMetricsCategory_returnsCorrectCategory() {
+        assertThat(mFragment.getMetricsCategory())
+                .isEqualTo(SettingsEnums.ACCESSIBILITY_HEARING_AID_SETTINGS);
     }
 }

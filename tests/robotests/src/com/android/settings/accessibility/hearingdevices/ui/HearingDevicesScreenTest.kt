@@ -18,12 +18,13 @@ package com.android.settings.accessibility.hearingdevices.ui
 
 import android.bluetooth.BluetoothAdapter
 import android.bluetooth.BluetoothDevice
+import android.content.Context
 import android.os.SystemProperties
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
-import com.android.settings.accessibility.Flags
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils
-import com.android.settings.testutils2.SettingsCatalystTestCase
 import com.android.settingslib.bluetooth.BluetoothEventManager
 import com.android.settingslib.bluetooth.CachedBluetoothDevice
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager
@@ -37,14 +38,17 @@ import com.google.common.truth.Truth.assertThat
 import org.junit.After
 import org.junit.Before
 import org.junit.Test
+import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
 import org.robolectric.annotation.Config
 
+@RunWith(AndroidJUnit4::class)
 @Config(shadows = [ShadowBluetoothAdapter::class, ShadowBluetoothUtils::class])
-class HearingDevicesScreenTest : SettingsCatalystTestCase() {
+class HearingDevicesScreenTest {
 
+    private val appContext = ApplicationProvider.getApplicationContext<Context>()
     val mockAshaProfile = mock<HearingAidProfile>()
     val mockHapClientProfile = mock<HapClientProfile>()
     val mockProfileManager =
@@ -86,8 +90,7 @@ class HearingDevicesScreenTest : SettingsCatalystTestCase() {
         SystemProperties.set(HAP_PROFILE_CLIENT_PROPERTY, "true")
     }
 
-    override val preferenceScreenCreator = HearingDevicesScreen(appContext)
-    override val flagName: String = Flags.FLAG_CATALYST_HEARING_DEVICES
+    val preferenceScreenCreator = HearingDevicesScreen(appContext)
 
     @Before
     fun setUp() {

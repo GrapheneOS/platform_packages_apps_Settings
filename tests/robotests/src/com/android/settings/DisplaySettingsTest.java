@@ -42,7 +42,7 @@ public class DisplaySettingsTest {
 
         // External display is dynamically added in the ExternalDisplayPreferenceController, not in
         // the xml.
-        if (DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)) {
+        if (DesktopSettingsUtils.shouldShowExternalDisplaySettings(context)) {
             preferenceKeys.remove(
                     ExternalDisplayPreferenceController.PREF_KEY_EXTERNAL_DISPLAY_CATEGORY);
         }
