@@ -3687,11 +3687,11 @@
     <!-- Dialog for viewing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
     <string name="sim_view_platform_managed_pin_value">PIN: <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>\n\nDon\u2019t share this PIN with anyone.</string>
     <!-- Automatic SIM card lock protection screen, preference summary when nothing is set. [CHAR LIMIT=NONE] -->
-    <string name="sim_choose_protection_mode_title">Require PIN to use phone</string>
+    <string name="sim_choose_protection_mode_title">PIN not required to use SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is platform-managed. [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_mode_protected_by_platform">SIM PIN managed by Android</string>
+    <string name="sim_protection_mode_protected_by_platform">Unlock device to unlock SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is manually managed. [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_mode_manually_managed">Require PIN to use phone</string>
+    <string name="sim_protection_mode_manually_managed">Enter PIN to unlock SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when there is no lockscreen so the feature cannot be turned on. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
     <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
