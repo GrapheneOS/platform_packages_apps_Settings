@@ -69,6 +69,13 @@ flag {
 }
 
 flag {
+    name: "enable_remove_animations_in_setup_wizard"
+    namespace: "accessibility"
+    description: "Enables the setting to remove animations in Setup Wizard vision settings."
+    bug: "507171622"
+}
+
+flag {
     name: "enable_setuplib_in_a11y_setup_page"
     namespace: "accessibility"
     description: "Decides whether to use new accessibility setup page uses the SetupLib implementation."
