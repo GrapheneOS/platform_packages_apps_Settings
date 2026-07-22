@@ -64,7 +64,7 @@ fun ManageAgentAppInteractionAccessPreference(app: ApplicationInfo) {
 
 private fun startManageAppInteractionAccessActivity(context: Context, app: ApplicationInfo) {
     val intent =
-        Intent(AppInteractionManager.ACTION_MANAGE_AGENT_APP_INTERACTION_ACCESS)
+        Intent(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
             .putExtra(Intent.EXTRA_PACKAGE_NAME, app.packageName)
     context.startActivityAsUser(intent, app.userHandle)
 }

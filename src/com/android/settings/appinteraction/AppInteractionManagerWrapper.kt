@@ -45,7 +45,7 @@ class AppInteractionManagerWrapperImpl(context: Context) : AppInteractionManager
                 return@withContext false
             }
 
-            return@withContext appInteractionManager?.agentPackageNames?.contains(packageName)
+            return@withContext appInteractionManager?.interactorPackageNames?.contains(packageName)
                 ?: false
         }
 
