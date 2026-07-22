@@ -16,19 +16,14 @@
 
 package com.android.settings.security.simprotection;
 
-import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
-
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import android.content.Context;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.platform.test.flag.junit.SetFlagsRule;
@@ -101,16 +96,6 @@ public class AutoManagedSimPinHelperTest {
     }
 
     @Test
-    @DisableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
-    public void isPinAutoManagedForSubscription_flagOff() {
-        when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
-                .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);
-        assertThat(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(SUBSCRIPTION_ID))
-                .isFalse();
-    }
-
-    @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_invalidSubscription() {
         assertThat(
                         mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(
@@ -119,7 +104,6 @@ public class AutoManagedSimPinHelperTest {
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_stateManuallyManaged() {
         when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
                 .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED);
@@ -128,7 +112,6 @@ public class AutoManagedSimPinHelperTest {
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isPinAutoManagedForSubscription_stateAutoManaged() {
         when(mTelephonyManager.getSimAutoPinManagementEnrollmentStatus())
                 .thenReturn(TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED);

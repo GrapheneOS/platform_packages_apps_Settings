@@ -228,9 +228,8 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
 
     @Override
     public int getAvailabilityStatus() {
-        boolean isFlagEnabled = android.security.Flags.autoSimPinManagement();
         boolean isValidSubscription = mSubscriptionManager.isValidSubscriptionId(mSubId);
-        if (!isFlagEnabled || !isValidSubscription) {
+        if (!isValidSubscription) {
             return CONDITIONALLY_UNAVAILABLE;
         }
 

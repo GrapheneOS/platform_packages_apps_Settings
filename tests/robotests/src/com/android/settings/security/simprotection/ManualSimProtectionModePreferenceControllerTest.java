@@ -16,7 +16,6 @@
 
 package com.android.settings.security.simprotection;
 
-import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
@@ -33,7 +32,6 @@ import android.app.Application;
 import android.hardware.biometrics.BiometricPrompt;
 import android.os.Bundle;
 import android.os.OutcomeReceiver;
-import android.platform.test.annotations.EnableFlags;
 import android.telephony.PinResult;
 import android.telephony.TelephonyManager;
 
@@ -43,9 +41,9 @@ import androidx.lifecycle.ViewModel;
 import androidx.lifecycle.ViewModelProvider;
 import androidx.preference.PreferenceScreen;
 
-import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.security.simprotection.model.SimProtectionModeViewModel;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
+
 import com.google.common.util.concurrent.Futures;
 
 import org.junit.Before;
@@ -106,13 +104,11 @@ public class ManualSimProtectionModePreferenceControllerTest
         mController.displayPreference(mScreen);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void getAvailabilityStatus_deviceIsSecure() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void getAvailabilityStatus_mainToggleOff_returnsConditionallyUnavailable() {
         when(mAutoManagedSimPinHelper.isAnySimProtectionEnabled(eq(SUBSCRIPTION_ID)))
@@ -121,14 +117,12 @@ public class ManualSimProtectionModePreferenceControllerTest
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void getAvailabilityStatus_deviceIsNotSecure() {
         when(mKeyguardManager.isDeviceSecure()).thenReturn(false);
         assertThat(mController.getAvailabilityStatus()).isEqualTo(AVAILABLE);
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void isModeCurrentlyActive_platformManaged() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
@@ -138,7 +132,6 @@ public class ManualSimProtectionModePreferenceControllerTest
         assertThat(mController.isModeCurrentlyActive()).isFalse();
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void isModeCurrentlyActive_manuallyManaged() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
@@ -148,7 +141,6 @@ public class ManualSimProtectionModePreferenceControllerTest
         assertThat(mController.isModeCurrentlyActive()).isTrue();
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void isModeCurrentlyActive_manuallyManagedAndIccLockOff() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
@@ -158,7 +150,6 @@ public class ManualSimProtectionModePreferenceControllerTest
         assertThat(mController.isModeCurrentlyActive()).isFalse();
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void onRadioButtonClicked_modeIsNotYetActive_showsBiometricPrompt() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -170,7 +161,6 @@ public class ManualSimProtectionModePreferenceControllerTest
         verify(mAutoManagedSimPinHelper).showAuthenticationPromptForCallback(any());
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void onRadioButtonClicked_autoToManual_confirmMatches_unenrolls() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -215,7 +205,6 @@ public class ManualSimProtectionModePreferenceControllerTest
         verify(mAutoManagedSimPinHelper).setIccLockState(eq("1234"), eq(true), eq(SUBSCRIPTION_ID));
     }
 
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @Test
     public void onRadioButtonClicked_autoToManual_confirmMismatch_triggersMismatchDialog() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))

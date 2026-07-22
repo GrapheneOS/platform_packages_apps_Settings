@@ -71,10 +71,6 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
 
     @Override
     public int getAvailabilityStatus() {
-        if (!android.security.Flags.autoSimPinManagement()) {
-            return CONDITIONALLY_UNAVAILABLE;
-        }
-
         boolean isMainToggleOn = mAutoManagedSimPinHelper.isAnySimProtectionEnabled(mSubId);
 
         if (!isMainToggleOn) {

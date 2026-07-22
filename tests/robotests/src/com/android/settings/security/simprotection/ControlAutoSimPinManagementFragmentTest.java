@@ -141,7 +141,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_simProtectionOff_showsCorrectPreferences() {
@@ -167,7 +166,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_automaticModeOn_showsCorrectPreferences() {
@@ -207,7 +205,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void initialState_manualModeOn_showsCorrectPreferences() {
@@ -251,7 +248,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void viewSimPin_biometricSuccess_showsPinDialog() {
@@ -280,7 +276,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void viewSimPin_biometricFail_doesNotShowPinDialog() {
@@ -307,7 +302,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void viewSimPin_telephonyError_showsFailureDialog() {
@@ -343,7 +337,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void changeSimPin_successFlow() {
@@ -401,7 +394,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void changeSimPin_invalidCurrentPinFormat_showsHint() {
@@ -434,7 +426,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void changeSimPin_incorrectCurrentPin_showsAttemptsRemaining() {
@@ -485,7 +476,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void changeSimPin_incorrectCurrentPinNoAttempts_dismissesDialog() {
@@ -533,7 +523,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void changeSimPin_newPinMismatch_showsMismatchError() {
@@ -582,7 +571,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void changeSimPin_cancelDialog_doesNotChangeState() {
@@ -612,7 +600,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void switchAutomaticToManual_success() {
@@ -675,7 +662,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void switchAutomaticToManual_biometricFail_doesNotChangeState() {
@@ -705,7 +691,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void switchManualToAutomatic_success() {
@@ -759,7 +744,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void switchManualToAutomatic_withDefaultPin_success() {
@@ -794,7 +778,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void switchManualToAutomatic_withDefaultPin_failsEnrollment_showsPinDialog() {
@@ -822,7 +805,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void switchAutomaticToManual_confirmMismatch_showsMismatchError() {
@@ -943,7 +925,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI,
         android.security.Flags.FLAG_SIM_PIN_AUTO_MANAGEMENT_ADDITIONS
     })
@@ -1015,7 +996,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOffFromAutomatic_success() {
@@ -1041,7 +1021,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOffFromAutomatic_biometricFail_doesNotChangeState() {
@@ -1065,7 +1044,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOffFromManual_success() {
@@ -1100,7 +1078,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOn_toAutomaticMode_success() {
@@ -1145,7 +1122,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOn_toManualMode_success() {
@@ -1178,7 +1154,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI,
         android.security.Flags.FLAG_SIM_PIN_AUTO_MANAGEMENT_ADDITIONS
     })
@@ -1245,7 +1220,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOn_toManualMode_wrongPin_showsIncorrectPinDialog() {
@@ -1300,7 +1274,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void toggleOffFromManual_wrongPin_showsIncorrectPinDialog() {
@@ -1357,7 +1330,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void simStateChange_monitoredSlot_finishesActivity() {
@@ -1379,7 +1351,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void simStateChange_otherSlot_doesNotFinishActivity() {
@@ -1401,7 +1372,6 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags({
-        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
     public void onCreate_showPinDialogExtraTrue_invalidSubId_doesNotFinishActivity() {

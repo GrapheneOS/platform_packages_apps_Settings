@@ -339,10 +339,6 @@ public class IccLockSettings extends SettingsPreferenceFragment
     }
 
     private boolean isAutoPinManagementFeatureEnabledForSubscription() {
-        if (!android.security.Flags.autoSimPinManagement()) {
-            return false;
-        }
-
         int enrollmentStatus = mTelephonyManager.createForSubscriptionId(
                 mSubId).getSimAutoPinManagementEnrollmentStatus();
         Log.d(TAG, "Enrollment status: " + enrollmentStatus);

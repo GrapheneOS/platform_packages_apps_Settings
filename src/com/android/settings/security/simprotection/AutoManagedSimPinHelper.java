@@ -116,10 +116,6 @@ public class AutoManagedSimPinHelper {
     }
 
     public boolean isPinAutoManagedForSubscription(int subscriptionId) {
-        if (!android.security.Flags.autoSimPinManagement()) {
-            return false;
-        }
-
         if (!android.telephony.SubscriptionManager.isValidSubscriptionId(subscriptionId)) {
             return false;
         }
