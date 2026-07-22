@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"အကြောင်းကြားချက်များ"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"အသံထွက်မည့် ကိရိယာကို မူရင်းအားဖြင့် အက်ပ်တစ်ခုချင်းစီက ဆုံးဖြတ်သည်"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"စနစ်ရွေးချယ်မှုကို အသုံးပြုပါ (မူရင်း)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64kbps (နိမ့် ၀)"</item>
+    <item msgid="3289906567183034685">"160kbps (နိမ့် ၁)"</item>
+    <item msgid="3419056377199422857">"192kbps (နိမ့် ၂)"</item>
+    <item msgid="163135169357309452">"256kbps (နိမ့် ၃)"</item>
+    <item msgid="186826465089604406">"320kbps (နိမ့် ၄)"</item>
+    <item msgid="6990815510931634606">"400kbps (နိမ့်)"</item>
+    <item msgid="3177616454603843139">"500kbps (လယ်)"</item>
+    <item msgid="4053722053042592239">"900kbps (မြင့်)"</item>
+    <item msgid="2624343354064845834">"1000kbps (မြင့် ၁)"</item>
+    <item msgid="6089902233351530920">"အကောင်းဆုံး အခြေအနေ (အလိုက်သင့် ဘစ်နှုန်း)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1000kbps"</item>
+    <item msgid="5100791392830935494">"အကောင်းဆုံး အခြေအနေ"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"ဘလူးတုသ် အသံဖွင့်မှု အရည်အသွေး"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"အမည်မသိသောဘလူးတုသ်စက်"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"ရှာဖွေနေသည်…"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"အနီးအနားတွင် မည်သည့်ဘလူးတုသ်စက်မှမရှိပါ"</string>
@@ -173,7 +176,7 @@
     <string name="connected_device_saved_title" msgid="5607274378851905959">"သိမ်းထားသည့် စက်ပစ္စည်းများ"</string>
     <string name="connected_device_fast_pair_device_title" msgid="543124539265592392">"အကောင့်နှင့် သက်ဆိုင်သည်"</string>
     <string name="connected_device_previously_associated_fast_pair_device_title" msgid="8353405823992023457">"အကောင့်နှင့် ယခင်က သုံးထားသည်များ"</string>
-    <string name="connected_device_add_device_summary" msgid="8671009879957120802">"တွဲချိတ်ရန် ဘလူးတုသ်ကို ဖွင့်ပါမည်"</string>
+    <string name="connected_device_add_device_summary" msgid="8671009879957120802">"တွဲချိတ်ရန် ဘလူးတုသ် ပွင့်လာပါမည်"</string>
     <string name="connected_device_connections_title" msgid="4164120115341579170">"ချိတ်ဆက်မှု ဦးစားပေးများ"</string>
     <string name="connected_device_previously_connected_screen_title" msgid="8823331744788100605">"ယခင် ချိတ်ဆက်ထားသည်များ"</string>
     <string name="connected_device_bluetooth_turned_on_toast" msgid="144664089794199928">"ဘလူးတုသ် ဖွင့်ထားသည်"</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"ဆင်းမ်ကတ်ကာကွယ်ရေး"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"သင့်ဆင်းမ်ကတ်ကို ပင်နံပါတ်ဖြင့် ကာကွယ်နိုင်သဖြင့် ၎င်းကို ဤစက်မှ ဖယ်ရှားပါက သုံး၍မရပါ"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM ကို ဤစက်ပစ္စည်းမှ ဖယ်ရှား၍မရပါ"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"သင့်ဆင်းမ်ကတ်ကို ပင်နံပါတ်ဖြင့် ကာကွယ်ထားပါက စက်ကို ပြန်စသည့်အခါ၊ စက်ရုံထုတ်အတိုင်း ပြင်ဆင်သတ်မှတ်သည့်အခါ (သို့) ဆင်းမ်ကတ်ကို ဖယ်ရှားသည့်အခါ ၎င်းသည် လော့ခ်ကျသွားမည်။ မူရင်းသတ်မှတ်ချက်အရ သင့်စက်ကို လော့ခ်ဖွင့်သောအခါ စက်သည် ဆင်းမ်ကတ်ကို အလိုအလျောက် လော့ခ်ဖွင့်ပေးပါမည်။\n\nပင်နံပါတ်ရိုက်ထည့်၍ ဆင်းမ်ကတ်ကို ကိုယ်တိုင်လော့ခ်ဖွင့်ရန်လည်း ရွေးချယ်နိုင်သည်။ eSIM များအတွက်လည်း ကိုယ်တိုင်ကာကွယ်ခြင်း ရနိုင်သည်။\n\nသင့်ဆင်းမ်ကတ်ကို လော့ခ်ချထားလျှင်ပင် အရေးပေါ်ဖုန်းခေါ်ဆိုနိုင်ပါသည်။"</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ဆင်းမ်လော့ခ်ချရန်"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"ဆင်းမ်ကတ် ပင်နံပါတ်ပြောင်းရန်"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"သင့်ဆင်းမ်ကတ်အတွက် ပင်နံပါတ်အသစ် သတ်မှတ်နိုင်သည်"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်း"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"သင်သည် ဆင်းမ်ကတ်ပင်နံပါတ် သတ်မှတ်ပြီး ဆင်းမ်ကတ်လော့ခ်ဖွင့်ရန် ၎င်းကိုထည့်သည်"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"အလိုအလျောက် လော့ခ်ဖွင့်ခြင်း"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"စက်ကို လော့ခ်ဖွင့်သောအခါ သင့်စက်သည် ဆင်းမ်ကတ်ပင်နံပါတ် သတ်မှတ်ပြီး ဆင်းမ်ကတ်ကို လော့ခ်ဖွင့်သည်"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ဆင်းမ်ကတ် ပင်နံပါတ်အသစ် သတ်မှတ်ခြင်း"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"ဆင်းမ်ကတ် ပင်နံပါတ်သည် ဂဏန်း ၄ လုံးမှ ၈ လုံးအထိ ရှိရမည်"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"နမူနာမြေပုံ"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"နမူနာအီးမေးလ်"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"မင်္ဂလာနံနက်ခင်းပါ။ ပရောဂျက်အတွက် &lt;a href=&gt;မျှဝေထားသော မှတ်တမ်း&lt;/a&gt; ကို ဖော်ပြထားသည်။ အနီရောင်ဖြင့် မှတ်သားထားသော &lt;font color=red&gt;အရေးပေါ်များ&lt;/font&gt; နှင့် အစိမ်းရောင်ဖြင့် မှတ်သားထားသော &lt;font color=green&gt;ပြီးစီးထားသည်များ&lt;/font&gt; ကို ကြည့်ပါ။"</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"အနီ-အစိမ်း၊ အစိမ်း အားနည်း"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"အနီ-အစိမ်း (အစိမ်း မမြင်ရခြင်း)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"အနီ-အစိမ်း၊ အနီ အားနည်း"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"ကျွမ်းကျင်မှု၊ မော်တာ၊ စီနီယာ၊ အဆစ်ရောင်နာ၊ rsi, လေဖြတ်၊ ရင်တုန်ခြင်း၊ မာလ်တီပယ် စကယ်လရိုးဆစ်၊ ဦးနှောက်အကြောသေရောဂါ၊ တုန်ခြင်း၊ ကြွက်သားနာကျင်ရောင်ရမ်းခြင်း၊ လက်"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"နှောင့်နှေး၊ ကျွမ်းကျင်မှု၊ စီနီယာ"</string>
     <string name="print_settings" msgid="8519810615863882491">"ပုံနှိပ်ခြင်း"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"ပိတ်"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{ပုံနှိပ်ဝန်ဆောင်မှု ၁ ခုဖွင့်ထားသည်}other{ပုံနှိပ်ဝန်ဆောင်မှု # ခုဖွင့်ထားသည်}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{ပရင့်ထုတ်ရန် ဖိုင် ၁ ဖိုင်}other{ပရင့်ထုတ်ရန် ဖိုင် # ဖိုင်}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"ဤစက်စီမံအက်ပ်ကို စတင်ရန်"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"စက်ပစ္စည်း စီမံခန့်ခွဲသူ"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"ဤစီမံအက်ပ်ကို စတင်ခြင်းဖြင့် <xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်အား အောက်ပါတို့ကို ဆောင်ရွက်ခွင့် ပြုသည်−"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME_0">%1$s</xliff:g> က စီမံ၍ စောင့်ကြည့်သွားမည်။ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> သည် အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့ မိဘအထိန်းအချုပ် ဆက်တင်များကို စီမံနိုင်မည်။"</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME_0">%1$s</xliff:g> က စီမံ၍ စောင့်ကြည့်သွားမည်။ \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> သည် အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့ မိဘအထိန်းအချုပ် ဆက်တင်များကို စီမံနိုင်မည်။"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> သည် ဤစက်ကို ကူညီစီမံမည်ဖြစ်ပြီး အက်ပ်နှင့် စက်အသုံးပြုမှု၊ အက်ပ်ပိတ်ထားခြင်းနှင့် အကြောင်းအရာ ကန့်သတ်ချက်များကဲ့သို့သော မိဘအထိန်းအချုပ် ဆက်တင်များကို သုံးခွင့်ရှိပါမည်"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"ဤစက်ပစ္စည်းကို <xliff:g id="APP_NAME">%1$s</xliff:g> က စီမံ၍ ကြီးကြပ်သွားပါမည်။"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"ဤစီမံအက်ပ်သည် ပွင့်နေပြီး <xliff:g id="APP_NAME">%1$s</xliff:g> အက်ပ်အား အောက်ပါတို့ကို ဆောင်ရွက်ခွင့် ပြုသည်−"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ဘလူးတုသ်၊ Android Auto၊ NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ဘလူးတုသ်၊ Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"စက်ပစ္စည်းနှင့် ဆက်စပ်ပစ္စည်းများ"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"တာ့ချ်ပက်၊ ကီးဘုတ်၊ ဖန်သားပြင်၊ အသံ"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"တောက်ပမှု၊ အရောင်၊ အမှောင်အပြင်အဆင်၊ လော့ခ်စခရင်၊ စာသား"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"တောက်ပမှု၊ အရောင်၊ အမှောင်အပြင်အဆင်၊ လော့ခ်စခရင်၊ စာသား၊ တို့ထိမှု"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"တောက်ပမှု၊ အရောင်၊ အမှောင်အပြင်အဆင်၊ လော့ခ်စခရင်၊ စာသား၊ ချိတ်ဆက်ထားသော ဖန်သားပြင်"</string>
@@ -6547,56 +6562,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"လတ်တလော၊ ပင်မ၊ နောက်သို့။"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"အော်တိုလော့ခ်ဖွင့်ခြင်း မရနိုင်ပါ"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"အော်တိုလော့ခ်ဖွင့်ခြင်းဖြင့် ဆင်းမ်ကတ်ကာကွယ်ရေးသုံးရန် စခရင်လော့ခ် လိုအပ်သည်။ ဆင်းမ်ကတ်ကို ကာကွယ်ရန် ကိုယ်တိုင်လော့ခ်ဖွင့်ခြင်းကို သုံးနိုင်ပါသေးသည်။"</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"ပုံထည့်ရန်"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"သီးသန့်ချန်နယ်"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"၎င်းကိုဖွင့်ပါက အသုံးပြုသူများသည် စကားဝှက်ထည့်ရမည်"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ထုတ်လွှင့်မှုအမည်"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"စကားဝှက်"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"စက်၏မိုက်"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"ကြိုးတပ်မိုက်"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ထုတ်လွှင့်နေသည်"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"သင်၏စကားဝှက်တွင် စာလုံး ၄-၁၆ လုံး ပါဝင်ရမည်ဖြစ်ပြီး အက္ခရာ၊ နံပါတ်နှင့် သင်္ကေတများကိုသာ သုံးပါ"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"စတင်ရန်"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"အဆုံးသတ်ရန်"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"အသံပိတ်ရန်"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"အသံဖွင့်ရန်"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"စကားဝှက်ကို ပြပါ"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ဘလူးတုသ် ပိတ်ထားသည်"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"ပုံရွေး၍ မရလိုက်ပါ"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> အပလီကေးရှင်းသည် <xliff:g id="DEVICE_NAME">%2$s</xliff:g> ကို စီမံတော့မည်မဟုတ်ပါ"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"ဆက်စပ်စက်ပစ္စည်းများ"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"သင့်စက်နှင့် ဆက်စပ်နေသော စက်များကို စီမံနိုင်သည်။"</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI အလိုအလျောက်စနစ်"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"ဆက်စပ်မှု သိရှိသော AI အလိုအလျောက်စနစ် ခွင့်ပြုရန်"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"ပုဂ္ဂိုလ်ရေးအတွေ့အကြုံ စင့်ခ်"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ပုဂ္ဂိုလ်ရေးသီးသန့် ဝန်ဆောင်မှုများအတွက် ဆက်စပ်ဒေတာ စင့်ခ်လုပ်ပါ"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ထုတ်လွှင့်မှု ID- <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

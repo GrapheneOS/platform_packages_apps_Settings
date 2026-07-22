@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"通知"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"デフォルトでは、音声出力方法はアプリによって決まります"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"システムの選択（デフォルト）を使用"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64 kbps（低 0）"</item>
+    <item msgid="3289906567183034685">"160 kbps（低 1）"</item>
+    <item msgid="3419056377199422857">"192 kbps（低 2）"</item>
+    <item msgid="163135169357309452">"256 kbps（低 3）"</item>
+    <item msgid="186826465089604406">"320 kbps（低 4）"</item>
+    <item msgid="6990815510931634606">"400 kbps（低）"</item>
+    <item msgid="3177616454603843139">"500 kbps（中）"</item>
+    <item msgid="4053722053042592239">"900 kbps（高）"</item>
+    <item msgid="2624343354064845834">"1000 kbps（高 1）"</item>
+    <item msgid="6089902233351530920">"ベスト エフォート（アダプティブ ビットレート）"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64 kbps"</item>
+    <item msgid="9059306779973859459">"160 kbps"</item>
+    <item msgid="6800099209099575100">"192 kbps"</item>
+    <item msgid="3888769705196508362">"256 kbps"</item>
+    <item msgid="1896440738923036171">"320 kbps"</item>
+    <item msgid="6913460762631802428">"400 kbps"</item>
+    <item msgid="3227019052088824665">"500 kbps"</item>
+    <item msgid="7660801138282536088">"900 kbps"</item>
+    <item msgid="7099036041579846792">"1000 kbps"</item>
+    <item msgid="5100791392830935494">"ベスト エフォート"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Bluetooth オーディオの再生音質"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"名前のないBluetoothデバイス"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"検索中"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"周辺にBluetoothデバイスが見つかりません"</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM の保護"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"PIN で保護されている SIM カードは、このデバイスから外すと使用できなくなります"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"このデバイスから eSIM を削除することはできません"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"SIM カードを PIN で保護すると、再起動、出荷時の設定へのリセット、SIM の取り外しを行ったときに SIM カードがロックされます。デフォルトでは、デバイスのロックを解除すると、SIM のロックも自動的に解除されます。\n\nPIN を入力して SIM カードのロックを手動で解除することもできます。eSIM の場合も手動で保護できます。\n\nSIM がロックされている状態でも緊急通報は可能です。"</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM をロックする"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN を変更"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM カード用の新しい PIN を設定する"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"手動でロック解除"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"SIM PIN を設定して、SIM カードのロックを解除する場合に入力します"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"自動ロック解除"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"デバイスのロックを解除すると、デバイスで SIM PIN が設定され、SIM カードのロックが解除されます"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"新しい SIM の PIN を設定"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM の PIN は 4～8 桁で入力してください"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"サンプル地図"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"サンプルメール"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"おはようございます。プロジェクトの&lt;a href=&gt;共有ドキュメント&lt;/a&gt;はこちらです。赤でマークされた&lt;font color=red&gt;緊急の項目&lt;/font&gt;と、緑でマークされた&lt;font color=green&gt;完了済みの項目&lt;/font&gt;を確認してください。"</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"赤 - 緑、緑色弱"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"赤 - 緑（第二色弱）"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"赤 - 緑、赤色弱"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"運動機能, 運動, 高齢者, 関節炎, RSI, 脳卒中, 振戦, 多発性硬化症, 脳性麻痺, 震え, 反復運動損傷, 腕"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"遅い, 運動機能, 高齢者"</string>
     <string name="print_settings" msgid="8519810615863882491">"印刷"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"OFF"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 件の印刷サービスが ON}other{# 件の印刷サービスが ON}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 件の印刷ジョブ}other{# 件の印刷ジョブ}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"このデバイス管理アプリを有効にする"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"デバイス管理"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"この管理アプリを有効にすると、アプリ（<xliff:g id="APP_NAME">%1$s</xliff:g>）に次の操作を許可することになります:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"このデバイスは <xliff:g id="APP_NAME_0">%1$s</xliff:g> によって管理および監視されます。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> は、アプリのブロックやコンテンツの制限など、保護者による使用制限の設定を管理できます。"</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"このデバイスは <xliff:g id="APP_NAME_0">%1$s</xliff:g> によって管理および監視されます。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> は、アプリのブロックやコンテンツの制限など、保護者による使用制限の設定を管理できます。"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> さんがこのデバイスを管理し、アプリやデバイスの使用状況、アプリのブロック、コンテンツの制限などの保護者による使用制限の設定にアクセスできます"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"このデバイスは <xliff:g id="APP_NAME">%1$s</xliff:g> によって管理および監視されます。"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"この管理アプリは有効で、アプリ（<xliff:g id="APP_NAME">%1$s</xliff:g>）に次の操作を許可します:"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth、Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"デバイスとアクセサリー"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"タッチパッド、キーボード、ディスプレイ、サウンド"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"明るさ、色、ダークモード、ロック画面、テキスト"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"明るさ、色、ダークモード、ロック画面、テキスト、タップ"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"明るさ、色、ダークモード、ロック画面、テキスト、接続済みのディスプレイ"</string>
@@ -6547,56 +6562,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"[最近]、[ホーム]、[戻る]。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自動ロック解除を利用できません"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"自動ロック解除で SIM 保護を使用するには、画面ロックが必要です。手動ロック解除を使用して SIM を保護することが可能です。"</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"ボイスキャスト"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"画像を追加"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"非公開チャンネル"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"この設定を ON にすると、ユーザーはパスワードの入力を求められます"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"ブロードキャストの名前"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"ボイスキャスト"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"パスワード"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"デバイスのマイク"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"有線マイク"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ブロードキャスト中"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"パスワードは英字、数字、記号のみを使用し、4～16 文字で指定してください"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"開始"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"終了"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"ミュート"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"ミュートを解除"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"パスワードを表示する"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth は OFF です"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"画像を選択できませんでした"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> アプリは <xliff:g id="DEVICE_NAME">%2$s</xliff:g> を管理できなくなります"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"関連付けられているデバイス"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"お使いのデバイスに関連付けられているデバイスを管理します。"</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI の自動化"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"状況に応じた AI による自動化を許可します"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"パーソナライズ設定の同期"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"パーソナライズ用コンテキスト データを同期します"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ブロードキャスト ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

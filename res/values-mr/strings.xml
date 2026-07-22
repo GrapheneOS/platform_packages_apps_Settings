@@ -1546,7 +1546,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"सिम संरक्षण"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"तुम्ही पिन वापरून तुमचे सिम कार्ड संरक्षित करू शकता, जेणेकरून ते या डिव्हाइसवरून काढून टाकल्यास वापरले जाऊ शकत नाही"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"या डिव्हाइसवरून eSIM काढून टाकता येणार नाही"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"तुम्ही तुमचे सिम कार्ड पिनने संरक्षित करता, तेव्हा तुम्ही रीस्टार्ट करता, फॅक्टरी रीसेट करता किंवा सिम काढून टाकता, तेव्हा ते लॉक होईल. बाय डीफॉल्ट, तुम्ही तुमचे डिव्हाइस अनलॉक करता, तेव्हा तुमचे डिव्हाइस तुमचे सिम आपोआप अनलॉक करेल.\n\nतुम्ही पिन एंटर करून तुमचे सिम कार्ड मॅन्युअली अनलॉक करणेदेखील निवडू शकता. eSIMs साठी मॅन्युअल संरक्षणदेखील उपलब्ध आहे.\n\nतुमचे सिम लॉक केलेले असले, तरीही आणीबाणी कॉलिंग उपलब्ध असते."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"तुम्ही तुमचे सिम कार्ड पिनने संरक्षित करता, तेव्हा तुम्ही रीस्टार्ट करता, फॅक्टरी रीसेट करता किंवा सिम काढून टाकता, तेव्हा ते लॉक होईल. बाय डीफॉल्ट, तुम्ही तुमचे डिव्हाइस अनलॉक करता, तेव्हा तुमचे डिव्हाइस तुमचे सिम आपोआप अनलॉक करेल.\n\nतुम्ही पिन एंटर करून तुमचे सिम कार्ड मॅन्युअली अनलॉक करणेदेखील निवडू शकता. eSIMs साठी मॅन्युअल संरक्षणदेखील उपलब्ध आहे.\n\nतुमचे सिम लॉक केलेले असले, तरीही आणीबाणी कॉलिंग उपलब्ध असते."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"सिम लॉक करा"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"सिम पिन बदला"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"तुमच्या सिम कार्डसाठी नवीन पिन सेट करा"</string>
@@ -1593,6 +1593,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"मॅन्युअल अनलॉक"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"तुम्ही सिम पिन सेट करता आणि तुमचे सिम कार्ड अनलॉक करण्यासाठी तो एंटर करता"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ऑटोमॅटिक अनलॉक"</string>
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"ऑटोमॅटिक अनलॉकवर बदलायचे आहे का?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"पुढे सुरू ठेवण्यासाठी तुमचा सिम पिन एंटर करा."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"तुम्ही डिव्हाइस अनलॉक करता, तेव्हा तुमचे डिव्हाइस सिम पिन सेट करते आणि सिम कार्ड अनलॉक करते"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"नवीन सिम पिन सेट करा"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम पिन ४ ते ८ अंकी असणे आवश्यक आहे"</string>
@@ -2869,6 +2871,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"नमुना नकाशा"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"नमुना ईमेल"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"सुप्रभात! प्रोजेक्टसाठी &lt;a href=&gt;शेअर केलेला दस्तऐवज&lt;/a&gt; इथे आहे. कृपया लाल रंगात मार्क केलेले &lt;font color=red&gt;तातडीचे आयटम&lt;/font&gt; आणि हिरव्या रंगात मार्क केलेले &lt;font color=green&gt;पूर्ण केलेले आयटम&lt;/font&gt; यांचे पुनरावलोकन करा."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"लाल-हिरवा, हिरवा रंग न दिसणे"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"लाल-हिरवा (द्वितीयवर्ण दृष्टिक्षीणता)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"लाल-हिरवा, लाल रंग न दिसणे"</string>
@@ -2966,6 +2970,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"कौशल्य, मोटर, सिनियर, संधिवात, rsi, स्ट्रोक, कंपन, मल्टीपल स्क्लेरोसिस, सेरेब्रल पाल्सी, थरथर, रिपेटेटिव्ह स्ट्रेन इंज्युरी, हात"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"डिले, डेक्सेरिटी, सिनियर"</string>
     <string name="print_settings" msgid="8519810615863882491">"प्रिंट"</string>
+    <string name="print_settings_accessories" msgid="3668684793588651063">"प्रिंट करा"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"प्रिंट, प्रिंटिंग, प्रिंटर"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"बंद"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{एक प्रिंट सेवा सुरू}other{# प्रिंट सेवा सुरू}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{एक प्रिंट जॉब}other{# प्रिंट जॉब}}"</string>
@@ -3331,7 +3337,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"हे डिव्हाइस अ‍ॅडमिन अ‍ॅप अ‍ॅक्टिव्हेट करा"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"डिव्हाइस ॲडमिन"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"हे ॲडमिन अ‍ॅप ॲक्टिव्हेट केल्याने ते <xliff:g id="APP_NAME">%1$s</xliff:g> अ‍ॅपला पुढील ऑपरेशन करण्याची अनुमती देईल:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"या डिव्हाइसचे व्यवस्थापन आणि नियंत्रण <xliff:g id="APP_NAME_0">%1$s</xliff:g> कडून केले जाईल. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> हे अ‍ॅप ब्लॉकिंग आणि आशयासंबंधी निर्बंध यांसारखी पालक नियंत्रणे सेटिंग्ज व्यवस्थापित करू शकतील."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"या डिव्हाइसचे व्यवस्थापन आणि नियंत्रण <xliff:g id="APP_NAME_0">%1$s</xliff:g> कडून केले जाईल. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> हे अ‍ॅप ब्लॉकिंग आणि आशयासंबंधी निर्बंध यांसारखी पालक नियंत्रणे सेटिंग्ज व्यवस्थापित करू शकतील."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> हे डिव्हाइस व्यवस्थापित करण्यात मदत करतील आणि त्यांच्याकडे अ‍ॅप व डिव्हाइस वापर, अ‍ॅप ब्लॉकिंग आणि आशयासंबंधी निर्बंध यांसारख्या पालक नियंत्रणे सेटिंग्जचा अ‍ॅक्सेस असेल"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"या डिव्हाइसचे व्यवस्थापन आणि नियंत्रण <xliff:g id="APP_NAME">%1$s</xliff:g> कडून केले जाईल."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"हे अ‍ॅडमिन अ‍ॅप सक्रिय आहे आणि ते <xliff:g id="APP_NAME">%1$s</xliff:g> अ‍ॅपला पुढील ऑपरेशन करण्याची अनुमती देते:"</string>
@@ -3731,7 +3737,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ब्लूटूथ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ब्लूटूथ, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"डिव्हाइस आणि अ‍ॅक्सेसरी"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"टचपॅड, कीबोर्ड, डिस्प्ले, आवाज"</string>
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"टचपॅड, कीबोर्ड, डिस्प्ले, आवाज, प्रिंट"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ब्राइटनेस, रंग, गडद थीम, लॉक स्क्रीन, मजकूर"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ब्राइटनेस, रंग, गडद थीम, लॉक स्क्रीन, मजकूर, स्पर्श"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ब्राइटनेस, रंग, गडद थीम, लॉक स्क्रीन, मजकूर, कनेक्ट केलेला डिस्प्ले"</string>
@@ -6574,6 +6580,31 @@
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"संंदर्भासह जागरूक असलेल्या AI ऑटोमेशनला अनुमती द्या"</string>
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"वैयक्तिक संदर्भ सिंक"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"पर्सनलाइझ केलेल्या सेवांसाठी संदर्भ डेटा सिंक करा"</string>
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ब्रॉडकास्ट आयडी: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"ऑडिओ स्ट्रीम"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ऑडिओ इयरबडवर Auracast ऐकण्यासाठी टॅप करा"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"जवळपास कोणतीही ऑडिओ स्ट्रीम नाहीत"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"पासवर्ड"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"अयोग्य पासवर्ड"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"ऑडिओ स्ट्रीम ऐकण्यासाठी, सर्वप्रथम LE ऑडिओ ला सपोर्ट करणारे हेडफोन या डिव्हाइसशी कनेक्ट करा."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"घोषणा"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"मीडिया ब्रॉडकास्ट"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"ब्लूटूथ बंद आहे"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> ऐकत आहे"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"ऐकत आहे"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"सेटिंग्ज लाँच करता आली नाहीत"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"एरर"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"ऑडिओ स्ट्रीम जोडले आहे"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ऑडिओ स्ट्रीम थांबवले आहे"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ऑडिओ स्ट्रीम संपले आहे"</string>
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
+    <skip />
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

@@ -1546,7 +1546,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM картасын қорғау"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM картасын PIN кодымен қорғауға болады. Сонда ол құрылғыдан шығарылса, оны пайдалану мүмкін болмайды"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Бұл құрылғыдан eSIM картасын өшіру мүмкін емес."</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"SIM картасын PIN кодымен қорғасаңыз, ол құрылғыны өшіріп қосқанда, зауыттық параметрлерге қайтарғанда немесе SIM картасын шығарғанда құлыпталады. Әдепкісінше, құрылғыңыздың құлпын ашқанда, SIM картасының құлпы да автоматты түрде ашылады.\n\nСондай-ақ PIN кодын енгізуді талап ету арқылы SIM картасының құлпын қолмен ашуды таңдауға болады. Сондай-ақ eSIM карталарын қолмен қорғауға болады.\n\nSIM картасы құлыптаулы болса да, құтқару қызметіне қоңырау шалу мүмкіндігі сақталады."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM картасын PIN кодымен қорғасаңыз, ол құрылғыны өшіріп қосқанда, зауыттық параметрлерге қайтарғанда немесе SIM картасын шығарғанда құлыпталады. Әдепкісінше, құрылғыңыздың құлпын ашқанда, SIM картасының құлпы да автоматты түрде ашылады.\n\nСондай-ақ PIN кодын енгізуді талап ету арқылы SIM картасының құлпын қолмен ашуды таңдауға болады. Сондай-ақ eSIM карталарын қолмен қорғауға болады.\n\nSIM картасы құлыптаулы болса да, құтқару қызметіне қоңырау шалу мүмкіндігі сақталады."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM картасын құлыптау"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN кодын өзгерту"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM картаға жаңа PIN кодын орнату"</string>
@@ -1593,6 +1593,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Құлыпты қолмен ашу"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"SIM картасының құлпын ашу үшін SIM картасының PIN кодын орнатып, оны енгізіңіз."</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Құлыпты автоматты түрде ашу"</string>
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Автоматты түрде құлыпты ашуға ауыстыру керек пе?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Жалғастыру үшін SIM картаңыздың PIN кодын енгізіңіз."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Құрылғыңыздың құлпын ашқан кезде, құрылғы SIM картасының PIN кодын орнатып, құлпын ашады."</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"SIM картасына жаңа PIN кодын орнату"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM картасының PIN коды 4–8 цифрдан тұруы керек."</string>
@@ -2869,6 +2871,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Карта үлгісі"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Электрондық хат үлгісі"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Қайырлы таң! Жобаға арналған &lt;a href=&gt;ортақ құжат&lt;/a&gt; осында. Қызыл түспен белгіленген &lt;font color=red&gt;шұғыл элементтерді&lt;/font&gt; және жасыл түспен белгіленген &lt;font color=green&gt;орындалған элементтерді&lt;/font&gt; қарап шығыңыз."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Қызыл мен жасыл, жасылды нашар көру"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Қызыл-жасыл (Дейтераномалия)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Қызыл мен жасыл, қызылды нашар көру"</string>
@@ -2966,6 +2970,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"ептілік, қозғалыс, қарт адам, артрит, туннельдік нейропатия, инсульт, діріл, шашыраңқы склероз, орталықтан сал болу, қалтырау, қайталанбалы қозғалыс зақымы, қол"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"кідіріс, ептілік, қарт адам"</string>
     <string name="print_settings" msgid="8519810615863882491">"Басып шығару"</string>
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Басып шығару"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"баспа, басып шығару, принтер"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Өшірулі"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 баспа қызметі қосулы}other{# баспа қызметі қосулы}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 баспа жұмысы}other{# баспа жұмысы}}"</string>
@@ -3331,7 +3337,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Осы құрылғы әкімшісі қолданбасын қосу"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Құрылғы әкімшісі"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Бұл әкімші қолданбасын қосу <xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасына келесі әрекеттерді орындауға рұқсат береді:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Бұл құрылғыны <xliff:g id="APP_NAME_0">%1$s</xliff:g> қолданбасы басқарады және бақылайды. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> қолданбаны блоктау және контент шектеулері сияқты ата-ана бақылауы параметрлерін басқара алады."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Бұл құрылғыны <xliff:g id="APP_NAME_0">%1$s</xliff:g> қолданбасы басқарады және бақылайды. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> қолданбаны блоктау және контент шектеулері сияқты ата-ана бақылауы параметрлерін басқара алады."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасы осы құрылғыны басқаруға көмектеседі және қолданба мен құрылғыны пайдалану, қолданбаны блоктау және контент шектеулері сияқты ата-ана бақылауы параметрлерін пайдалана алады."</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Сіздің құрылғыңызды <xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасы басқарады және бақылайды."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Бұл әкімші қолданбасы қосылған және <xliff:g id="APP_NAME">%1$s</xliff:g> қолданбасына келесі әрекеттерді орындауға рұқсат береді:"</string>
@@ -3731,7 +3737,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Құрылғы және аксессуарлар"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Сенсорлық тақта, пернетақта, дисплей, дыбыс"</string>
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Сенсорлық тақта, пернетақта, дисплей, дыбыс, басып шығару"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Жарықтық, түс, қараңғы режим, құлып экраны, мәтін"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Жарықтық, түс, қараңғы режим, құлып экраны, мәтіндік хабар, сенсор"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Жарықтық, түс, қараңғы режим, құлып экраны, мәтіндік хабар, қосылған дисплей"</string>
@@ -6574,6 +6580,31 @@
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Контекст бойынша ЖИ автоматтандыруға рұқсат беру"</string>
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Жеке контексті синхрондау"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Бейімделген қызметке контекстік деректі синхрондау"</string>
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Тарату идентификаторы: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Аудио трансляция"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio құлақаспаптарында Auracast-ты тыңдау үшін түртіңіз."</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Маңайда аудио трансляциялар жоқ."</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Құпия сөз"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Қате кілтсөз"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Аудио трансляцияны тыңдау үшін алдымен бұл құрылғыға LE Audio технологиясына қолдау көрсететін құлақаспаптарды жалғаңыз."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Хабарландыру"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Мультимедиа тарату"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth өшірулі"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> трансляциясын тыңдау"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Айта беріңіз"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Параметрлер ашылмады."</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Қате"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аудио трансляция қосылды."</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Аудио трансляция тоқтатылды."</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Аудио трансляция аяқталды."</string>
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
+    <skip />
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>
