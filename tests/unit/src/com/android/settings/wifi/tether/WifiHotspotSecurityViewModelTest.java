@@ -265,10 +265,10 @@ public class WifiHotspotSecurityViewModelTest {
         DevicePolicyManager devicePolicyManager =
                 mContext.getSystemService(DevicePolicyManager.class);
         when(devicePolicyManager.getResolvedDeviceWidePolicy(
-                DeviceConnectivityManagement.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
+                DeviceConnectivityManagement.Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL))
                 .thenReturn(
                         DeviceConnectivityManagement
-                                .WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
+                                .Wifi.WIFI_TETHERING_MINIMUM_SECURITY_LEVEL_WPA3_PERSONAL);
 
         WifiHotspotSecurityViewModel viewModel =
                 new WifiHotspotSecurityViewModel((Application) mContext);
