@@ -48,6 +48,7 @@ import java.util.Map;
  * This controller displays up to four recently used apps.
  * If there is no recently used app, we only show up an "App Info" preference.
  */
+// LINT.IfChange
 public class AppsPreferenceController extends BasePreferenceController implements
         LifecycleObserver {
 
@@ -226,3 +227,4 @@ public class AppsPreferenceController extends BasePreferenceController implement
         }
     }
 }
+// LINT.ThenChange(RecentAppsApiScreen.kt)
