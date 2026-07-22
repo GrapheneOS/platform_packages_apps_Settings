@@ -504,6 +504,7 @@ public class ProtectSimPrimaryScreenFragmentTest {
                     onView(withSubstring("2 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("Wrong PIN")).inRoot(isDialog()).check(doesNotExist());
                 });
     }
 

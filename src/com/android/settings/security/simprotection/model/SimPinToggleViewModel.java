@@ -192,7 +192,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                 requestShowEnterCurrentPinDialog();
             } else {
                 Log.d(TAG, "Using default PIN for enrollment.");
-                enrollToAutoPinManagement(mDefaultPin);
+                enrollToAutoPinManagement(mDefaultPin, /* isDefaultPin= */ true);
             }
         }
 
@@ -276,7 +276,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
         switch (mActiveFlow) {
             case TURNING_ON_MANUAL -> enableIccLock(pin);
             case TURNING_OFF_MANUAL -> disableIccLock(pin);
-            case TURNING_ON_AUTOMATIC -> enrollToAutoPinManagement(pin);
+            case TURNING_ON_AUTOMATIC -> enrollToAutoPinManagement(pin, /* isDefaultPin= */ false);
             default -> failFlow();
         }
     }
@@ -342,7 +342,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
         }
     }
 
-    private void enrollToAutoPinManagement(String currentPin) {
+    private void enrollToAutoPinManagement(String currentPin, boolean isDefaultPin) {
         mTelephonyManager
                 .createForSubscriptionId(mSubId)
                 .enrollSimInAutoPinManagement(
@@ -361,23 +361,29 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                             @Override
                             public void onError(
                                     @NonNull TelephonyManager.SimAutoPinManagementException error) {
-                                int errorCode = error.getErrorCode();
-                                Log.w(TAG, "Error enrolling: " + errorCode);
-
-                                if (Flags.simPinAutoManagementAdditions()
-                                        && errorCode
-                                                == TelephonyManager
-                                                        .SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
-                                        && error.getAttemptsRemaining() > 0) {
-                                    mUiActionRequest.setValue(
-                                            new SimPinViewModelEvent<>(
-                                                    new ActionRequest.ShowIncorrectPinDialog(
-                                                            error.getAttemptsRemaining())));
-                                } else {
-                                    failFlow();
-                                }
+                                handleEnrollmentError(error, isDefaultPin);
                             }
                         });
+    }
+
+    private void handleEnrollmentError(
+            @NonNull TelephonyManager.SimAutoPinManagementException error, boolean isDefaultPin) {
+        int errorCode = error.getErrorCode();
+        Log.w(TAG, "Error enrolling: " + errorCode);
+
+        if (Flags.simPinAutoManagementAdditions()
+                && errorCode == TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
+                && error.getAttemptsRemaining() > 0) {
+            ActionRequest actionRequest =
+                    isDefaultPin
+                            ? new ActionRequest.ShowEnterCurrentPinDialog(
+                                    error.getAttemptsRemaining())
+                            : new ActionRequest.ShowIncorrectPinDialog(
+                                    error.getAttemptsRemaining());
+            mUiActionRequest.setValue(new SimPinViewModelEvent<>(actionRequest));
+        } else {
+            failFlow();
+        }
     }
 
     private void unenrollFromAutomaticPinManagement() {
