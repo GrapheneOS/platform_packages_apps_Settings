@@ -29,6 +29,7 @@ import com.android.settings.testutils.shadow.SettingsShadowResources
 import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsGlobalStore
+import com.google.android.setupdesign.items.ItemInflater
 import com.google.android.setupdesign.items.SwitchItem
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
@@ -277,5 +278,19 @@ class RemoveAnimationsSwitchItemControllerTest {
         controller.bindData(item)
 
         assertThat(item.isVisible()).isFalse()
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_ENABLE_REMOVE_ANIMATIONS_IN_SETUP_WIZARD)
+    fun xmlItem_hasExpectedTitleAndSummary() {
+        val item =
+            ItemInflater(context)
+                .inflate(R.xml.accessibility_suw_screen_items)
+                .findItemById(R.id.remove_animations_in_suw) as SwitchItem
+
+        assertThat(item.title.toString())
+            .isEqualTo(context.getString(R.string.accessibility_disable_animations))
+        assertThat(item.summary.toString())
+            .isEqualTo(context.getString(R.string.accessibility_disable_animations_summary))
     }
 }
