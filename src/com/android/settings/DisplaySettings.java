@@ -132,7 +132,7 @@ public class DisplaySettings extends DashboardFragment {
         controllers.add(new ThemePreferenceController(context));
         controllers.add(new BrightnessLevelPreferenceController(context, lifecycle));
 
-        if (DesktopSettingsUtils.shouldShowTopLevelDeviceCategory(context)) {
+        if (DesktopSettingsUtils.shouldShowExternalDisplaySettings(context)) {
             controllers.add(new ExternalDisplayPreferenceController(context, lifecycle));
         }
         return controllers;
