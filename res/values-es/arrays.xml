@@ -511,7 +511,7 @@
   <string-array name="display_over_apps_permission_change_exempt">
   </string-array>
   <string-array name="action_corner_action_titles">
-    <item msgid="8199124402836468201">"Ninguna"</item>
+    <item msgid="8199124402836468201">"Ninguno"</item>
     <item msgid="321837941231023175">"Inicio"</item>
     <item msgid="953234843613969792">"Aplicaciones recientes"</item>
     <item msgid="1713942773283586136">"Notificaciones"</item>
