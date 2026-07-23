@@ -22,7 +22,6 @@ import android.util.Log
 import com.android.settings.appfunctions.DeviceStateAppFunctionType
 import com.android.settings.appfunctions.DeviceStateProviderExecutorResult
 import com.android.settings.appfunctions.stateprovidersources.AppsStateSource
-import com.android.settings.appfunctions.stateprovidersources.AppsStorageStateSource
 import com.android.settings.appfunctions.stateprovidersources.BatterySaverStateSource
 import com.android.settings.appfunctions.stateprovidersources.BatteryStatusStateSource
 import com.android.settings.appfunctions.stateprovidersources.DeviceStateSource
@@ -54,7 +53,6 @@ class AndroidApiStateProviderExecutor(private val context: Context) : DeviceStat
     // List of all active DeviceStateSource
     private val settingStates: List<DeviceStateSource> =
         listOf(
-            AppsStorageStateSource(),
             BatterySaverStateSource(),
             BatteryStatusStateSource(),
             LockScreenStateSource(),
