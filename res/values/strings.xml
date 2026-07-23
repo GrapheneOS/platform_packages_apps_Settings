@@ -3609,7 +3609,7 @@
     <!-- Title of the page that offers manual and automatic SIM protection  [CHAR LIMIT=60] -->
     <string name="sim_protection_title">SIM protection</string>
     <!-- Header of the SIM protection settings page.  [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_page_header">You can protect your SIM card with a PIN, so it can\u2019t be used if removed from this device</string>
+    <string name="sim_protection_page_header">You can protect your SIM by requiring a PIN to unlock it when it\u2019s removed from this device</string>
     <!-- Summary of the "Convert to eSim" preference in the SIM protection settings page  [CHAR LIMIT=80] -->
     <string name="convert_to_esim_summary">eSIM can\u2019t be removed from this device</string>
     <!-- Footer text for the SIM protection settings page  [CHAR LIMIT=NONE] -->
