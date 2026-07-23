@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Detailed NFC logging is intended for development purposes only. Additional NFC data is included in bug reports, which may contain private information. Restart your device to change this setting."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Restart"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"External displays"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Built-in display"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Universal cursor"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Move your mouse between displays"</string>
@@ -1602,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PINs don\'t match"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Wrong PIN. # attempt left.}other{Wrong PIN. # attempts left.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Enter your SIM PIN"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Enter your new SIM PIN"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Re-enter your new SIM PIN"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Enter your current SIM PIN"</string>
@@ -2540,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"About magnification"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Learn more about magnification"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Magnification type"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Magnify your full screen, a specific area, or switch between both options"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Full screen"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Partial screen"</string>
@@ -5133,6 +5155,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Change default wallet"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"gestures, shortcut"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"pay, payments"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Flip camera for selfie"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Navigation mode"</string>
@@ -6597,14 +6625,9 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audio stream added"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio stream stopped"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio stream ended"</string>
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Proactive Assistance"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Proactive Assistance uses what\'s on your screen, your notifications and info from apps that you choose to show you suggestions at the right moment."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Use Proactive Assistance"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"The device must support Proactive Assistance"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Proactive Assistance is not available on this device"</string>
 </resources>

@@ -157,7 +157,7 @@
     <string name="bluetooth_phonebook_request" msgid="1085102844577089889">"ఫోన్ పుస్తకం యాక్సెస్ రిక్వెస్ట్‌"</string>
     <string name="bluetooth_map_request" msgid="8664081227240707479">"సందేశ యాక్సెస్ రిక్వెస్ట్‌"</string>
     <string name="bluetooth_device_name_summary" msgid="8678342689845439583">"ఇతర డివైజ్‌లకు \'<xliff:g id="DEVICE_NAME">^1</xliff:g>\' లాగా కనిపిస్తుంది"</string>
-    <string name="bluetooth_off_footer" msgid="76578735660216295">"ఇతర పరికరాలతో కనెక్ట్ చేయడానికి బ్లూటూత్‌ను ఆన్ చేయండి"</string>
+    <string name="bluetooth_off_footer" msgid="76578735660216295">"ఇతర డివైజ్‌లతో కనెక్ట్ చేయడానికి బ్లూటూత్‌ను ఆన్ చేయండి"</string>
     <string name="bluetooth_paired_device_title" msgid="3240639218362342026">"మీ పరికరాలు"</string>
     <string name="bluetooth_pairing_page_title" msgid="3403981358823707692">"కొత్త డివైజ్‌ను పెయిర్ చేయండి"</string>
     <string name="bluetooth_disable_a2dp_hw_offload" msgid="5942913792817797541">"బ్లూటూత్ A2DP హార్డ్‌వేర్ ఆఫ్‌లోడ్‌ను డిజేబుల్ చేయండి"</string>
@@ -355,7 +355,7 @@
     <string name="date_time_24hour" msgid="286679379105653406">"24-గంటల ఫార్మాట్‌ను ఉప‌యోగించండి"</string>
     <string name="date_time_set_time_title" msgid="2870083415922991906">"సమయం"</string>
     <string name="time_format_category_title" msgid="3122743852067365261">"12-గంటల / 24-గంటల ఫార్మాట్"</string>
-    <string name="time_format_page_title" msgid="2599662358219245734">"సమయ ఫార్మాట్"</string>
+    <string name="time_format_page_title" msgid="2599662358219245734">"టైమ్ ఫార్మాట్"</string>
     <string name="time_more_settings_category_title" msgid="8304427350974443921">"మరిన్ని సెట్టింగ్‌లు"</string>
     <string name="time_format_subtitle" msgid="7291642514630113614">"ఈ సెట్టింగ్ ఆధారంగా అప్లికేషన్‌లు మీ టైమ్ ఫార్మాట్‌ను ఉపయోగిస్తాయి"</string>
     <string name="time_format_options_category_title" msgid="8323377746209428543">"సమయ ఫార్మాట్‌ను ఎంచుకోండి"</string>
@@ -469,7 +469,7 @@
     <string name="security_settings_fingerprint_preference_title" msgid="2484965173528415458">"వేలిముద్ర"</string>
     <string name="security_settings_fingerprint_settings_preferences_category" msgid="8975029409126780752">"వేలిముద్ర అన్‌లాక్‌ను ఉపయోగిస్తున్నప్పుడు"</string>
     <string name="security_settings_work_fingerprint_preference_title" msgid="2076006873519745979">"ఆఫీస్ కోసం వేలిముద్ర"</string>
-    <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"వర్క్ కోసం వేలిముద్ర"</string>
+    <string name="security_settings_work_fingerprint_preference_title_new" msgid="8967333987631878868">"వర్క్-ప్లేస్ కోసం వేలిముద్ర అన్‌లాక్"</string>
     <string name="fingerprint_check_enrolled_title" msgid="1007921571704991108">"ఎన్‌రోల్ అయిన‌ వేలిముద్రలను చెక్ చేయండి"</string>
     <string name="fingerprint_add_title" msgid="1837610443487902050">"వేలిముద్రను (ఫింగర్‌ప్రింట్‌ను) జోడించండి"</string>
     <string name="security_settings_fingerprint_preference_summary" msgid="8486134175759676037">"{count,plural, =1{వేలిముద్ర జోడించబడింది}other{# వేలిముద్రలు జోడించబడ్డాయి}}"</string>
@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"డీటెయిల్డ్ NFC లాగింగ్ కేవలం డెవలప్‌మెంట్ ప్రయోజనాల కోసం మాత్రమే. బగ్ రిపోర్ట్‌లలో అదనపు NFC డేటా ఉంటుంది, ఇందులో ప్రైవేట్ సమాచారం ఉండవచ్చు. ఈ సెట్టింగ్‌ను మార్చడానికి మీ డివైజ్‌ను రీస్టార్ట్ చేయండి."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"రీస్టార్ట్ చేయండి"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"ఎక్స్‌టర్నల్ డిస్‌ప్లేలు"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"బిల్ట్-ఇన్ డిస్‌ప్లే"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"యూనివర్సల్ కర్సర్"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"మీ మౌస్‌ను ఒక డిస్‌ప్లే నుండి ఇంకో డిస్‌ప్లేకు షిఫ్ట్ చేయండి"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM ప్రొటెక్షన్"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"మీరు మీ SIM కార్డ్‌ను PINతో ప్రొటెక్ట్ చేసుకోవచ్చు, దీనివల్ల ఈ డివైజ్ నుండి తీసివేసినప్పుడు దాన్ని ఎవరూ ఉపయోగించలేరు"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"ఈ డివైజ్ నుండి eSIMను తీసివేయడం సాధ్యపడదు"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"మీరు PINతో మీ SIM కార్డ్‌ను ప్రొటెక్ట్ చేసినప్పుడు, మీరు రీస్టార్ట్ చేసినా, ఫ్యాక్టరీ రీసెట్ చేసినా లేదా SIMను తీసివేసినా అది లాక్ అవుతుంది. మీరు మీ డివైజ్‌ను అన్‌లాక్ చేసినప్పుడు, ఆటోమేటిక్ సెట్టింగ్ ప్రకారం మీ డివైజ్ మీ SIMను కూడా ఆటోమేటిక్‌గా అన్‌లాక్ చేస్తుంది.\n\nమీరు PINను ఎంటర్ చేయడం ద్వారా మీ SIM కార్డ్‌ను మాన్యువల్‌గా అన్‌లాక్ చేయడాన్ని కూడా ఎంచుకోవచ్చు. eSIMల కోసం మాన్యువల్ ప్రొటెక్షన్ కూడా అందుబాటులో ఉంది.\n\nమీ SIM లాక్ అయి ఉన్నప్పటికీ అత్యవసర కాల్స్ (ఎమర్జెన్సీ కాల్స్) చేసుకోవచ్చు."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIMను లాక్ చేయండి"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PINను మార్చండి"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"మీ SIM కార్డ్ కోసం కొత్త PINను సెట్ చేయండి"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"మాన్యువల్ అన్‌లాక్"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"మీరు ఒక SIM PINను సెట్ చేసి, మీ SIM కార్డ్‌ను అన్‌లాక్ చేయడానికి దాన్ని ఎంటర్ చేయండి"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ఆటోమేటిక్ అన్‌లాక్"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"ఆటోమేటిక్ అన్‌లాక్‌కు మార్చాలా?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"కొనసాగించడానికి మీ SIM PINను ఎంటర్ చేయండి"</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"మీరు డివైజ్‌ను అన్‌లాక్ చేసినప్పుడు, మీ డివైజ్ ఒక SIM PINను సెట్ చేసి, SIM కార్డ్‌ను అన్‌లాక్ చేస్తుంది"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"కొత్త SIM PINను సెట్ చేయండి"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN తప్పనిసరిగా 4 నుండి 8 అంకెలను కలిగి ఉండాలి"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"]PINలు మ్యాచ్ కాలేదు"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{పిన్ తప్పుగా ఉంది. # ప్రయత్నం మిగిలి ఉంది.}other{PIN తప్పుగా ఉంది. # ప్రయత్నాలు మిగిలి ఉన్నాయి.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"మీ SIM PINను ఎంటర్ చేయండి"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"మీ కొత్త SIM PINను ఎంటర్ చేయండి"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"మీ కొత్త SIM PINను మళ్లీ ఎంటర్ చేయండి"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"మీ ప్రస్తుత SIM PINను ఎంటర్ చేయండి"</string>
@@ -2543,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"మ్యాగ్నిఫికేషన్ గురించి"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"మ్యాగ్నిఫికేషన్ గురించి మరింత తెలుసుకోండి"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"మ్యాగ్నిఫికేషన్ రకం"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"ఫుల్ స్క్రీన్‌ను గానీ, నిర్దిష్ట ఏరియాను గానీ మ్యాగ్నిఫై చేయండి లేదా రెండు ఆప్ష‌న్‌ల మ‌ధ్య మారండి"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"ఫుల్ స్క్రీన్"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"పాక్షిక స్క్రీన్"</string>
@@ -2874,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"శాంపిల్ మ్యాప్"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"శాంపిల్ ఈమెయిల్"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"గుడ్ మార్నింగ్! ప్రాజెక్ట్ కోసం &lt;a href=&gt;షేర్ చేసిన డాక్యుమెంట్&lt;/a&gt; ఇక్కడ ఉంది. ఎరుపు రంగులో మార్క్ చేసిన &lt;font color=red&gt;అత్యవసర ఐటెమ్‌లను&lt;/font&gt;, ఆకుపచ్చ రంగులో మార్క్ చేసిన &lt;font color=green&gt;పూర్తయిన ఐటెమ్‌లను&lt;/font&gt; దయచేసి రివ్యూ చేయండి."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"ఒరిజినల్ రంగులను చూడండి"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"రెడ్-గ్రీన్, గ్రీన్‌ను సరిగా గుర్తించలేకపోవడం"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ఎరుపు-ఆకుపచ్చ (డ్యూటెరానోమలీ)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"రెడ్-గ్రీన్, రెడ్‌ను సరిగా గుర్తించలేకపోవడం"</string>
@@ -2973,10 +2991,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"నేర్పరితనం, మోటార్, సీనియర్, ఆర్థరైటిస్, rsi, స్ట్రోక్, వణుకు, మల్టిపుల్ స్క్లేరోసిస్, సెరిబ్రల్ పాల్సీ, వణుకు, రిపీటీటివ్ స్ట్రెయిన్ గాయం, చేయి"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"ఆలస్యం, నేర్పరితనం, సీనియర్"</string>
     <string name="print_settings" msgid="8519810615863882491">"ప్రింటింగ్‌"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"ప్రింట్ చేయండి"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"ప్రింట్, ప్రింటింగ్, ప్రింటర్"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"ఆఫ్"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 ప్రింట్ సర్వీస్ ఆన్‌లో ఉంది}other{# ప్రింట్ సర్వీస్‌లు ఆన్‌లో ఉన్నాయి}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 ప్రింట్ టాస్క్}other{# ప్రింట్ టాస్క్‌లు}}"</string>
@@ -3742,8 +3758,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"బ్లూటూత్, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"బ్లూటూత్, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"డివైజ్ &amp; యాక్సెసరీలు"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"టచ్‌ప్యాడ్, కీబోర్డ్, డిస్‌ప్లే, సౌండ్, ప్రింట్"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"బ్రైట్‌నెస్, రంగు, డార్క్ థీమ్, లాక్ స్క్రీన్, టెక్స్ట్"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"బ్రైట్‌నెస్, రంగు, డార్క్ థీమ్, లాక్ స్క్రీన్, టెక్స్ట్, టచ్"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"బ్రైట్‌నెస్, రంగు, డార్క్ థీమ్, లాక్ స్క్రీన్, టెక్స్ట్, కనెక్ట్ చేసిన డిస్‌ప్లే"</string>
@@ -5139,6 +5154,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"ఆటోమేటిక్ సెట్టింగ్ వాలెట్‌ను మార్చండి"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"సంజ్ఞలు, షార్ట్‌కట్"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"పే, పేమెంట్స్"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"సెల్ఫీ కోసం కెమెరాను తిప్పండి"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"నావిగేషన్ మోడ్"</string>
@@ -5872,7 +5893,7 @@
     <string name="keywords_media_controls" msgid="8345490568291778638">"మీడియా"</string>
     <string name="camera_extensions_fallback_title" msgid="3604579046777004989">"కెమెరా సాఫ్ట్‌వేర్ ఎక్స్‌టెన్షన్‌లను అనుమతించండి"</string>
     <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"HDR, నైట్ విజన్, లేదా ఇతర కెమెరా ఎక్స్‌టెన్షన్‌ల వంటి అడ్వాన్స్‌డ్ కెమెరా ఫీచర్‌లకు చెందిన సాఫ్ట్‌వేర్ ఇంప్లిమెంటేషన్‌ను ఆటోమేటిక్‌గా ఎనేబుల్ చేస్తుంది."</string>
-    <string name="connected_device_see_all_summary" msgid="2056010318537268108">"బ్లూటూత్ ఆన్ చేయబడుతుంది"</string>
+    <string name="connected_device_see_all_summary" msgid="2056010318537268108">"బ్లూటూత్ ఆన్ అవుతుంది"</string>
     <string name="provider_internet_settings" msgid="3831259474776313323">"ఇంటర్నెట్"</string>
     <string name="provider_network_settings_title" msgid="2624756136016346774">"SIMలు"</string>
     <string name="calls_and_sms" msgid="1931855083959003306">"కాల్స్ &amp; SMS"</string>
@@ -6588,46 +6609,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"పర్సనల్ కాంటెక్స్ట్ సింక్"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"పర్సనలైజ్డ్ సర్వీసుల కోసం: సింక్ కాంటెక్స్ట్ డేటా"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"బ్రాడ్‌కాస్ట్ (ప్రసార) ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"ఆడియో స్ట్రీమ్"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE ఆడియో ఇయర్‌బడ్స్‌ ద్వారా Auracast వినడానికి ట్యాప్ చేయండి"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"సమీపంలో ఆడియో స్ట్రీమ్‌లు ఏవీ లేవు"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"పాస్‌వర్డ్"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"తప్పు పాస్‌వర్డ్"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"ఆడియో స్ట్రీమ్‌ను వినడానికి, ముందుగా ఈ డివైజ్‌కు LE ఆడియో సపోర్ట్ చేసే హెడ్‌ఫోన్స్‌ను కనెక్ట్ చేయండి."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"అనౌన్స్‌మెంట్"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"మీడియా ప్రసారం"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"బ్లూటూత్ ఆఫ్‌లో ఉంది"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> వింటున్నారు"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"వింటోంది"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"సెట్టింగ్‌లను ప్రారంభించడం సాధ్యపడలేదు"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"ఎర్రర్"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"ఆడియో స్ట్రీమ్‌ను జోడించారు"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ఆడియో స్ట్రీమ్ ఆగిపోయింది"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ఆడియో స్ట్రీమ్ ముగిసింది"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ముందస్తు సహాయం"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"మీ స్క్రీన్‌పై ఉన్న కంటెంట్‌ను, మీ నోటిఫికేషన్‌లను, మీరు ఎంచుకున్న యాప్‌ల నుండి సమాచారాన్ని ముందస్తు సహాయం ఉపయోగిస్తుంది, తద్వారా మీకు సరైన సమయంలో సూచనలను అందిస్తుంది."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ముందస్తు సహాయాన్ని ఉపయోగించండి"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"డివైజ్ తప్పనిసరిగా ముందస్తు సహాయాన్ని సపోర్ట్ చేయాలి"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"ఈ డివైజ్‌లో ముందస్తు సహాయం అందుబాటులో లేదు"</string>
 </resources>

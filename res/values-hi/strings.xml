@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"एनएफ़सी का लाॅग सिर्फ़ डेवलपमेंट के मकसद से बनाया गया है. गड़बड़ी की रिपोर्ट में एनएफ़सी का अतिरिक्त डेटा शामिल होता है. इसमें निजी जानकारी भी शामिल हो सकती है. इस सेटिंग को बदलने के लिए, डिवाइस को रीस्टार्ट करें."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"रीस्टार्ट करें"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"बाहरी डिसप्ले"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"डिसप्ले की पहले से मौजूद सेटिंग"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"यूनिवर्सल कर्सर"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"अपने माउस को अलग-अलग डिसप्ले पर ले जाएं"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"सिम की सुरक्षा"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"अपने सिम कार्ड को पिन की मदद से सुरक्षित किया जा सकता है. इससे, इस डिवाइस से सिम कार्ड निकालने पर, सिम का इस्तेमाल नहीं किया जा सकेगा"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"इस डिवाइस से ई-सिम नहीं हटाया जा सकता"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"अगर सिम कार्ड को पिन की मदद से सुरक्षित किया गया है, तो डिवाइस को रीस्टार्ट करने, फ़ैक्ट्री रीसेट करने या सिम कार्ड निकालने पर वह लॉक हो जाएगा. डिफ़ॉल्ट रूप से, डिवाइस अनलॉक करने पर आपका सिम अपने-आप अनलॉक हो जाएगा.\n\nपिन डालकर, सिम कार्ड को मैन्युअल तरीके से भी अनलॉक किया जा सकता है. ई-सिम, मैन्युअल तरीके से भी सुरक्षित किए जा सकते हैं.\n\nसिम लॉक होने पर भी, आपातकालीन कॉल करने की सुविधा उपलब्ध रहती है."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"सिम लॉक करें"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"सिम का पिन बदलें"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"अपने सिम कार्ड के लिए नया पिन सेट करें"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"मैन्युअल तरीके से अनलॉक करने की सुविधा"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"इस मोड में, आपकी ओर से सिम के लिए एक पिन सेट किया जाता है और सिम कार्ड को अनलॉक करने के लिए इसका इस्तेमाल किया जाता है"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"अपने-आप अनलॉक होने की सुविधा"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"क्या आपको अपने-आप अनलॉक होने की सुविधा चालू करनी है?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"जारी रखने के लिए अपने सिम का पिन डालें."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"डिवाइस अनलॉक करने पर, आपका डिवाइस अपने-आप सिम के लिए एक पिन सेट करता है और सिम कार्ड को भी अनलॉक कर देता है"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"सिम के लिए नया पिन सेट करें"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम के पिन में 4 से 8 अंक होने चाहिए"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"पिन मेल नहीं खा रहे हैं"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{डाला गया पिन गलत है. आपके पास # मौका और बचा है.}one{डाला गया पिन गलत है. आपके पास # मौका और बचा है.}other{डाला गया पिन गलत है. आपके पास # मौके और बचे हैं.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"अपने सिम का पिन डालें"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"अपने सिम का नया पिन डालें"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"अपने नए सिम का पिन फिर से डालें"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"अपने सिम का मौजूदा पिन डालें"</string>
@@ -2543,6 +2554,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"ज़ूम करने की सुविधा के बारे में जानकारी"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"ज़ूम करने की सुविधा के बारे में ज़्यादा जानें"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"ज़ूम के लिए प्राथमिकता"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"फ़्लोटिंग सेटिंग पैनल दिखाएं"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"इससे, ज़ूम करने की सेटिंग को तुरंत स्विच करने के लिए एक बटन दिखेगा"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"ज़ूम किए जा रहे कॉन्टेंट के ऊपर पैनल दिखाएं"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"स्क्रीन का सिर्फ़ एक हिस्सा ज़ूम करने के दौरान, यह सुविधा उपलब्ध नहीं होगी"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"स्क्रीन के कुछ हिस्से या पूरी स्क्रीन को ज़ूम करें या फिर इन दोनों विकल्पों के बीच स्विच करें"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"फ़ुल स्क्रीन"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"स्क्रीन का कुछ हिस्सा"</string>
@@ -2874,8 +2889,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"सैंपल मैप"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"सैंपल ईमेल"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"गुड मॉर्निंग! प्रोजेक्ट के लिए &lt;a href=&gt;शेयर किया गया दस्तावेज़&lt;/a&gt; यहां दिया गया है. कृपया लाल रंग से मार्क किए गए &lt;font color=red&gt;ज़रूरी आइटम&lt;/font&gt; और हरे रंग से मार्क किए गए &lt;font color=green&gt;पूरे हो चुके आइटम&lt;/font&gt; की समीक्षा करें."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"ओरिजनल कलर देखें"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ऐसी समस्या जिसमें हरा रंग लाल दिखता है"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"लाल-हरा (ड्यूटरनॉमली)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ऐसी समस्या जिसमें लाल रंग हरा दिखता है"</string>
@@ -2973,10 +2987,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"डेक्स्टेरिटी, मोटर, सीनियर, अर्थराइटिस, आरएसआई, स्ट्रोक, ट्रेमोर, मल्टिपल स्क्लिरोसिस, सेरब्रल पॉल्ज़ी, शेकिंग, रेपेटिटिव स्ट्रेन इंजरी, हैंड"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"डीले, डेक्स्टेरिटी, सीनियर"</string>
     <string name="print_settings" msgid="8519810615863882491">"प्रिंटिंग"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"प्रिंट"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"प्रिंट, प्रिंटिंग, प्रिंटर"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"बंद"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{प्रिंट करने की 1 सेवा चालू है}one{प्रिंट करने की # सेवा चालू है}other{प्रिंट करने की # सेवाएं चालू हैं}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 प्रिंट जॉब}one{# प्रिंट जॉब}other{# प्रिंट जॉब}}"</string>
@@ -3742,8 +3754,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ब्लूटूथ, Android Auto, एनएफ़सी"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ब्लूटूथ, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"डिवाइस और ऐक्सेसरी"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"टचपैड, कीबोर्ड, डिसप्ले, साउंड, प्रिंट"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"स्क्रीन की रोशनी, रंग, गहरे रंग वाली थीम, लॉक स्क्रीन, टेक्स्ट"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"स्क्रीन की रोशनी, रंग, गहरे रंग वाली थीम, लॉक स्क्रीन, टेक्स्ट"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"स्क्रीन की रोशनी, रंग, गहरे रंग वाली थीम, लॉक स्क्रीन, टेक्स्ट, कनेक्ट किया गया डिसप्ले"</string>
@@ -5139,6 +5150,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"डिफ़ॉल्ट वॉलेट बदलें"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"हाथ के जेस्चर, शॉर्टकट"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"पेमेंट करें, पेमेंट"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"सेल्फ़ी के लिए कैमरा फ़्लिप करें"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"नेविगेशन मोड"</string>
@@ -5750,7 +5767,7 @@
     <string name="content_capture" msgid="868372905432812238">"ऐप्लिकेशन की सामग्री"</string>
     <string name="content_capture_summary" msgid="49720773699715531">"ऐप्लिकेशन को Android सिस्टम में कॉन्टेंट भेजने की अनुमति मिल जाती है"</string>
     <string name="capture_system_heap_dump_title" msgid="9210974110606886455">"सिस्टम हीप डंप कैप्चर करें"</string>
-    <string name="development_memtag_page_title" msgid="3546667618748029188">"मेमोरी टैगिंग एक्सटेंशन"</string>
+    <string name="development_memtag_page_title" msgid="3546667618748029188">"Memory Tagging Extension"</string>
     <string name="development_memtag_intro" msgid="8032596625527637164">"मेमोरी टैगिंग एक्सटेंशन (एमटीई) आपके ऐप्लिकेशन में मेमोरी की सुरक्षा की गड़बड़ियों को ढूंढने में मदद करता है और ऐप्लिकेशन में मौजूद नेटिव कोड को और सुरक्षित बना सकता है."</string>
     <string name="development_memtag_footer" msgid="5681925148773626562">"एमटीई चालू करने पर, डिवाइस की परफ़ॉर्मेंस कम हो सकती है."</string>
     <string name="development_memtag_learn_more" msgid="8961984806973926704">"एमटीई के बारे में ज़्यादा जानें"</string>
@@ -6587,46 +6604,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"निजी संदर्भ सिंक करने की सुविधा"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"कॉन्टेक्स्ट डेटा सिंक करके मनमुताबिक सेवाएं पाएं"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ब्रॉडकास्ट आईडी: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"ऑडियो स्ट्रीम"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio वाले ईयरबड पर Auracast सुनने के लिए टैप करें"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"आस-पास कोई ऑडियो स्ट्रीम नहीं है"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"पासवर्ड"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"गलत पासवर्ड"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"किसी ऑडियो स्ट्रीम को सुनने के लिए, पहले इस डिवाइस से एक ऐसा हेडफ़ोन कनेक्ट करें जिस पर LE Audio काम करता है."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"सूचना"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"मीडिया ब्रॉडकास्ट"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"ब्लूटूथ बंद है"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> को सुना जा रहा है"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"सुनी जा रही है"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"सेटिंग लॉन्च नहीं की जा सकीं"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"गड़बड़ी"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"ऑडियो स्ट्रीम जोड़ी गई"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ऑडियो स्ट्रीम बंद हो गई"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ऑडियो स्ट्रीम खत्म हो गई"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"अपने-आप मिलने वाली मदद"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"\'अपने-आप मिलने वाली मदद\' सुविधा, आपकी स्क्रीन पर दिख रहे कॉन्टेंट, सूचनाओं, और आपके चुने गए ऐप्लिकेशन से मिली जानकारी का इस्तेमाल करती है, ताकि आपको सही समय पर सुझाव मिल सकें."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"\'अपने-आप मिलने वाली मदद\' सुविधा इस्तेमाल करें"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"डिवाइस पर \'अपने-आप मिलने वाली मदद\' सुविधा उपलब्ध होनी चाहिए"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"\'अपने-आप मिलने वाली मदद\' सुविधा इस डिवाइस पर उपलब्ध नहीं है"</string>
 </resources>
