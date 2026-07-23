@@ -814,6 +814,33 @@ public class ControlAutoSimPinManagementFragmentTest {
     @EnableFlags({
         android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
     })
+    public void switchManualToAutomatic_supplyIccLockPinFails_showsPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        ShadowAutoManagedSimPinHelper.sDefaultPin = "1234";
+        ShadowAutoManagedSimPinHelper.sIsPinAttemptsBelowMin = false;
+
+        // Mock supplyIccLockPin failure (e.g. modem exception)
+        CustomShadowTelephonyManager.sSupplyIccLockPinException =
+                new RuntimeException("Modem error");
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    // Because supplyIccLockPin failed, fall back to showing PIN dialog
+                    onView(withText(R.string.change_to_automatic_unlock_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
     public void switchAutomaticToManual_confirmMismatch_showsMismatchError() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
