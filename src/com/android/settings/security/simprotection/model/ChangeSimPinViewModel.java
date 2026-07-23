@@ -57,9 +57,11 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
     }
 
     private State mState = State.ENTER_CURRENT_PIN;
+    private boolean mIsFlowActive = false;
     @Nullable private String mCurrentPin;
     @Nullable private String mNewPin;
     private int mSubId;
+    private final AutoManagedSimPinHelper mHelper;
 
     private final MutableLiveData<SimPinViewModelEvent<DialogRequest>> mDialogRequest =
             new MutableLiveData<>();
@@ -70,6 +72,7 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
 
     public ChangeSimPinViewModel(@NonNull Application application) {
         super(application);
+        mHelper = new AutoManagedSimPinHelper(application);
     }
 
     public LiveData<SimPinViewModelEvent<DialogRequest>> getDialogRequest() {
@@ -86,12 +89,36 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
 
     /** Initiates the PIN change flow. */
     public void startChangePinFlow(int subId) {
+        if (mIsFlowActive) {
+            Log.w(TAG, "Attempted to start flow while another flow is active.");
+            return;
+        }
+        mIsFlowActive = true;
         mSubId = subId;
         mState = State.ENTER_CURRENT_PIN;
         mCurrentPin = null;
         mNewPin = null;
-        mDialogRequest.setValue(
-                new SimPinViewModelEvent<>(new DialogRequest(mState, ErrorType.NONE, 0)));
+        Futures.addCallback(
+                mHelper.getPinAttemptsRemaining(mSubId),
+                new FutureCallback<Integer>() {
+                    @Override
+                    public void onSuccess(@NonNull Integer attemptsRemaining) {
+                        mDialogRequest.setValue(
+                                new SimPinViewModelEvent<>(
+                                        new DialogRequest(
+                                                mState, ErrorType.NONE, attemptsRemaining)));
+                    }
+
+                    @Override
+                    public void onFailure(@NonNull Throwable t) {
+                        Log.e(TAG, "Failed to get PIN attempts", t);
+                        // Fallback to not showing attempts
+                        mDialogRequest.setValue(
+                                new SimPinViewModelEvent<>(
+                                        new DialogRequest(mState, ErrorType.NONE, 0)));
+                    }
+                },
+                getApplication().getMainExecutor());
     }
 
     /** Called by the DialogFragment when the user presses OK. */
@@ -127,6 +154,7 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
 
     /** Called by the DialogFragment when the user presses Cancel. */
     public void handleEntryCancelled() {
+        mIsFlowActive = false;
         resetState();
         mCancelEvent.setValue(new SimPinViewModelEvent<>(true));
     }
@@ -172,6 +200,7 @@ public class ChangeSimPinViewModel extends AndroidViewModel {
                                                     ErrorType.INCORRECT_PIN,
                                                     attemptsRemaining)));
                         } else {
+                            mIsFlowActive = false;
                             mPinChangeResult.setValue(new SimPinViewModelEvent<>(result));
                         }
                         resetState();

@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Bildirishnomalar"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Standart holatda audio chiqarish har bir ilovada alohida sozlanadi"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Tizim tanlovi (birlamchi)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64kbps (PAST 0)"</item>
+    <item msgid="3289906567183034685">"160kbps (PAST 1)"</item>
+    <item msgid="3419056377199422857">"192kbps (PAST 2)"</item>
+    <item msgid="163135169357309452">"256kbps (PAST 3)"</item>
+    <item msgid="186826465089604406">"320kbps (PAST 4)"</item>
+    <item msgid="6990815510931634606">"400kbps (PAST)"</item>
+    <item msgid="3177616454603843139">"500kbps (OʻRTA)"</item>
+    <item msgid="4053722053042592239">"900kbps (YUQORI)"</item>
+    <item msgid="2624343354064845834">"1000kbps (YUQORI 1)"</item>
+    <item msgid="6089902233351530920">"Yuqori sifat (moslashuvchan bitreyt)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1000kbps"</item>
+    <item msgid="5100791392830935494">"Yuqori sifat"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Bluetooth orqali audio ijro sifati"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"Nomsiz bluetooth qurilma"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"Qidirilmoqda"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"Bluetooth qurilmalar topilmadi."</string>
@@ -1543,7 +1546,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM kartani himoyalash"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM kartani PIN kod bilan himoyalash mumkin, ammo u bu qurilmadan olib tashlansa, qayta foydalanish imkoni boʻlmaydi"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM kartani bu quriolmadan olib tashlash imkonsiz"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"SIM kartani PIN kod bilan himoyalasangiz, qurilma qayta yoqilganda asliga qaytarilganda yoki SIM karta chiqarib olinganda u qulflanadi. Odatda, qurilmangiz qulfini ochganingizda SIM karta ham avtomatik tarzda qulfdan chiqariladi.\n\nShuningdek, PIN-kod kiritish orqali SIM kartani mustaqil qulfdan chiqarish usulini tanlashingiz mumkin. eSIM kartalar uchun ham mustaqil himoyalash imkoniyati mavjud.\n\nSIM karta qulflangan boʻlsa ham, favqulodda chaqiruvlarni amalga oshirish mumkin."</string>
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"SIM kartani PIN kod bilan himoyalasangiz, qurilma qayta yoqilganda asliga qaytarilganda yoki SIM karta chiqarib olinganda u qulflanadi. Odatda, qurilmangiz qulfini ochganingizda SIM karta ham avtomatik tarzda qulfdan chiqariladi.\n\nShuningdek, PIN-kod kiritish orqali SIM kartani mustaqil qulfdan chiqarish usulini tanlashingiz mumkin. eSIM kartalar uchun ham mustaqil himoyalash imkoniyati mavjud.\n\nSIM karta qulflangan boʻlsa ham, favqulodda chaqiruvlarni amalga oshirish mumkin."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM kartani qulflash"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM karta PIN kodini almashtirish"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"SIM karta uchun yangi PIN kod belgilang"</string>
@@ -1590,6 +1593,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Mustaqil qulfdan chiqarish"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"SIM karta PIN kodini sozladingiz va uni SIM kartani qulfdan chiqarish uchun kiritdingiz"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Avtomatik qulfdan chiqarish"</string>
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Avtomatik qulfdan chiqarilsinmi?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Davom etish uchun SIM karta PIN kodini kiriting"</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Qurilmangiz SIM karta PIN kodini sozlaydi va uni SIM kartani qulfdan chiqarish uchun kiritadi"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Yangi SIM karta PIN kodini sozlang"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM karta PIN kodi 4-8 ta raqamdan tashkil topsin"</string>
@@ -2866,6 +2871,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Xarita namunasi"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Email namunasi"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Xayrli tong! Quyida loyiha uchun &lt;a href=&gt;umumiy hujjat&lt;/a&gt; keltirilgan. Qizil rangda belgilangan &lt;font color=red&gt;shoshilinch vazifalar&lt;/font&gt; va yashil rangda belgilangan &lt;font color=green&gt;bajarilgan vazifalarni&lt;/font&gt; tekshiring."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Qizil-yashil, yashilni yaxshi koʻrmaslik"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Qizil-yashil (Deyteranomaliya)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Qizil-yashil, qizilni yaxshi koʻrmaslik"</string>
@@ -2963,6 +2970,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"tezkorlik, motorika, keksalar, artrit, rsi, insult, tremor, surunkali skleroz, bolalar falaji, qaltirash, qayta shikastlanish, dastak"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"kechikish, tezkorlik, keksalar"</string>
     <string name="print_settings" msgid="8519810615863882491">"Chop etish"</string>
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Chop etish"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"chop etish, chop etilmoqda, printer"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Oʻchiq"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 ta chop etish xizmati yoniq}other{# ta chop etish xizmati yoniq}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 ta chop etish vazifasi}other{# ta chop etish vazifasi}}"</string>
@@ -3328,7 +3337,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Bu qurilma administratori ilovasini faollashtirish"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Qurilma administratori"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Administrator ilovasi faollashsa, <xliff:g id="APP_NAME">%1$s</xliff:g> ilovasiga quyidagilarni bajarish uchun ruxsat beriladi:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Bu qurilma <xliff:g id="APP_NAME_0">%1$s</xliff:g> tomonidan boshqariladi va nazorat qilinadi. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ilovalarni bloklash va kontentni cheklash kabi ota-ona nazorati sozlamalarini boshqara oladi."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Bu qurilma <xliff:g id="APP_NAME_0">%1$s</xliff:g> tomonidan boshqariladi va nazorat qilinadi. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> ilovalarni bloklash va kontentni cheklash kabi ota-ona nazorati sozlamalarini boshqara oladi."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> ushbu qurilmani boshqarishda yordam beradi hamda ilova va qurilmadan foydalanish, ilovalarni bloklash va kontent uchun cheklovlar kabi ota-ona nazorati sozlamalaridan foydalanish ruxsatiga ega boʻladi"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Bu qirilma <xliff:g id="APP_NAME">%1$s</xliff:g> tomonidan boshqariladi va nazorat qilinadi."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Administrator ilovasi faol va u <xliff:g id="APP_NAME">%1$s</xliff:g> ilovasiga quyidagilarni bajarish uchun ruxsat bergan:"</string>
@@ -3728,7 +3737,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Qurilma va aksessuarlar"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Sensorli panel, klaviatura, ekran, tovush"</string>
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Sensorli panel, klaviatura, ekran, tovush, chop etish"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Yorqinlik, rang, tungi mavzu, ekran qulfi, matn"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Yorqinlik, rang, tungi mavzu, ekran qulfi, matn, sensor"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Yorqinlik, rang, tungi mavzu, ekran qulfi, matn, ulangan displey"</string>
@@ -6546,56 +6555,56 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Oxirgilar, Bosh sahifa, Orqaga."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Avtomatik qulfdan chiqarish ishlamaydi"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"SIM kartani avtomatik ochish bilan himoyalash uchun ekran qulfi talab etiladi. SIM kartani himoyalash uchun oddiy usulda qulfdan chiqarishdan foydalanishingiz mumkin."</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Ovozli translatsiya"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Rasm kiritish"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Yopiq kanal"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Bu yoqilsa, foydalanuvchilar parol kiritishi kerak"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Translatsiya nomi"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Ovozli translatsiya"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"Parol"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Qurilma mikrofoni"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Simli mikrofon"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Signal uzatish"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"Parol 4-16 belgidan iborat boʻlishi lozim. Faqat harf, raqam va belgilar ishlatish mumkin."</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Boshlash"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Tugatish"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Ovozsiz qilish"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Ovozni yoqish"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"Parol berkitilmasin"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth oʻchiq"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Rasm tanlanmadi"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> ilovasi endi <xliff:g id="DEVICE_NAME">%2$s</xliff:g> qurilmasini boshqarmaydi"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"Aloqador qurilmalar"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"Qurilmangizga ulangan qurilmalarni boshqaring."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"Interfeysni avtomatlashtirish"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Kontekstga mos AI avtomatizatsiyasiga ruxsat berish"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Shaxsiy kontekstni sinxronlash"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Moslashtirilgan xizmatlar uchun kontekst maʼlumotlarini sinxronlash"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Translatsiya identifikatori: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Audio oqim"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"LE Audio quloqliklarida Auracast tinglash uchun bosing"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Yaqin-atrofda audio oqimlar topilmadi"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Parol"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Parol xato"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Audio oqimni tinglash uchun qurilmaga LE Audio xususiyatli quloqliklarni ulang."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"E’lon"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Media translatsiya"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth yoqilmagan"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"<xliff:g id="STREAM_NAME">%1$s</xliff:g> tinglanmoqda"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Gapiring"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Sozlamalar ochilmadi"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Xato"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Audio oqim qoʻshildi"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Audio oqim toʻxtatildi"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Audio oqim tugadi"</string>
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
-    <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
-    <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
-    <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
-    <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
-    <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
-    <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
-    <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
-    <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
-    <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
-    <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
-    <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
-    <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
-    <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
-    <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

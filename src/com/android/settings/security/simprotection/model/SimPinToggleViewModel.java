@@ -152,8 +152,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
             enrollToAutoPinManagementWithPresetCheck();
         } else {
             mActiveFlow = ToggleFlow.TURNING_ON_MANUAL;
-            mUiActionRequest.setValue(
-                    new SimPinViewModelEvent<>(new ActionRequest.ShowPinDialog()));
+            requestShowEnterCurrentPinDialog();
         }
     }
 
@@ -176,8 +175,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                     new SimPinViewModelEvent<>(new ActionRequest.PromptBiometrics()));
         } else {
             mActiveFlow = ToggleFlow.TURNING_OFF_MANUAL;
-            mUiActionRequest.setValue(
-                    new SimPinViewModelEvent<>(new ActionRequest.ShowPinDialog()));
+            requestShowEnterCurrentPinDialog();
         }
     }
 
@@ -191,12 +189,10 @@ public class SimPinToggleViewModel extends AndroidViewModel {
         @Override
         public void onSuccess(Boolean attemptsBelowMinimum) {
             if (attemptsBelowMinimum) {
-                mUiActionRequest.setValue(
-                        new SimPinViewModelEvent<>(
-                            new ActionRequest.ShowPinDialog()));
+                requestShowEnterCurrentPinDialog();
             } else {
                 Log.d(TAG, "Using default PIN for enrollment.");
-                enrollToAutoPinManagement(mDefaultPin);
+                enrollToAutoPinManagement(mDefaultPin, /* isDefaultPin= */ true);
             }
         }
 
@@ -208,16 +204,16 @@ public class SimPinToggleViewModel extends AndroidViewModel {
     }
 
     private void enrollToAutoPinManagementWithPresetCheck() {
-        mHelper.getCarrierPresetSimPin(mSubId, getApplication().getMainExecutor(),
+        mHelper.getCarrierPresetSimPin(
+                mSubId,
+                getApplication().getMainExecutor(),
                 new Consumer<String>() {
                     @Override
                     public void accept(@Nullable String defaultPin) {
                         if (TextUtils.isEmpty(defaultPin)) {
                             // No default PIN - show dialog.
                             Log.d(TAG, "No default PIN, asking user.");
-                            mUiActionRequest.setValue(
-                                    new SimPinViewModelEvent<>(
-                                        new ActionRequest.ShowPinDialog()));
+                            requestShowEnterCurrentPinDialog();
                         } else {
                             // Default PIN not empty - see if we can use it.
                             ListenableFuture<Boolean> future =
@@ -229,6 +225,31 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                         }
                     }
                 });
+    }
+
+    private void requestShowEnterCurrentPinDialog() {
+        Futures.addCallback(
+                mHelper.getPinAttemptsRemaining(mSubId),
+                new FutureCallback<Integer>() {
+                    @Override
+                    public void onSuccess(@NonNull Integer attemptsRemaining) {
+                        ActionRequest actionRequest =
+                                attemptsRemaining <= 0
+                                        ? new ActionRequest.ShowEnterCurrentPinDialog()
+                                        : new ActionRequest.ShowEnterCurrentPinDialog(
+                                                attemptsRemaining);
+                        mUiActionRequest.setValue(new SimPinViewModelEvent<>(actionRequest));
+                    }
+
+                    @Override
+                    public void onFailure(@NonNull Throwable t) {
+                        Log.e(TAG, "Failed to get PIN attempts", t);
+                        mUiActionRequest.setValue(
+                                new SimPinViewModelEvent<>(
+                                        new ActionRequest.ShowEnterCurrentPinDialog()));
+                    }
+                },
+                getApplication().getMainExecutor());
     }
 
     /** Responds to a successful biometric authentication from the UI layer. */
@@ -255,7 +276,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
         switch (mActiveFlow) {
             case TURNING_ON_MANUAL -> enableIccLock(pin);
             case TURNING_OFF_MANUAL -> disableIccLock(pin);
-            case TURNING_ON_AUTOMATIC -> enrollToAutoPinManagement(pin);
+            case TURNING_ON_AUTOMATIC -> enrollToAutoPinManagement(pin, /* isDefaultPin= */ false);
             default -> failFlow();
         }
     }
@@ -321,7 +342,7 @@ public class SimPinToggleViewModel extends AndroidViewModel {
         }
     }
 
-    private void enrollToAutoPinManagement(String currentPin) {
+    private void enrollToAutoPinManagement(String currentPin, boolean isDefaultPin) {
         mTelephonyManager
                 .createForSubscriptionId(mSubId)
                 .enrollSimInAutoPinManagement(
@@ -340,23 +361,29 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                             @Override
                             public void onError(
                                     @NonNull TelephonyManager.SimAutoPinManagementException error) {
-                                int errorCode = error.getErrorCode();
-                                Log.w(TAG, "Error enrolling: " + errorCode);
-
-                                if (Flags.simPinAutoManagementAdditions()
-                                        && errorCode
-                                                == TelephonyManager
-                                                        .SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
-                                        && error.getAttemptsRemaining() > 0) {
-                                    mUiActionRequest.setValue(
-                                            new SimPinViewModelEvent<>(
-                                                    new ActionRequest.ShowIncorrectPinDialog(
-                                                            error.getAttemptsRemaining())));
-                                } else {
-                                    failFlow();
-                                }
+                                handleEnrollmentError(error, isDefaultPin);
                             }
                         });
+    }
+
+    private void handleEnrollmentError(
+            @NonNull TelephonyManager.SimAutoPinManagementException error, boolean isDefaultPin) {
+        int errorCode = error.getErrorCode();
+        Log.w(TAG, "Error enrolling: " + errorCode);
+
+        if (Flags.simPinAutoManagementAdditions()
+                && errorCode == TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
+                && error.getAttemptsRemaining() > 0) {
+            ActionRequest actionRequest =
+                    isDefaultPin
+                            ? new ActionRequest.ShowEnterCurrentPinDialog(
+                                    error.getAttemptsRemaining())
+                            : new ActionRequest.ShowIncorrectPinDialog(
+                                    error.getAttemptsRemaining());
+            mUiActionRequest.setValue(new SimPinViewModelEvent<>(actionRequest));
+        } else {
+            failFlow();
+        }
     }
 
     private void unenrollFromAutomaticPinManagement() {
@@ -369,9 +396,11 @@ public class SimPinToggleViewModel extends AndroidViewModel {
                             @Override
                             public void onResult(@Nullable Void result) {
                                 Log.d(TAG, "Unenrollment successful.");
-                                Toast.makeText(getApplication(),
-                                        R.string.sim_pin_reset_to_original_success,
-                                        Toast.LENGTH_LONG).show();
+                                Toast.makeText(
+                                                getApplication(),
+                                                R.string.sim_pin_reset_to_original_success,
+                                                Toast.LENGTH_LONG)
+                                        .show();
                                 finishFlow();
                             }
 

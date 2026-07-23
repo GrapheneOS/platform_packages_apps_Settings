@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"දැනුම්දීම්"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"පෙරනිමියෙන්, ශ්‍රව්‍ය ප්‍රතිදානය තනි යෙදුම් මගින් තීරණය වේ"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"පද්ධති තේරීම භාවිත කරන්න (පෙරනිමි)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64kbps (අඩු 0)"</item>
+    <item msgid="3289906567183034685">"160kbps (අඩු 1)"</item>
+    <item msgid="3419056377199422857">"192kbps (අඩු 2)"</item>
+    <item msgid="163135169357309452">"256kbps (අඩු 3)"</item>
+    <item msgid="186826465089604406">"320kbps (අඩු 4)"</item>
+    <item msgid="6990815510931634606">"400kbps (අඩු)"</item>
+    <item msgid="3177616454603843139">"500kbps (මධ්‍යම)"</item>
+    <item msgid="4053722053042592239">"900kbps (වැඩි)"</item>
+    <item msgid="2624343354064845834">"1000kbps (වැඩි 1)"</item>
+    <item msgid="6089902233351530920">"හොඳම උත්සාහය (අනුවර්තී බිට් සීඝ්‍රතාව)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1000kbps"</item>
+    <item msgid="5100791392830935494">"හොඳම උත්සාහය"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"බ්ලූටූත් ශ්‍රව්‍ය පසුධාවන ගුණත්වය"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"නමක් නොමැති බ්ලූටූත් උපාංගය"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"සොයමින්"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"අවට බ්ලූටූත් උපාංග සොයාගත්තේ නැත."</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM ආරක්ෂාව"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"ඔබට PIN එකකින් ඔබේ SIM පත ආරක්ෂා කළ හැකි ය, එබැවින් එය මෙම උපාංගයෙන් ඉවත් කළහොත් එය භාවිතා කළ නොහැකි ය"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM මෙම උපාංගයෙන් ඉවත් කළ නොහැකි ය"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"ඔබ PIN එකකින් ඔබේ SIM පත ආරක්ෂා කර ඇති අවස්ථාවක දී, ඔබ ඔබේ උපාංගය යළි අරඹන විට හෝ කර්මාන්තශාලා යළි සකසන විට හෝ SIM පත ඉවත් කරන විට එය අගුළු දමනු ඇත. පෙරනිමියෙන්, ඔබ ඔබේ උපාංගය අගුළු හරින විට ඔබේ උපාංගය ස්වයංක්‍රීයව ඔබේ SIM අගුළු හරිනු ඇත.\n\nPIN අංකයක් ඇතුළු කිරීමෙන් ඔබේ SIM කාඩ්පත අතින් අගුළු හැරීමට ද ඔබට තෝරා ගත හැක. eSIMs සඳහා හස්තීය ආරක්ෂාව ද ඇත.\n\nඔබේ SIM අගුළු දමා තිබුණත් හදිසි ඇමතුම් යැවීම ලබා ගත හැක."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"SIM අගුළු දැමීම"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"SIM PIN වෙනස් කරන්න"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"ඔබේ SIM පත සඳහා නව PIN එකක් සකසන්න"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"හස්තීය අගුළු හැරීම"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"ඔබ SIM PIN එකක් සකසා ඔබේ SIM පත අගුළු ඇරීමට එය ඇතුළත් කරයි"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ස්වයංක්‍රීය අගුළු හැරීම"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"ඔබේ උපාංගය SIM PIN එකක් සකසන අතර ඔබ උපාංගය අගුළු හරින විට SIM කාඩ්පත අගුළු හරියි"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"නව SIM PIN එකක් සකසන්න"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM PIN අංකය සංඛ්‍යා 4 සිට 8 දක්වා විය යුතු යි"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"සාම්පල සිතියම"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"නියැදි ඉ-තැපෑල"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"සුබ උදෑසනක්! ව්‍යාපෘතිය සඳහා &lt;a href=&gt;බෙදා ගත් ලේඛනය&lt;/a&gt; මෙන්න. රතු පැහැයෙන් සලකුණු කර ඇති &lt;font color=red&gt;හදිසි අයිතම&lt;/font&gt; සහ කොළ පැහැයෙන් සලකුණු කර ඇති &lt;font color=green&gt;සම්පූර්ණ කළ අයිතම&lt;/font&gt; සමාලෝචනය කරන්න."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"රතු-කොළ, කොළ දුර්වල"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"රතු-කොළ (ඩියුටරනොමලි)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"රතු-කොළ, රතු දුර්වල"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"හුරුකම, චාලක, ජ්‍යෙෂ්ඨ, ආතරයිටිස්, rsi, ආඝාතය, වෙව්ලීම, බහු දෘඩවීම, මස්තිෂ්ක අංශභාගය, සෙලවීම, පුනරාවර්තන වික්‍රියා තුවාල, අත"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"පමාව, හුරුකම, වෘද්ධ"</string>
     <string name="print_settings" msgid="8519810615863882491">"මුද්‍රණය කිරීම්"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"ක්‍රියාවිරහිතයි"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 මුද්‍රණ සේවාවක් ක්‍රියාත්මකයි}one{මුද්‍රණ සේවා #ක් ක්‍රියාත්මකයි}other{මුද්‍රණ සේවා #ක් ක්‍රියාත්මකයි}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 මුද්‍රණ කාර්යයක්}one{මුද්‍රණ කාර්යයන් #ක්}other{මුද්‍රණ කාර්යයන් #ක්}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"මෙම උපාංගය පරිපාලක යෙදුම සක්‍රිය කරන්න"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"උපාංග පරිපාලක"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"මෙම පරිපාලකයා සක්‍රිය කිරීමෙන් <xliff:g id="APP_NAME">%1$s</xliff:g> යෙදුමට පහත ක්‍රියාවන් සිදුකිරීමට අවස්තාව ලබාදේ:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"මෙම උපාංගය <xliff:g id="APP_NAME_0">%1$s</xliff:g> මඟින් කළමනාකරණය කර නිරීක්ෂණය කරනු ලැබේ. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> හට යෙදුම් අවහිර කිරීම සහ අන්තර්ගත සීමා කිරීම් වැනි මාපිය පාලන සැකසීම් කළමනාකරණය කිරීමට හැකි වනු ඇත."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"මෙම උපාංගය <xliff:g id="APP_NAME_0">%1$s</xliff:g> මඟින් කළමනාකරණය කර නිරීක්ෂණය කරනු ලැබේ. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> හට යෙදුම් අවහිර කිරීම සහ අන්තර්ගත සීමා කිරීම් වැනි මාපිය පාලන සැකසීම් කළමනාකරණය කිරීමට හැකි වනු ඇත."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> මෙම උපාංගය කළමනාකරණය කිරීමට උදවු කරන අතර යෙදුම් සහ උපාංග භාවිතය, යෙදුම් අවහිර කිරීම සහ අන්තර්ගත සීමා කිරීම් වැනි මාපිය පාලන සැකසීම් වෙත ප්‍රවේශය ඇත"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"මෙම උපාංගය <xliff:g id="APP_NAME">%1$s</xliff:g> විසින් කළමනා කෙරෙන අතර නිරීක්‍ෂණ කෙරේ."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"මෙම පරිපාලකය ක්‍රියාකාරී වන අතර <xliff:g id="APP_NAME">%1$s</xliff:g> යෙදුම වෙත පහත මෙහෙයුම් කිරීමට අවසර ලබා දෙයි:"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"බ්ලූටූත්, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"බ්ලූටූත්, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"උපාංගය සහ අමතර උපාංග"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"ස්පර්ශ පුවරුව, යතුරු පුවරුව, සංදර්ශකය, ශබ්දය"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"දීප්තිය, වර්ණය, අඳුරු තේමාව, අගුළු තිරය, පෙළ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"දීප්තිය, වර්ණය, අඳුරු තේමාව, අගුළු තිරය, පෙළ, ස්පර්ශ කරන්න"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"දීප්තිය, වර්ණය, අඳුරු තේමාව, අගුළු තිරය, පෙළ, සම්බන්ධිත සංදර්ශකය"</string>
@@ -6546,56 +6561,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"මෑතකාලීන, නිවස, ආපසු."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"ස්වයංක්‍රීය අගුළු හැරීම ලබා ගත නොහැකිය"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"ස්වයංක්‍රීය අගුළු හැරීම සමග SIM ආරක්ෂණය භාවිතා කිරීමට තිර අගුලක් අවශ්‍ය වේ. ඔබේ SIM ආරක්ෂා කිරීමට ඔබට තවමත් හස්තීය අගුළු හැරීම භාවිත කළ හැක."</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"රූපය එක් කරන්න"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"පෞද්ගලික නාලිකාව"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"මෙය ක්‍රියාත්මක කිරීමෙන් පරිශීලකයින්ට මුරපදයක් ඇතුළු කිරීමට අවශ්‍ය වනු ඇත"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"විකාශන නම"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"මුරපදය"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"උපාංගයේ මයික්‍රොෆෝනය"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"රැහැන්ගත මයික්‍රොෆෝනය"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"විකාශනය කරමින්"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"ඔබේ මුරපදයේ අනුලකුණු 4–16ක් අඩංගු විය යුතු අතර අකුරු, අංක සහ සංකේත පමණක් භාවිතා කළ යුතු යි"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"අරඹන්න"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"නිමාව"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"නිහඬ කරන්න"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"නිහඬ නොකරන්න"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"මුරපදය පෙන්වන්න"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"බ්ලූටූත් අක්‍රියයි"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"රූපය තේරීමට අසමත් විය"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> යෙදුම තවදුරටත් <xliff:g id="DEVICE_NAME">%2$s</xliff:g> කළමනාකරණය නොකරනු ඇත"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"ආශ්‍රිත උපාංග"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"ඔබේ උපාංගය සමඟ අනුබද්ධිත උපාංග කළමනාකරණය කරන්න."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI ස්වයංක්‍රීයකරණය"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"සන්දර්භය දැනුවත් AI ස්වයංක්‍රීයකරණයට ඉඩ දෙන්න"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"පුද්ගලික සන්දර්භය සමමුහුර්ත කිරීම"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"පුද්ගලායන කළ සේවා සඳහා සන්දර්භ දත්ත සමමුහුර්ත කරන්න"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"විකාශන ID: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

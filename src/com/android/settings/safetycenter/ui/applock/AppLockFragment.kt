@@ -45,6 +45,7 @@ import com.android.settings.password.ChooseLockGeneric.ChooseLockGenericFragment
 import com.android.settings.safetycenter.AppLockSafetySource
 import com.android.settings.search.BaseSearchIndexProvider
 import com.android.settings.spa.applock.AppLockAuthTracker
+import com.android.settings.widget.LoadingViewController
 import com.android.settingslib.search.SearchIndexable
 import com.android.settingslib.widget.BannerMessagePreference
 import com.android.settingslib.widget.ButtonPreference
@@ -67,6 +68,7 @@ class AppLockFragment : DashboardFragment() {
     private var mainFooterPreference: FooterPreference? = null
     private var privateSpaceFooterPreference: FooterPreference? = null
     private var privateSpaceButtonPreference: ButtonPreference? = null
+    private var loadingViewController: LoadingViewController? = null
 
     private var biometricManager: BiometricManager? = null
     private var lockPatternUtils: LockPatternUtils? = null
@@ -167,6 +169,14 @@ class AppLockFragment : DashboardFragment() {
         setUpPrivateSpacePromo()
     }
 
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        val loadingView = view.findViewById<View>(R.id.loading_container)
+        if (loadingView != null) {
+            loadingViewController = LoadingViewController(loadingView, listView)
+        }
+    }
+
     override fun onResume() {
         super.onResume()
         updateIntroPreference()
@@ -192,6 +202,11 @@ class AppLockFragment : DashboardFragment() {
         logDebug("onStart: isSecure=$isDeviceSecure, isAuthed=${AppLockAuthTracker.isAuthed}")
 
         if (isDeviceSecure) {
+            val controller = use(AppLockMainAppListPreferenceController::class.java)
+            val isLoaded = controller?.isLoaded ?: false
+            if (!isLoaded) {
+                loadingViewController?.showLoadingView()
+            }
             if (!AppLockAuthTracker.isAuthed) {
                 logDebug("onStart: secure & not authed, showing biometric prompt")
                 setContentVisible(false)
@@ -216,6 +231,7 @@ class AppLockFragment : DashboardFragment() {
         super.onStop()
         logDebug("onStop: isChangingConfig=$isChangingConfig")
 
+        loadingViewController?.showContent(/* animate= */ false)
         cancellationSignal?.cancel()
         cancellationSignal = null
 
@@ -242,6 +258,12 @@ class AppLockFragment : DashboardFragment() {
         isContentVisible = null
     }
 
+    override fun onDestroy() {
+        val controller = use(AppLockMainAppListPreferenceController::class.java)
+        controller?.listener = null
+        super.onDestroy()
+    }
+
     private val authenticationCallback =
         object : BiometricPrompt.AuthenticationCallback() {
             override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
@@ -250,6 +272,10 @@ class AppLockFragment : DashboardFragment() {
                 AppLockAuthTracker.isAuthed = true
                 updateBanner()
                 setContentVisible(true)
+                val controller = use(AppLockMainAppListPreferenceController::class.java)
+                if (controller?.isLoaded == true) {
+                    loadingViewController?.showContent(/* animate= */ true)
+                }
             }
 
             override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
@@ -564,6 +590,14 @@ class AppLockFragment : DashboardFragment() {
     private fun setUpAppListController(savedInstanceState: Bundle?) {
         val controller = use(AppLockMainAppListPreferenceController::class.java)
         controller?.setPermissionReviewLauncher(permissionReviewLauncher)
+        controller?.listener =
+            object : AppLockMainAppListPreferenceController.Listener {
+                override fun onAppListLoaded() {
+                    if (isContentVisible == true) {
+                        loadingViewController?.showContent(/* animate= */ true)
+                    }
+                }
+            }
         if (savedInstanceState != null) {
             controller?.pendingAppLockEnablement =
                 savedInstanceState.getParcelable(

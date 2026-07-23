@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"通知"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"默认情况下，音频输出由各应用决定"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"使用系统选择（默认）"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64kbps（低 0）"</item>
+    <item msgid="3289906567183034685">"160kbps（低 1）"</item>
+    <item msgid="3419056377199422857">"192kbps（低 2）"</item>
+    <item msgid="163135169357309452">"256kbps（低 3）"</item>
+    <item msgid="186826465089604406">"320kbps（低 4）"</item>
+    <item msgid="6990815510931634606">"400kbps（低）"</item>
+    <item msgid="3177616454603843139">"500kbps（中）"</item>
+    <item msgid="4053722053042592239">"900kbps（高）"</item>
+    <item msgid="2624343354064845834">"1000kbps（高 1）"</item>
+    <item msgid="6089902233351530920">"尽力而为（自适应比特率）"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1000kbps"</item>
+    <item msgid="5100791392830935494">"尽力而为"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"蓝牙音频播放质量"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"未命名的蓝牙设备"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"正在搜索"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"未在附近找到蓝牙设备。"</string>
@@ -808,7 +811,7 @@
     <string name="auto_pin_confirm_opt_in_security_message" msgid="580773976736184893">"通过点按 Enter 键确认 PIN 码比使用自动确认功能更加安全"</string>
     <string name="auto_confirm_on_pin_verify_description" msgid="2052240431173223502">"输入设备 PIN 码以启用自动确认功能"</string>
     <string name="auto_confirm_off_pin_verify_description" msgid="4256219155659760047">"输入设备 PIN 码以停用自动确认功能"</string>
-    <string name="unlock_set_unlock_launch_picker_title" msgid="4981063601772605609">"屏锁"</string>
+    <string name="unlock_set_unlock_launch_picker_title" msgid="4981063601772605609">"屏幕解锁方式"</string>
     <string name="unlock_set_unlock_launch_picker_title_profile" msgid="7631371082326055429">"工作资料解锁"</string>
     <string name="unlock_set_unlock_off_title" msgid="2831957685685921667">"无"</string>
     <string name="unlock_set_unlock_none_title" msgid="2844029875174409728">"滑动"</string>
@@ -1541,9 +1544,10 @@
     <string name="sim_protection_settings_title" msgid="4179808915618064531">"SIM 卡保护"</string>
     <string name="sim_lock_settings_category" msgid="6475255139493877786">"SIM 卡锁定"</string>
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡保护"</string>
-    <string name="sim_protection_page_header" msgid="8091279884517092228">"您可以为 SIM 卡设置数字密码保护，这样 SIM 卡一旦从这部设备中取出，就无法使用"</string>
+    <string name="sim_protection_page_header" msgid="8091279884517092228">"您可以使用 PIN 码来保护 SIM 卡，使其从本机取出后便无法使用"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"无法从此设备中移除 eSIM 卡"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"如果您使用 PIN 码保护 SIM 卡，在重启设备、将设备恢复出厂设置或从设备中取出 SIM 卡后，SIM 卡会锁定。默认情况下，当您解锁设备时，SIM 卡也会随之自动解锁。\n\n您也可以选择手动解锁，即必须输入 PIN 码才能解锁 SIM 卡。eSIM 卡同样支持手动保护。\n\n即使 SIM 卡已锁定，您仍可以紧急呼叫。"</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"锁定 SIM 卡"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"更改 SIM 卡 PIN 码"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"为您的 SIM 卡设置新数字密码"</string>
@@ -1566,7 +1570,7 @@
     <string name="sim_save_platform_managed_pin" msgid="8905283809747840214">"将 PIN 码保存到密码管理工具中"</string>
     <string name="automatic_sim_lock_protection" msgid="1866735595704906370">"SIM 卡保护设置"</string>
     <string name="sim_auto_pin_management_toggle" msgid="3261657509765367150">"需要输入 SIM 卡的数字密码"</string>
-    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"需要输入 eSIM 卡的数字密码"</string>
+    <string name="esim_pin_management_toggle" msgid="2694134456650623225">"需要输入 eSIM 卡 PIN 码"</string>
     <string name="sim_pin_auto_management_on" msgid="1839795195797452391">"由 Android 管理"</string>
     <string name="sim_pin_auto_management_off" msgid="8518118023400831852">"不受 Android 管理"</string>
     <string name="sim_enrollment_succeeded" msgid="3279720081300983303">"注册成功"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"手动解锁"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"您需要设置 SIM 卡的数字密码，输入该密码才能解锁 SIM 卡"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"自动解锁"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"您的设备会设置 SIM 卡的数字密码，并在您解锁设备时自动解锁 SIM 卡"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"设置新的 SIM 卡 PIN 码"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡的 PIN 码必须为 4 到 8 位数"</string>
@@ -1926,7 +1934,7 @@
     <string name="settings_license_activity_unavailable" msgid="9014803774391134570">"加载许可时出现问题。"</string>
     <string name="settings_license_activity_loading" msgid="1653151990366578827">"正在加载..."</string>
     <string name="settings_safetylegal_activity_loading" msgid="1757860124583063395">"正在加载..."</string>
-    <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"设置密码"</string>
+    <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"设置混合密码"</string>
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"设置工作资料密码"</string>
     <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"设置数字密码"</string>
     <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"设置工作资料 PIN 码"</string>
@@ -1944,7 +1952,7 @@
     <string name="lockpassword_confirm_your_pattern_header" msgid="2473024535487015289">"输入设备解锁图案"</string>
     <string name="lockpassword_confirm_your_work_pattern_header" msgid="2668883108969165844">"请绘制工作资料解锁图案"</string>
     <string name="lockpassword_confirm_your_pin_header" msgid="541025103892074808">"输入设备的锁屏数字密码"</string>
-    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"重新输入密码"</string>
+    <string name="lockpassword_reenter_your_pin_header" msgid="373337443492549650">"重新输入数字密码"</string>
     <string name="lockpassword_reenter_your_profile_pin_header" msgid="2890233614560435538">"请再次输入工作资料 PIN 码"</string>
     <string name="lockpassword_confirm_your_work_pin_header" msgid="4229765521391960255">"请输入工作资料 PIN 码"</string>
     <string name="lockpassword_confirm_passwords_dont_match" msgid="2100071354970605232">"密码不一致"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"地图示例"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"邮件示例"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"早上好！这是该项目的&lt;a href=&gt;共享文档&lt;/a&gt;。请查看以红色标记的&lt;font color=red&gt;紧急项&lt;/font&gt;和以绿色标记的&lt;font color=green&gt;已完成项&lt;/font&gt;。"</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"红绿色盲（绿色弱）"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"红-绿（绿色弱视）"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"红绿色盲（红色弱）"</string>
@@ -2933,7 +2943,7 @@
     <string name="accessibility_dialog_button_allow" msgid="8274918676473216697">"允许"</string>
     <string name="accessibility_dialog_button_deny" msgid="2037249860078259284">"拒绝"</string>
     <string name="accessibility_dialog_button_stop" msgid="7584815613743292151">"关闭"</string>
-    <string name="accessibility_dialog_button_cancel" msgid="8625997437316659966">"保持开启状态"</string>
+    <string name="accessibility_dialog_button_cancel" msgid="8625997437316659966">"保持开启"</string>
     <string name="disable_service_title" msgid="8178020230162342801">"要关闭“<xliff:g id="SERVICE">%1$s</xliff:g>”吗？"</string>
     <string name="accessibility_no_services_installed" msgid="3725569493860028593">"未安装任何服务"</string>
     <string name="accessibility_no_service_selected" msgid="1310596127128379897">"未选择任何服务"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"灵敏性, 运动, 老年, 关节炎, 中风, 震颤, 多发性硬化症, 脑瘫, 晃动, 重复性劳损, 手, dexterity, motor, senior, arthritis, rsi, stroke, tremor, multiple sclerosis, cerebral palsy, shaking, repetitive strain injury, hand"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"延迟, 灵敏性, 老年, delay, dexterity, senior"</string>
     <string name="print_settings" msgid="8519810615863882491">"打印"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"已关闭"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{已开启 1 项打印服务}other{已开启 # 项打印服务}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 个打印作业}other{# 个打印作业}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"启用此设备管理应用"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"设备管理"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"启用此管理应用将允许“<xliff:g id="APP_NAME">%1$s</xliff:g>”应用执行以下操作："</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"此设备将由<xliff:g id="APP_NAME_0">%1$s</xliff:g>负责管理和监控。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>将能够管理家长控制设置，例如应用屏蔽和内容限制。"</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"此设备将由<xliff:g id="APP_NAME_0">%1$s</xliff:g>负责管理和监控。\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>将能够管理家长控制设置，例如应用屏蔽和内容限制。"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"“<xliff:g id="APP_NAME">%1$s</xliff:g>”会协助管理此设备，并有权访问家长控制设置，例如应用和设备使用情况、应用屏蔽和内容限制"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"此设备将由<xliff:g id="APP_NAME">%1$s</xliff:g>负责管理和监控。"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"此管理应用已启用，且允许应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”执行以下操作："</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"蓝牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"蓝牙、Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"设备和配件"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"触控板、键盘、显示、声音"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、颜色、深色主题、锁屏、文本"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"亮度、颜色、深色主题、锁屏、文本、触摸"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"亮度、颜色、深色主题、锁屏、文本、连接的显示屏"</string>
@@ -3954,7 +3969,7 @@
     <string name="zen_mode_schedule_delete" msgid="5383420576833765114">"删除"</string>
     <string name="zen_mode_menu_rename_mode" msgid="4681802125016390837">"重命名"</string>
     <string name="zen_mode_menu_delete_mode" msgid="5380084696402157428">"删除"</string>
-    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"要删除“<xliff:g id="MODE">%1$s</xliff:g>”吗？"</string>
+    <string name="zen_mode_delete_mode_confirmation" msgid="8548737939142408335">"要删除<xliff:g id="MODE">%1$s</xliff:g>模式吗？"</string>
     <string name="zen_mode_rule_name_edit" msgid="1053237022416700481">"修改"</string>
     <string name="zen_mode_automation_settings_page_title" msgid="6217433860514433311">"时间表"</string>
     <string name="zen_mode_automatic_rule_settings_page_title" msgid="5264835276518295033">"时间表"</string>
@@ -5857,7 +5872,7 @@
     <string name="keywords_media_controls" msgid="8345490568291778638">"媒体"</string>
     <string name="camera_extensions_fallback_title" msgid="3604579046777004989">"允许相机软件扩展功能"</string>
     <string name="camera_extensions_fallback_description" msgid="4306833827773277263">"启用后将使用默认软件实现来提供高级相机功能，例如 HDR、夜间模式或其他相机扩展功能"</string>
-    <string name="connected_device_see_all_summary" msgid="2056010318537268108">"蓝牙将开启"</string>
+    <string name="connected_device_see_all_summary" msgid="2056010318537268108">"系统将开启蓝牙"</string>
     <string name="provider_internet_settings" msgid="3831259474776313323">"互联网"</string>
     <string name="provider_network_settings_title" msgid="2624756136016346774">"SIM 卡"</string>
     <string name="calls_and_sms" msgid="1931855083959003306">"通话和短信"</string>
@@ -6546,56 +6561,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"最近、主屏幕、返回。"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"自动解锁功能不可用"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"必须设置屏锁，才能使用支持自动解锁的 SIM 卡保护功能。您仍可通过手动解锁来保护您的 SIM 卡。"</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"语音广播"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"添加图片"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"私密频道"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"开启此设置后，用户将需要输入密码"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"广播名称"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"语音广播"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"密码"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"设备麦克风"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"有线麦克风"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"正在广播"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"您的密码必须包含 4–16 个字符，并且只能使用字母、数字和符号"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"开始"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"结束"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"静音"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"取消静音"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"显示密码"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"蓝牙已关闭"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"图片选择失败"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"应用“<xliff:g id="APP_NAME">%1$s</xliff:g>”将不再管理“<xliff:g id="DEVICE_NAME">%2$s</xliff:g>”"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"关联的设备"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"管理与您的设备关联的设备。"</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"界面自动化"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"允许使用场景感知型 AI 自动化功能"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"同步个人使用场景"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步场景数据以提供个性化服务"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"广播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

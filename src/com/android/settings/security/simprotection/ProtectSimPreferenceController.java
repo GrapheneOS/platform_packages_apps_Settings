@@ -20,9 +20,12 @@ import android.content.Context;
 
 /**
  * Preference controller for the "Protect SIM" card preference. The only difference in behaviour
- * from the {@code SimLockPreferenceController} is that it makes the preference available if the
- * flag for automatic SIM PIN management is on, while {@code SimLockPreferenceController} does the
- * opposite.
+ * from the {@code SimLockPreferenceController} is that it makes the preference available, while
+ * {@code SimLockPreferenceController} makes the preference unavailable (now that the flag has
+ * been removed) because the {@code SimLockPreferenceController} is used to control the old screen.
+ *
+ * TODO(b/532082441): Delete this class and use SimLockPreferenceController once the old UI and
+ * its dependency on SimLockPreferenceController is removed.
  */
 public class ProtectSimPreferenceController extends SimLockPreferenceController {
     public ProtectSimPreferenceController(Context context, String key) {
@@ -31,12 +34,6 @@ public class ProtectSimPreferenceController extends SimLockPreferenceController 
 
     @Override
     public int getAvailabilityStatus() {
-        int availabilityStatus = super.getAvailabilityStatusExcludingFlag();
-
-        if (availabilityStatus == AVAILABLE && !android.security.Flags.autoSimPinManagement()) {
-            return CONDITIONALLY_UNAVAILABLE;
-        }
-
-        return availabilityStatus;
+        return super.getAvailabilityStatusExcludingFlag();
     }
 }

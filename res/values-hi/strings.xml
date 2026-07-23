@@ -1546,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"सिम की सुरक्षा"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"अपने सिम कार्ड को पिन की मदद से सुरक्षित किया जा सकता है. इससे, इस डिवाइस से सिम कार्ड निकालने पर, सिम का इस्तेमाल नहीं किया जा सकेगा"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"इस डिवाइस से ई-सिम नहीं हटाया जा सकता"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"आगर सिम कार्ड को पिन की मदद से सुरक्षित किया गया हो, तो डिवाइस को रीस्टार्ट करने, फ़ैक्ट्री रीसेट करने या सिम कार्ड निकालने पर वह लॉक हो जाएगा. डिफ़ॉल्ट रूप से, डिवाइस अनलॉक करने पर आपका सिम अपने-आप अनलॉक हो जाएगा.\n\nपिन डालकर, सिम कार्ड को मैन्युअल तरीके से भी अनलॉक किया जा सकता है. ई-सिम, मैन्युअल तरीके से भी सुरक्षित किए जा सकते हैं.\n\nसिम लॉक होने पर भी, आपातकालीन कॉल करने की सुविधा उपलब्ध रहती है."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"सिम लॉक करें"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"सिम का पिन बदलें"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"अपने सिम कार्ड के लिए नया पिन सेट करें"</string>
@@ -1593,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"मैन्युअल तरीके से अनलॉक करने की सुविधा"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"इस मोड में, आपकी ओर से सिम के लिए एक पिन सेट किया जाता है और सिम कार्ड को अनलॉक करने के लिए इसका इस्तेमाल किया जाता है"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"अपने-आप अनलॉक होने की सुविधा"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"डिवाइस अनलॉक करने पर, आपका डिवाइस अपने-आप सिम के लिए एक पिन सेट करता है और सिम कार्ड को भी अनलॉक कर देता है"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"सिम के लिए नया पिन सेट करें"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"सिम के पिन में 4 से 8 अंक होने चाहिए"</string>
@@ -2869,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"सैंपल मैप"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"सैंपल ईमेल"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"गुड मॉर्निंग! प्रोजेक्ट के लिए &lt;a href=&gt;शेयर किया गया दस्तावेज़&lt;/a&gt; यहां दिया गया है. कृपया लाल रंग से मार्क किए गए &lt;font color=red&gt;ज़रूरी आइटम&lt;/font&gt; और हरे रंग से मार्क किए गए &lt;font color=green&gt;पूरे हो चुके आइटम&lt;/font&gt; की समीक्षा करें."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ऐसी समस्या जिसमें हरा रंग लाल दिखता है"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"लाल-हरा (ड्यूटरनॉमली)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ऐसी समस्या जिसमें लाल रंग हरा दिखता है"</string>
@@ -2966,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"डेक्स्टेरिटी, मोटर, सीनियर, अर्थराइटिस, आरएसआई, स्ट्रोक, ट्रेमोर, मल्टिपल स्क्लिरोसिस, सेरब्रल पॉल्ज़ी, शेकिंग, रेपेटिटिव स्ट्रेन इंजरी, हैंड"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"डीले, डेक्स्टेरिटी, सीनियर"</string>
     <string name="print_settings" msgid="8519810615863882491">"प्रिंटिंग"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"बंद"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{प्रिंट करने की 1 सेवा चालू है}one{प्रिंट करने की # सेवा चालू है}other{प्रिंट करने की # सेवाएं चालू हैं}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 प्रिंट जॉब}one{# प्रिंट जॉब}other{# प्रिंट जॉब}}"</string>
@@ -3331,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"इस डिवाइस एडमिन ऐप्लिकेशन को चालू करें"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"डिवाइस एडमिन"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"इस एडमिन ऐप्लिकेशन को चालू करने पर, <xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन ये काम कर सकेगा:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g>, इस डिवाइस काे मैनेज और ट्रैक करेगा. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>, माता-पिता के कंट्रोल की सेटिंग मैनेज कर पाएगा. जैसे, ऐप्लिकेशन ब्लॉक करना और कॉन्टेंट पर पाबंदियां लगाना."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"<xliff:g id="APP_NAME_0">%1$s</xliff:g>, इस डिवाइस काे मैनेज और ट्रैक करेगा. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>, माता-पिता के कंट्रोल की सेटिंग मैनेज कर पाएगा. जैसे, ऐप्लिकेशन ब्लॉक करना और कॉन्टेंट पर पाबंदियां लगाना."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> इस डिवाइस को मैनेज करने में मदद करेगा. साथ ही, इसे माता-पिता के कंट्रोल वाली सेटिंग का ऐक्सेस मिलेगा. इनमें ऐप्लिकेशन और डिवाइस का इस्तेमाल करने, ऐप्लिकेशन ब्लॉक करने, और कॉन्टेंट पर पाबंदियां लगाने जैसी सेटिंग शामिल हैं"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"इस डिवाइस काे <xliff:g id="APP_NAME">%1$s</xliff:g> प्रबंधित और मॉनिटर करेगा."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"यह एडमिन ऐप्लिकेशन चालू है और <xliff:g id="APP_NAME">%1$s</xliff:g> ऐप्लिकेशन को नीचे दिए गए काम करने देता है:"</string>
@@ -3731,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ब्लूटूथ, Android Auto, एनएफ़सी"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ब्लूटूथ, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"डिवाइस और ऐक्सेसरी"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"टचपैड, कीबोर्ड, डिसप्ले, साउंड"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"स्क्रीन की रोशनी, रंग, गहरे रंग वाली थीम, लॉक स्क्रीन, टेक्स्ट"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"स्क्रीन की रोशनी, रंग, गहरे रंग वाली थीम, लॉक स्क्रीन, टेक्स्ट"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"स्क्रीन की रोशनी, रंग, गहरे रंग वाली थीम, लॉक स्क्रीन, टेक्स्ट, कनेक्ट किया गया डिसप्ले"</string>
@@ -4107,7 +4119,7 @@
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"इस नियम से किसी भी ऐप्लिकेशन को छूट नहीं दी गई है"</string>
     <string name="live_notifications" msgid="4650406646292963831">"रीयल-टाइम में मिलने वाली सूचनाएं"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"लाइव अपडेट"</string>
-    <string name="live_notifications_desc" msgid="6857161077319125625">"स्टेटस बार और लॉक स्क्रीन पर, जारी गतिविधियों की सूचनाएं और अहम सूचनाएं दिखाएं"</string>
+    <string name="live_notifications_desc" msgid="6857161077319125625">"स्टेटस बार और लॉक स्क्रीन पर, जारी गतिविधियों की सूचनाएं और तुरंत ध्यान देने वाली सूचनाएं दिखाएं"</string>
     <string name="notification_bubbles_title" msgid="5681506665322329301">"बबल"</string>
     <string name="bubbles_app_toggle_title" msgid="5319021259954576150">"बबल्स"</string>
     <string name="bubbles_conversation_toggle_title" msgid="5225039214083311316">"इस बातचीत को बबल के रूप में दिखाएं"</string>
@@ -6574,6 +6586,47 @@
     <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"कॉन्टेक्स्ट समझने वाले एआई ऑटोमेशन को अनुमति दें"</string>
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"निजी संदर्भ सिंक करने की सुविधा"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"कॉन्टेक्स्ट डेटा सिंक करके मनमुताबिक सेवाएं पाएं"</string>
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ब्रॉडकास्ट आईडी: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
+    <skip />
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
+    <skip />
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
+    <skip />
+    <!-- no translation found for auracast_password (3575326031431054652) -->
+    <skip />
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
+    <skip />
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
+    <skip />
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
+    <skip />
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
+    <skip />
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
+    <skip />
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
+    <skip />
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
+    <skip />
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
+    <skip />
+    <!-- no translation found for auracast_error (4710924875107357346) -->
+    <skip />
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
+    <skip />
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
+    <skip />
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
+    <skip />
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
+    <skip />
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
+    <skip />
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

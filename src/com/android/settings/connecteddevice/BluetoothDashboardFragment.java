@@ -43,7 +43,10 @@ import com.android.settings.widget.MainSwitchBarController;
 import com.android.settings.widget.SettingsMainSwitchBar;
 import com.android.settingslib.core.lifecycle.Lifecycle;
 import com.android.settingslib.search.SearchIndexable;
+import com.android.settingslib.search.SearchIndexableRaw;
 import com.android.settingslib.widget.FooterPreference;
+
+import java.util.List;
 
 /**
  * Dedicated screen for allowing the user to toggle bluetooth which displays relevant information to
@@ -178,7 +181,21 @@ public class BluetoothDashboardFragment extends DashboardFragment {
      * For Search.
      */
     public static final BaseSearchIndexProvider SEARCH_INDEX_DATA_PROVIDER =
-            new BaseSearchIndexProvider(R.xml.bluetooth_screen);
+            new BaseSearchIndexProvider(R.xml.bluetooth_screen) {
+                @Override
+                public List<SearchIndexableRaw> getRawDataToIndex(Context context,
+                        boolean enabled) {
+                    final List<SearchIndexableRaw> result =
+                            super.getRawDataToIndex(context, enabled);
+                    final SearchIndexableRaw raw = new SearchIndexableRaw(context);
+                    raw.key = BluetoothPreference.KEY;
+                    raw.title = context.getString(R.string.bluetooth_main_switch_title);
+                    raw.screenTitle = context.getString(R.string.bluetooth_settings_title);
+                    raw.className = BluetoothDashboardFragment.class.getName();
+                    result.add(raw);
+                    return result;
+                }
+            };
 
     @Override
     public @Nullable String getPreferenceScreenBindingKey(@NonNull Context context) {

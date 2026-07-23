@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"התראות"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"כברירת מחדל, פלט האודיו נקבע על ידי כל אפליקציה בנפרד"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"שימוש בבחירת המערכת (ברירת המחדל)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"‏‫64kbps (נמוכה, 0)"</item>
+    <item msgid="3289906567183034685">"‏‫160kbps (נמוכה, 1)"</item>
+    <item msgid="3419056377199422857">"‏‫192kbps (נמוכה, 2)"</item>
+    <item msgid="163135169357309452">"‏‫256kbps (נמוכה, 3)"</item>
+    <item msgid="186826465089604406">"‏‫320kbps (נמוכה, 4)"</item>
+    <item msgid="6990815510931634606">"‏‫400kbps (נמוכה)"</item>
+    <item msgid="3177616454603843139">"‏‫500kbps (בינונית)"</item>
+    <item msgid="4053722053042592239">"‏‫900kbps (גבוהה)"</item>
+    <item msgid="2624343354064845834">"‏‫1,000kbps (גבוהה, 1)"</item>
+    <item msgid="6089902233351530920">"האיכות הטובה ביותר האפשרית (קצב העברת נתונים מותאם)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1,000kbps"</item>
+    <item msgid="5100791392830935494">"הטובה ביותר האפשרית"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"‏איכות ההפעלה של אודיו ב-Bluetooth"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"‏מכשיר Bluetooth ללא שם"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"מתבצע חיפוש"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"‏לא נמצאו מכשירי Bluetooth בקרבת מקום."</string>
@@ -173,7 +176,7 @@
     <string name="connected_device_saved_title" msgid="5607274378851905959">"מכשירים שמורים"</string>
     <string name="connected_device_fast_pair_device_title" msgid="543124539265592392">"מקושר לחשבון"</string>
     <string name="connected_device_previously_associated_fast_pair_device_title" msgid="8353405823992023457">"מכשירים שהשתמשת בהם"</string>
-    <string name="connected_device_add_device_summary" msgid="8671009879957120802">"‏ה-Bluetooth יופעל לצורך ההתאמה"</string>
+    <string name="connected_device_add_device_summary" msgid="8671009879957120802">"‏‫Bluetooth יופעל לצורך ההתאמה"</string>
     <string name="connected_device_connections_title" msgid="4164120115341579170">"העדפות חיבור"</string>
     <string name="connected_device_previously_connected_screen_title" msgid="8823331744788100605">"מכשירים שחוברו בעבר"</string>
     <string name="connected_device_bluetooth_turned_on_toast" msgid="144664089794199928">"‏ה-Bluetooth פועל"</string>
@@ -832,7 +835,7 @@
     <string name="unlock_set_unlock_mode_off_new_without_pattern" msgid="1848366515765800557">"הוספה של קוד סודי, סיסמה או תנועת החלקה"</string>
     <string name="unlock_set_unlock_mode_none" msgid="5596049938457028214">"החלקה"</string>
     <string name="unlock_set_unlock_mode_pattern" msgid="1926480143883094896">"קו פתיחת נעילה"</string>
-    <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"קוד אימות"</string>
+    <string name="unlock_set_unlock_mode_pin" msgid="9028659554829888373">"קוד סודי"</string>
     <string name="unlock_set_unlock_mode_password" msgid="8810609692771987513">"סיסמה"</string>
     <string name="unlock_disable_frp_warning_title" msgid="2545569051372893686">"למחוק את כל השיטות לפתיחת הנעילה במכשיר?"</string>
     <string name="unlock_disable_frp_warning_title_profile" msgid="1005284289723910461">"להסיר את הגנת הפרופיל?"</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"‏הגנה על כרטיס ה-SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"‏אפשר להגן על כרטיס ה-SIM באמצעות קוד סודי כדי שלא יוכלו להשתמש בו אם הוא יוסר מהמכשיר הזה"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"‏אי אפשר להסיר את ה-eSIM מהמכשיר הזה"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"‏כשמגדירים קוד סודי לכרטיס ה-SIM, הוא ננעל כשמפעילים מחדש את המכשיר, מאפסים אותו להגדרות המקוריות או מוציאים ממנו את הכרטיס. כברירת מחדל, הנעילה של כרטיס ה-SIM נפתחת באופן אוטומטי כשפותחים את נעילת המכשיר.\n\nכדי לפתוח את כרטיס ה-SIM באופן ידני, אפשר להגדיר דרישה לקוד סודי. ההגנה הידנית זמינה גם לכרטיסי eSIM.\n\nאפשר לבצע שיחות חירום גם כשכרטיס ה-SIM נעול."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"‏נעילת כרטיס ה-SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"‏שינוי הקוד הסודי של ה-SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"‏הגדרת קוד סודי חדש לכרטיס ה-SIM"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"פתיחת נעילה ידנית"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"‏צריך להגדיר קוד סודי לכרטיס ה-SIM ולהקליד אותו כדי לפתוח את הנעילה של הכרטיס"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"פתיחת נעילה אוטומטית"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"‏המכשיר מגדיר קוד סודי לכרטיס ה-SIM ומבטל את הנעילה שלו כשפותחים את המכשיר"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"‏הגדרת קוד סודי חדש לכרטיס ה-SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"הקוד הסודי של הכרטיס צריך להיות בין 4 ל-8 ספרות"</string>
@@ -2012,12 +2020,12 @@
     <string name="lockpattern_settings_title" msgid="9223165804553269083">"קו פתיחת נעילה"</string>
     <string name="lockpattern_settings_enable_title" msgid="7401197111303283723">"יש צורך בקו לביטול הנעילה"</string>
     <string name="lockpattern_settings_enable_summary" msgid="1116467204475387886">"יש לצייר קו לביטול נעילת המסך"</string>
-    <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"הקו לפתיחת נעילה יהיה גלוי"</string>
+    <string name="lockpattern_settings_enable_visible_pattern_title" msgid="3340969054395584754">"הצגת הקו לפתיחת נעילה בזמן הזזת האצבע"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_title" msgid="7172693275721931683">"פרטיות משופרת לקוד הסודי"</string>
     <string name="lockpattern_settings_enhanced_pin_privacy_summary" msgid="8639588868341114740">"השבתת האנימציות כשלוחצים את הקוד הסודי"</string>
     <string name="lockpattern_settings_enable_visible_pattern_title_profile" msgid="5138189101808127489">"הפיכת קו ביטול הנעילה של הפרופיל לגלוי"</string>
     <string name="lockpattern_settings_enable_tactile_feedback_title" msgid="2273374883831956787">"רטט בעת לחיצה"</string>
-    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"נעילה מיידית בכפתור ההפעלה"</string>
+    <string name="lockpattern_settings_enable_power_button_instantly_locks" msgid="1638619728773344099">"נעילה מיידית של כפתור ההפעלה"</string>
     <string name="lockpattern_settings_power_button_instantly_locks_summary" msgid="2202430156268094229">"אלא אם הנעילה נמנעת על ידי <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g>"</string>
     <string name="lockpattern_settings_choose_lock_pattern" msgid="2193588309557281466">"הגדרת קו ביטול נעילה"</string>
     <string name="lockpattern_settings_change_lock_pattern" msgid="7614155083815661347">"שינוי קו ביטול הנעילה"</string>
@@ -2418,7 +2426,7 @@
     <string name="user_dict_settings_edit_dialog_title" msgid="316493656442362284">"עריכת מילה"</string>
     <string name="user_dict_settings_context_menu_edit_title" msgid="4909198741914531509">"עריכה"</string>
     <string name="user_dict_settings_context_menu_delete_title" msgid="651550824433043545">"מחיקה"</string>
-    <string name="user_dict_settings_empty_text" msgid="86562873609647919">"אין לך מילים במילון. כדי להוסיף מילה, יש ללחוץ על (+)."</string>
+    <string name="user_dict_settings_empty_text" msgid="86562873609647919">"אין לך מילים במילון. כדי להוסיף מילה, צריך ללחוץ על (+)."</string>
     <string name="user_dict_settings_all_languages" msgid="8563387437755363526">"לכל השפות"</string>
     <string name="user_dict_settings_more_languages" msgid="5378870726809672319">"שפות נוספות..."</string>
     <string name="testing" msgid="6294172343766732037">"בדיקה"</string>
@@ -2527,8 +2535,8 @@
     <string name="accessibility_screen_magnification_nav_ime_title" msgid="8804501318161774285">"הגדלת המקלדת"</string>
     <string name="accessibility_screen_magnification_nav_ime_summary" msgid="2102651227079047801">"במצב מסך מלא אפשר להגדיל גם את המקלדת, כדי למצוא בקלות סמלי אמוג\'י ואותיות"</string>
     <string name="accessibility_screen_magnification_nav_ime_unavailable_summary" msgid="2248787024685382054">"האפשרות לא זמינה כשמגדילים רק חלק מהמסך"</string>
-    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"ההגדרה פועלת גם במעבר בין אפליקציות"</string>
-    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"הזכוכית המגדלת תמשיך לפעול ותקטין את התצוגה גם כשעוברים בין אפליקציות"</string>
+    <string name="accessibility_screen_magnification_always_on_title" msgid="3814297443759580936">"המשך פעולה גם במעבר בין אפליקציות"</string>
+    <string name="accessibility_screen_magnification_always_on_summary" msgid="642275893256862796">"הזכוכית המגדלת תמשיך לפעול ותקטין את התצוגה כשעוברים בין אפליקציות"</string>
     <string name="accessibility_screen_magnification_always_on_unavailable_summary" msgid="3844732482037416038">"לא זמין בזמן הגדלה של רק חלק מהמסך"</string>
     <string name="accessibility_screen_magnification_joystick_title" msgid="1803769708582404964">"ג\'ויסטיק"</string>
     <string name="accessibility_screen_magnification_joystick_summary" msgid="4640300148573982720">"אפשר להפעיל את זכוכית המגדלת ולהזיז אותה באמצעות ג\'ויסטיק במסך. לוחצים לחיצה ארוכה וגוררים באמצעות הג\'ויסטיק כדי לשלוט בזכוכית המגדלת. לוחצים וגוררים את האצבע כדי להזיז את הג\'ויסטיק עצמו."</string>
@@ -2800,7 +2808,7 @@
     <string name="accessibility_shortcut_type_hardware" msgid="4834144210432451916">"לחיצה ארוכה על כפתורי עוצמת הקול"</string>
     <string name="accessibility_shortcut_type_triple_tap" msgid="7717524216825494543">"מסך של לחיצה שלוש פעמים"</string>
     <string name="accessibility_shortcut_edit_screen_title" msgid="4494142067760961499">"עריכת קיצורי הדרך לנגישות"</string>
-    <string name="accessibility_shortcut_edit_screen_prompt" msgid="5966054283114856682">"‏בחירת קיצור הדרך עבור %1$s"</string>
+    <string name="accessibility_shortcut_edit_screen_prompt" msgid="5966054283114856682">"‏בחירת קיצורי דרך בשביל %1$s"</string>
     <string name="a11y_button_shortcut_unassigned_setting_unavailable_summary" msgid="8268632664568192689">"כדי להשתמש באפשרות הזו, צריך להפעיל את קיצור הדרך של כפתור הנגישות בדף של תכונות הנגישות"</string>
     <string name="a11y_volume_keys_shortcut_unassigned_setting_unavailable_summary" msgid="2232737783140069174">"כדי להשתמש באפשרות הזו, צריך להפעיל את קיצור הדרך של כפתורי עוצמת הקול בדף של תכונות הנגישות"</string>
     <string name="accessibility_hearingaid_instruction_continue_button" msgid="3367260988024430722">"המשך"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"מפה לדוגמה"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"אימייל לדוגמה"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"‏בוקר טוב! הנה &lt;a href=&gt;המסמך המשותף&lt;/a&gt; של הפרויקט. צריך לבדוק את &lt;font color=red&gt;הפריטים הדחופים&lt;/font&gt; שמסומנים באדום ואת &lt;font color=green&gt;הפריטים שהושלמו&lt;/font&gt; שמסומנים בירוק."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"אדום-ירוק, ירוק חלש"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"אדום-ירוק (דוטרנומליה)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"אדום-ירוק, אדום חלש"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"‏מוטוריקה עדינה, מוטורי, לקות מוטורית, ניידות, דלקת מפרקים, מדד העוצמה היחסית (RSI), שבץ, רעד, טרשת נפוצה, שיתוק מוחין, רעידה, פציעה בעקבות עומס חוזר ונשנה, יד"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"עיכוב, מוטוריקה עדינה, אזרחים ותיקים, מבוגרים"</string>
     <string name="print_settings" msgid="8519810615863882491">"הדפסה"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"כבוי"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{שירות הדפסה אחד פועל}one{# שירותי הדפסה פועלים}two{# שירותי הדפסה פועלים}other{# שירותי הדפסה פועלים}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{עבודת הדפסה אחת}one{# עבודות הדפסה}two{# עבודות הדפסה}other{# עבודות הדפסה}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"הפעלת האפליקציה לניהול המכשיר"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"מנהל המכשיר"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"הפעלת האפליקציה הזו תאפשר לאפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לבצע את הפעולות הבאות:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"המכשיר הזה ינוהל וינוטר על ידי <xliff:g id="APP_NAME_0">%1$s</xliff:g>. האפליקציה \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> תוכל לערוך את ההגדרות של אמצעי בקרת ההורים, כמו חסימת אפליקציות והגבלות תוכן."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"המכשיר הזה ינוהל וינוטר על ידי <xliff:g id="APP_NAME_0">%1$s</xliff:g>. האפליקציה \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> תוכל לערוך את ההגדרות של אמצעי בקרת ההורים, כמו חסימת אפליקציות והגבלות תוכן."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"אפליקציית <xliff:g id="APP_NAME">%1$s</xliff:g> תוכל לעזור בניהול המכשיר הזה ותהיה לה גישה להגדרות של אמצעי בקרת ההורים, כמו שימוש באפליקציות ובמכשיר, חסימת אפליקציות והגבלות תוכן"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"מכשיר זה ינוהל וינוטר על ידי <xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"האפליקציה לניהול המכשיר פעילה ומאפשרת לאפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לבצע את הפעולות הבאות:"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"‏Bluetooth, ‏Android Auto, ‏NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"‏Bluetooth, ‏Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"מכשירים ואביזרים"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"לוח מגע, מקלדת, מסך, צליל"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"בהירות, צבע, עיצוב כהה, מסך נעילה, טקסט"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"בהירות, צבע, עיצוב כהה, מסך נעילה, טקסט, מגע"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"בהירות, צבע, עיצוב כהה, מסך נעילה, טקסט, מסך מחובר"</string>
@@ -4482,7 +4497,7 @@
     <string name="zen_mode_blurb_schedule_time" msgid="8223898702097484009">"הגדרת מצב עם לוח זמנים קבוע"</string>
     <string name="zen_mode_blurb_schedule_calendar" msgid="382177907856065945">"אפשר להגדיר מצב שיסנכרן את האירועים ביומן וישלח תגובות להזמנות"</string>
     <string name="zen_mode_blurb_bedtime" msgid="6155075956151013457">"פה אפשר לתכנן שגרת שינה רגועה, להגדיר שעונים מעוררים, לעמעם את המסך ולחסום התראות."</string>
-    <string name="zen_mode_blurb_driving" msgid="1316054379000667305">"מתעדפים את הבטיחות בדרכים ונמנעים מהסחות דעת בזמן נהיגה"</string>
+    <string name="zen_mode_blurb_driving" msgid="1316054379000667305">"שימוש בתכונות בטיחות כדי להימנע מהסחות דעת בזמן נהיגה"</string>
     <string name="zen_mode_blurb_immersive" msgid="5884004861848687869">"חוסמים הסחות דעת והפרעות במכשיר ומתרכזים טוב יותר"</string>
     <string name="zen_mode_blurb_theater" msgid="2999237960059524225">"מסירים את כל הסחות דעת ונהנים מסביבה שקטה"</string>
     <string name="zen_mode_blurb_managed" msgid="5473921634985032149">"התאמה אישית של חווית המשתמש ושל ההגדרות במכשיר למשתמשים שונים"</string>
@@ -6110,7 +6125,7 @@
     <string name="color_inversion_state_on" msgid="1160969033636440368">"מופעלת"</string>
     <string name="color_inversion_state_off" msgid="6925638668080451724">"מושבת"</string>
     <string name="color_inversion_feature_summary" msgid="1199876648549627647">"התכונה משנה את הצבעים של מסכים בהירים לצבעים כהים ולהפך"</string>
-    <string name="magnification_feature_summary" msgid="4403387702011660253">"אפשר להתקרב כדי להגדיל את התוכן במסך"</string>
+    <string name="magnification_feature_summary" msgid="4403387702011660253">"הגדלת התצוגה והתוכן במסך"</string>
     <string name="autoclick_disabled" msgid="3213396804955002120">"מושבת"</string>
     <string name="show_captions_disabled" msgid="924366862253349790">"התכונה מושבתת / התאמה אישית של הגודל והסגנון של הכתוביות"</string>
     <string name="show_captions_enabled" msgid="3495595825041704052">"התכונה מופעלת / התאמה אישית של הגודל והסגנון של הכתוביות"</string>
@@ -6547,56 +6562,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"אפליקציות אחרונות, מסך הבית, חזרה"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"אי אפשר להשתמש בפתיחת נעילה אוטומטית"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"‏כדי להשתמש בהגנה על כרטיס ה-SIM עם פתיחת נעילה אוטומטית, צריך להגדיר נעילת מסך. עדיין אפשר להשתמש בפתיחת נעילה ידנית כדי להגן על כרטיס ה-SIM."</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"הוספת תמונה"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ערוץ פרטי"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"כשמפעילים את ההגדרה הזו, המשתמשים צריכים להזין סיסמה"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"שם השידור"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"סיסמה"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"המיקרופון של המכשיר"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"מיקרופון בחיבור קווי"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"בשידור"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"הסיסמה חייבת להיות באורך 4 עד 16 תווים, ולהכיל רק אותיות, מספרים וסמלים"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"התחלה"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"סיום"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"השתקה"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"ביטול ההשתקה"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"הצגת הסיסמה"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"‏‫Bluetooth כבוי"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"לא ניתן לבחור את התמונה"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"האפליקציה <xliff:g id="APP_NAME">%1$s</xliff:g> לא תנהל יותר את <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"מכשירים משויכים"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"ניהול מכשירים שמשויכים למכשיר שלך."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"אוטומציה של ממשק המשתמש"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"‏הרשאה לאוטומציה בעזרת AI בהתאם להקשר"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"סנכרון ההקשר האישי"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"סנכרון נתוני ההקשר לשירותים בהתאמה אישית"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"מזהה השידור: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

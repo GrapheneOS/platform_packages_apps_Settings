@@ -3732,6 +3732,20 @@
     </string>
     <!-- Accessibility hint - tell the user they should be entering their SIM card PIN. [CHAR LIMIT=NONE] -->
     <string name="enter_current_sim_pin_hint">Enter your SIM PIN</string>
+
+    <!-- Message shown to the user indicating how many attempts they have left to correctly enter their SIM PIN before the SIM card locks. [CHAR LIMIT=NONE] -->
+    <string name="sim_pin_attempts_left">{count, plural,
+        =1 {# attempt left}
+        other {# attempts left}
+        }
+    </string>
+    <!-- Message shown to the user prompting entering SIM PIN, with attempts left. [CHAR LIMIT=NONE] -->
+    <string name="enter_sim_pin_to_continue_attempts_left">{count, plural,
+        =1 {Enter your SIM PIN to continue (# attempt left).}
+        other {Enter your SIM PIN to continue (# attempts left).}
+        }
+    </string>
+
     <!-- Accessibility hint - tell the user they should be entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
     <string name="enter_new_sim_pin_hint">Enter your new SIM PIN</string>
     <!-- Accessibility hint - tell the user they should be re-entering a new SIM card PIN. [CHAR LIMIT=NONE] -->
@@ -12695,6 +12709,13 @@
     <string name="keywords_double_tap_power">gestures, shortcut</string>
     <!-- Search keyword for double tap power button gesture wallet launch action [CHAR LIMIT=NONE] -->
     <string name="keywords_double_tap_power_wallet_action">pay, payments</string>
+
+    <!-- Title text for double tap screen to sleep gesture. [CHAR LIMIT=80] -->
+    <string name="double_tap_screen_to_sleep_title">Double tap to turn off screen</string>
+    <!-- Summary text for double tap screen to sleep gesture. [CHAR LIMIT=160] -->
+    <string name="double_tap_screen_to_sleep_summary">Double tap an empty space on the home or lock screen to turn off the screen.</string>
+    <!-- List of synonyms for Double tap to turn off screen. [CHAR LIMIT = 100] -->
+    <string name="keywords_double_tap_screen_to_sleep">double tap to sleep, lock screen, home screen</string>
 
     <!-- Title text for double twist for camera mode [CHAR LIMIT=60]-->
     <string name="double_twist_for_camera_mode_title">Flip camera for selfie</string>

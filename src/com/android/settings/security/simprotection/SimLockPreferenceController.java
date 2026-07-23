@@ -75,8 +75,7 @@ public class SimLockPreferenceController extends BasePreferenceController {
     public int getAvailabilityStatus() {
         int availabilityExcludingFlag = getAvailabilityStatusExcludingFlag();
 
-        if (availabilityExcludingFlag == AVAILABLE
-                && android.security.Flags.autoSimPinManagement()) {
+        if (availabilityExcludingFlag == AVAILABLE) {
             return CONDITIONALLY_UNAVAILABLE;
         }
 

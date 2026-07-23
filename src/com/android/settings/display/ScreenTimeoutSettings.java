@@ -70,6 +70,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /** Fragment that is used to control screen timeout. */
+// LINT.IfChange
 @SearchIndexable(forTarget = SearchIndexable.ALL & ~SearchIndexable.ARC)
 public class ScreenTimeoutSettings extends RadioButtonPickerFragment
         implements HelpResourceProvider {
@@ -524,3 +525,4 @@ public class ScreenTimeoutSettings extends RadioButtonPickerFragment
                 }
             };
 }
+// LINT.ThenChange(ScreenTimeoutApiScreen.kt)

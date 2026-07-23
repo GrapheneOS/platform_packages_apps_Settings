@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"জাননী"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"ডিফ’ল্ট হিচাপে ব্যক্তিগত এপ্‌সমূহে অডিঅ’ আউটপুট নিৰ্ধাৰণ কৰে"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"ছিষ্টেমৰ বাছনি ব্যৱহাৰ কৰক (ডিফ’ল্ট)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"৬৪kbps (নিম্ন ০)"</item>
+    <item msgid="3289906567183034685">"১৬০kbps (নিম্ন ১)"</item>
+    <item msgid="3419056377199422857">"১৯২kbps (নিম্ন ২)"</item>
+    <item msgid="163135169357309452">"২৫৬kbps (নিম্ন ৩)"</item>
+    <item msgid="186826465089604406">"৩২০kbps (নিম্ন ৪)"</item>
+    <item msgid="6990815510931634606">"৪০০kbps (নিম্ন)"</item>
+    <item msgid="3177616454603843139">"৫০০kbps (MID)"</item>
+    <item msgid="4053722053042592239">"৯০০kbps (উচ্চ)"</item>
+    <item msgid="2624343354064845834">"১০০০kbps (উচ্চ ১)"</item>
+    <item msgid="6089902233351530920">"উত্তম প্ৰচেষ্টা (অভিযোজিত বিট হাৰ)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"৬৪kbps"</item>
+    <item msgid="9059306779973859459">"১৬০kbps"</item>
+    <item msgid="6800099209099575100">"১৯২kbps"</item>
+    <item msgid="3888769705196508362">"২৫৬kbps"</item>
+    <item msgid="1896440738923036171">"৩২০kbps"</item>
+    <item msgid="6913460762631802428">"৪০০kbps"</item>
+    <item msgid="3227019052088824665">"৫০০kbps"</item>
+    <item msgid="7660801138282536088">"৯০০kbps"</item>
+    <item msgid="7099036041579846792">"১০০০kbps"</item>
+    <item msgid="5100791392830935494">"সৰ্বশ্ৰেষ্ঠ প্ৰয়াস"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"ব্লুটুথ অডিঅ’ প্লে’বেকৰ গুণগত মান"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"নামবিহীন ব্লুটুথ ডিভাইচ"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"সন্ধান কৰি থকা হৈছে"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"কোনো নিকটৱৰ্তী ব্লুটুথ ডিভাইচ পোৱা নগ\'ল।"</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"ছিমৰ সুৰক্ষা"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"আপুনি আপোনাৰ ছিম কাৰ্ডখন এটা পিনৰ জৰিয়তে সুৰক্ষিত কৰিব পাৰে, যাতে এই ডিভাইচটোৰ পৰা আঁতৰোৱা হ’লে সেইখন ব্যৱহাৰ কৰিব নোৱাৰে"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"এই ডিভাইচটোৰ পৰা ই-ছিম আঁতৰাব নোৱাৰি"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"আপুনি আপোনাৰ ছিম কাৰ্ডখন এটা পিন ব্যৱহাৰ কৰি সুৰক্ষিত কৰিলে, আপুনি ৰিষ্টাৰ্ট কৰিলে, ফেক্টৰী ৰিছেট কৰিলে বা ছিমখন আঁতৰালে সেইখন লক হ’ব। ডিফ’ল্ট হিচাপে, আপুনি আপোনাৰ ডিভাইচটো আনলক কৰিলে আপোনাৰ ডিভাইচটোৱে স্বয়ংক্ৰিয়ভাৱে আপোনাৰ ছিমখন আনলক কৰিব।\n\nআপুনি লগতে এটা পিন দিব আপোনাৰ ছিম কাৰ্ডখন মেনুৱেলী আনলক কৰিবলৈও বাছনি কৰিব পাৰে। ই-ছিমৰ বাবে মেনুৱেল সুৰক্ষাও উপলব্ধ।\n\nআপোনাৰ ছিমখন লক হৈ থাকিলেও জৰুৰীকালীন কল কৰাৰ সুবিধাটো উপলব্ধ।"</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ছিম লক কৰক"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"ছিমৰ পিন সলনি কৰক"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"আপোনাৰ ছিম কাৰ্ডৰ বাবে এটা নতুন পিন ছেট কৰক"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"মেনুৱেল আনলক"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"আপুনি এটা ছিমৰ পিন ছেট কৰিছে আৰু আপোনাৰ ছিম কাৰ্ডখন আনলক কৰিবলৈ সেইটো দিয়ক"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"স্বয়ংক্ৰিয় আনলক"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"আপুনি ডিভাইচটো আনলক কৰিলে আপোনাৰ ডিভাইচটোৱে এটা ছিমৰ পিন ছেট কৰে আৰু ছিম কাৰ্ডখন আনলক কৰে"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"এটা নতুন ছিমৰ পিন ছেট কৰক"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"ছিমৰ পিন ৪ টাৰ পৰা ৮ টা অংকৰ হ’বই লাগিব"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"নমুনা মেপ"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"নমুনা ইমেইল"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"সুপ্ৰভাত! প্ৰ’জেক্টটোৰ বাবে ইয়াত &lt;a href=&gt;শ্বেয়াৰ কৰা নথি&lt;/a&gt;খন আছে। অনুগ্ৰহ কৰি ৰঙা ৰঙৰে চিহ্নিত &lt;font color=red&gt;জৰুৰী বস্তু&lt;/font&gt; আৰু সেউজীয়া ৰঙৰে চিহ্নিত &lt;font color=green&gt;সম্পূৰ্ণ কৰা বস্তু&lt;/font&gt; পৰ্যালোচনা কৰক।"</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ৰঙা-সেউজীয়া, সেউজীয়া দুৰ্বল"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ৰঙা-সেউজীয়া (ডিউটাৰএন’মেলী)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ৰঙা-সেউজীয়া, ৰঙা দুৰ্বল"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"দক্ষতা, মটৰ, জ্যেষ্ঠ, অৰ্থ্ৰাইটিছ, আৰএছআই, ষ্ট্ৰ’ক, ট্ৰিম’ৰ, একাধিক স্ক্লেৰ’চিছ, চেৰেব্ৰেল পলছি, কঁপনি, পুনৰাবৃত্তিমূলক ষ্ট্ৰেইন আঘাত, হাত"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"বিলম্ব, দক্ষতা, জ্যেষ্ঠ"</string>
     <string name="print_settings" msgid="8519810615863882491">"প্ৰিণ্টিং"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"অফ"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{১ টা প্ৰিণ্ট সেৱা অন আছে}one{# টা প্ৰিণ্ট সেৱা অন আছে}other{# টা প্ৰিণ্ট সেৱা অন আছে}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{১ টা প্ৰিণ্ট কাৰ্য}one{# টা প্ৰিণ্ট কাৰ্য}other{# টা প্ৰিণ্ট কাৰ্য}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"এই ডিভাইচ এডমিন এপ্‌টো সক্ৰিয় কৰক"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"ডিভাইচৰ প্ৰশাসক"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"এই এপ্‌টো সক্ৰিয় কৰিলে ই <xliff:g id="APP_NAME">%1$s</xliff:g> তলৰ কামবিলাক কৰিবলৈ সক্ষম হ\'ব:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"এই ডিভাইচটো <xliff:g id="APP_NAME_0">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>এ এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং পৰিচালনা কৰিব পাৰিব।"</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"এই ডিভাইচটো <xliff:g id="APP_NAME_0">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব। \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g>এ এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং পৰিচালনা কৰিব পাৰিব।"</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g>এ এই ডিভাইচটো পৰিচালনা কৰাত সহায় কৰিব আৰু এপ্‌ আৰু ডিভাইচৰ ব্যৱহাৰ, এপ্‌ অৱৰোধ কৰা আৰু সমলৰ সীমাবদ্ধতাৰ দৰে অভিভাৱকীয় নিয়ন্ত্ৰণৰ ছেটিং এক্সেছ কৰিব পাৰে"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"এই ডিভাইচটো <xliff:g id="APP_NAME">%1$s</xliff:g>এ পৰিচালনা আৰু নিৰীক্ষণ কৰিব।"</string>
     <string name="device_admin_status" msgid="6332571781623084064">"এই প্ৰশাসক এপ্‌টো সক্ৰিয় হৈ আছে আৰু ই <xliff:g id="APP_NAME">%1$s</xliff:g> এপক নিম্নলিখিত কাৰ্যকলাপসমূহ কৰিবলৈ দিয়ে:"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"ব্লুটুথ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"ব্লুটুথ, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"ডিভাইচ আৰু আনুষংগিক বস্তু"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"টাচ্চপেড, কীব’ৰ্ড, ডিছপ্লে’, ধ্বনি"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"উজ্জ্বলতা, ৰং, গাঢ় ৰঙৰ থীম, লক স্ক্ৰীন, পাঠ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"উজ্জ্বলতা, ৰং, গাঢ় ৰঙৰ থীম, লক স্ক্ৰীন, পাঠ. স্পৰ্শ"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"উজ্জ্বলতা, ৰং, গাঢ় ৰঙৰ থীম, লক স্ক্ৰীন, পাঠ, সংযুক্ত ডিছপ্লে’"</string>
@@ -6546,56 +6561,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"শেহতীয়া, গৃহপৃষ্ঠা, উভতি যাওক।"</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"স্বয়ংক্ৰিয় আনলকৰ সুবিধাটো উপলব্ধ নহয়"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"স্বয়ংক্ৰিয় আনলকৰ সৈতে ছিমৰ সুৰক্ষা ব্যৱহাৰ কৰিবলৈ এটা স্ক্ৰীন লকৰ আৱশ্যক। আপোনাৰ ছিমখন সুৰক্ষিত কৰিবলৈ আপুনি তথাপি মেনুৱেল আনলক ব্যৱহাৰ কৰিব পাৰে।"</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Voicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"প্ৰতিচ্ছবি যোগ দিয়ক"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"ব্যক্তিগত চেনেল"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"এইটো অন কৰিলে ব্যৱহাৰকাৰীসকলে এটা পাছৱৰ্ড দিব লাগিব"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"সম্প্ৰচাৰৰ নাম"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Voicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"পাছৱৰ্ড"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"ডিভাইচৰ মাইক"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"তাঁৰযুক্ত মাইক"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"সম্প্ৰচাৰণ"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"আপোনাৰ পাছৱৰ্ডটোত ৪–১৬ টা বৰ্ণসংখ্যা থাকিবই লাগিব আৰু সেইটোত কেৱল বৰ্ণ, সংখ্যা আৰু চিহ্ন ব্যৱহাৰ কৰিব পাৰি"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"আৰম্ভ কৰক"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"সমাপ্ত কৰক"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"মিউট কৰক"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"আনমিউট কৰক"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"পাছৱৰ্ড দেখুৱাওক"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"ব্লুটুথ অফ হৈ আছে"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"প্ৰতিচ্ছবি বাছনি কৰিব পৰা নগ’ল"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"<xliff:g id="APP_NAME">%1$s</xliff:g> এপ্লিকেশ্বনে আৰু <xliff:g id="DEVICE_NAME">%2$s</xliff:g> পৰিচালনা নকৰে"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"জড়িত ডিভাইচসমূহ"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"আপোনাৰ ডিভাইচৰ সৈতে জড়িত ডিভাইচসমূহ পৰিচালনা কৰক।"</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"UI অট’মেশ্বন"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"প্ৰসংগ সচেতন AI অট’মেশ্বনৰ অনুমতি দিয়ক"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"ব্যক্তিগত প্ৰসংগৰ ছিংক"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ব্যক্তিগতকৃত সেৱাৰ বাবে প্ৰসংগ ডেটা ছিংক কৰক"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"সম্প্ৰচাৰৰ আইডি: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

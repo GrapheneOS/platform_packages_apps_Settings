@@ -50,6 +50,13 @@
         settings:keywords="@string/keywords_system_navigation" />
 
     <Preference
+        android:key="gesture_double_tap_screen_to_sleep_summary"
+        android:title="@string/double_tap_screen_to_sleep_title"
+        android:fragment="com.android.settings.gestures.DoubleTapScreenToSleepSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController" />
+
+    <Preference
         android:key="gesture_one_handed"
         android:title="@string/one_handed_title"
         android:fragment="com.android.settings.gestures.OneHandedSettings"

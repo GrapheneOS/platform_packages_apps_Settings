@@ -17,11 +17,15 @@ package com.android.settings.connecteddevice;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import com.android.settingslib.search.SearchIndexableRaw;
+
 import org.junit.Before;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.robolectric.RobolectricTestRunner;
 import org.robolectric.RuntimeEnvironment;
+
+import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
 public class BluetoothDashboardFragmentTest {
@@ -57,5 +61,21 @@ public class BluetoothDashboardFragmentTest {
     @Test
     public void isAlwaysDiscoverable_actionIsFromSlice_returnsFalse() {
         assertThat(mFragment.isAlwaysDiscoverable(SYSTEMUI_PACKAGE_NAME, SLICE_ACTION)).isFalse();
+    }
+
+    @Test
+    public void getRawDataToIndex_containsUseBluetooth() {
+        final List<SearchIndexableRaw> rawList =
+                BluetoothDashboardFragment.SEARCH_INDEX_DATA_PROVIDER.getRawDataToIndex(
+                        RuntimeEnvironment.application, true);
+        assertThat(
+                        rawList.stream()
+                                .anyMatch(
+                                        raw ->
+                                                BluetoothPreference.KEY.equals(raw.key)
+                                                        && BluetoothDashboardFragment.class
+                                                                .getName()
+                                                                .equals(raw.className)))
+                .isTrue();
     }
 }

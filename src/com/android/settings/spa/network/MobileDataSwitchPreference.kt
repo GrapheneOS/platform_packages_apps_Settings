@@ -16,7 +16,7 @@
 
 package com.android.settings.spa.network
 
-import android.app.admin.policy.DeviceConnectivityManagement
+import android.app.admin.policy.DeviceConnectivityManagement.MobileNetworks
 import android.content.Context
 import android.os.UserManager
 import androidx.annotation.VisibleForTesting
@@ -101,7 +101,7 @@ fun MobileDataSwitchPreference(
         val restrictions = remember {
             Restrictions(
                 keys = listOf(UserManager.DISALLOW_CONFIG_MOBILE_NETWORKS),
-                policyIdentifiers = listOf(DeviceConnectivityManagement.CELLULAR_DATA_USAGE),
+                policyIdentifiers = listOf(MobileNetworks.CELLULAR_DATA_USAGE),
             )
         }
         RestrictedSwitchPreference(

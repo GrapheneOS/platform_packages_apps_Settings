@@ -114,12 +114,16 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOff(String requestKey) {
+    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOff(
+            int attemptsRemaining, String requestKey) {
+        Integer messageResId = attemptsRemaining > 0 ? R.string.sim_pin_attempts_left : null;
         return createFragmentWithArgs(
                 R.string.turn_off_manual_sim_pin_title,
-                /* dialogMessageResource= */ null,
+                messageResId,
                 R.string.enter_current_sim_pin_hint,
                 R.string.sim_enter_continue,
+                attemptsRemaining,
+                /* isError= */ false,
                 requestKey);
     }
 
@@ -146,7 +150,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOff(
+    static EnterSimPinDialogFragment newEnterCurrentPinToTurnOffAfterMismatch(
             int numAttemptsRemaining, String requestKey) {
         return createFragmentWithArgs(
                 R.string.turn_off_manual_sim_pin_title,
@@ -164,12 +168,15 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPin(String requestKey) {
+    static EnterSimPinDialogFragment newEnterCurrentPin(int attemptsRemaining, String requestKey) {
+        Integer messageResId = attemptsRemaining > 0 ? R.string.sim_pin_attempts_left : null;
         return createFragmentWithArgs(
                 R.string.provide_current_sim_pin_title,
-                /* dialogMessageResource= */ null,
+                messageResId,
                 R.string.enter_current_sim_pin_hint,
                 R.string.sim_enter_continue,
+                attemptsRemaining,
+                /* isError= */ false,
                 requestKey);
     }
 
@@ -195,7 +202,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPin(
+    static EnterSimPinDialogFragment newEnterCurrentPinAfterMismatch(
             int numAttemptsRemaining, String requestKey) {
         return createFragmentWithArgs(
                 R.string.provide_current_sim_pin_title,
@@ -213,12 +220,19 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(String requestKey) {
+    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(
+            int attemptsRemaining, String requestKey) {
+        int messageResId =
+                attemptsRemaining > 0
+                        ? R.string.enter_sim_pin_to_continue_attempts_left
+                        : R.string.enter_sim_pin_to_continue_message;
         return createFragmentWithArgs(
                 R.string.change_to_automatic_unlock_title,
-                R.string.enter_sim_pin_to_continue_message,
+                messageResId,
                 R.string.sim_enter_pin,
                 R.string.sim_enter_continue,
+                attemptsRemaining,
+                /* isError= */ false,
                 requestKey);
     }
 
@@ -245,7 +259,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newEnterCurrentPinToAutomatic(
+    static EnterSimPinDialogFragment newEnterCurrentPinToAutomaticAfterMismatch(
             int numAttemptsRemaining, String requestKey) {
         return createFragmentWithArgs(
                 R.string.change_to_automatic_unlock_title,
@@ -263,12 +277,15 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newChangeCurrentPin(String requestKey) {
+    static EnterSimPinDialogFragment newChangeCurrentPin(int attemptsRemaining, String requestKey) {
+        Integer messageResId = attemptsRemaining > 0 ? R.string.sim_pin_attempts_left : null;
         return createFragmentWithArgs(
                 R.string.sim_pin_change,
-                /* dialogMessageResource= */ null,
+                messageResId,
                 R.string.enter_current_sim_pin_hint_when_changing,
                 R.string.sim_enter_continue,
+                attemptsRemaining,
+                /* isError= */ false,
                 requestKey);
     }
 
@@ -294,7 +311,7 @@ public class EnterSimPinDialogFragment extends DialogFragment {
      *
      * @return a dialog instance.
      */
-    static EnterSimPinDialogFragment newChangeCurrentPin(
+    static EnterSimPinDialogFragment newChangeCurrentPinAfterMismatch(
             int numAttemptsRemaining, String requestKey) {
         return createFragmentWithArgs(
                 R.string.sim_pin_change,
@@ -472,13 +489,14 @@ public class EnterSimPinDialogFragment extends DialogFragment {
     private CharSequence getDialogMessage(
             Context context, int dialogMessageResource, int attemptsRemaining, boolean isError) {
         CharSequence messageText;
-        if (attemptsRemaining == 0) {
-            // Zero attempts remaining isn't a real use case for a dialog, the device will have
-            // locked.
+        if (attemptsRemaining <= 0) {
+            // A value of 0 or negative represents a fallback state where the attempts remaining
+            // are unknown or locked. The factory ensures a non-plural resource ID was injected.
             messageText = context.getString(dialogMessageResource);
         } else {
-            messageText = StringUtil.getIcuPluralsString(
-                    context, attemptsRemaining, dialogMessageResource);
+            messageText =
+                    StringUtil.getIcuPluralsString(
+                            context, attemptsRemaining, dialogMessageResource);
         }
 
         if (isError) {

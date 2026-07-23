@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Obavijesti"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Prema zadanim postavkama audioizlaz se određuje na temelju pojedinačnih aplikacija"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Koristi odabir sustava (zadano)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64 kb/s (NISKA 0)"</item>
+    <item msgid="3289906567183034685">"160 kb/s (NISKA 1)"</item>
+    <item msgid="3419056377199422857">"192 kb/s (NISKA 2)"</item>
+    <item msgid="163135169357309452">"256 kb/s (NISKA 3)"</item>
+    <item msgid="186826465089604406">"320 kb/s (NISKA 4)"</item>
+    <item msgid="6990815510931634606">"400 kb/s (NISKA)"</item>
+    <item msgid="3177616454603843139">"500 kb/s (SREDNJA)"</item>
+    <item msgid="4053722053042592239">"900 kb/s (VISOKA)"</item>
+    <item msgid="2624343354064845834">"1000 kb/s (VISOKA 1)"</item>
+    <item msgid="6089902233351530920">"Najbolji rezultat (prilagodljiva brzina prijenosa)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64 kb/s"</item>
+    <item msgid="9059306779973859459">"160 kb/s"</item>
+    <item msgid="6800099209099575100">"192 kb/s"</item>
+    <item msgid="3888769705196508362">"256 kb/s"</item>
+    <item msgid="1896440738923036171">"320 kb/s"</item>
+    <item msgid="6913460762631802428">"400 kb/s"</item>
+    <item msgid="3227019052088824665">"500 kb/s"</item>
+    <item msgid="7660801138282536088">"900 kb/s"</item>
+    <item msgid="7099036041579846792">"1000 kb/s"</item>
+    <item msgid="5100791392830935494">"Najbolji učinak"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Kvaliteta reprodukcije zvuka putem Bluetootha"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"Neimenovani Bluetooth uređaj"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"Pretraživanje"</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"U blizini nema Bluetooth uređaja."</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Zaštita SIM-a"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"SIM karticu možete zaštititi PIN-om kako se ne bi mogla upotrebljavati ako se ukloni iz ovog uređaja"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM se ne može ukloniti s ovog uređaja"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"Kad zaštitite SIM karticu PIN-om, ona će se zaključati kad ponovno pokrenete uređaj, vratite ga na tvorničke postavke ili uklonite SIM. Prema zadanim postavkama uređaj će automatski otključati SIM kad otključate uređaj.\n\nMožete odabrati i ručno otključavanje SIM kartice unosom PIN-a. Ručna zaštita dostupna je i za eSIM-ove.\n\nHitni pozivi dostupni su čak i ako je SIM zaključan."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Zaključajte SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Promijenite PIN za SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Postavite novi PIN za SIM karticu"</string>
@@ -1578,9 +1582,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"Dohvaćanje PIN-a nije uspjelo"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"PIN za SIM karticu mobilnog operatera <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"PIN: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nNemojte dijeliti ovaj PIN s drugima."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Traži PIN za upotrebu telefona"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"Potreban je PIN za upotrebu telefona"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"PIN-om za SIM upravlja Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Traži PIN za upotrebu telefona"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"Potreban je PIN za upotrebu telefona"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"Za automatsku zaštitu SIM-a potrebno je zaključavanje zaslona; trenutačno je dostupna samo ručna zaštita"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"Unesite PIN za uključivanje zaštite SIM-a"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"Unesite trenutačni PIN za SIM da biste nastavili"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Ručno otključavanje"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Postavljate PIN za SIM i unosite ga da biste otključali SIM karticu"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Automatsko otključavanje"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Uređaj postavlja PIN za SIM i otključava SIM karticu kad otključate uređaj"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Postavite novi PIN za SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN za SIM mora imati četiri do osam znamenki"</string>
@@ -2866,6 +2874,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Primjer karte"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Primjer e-pošte"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Dobro jutro! Ovo je &lt;a href=&gt;dijeljeni dokument&lt;/a&gt; za projekt. Pregledajte &lt;font color=red&gt;hitne stavke&lt;/font&gt; označene crvenom bojom i &lt;font color=green&gt;dovršene stavke&lt;/font&gt; označene zelenom bojom."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Crveno-zelena, slabije raspoznavanje zelene"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Crveno-zeleno (deuteranomalija)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Crveno-zelena, slabije raspoznavanje crvene"</string>
@@ -2963,6 +2973,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"spretnost, motorički, starija osoba, artritis, učestala traumatska istegnuća zgloba, moždani udar, tremor, multipla skleroza, cerebralna paraliza, drhtavica, ruka"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"odgoda, spretnost, starija osoba"</string>
     <string name="print_settings" msgid="8519810615863882491">"Ispis"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Isključeno"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{Uključena je 1 usluga ispisa}one{Uključena je # usluga ispisa}few{Uključene su # usluge ispisa}other{Uključeno je # usluga ispisa}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 zadatak ispisa}one{# zadatak ispisa}few{# zadatka ispisa}other{# zadataka ispisa}}"</string>
@@ -3328,7 +3342,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Aktiviraj tu administratorsku aplikaciju uređaja"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Administrator uređaja"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Aktiviranjem ove administratorske aplikacije dopustit ćete aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g> izvođenje sljedećih radnji:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Ovim će uređajem upravljati <xliff:g id="APP_NAME_0">%1$s</xliff:g> i nadzirati ga. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> moći će upravljati postavkama roditeljskog nadzora, kao što su blokiranje aplikacija i ograničenja sadržaja."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Ovim će uređajem upravljati <xliff:g id="APP_NAME_0">%1$s</xliff:g> i nadzirati ga. \n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> moći će upravljati postavkama roditeljskog nadzora, kao što su blokiranje aplikacija i ograničenja sadržaja."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"<xliff:g id="APP_NAME">%1$s</xliff:g> će pomagati u upravljanju ovim uređajem i imat će pristup postavkama roditeljskog nadzora kao što su upotreba aplikacija i uređaja, blokiranje aplikacija i ograničenja sadržaja"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Ovim će uređajem upravljati <xliff:g id="APP_NAME">%1$s</xliff:g> i nadzirati ga."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Ova je administratorska aplikacija aktivna i omogućuje aplikaciji <xliff:g id="APP_NAME">%1$s</xliff:g> izvođenje sljedećih radnji:"</string>
@@ -3728,7 +3742,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Uređaj i dodaci"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Dodirna podloga, tipkovnica, zaslon, zvuk"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Svjetlina, boja, tamna tema, zaključani zaslon, tekst"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Svjetlina, boja, tamna tema, zaključani zaslon, tekst, dodir"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Svjetlina, boja, tamna tema, zaključani zaslon, tekst, povezani zaslon"</string>
@@ -6547,56 +6562,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Nedavno, Početni zaslon, Natrag."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Automatsko otključavanje nije dostupno"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Za upotrebu zaštite SIM-a s automatskim otključavanjem potrebno je zaključavanje zaslona. I dalje možete zaštititi SIM pomoću ručnog otključavanja."</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Emitiranje glasa"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Dodajte sliku"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Privatni kanal"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ako se ta postavka uključi, korisnici će morati unijeti zaporku"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Naziv emitiranja"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Emitiranje glasa"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"Zaporka"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Mikrofon uređaja"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Žičani mikrofon"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Emitiranje"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"Zaporka mora sadržavati od 4 do 16 znakova i upotrebljavati samo slova, brojeve i simbole"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Započnite"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Završi"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Isključi zvuk"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Uključi zvuk"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"Prikaži zaporku"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"Bluetooth je isključen"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Odabir slike nije uspio"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"Aplikacija <xliff:g id="APP_NAME">%1$s</xliff:g> više neće upravljati uređajem <xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"Povezani uređaji"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"Upravljajte uređajima povezanima s vašim uređajem."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"Automatizacija korisničkog sučelja"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Dopusti kontekstualno povezanu automatizaciju pomoću AI-ja"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Sinkronizacija osobnog konteksta"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sinkronizirajte kontekstualne podatke za personalizirane usluge"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID emitiranja: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

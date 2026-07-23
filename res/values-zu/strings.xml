@@ -113,28 +113,31 @@
     <string name="bluetooth_notification_title" msgid="8708962394926222039">"Izaziso"</string>
     <string name="bluetooth_audio_routing_footer_summary" msgid="410260713589309293">"Ngokuzenzakalelayo, okukhipha umsindo kunqunywa ama-app angawodwana"</string>
     <string name="bluetooth_audio_codec_default_selection" msgid="4753278792700664175">"Sebenzisa ukukhetha kwesistimu (Okuzenzakalelayo)"</string>
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:0 (2440721775331877844) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:1 (3289906567183034685) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:2 (3419056377199422857) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:3 (163135169357309452) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:4 (186826465089604406) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:5 (6990815510931634606) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:6 (3177616454603843139) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:7 (4053722053042592239) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:8 (2624343354064845834) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_titles:9 (6089902233351530920) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:0 (8060758497544323964) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:1 (9059306779973859459) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:2 (6800099209099575100) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:3 (3888769705196508362) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:4 (1896440738923036171) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:5 (6913460762631802428) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:6 (3227019052088824665) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:7 (7660801138282536088) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:8 (7099036041579846792) -->
-    <!-- no translation found for bluetooth_a2dp_codec_lhdc_playback_quality_summaries:9 (5100791392830935494) -->
-    <!-- no translation found for bluetooth_select_a2dp_codec_playback_quality (3417625198251324356) -->
-    <skip />
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_titles">
+    <item msgid="2440721775331877844">"64kbps (OKUPHANSI 0)"</item>
+    <item msgid="3289906567183034685">"160kbps (OKUPHANSI 1)"</item>
+    <item msgid="3419056377199422857">"192kbps (OKUPHANSI 2)"</item>
+    <item msgid="163135169357309452">"256kbps (OKUPHANSI 3)"</item>
+    <item msgid="186826465089604406">"320kbps (OKUPHANSI 4)"</item>
+    <item msgid="6990815510931634606">"400kbps (OKUPHANSI)"</item>
+    <item msgid="3177616454603843139">"500kbps (MID)"</item>
+    <item msgid="4053722053042592239">"900kbps (OKUPHEZULU)"</item>
+    <item msgid="2624343354064845834">"1000kbps (OKUPHEZULU 1)"</item>
+    <item msgid="6089902233351530920">"Amandla amahle (Adaptive Bit Rate)"</item>
+  </string-array>
+  <string-array name="bluetooth_a2dp_codec_lhdc_playback_quality_summaries">
+    <item msgid="8060758497544323964">"64kbps"</item>
+    <item msgid="9059306779973859459">"160kbps"</item>
+    <item msgid="6800099209099575100">"192kbps"</item>
+    <item msgid="3888769705196508362">"256kbps"</item>
+    <item msgid="1896440738923036171">"320kbps"</item>
+    <item msgid="6913460762631802428">"400kbps"</item>
+    <item msgid="3227019052088824665">"500kbps"</item>
+    <item msgid="7660801138282536088">"900kbps"</item>
+    <item msgid="7099036041579846792">"1000kbps"</item>
+    <item msgid="5100791392830935494">"Umzamo Ongcono Kakhulu"</item>
+  </string-array>
+    <string name="bluetooth_select_a2dp_codec_playback_quality" msgid="3417625198251324356">"Ikhwalithi Yokudlala Umsindo We-Bluetooth"</string>
     <string name="bluetooth_device" msgid="2217973503732544291">"Idivayisi ye-Bluetooth engaqanjwanga igama"</string>
     <string name="progress_scanning" msgid="2564746192843011826">"Iyasesha..."</string>
     <string name="bluetooth_no_devices_found" msgid="7704539337219953182">"Awekho amadivayisi e-Bluetooth atholakele."</string>
@@ -1543,7 +1546,8 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Ukuvikela i-SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Ungavikela i-SIM card yakho ngePhinikhodi, ukuze ingasetshenziswa uma isuswe kule divayisi"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"I-eSIM ayikwazi ukususwa kule divayisi"</string>
-    <string name="sim_protection_page_footer" msgid="680509685772057073">"Uma uvikela i-SIM card yakho ngephinikhodi, izokhiya uma uqala kabusha, usetha kabusha njengasekuqaleni, noma ususa i-SIM. Ngokuzenzakalelayo, idivayisi yakho izovula ngokuzenzekelayo i-SIM yakho uma uvula idivayisi yakho.\n\nUngakhetha futhi ukuvula mathupha i-SIM card yakho ngokufaka Iphinikhodi. Ukuvikela mathupha nakho kuyatholakala kuma-eSIM.\n\nUkushaya ucingo esimweni esiphuthumayo kuyatholakala ngisho noma i-SIM yakho ikhiyiwe."</string>
+    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
+    <skip />
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Khiya i-SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Shintsha i-PIN ye-SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Setha Iphinikhodi entsha ye-SIM card yakho"</string>
@@ -1590,6 +1594,10 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Ukuvula mathupha"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Usetha Iphinikhodi ye-SIM bese uyifaka ukuze uvule i-SIM card yakho"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Ukuvula ngokuzenzekelayo"</string>
+    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
+    <skip />
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Idivayisi yakho isetha Iphinikhodi ye-SIM futhi ivula ikhadi le-SIM lapho uvula idivayisi"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Setha Iphinikhodi ye-SIM entsha"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Iphinikhodi ye-SIM kumele ibe amadijithi ama-4 kuya kwayisi-8"</string>
@@ -2867,6 +2875,8 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Imephu Eyisampula"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"I-imeyili Eyisampula"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Sawubona! Nayi &lt;a href=&gt;idokhumenti eyabiwe&lt;/a&gt; yephrojekthi. Sicela ubuyekeze &lt;font color=red&gt;izinto eziphuthumayo&lt;/font&gt; ezimakwe ngokubomvu kanye &lt;font color=green&gt;nezinto eziqediwe&lt;/font&gt; eziluhlaza."</string>
+    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
+    <skip />
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Okubomvu-okuluhlaza, okuluhlaza okulula"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Okubomvu-ngokuluhlaza (Deuteranomaly)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Okubomvu-okuluhlaza, okubomvu okulula"</string>
@@ -2964,6 +2974,10 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"i-dexterity, imoto, umuntu omdala, isifo samathambo, i-rsi, ukufa kohlangothi, idumbe, i-multiple sclerosis, i-cerebral palsy, ukuqhaqhazela, ukulimala kokucindezeleka okuphindayo, isandla"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"ukubambezeleka, i-dexterity, abantu abadala"</string>
     <string name="print_settings" msgid="8519810615863882491">"Ukuphrinta"</string>
+    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
+    <skip />
+    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
+    <skip />
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Kuvaliwe"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{Isevisi e-1 yephrinta ivulekile}one{Amasevisi angu-# ephrinta avulekile}other{Amasevisi angu-# ephrinta avulekile}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{Umsebenzi wokuphrinta o-1}one{Imisebenzi yokuphrinta engu-#}other{Imisebenzi yokuphrinta engu-#}}"</string>
@@ -3329,7 +3343,7 @@
     <string name="add_device_admin" msgid="6252128813507932519">"Sebenzisa lolu hlelo lokusebenza lomlawuli wedivayisi"</string>
     <string name="device_admin_add_title" msgid="6087481040932322289">"Umlawuli wedivayisi"</string>
     <string name="device_admin_warning" msgid="1889160106787280321">"Ukusebenzisa lolu hlelo lokusebenza lomlawuli kuzovumela uhlelo lokusebenza <xliff:g id="APP_NAME">%1$s</xliff:g> ukwenza imisebenzi elandelayo:"</string>
-    <string name="supervision_role_holder_warning" android:featureFlag="!android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="167724047638694522">"Le divayisi izolawulwa iphinde igadwe yi-<xliff:g id="APP_NAME_0">%1$s</xliff:g>. U-\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> uzokwazi ukulawula amasethingi ezilawuli zomzali, njengokuvimba ama-app nemikhawulo yekhontenti."</string>
+    <string name="supervision_role_holder_warning" msgid="167724047638694522">"Le divayisi izolawulwa iphinde igadwe yi-<xliff:g id="APP_NAME_0">%1$s</xliff:g>. U-\n\n<xliff:g id="APP_NAME_1">%1$s</xliff:g> uzokwazi ukulawula amasethingi ezilawuli zomzali, njengokuvimba ama-app nemikhawulo yekhontenti."</string>
     <string name="supervision_role_holder_warning" android:featureFlag="android.app.supervision.flags.enable_supervision_full_screen_consent" msgid="3874206318381860881">"I-<xliff:g id="APP_NAME">%1$s</xliff:g> izosiza ukuphatha le divayisi futhi abe nokufinyelela kumasethingi ezilawuli zomzali njengokusetshenziswa kwe-app nedivayisi, ukuvinjwa kwe-app, nemikhawulo yokuqukethwe"</string>
     <string name="device_admin_warning_simplified" msgid="2715756519899116115">"Le divayisi izophathwa iphinde iqashelwe i-<xliff:g id="APP_NAME">%1$s</xliff:g>."</string>
     <string name="device_admin_status" msgid="6332571781623084064">"Lolu hlelo lokusebenza lomlawuli liyasebenza futhi livumela uhlelo lokusebenza <xliff:g id="APP_NAME">%1$s</xliff:g> ukwenza imisebenzi elandelayo:"</string>
@@ -3729,7 +3743,8 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"I-Bluetooth, Android Auto, i-NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"I-Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Idivayisi nezinsiza"</string>
-    <string name="device_dashboard_summary" msgid="534835339280267939">"Iphedi yokuthinta, ikhibhodi, isibonisi, umsindo"</string>
+    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
+    <skip />
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ukukhanya, umbala, itimu emnyama, ukukhiya isikrini, umbhalo"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ukukhanya, umbala, itimu emnyama, khiya isikrini, umbhalo, thinta"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Ukukhanya, umbala, itimu emnyama, khiya isikrini, umbhalo, isibonisi esixhunyiwe"</string>
@@ -6547,56 +6562,72 @@
     <string name="button_order_option_recents_home_back" msgid="8136695360162661917">"Okwakamuva, Ikhaya, Emuva."</string>
     <string name="sim_protection_screen_lock_missing_title" msgid="7487367976744400925">"Ukuvula ngokuzenzekelayo akutholakali"</string>
     <string name="sim_protection_screen_lock_missing_summary" msgid="7537646501765597064">"Ukukhiya isikrini kuyadingeka ukuze usebenzise ukuvikelwa kwe-SIM ngokuvula okuzenzekelayo. Usengasebenzisa ukuvula mathupha ukuze uvikele i-SIM yakho."</string>
-    <!-- no translation found for auracast_mic_title (1208026661890683592) -->
+    <string name="auracast_mic_title" msgid="1208026661890683592">"Ivoicecast"</string>
+    <string name="auracast_mic_add_image_label" msgid="50349345981124927">"Yengeza umfanekiso"</string>
+    <string name="auracast_mic_private_channel" msgid="5066439127199119677">"Isiteshi esiyimfihlo"</string>
+    <string name="auracast_mic_private_channel_summary" msgid="7948598278860989114">"Ukuvula lokhu kuzodinga abasebenzisi ukuthi bafake iphasiwedi"</string>
+    <string name="auracast_mic_broadcast_name_label" msgid="2228002745272549647">"Sakaza Igama"</string>
+    <string name="auracast_mic_default_broadcast_name" msgid="6049668265805043063">"Ivoicecast"</string>
+    <string name="auracast_mic_password_label" msgid="5372931580588406218">"Iphasiwedi"</string>
+    <string name="auracast_mic_default_built_in_mic_name" msgid="8687461539216065587">"Imakrofoni Yedivayisi"</string>
+    <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"Imakrofoni Enentambo"</string>
+    <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"Ukusakaza"</string>
+    <string name="auracast_mic_password_error" msgid="7572616420308407315">"Iphasiwedi yakho kumelwe ibe nezinhlamvu ezi-4 kuya kweziyi-16 futhi kumelwe isebenzise kuphela izinhlamvu zamagama, izinombolo kanye nezimpawu"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"Qala"</string>
+    <string name="auracast_mic_end_btn" msgid="5206029872902495841">"Qeda"</string>
+    <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"Thulisa"</string>
+    <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"Susa ukuthula"</string>
+    <string name="auracast_mic_show_password" msgid="2499671121064239150">"Bonisa iphasiwedi"</string>
+    <string name="auracast_mic_bt_off_subtitle" msgid="6687721060075079730">"IBluetooth ivaliwe"</string>
+    <string name="auracast_mic_add_image_error" msgid="2292591227954713997">"Yehlulekile ukukhetha isithombe"</string>
+    <string name="associated_device_unpair_dialog_body" msgid="1113939754195175597">"I-application ye-<xliff:g id="APP_NAME">%1$s</xliff:g> ngeke isaphatha i-<xliff:g id="DEVICE_NAME">%2$s</xliff:g>"</string>
+    <string name="associated_device_title" msgid="4751352027024582910">"Amadivayisi Ahlobene"</string>
+    <string name="associated_devices_summary" msgid="8089866166973271760">"Phatha amadivayisi ahlotshaniswa nedivayisi yakho."</string>
+    <string name="associated_device_screen_automation_title" msgid="564258998482574179">"Ukuzenzekela kwe-UI"</string>
+    <string name="associated_device_screen_automation_summary" msgid="4642804789010224165">"Vumela ukuzenzekela kwe-AI okwazi umongo"</string>
+    <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Ukuvumelanisa Isimo Somuntu Ngamunye"</string>
+    <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Vumelanisa idatha yomongo yamasevisi aqondaniswe nomuntu siqu"</string>
+    <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"I-ID yokusakaza: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
+    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_label (50349345981124927) -->
+    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel (5066439127199119677) -->
+    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
     <skip />
-    <!-- no translation found for auracast_mic_private_channel_summary (7948598278860989114) -->
+    <!-- no translation found for auracast_password (3575326031431054652) -->
     <skip />
-    <!-- no translation found for auracast_mic_broadcast_name_label (2228002745272549647) -->
+    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_broadcast_name (6049668265805043063) -->
+    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_label (5372931580588406218) -->
+    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_built_in_mic_name (8687461539216065587) -->
+    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
     <skip />
-    <!-- no translation found for auracast_mic_default_wired_mic_name (4176616141676476919) -->
+    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
     <skip />
-    <!-- no translation found for auracast_mic_umo_artist (4883574549243557957) -->
+    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
     <skip />
-    <!-- no translation found for auracast_mic_password_error (7572616420308407315) -->
+    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
     <skip />
-    <!-- no translation found for auracast_mic_start_btn (9013001007723151365) -->
+    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
     <skip />
-    <!-- no translation found for auracast_mic_end_btn (5206029872902495841) -->
+    <!-- no translation found for auracast_error (4710924875107357346) -->
     <skip />
-    <!-- no translation found for auracast_mic_mute_btn (7616271351710806639) -->
+    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
     <skip />
-    <!-- no translation found for auracast_mic_unmute_btn (8180628960933212174) -->
+    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
     <skip />
-    <!-- no translation found for auracast_mic_show_password (2499671121064239150) -->
+    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
     <skip />
-    <!-- no translation found for auracast_mic_bt_off_subtitle (6687721060075079730) -->
+    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
     <skip />
-    <!-- no translation found for auracast_mic_add_image_error (2292591227954713997) -->
+    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
     <skip />
-    <!-- no translation found for associated_device_unpair_dialog_body (1113939754195175597) -->
+    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
     <skip />
-    <!-- no translation found for associated_device_title (4751352027024582910) -->
+    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
     <skip />
-    <!-- no translation found for associated_devices_summary (8089866166973271760) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_title (564258998482574179) -->
-    <skip />
-    <!-- no translation found for associated_device_screen_automation_summary (4642804789010224165) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_title (4601089403315397035) -->
-    <skip />
-    <!-- no translation found for associated_device_proactive_assistance_summary (7493189277577353586) -->
-    <skip />
-    <!-- no translation found for auracast_broadcast_with_id (8081297340308257483) -->
+    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
     <skip />
 </resources>

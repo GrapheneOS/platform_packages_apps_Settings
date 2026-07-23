@@ -16,18 +16,16 @@
 
 package com.android.settings.security.simprotection;
 
-import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
-
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
 import static com.android.settings.core.BasePreferenceController.CONDITIONALLY_UNAVAILABLE;
 import static com.android.settings.core.BasePreferenceController.DISABLED_DEPENDENT_SETTING;
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.when;
 
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.CheckFlagsRule;
 import android.platform.test.flag.junit.DeviceFlagsValueProvider;
 import android.telephony.SubscriptionManager;
@@ -40,6 +38,8 @@ import androidx.lifecycle.viewmodel.CreationExtras;
 
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.security.simprotection.model.ChangeSimPinViewModel;
+
+import com.google.common.util.concurrent.Futures;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -82,6 +82,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
                         });
         when(mFragment.getDefaultViewModelCreationExtras())
                 .thenReturn(CreationExtras.Empty.INSTANCE);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
 
         mController =
                 new ChangeSimPinPreferenceController(
@@ -95,7 +97,6 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_simPinTurnedOn() {
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
@@ -107,7 +108,6 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_simPinTurnedOff() {
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
@@ -119,7 +119,6 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_simPinTurnedOnAndPlatformManaged() {
         configureSlot();
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
@@ -132,13 +131,11 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_slotNotConfigured() {
         assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_invalidSubscriptionId() {
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX)))
                 .thenReturn(SubscriptionManager.INVALID_SUBSCRIPTION_ID);

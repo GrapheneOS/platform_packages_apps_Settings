@@ -112,13 +112,15 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
 
         switch (request) {
             case ActionRequest.PromptBiometrics promptBiometrics -> showAuthenticationDialog();
-            case ActionRequest.ShowPinDialog showPinDialog ->
-                    showPinEntryDialog(getEnterCurrentPinDialog(mRequestKey));
+            case ActionRequest.ShowEnterCurrentPinDialog showPinDialog ->
+                    showPinEntryDialog(
+                            getEnterCurrentPinDialog(
+                                    showPinDialog.getAttemptsRemaining(), mRequestKey));
             case ActionRequest.ShowInvalidPinFormatDialog showInvalidPinFormatDialog ->
                     showPinEntryDialog(getEnterCurrentPinWithHintDialog(mRequestKey));
             case ActionRequest.ShowIncorrectPinDialog incorrectPinReq ->
                     showPinEntryDialog(
-                            getEnterCurrentPinDialog(
+                            getEnterCurrentPinDialogAfterMismatch(
                                     incorrectPinReq.getAttemptsRemaining(), mRequestKey));
             case ActionRequest.ShowGeneratedPin generatedReq ->
                     showGeneratedPinDialog(generatedReq.getGeneratedPin());
@@ -131,18 +133,13 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
                     showPinEntryDialog(EnterSimPinDialogFragment.newConfirmNewPin(mRequestKey));
             case ActionRequest.ShowConfirmNewPinAfterMismatchDialog mismatchDialog ->
                     showPinEntryDialog(
-                            EnterSimPinDialogFragment.newConfirmNewPinAfterMismatch(
-                                    mRequestKey));
+                            EnterSimPinDialogFragment.newConfirmNewPinAfterMismatch(mRequestKey));
             case ActionRequest.ShowConfirmNewPinWithHintDialog confirmWithHintDialog ->
                     showPinEntryDialog(
                             EnterSimPinDialogFragment.newConfirmNewPinInstanceWithHint(
                                     mRequestKey));
             default -> Log.e(TAG, "Unknown action request received");
         }
-    }
-
-    protected EnterSimPinDialogFragment getEnterCurrentPinDialog(String requestKey) {
-        return EnterSimPinDialogFragment.newEnterCurrentPin(requestKey);
     }
 
     protected EnterSimPinDialogFragment getEnterCurrentPinWithHintDialog(String requestKey) {
@@ -152,6 +149,12 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
     protected EnterSimPinDialogFragment getEnterCurrentPinDialog(
             int attemptsRemaining, String requestKey) {
         return EnterSimPinDialogFragment.newEnterCurrentPin(attemptsRemaining, requestKey);
+    }
+
+    protected EnterSimPinDialogFragment getEnterCurrentPinDialogAfterMismatch(
+            int attemptsRemaining, String requestKey) {
+        return EnterSimPinDialogFragment.newEnterCurrentPinAfterMismatch(
+                attemptsRemaining, requestKey);
     }
 
     private void showGeneratedPinDialog(@Nullable String generatedPin) {
@@ -228,9 +231,8 @@ public abstract class BaseSimProtectionModePreferenceController extends BasePref
 
     @Override
     public int getAvailabilityStatus() {
-        boolean isFlagEnabled = android.security.Flags.autoSimPinManagement();
         boolean isValidSubscription = mSubscriptionManager.isValidSubscriptionId(mSubId);
-        if (!isFlagEnabled || !isValidSubscription) {
+        if (!isValidSubscription) {
             return CONDITIONALLY_UNAVAILABLE;
         }
 

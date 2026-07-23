@@ -44,6 +44,7 @@ public class CustomShadowTelephonyManager extends ShadowTelephonyManager {
     public static String sPlatformManagedPin;
     public static TelephonyManager.SimAutoPinManagementException sGetPinException = null;
     public static TelephonyManager.SimAutoPinManagementException sEnrollException = null;
+    public static RuntimeException sSupplyIccLockPinException = null;
 
     @RealObject TelephonyManager mRealTelephonyManager;
 
@@ -113,6 +114,14 @@ public class CustomShadowTelephonyManager extends ShadowTelephonyManager {
     }
 
     @Implementation
+    protected PinResult supplyIccLockPin(String pin) {
+        if (sSupplyIccLockPinException != null) {
+            throw sSupplyIccLockPinException;
+        }
+        return new PinResult(sIccLockResultCode, sIccLockAttemptsRemaining);
+    }
+
+    @Implementation
     protected void getAutoManagedPinForSim(Executor executor, OutcomeReceiver<String, ?> receiver) {
         if (sGetPinException != null) {
             if (executor != null && receiver != null) {
@@ -134,5 +143,6 @@ public class CustomShadowTelephonyManager extends ShadowTelephonyManager {
         sPlatformManagedPin = null;
         sGetPinException = null;
         sEnrollException = null;
+        sSupplyIccLockPinException = null;
     }
 }

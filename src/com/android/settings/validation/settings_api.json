@@ -382,6 +382,14 @@
       "preconditions": []
     },
     {
+      "screenKey": "api_screen_timeout",
+      "purpose": "Allows users to configure how long the screen stays on before automatically turning off, including options for time-based intervals and intelligent features that monitor usage or attention.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": []
+    },
+    {
       "screenKey": "api_screensaver",
       "purpose": "Allows users to manage the device's screensaver (Dream) settings, including when the screensaver is shown, what content is displayed, and low-light mode options.",
       "parameters": [],
@@ -1273,6 +1281,16 @@
       "permissions": [],
       "preconditions": [
         "User must not be guest and there must be at least a saved network available."
+      ]
+    },
+    {
+      "screenKey": "scr_gesture_double_tap_screen_to_sleep",
+      "purpose": "Allows the user to locate the double tap to sleep gesture settings page.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "permissions": [],
+      "preconditions": [
+        "The device must support double tap to sleep via system resource configs."
       ]
     },
     {
@@ -4810,6 +4828,28 @@
         ]
       },
       "set": null
+    },
+    {
+      "screenKey": "scr_gesture_double_tap_screen_to_sleep",
+      "prefKey": "prf_gesture_double_tap_screen_to_sleep_enabled",
+      "type": "AnyBoolean",
+      "purpose": "Allows the user to enable or disable the feature that turns the screen off when double tapping an empty space on the lock screen or home screen.",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "The device must support double tap to sleep via system resource configs."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SECURE_SETTINGS"
+        ],
+        "preconditions": [
+          "The device must support double tap to sleep via system resource configs."
+        ]
+      }
     },
     {
       "screenKey": "screen_pinning_settings",

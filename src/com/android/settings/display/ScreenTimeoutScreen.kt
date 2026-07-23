@@ -26,18 +26,17 @@ import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
-import kotlinx.coroutines.CoroutineScope
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
+import kotlinx.coroutines.CoroutineScope
 
+// LINT.IfChange
 @ProvidePreferenceScreen(ScreenTimeoutScreen.KEY)
 open class ScreenTimeoutScreen : PreferenceScreenMixin {
     override fun tags(context: Context) = arrayOf(APP_FUNCTION_UNCATEGORIZED)
 
-
     override val key: String
         get() = KEY
 
-    //TODO(b/462618020) Catalyst-purpose: replace default purpose with 2 line description
     override val purpose: Int
         get() = R.string.screen_timeout_purpose
 
@@ -63,3 +62,4 @@ open class ScreenTimeoutScreen : PreferenceScreenMixin {
         const val KEY = "screen_timeout"
     }
 }
+// LINT.ThenChange(ScreenTimeoutApiScreen.kt)

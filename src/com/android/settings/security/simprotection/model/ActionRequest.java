@@ -30,7 +30,24 @@ public abstract sealed class ActionRequest {
     public static final class PromptBiometrics extends ActionRequest {}
 
     /** Action to show the standard SIM PIN entry dialog. */
-    public static final class ShowPinDialog extends ActionRequest {}
+    public static final class ShowEnterCurrentPinDialog extends ActionRequest {
+        private final int mAttemptsRemaining;
+
+        public ShowEnterCurrentPinDialog() {
+            mAttemptsRemaining = 0;
+        }
+
+        public ShowEnterCurrentPinDialog(int attemptsRemaining) {
+            checkArgument(
+                    attemptsRemaining >= 1,
+                    "0 attempts remaining is invalid for parameterized constructor");
+            mAttemptsRemaining = attemptsRemaining;
+        }
+
+        public int getAttemptsRemaining() {
+            return mAttemptsRemaining;
+        }
+    }
 
     /**
      * Action to show the PIN entry dialog with a warning that the previously entered PIN failed
@@ -102,4 +119,3 @@ public abstract sealed class ActionRequest {
     /** Action to prompt the user to confirm the new SIM PIN with a hint (invalid format). */
     public static final class ShowConfirmNewPinWithHintDialog extends ActionRequest {}
 }
-

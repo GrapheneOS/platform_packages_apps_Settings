@@ -221,4 +221,6 @@
     <string name="gesture_navigation_demo_activity_unsupported" translatable="false">Unable to resolve the activity for the Gesture Navigation tutorial.</string>
     <string name="associated_device_list_screen_preconditions" translatable="false">At least one trusted associated device must be present.</string>
     <string name="associated_device_list_screen_unavailable" translatable="false">Associated Devices screen is unavailable because there are no trusted associated devices.</string>
+    <string name="double_tap_screen_to_sleep_preconditions" translatable="false">The device must support double tap to sleep via system resource configs.</string>
+    <string name="double_tap_screen_to_sleep_hardware_unsupported" translatable="false">This device does not support the double tap to sleep feature.</string>
 </resources>

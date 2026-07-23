@@ -70,7 +70,7 @@ class ManageAgentAppInteractionAccessPreferenceController(context: Context, key:
 
     private fun startManageAppInteractionAccessActivity() {
         val intent =
-            Intent(AppInteractionManager.ACTION_MANAGE_AGENT_APP_INTERACTION_ACCESS)
+            Intent(AppInteractionManager.ACTION_MANAGE_INTERACTOR_ACCESS)
                 .putExtra(Intent.EXTRA_PACKAGE_NAME, mAppEntry.info.packageName)
         mContext.startActivityAsUser(intent, UserHandle.getUserHandleForUid(mAppEntry.info.uid))
     }

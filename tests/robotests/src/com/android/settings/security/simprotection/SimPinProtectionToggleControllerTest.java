@@ -16,7 +16,6 @@
 
 package com.android.settings.security.simprotection;
 
-import static android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT;
 import static android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI;
 
 import static com.android.settings.core.BasePreferenceController.AVAILABLE;
@@ -54,6 +53,7 @@ import com.android.settings.security.simprotection.model.SimPinToggleViewModel;
 import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 import com.android.settingslib.PrimarySwitchPreference;
+import com.android.settingslib.utils.StringUtil;
 
 import com.google.common.util.concurrent.Futures;
 
@@ -119,6 +119,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX)))
                 .thenReturn(SUBSCRIPTION_ID);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
 
         mController.init(SLOT_INDEX, mParent);
         mController.setViewModelForTesting(mViewModel);
@@ -130,7 +132,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+
     public void isChecked_iccLockEnabled_manual() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -139,7 +141,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
+
     public void isChecked_iccLockEnabled_platformManaged() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -148,7 +150,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void isChecked_iccLockDisabled() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -157,13 +158,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @DisableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
-    public void getAvailabilityStatus_flagDisabled() {
-        assertThat(mController.getAvailabilityStatus()).isEqualTo(CONDITIONALLY_UNAVAILABLE);
-    }
-
-    @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getAvailabilityStatus_invalidSubscription() {
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(
                         SubscriptionManager.INVALID_SIM_SLOT_INDEX))
@@ -173,7 +167,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void getAvailabilityStatus_eSim() {
         SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder(mSubscriptionInfo);
@@ -186,7 +179,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void getAvailabilityStatus_pSim() {
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt()))
@@ -197,7 +189,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void getAvailabilityStatus_eSim_autoManagedPinEnabled() {
         SubscriptionInfo.Builder builder = new SubscriptionInfo.Builder(mSubscriptionInfo);
         builder.setEmbedded(true);
@@ -210,7 +202,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void getAvailabilityStatus_pSim_autoManagedPinEnabled() {
         when(mSubscriptionManager.getActiveSubscriptionInfo(anyInt()))
                 .thenReturn(mSubscriptionInfo);
@@ -220,7 +212,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getSummary_platformManagedPin() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(true);
@@ -232,7 +223,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getSummary_innerToggleKey_returnsNull() {
         SimPinProtectionToggleController controller =
                 new SimPinProtectionToggleController(
@@ -242,7 +232,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getSummary_manuallyManagedPin() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(false);
@@ -255,7 +244,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void getSummary_noPin() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(false);
@@ -268,7 +256,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_manualEnrollment_correctPin() {
         configureControllerForUiTest();
@@ -289,7 +276,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_manualEnrollment_failure_setsFailureString() {
         configureControllerForUiTest();
@@ -314,7 +300,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_manualEnrollment_incorrectPin() {
         configureControllerForUiTest();
@@ -326,7 +311,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_manualEnrollment_incorrectPin_singleAttemptLeft() {
         configureControllerForUiTest();
@@ -338,7 +322,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_unenrollFromManualEnrollment_correctPin() {
         configureControllerForUiTest(mController, mViewModel, true, false);
@@ -359,7 +342,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_unenrollFromManualEnrollment_failure_setsFailureString() {
         configureControllerForUiTest(mController, mViewModel, true, false);
@@ -385,7 +367,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_unenrollFromManualEnrollment_incorrectPin() {
         configureControllerForUiTest(mController, mViewModel, true, false);
@@ -403,7 +384,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void onPinEntered_autoEnrollment_called() {
         configureControllerForUiTest(
                 mControllerForAutoPinManagement,
@@ -417,7 +398,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void onPinEntered_autoEnrollment_failure_setsFailureString() {
         configureControllerForUiTest(
                 mControllerForAutoPinManagement,
@@ -447,7 +428,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void onBiometricSuccess_autoUnenrollment_failure_setsFailureString() {
         configureControllerForUiTest(
                 mControllerForAutoPinManagement,
@@ -501,7 +482,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void setChecked_enableOnInsecureDevice_nullSubscriptionInfo() {
         mController.displayPreference(mScreen);
@@ -515,14 +495,16 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isNull();
+        assertThat(shadowDialog.getMessage().toString())
+                .isEqualTo(
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void setChecked_enableOnInsecureDevice_eSIM() {
         mController.displayPreference(mScreen);
@@ -539,14 +521,17 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isNull();
+        assertThat(shadowDialog.getMessage().toString())
+                .isEqualTo(
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void setChecked_enableOnSecureDevice_pSIM_carrierAllowed() {
         mController.displayPreference(mScreen);
 
@@ -560,12 +545,11 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         mController.setChecked(true);
         shadowOf(Looper.getMainLooper()).idle();
 
-        verify(mAutoManagedSimPinHelper)
-                .getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
+        verify(mAutoManagedSimPinHelper).getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
     }
 
     @Test
-    @EnableFlags({FLAG_AUTO_SIM_PIN_MANAGEMENT, FLAG_ENABLE_AUTO_SIM_PIN_UI})
+    @EnableFlags({FLAG_ENABLE_AUTO_SIM_PIN_UI})
     public void setChecked_disable_autoManagedPin() {
         mControllerForAutoPinManagement.displayPreference(mScreen);
 
@@ -580,7 +564,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void setChecked_disable_manuallyManagedPin() {
         mController.displayPreference(mScreen);
 
@@ -594,14 +577,16 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isNull();
+        assertThat(shadowDialog.getMessage().toString())
+                .isEqualTo(
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.turn_off_manual_sim_pin_title));
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void updateState_shouldRefreshSummary() {
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
                 .thenReturn(false);
@@ -616,7 +601,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-    @EnableFlags(FLAG_AUTO_SIM_PIN_MANAGEMENT)
     public void updateState_innerToggleKey_setsSummaryNull() {
         SimPinProtectionToggleController controller =
                 new SimPinProtectionToggleController(
