@@ -74,6 +74,10 @@ public class ShadowAutoManagedSimPinHelper {
 
     @Implementation
     protected ListenableFuture<Boolean> isNumberOfPinEntryAttemptsBelowMinimum(int subId) {
+        if (CustomShadowTelephonyManager.sSupplyIccLockPinException != null) {
+            return Futures.immediateFailedFuture(
+                    CustomShadowTelephonyManager.sSupplyIccLockPinException);
+        }
         return Futures.immediateFuture(sIsPinAttemptsBelowMin);
     }
 
