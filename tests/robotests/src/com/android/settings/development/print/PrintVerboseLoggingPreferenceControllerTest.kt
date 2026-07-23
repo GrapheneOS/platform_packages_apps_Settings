@@ -18,9 +18,6 @@ package com.android.settings.development
 
 import android.content.Context
 import android.os.SystemProperties
-import android.platform.test.annotations.DisableFlags
-import android.platform.test.annotations.EnableFlags
-import android.platform.test.flag.junit.SetFlagsRule
 import androidx.preference.Preference
 import androidx.preference.PreferenceScreen
 import androidx.preference.SwitchPreference
@@ -31,7 +28,6 @@ import com.android.settings.development.PrintVerboseLoggingController.Companion.
 import com.android.settings.development.PrintVerboseLoggingController.Companion.PRINT_DEBUG_LOG_PROP_ENABLED
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.mockito.kotlin.mock
@@ -42,8 +38,6 @@ import org.robolectric.shadows.ShadowSystemProperties
 
 @RunWith(AndroidJUnit4::class)
 class PrintVerboseLoggingPreferenceControllerTest {
-
-    @get:Rule val mSetFlagsRule = SetFlagsRule()
 
     val mContext: Context = ApplicationProvider.getApplicationContext()
 
@@ -61,19 +55,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @DisableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
-    fun getAvailabilityStatus_unanavailableWhenFlagDisabled() {
-        assertThat(mController.isAvailable()).isFalse()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
-    fun getAvailabilityStatus_availableWhenFlagEnabled() {
-        assertThat(mController.isAvailable()).isTrue()
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun toggleOnSetsProp() {
         ShadowSystemProperties.override(PRINT_DEBUG_LOG_PROP, PRINT_DEBUG_LOG_PROP_DISABLED)
         mController.onPreferenceChange(mPreference, true)
@@ -82,7 +63,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun toggleOffSetsProp() {
         ShadowSystemProperties.override(PRINT_DEBUG_LOG_PROP, PRINT_DEBUG_LOG_PROP_ENABLED)
         mController.onPreferenceChange(mPreference, false)
@@ -91,7 +71,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun enabledPropPersistsAsEnabledToggle() {
         ShadowSystemProperties.override(PRINT_DEBUG_LOG_PROP, PRINT_DEBUG_LOG_PROP_ENABLED)
         mController.updateState(mPreference)
@@ -99,7 +78,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun disabledPropPersistsAsDisabledToggle() {
         ShadowSystemProperties.override(PRINT_DEBUG_LOG_PROP, PRINT_DEBUG_LOG_PROP_DISABLED)
         mController.updateState(mPreference)
@@ -107,7 +85,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun onPreferenceChangeNullNewValue() {
         // Non-boolean value
         val newValue = mock<Object>()
@@ -115,7 +92,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun updateStateNullPreference() {
         // Should not throw exception.
         val genericPreference = mock<Preference>()
@@ -123,7 +99,6 @@ class PrintVerboseLoggingPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ENABLE_PRINT_DEBUG_OPTION)
     fun onDeveloperOptionsSwitchDisabled_disablesVerboseLogging() {
         ShadowSystemProperties.override(PRINT_DEBUG_LOG_PROP, PRINT_DEBUG_LOG_PROP_ENABLED)
         mController.onDeveloperOptionsSwitchDisabled()

@@ -7,10 +7,3 @@ flag {
   description: "Feature flag for deprecating ListActivity in Settings"
   bug: "299195099"
 }
-
-flag {
-  name: "enable_print_debug_option"
-  namespace: "printing"
-  description: "Feature flag for developer option that enables printing debug logs"
-  bug: "397418860"
-}
