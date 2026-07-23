@@ -120,101 +120,117 @@ class SatelliteStateRepositoryTest {
     }
 
     @Test
-    fun satelliteStatus_defaultsToNotAvailable() =
-        testScope.runTest {
-            repository = createRepository(backgroundScope)
-            val status = repository.satelliteStatus.value
-            assertThat(status).isEqualTo(SatelliteStatus.NOT_AVAILABLE)
-        }
+    fun satelliteStatus_defaultsToNotAvailable() = testScope.runTest {
+        repository = createRepository(backgroundScope)
+        val status = repository.satelliteStatus.value
+        assertThat(status).isEqualTo(SatelliteStatus.NOT_AVAILABLE)
+    }
 
     @Test
-    fun satelliteStatus_whenCarrierNtnActive_returnsActive() =
-        testScope.runTest {
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            // Use backgroundScope to ensure the collection is cancelled at the end of the test
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
+    fun satelliteStatus_whenCarrierNtnNotSupported_doesNotRegisterCallback() = testScope.runTest {
+        val subId = 1
+        setActiveSubscription(subId)
+        setCarrierSupported(subId, false)
+        repository = createRepository(backgroundScope)
 
-            // Trigger Carrier NTN Active
-            val callback = captureCarrierRoamingNtnListener()
-            callback?.onCarrierRoamingNtnModeChanged(true)
-            advanceUntilIdle()
+        // Just collect the flow to trigger its creation
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
 
-            assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
-        }
-
-    @Test
-    fun satelliteStatus_whenOemSatelliteActive_returnsActive() =
-        testScope.runTest {
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
-
-            val callback = captureSatelliteModemStateCallback()
-            callback.onSatelliteModemStateChanged(SatelliteManager.SATELLITE_MODEM_STATE_CONNECTED)
-            advanceUntilIdle()
-
-            assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
-        }
+        // Verify that we didn't register a TelephonyCallback.CarrierRoamingNtnListener
+        val captor = ArgumentCaptor.forClass(TelephonyCallback::class.java)
+        verify(telephonyManager, atLeastOnce()).registerTelephonyCallback(any(), captor.capture())
+        val listener = captor.allValues.find { it is TelephonyCallback.CarrierRoamingNtnListener }
+        assertThat(listener).isNull()
+    }
 
     @Test
-    fun activeSubIdFlow_whenSubscriptionChanges_emitsNewSubId() =
-        testScope.runTest {
-            setActiveSubscription(1)
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<Int>()
-            repository.activeSubIdFlow.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
+    fun satelliteStatus_whenCarrierNtnActive_returnsActive() = testScope.runTest {
+        val subId = 1
+        setActiveSubscription(subId)
+        setCarrierSupported(subId, true)
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        // Use backgroundScope to ensure the collection is cancelled at the end of the test
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
 
-            assertThat(values.last()).isEqualTo(1)
+        // Trigger Carrier NTN Active
+        val callback = captureCarrierRoamingNtnListener()
+        callback?.onCarrierRoamingNtnModeChanged(true)
+        advanceUntilIdle()
 
-            setActiveSubscription(2)
-            advanceUntilIdle()
-            ShadowLooper.shadowMainLooper().idle()
-
-            assertThat(values.last()).isEqualTo(2)
-        }
-
-    @Test
-    fun satelliteStatus_whenCarrierEligibleAndNoTerrestrial_returnsAvailable() =
-        testScope.runTest {
-            val subId = 1
-            setActiveSubscription(subId)
-            setCarrierSupported(subId, true)
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
-            // Ensure terrestrial is not available
-            setCellularAvailable(false)
-            setInternetConnected(false)
-
-            // Trigger Carrier Eligible
-            val callback = captureCarrierRoamingNtnListener()
-            callback?.onCarrierRoamingNtnEligibleStateChanged(true)
-            advanceUntilIdle()
-
-            assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
-        }
+        assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
+    }
 
     @Test
-    fun satelliteStatus_whenOemAllowedAndNoTerrestrial_returnsAvailable() =
-        testScope.runTest {
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
-            setCellularAvailable(false)
-            setInternetConnected(false)
+    fun satelliteStatus_whenOemSatelliteActive_returnsActive() = testScope.runTest {
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
 
-            val callback = captureSatelliteDisallowedReasonsCallback()
-            callback.onSatelliteDisallowedReasonsChanged(IntArray(0))
-            advanceUntilIdle()
+        val callback = captureSatelliteModemStateCallback()
+        callback.onSatelliteModemStateChanged(SatelliteManager.SATELLITE_MODEM_STATE_CONNECTED)
+        advanceUntilIdle()
 
-            assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
-        }
+        assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
+    }
+
+    @Test
+    fun activeSubIdFlow_whenSubscriptionChanges_emitsNewSubId() = testScope.runTest {
+        setActiveSubscription(1)
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<Int>()
+        repository.activeSubIdFlow.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
+
+        assertThat(values.last()).isEqualTo(1)
+
+        setActiveSubscription(2)
+        advanceUntilIdle()
+        ShadowLooper.shadowMainLooper().idle()
+
+        assertThat(values.last()).isEqualTo(2)
+    }
+
+    @Test
+    fun satelliteStatus_whenCarrierEligibleAndNoTerrestrial_returnsAvailable() = testScope.runTest {
+        val subId = 1
+        setActiveSubscription(subId)
+        setCarrierSupported(subId, true)
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
+        // Ensure terrestrial is not available
+        setCellularAvailable(false)
+        setInternetConnected(false)
+
+        // Trigger Carrier Eligible
+        val callback = captureCarrierRoamingNtnListener()
+        callback?.onCarrierRoamingNtnEligibleStateChanged(true)
+        advanceUntilIdle()
+
+        assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
+    }
+
+    @Test
+    fun satelliteStatus_whenOemAllowedAndNoTerrestrial_returnsAvailable() = testScope.runTest {
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
+        setCellularAvailable(false)
+        setInternetConnected(false)
+
+        val callback = captureSatelliteDisallowedReasonsCallback()
+        callback.onSatelliteDisallowedReasonsChanged(IntArray(0))
+        advanceUntilIdle()
+
+        assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
+    }
 
     @Test
     fun satelliteStatus_whenCarrierEligibleButCellularAvailable_returnsNotAvailable() =
@@ -256,161 +272,147 @@ class SatelliteStateRepositoryTest {
         }
 
     @Test
-    fun satelliteStatus_whenActive_overridesAvailable() =
-        testScope.runTest {
-            val subId = 1
-            setActiveSubscription(subId)
-            setCarrierSupported(subId, true)
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
-            // Set Carrier Eligible (Available)
-            val telephonyCallback = captureCarrierRoamingNtnListener()
-            telephonyCallback?.onCarrierRoamingNtnEligibleStateChanged(true)
-            setCellularAvailable(false)
-            setInternetConnected(false)
-            advanceUntilIdle()
-            assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
+    fun satelliteStatus_whenActive_overridesAvailable() = testScope.runTest {
+        val subId = 1
+        setActiveSubscription(subId)
+        setCarrierSupported(subId, true)
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
+        // Set Carrier Eligible (Available)
+        val telephonyCallback = captureCarrierRoamingNtnListener()
+        telephonyCallback?.onCarrierRoamingNtnEligibleStateChanged(true)
+        setCellularAvailable(false)
+        setInternetConnected(false)
+        advanceUntilIdle()
+        assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
 
-            // Set OEM Active (Active)
-            val modemCallback = captureSatelliteModemStateCallback()
-            modemCallback.onSatelliteModemStateChanged(
-                SatelliteManager.SATELLITE_MODEM_STATE_CONNECTED
-            )
-            advanceUntilIdle()
+        // Set OEM Active (Active)
+        val modemCallback = captureSatelliteModemStateCallback()
+        modemCallback.onSatelliteModemStateChanged(SatelliteManager.SATELLITE_MODEM_STATE_CONNECTED)
+        advanceUntilIdle()
 
-            assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
-        }
+        assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
+    }
 
     @Test
-    fun satelliteStatus_whenLteNtnSupported_returnsNotAvailable() =
-        testScope.runTest {
-            val subId = 1
-            setActiveSubscription(subId)
-            setCarrierSupported(subId, true)
-            repository = createRepository(backgroundScope, isLteNtnSupported = true)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
+    fun satelliteStatus_whenLteNtnSupported_returnsNotAvailable() = testScope.runTest {
+        val subId = 1
+        setActiveSubscription(subId)
+        setCarrierSupported(subId, true)
+        repository = createRepository(backgroundScope, isLteNtnSupported = true)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
 
-            // Set Carrier Eligible (would be Available, but since LTE NTN is supported, it is not)
-            val telephonyCallback = captureCarrierRoamingNtnListener()
-            telephonyCallback?.onCarrierRoamingNtnEligibleStateChanged(true)
-            setCellularAvailable(false)
-            setInternetConnected(false)
-            advanceUntilIdle()
+        // Set Carrier Eligible (would be Available, but since LTE NTN is supported, it is not)
+        val telephonyCallback = captureCarrierRoamingNtnListener()
+        telephonyCallback?.onCarrierRoamingNtnEligibleStateChanged(true)
+        setCellularAvailable(false)
+        setInternetConnected(false)
+        advanceUntilIdle()
 
-            assertThat(values.last()).isEqualTo(SatelliteStatus.NOT_AVAILABLE)
-        }
-
-    @Test
-    fun satelliteStatus_whenAirplaneModeOn_returnsNotAvailable() =
-        testScope.runTest {
-            val subId = 1
-            ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
-            setCarrierSupported(subId, true)
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
-            advanceUntilIdle()
-
-            // Set conditions for AVAILABLE state
-            setCellularAvailable(false)
-            setInternetConnected(false)
-            val callback = captureCarrierRoamingNtnListener()
-            callback?.onCarrierRoamingNtnEligibleStateChanged(true)
-            advanceUntilIdle()
-            assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
-
-            // Turn on Airplane Mode
-            setAirplaneMode(true)
-            advanceUntilIdle()
-
-            assertThat(values.last()).isEqualTo(SatelliteStatus.NOT_AVAILABLE)
-
-            // Turn off Airplane Mode
-            setAirplaneMode(false)
-            advanceUntilIdle()
-
-            assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
-        }
+        assertThat(values.last()).isEqualTo(SatelliteStatus.NOT_AVAILABLE)
+    }
 
     @Test
-    fun satelliteDisallowedReasons_phoneProcessNotReady_doesNotCrash() =
-        testScope.runTest {
-            doThrow(IllegalStateException("Telephony service is null"))
-                .`when`(satelliteManager)
-                .registerForSatelliteDisallowedReasonsChanged(any(), any())
+    fun satelliteStatus_whenAirplaneModeOn_returnsNotAvailable() = testScope.runTest {
+        val subId = 1
+        ShadowSubscriptionManager.setActiveDataSubscriptionId(subId)
+        setCarrierSupported(subId, true)
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
 
-            repository = createRepository(backgroundScope)
+        // Set conditions for AVAILABLE state
+        setCellularAvailable(false)
+        setInternetConnected(false)
+        val callback = captureCarrierRoamingNtnListener()
+        callback?.onCarrierRoamingNtnEligibleStateChanged(true)
+        advanceUntilIdle()
+        assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
 
-            // Act: Collect the flow
-            // We expect this NOT to throw an exception.
-            try {
-                repository.satelliteDisallowedReasons.launchIn(backgroundScope)
-                advanceUntilIdle()
-            } catch (e: Exception) {
-                org.junit.Assert.fail(
-                    "Repository crashed when phone process was down: ${e.message}"
-                )
-            }
-        }
+        // Turn on Airplane Mode
+        setAirplaneMode(true)
+        advanceUntilIdle()
 
-    @Test
-    fun getSatelliteDataSupportMode_returnsCorrectMode() =
-        testScope.runTest {
-            val subId = 1
-            doReturn(SatelliteManager.SATELLITE_DATA_SUPPORT_RESTRICTED)
-                .`when`(satelliteManager)
-                .getSatelliteDataSupportMode(subId)
+        assertThat(values.last()).isEqualTo(SatelliteStatus.NOT_AVAILABLE)
 
-            repository = createRepository(backgroundScope)
+        // Turn off Airplane Mode
+        setAirplaneMode(false)
+        advanceUntilIdle()
 
-            val mode = repository.getSatelliteDataSupportMode(subId)
-            assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_RESTRICTED)
-        }
+        assertThat(values.last()).isEqualTo(SatelliteStatus.AVAILABLE)
+    }
 
     @Test
-    fun getSatelliteDataSupportMode_invalidSubId_returnsUnknown() =
-        testScope.runTest {
-            repository = createRepository(backgroundScope)
+    fun satelliteDisallowedReasons_phoneProcessNotReady_doesNotCrash() = testScope.runTest {
+        doThrow(IllegalStateException("Telephony service is null"))
+            .`when`(satelliteManager)
+            .registerForSatelliteDisallowedReasonsChanged(any(), any())
 
-            val mode =
-                repository.getSatelliteDataSupportMode(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
-            assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_UNKNOWN)
-        }
+        repository = createRepository(backgroundScope)
 
-    @Test
-    fun getSatelliteDataSupportMode_exception_returnsUnknown() =
-        testScope.runTest {
-            val subId = 1
-            doThrow(IllegalStateException("Modem exception"))
-                .`when`(satelliteManager)
-                .getSatelliteDataSupportMode(subId)
-
-            repository = createRepository(backgroundScope)
-
-            val mode = repository.getSatelliteDataSupportMode(subId)
-            assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_UNKNOWN)
-        }
-
-    @Test
-    fun satelliteStatus_whenOemSatelliteNotConnected_returnsActive() =
-        testScope.runTest {
-            repository = createRepository(backgroundScope)
-            val values = mutableListOf<SatelliteStatus>()
-            repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        // Act: Collect the flow
+        // We expect this NOT to throw an exception.
+        try {
+            repository.satelliteDisallowedReasons.launchIn(backgroundScope)
             advanceUntilIdle()
-
-            val callback = captureSatelliteModemStateCallback()
-            callback.onSatelliteModemStateChanged(
-                SatelliteManager.SATELLITE_MODEM_STATE_NOT_CONNECTED
-            )
-            advanceUntilIdle()
-
-            assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
+        } catch (e: Exception) {
+            org.junit.Assert.fail("Repository crashed when phone process was down: ${e.message}")
         }
+    }
+
+    @Test
+    fun getSatelliteDataSupportMode_returnsCorrectMode() = testScope.runTest {
+        val subId = 1
+        doReturn(SatelliteManager.SATELLITE_DATA_SUPPORT_RESTRICTED)
+            .`when`(satelliteManager)
+            .getSatelliteDataSupportMode(subId)
+
+        repository = createRepository(backgroundScope)
+
+        val mode = repository.getSatelliteDataSupportMode(subId)
+        assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_RESTRICTED)
+    }
+
+    @Test
+    fun getSatelliteDataSupportMode_invalidSubId_returnsUnknown() = testScope.runTest {
+        repository = createRepository(backgroundScope)
+
+        val mode =
+            repository.getSatelliteDataSupportMode(SubscriptionManager.INVALID_SUBSCRIPTION_ID)
+        assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_UNKNOWN)
+    }
+
+    @Test
+    fun getSatelliteDataSupportMode_exception_returnsUnknown() = testScope.runTest {
+        val subId = 1
+        doThrow(IllegalStateException("Modem exception"))
+            .`when`(satelliteManager)
+            .getSatelliteDataSupportMode(subId)
+
+        repository = createRepository(backgroundScope)
+
+        val mode = repository.getSatelliteDataSupportMode(subId)
+        assertThat(mode).isEqualTo(SatelliteManager.SATELLITE_DATA_SUPPORT_UNKNOWN)
+    }
+
+    @Test
+    fun satelliteStatus_whenOemSatelliteNotConnected_returnsActive() = testScope.runTest {
+        repository = createRepository(backgroundScope)
+        val values = mutableListOf<SatelliteStatus>()
+        repository.satelliteStatus.onEach { values.add(it) }.launchIn(backgroundScope)
+        advanceUntilIdle()
+
+        val callback = captureSatelliteModemStateCallback()
+        callback.onSatelliteModemStateChanged(SatelliteManager.SATELLITE_MODEM_STATE_NOT_CONNECTED)
+        advanceUntilIdle()
+
+        assertThat(values.last()).isEqualTo(SatelliteStatus.ACTIVE)
+    }
 
     // Helpers to capture callbacks and trigger updates
 
