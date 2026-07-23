@@ -707,6 +707,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
@@ -800,6 +803,10 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("2 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("Wrong PIN")).inRoot(isDialog()).check(doesNotExist());
                 });
     }
 
@@ -947,6 +954,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
@@ -985,6 +995,57 @@ public class ControlAutoSimPinManagementFragmentTest {
                     // Assert radio state changed to automatic
                     assertRadioButtonChecked(fragment, KEY_AUTO_RADIO, true);
                     assertRadioButtonChecked(fragment, KEY_MANUAL_RADIO, false);
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchManualToAutomatic_attemptsRemainingErrorMinusOne_showsFallbackPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sIccLockAttemptsRemaining = -1;
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    onView(withText(R.string.change_to_automatic_unlock_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    // Shows fallback dialog message
+                    onView(withText(R.string.enter_sim_pin_to_continue_message))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                });
+    }
+
+    @Test
+    @EnableFlags({
+        android.security.Flags.FLAG_AUTO_SIM_PIN_MANAGEMENT,
+        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
+    })
+    public void switchManualToAutomatic_modemThrowsException_showsFallbackPinDialog() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sSupplyIccLockPinException =
+                new RuntimeException("Modem failed");
+
+        launchFragment(
+                fragment -> {
+                    clickAutomaticRadio(fragment);
+
+                    onView(withText(R.string.change_to_automatic_unlock_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    // Shows fallback dialog message
+                    onView(withText(R.string.enter_sim_pin_to_continue_message))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                 });
     }
 
@@ -1095,6 +1156,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
@@ -1136,6 +1200,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
@@ -1175,6 +1242,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                                     TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN, 2);
 
                     onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -1239,6 +1309,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.provide_current_sim_pin_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("2222")); // wrong PIN
@@ -1293,6 +1366,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     CustomShadowTelephonyManager.sIccLockAttemptsRemaining = 2;
 
                     onView(withText(R.string.turn_off_manual_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
@@ -1409,6 +1485,9 @@ public class ControlAutoSimPinManagementFragmentTest {
                     onView(withText(R.string.change_to_automatic_unlock_title))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))
                             .inRoot(isDialog())
                             .perform(replaceText("1111"));
@@ -1451,6 +1530,9 @@ public class ControlAutoSimPinManagementFragmentTest {
 
                     // Prompt PIN entry (to enable manual protection with the existing PIN)
                     onView(withText(R.string.provide_current_sim_pin_title))
+                            .inRoot(isDialog())
+                            .check(matches(isDisplayed()));
+                    onView(withSubstring("3 attempts left"))
                             .inRoot(isDialog())
                             .check(matches(isDisplayed()));
                     onView(withId(R.id.current_sim_pin))

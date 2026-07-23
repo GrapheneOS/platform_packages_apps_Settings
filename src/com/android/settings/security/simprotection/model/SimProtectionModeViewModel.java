@@ -176,7 +176,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                     new RoutedSimPinViewModelEvent<>(
                             mActiveFlow, new ActionRequest.PromptBiometrics()));
         } else {
-            requestShowPinDialog();
+            requestShowEnterCurrentPinDialog();
         }
     }
 
@@ -206,13 +206,13 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         @Override
         public void onSuccess(Boolean attemptsBelowMinimum) {
             if (attemptsBelowMinimum) {
-                requestShowPinDialog();
+                requestShowEnterCurrentPinDialog();
             } else {
                 Log.d(TAG, "Using default PIN for enrollment.");
                 if (mHelper.isIccLockEnabled(mSubId)) {
-                    disableIccLockAndEnroll(mDefaultPin);
+                    disableIccLockAndEnroll(mDefaultPin, /* isDefaultPin= */ true);
                 } else {
-                    enrollToAutoPinManagement(mDefaultPin);
+                    enrollToAutoPinManagement(mDefaultPin, /* isDefaultPin= */ true);
                 }
             }
         }
@@ -224,9 +224,31 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         }
     }
 
-    private void requestShowPinDialog() {
-        mUiActionRequest.setValue(
-                new RoutedSimPinViewModelEvent<>(mActiveFlow, new ActionRequest.ShowPinDialog()));
+    private void requestShowEnterCurrentPinDialog() {
+        Futures.addCallback(
+                mHelper.getPinAttemptsRemaining(mSubId),
+                new FutureCallback<Integer>() {
+                    @Override
+                    public void onSuccess(@NonNull Integer attemptsRemaining) {
+                        ActionRequest actionRequest =
+                                attemptsRemaining <= 0
+                                        ? new ActionRequest.ShowEnterCurrentPinDialog()
+                                        : new ActionRequest.ShowEnterCurrentPinDialog(
+                                                attemptsRemaining);
+                        mUiActionRequest.setValue(
+                                new RoutedSimPinViewModelEvent<>(mActiveFlow, actionRequest));
+                    }
+
+                    @Override
+                    public void onFailure(@NonNull Throwable t) {
+                        Log.e(TAG, "Failed to get PIN attempts", t);
+                        mUiActionRequest.setValue(
+                                new RoutedSimPinViewModelEvent<>(
+                                        mActiveFlow,
+                                        new ActionRequest.ShowEnterCurrentPinDialog()));
+                    }
+                },
+                getApplication().getMainExecutor());
     }
 
     private void enrollToAutoPinManagementWithPresetCheck() {
@@ -239,7 +261,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                         if (TextUtils.isEmpty(defaultPin)) {
                             // No default PIN - show dialog.
                             Log.d(TAG, "No default PIN, asking user.");
-                            requestShowPinDialog();
+                            requestShowEnterCurrentPinDialog();
                         } else {
                             // Default PIN not empty - see if we can use it.
                             ListenableFuture<Boolean> future =
@@ -332,8 +354,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         if (!pin.equals(mNewPin)) {
             mUiActionRequest.setValue(
                     new RoutedSimPinViewModelEvent<>(
-                            mActiveFlow,
-                            new ActionRequest.ShowConfirmNewPinAfterMismatchDialog()));
+                            mActiveFlow, new ActionRequest.ShowConfirmNewPinAfterMismatchDialog()));
             return;
         }
 
@@ -343,9 +364,9 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
 
     private void handleAutomaticFlowPinEntry(@NonNull String pin) {
         if (mHelper.isIccLockEnabled(mSubId)) {
-            disableIccLockAndEnroll(pin);
+            disableIccLockAndEnroll(pin, /* isDefaultPin= */ false);
         } else {
-            enrollToAutoPinManagement(pin);
+            enrollToAutoPinManagement(pin, /* isDefaultPin= */ false);
         }
     }
 
@@ -358,8 +379,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         ActiveFlow failedFlow = mActiveFlow;
         resetFlowState();
         mFlowResult.setValue(
-                new RoutedSimPinViewModelEvent<>(
-                        failedFlow, new FlowResult(failedFlow, false)));
+                new RoutedSimPinViewModelEvent<>(failedFlow, new FlowResult(failedFlow, false)));
     }
 
     private void finishFlow() {
@@ -434,7 +454,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                 getApplication().getMainExecutor());
     }
 
-    private void disableIccLockAndEnroll(String pin) {
+    private void disableIccLockAndEnroll(String pin, boolean isDefaultPin) {
         ListenableFuture<PinResult> future = mHelper.setIccLockState(pin, false, mSubId);
         Futures.addCallback(
                 future,
@@ -444,13 +464,16 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                         int attemptsRemaining = result.getAttemptsRemaining();
                         if (result.getResult() == PinResult.PIN_RESULT_TYPE_INCORRECT
                                 && attemptsRemaining > 0) {
+                            ActionRequest actionRequest =
+                                    isDefaultPin
+                                            ? new ActionRequest.ShowEnterCurrentPinDialog(
+                                                    attemptsRemaining)
+                                            : new ActionRequest.ShowIncorrectPinDialog(
+                                                    attemptsRemaining);
                             mUiActionRequest.setValue(
-                                    new RoutedSimPinViewModelEvent<>(
-                                            mActiveFlow,
-                                            new ActionRequest.ShowIncorrectPinDialog(
-                                                    attemptsRemaining)));
+                                    new RoutedSimPinViewModelEvent<>(mActiveFlow, actionRequest));
                         } else if (result.getResult() == PinResult.PIN_RESULT_TYPE_SUCCESS) {
-                            enrollToAutoPinManagement(pin);
+                            enrollToAutoPinManagement(pin, isDefaultPin);
                         } else {
                             failFlow();
                         }
@@ -465,7 +488,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                 getApplication().getMainExecutor());
     }
 
-    private void enrollToAutoPinManagement(String currentPin) {
+    private void enrollToAutoPinManagement(String currentPin, boolean isDefaultPin) {
         mTelephonyManager
                 .createForSubscriptionId(mSubId)
                 .enrollSimInAutoPinManagement(
@@ -485,24 +508,29 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
                             @Override
                             public void onError(
                                     @NonNull TelephonyManager.SimAutoPinManagementException error) {
-                                int errorCode = error.getErrorCode();
-                                Log.w(TAG, "Error enrolling: " + errorCode);
-
-                                if (Flags.simPinAutoManagementAdditions()
-                                        && errorCode
-                                                == TelephonyManager
-                                                        .SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
-                                        && error.getAttemptsRemaining() > 0) {
-                                    mUiActionRequest.setValue(
-                                            new RoutedSimPinViewModelEvent<>(
-                                                    mActiveFlow,
-                                                    new ActionRequest.ShowIncorrectPinDialog(
-                                                            error.getAttemptsRemaining())));
-                                } else {
-                                    failFlow();
-                                }
+                                handleEnrollmentError(error, isDefaultPin);
                             }
                         });
+    }
+
+    private void handleEnrollmentError(
+            @NonNull TelephonyManager.SimAutoPinManagementException error, boolean isDefaultPin) {
+        int errorCode = error.getErrorCode();
+        Log.w(TAG, "Error enrolling: " + errorCode);
+
+        if (Flags.simPinAutoManagementAdditions()
+                && errorCode == TelephonyManager.SIM_PIN_ENROLLMENT_RESULT_FAILED_WRONG_PIN
+                && error.getAttemptsRemaining() > 0) {
+            ActionRequest actionRequest =
+                    isDefaultPin
+                            ? new ActionRequest.ShowEnterCurrentPinDialog(
+                                    error.getAttemptsRemaining())
+                            : new ActionRequest.ShowIncorrectPinDialog(
+                                    error.getAttemptsRemaining());
+            mUiActionRequest.setValue(new RoutedSimPinViewModelEvent<>(mActiveFlow, actionRequest));
+        } else {
+            failFlow();
+        }
     }
 
     /**

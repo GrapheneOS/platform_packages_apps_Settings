@@ -243,9 +243,11 @@ public class ChangeSimPinPreferenceController extends BasePreferenceController
             ChangeSimPinViewModel.DialogRequest request, String key) {
         return switch (request.errorType) {
             case INCORRECT_PIN ->
-                    EnterSimPinDialogFragment.newChangeCurrentPin(request.attemptsRemaining, key);
+                    EnterSimPinDialogFragment.newChangeCurrentPinAfterMismatch(
+                            request.attemptsRemaining, key);
             case INVALID_FORMAT -> EnterSimPinDialogFragment.newChangeCurrentPinWithHint(key);
-            default -> EnterSimPinDialogFragment.newChangeCurrentPin(key);
+            default ->
+                    EnterSimPinDialogFragment.newChangeCurrentPin(request.attemptsRemaining, key);
         };
     }
 

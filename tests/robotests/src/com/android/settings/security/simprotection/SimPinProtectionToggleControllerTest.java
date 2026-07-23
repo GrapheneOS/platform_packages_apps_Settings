@@ -53,6 +53,7 @@ import com.android.settings.security.simprotection.model.SimPinToggleViewModel;
 import com.android.settings.security.simprotection.model.SimPinViewModelEvent;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
 import com.android.settingslib.PrimarySwitchPreference;
+import com.android.settingslib.utils.StringUtil;
 
 import com.google.common.util.concurrent.Futures;
 
@@ -118,6 +119,8 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         when(mAutoManagedSimPinHelper.getSubscriptionIdForSlot(eq(SLOT_INDEX)))
                 .thenReturn(SUBSCRIPTION_ID);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
 
         mController.init(SLOT_INDEX, mParent);
         mController.setViewModelForTesting(mViewModel);
@@ -492,7 +495,10 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isNull();
+        assertThat(shadowDialog.getMessage().toString())
+                .isEqualTo(
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));
@@ -515,7 +521,10 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isNull();
+        assertThat(shadowDialog.getMessage().toString())
+                .isEqualTo(
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.provide_current_sim_pin_title));
@@ -536,8 +545,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         mController.setChecked(true);
         shadowOf(Looper.getMainLooper()).idle();
 
-        verify(mAutoManagedSimPinHelper)
-                .getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
+        verify(mAutoManagedSimPinHelper).getCarrierPresetSimPin(eq(SUBSCRIPTION_ID), any(), any());
     }
 
     @Test
@@ -569,7 +577,10 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         AlertDialog alertDialog = getLatestAlertDialog();
         assertThat(alertDialog.isShowing()).isTrue();
         ShadowAlertDialogCompat shadowDialog = ShadowAlertDialogCompat.shadowOf(alertDialog);
-        assertThat(shadowDialog.getMessage()).isNull();
+        assertThat(shadowDialog.getMessage().toString())
+                .isEqualTo(
+                        StringUtil.getIcuPluralsString(
+                                mContext, 3, R.string.sim_pin_attempts_left));
         assertThat(shadowDialog.getTitle().toString())
                 .isEqualTo(
                         mContext.getResources().getString(R.string.turn_off_manual_sim_pin_title));

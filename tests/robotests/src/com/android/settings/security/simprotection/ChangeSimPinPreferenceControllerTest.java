@@ -22,6 +22,7 @@ import static com.android.settings.core.BasePreferenceController.DISABLED_DEPEND
 
 import static com.google.common.truth.Truth.assertThat;
 
+import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.when;
 
@@ -37,6 +38,8 @@ import androidx.lifecycle.viewmodel.CreationExtras;
 
 import com.android.settings.dashboard.DashboardFragment;
 import com.android.settings.security.simprotection.model.ChangeSimPinViewModel;
+
+import com.google.common.util.concurrent.Futures;
 
 import org.junit.Before;
 import org.junit.Rule;
@@ -79,6 +82,8 @@ public class ChangeSimPinPreferenceControllerTest extends BaseSimProtectionContr
                         });
         when(mFragment.getDefaultViewModelCreationExtras())
                 .thenReturn(CreationExtras.Empty.INSTANCE);
+        when(mAutoManagedSimPinHelper.getPinAttemptsRemaining(anyInt()))
+                .thenReturn(Futures.immediateFuture(3));
 
         mController =
                 new ChangeSimPinPreferenceController(
