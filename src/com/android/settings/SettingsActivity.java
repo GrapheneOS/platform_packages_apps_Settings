@@ -510,17 +510,10 @@ public class SettingsActivity extends SettingsBaseActivity
     protected void onApplyThemeResource(Theme theme, int resid, boolean first) {
         theme.applyStyle(R.style.SetupWizardPartnerResource, true);
         super.onApplyThemeResource(theme, resid, first);
-    }
-
-    /** Returns the current theme and checks if needing to apply expressive theme. */
-    @Override
-    public Theme getTheme() {
-        Theme theme = super.getTheme();
         if (!WizardManagerHelper.isAnySetupWizard(getIntent())
                 && SettingsThemeHelper.isExpressiveTheme(this)) {
             theme.applyStyle(R.style.Theme_SubSettings_Expressive, true);
         }
-        return theme;
     }
 
     @Override
