@@ -22,6 +22,9 @@ import android.app.supervision.PackageUsagePolicy
 import android.app.supervision.flags.Flags
 import android.content.Context
 import android.content.Intent
+import android.text.SpannableString
+import android.text.Spanned
+import android.text.style.ForegroundColorSpan
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.repeatOnLifecycle
@@ -36,6 +39,7 @@ import com.android.settings.supervision.applimits.data.AppItemData
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepository
 import com.android.settings.supervision.applimits.data.SupervisionAppLimitsRepositoryImpl
 import com.android.settings.supervision.applimits.viewmodel.AppLimitEditorViewModel
+import com.android.settingslib.Utils
 import com.android.settingslib.metadata.PreferenceLifecycleContext
 import com.android.settingslib.metadata.PreferenceLifecycleProvider
 import com.android.settingslib.metadata.PreferenceTitleProvider
@@ -269,7 +273,23 @@ open class SupervisionAppLimitEditorScreen :
             it.isChecked = isLimitSet
             it.isVisible = isAppAllowed
             val limit = currentPolicy?.getTimeLimit() ?: Duration.ofMinutes(15)
-            it.summary = if (isLimitSet) formatDuration(context, limit) else null
+            if (isLimitSet) {
+                val durationText = formatDuration(context, limit)
+                val primaryColor =
+                    Utils.getColorAttrDefaultColor(context, android.R.attr.colorPrimary)
+                val spannableSummary =
+                    SpannableString(durationText).apply {
+                        setSpan(
+                            ForegroundColorSpan(primaryColor),
+                            0,
+                            durationText.length,
+                            Spanned.SPAN_INCLUSIVE_INCLUSIVE,
+                        )
+                    }
+                it.summary = spannableSummary
+            } else {
+                it.summary = null
+            }
         }
     }
 
