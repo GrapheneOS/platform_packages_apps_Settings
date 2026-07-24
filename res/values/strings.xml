@@ -15070,6 +15070,8 @@
     <string name="virtual_device_forget_dialog_confirm_button">Forget</string>
     <!-- The title of the companion app section in the virtual device details page [CHAR LIMIT=50] -->
     <string name="virtual_device_companion_app_category">Connection managed by</string>
+    <!-- The title of the virtual devices list's group in Connection preferences. -->
+    <string name="virtual_device_list_title">Virtual devices</string>
 
     <!-- Title for UWB preference [CHAR_LIMIT=60] -->
     <string name="uwb_settings_title">Ultra-Wideband (UWB)</string>
