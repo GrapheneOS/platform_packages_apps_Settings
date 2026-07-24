@@ -22,6 +22,7 @@ import android.provider.Settings.Secure.MANAGED_PROFILE_CONTACT_REMOTE_SEARCH
 import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -31,7 +32,6 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.EnterpriseRestriction
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
-import com.android.settingslib.metadata.preferencesapi.preconditions.Precondition
 import com.android.settingslib.metadata.preferencesapi.preconditions.reusable.HasWorkProfile
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
@@ -43,7 +43,7 @@ class ManagedProfileApiScreen :
         topLevelSettingsCategory = Category.ACCOUNTS,
         fragment = ManagedProfileSettings::class,
         purpose = R.string.managed_profile_settings_screen_purpose,
-        canManage = ManagementScope.OWN_USER
+        canManage = ManagementScope.OWN_USER,
     ) {
     init {
         flag { Flags.catalystMigration26q2() }
@@ -52,13 +52,17 @@ class ManagedProfileApiScreen :
             if (Utils.isNewTabNeeded(context)) {
                 Allowed
             } else {
-                Custom(R.string.managed_profile_settings_screen_not_supported, stability = PreconditionStability.UNSTABLE)
+                Custom(
+                    R.string.managed_profile_settings_screen_not_supported,
+                    stability = PreconditionStability.UNSTABLE,
+                )
             }
         }
         preference(
             "prf_work_mode_enabled",
             purpose = R.string.work_mode_purpose,
-            type = AnyBoolean
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             get {
@@ -78,14 +82,18 @@ class ManagedProfileApiScreen :
         preference(
             "prf_contacts_search_enabled",
             purpose = R.string.contacts_search_purpose,
-            type = AnyBoolean
+            type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
             preconditions(R.string.contacts_search_preference_availability) {
                 val quietModeEnabler = ManagedProfileQuietModeEnabler(context, null)
-                if(quietModeEnabler.isAvailable)
-                    Allowed
-                else Custom("Toggling whether work apps show up in personal apps search is unavailable.", PreconditionStability.UNSTABLE)
+                if (quietModeEnabler.isAvailable) Allowed
+                else
+                    Custom(
+                        "Toggling whether work apps show up in personal apps search is unavailable.",
+                        PreconditionStability.UNSTABLE,
+                    )
             }
             get {
                 execute {
@@ -93,30 +101,39 @@ class ManagedProfileApiScreen :
                         Utils.getManagedProfile(context.getSystemService(UserManager::class.java))
                     val quietModeEnabler = ManagedProfileQuietModeEnabler(context, null)
                     if (managedUser == null || quietModeEnabler.isQuietModeEnabled) {
-                        return@execute false;
+                        return@execute false
                     }
-                    return@execute 0 != Settings.Secure.getIntForUser(context.getContentResolver(),
-                        MANAGED_PROFILE_CONTACT_REMOTE_SEARCH, 0, managedUser.identifier
-                    )
+                    return@execute 0 !=
+                        Settings.Secure.getIntForUser(
+                            context.getContentResolver(),
+                            MANAGED_PROFILE_CONTACT_REMOTE_SEARCH,
+                            0,
+                            managedUser.identifier,
+                        )
                 }
             }
             set {
                 precondition(R.string.contacts_search_set_precondition) {
                     val managedUser =
-                        Utils.getManagedProfile(this.context.getSystemService(UserManager::class.java))
+                        Utils.getManagedProfile(
+                            this.context.getSystemService(UserManager::class.java)
+                        )
                     val quietModeEnabler = ManagedProfileQuietModeEnabler(this.context, null)
-                    if(managedUser == null)
+                    if (managedUser == null)
                         EnterpriseRestriction("The device must have a work profile.")
-                    else if(quietModeEnabler.isQuietModeEnabled)
+                    else if (quietModeEnabler.isQuietModeEnabled)
                         Custom("Work apps needs to be disabled", PreconditionStability.UNSTABLE)
                     else Allowed
                 }
                 execute { isChecked ->
                     val managedUser =
                         Utils.getManagedProfile(context.getSystemService(UserManager::class.java))
-                    val rawValue = if(isChecked) 1 else 0
-                    Settings.Secure.putIntForUser(context.getContentResolver(),
-                        MANAGED_PROFILE_CONTACT_REMOTE_SEARCH, rawValue, managedUser.identifier
+                    val rawValue = if (isChecked) 1 else 0
+                    Settings.Secure.putIntForUser(
+                        context.getContentResolver(),
+                        MANAGED_PROFILE_CONTACT_REMOTE_SEARCH,
+                        rawValue,
+                        managedUser.identifier,
                     )
                 }
             }

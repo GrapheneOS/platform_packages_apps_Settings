@@ -26,6 +26,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.fuelgauge.batterysaver.BatterySaverPreference
 import com.android.settings.fuelgauge.batterysaver.BatterySaverScreen
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.MUSTPASS_SET
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
@@ -58,6 +59,7 @@ class DarkModeApiFirstScreen :
                     DarkThemeMode::class,
                     R.string.dark_theme_mode_selector_customenum_description,
                 ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -98,6 +100,7 @@ class DarkModeApiFirstScreen :
             key = DARK_THEME_START_TIME,
             purpose = R.string.dark_theme_start_time_purpose,
             type = TimeOfDay,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             tags(MUSTPASS_SET)
@@ -150,6 +153,7 @@ class DarkModeApiFirstScreen :
             key = DARK_THEME_END_TIME,
             purpose = R.string.dark_theme_end_time_purpose,
             type = TimeOfDay,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             tags(MUSTPASS_SET)
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

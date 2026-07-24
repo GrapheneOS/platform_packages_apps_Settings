@@ -19,6 +19,7 @@ package com.android.settings.personalcontext
 import android.Manifest.permission.PERSONAL_CONTEXT_WRITE_SETTINGS
 import android.service.personalcontext.Flags
 import com.android.settings.R
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -51,6 +52,7 @@ class PersonalContextSettingsApiScreen :
             key = MAIN_SWITCH_PREFERENCE_KEY,
             type = AnyBoolean,
             purpose = R.string.personal_context_main_switch_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {

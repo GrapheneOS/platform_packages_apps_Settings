@@ -23,6 +23,7 @@ import android.provider.Settings
 import com.android.settings.R
 import com.android.settings.Utils
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -30,18 +31,19 @@ import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
-import com.android.settingslib.metadata.preferencesapi.preconditions.reusable.HasWorkProfile
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.preconditions.reusable.HasWorkProfile
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // TODO(b/526968872): This should be a general screen for all profile types.
 @ProvidePreferenceScreen(SoundWorkProfileSoundsApiScreen.KEY)
-class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
-    key = KEY,
-    topLevelSettingsCategory = Category.SOUND,
-    fragment = SoundWorkSettings::class,
-    purpose = R.string.sound_work_profile_sounds_screen_purpose,
-) {
+class SoundWorkProfileSoundsApiScreen :
+    PreferencesApiScreen(
+        key = KEY,
+        topLevelSettingsCategory = Category.SOUND,
+        fragment = SoundWorkSettings::class,
+        purpose = R.string.sound_work_profile_sounds_screen_purpose,
+    ) {
     init {
         flag { Flags.catalystMigration26q3() }
 
@@ -51,7 +53,9 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
             if (!audioHelper.isSingleVolume) {
                 Allowed
             } else {
-                HardwareUnsupported(reason = R.string.sound_work_profiles_use_personal_sounds_hardware_unsupported)
+                HardwareUnsupported(
+                    reason = R.string.sound_work_profiles_use_personal_sounds_hardware_unsupported
+                )
             }
         }
 
@@ -59,6 +63,7 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
             key = "work_use_personal_sounds",
             purpose = R.string.work_use_personal_sounds_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -73,7 +78,7 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
                             context.contentResolver,
                             Settings.Secure.SYNC_PARENT_SOUNDS,
                             0,
-                            managedProfileId
+                            managedProfileId,
                         ) == 1
                     }
                 }
@@ -81,13 +86,16 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
 
             set {
                 warning {
-                    valuePrecondition(R.string.sound_work_profiles_use_personal_sounds_warning_value_precondition) { value ->
+                    valuePrecondition(
+                        R.string.sound_work_profiles_use_personal_sounds_warning_value_precondition
+                    ) { value ->
                         if (value) {
                             Allowed
                         } else {
                             Custom(
-                                R.string.sound_work_profiles_use_personal_sounds_warning_not_showing,
-                                PreconditionStability.UNSTABLE
+                                R.string
+                                    .sound_work_profiles_use_personal_sounds_warning_not_showing,
+                                PreconditionStability.UNSTABLE,
                             )
                         }
                     }
@@ -103,7 +111,7 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
                             context.contentResolver,
                             Settings.Secure.SYNC_PARENT_SOUNDS,
                             if (value) 1 else 0,
-                            managedProfileId
+                            managedProfileId,
                         )
                     }
                 }
@@ -116,10 +124,7 @@ class SoundWorkProfileSoundsApiScreen : PreferencesApiScreen(
             return userId
         }
 
-        return Utils.getManagedProfileId(
-            context.getSystemService(UserManager::class.java),
-            userId
-        )
+        return Utils.getManagedProfileId(context.getSystemService(UserManager::class.java), userId)
     }
 
     companion object {

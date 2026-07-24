@@ -33,6 +33,8 @@ import com.android.settingslib.graph.proto.PossibleValueProto
 import com.android.settingslib.graph.proto.PreferenceValueDescriptorProto
 import com.android.settingslib.graph.proto.PreferenceValueProto
 import com.android.settingslib.graph.proto.RangeValueProto
+import com.android.settingslib.metadata.IntroducedVersion
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.PersistentPreference
 import com.android.settingslib.metadata.ReadWritePermit
 import com.android.settingslib.metadata.SensitivityLevel
@@ -465,6 +467,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "writable_pref",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "true" } }
@@ -475,6 +478,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "non_writable_pref",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "true" } }
@@ -625,6 +629,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "pref_with_preconditions",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -677,6 +682,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "pref_with_set_warning_without_preconditions",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "value" } }
@@ -690,6 +696,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "pref_with_set_warning_with_preconditions",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "value" } }
@@ -706,6 +713,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "pref_with_set_warning_with_value_preconditions",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "value" } }
@@ -1314,6 +1322,7 @@ class CatalystStateMetadataProviderExecutorTest {
                 key = "pref_with_itemization",
                 purpose = R.string.preference_purpose,
                 type = TestEnumType,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
                 get { execute { "OPTION_1" } }

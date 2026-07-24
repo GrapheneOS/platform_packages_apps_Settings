@@ -20,6 +20,7 @@ import android.content.Context
 import android.hardware.display.ColorDisplayManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -30,7 +31,6 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUns
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.safe
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedType
-import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 
 // LINT.IfChange
@@ -48,9 +48,7 @@ class ColorModeApiScreen :
     private lateinit var colorModesToSummaries: Map<Int, CharSequence>
 
     init {
-        flag {
-            Flags.catalystMigration26q2()
-        }
+        flag { Flags.catalystMigration26q2() }
 
         precondition(R.string.color_mode_preconditions) {
             if (!context.colorDisplayManager.isDeviceColorManaged) {
@@ -79,6 +77,7 @@ class ColorModeApiScreen :
                         .toSet()
                 },
             purpose = R.string.color_mode_purpose,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get { execute { ColorModeUtils.getColorMode(context) } }

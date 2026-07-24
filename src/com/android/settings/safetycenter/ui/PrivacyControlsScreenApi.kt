@@ -24,6 +24,7 @@ import com.android.settings.R
 import com.android.settings.api.asSettings
 import com.android.settings.flags.Flags
 import com.android.settings.utils.SensorPrivacyManagerHelper
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -52,6 +53,7 @@ class PrivacyControlsScreenApi :
             key = "privacy_camera_toggle",
             purpose = R.string.privacy_camera_toggle_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -82,6 +84,7 @@ class PrivacyControlsScreenApi :
             key = "privacy_mic_toggle",
             purpose = R.string.privacy_mic_toggle_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -112,6 +115,7 @@ class PrivacyControlsScreenApi :
             key = "show_clip_access_notification",
             purpose = R.string.show_clip_access_notification_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
@@ -140,13 +144,24 @@ class PrivacyControlsScreenApi :
             key = "show_password",
             purpose = R.string.show_password_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
             precondition("The device must not support split show passwords settings.") {
-                if (CompatChanges.isChangeEnabled(ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL)) {
+                if (
+                    CompatChanges.isChangeEnabled(
+                        ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL
+                    )
+                ) {
                     DisabledByDeviceConfiguration("Split show passwords setting is enabled")
-                } else if (!apiContext.asSettings().context.resources.getBoolean(R.bool.config_show_show_password)) {
+                } else if (
+                    !apiContext
+                        .asSettings()
+                        .context
+                        .resources
+                        .getBoolean(R.bool.config_show_show_password)
+                ) {
                     DisabledByDeviceConfiguration("config_show_show_password is false")
                 } else {
                     Allowed
@@ -177,27 +192,39 @@ class PrivacyControlsScreenApi :
             key = "show_secrets_touch",
             purpose = R.string.show_secrets_touch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
             precondition("The device must support split show passwords settings.") {
-                if (!CompatChanges.isChangeEnabled(ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL)) {
+                if (
+                    !CompatChanges.isChangeEnabled(
+                        ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL
+                    )
+                ) {
                     DisabledByDeviceConfiguration("Split show passwords setting is disabled")
-                } else if (!apiContext.asSettings().context.resources.getBoolean(R.bool.config_show_show_secrets_touch)) {
+                } else if (
+                    !apiContext
+                        .asSettings()
+                        .context
+                        .resources
+                        .getBoolean(R.bool.config_show_show_secrets_touch)
+                ) {
                     DisabledByDeviceConfiguration("config_show_show_secrets_touch is false")
                 } else {
                     Allowed
                 }
             }
             get {
-                execute {
-                    ShowSecretsSetting.shouldShowTouchInput(apiContext.asSettings().context)
-                }
+                execute { ShowSecretsSetting.shouldShowTouchInput(apiContext.asSettings().context) }
             }
             set {
                 execute { value ->
-                    ShowSecretsSetting.setShouldShowTouchInput(apiContext.asSettings().context, value)
+                    ShowSecretsSetting.setShouldShowTouchInput(
+                        apiContext.asSettings().context,
+                        value,
+                    )
                 }
             }
         }
@@ -207,14 +234,25 @@ class PrivacyControlsScreenApi :
             key = "show_secrets_physical",
             purpose = R.string.show_secrets_physical_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
             precondition("The device must support split show passwords settings.") {
-                if (!CompatChanges.isChangeEnabled(ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL)) {
+                if (
+                    !CompatChanges.isChangeEnabled(
+                        ShowSecretsSetting.SPLIT_SHOW_PASSWORDS_TO_TOUCH_AND_PHYSICAL
+                    )
+                ) {
                     DisabledByDeviceConfiguration("Split show passwords setting is disabled")
-                } else if (!apiContext.asSettings().context.resources.getBoolean(R.bool.config_show_show_secrets_physical)) {
+                } else if (
+                    !apiContext
+                        .asSettings()
+                        .context
+                        .resources
+                        .getBoolean(R.bool.config_show_show_secrets_physical)
+                ) {
                     DisabledByDeviceConfiguration("config_show_show_secrets_physical is false")
                 } else {
                     Allowed
@@ -227,7 +265,10 @@ class PrivacyControlsScreenApi :
             }
             set {
                 execute { value ->
-                    ShowSecretsSetting.setShouldShowPhysicalInput(apiContext.asSettings().context, value)
+                    ShowSecretsSetting.setShouldShowPhysicalInput(
+                        apiContext.asSettings().context,
+                        value,
+                    )
                 }
             }
         }

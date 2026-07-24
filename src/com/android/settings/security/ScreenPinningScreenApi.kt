@@ -19,6 +19,7 @@ package com.android.settings.security
 import com.android.internal.widget.LockPatternUtils
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -55,6 +56,7 @@ class ScreenPinningScreenApi :
             key = KEY_USE_APP_PINNING,
             purpose = R.string.screen_pinning_use_app_pinning_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 
@@ -66,6 +68,7 @@ class ScreenPinningScreenApi :
             key = KEY_USE_SCREEN_LOCK,
             purpose = R.string.screen_pinning_use_screen_lock_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DO_NOT_EXPOSE)
 

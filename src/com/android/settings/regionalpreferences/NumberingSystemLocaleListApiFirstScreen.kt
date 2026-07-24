@@ -26,6 +26,7 @@ import com.android.settings.regionalpreferences.NumberingSystemItemController.AR
 import com.android.settings.regionalpreferences.NumberingSystemItemController.ARG_VALUE_NUMBERING_SYSTEM_SELECT
 import com.android.settings.regionalpreferences.NumberingSystemItemController.KEY_SELECTED_LANGUAGE
 import com.android.settings.regionalpreferences.RegionalPreferencesDataUtils.updateSelectedLocale
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -108,6 +109,7 @@ class NumberingSystemLocaleListApiFirstScreen :
                         GeneratedValue(code.safe(), name.safe())
                     }
                 },
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             get {
                 execute {

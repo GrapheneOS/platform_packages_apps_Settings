@@ -19,6 +19,7 @@ package com.android.settings.gestures
 import android.Manifest.permission.WRITE_SECURE_SETTINGS
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -51,13 +52,12 @@ class SwipeToNotificationApiScreen :
             key = PREFERENCE_KEY,
             purpose = R.string.gesture_swipe_down_fingerprint_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             flag { Flags.catalystMigration26q3() }
             get {
-                execute {
-                    SwipeToNotificationPreferenceController.isSwipeToNotificationOn(context)
-                }
+                execute { SwipeToNotificationPreferenceController.isSwipeToNotificationOn(context) }
             }
             set {
                 permissions(WRITE_SECURE_SETTINGS)

@@ -24,6 +24,7 @@ import android.provider.Settings.Secure
 import android.provider.Settings.Secure.DOZE_TAP_SCREEN_GESTURE
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -54,6 +55,7 @@ class TapScreenGestureApiScreen :
             key = MAIN_SWITCH_KEY,
             purpose = R.string.gesture_tap_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 

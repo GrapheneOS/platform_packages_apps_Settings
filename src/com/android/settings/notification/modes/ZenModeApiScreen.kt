@@ -24,6 +24,7 @@ import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory
 import com.android.settingslib.R as LibR
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -65,6 +66,7 @@ class ZenModeApiScreen :
             key = PREF_KEY_IS_ACTIVE,
             purpose = R.string.zen_mode_is_active_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -114,6 +116,7 @@ class ZenModeApiScreen :
             key = RADIO_SELECTOR_KEY,
             purpose = R.string.mode_manual_duration_purpose,
             type = CustomEnum(DurationType::class, R.string.mode_manual_duration_enum_description),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             precondition(R.string.mode_manual_duration_precondition) {

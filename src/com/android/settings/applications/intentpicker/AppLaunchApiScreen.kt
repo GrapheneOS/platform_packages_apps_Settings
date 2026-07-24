@@ -27,10 +27,10 @@ import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settingslib.applications.AppUtils
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_APPS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
@@ -124,6 +124,7 @@ class AppLaunchApiScreen :
                     AppLaunchMode::class,
                     R.string.app_launch_mode_selector_customenum_description,
                 ),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

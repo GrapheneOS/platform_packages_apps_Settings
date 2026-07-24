@@ -20,14 +20,15 @@ import android.bluetooth.BluetoothManager
 import android.util.Log
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
-import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
+import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
 
 // LINT.IfChange
 @ProvidePreferenceScreen(BluetoothDashboardScreenApi.KEY)
@@ -47,27 +48,42 @@ class BluetoothDashboardScreenApi :
             key = BLUETOOTH_AUTO_ON_TOGGLE_KEY,
             purpose = R.string.bluetooth_auto_on_toggle_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
 
-            precondition("The device hardware and bluetooth adapter must support Bluetooth and Auto-on.") {
+            precondition(
+                "The device hardware and bluetooth adapter must support Bluetooth and Auto-on."
+            ) {
                 val bluetoothManager = context.getSystemService(BluetoothManager::class.java)
                 val bluetoothAdapter =
                     bluetoothManager?.adapter
-                        ?: return@precondition Custom(R.string.bluetooth_not_supported_error, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                        ?: return@precondition Custom(
+                            R.string.bluetooth_not_supported_error,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        )
 
                 try {
                     if (bluetoothAdapter.isAutoOnSupported) {
                         Allowed
                     } else {
-                        Custom(R.string.bluetooth_auto_on_not_supported_error, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                        Custom(
+                            R.string.bluetooth_auto_on_not_supported_error,
+                            stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                        )
                     }
                 } catch (e: NoSuchMethodError) {
                     Log.e(TAG, "isAutoOnSupported method not found", e)
-                    Custom(R.string.bluetooth_auto_on_api_missing_error, stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE)
+                    Custom(
+                        R.string.bluetooth_auto_on_api_missing_error,
+                        stability = PreconditionStability.STABLE_UNTIL_APK_UPDATE,
+                    )
                 } catch (e: Exception) {
                     Log.e(TAG, "Error checking if Auto-On is supported", e)
-                    Custom(R.string.bluetooth_auto_on_hardware_check_failed_error, stability = PreconditionStability.UNSTABLE)
+                    Custom(
+                        R.string.bluetooth_auto_on_hardware_check_failed_error,
+                        stability = PreconditionStability.UNSTABLE,
+                    )
                 }
             }
 

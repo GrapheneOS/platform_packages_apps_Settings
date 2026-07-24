@@ -23,6 +23,7 @@ import android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_3BUTTON
 import android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -57,6 +58,7 @@ class SystemNavigationGestureSettingsApiScreen :
             key = "prf_system_navigation_mode_selector",
             purpose = R.string.use_navigation_mode_purpose,
             type = CustomEnum(NavigationModeOption::class, R.string.use_navigation_mode_purpose),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

@@ -41,7 +41,10 @@ import com.android.settings.testutils2.MissingPermissionException
 import com.android.settings.testutils2.Parameters
 import com.android.settings.testutils2.RegionalRestrictionException
 import com.android.settingslib.datastore.or
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_BATTERY
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_UNCATEGORIZED
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
@@ -82,6 +85,7 @@ class ApiTesterTest {
                 key = "preference_with_tags",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 tags("a", "b", "c")
                 get { execute { "Hello" } }
@@ -92,6 +96,7 @@ class ApiTesterTest {
                     "preference_which_requires_interact_across_users_and_interact_across_profiles",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 permissions(INTERACT_ACROSS_PROFILES and INTERACT_ACROSS_USERS)
                 get { execute { "Hello" } }
@@ -101,6 +106,7 @@ class ApiTesterTest {
                 key = "preference_which_requires_interact_across_users_or_interact_across_profiles",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 permissions(INTERACT_ACROSS_PROFILES or INTERACT_ACROSS_USERS)
                 get { execute { "Hello" } }
@@ -111,6 +117,7 @@ class ApiTesterTest {
                     "preference_which_requires_interact_across_users_and_interact_across_profiles_or_manage_users",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 permissions((INTERACT_ACROSS_PROFILES and INTERACT_ACROSS_USERS) or MANAGE_USERS)
                 get { execute { "Hello" } }
@@ -120,6 +127,7 @@ class ApiTesterTest {
                 key = "preference_which_has_value_hello_and_no_setter",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get { execute { "Hello" } }
             }
@@ -127,6 +135,7 @@ class ApiTesterTest {
                 key = "preference_which_fails_permissions_in_get",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get {
                     permissions(INTERACT_ACROSS_PROFILES)
@@ -137,6 +146,7 @@ class ApiTesterTest {
                 key = "preference_which_fails_permissions_in_set",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get { execute { "Hey" } }
                 set {
@@ -148,6 +158,7 @@ class ApiTesterTest {
                 key = "preference_which_requires_interact_across_profiles",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 permissions(INTERACT_ACROSS_PROFILES)
                 get { execute { "Hello" } }
@@ -157,6 +168,7 @@ class ApiTesterTest {
                 key = "preference_with_fails_precondition_with_hardware",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
                 get { execute { "Hello" } }
@@ -166,6 +178,7 @@ class ApiTesterTest {
                 key = "preference_with_fails_precondition_with_hardware_in_get",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get {
                     precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
@@ -177,6 +190,7 @@ class ApiTesterTest {
                 key = "preference_with_fails_precondition_with_hardware_in_set",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get { execute { "Hello" } }
                 set {
@@ -188,6 +202,7 @@ class ApiTesterTest {
                 key = "preference_with_fails_precondition_with_regional_restriction",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 precondition(0) { RegionalRestriction(R.string.hardware_unsupported_exception) }
                 get { execute { "Hello" } }
@@ -197,6 +212,7 @@ class ApiTesterTest {
                 key = "preference_with_fails_precondition_with_disabled_for_user",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 precondition(0) { DisabledForUser("Disabled for user") }
                 get { execute { "Hello" } }
@@ -206,6 +222,7 @@ class ApiTesterTest {
                 key = "preference_with_fails_precondition_with_disabled_by_device_configuration",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 precondition(0) {
                     DisabledByDeviceConfiguration("Disabled by device configuration")
@@ -217,6 +234,7 @@ class ApiTesterTest {
                 key = "preference_with_flag",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 flag { Flags.catalystMigration26q3() }
                 get { execute { "Hello" } }
@@ -226,6 +244,7 @@ class ApiTesterTest {
                 key = "preference_with_setter_and_getter_cant_set_a",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 var theValue = "Hello"
                 get { execute { theValue } }
@@ -251,6 +270,7 @@ class ApiTesterTest {
                             GeneratedValue<String>("value2".safe(), "second".safe()),
                         )
                     },
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 var theValue = "value1"
                 get { execute { theValue } }
@@ -267,6 +287,7 @@ class ApiTesterTest {
                             GeneratedValue<String>("value2".safe(), "second".safe()),
                         )
                     },
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 var theValue = "Hello"
                 get { execute { "value3" } }
@@ -285,7 +306,12 @@ class ApiTesterTest {
         init {
             flag { Flags.catalystMigration26q2() }
             permissions(INTERACT_ACROSS_PROFILES)
-            preference(key = "main_pref", purpose = R.string.preference_purpose, type = AnyString) {
+            preference(
+                key = "main_pref",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
+            ) {
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -302,7 +328,12 @@ class ApiTesterTest {
         init {
             flag { Flags.catalystMigration26q2() }
             precondition(0) { HardwareUnsupported(R.string.hardware_unsupported_exception) }
-            preference(key = "main_pref", purpose = R.string.preference_purpose, type = AnyString) {
+            preference(
+                key = "main_pref",
+                purpose = R.string.preference_purpose,
+                type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
+            ) {
                 get { execute { "Hello" } }
                 set { execute {} }
             }
@@ -342,6 +373,7 @@ class ApiTesterTest {
                 key = "preference_with_parameter_precondition",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 precondition(R.string.parameterized_precondition) {
                     if (parameters["package"] == "parameter1") {
@@ -358,6 +390,7 @@ class ApiTesterTest {
                 key = "preference_of_parameterized_screen",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 var storageForParameter1 = ""
                 var storageForParameter2 = ""
@@ -380,6 +413,7 @@ class ApiTesterTest {
                 key = "preference_of_parameterized_screen_with_missing_permission",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get {
                     permissions(INTERACT_ACROSS_PROFILES)
@@ -395,6 +429,7 @@ class ApiTesterTest {
                 key = "get_preference_of_parameterized_screen",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get {
                     execute {
@@ -444,6 +479,7 @@ class ApiTesterTest {
                 key = "main_preference",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
                 get { execute { "Hello" } }
             }
@@ -459,13 +495,14 @@ class ApiTesterTest {
         ) {
         init {
             flag { Flags.catalystMigration26q2() }
-            tags(PreferencesApiScreen.APP_FUNCTION_STORAGE)
+            tags(APP_FUNCTION_STORAGE)
             preference(
                 key = "preference_with_device_state_tag",
                 purpose = R.string.preference_purpose,
                 type = AnyString,
+                introducedVersion = API_CINNAMON_BUN,
             ) {
-                tags(PreferencesApiScreen.APP_FUNCTION_BATTERY)
+                tags(APP_FUNCTION_BATTERY)
                 get { execute { "Hello" } }
             }
         }
@@ -649,13 +686,13 @@ class ApiTesterTest {
     // TODO: b/502580946 - Enable once tests are adjusted and the check is reintroduced.
     @Test
     @Ignore("b/502580946")
-    @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @DisableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     fun get_screenFlagNotMet_throwsException() {
         assertFailsWith<FailedFlagCheckException> { tester.get("preference_with_flag") }
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q2)
+    @EnableFlags(FLAG_CATALYST_MIGRATION_26Q2)
     @DisableFlags(Flags.FLAG_CATALYST_MIGRATION_26Q3)
     fun get_preferenceFlagNotMet_throwsException() {
         assertFailsWith<FailedFlagCheckException> { tester.get<String>("preference_with_flag") }
@@ -1025,19 +1062,19 @@ class ApiTesterTest {
     @Test
     fun getScreenTags_returnsScreenTags() {
         assertThat(tester.getScreenTags())
-            .containsExactly("a", "b", "api-first", PreferencesApiScreen.APP_FUNCTION_UNCATEGORIZED)
+            .containsExactly("a", "b", "api-first", APP_FUNCTION_UNCATEGORIZED)
     }
 
     @Test
     fun getPreferenceTags_forPreferenceWithTags_returnsPreferenceTags() {
         assertThat(tester.getPreferenceTags("preference_with_tags"))
-            .containsExactly("a", "b", "c", "api-first")
+            .containsExactly("a", "b", "c", "api-first", API_CINNAMON_BUN)
     }
 
     @Test
     fun getPreferenceTags_forPreferenceWithoutTags_returnsApiFirst() {
         assertThat(tester.getPreferenceTags("preference_which_has_value_hello_and_no_setter"))
-            .containsExactly("api-first")
+            .containsExactly("api-first", API_CINNAMON_BUN)
     }
 
     @Test
@@ -1051,6 +1088,6 @@ class ApiTesterTest {
         assertThat(
                 testerScreenWithDeviceStateTag.getPreferenceTags("preference_with_device_state_tag")
             )
-            .containsExactly(PreferencesApiScreen.APP_FUNCTION_BATTERY, "api-first")
+            .containsExactly(APP_FUNCTION_BATTERY, "api-first", API_CINNAMON_BUN)
     }
 }

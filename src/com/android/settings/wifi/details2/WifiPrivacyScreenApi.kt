@@ -21,14 +21,15 @@ import android.net.wifi.WifiConfiguration
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settings.wifi.details.SavedNetwork
 import com.android.settings.wifi.repository.SavedNetworkInfo
 import com.android.settingslib.datastore.Permissions.Companion.anyOf
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel.Companion.REQUIRES_CONFIRMATION
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
-import com.android.settings.wifi.details.SavedNetwork
 
 /**
  * The [PreferencesApiScreen] for the Wifi Privacy screen.
@@ -45,6 +46,7 @@ class WifiPrivacyScreenApi :
     private val repository = featureFactory.wifiFeatureProvider.savedNetworkRepository
     private val network: SavedNetworkInfo?
         get() = keyParameters?.getTyped<SavedNetworkInfo>(PARAMETER_KEY)
+
     private val wifiConfiguration: WifiConfiguration?
         get() = network?.let { repository.getWifiConfiguration(it.lookupKey) }
 
@@ -62,12 +64,19 @@ class WifiPrivacyScreenApi :
             )
 
             prepareSpaRoute { keyParameters ->
-                val savedNetwork = keyParameters.getTyped<SavedNetworkInfo>(PARAMETER_KEY) ?: return@prepareSpaRoute ""
+                val savedNetwork =
+                    keyParameters.getTyped<SavedNetworkInfo>(PARAMETER_KEY)
+                        ?: return@prepareSpaRoute ""
                 WifiPrivacyPageProvider.getRoute(savedNetwork.key)
             }
         }
 
-        preference(SEND_DEVICES_NAME_SWITCH_KEY, SEND_DEVICES_NAME_PURPOSE, AnyBoolean) {
+        preference(
+            SEND_DEVICES_NAME_SWITCH_KEY,
+            SEND_DEVICES_NAME_PURPOSE,
+            AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
+        ) {
             sensitivityLevel(REQUIRES_CONFIRMATION)
 
             get {

@@ -20,6 +20,7 @@ import androidx.annotation.VisibleForTesting
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -57,16 +58,17 @@ class PowerUsageAdvancedApiScreen :
             key = SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY,
             purpose = R.string.screen_time_since_last_full_charge_purpose,
             type = TimeDuration,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
                 execute {
-                    val screenOnTimeMs = apiContext
-                        .asBattery()
-                        .batteryDiffDataSinceLastFullCharge
-                        .get()
-                        ?.screenOnTime
-                        ?: 0
+                    val screenOnTimeMs =
+                        apiContext
+                            .asBattery()
+                            .batteryDiffDataSinceLastFullCharge
+                            .get()
+                            ?.screenOnTime ?: 0
                     screenOnTimeMs.milliseconds
                 }
             }
@@ -78,6 +80,7 @@ class PowerUsageAdvancedApiScreen :
         const val KEY = "api_battery_usage_summary"
 
         @VisibleForTesting
-        const val SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY = "prf_screen_on_time_since_last_full_charge_value"
+        const val SCREEN_TIME_SINCE_LAST_FULL_CHARGE_KEY =
+            "prf_screen_on_time_since_last_full_charge_value"
     }
 }

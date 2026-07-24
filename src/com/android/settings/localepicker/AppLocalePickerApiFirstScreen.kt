@@ -25,7 +25,7 @@ import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settings.localepicker.AppLocalePickerFragment.ARG_PACKAGE_NAME
 import com.android.settings.localepicker.LocaleUtils.canDisplayLocaleUi
-import com.android.settingslib.metadata.ProvidePreferenceScreen
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
@@ -38,7 +38,7 @@ import com.android.settingslib.metadata.preferencesapi.types.GeneratedValue
 import java.util.Locale
 
 // LINT.IfChange
-//@ProvidePreferenceScreen(AppLocalePickerApiFirstScreen.KEY, parameterized = true)
+// @ProvidePreferenceScreen(AppLocalePickerApiFirstScreen.KEY, parameterized = true)
 class AppLocalePickerApiFirstScreen :
     PreferencesApiScreen(
         key = KEY,
@@ -88,6 +88,7 @@ class AppLocalePickerApiFirstScreen :
                         GeneratedValue(it.locale.toLanguageTag().safe(), it.fullNameNative.safe())
                     }
                 },
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
             get {
@@ -127,14 +128,13 @@ class AppLocalePickerApiFirstScreen :
         appPackageName: String,
     ): List<LocaleStore.LocaleInfo> {
         val languageList = getSupportedLanguageList(context, appPackageName, null, false)
-        val localeInfoList =
-            languageList.flatMap { language ->
-                if (language.isSuggested) {
-                    listOf(language)
-                } else {
-                    getSupportedLanguageList(context, appPackageName, language, true)
-                }
+        val localeInfoList = languageList.flatMap { language ->
+            if (language.isSuggested) {
+                listOf(language)
+            } else {
+                getSupportedLanguageList(context, appPackageName, language, true)
             }
+        }
         return localeInfoList
     }
 

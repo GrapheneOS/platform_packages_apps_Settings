@@ -24,6 +24,7 @@ import com.android.settings.applications.AppInfoBase.ARG_PACKAGE_NAME
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.flags.Flags
 import com.android.settings.notification.NotificationBackend
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.ValidatedKeyParameters
@@ -65,6 +66,7 @@ class AppNotificationSettingsApiScreen :
             key = "prf_allow_app_notification_enabled",
             purpose = R.string.app_notifications_allow,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -89,6 +91,7 @@ class AppNotificationSettingsApiScreen :
             key = "prf_notification_dot_enabled",
             purpose = R.string.app_notifications_dot,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

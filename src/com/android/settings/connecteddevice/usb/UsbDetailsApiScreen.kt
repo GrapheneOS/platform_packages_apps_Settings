@@ -24,6 +24,7 @@ import android.hardware.usb.UsbPortStatus.POWER_ROLE_SOURCE
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settings.overlay.FeatureFactory
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -54,6 +55,7 @@ class UsbDetailsApiScreen :
             key = PREFERENCE_KEY_CONVERT_VIDEOS_TO_AVC,
             purpose = R.string.usb_transcode_files_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
@@ -64,7 +66,11 @@ class UsbDetailsApiScreen :
                 val isDataRole = usbDetailsRepository.getDataRole() == DATA_ROLE_DEVICE
                 when {
                     isDataRole && (isMtpEnabled || isPtpEnabled) -> Allowed
-                    else -> Custom(R.string.usb_transcode_files_unavailable, stability = PreconditionStability.UNSTABLE)
+                    else ->
+                        Custom(
+                            R.string.usb_transcode_files_unavailable,
+                            stability = PreconditionStability.UNSTABLE,
+                        )
                 }
             }
 
@@ -77,6 +83,7 @@ class UsbDetailsApiScreen :
             key = PREFERENCE_USB_DETAILS_POWER_ROLE,
             purpose = R.string.usb_charge_connected_device,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 

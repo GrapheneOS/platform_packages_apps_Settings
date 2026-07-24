@@ -20,6 +20,8 @@ import android.view.accessibility.Flags
 import com.android.settings.R
 import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.api.asSettings
+import com.android.settingslib.metadata.IntroducedVersion
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -44,6 +46,7 @@ class ColorFilterApiScreen :
             key = KEY_COLOR_FILTER_ENABLED,
             purpose = R.string.color_filter_main_switch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN
         ) {
             // TODO (b/540619736): Update sensitivity after Security approval during IC review.
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -72,6 +75,7 @@ class ColorFilterApiScreen :
                     min = ColorFilterIntensitySliderPreference.INTENSITY_MIN,
                     max = ColorFilterIntensitySliderPreference.INTENSITY_MAX,
                 ),
+            introducedVersion = API_CINNAMON_BUN
         ) {
             // TODO (b/540619736): Update sensitivity after Security approval during IC review.
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

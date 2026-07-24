@@ -20,12 +20,12 @@ import android.provider.Settings
 import android.speech.tts.TextToSpeech
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.types.IntInRange
-
 
 @ProvidePreferenceScreen(TextToSpeechApiScreen.KEY)
 class TextToSpeechApiScreen :
@@ -42,6 +42,7 @@ class TextToSpeechApiScreen :
             key = "prf_tts_speech_rate_level",
             purpose = R.string.text_to_speech_rate_purpose,
             type = IntInRange(min = 10, max = 600),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -49,7 +50,8 @@ class TextToSpeechApiScreen :
                     Settings.Secure.getInt(
                         context.contentResolver,
                         Settings.Secure.TTS_DEFAULT_RATE,
-                        TextToSpeech.Engine.DEFAULT_RATE)
+                        TextToSpeech.Engine.DEFAULT_RATE,
+                    )
                 }
             }
             set {
@@ -57,7 +59,8 @@ class TextToSpeechApiScreen :
                     Settings.Secure.putInt(
                         context.contentResolver,
                         Settings.Secure.TTS_DEFAULT_RATE,
-                        value)
+                        value,
+                    )
                 }
             }
         }
@@ -66,6 +69,7 @@ class TextToSpeechApiScreen :
             key = "prf_tts_pitch_rate_level",
             purpose = R.string.text_to_speech_pitch_purpose,
             type = IntInRange(min = 25, max = 400),
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -73,7 +77,8 @@ class TextToSpeechApiScreen :
                     Settings.Secure.getInt(
                         context.contentResolver,
                         Settings.Secure.TTS_DEFAULT_PITCH,
-                        TextToSpeech.Engine.DEFAULT_PITCH)
+                        TextToSpeech.Engine.DEFAULT_PITCH,
+                    )
                 }
             }
             set {
@@ -81,7 +86,8 @@ class TextToSpeechApiScreen :
                     Settings.Secure.putInt(
                         context.contentResolver,
                         Settings.Secure.TTS_DEFAULT_PITCH,
-                        value)
+                        value,
+                    )
                 }
             }
         }

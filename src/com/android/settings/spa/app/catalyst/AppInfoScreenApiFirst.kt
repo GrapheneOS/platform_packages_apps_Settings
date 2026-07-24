@@ -27,6 +27,7 @@ import com.android.settings.R
 import com.android.settings.applications.InstalledPackageName
 import com.android.settings.applications.appinfo.AppInfoDashboardFragment
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -122,6 +123,7 @@ class AppInfoScreenApiFirst :
             key = "prf_unused_apps_enabled",
             purpose = R.string.installed_app_detail_unused_apps_switch_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
             appliesTo = PreferenceTarget.USER(canManage = ManagementScope.PROFILE_GROUP),
         ) {
             sensitivityLevel(SensitivityLevel.REQUIRES_CONFIRMATION)
@@ -183,10 +185,7 @@ class AppInfoScreenApiFirst :
                     val appInfo =
                         getCachedAppInfo(context, parameters.getRequired(PARAM_PACKAGE), userId)
                     if (appInfo == null) {
-                        Custom(
-                            R.string.app_unavailable,
-                            stability = PreconditionStability.UNSTABLE,
-                        )
+                        Custom(R.string.app_unavailable, stability = PreconditionStability.UNSTABLE)
                     } else {
                         val isEligible =
                             kotlinx.coroutines.runBlocking {
@@ -195,7 +194,8 @@ class AppInfoScreenApiFirst :
 
                         if (!isEligible) {
                             Custom(
-                                R.string.installed_app_detail_manage_app_unused_precondition_exempt_app,
+                                R.string
+                                    .installed_app_detail_manage_app_unused_precondition_exempt_app,
                                 stability = PreconditionStability.UNSTABLE,
                             )
                         } else {

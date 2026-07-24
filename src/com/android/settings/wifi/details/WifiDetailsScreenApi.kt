@@ -25,6 +25,7 @@ import com.android.settings.overlay.FeatureFactory.Companion.featureFactory
 import com.android.settings.wifi.details.WifiNetworkDetailsFragment.KEY_CHOSEN_WIFIENTRY_KEY
 import com.android.settings.wifi.repository.SavedNetworkInfo
 import com.android.settingslib.datastore.Permissions.Companion.anyOf
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -76,6 +77,7 @@ class WifiDetailsScreenApi :
             key = SSID_PREF_KEY,
             purpose = R.string.wifi_network_name_purpose,
             type = AnyString,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -89,6 +91,7 @@ class WifiDetailsScreenApi :
             key = IS_CONNECTED_PREF_KEY,
             purpose = R.string.wifi_is_connected_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
@@ -113,6 +116,7 @@ class WifiDetailsScreenApi :
             key = AUTO_CONNECT_PREF_KEY,
             purpose = R.string.wifi_auto_connect_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             flag { Flags.catalystMigration26q4() }
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)

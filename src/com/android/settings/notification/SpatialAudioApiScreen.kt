@@ -23,14 +23,15 @@ import android.media.AudioManager
 import android.media.Spatializer
 import com.android.settings.R
 import com.android.settings.flags.Flags
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
+import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 import com.android.settingslib.metadata.preferencesapi.category.Category
 import com.android.settingslib.metadata.preferencesapi.preconditions.Allowed
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.types.AnyBoolean
-import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_NOTIFICATIONS
 
 // LINT.IfChange
 @ProvidePreferenceScreen(SpatialAudioApiScreen.KEY)
@@ -41,11 +42,8 @@ class SpatialAudioApiScreen :
         fragment = SpatialAudioSettings::class,
         purpose = R.string.spatial_audio_screen_purpose,
     ) {
-    /**
-     * Cache of the Spatializer to reduce the number of calls to the system service.
-     */
-    @Volatile
-    private var cachedSpatializer: Spatializer? = null
+    /** Cache of the Spatializer to reduce the number of calls to the system service. */
+    @Volatile private var cachedSpatializer: Spatializer? = null
 
     init {
         flag { Flags.catalystMigration26q2() }
@@ -64,12 +62,15 @@ class SpatialAudioApiScreen :
             key = "prf_spatial_audio_enabled",
             purpose = R.string.spatial_audio_phone_speakers_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             val speaker by lazy {
                 AudioDeviceAttributes(
-                AudioDeviceAttributes.ROLE_OUTPUT, AudioDeviceInfo.TYPE_BUILTIN_SPEAKER, ""
+                    AudioDeviceAttributes.ROLE_OUTPUT,
+                    AudioDeviceInfo.TYPE_BUILTIN_SPEAKER,
+                    "",
                 )
             }
 
@@ -82,9 +83,7 @@ class SpatialAudioApiScreen :
             }
 
             get {
-                execute {
-                    context.spatializer?.compatibleAudioDevices?.contains(speaker) ?: false
-                }
+                execute { context.spatializer?.compatibleAudioDevices?.contains(speaker) ?: false }
             }
 
             set {
@@ -104,12 +103,15 @@ class SpatialAudioApiScreen :
             key = "prf_spatial_audio_wired_headphones_enabled",
             purpose = R.string.spatial_audio_wired_headphones_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
 
             val wiredHeadphones by lazy {
                 AudioDeviceAttributes(
-                    AudioDeviceAttributes.ROLE_OUTPUT, AudioDeviceInfo.TYPE_WIRED_HEADPHONES, ""
+                    AudioDeviceAttributes.ROLE_OUTPUT,
+                    AudioDeviceInfo.TYPE_WIRED_HEADPHONES,
+                    "",
                 )
             }
 
@@ -141,16 +143,12 @@ class SpatialAudioApiScreen :
         }
     }
 
-
-    /**
-     * Private helper to fetch and cache the Spatializer from the Application Context.
-     */
+    /** Private helper to fetch and cache the Spatializer from the Application Context. */
     private val Context.spatializer: Spatializer?
         get() {
             if (cachedSpatializer == null) {
-                cachedSpatializer = applicationContext
-                    .getSystemService(AudioManager::class.java)
-                    ?.spatializer
+                cachedSpatializer =
+                    applicationContext.getSystemService(AudioManager::class.java)?.spatializer
             }
             return cachedSpatializer
         }

@@ -24,6 +24,7 @@ import android.net.wifi.WifiManager
 import com.android.settings.R
 import com.android.settings.flags.Flags
 import com.android.settingslib.datastore.Permissions.Companion.anyOf
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -54,6 +55,7 @@ class ConfigureWifiApiScreen :
             key = "prf_notify_open_networks_enabled",
             purpose = R.string.wifi_notify_open_networks_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.NO_SENSITIVITY)
             get {
@@ -108,6 +110,7 @@ class ConfigureWifiApiScreen :
             key = "prf_allow_wep_networks_enabled",
             purpose = R.string.wifi_allow_wep_networks_purpose,
             type = AnyBoolean,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(SensitivityLevel.DEEP_LINK_ONLY)
 

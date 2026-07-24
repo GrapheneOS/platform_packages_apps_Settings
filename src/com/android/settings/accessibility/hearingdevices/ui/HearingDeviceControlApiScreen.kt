@@ -32,6 +32,7 @@ import com.android.settingslib.bluetooth.LocalBluetoothProfileManager
 import com.android.settingslib.bluetooth.hearingdevices.AmbientVolumeController
 import com.android.settingslib.bluetooth.hearingdevices.PresetController
 import com.android.settingslib.bluetooth.hearingdevices.metrics.HearingDeviceLocalDataManager.Data.INVALID_VOLUME
+import com.android.settingslib.metadata.IntroducedVersion.API_CINNAMON_BUN
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.SensitivityLevel.Companion.NO_SENSITIVITY
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen
@@ -97,6 +98,7 @@ class HearingDeviceControlApiScreen :
             key = KEY_PRESET,
             purpose = R.string.hearing_device_preset_purpose,
             type = HearingDevicePreset,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(NO_SENSITIVITY)
             permissions(BLUETOOTH_CONNECT and BLUETOOTH_PRIVILEGED)
@@ -197,6 +199,7 @@ class HearingDeviceControlApiScreen :
             key = KEY_AMBIENT_VOLUME,
             purpose = R.string.hearing_device_ambient_volume_purpose,
             type = PercentageInt,
+            introducedVersion = API_CINNAMON_BUN,
         ) {
             sensitivityLevel(NO_SENSITIVITY)
             permissions(BLUETOOTH_CONNECT and BLUETOOTH_PRIVILEGED)
