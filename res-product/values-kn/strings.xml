@@ -820,4 +820,12 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"ಅನಿಯಂತ್ರಿತ ಮೊಬೈಲ್ ಮತ್ತು ಮಾಪನ ಮಾಡಲಾದ ವೈ-ಫೈ ಡೇಟಾ"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"ಅನ್‌ಲಾಕ್‌ನ ಬಳಿಕ, ನೇರವಾಗಿ ಕೊನೆಯದಾಗಿ ಬಳಸಿದ ಸ್ಕ್ರೀನ್‌ಗೆ ಹೋಗಿ. ಲಾಕ್‌ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಕಾಣುವುದಿಲ್ಲ. ಅವನ್ನು ನೋಡಲು ಮೇಲಿನಿಂದ ಕೆಳಕ್ಕೆ ಸ್ವೈಪ್ ಮಾಡಿ."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"ಅನ್‌ಲಾಕ್‌ನ ಬಳಿಕ, ನೇರವಾಗಿ ಕೊನೆಯದಾಗಿ ಬಳಸಿದ ಸ್ಕ್ರೀನ್‌ಗೆ ಹೋಗಿ. ಲಾಕ್‌ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ನೋಟಿಫಿಕೇಶನ್‌ಗಳು ಕಾಣುವುದಿಲ್ಲ."</string>
+    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
+    <skip />
+    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
+    <skip />
+    <!-- no translation found for user_add_user_button_done (4288771682387180576) -->
+    <skip />
+    <!-- no translation found for user_add_user_button_next (4342040361248882773) -->
+    <skip />
 </resources>

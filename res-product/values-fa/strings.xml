@@ -429,7 +429,7 @@
     <string name="auto_rotate_screen_summary" product="tablet" msgid="3163709742477804994">"وقتی رایانه لوحی را بین حالت افقی و عمودی جابه‌جا کنید، جهت صفحه‌نمایش به‌طور خودکار تغییر می‌کند"</string>
     <string name="auto_rotate_screen_summary" product="desktop" msgid="3805199344834364732">"وقتی دستگاهتان را بین حالت افقی و عمودی جابه‌جا کنید، جهت صفحه‌نمایش به‌طور خودکار تغییر می‌کند"</string>
     <string name="sim_lock_on" product="tablet" msgid="227481196121403470">"درخواست پین برای استفاده از رایانهٔ لوحی"</string>
-    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"درخواست پین برای استفاده از تلفن"</string>
+    <string name="sim_lock_on" product="default" msgid="6896034657274595838">"برای استفاده از تلفن، پین درخواست می‌کند"</string>
     <string name="sim_lock_on" product="desktop" msgid="5734697047766184447">"برای استفاده از دستگاه به پین نیاز است"</string>
     <string name="sim_lock_off" product="tablet" msgid="4619320846576958981">"درخواست پین برای استفاده از رایانهٔ لوحی"</string>
     <string name="sim_lock_off" product="default" msgid="2064502270875375541">"برای استفاده از تلفن، پین درخواست می‌کند"</string>
@@ -820,4 +820,10 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"‏دسترسی نامحدود به داده تلفن همراه و داده Wi-Fi با حجم محدود"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"پس‌از قفل‌گشایی، آخرین صفحه استفاده‌شده باز می‌شود. اعلان‌ها در صفحه قفل نشان داده نمی‌شود. برای دیدن آن‌ها، از بالای صفحه تند به‌پایین بکشید."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"پس‌از باز کردن قفل دستگاه، مستقیماً به آخرین صفحه استفاده‌شده هدایت می‌شوید. اعلان‌ها در صفحه قفل نشان داده نخواهند شد."</string>
+    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
+    <skip />
+    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
+    <skip />
+    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"راه‌اندازی کردن"</string>
+    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"راه‌اندازی کردن"</string>
 </resources>

@@ -820,4 +820,10 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"不限制行動數據和計量付費 Wi-Fi 數據用量"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"解鎖成功後顯示上次離開的畫面。螢幕鎖定畫面不會顯示通知，如要查看，請從螢幕頂端向下滑動。"</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"解鎖成功後顯示上次離開的畫面。螢幕鎖定畫面不會顯示通知。"</string>
+    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
+    <skip />
+    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
+    <skip />
+    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"立即設定"</string>
+    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"立即設定"</string>
 </resources>
