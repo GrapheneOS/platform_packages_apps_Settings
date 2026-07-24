@@ -147,6 +147,8 @@
     <string name="bluetooth_screen_auto_on_title">Automatically turn on tomorrow</string>
     <!-- Summary for bluetooth auto on toggle [CHAR LIMIT=60] -->
     <string name="bluetooth_screen_auto_on_summary">If you turn off Bluetooth, it turns on again the next day</string>
+    <!-- Title of slices group for bluetooth nearby pairing devices -->
+    <string name="bluetooth_screen_nearby_devices_group_title">Available device nearby</string>
 
     <!-- Button to help user to pair right ear of the hearing aid device. It will show when only one of the hearing aid device set is connected. [CHAR LIMIT=20] -->
     <string name="bluetooth_pair_right_ear_button">Pair right ear</string>
