@@ -388,7 +388,7 @@
     <string name="keywords_time_feedback_category" msgid="4553921538559830393">"بازخورد، اشکال، زمان، منطقه، منطقه زمانی"</string>
     <string name="time_feedback_title" msgid="7720948068042783614">"ارسال بازخورد درباره زمان"</string>
     <string name="keywords_time_feedback" msgid="929965356597294030">"بازخورد، اشکال، زمان، منطقه، منطقه زمانی"</string>
-    <string name="lock_after_timeout" msgid="8682769000437403444">"قفل شدن پس‌از زمان خاموش شدن صفحه"</string>
+    <string name="lock_after_timeout" msgid="8682769000437403444">"قفل شدن پس‌از پایان مهلت صفحه‌نمایش"</string>
     <string name="lock_after_timeout_summary" msgid="4869265514658147304">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> بعد از درنگ"</string>
     <string name="lock_immediately_summary_with_exception" msgid="40819611828339044">"بلافاصله بعداز درنگ، به‌جز وقتی‌که <xliff:g id="TRUST_AGENT_NAME">%1$s</xliff:g> قفل صفحه را باز نگه می‌دارد"</string>
     <string name="lock_after_timeout_summary_with_exception" msgid="3441806647509073124">"<xliff:g id="TIMEOUT_STRING">%1$s</xliff:g> بعداز درنگ، به‌جز وقتی‌که <xliff:g id="TRUST_AGENT_NAME">%2$s</xliff:g> قفل صفحه را باز نگه دارد"</string>
@@ -752,7 +752,7 @@
     <string name="private_space_retry_summary" msgid="1920444015972648774">"به سیستم حساب مدنظرتان برای استفاده با فضای خصوصی وارد شوید"</string>
     <string name="private_space_skip_login_label" msgid="7078019409056628192">"حالا نه"</string>
     <string name="private_space_continue_login_label" msgid="7779965766333065391">"ادامه دادن"</string>
-    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"قفلی برای فضای خصوصی‌تان انتخاب کنید"</string>
+    <string name="private_space_lock_setup_title" msgid="6541564212199510787">"انتخاب کردن قفل برای فضای خصوصی"</string>
     <string name="private_space_lock_setup_description" msgid="423405593476300918">"می‌توانید بااستفاده از اثر انگشت، قفل فضای خصوصی‌تان را باز کنید. بنابه دلایل امنیتی، این گزینه به قفل پشتیبان نیاز دارد."</string>
     <string name="private_space_choose_your_pin_header" msgid="4560802934975898265">"تنظیم پین برای فضای خصوصی"</string>
     <string name="private_space_choose_your_password_header" msgid="7660259341095044434">"تنظیم گذرواژه برای فضای خصوصی"</string>
@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"‏گزارش‌گیری NFC دقیق فقط برای اهداف توسعه درنظر گرفته شده است. داده‌های NFC تکمیلی در گزارش‌های اشکال لحاظ می‌شود که ممکن است حاوی اطلاعات خصوصی باشد. برای تغییر این تنظیم، دستگاهتان را بازراه‌اندازی کنید."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"بازراه‌اندازی"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"نمایشگرهای خارجی"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"نمایشگر داخلی"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"مکان‌نمای همگانی"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"می‌توانید موشواره را بین نمایشگرها جابه‌جا کنید"</string>
@@ -1548,7 +1558,7 @@
     <string name="convert_to_esim_summary" msgid="179303374667673353">"امکان برداشتن سیم‌کارت داخلی از این دستگاه وجود ندارد"</string>
     <string name="sim_protection_page_footer" msgid="5525323469714592526">"وقتی که با پین از سیم‌کارتتان محافظت می‌کنید، سیم‌کارت هنگام بازراه‌اندازی، بازنشانی کارخانه‌ای، یا برداشتن سیم‌کارت قفل خواهد شد. به‌طور پیش‌فرض، وقتی که قفل دستگاهتان را باز می‌کنید، قفل سیم‌کارتتان نیز به‌طور خودکار باز خواهد شد.\n\nهمچنین می‌توانید انتخاب کنید که قفل سیم‌کارت به‌صورت دستی با وارد کردن پین باز شود. محافظت دستی برای سیم‌کارت‌های داخلی نیز دردسترس است.\n\nحتی اگر سیم‌کارتتان قفل باشد، «تماس اضطراری گرفتن» امکان‌پذیر است."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"قفل کردن سیم‌کارت"</string>
-    <string name="sim_pin_change" msgid="5978881209990507379">"پین سیم کارت را تغییر دهید"</string>
+    <string name="sim_pin_change" msgid="5978881209990507379">"تغییردادن پین سیم‌کارت"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"پین جدیدی برای سیم‌کارتتان تنظیم کنید"</string>
     <string name="sim_enter_pin" msgid="8235202785516053253">"پین سیم کارت"</string>
     <string name="sim_enable_sim_lock" msgid="6486354334679225748">"قفل کردن سیم‌کارت"</string>
@@ -1581,9 +1591,9 @@
     <string name="sim_platform_managed_pin_failure" msgid="7724058239107026471">"پین دریافت نشد"</string>
     <string name="sim_view_platform_managed_pin_title" msgid="7449044626945965511">"پین سیم‌کارت <xliff:g id="CARRIER_NAME">%1$s</xliff:g>"</string>
     <string name="sim_view_platform_managed_pin_value" msgid="6270178189032283303">"پین: <xliff:g id="GENERATED_SIM_PIN">%1$s</xliff:g>\n\nاین پین را با کسی هم‌رسانی نکنید."</string>
-    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"درخواست کردن پین برای استفاده از تلفن"</string>
+    <string name="sim_choose_protection_mode_title" msgid="6490096870138696540">"برای استفاده از تلفن، پین درخواست می‌کند"</string>
     <string name="sim_protection_mode_protected_by_platform" msgid="3411990756518847014">"‏پین سیم‌کارت مدیریت‌شده توسط Android"</string>
-    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"برای استفاده از تلفن به پین نیاز است"</string>
+    <string name="sim_protection_mode_manually_managed" msgid="7363495440176687274">"برای استفاده از تلفن، پین درخواست می‌کند"</string>
     <string name="sim_protection_mode_lskf_required" msgid="3092348651156624481">"برای محافظت خودکار از سیم‌کارت، صفحه قفل لازم است، اکنون فقط محافظت دستی دردسترس است"</string>
     <string name="provide_current_sim_pin_title" msgid="974974294931331911">"برای روشن کردن «محافظت از سیم‌کارت»، پین را وارد کنید"</string>
     <string name="provide_current_sim_pin" msgid="435509505801766120">"برای ادامه دادن، پین سیم‌کارت فعلی خود را وارد کنید"</string>
@@ -1602,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"پین‌ها مطابقت ندارند"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{پین اشتباه است. ‏# فرصت مانده است.}one{پین اشتباه است. ‏# فرصت مانده است.}other{پین اشتباه است. ‏# فرصت مانده است.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"پین سیم‌کارت را وارد کنید"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"پین جدید سیم‌کارت را وارد کنید"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"پین جدید سیم‌کارت را دوباره وارد کنید"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"پین فعلی سیم‌کارت را وارد کنید"</string>
@@ -1934,7 +1948,7 @@
     <string name="lockpassword_choose_your_password_header" msgid="2407205113298094824">"گذرواژه تنظیم کنید"</string>
     <string name="lockpassword_choose_your_profile_password_header" msgid="7038997227611893312">"تنظیم گذرواژه کاری"</string>
     <string name="lockpassword_choose_your_pin_header" msgid="7754265746504679473">"تنظیم کردن پین"</string>
-    <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"تنظیم پین کاری"</string>
+    <string name="lockpassword_choose_your_profile_pin_header" msgid="4581749963670819048">"تنظیم پین نمایه کاری"</string>
     <string name="lockpassword_choose_your_pattern_header" msgid="5674909390779586252">"تنظیم کردن الگو"</string>
     <string name="lockpassword_choose_your_pattern_description" msgid="6808109256008481046">"برای امنیت بیشتر، الگویی برای باز کردن قفل دستگاه تنظیم کنید"</string>
     <string name="lockpassword_choose_your_profile_pattern_header" msgid="3101811498330756641">"تنظیم الگوی کاری"</string>
@@ -1971,13 +1985,13 @@
     <string name="lockpassword_confirm_your_pin_generic" msgid="45398445305933355">"پین شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_password_generic" msgid="1263500907003586594">"گذرواژه شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_pattern_generic_profile" msgid="2552062474449423029">"الگوی کاری شما هویتتان را درستی‌سنجی می‌کند"</string>
-    <string name="lockpassword_confirm_your_pin_generic_profile" msgid="6556640367641079244">"پین کاری شما هویتتان را درستی‌سنجی می‌کند"</string>
+    <string name="lockpassword_confirm_your_pin_generic_profile" msgid="6556640367641079244">"پین نمایه کاری شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_confirm_your_password_generic_profile" msgid="5700270644291633820">"گذرواژه کاری شما هویتتان را درستی‌سنجی می‌کند"</string>
     <string name="lockpassword_strong_auth_required_device_pattern" msgid="113817518413715557">"برای امنیت بیشتر، از الگوی دستگاهتان استفاده کنید"</string>
     <string name="lockpassword_strong_auth_required_device_pin" msgid="9163822166411129815">"برای امنیت بیشتر، پین دستگاهتان را وارد کنید"</string>
     <string name="lockpassword_strong_auth_required_device_password" msgid="8310047427464299337">"برای امنیت بیشتر، گذرواژه دستگاهتان را وارد کنید"</string>
     <string name="lockpassword_strong_auth_required_work_pattern" msgid="6803652050512161140">"برای امنیت بیشتر، از الگوی کاری‌تان استفاده کنید"</string>
-    <string name="lockpassword_strong_auth_required_work_pin" msgid="4208510396448713500">"برای امنیت بیشتر، پین کاری‌تان را وارد کنید"</string>
+    <string name="lockpassword_strong_auth_required_work_pin" msgid="4208510396448713500">"برای امنیت بیشتر، پین نمایه کاری‌تان را وارد کنید"</string>
     <string name="lockpassword_strong_auth_required_work_password" msgid="6119482061429323090">"برای امنیت بیشتر، گذرواژه کاری‌تان را وارد کنید"</string>
     <string name="lockpassword_confirm_your_pattern_header_frp" msgid="5641858015891896427">"تأیید الگو"</string>
     <string name="lockpassword_confirm_your_pin_header_frp" msgid="8285647793164729982">"تأیید پین"</string>
@@ -2540,6 +2554,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"درباره درشت‌نمایی"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"درباره درشت‌نمایی بیشتر بدانید"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"نوع درشت‌نمایی"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"نشان دادن پانل تنظیمات شناور"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"دکمه‌ای برای تغییر سریع تنظیمات درشت‌نمایی نشان می‌دهد"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"پانل در بالای محتوایی که درحال درشت‌نمایی آن هستید نشان داده می‌شود"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"وقتی که فقط بخشی از صفحه درشت‌نمایی می‌شود دردسترس نیست"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"بخش مشخصی از صفحه یا کل آن را درشت‌نمایی کنید، یا بین دو گزینه جابه‌جا شوید"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"تمام‌صفحه"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"نیم‌صفحه"</string>
@@ -2873,8 +2891,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"نقشه نمونه"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"ایمیل نمونه"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"‏صبح به‌خیر! ‫&lt;a href=&gt;سند هم‌رسانی‌شده&lt;/a&gt; مربوط به پروژه در اینجا قرار دارد. لطفاً &lt;font color=red&gt;موارد فوری&lt;/font&gt; را که با قرمز علامت‌گذاری شده‌اند و &lt;font color=green&gt;موارد تکمیل‌شده&lt;/font&gt; را که با سبز علامت‌گذاری شده‌اند بازبینی کنید."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"دیدن رنگ‌های اصلی"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"قرمز-سبز، کوررنگی نسبی برای سبز"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"قرمز-سبز (سبزدشواربینی)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"قرمز-سبز، کوررنگی نسبی برای قرمز"</string>
@@ -2941,7 +2958,7 @@
     <string name="touch_filtered_warning" msgid="4225815157460318241">"چون برنامه‌ای در حال ایجاد تداخل در درخواست اجازه است، «تنظیمات» نمی‌تواند پاسخ شما را تأیید کند."</string>
     <string name="accessibility_dialog_button_allow" msgid="8274918676473216697">"اجازه دادن"</string>
     <string name="accessibility_dialog_button_deny" msgid="2037249860078259284">"مجاز نبودن"</string>
-    <string name="accessibility_dialog_button_stop" msgid="7584815613743292151">"خاموش شود"</string>
+    <string name="accessibility_dialog_button_stop" msgid="7584815613743292151">"خاموش کردن"</string>
     <string name="accessibility_dialog_button_cancel" msgid="8625997437316659966">"روشن ماندن"</string>
     <string name="disable_service_title" msgid="8178020230162342801">"‫«<xliff:g id="SERVICE">%1$s</xliff:g>» خاموش شود؟"</string>
     <string name="accessibility_no_services_installed" msgid="3725569493860028593">"سرویسی نصب نشده است"</string>
@@ -3035,7 +3052,7 @@
     <string name="history_details_title" msgid="8628584613889559355">"جزئیات سابقه"</string>
     <string name="advanced_battery_preference_title" msgid="3790901207877260883">"مصرف باتری"</string>
     <string name="advanced_battery_preference_summary_with_hours" msgid="954091349133320955">"مشاهده مصرف باتری در ۲۴ ساعت قبل"</string>
-    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"مشاهده میزان استفاده از آخرین شارژ کامل"</string>
+    <string name="advanced_battery_preference_summary" msgid="2372763700477268393">"میزان مصرف از آخرین شارژ کامل را مشاهده کنید"</string>
     <string name="battery_advance_info" msgid="770292928851695973"></string>
     <string name="battery_advance_info_for_slot" msgid="7940946026908896969"></string>
     <string name="battery_advance_info_learn_more" msgid="4401302692578050024"></string>
@@ -3110,7 +3127,7 @@
     <string name="battery_detail_since_full_charge" msgid="5650946565524184582">"تفکیک مصرف شارژ از زمان آخرین شارژ کامل"</string>
     <string name="battery_last_full_charge" msgid="8308424441475063956">"آخرین شارژ کامل"</string>
     <string name="battery_full_charge_last" msgid="465146408601016923">"دوام تقریبی شارژ کامل"</string>
-    <string name="battery_footer_summary" msgid="6753248007004259000">"میزان شارژ باقی‌مانده باتری تقریبی است و بسته به استفاده می‌تواند تغییر کند"</string>
+    <string name="battery_footer_summary" msgid="6753248007004259000">"شارژ باقی‌مانده عمر باتری تقریبی است و بسته به میزان مصرف تغییر می‌کند"</string>
     <string name="battery_detail_power_usage" msgid="1492926471397355477">"مصرف باتری"</string>
     <string name="battery_not_usage" msgid="3851536644733662392">"هیچ استفاده‌ای از زمان آخرین شارژ کامل نداشته است"</string>
     <string name="battery_not_usage_24hr" msgid="8397519536160741248">"در ۲۴ ساعت گذشته استفاده نشده است"</string>
@@ -3147,7 +3164,7 @@
     <string name="battery_saver_turn_on_automatically_never" msgid="6194649389871448663">"هیچ‌وقت"</string>
     <string name="battery_saver_turn_on_automatically_pct" msgid="4294335680892392449">"در <xliff:g id="PERCENT">%1$s</xliff:g> باتری"</string>
     <string name="battery_percentage" msgid="1779934245963043490">"درصد شارژ باتری"</string>
-    <string name="battery_percentage_description" msgid="2321465139126125541">"نشان دادن درصد شارژ باتری در نوار وضعیت"</string>
+    <string name="battery_percentage_description" msgid="2321465139126125541">"درصد شارژ باتری را در نوار وضعیت نشان می‌دهد"</string>
     <string name="battery_usage_chart_graph_hint_last_full_charge" msgid="6570336408060566877">"سطح باتری از آخرین شارژ کامل"</string>
     <string name="battery_usage_chart_graph_hint" msgid="9182079098173323005">"سطح باتری در ۲۴ ساعت گذشته"</string>
     <string name="battery_app_usage" msgid="8976453608783133770">"مصرف برنامه از آخرین شارژ کامل"</string>
@@ -3624,7 +3641,7 @@
     <string name="nfc_default_payment_workapp_confirmation_title" msgid="746921251872504687">"به‌طور پیش‌فرض با برنامه کاری پرداخت کنید؟"</string>
     <string name="nfc_default_payment_workapp_confirmation_message_title" msgid="1533022606333010329">"برای پرداخت بااستفاده از برنامه کاری:"</string>
     <string name="nfc_default_payment_workapp_confirmation_message_1" msgid="2917430119080702912">"باید نمایه کاری روشن باشد."</string>
-    <string name="nfc_default_payment_workapp_confirmation_message_2" msgid="8161184137833245628">"باید گذرواژه، الگو، یا پین نمایه کارتان را (درصورت وجود) وارد کنید."</string>
+    <string name="nfc_default_payment_workapp_confirmation_message_2" msgid="8161184137833245628">"باید گذرواژه، الگو، یا پین نمایه کاری‌تان را (درصورت وجود) وارد کنید."</string>
     <string name="nfc_payment_how_it_works" msgid="3658253265242662010">"روش کار"</string>
     <string name="nfc_payment_no_apps" msgid="6840001883471438798">"در فروشگاه‌ها با تلفنتان پرداخت کنید"</string>
     <string name="nfc_payment_default" msgid="3769788268378614608">"پیش‌فرض پرداخت"</string>
@@ -3953,7 +3970,7 @@
     <string name="zen_mode_new_option_custom" msgid="1060993879440003341">"سفارشی"</string>
     <string name="zen_mode_action_activate" msgid="4832626715234966484">"اکنون روشن کردن"</string>
     <string name="zen_mode_action_deactivate" msgid="5922468877447186921">"خاموش کردن"</string>
-    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"اجازه دادن به حالت <xliff:g id="MODE">%1$s</xliff:g>"</string>
+    <string name="zen_mode_enable_switch" msgid="5294656516190730364">"اجازه دادن به حالت «<xliff:g id="MODE">%1$s</xliff:g>»"</string>
     <string name="zen_mode_not_found_text" msgid="692090778655810329">"حالت پیدا نشد"</string>
     <string name="zen_mode_slice_subtitle" msgid="6849372107272604160">"محدود کردن وقفه‌ها"</string>
     <string name="zen_mode_setup_page_summary" msgid="7568908001205193154">"وقفه‌ها و حواس‌پرتی‌ها را مسدود کنید"</string>
@@ -4068,7 +4085,7 @@
     <string name="notification_bundle_news_summary" msgid="2524877244105778120">"داستان‌های برتر، سرمقاله‌ها، و غیره"</string>
     <string name="notification_bundle_social_summary" msgid="1880042768055317701">"پسندیدن‌ها، پست‌ها، و…"</string>
     <string name="notification_bundle_recs_summary" msgid="9200357300848343691">"خبرنامه‌ها، رسانه‌های توصیه‌شده، و…"</string>
-    <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"همه برنامه‌ها درحال‌حاضر از سازمان‌دهنده اعلان‌ها استفاده می‌کنند"</string>
+    <string name="notification_bundle_no_apps_desc" msgid="6357770877341582580">"همه برنامه‌ها درحال‌حاضر از «سازمان‌دهنده اعلان‌ها» استفاده می‌کنند"</string>
     <string name="notification_ai_features_title" msgid="2241618579100257538">"مدیریت با هوش مصنوعی"</string>
     <string name="status_bar_settings_title" msgid="9023988059868782195">"نوار وضعیت"</string>
     <string name="status_bar_settings_summary" msgid="5693530217675072667">"کنترل کردن نمادهای سیستم و اعلان در نوار وضعیت"</string>
@@ -4100,14 +4117,14 @@
     <string name="notification_app_level_summarize_title" msgid="488390574186154905">"خلاصه اعلان‌ها"</string>
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"دریافت خلاصه اجمالی از پیام‌های طولانی‌تر"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"همه برنامه‌های ذی‌ربط درحال‌حاضر از خلاصه اعلان‌ها استفاده می‌کنند"</string>
-    <string name="notification_intelligence_title" msgid="5107908098658839413">"هوش اعلان"</string>
+    <string name="notification_intelligence_title" msgid="5107908098658839413">"هوش اعلان‌ها"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"خلاصه‌ها، سازمان‌دهنده، و ویژگی‌های هوشواره‌ای دیگر"</string>
     <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"خلاصه‌ها، سازمان‌دهنده، و ویژگی‌های هوشواره‌ای دیگر"</string>
-    <string name="notification_intelligence_switch" msgid="5706026906607197337">"استفاده کردن از هوش اعلان"</string>
+    <string name="notification_intelligence_switch" msgid="5706026906607197337">"استفاده کردن از «هوش اعلان‌ها»"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"سازمان‌دهنده اعلان‌ها"</string>
-    <string name="notification_organizer_summary" msgid="6174732145552193241">"دسته‌بندی و برجسته کردن اعلان‌ها"</string>
+    <string name="notification_organizer_summary" msgid="6174732145552193241">"اعلان‌ها را دسته‌بندی و برجسته می‌کند"</string>
     <string name="notification_organizer_summary_long" msgid="8745211402487325502">"اعلان‌های با اولویت پایین را دسته‌بندی کنید و اعلان‌های فوری را برجسته کنید"</string>
-    <string name="notification_organizer_switch" msgid="8198162842453452138">"استفاده کردن از سازمان‌دهنده اعلان‌ها"</string>
+    <string name="notification_organizer_switch" msgid="8198162842453452138">"استفاده از «سازمان‌دهنده اعلان‌ها»"</string>
     <string name="notification_bundle_rule_title" msgid="6828378774191603051">"دسته‌بندی اعلان‌های با اولویت پایین"</string>
     <string name="notification_rules_title" msgid="1464420620105337294">"قوانین اعلان"</string>
     <string name="notification_rules_summary" msgid="3565929039278976981">"سفارشی‌سازی رفتار اعلان"</string>
@@ -4261,11 +4278,11 @@
     <string name="notification_polite_work_summary" msgid="5014189280132951378">"برای برنامه‌های نمایه کاری اعمال می‌شود"</string>
     <string name="notification_bundle_title" msgid="6679586974995981433">"سازمان‌دهنده اعلان‌ها"</string>
     <string name="notification_bundle_summary" msgid="8924550009829960969">"دسته‌ای و بی‌صدا کردن اعلان‌های با اولویت پایین"</string>
-    <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"استفاده از سازمان‌دهنده اعلان‌ها"</string>
+    <string name="notification_bundle_main_control_title" msgid="6413211155343788835">"استفاده از «سازمان‌دهنده اعلان‌ها»"</string>
     <string name="notification_bundle_description" msgid="4202633316211056848">"‏برای به‌حداقل رساندن عوامل حواس‌پرتی، نوع اعلان‌هایی را که می‌خواهید بی‌صدا شوند و با هم در یک دسته قرار گیرند انتخاب کنید.\n\nسازمان‌دهنده از هوش مصنوعی در دستگاهتان استفاده می‌کند که ممکن است گاهی اشتباه کند. اعلان‌هایتان هرگز به Google ارسال نمی‌شود."</string>
     <string name="notification_app_level_bundle_title" msgid="2154075763770894707">"سازمان‌دهنده اعلان‌ها"</string>
     <string name="notification_app_level_bundle_subtext" msgid="8652218688050450291">"دسته‌ای و بی‌صدا کردن اعلان‌های با اولویت پایین"</string>
-    <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"مدیریت برنامه‌ها برای سازمان‌دهنده اعلان‌ها"</string>
+    <string name="notification_bundle_manage_excluded_apps_title" msgid="6825808714530730009">"مدیریت برنامه‌ها برای «سازمان‌دهنده اعلان‌ها»"</string>
     <string name="notification_bundle_expansion_category_title" msgid="3539828718885113409">"ازهم باز کردن بسته"</string>
     <string name="notification_bundle_expand_auto_title" msgid="3804244187360463325">"خودکار"</string>
     <string name="notification_bundle_expand_always_title" msgid="8281397405786291111">"همیشه ازهم باز شود"</string>
@@ -5135,6 +5152,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"تغییر کیف پول پیش‌فرض"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"اشاره‌ها، میان‌بر"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"پرداخت، پرداخت‌ها"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"سلفی با چرخاندن دوربین"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"حالت پیمایش"</string>
@@ -6209,7 +6232,7 @@
     <string name="audio_sharing_incompatible_dialog_content" msgid="3943223683620405311">"اشتراک صدا فقط با هدفون‌هایی کار می‌کند که از «صدای کم‌مصرف» پشتیبانی می‌کنند"</string>
     <string name="audio_sharing_block_pairing_dialog_title" msgid="1756723860075818856">"خاموش کردن «اشتراک صدا»"</string>
     <string name="audio_sharing_block_pairing_dialog_content" msgid="6352030314206654722">"برای جفت کردن دستگاه جدید، ابتدا «اشتراک صدا» را خاموش کنید."</string>
-    <string name="audio_sharing_turn_off_button_label" msgid="1934956352475393641">"خاموش شود"</string>
+    <string name="audio_sharing_turn_off_button_label" msgid="1934956352475393641">"خاموش کردن"</string>
     <string name="share_audio_notification_title" msgid="5201976754820387782">"هم‌رسانی صدا با <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_sharing_device_volume_description" msgid="3218967346006222765">"میزان صدای <xliff:g id="DEVICE_NAME">%1$s</xliff:g>"</string>
     <string name="audio_streams_category_title" msgid="4878022761829895463">"اتصال به جاری‌سازی صوتی کم‌مصرف"</string>
@@ -6599,14 +6622,9 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"جاری‌سازی صوتی اضافه شد"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"جاری‌سازی صوتی متوقف شد"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"جاری‌سازی صوتی به‌پایان رسید"</string>
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"دستیاری پیش‌کنشی"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"«دستیاری پیش‌کنشی» از محتوای روی صفحه‌نمایش، اعلان‌ها، و اطلاعات برنامه‌هایی که انتخاب می‌کنید استفاده می‌کند تا بتواند در زمان مناسب به شما پیشنهاد نشان دهد."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"استفاده از «دستیاری پیش‌کنشی»"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"دستگاه باید از «دستیاری پیش‌کنشی» پشتیبانی کند"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"«دستیاری پیش‌کنشی» در این دستگاه دردسترس نیست"</string>
 </resources>

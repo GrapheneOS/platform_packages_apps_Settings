@@ -16,154 +16,52 @@
 
 package com.android.settings.development.linuxterminal;
 
-import static android.system.virtualmachine.VirtualMachineManager.CAPABILITY_NON_PROTECTED_VM;
-
-import static com.android.settings.development.linuxterminal.LinuxTerminalPreferenceController.MEMORY_MIN_BYTES;
-import static com.android.settings.development.linuxterminal.LinuxTerminalPreferenceController.STORAGE_MIN_BYTES;
-import static com.android.settings.development.linuxterminal.LinuxTerminalPreferenceController.TERMINAL_PACKAGE_NAME_RESID;
-
 import static com.google.common.truth.Truth.assertThat;
 
-import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.Mockito.doReturn;
-import static org.mockito.Mockito.doThrow;
-import static org.mockito.Mockito.eq;
 
 import android.content.Context;
-import android.content.pm.ApplicationInfo;
-import android.content.pm.PackageInfo;
-import android.content.pm.PackageManager;
-import android.content.pm.PackageManager.NameNotFoundException;
-import android.os.Bundle;
-import android.os.storage.StorageManager;
-import android.system.virtualmachine.VirtualMachineManager;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
-import org.mockito.MockitoAnnotations;
+import org.mockito.junit.MockitoJUnit;
+import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
 
 /** Tests {@link LinuxTerminalPreferenceController} */
 @RunWith(RobolectricTestRunner.class)
 public class LinuxTerminalPreferenceControllerTest {
-    private static final String TERMINAL_PACKAGE_NAME = "com.android.virtualization.terminal";
+    @Rule public MockitoRule mMockitoRule = MockitoJUnit.rule();
 
     @Mock private Context mContext;
-    @Mock private PackageManager mPackageManager;
-    @Mock private StorageManager mStorageManager;
-    @Mock private VirtualMachineManager mVirtualMachineManager;
-    @Mock private PackageInfo mPackageInfo;
-    private ApplicationInfo mApplicationInfo;
+    @Mock private LinuxTerminalPreferenceUtils mPreferenceUtils;
 
     private LinuxTerminalPreferenceController mController;
 
     @Before
-    public void setup() throws Exception {
-        MockitoAnnotations.initMocks(this);
-        doReturn(TERMINAL_PACKAGE_NAME).when(mContext).getString(TERMINAL_PACKAGE_NAME_RESID);
-
-        doReturn(mPackageManager).when(mContext).getPackageManager();
-        doReturn(mPackageInfo)
-                .when(mPackageManager)
-                .getPackageInfo(eq(TERMINAL_PACKAGE_NAME), anyInt());
-
-        mApplicationInfo = new ApplicationInfo();
-        mApplicationInfo.metaData = new Bundle();
-        doReturn(mApplicationInfo)
-                .when(mPackageManager)
-                .getApplicationInfo(eq(TERMINAL_PACKAGE_NAME), anyInt());
-
-        doReturn(mStorageManager).when(mContext).getSystemService(StorageManager.class);
-        doReturn(STORAGE_MIN_BYTES).when(mStorageManager).getPrimaryStorageSize();
-
-        doReturn(mVirtualMachineManager)
-                .when(mContext)
-                .getSystemService(VirtualMachineManager.class);
-        doReturn(CAPABILITY_NON_PROTECTED_VM).when(mVirtualMachineManager).getCapabilities();
+    public void setup() {
+        mController = new LinuxTerminalPreferenceController(mContext, mPreferenceUtils);
     }
 
     @Test
-    public void isAvailable_whenMemoryInsufficient_returnFalse() {
-        mController = createController(mContext, MEMORY_MIN_BYTES / 2);
-
-        assertThat(mController.isAvailable()).isFalse();
-    }
-
-    @Test
-    public void isAvailable_whenDeviceStorageInsufficient_returnFalse() {
-        doReturn(STORAGE_MIN_BYTES / 2).when(mStorageManager).getPrimaryStorageSize();
-
-        mController = createController(mContext);
-
-        assertThat(mController.isAvailable()).isFalse();
-    }
-
-    @Test
-    public void isAvailable_whenVmNotSupported_returnFalse() {
-        doReturn(0).when(mVirtualMachineManager).getCapabilities();
-
-        mController = createController(mContext);
-
-        assertThat(mController.isAvailable()).isFalse();
-    }
-
-    @Test
-    public void isAvailable_whenPackageExists_returnsTrue() {
-        mController = createController(mContext);
+    public void isAvailable_whenUtilsReturnsTrue_returnsTrue() {
+        doReturn(true).when(mPreferenceUtils).isAvailable(mContext);
 
         assertThat(mController.isAvailable()).isTrue();
     }
 
     @Test
-    public void isAvailable_whenPackageNameIsNull_returnsFalse() {
-        doReturn(null).when(mContext).getString(TERMINAL_PACKAGE_NAME_RESID);
-
-        mController = createController(mContext);
+    public void isAvailable_whenUtilsReturnsFalse_returnsFalse() {
+        doReturn(false).when(mPreferenceUtils).isAvailable(mContext);
 
         assertThat(mController.isAvailable()).isFalse();
     }
 
     @Test
-    public void isAvailable_whenAppDoesNotExist_returnsFalse() throws Exception {
-        doThrow(new NameNotFoundException())
-                .when(mPackageManager)
-                .getPackageInfo(eq(TERMINAL_PACKAGE_NAME), anyInt());
-
-        mController = createController(mContext);
-
-        assertThat(mController.isAvailable()).isFalse();
-    }
-
-    @Test
-    public void isAvailable_whenPackageExistsAndEnabledByDefault_returnsFalse() throws Exception {
-        mApplicationInfo.metaData.putBoolean(
-                "com.android.virtualization.terminal.ENABLED_BY_DEFAULT", true);
-        mController = createController(mContext);
-
-        assertThat(mController.isAvailable()).isFalse();
-    }
-
-    @Test
-    public void isAvailable_whenPackageExistsAndNotEnabledByDefault_returnsTrue() throws Exception {
-        mApplicationInfo.metaData.putBoolean(
-                "com.android.virtualization.terminal.ENABLED_BY_DEFAULT", false);
-        mController = createController(mContext);
-
-        assertThat(mController.isAvailable()).isTrue();
-    }
-
-    private LinuxTerminalPreferenceController createController(Context context) {
-        return createController(context, MEMORY_MIN_BYTES);
-    }
-
-    private LinuxTerminalPreferenceController createController(Context context, long totalMemory) {
-        return new LinuxTerminalPreferenceController(context) {
-            @Override
-            public long getTotalMemory() {
-                return totalMemory;
-            }
-        };
+    public void getPreferenceKey_returnsKey() {
+        assertThat(mController.getPreferenceKey()).isEqualTo("linux_terminal");
     }
 }

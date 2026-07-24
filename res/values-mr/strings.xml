@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"तपशीलवार NFC लॉगिंग हे फक्त विकासाच्या उद्देशाने आहे. बग रिपोर्टमध्ये अतिरिक्त NFC डेटाचा समावेश केला आहे, ज्यामध्ये खाजगी माहितीचा समावेश असू शकतो. हे सेटिंग बदलण्यासाठी तुमचे डिव्हाइस रीस्टार्ट करा."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"रीस्टार्ट करा"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"बाह्य डिस्प्ले"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"बिल्ट-इन डिस्प्ले"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"युनिव्हर्सल कर्सर"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"तुमचा माउस डिस्प्लेदरम्यान हलवा"</string>
@@ -1602,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"पिन जुळत नाहीत"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{पिन चुकीचा आहे. # प्रयत्न शिल्लक आहे.}other{पिन चुकीचा आहे. # प्रयत्न शिल्लक}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"तुमचा सिम पिन एंटर करा"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"तुमचा नवीन सिम पिन एंटर करा"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"तुमचा नवीन सिम पिन पुन्हा एंटर करा"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"तुमचा सद्य सिम पिन एंटर करा"</string>
@@ -2540,6 +2554,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"मॅग्निफिकेशनबद्दल"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"मॅग्निफिकेशनबद्दल अधिक जाणून घ्या"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"मॅग्निफिकेशनचा प्रकार"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"फ्लोटिंग सेटिंग्ज पॅनल दाखवा"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"मॅग्निफिकेशन सेटिंग्ज झटपट स्विच करण्यासाठी बटण दाखवते"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"तुम्ही मॅग्निफाय करत असलेल्या आशयाच्या सर्वात वरती पॅनल दाखवा"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"फक्त स्क्रीनचा भाग मॅग्निफाय करताना उपलब्ध नसेल"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"तुमची फुल स्क्रीन, विशिष्ट भाग मॅग्निफाय करा किंवा दोन्ही पर्यायांमध्ये स्विच करा"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"फुल स्क्रीन"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"पार्शल स्क्रीन"</string>
@@ -2871,8 +2889,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"नमुना नकाशा"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"नमुना ईमेल"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"सुप्रभात! प्रोजेक्टसाठी &lt;a href=&gt;शेअर केलेला दस्तऐवज&lt;/a&gt; इथे आहे. कृपया लाल रंगात मार्क केलेले &lt;font color=red&gt;तातडीचे आयटम&lt;/font&gt; आणि हिरव्या रंगात मार्क केलेले &lt;font color=green&gt;पूर्ण केलेले आयटम&lt;/font&gt; यांचे पुनरावलोकन करा."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"मूळ रंग पहा"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"लाल-हिरवा, हिरवा रंग न दिसणे"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"लाल-हिरवा (द्वितीयवर्ण दृष्टिक्षीणता)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"लाल-हिरवा, लाल रंग न दिसणे"</string>
@@ -4109,7 +4126,7 @@
     <string name="notification_bundle_rule_title" msgid="6828378774191603051">"कमी प्राधान्य असलेली नोटिफिकेशन एकत्र करा"</string>
     <string name="notification_rules_title" msgid="1464420620105337294">"नोटिफिकेशनचे नियम"</string>
     <string name="notification_rules_summary" msgid="3565929039278976981">"नोटिफिकेशनचे वर्तन कस्टमाइझ करा"</string>
-    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"वेळेत लक्ष द्यावे लागणारी नोटिफिकेशन हायलाइट करा"</string>
+    <string name="notification_system_highlight_rule_title" msgid="4475011738431178344">"वेळेनुसार संवेदनशील नोटिफिकेशन हायलाइट करा"</string>
     <string name="notification_system_highlight_no_apps_desc" msgid="7359346763448741067">"हा नियम सर्व ॲप्सना बंधनकारक आहे"</string>
     <string name="live_notifications" msgid="4650406646292963831">"लाइव्ह नोटिफिकेशन"</string>
     <string name="live_notifications_switch" msgid="7745275403210881110">"लाइव्ह अपडेट"</string>
@@ -5133,6 +5150,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"डीफॉल्ट वॉलेट बदला"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"जेश्चर, शॉर्टकट"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"पेमेंट करा, पेमेंट"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"सेल्फीसाठी कॅमेरा फ्लिप करा"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"नेव्हिगेशन मोड"</string>
@@ -6566,7 +6589,7 @@
     <string name="auracast_mic_default_wired_mic_name" msgid="4176616141676476919">"वायर्ड माइक"</string>
     <string name="auracast_mic_umo_artist" msgid="4883574549243557957">"ब्रॉडकास्ट करत आहे"</string>
     <string name="auracast_mic_password_error" msgid="7572616420308407315">"तुमच्या पासवर्डमध्ये ४ ते १६ वर्णांचा समावेश असणे आवश्यक आहे आणि फक्त अक्षरे, नंबर व चिन्हे वापरा"</string>
-    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"सुरुवात करा"</string>
+    <string name="auracast_mic_start_btn" msgid="9013001007723151365">"सुरू करा"</string>
     <string name="auracast_mic_end_btn" msgid="5206029872902495841">"संपवा"</string>
     <string name="auracast_mic_mute_btn" msgid="7616271351710806639">"म्यूट करा"</string>
     <string name="auracast_mic_unmute_btn" msgid="8180628960933212174">"अनम्यूट करा"</string>
@@ -6597,14 +6620,9 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"ऑडिओ स्ट्रीम जोडले आहे"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ऑडिओ स्ट्रीम थांबवले आहे"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ऑडिओ स्ट्रीम संपले आहे"</string>
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"प्रोअ‍ॅक्टिव्ह साहाय्य"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"प्रोअ‍ॅक्टिव्ह साहाय्य योग्य वेळी तुम्हाला सूचना देण्यासाठी तुमच्या स्क्रीनवरील गोष्टी, नोटिफिकेशन आणि तुम्ही निवडलेल्या ॲप्समधील माहितीचा वापर करते."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"प्रोअ‍ॅक्टिव्ह साहाय्य वापरणे"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"डिव्हाइसने प्रोअ‍ॅक्टिव्ह साहाय्य याला सपोर्ट करणे आवश्यक आहे"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"या डिव्हाइसवर प्रोअ‍ॅक्टिव्ह साहाय्य उपलब्ध नाही"</string>
 </resources>

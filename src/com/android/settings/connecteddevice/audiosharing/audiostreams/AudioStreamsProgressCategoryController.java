@@ -28,6 +28,7 @@ import static java.util.stream.Collectors.toMap;
 
 import android.app.settings.SettingsEnums;
 import android.bluetooth.BluetoothAdapter;
+import android.bluetooth.BluetoothManager;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
@@ -47,6 +48,7 @@ import androidx.preference.PreferenceScreen;
 
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.settings.R;
+import com.android.settings.flags.Flags;
 import com.android.settings.bluetooth.Utils;
 import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment;
 import com.android.settings.connecteddevice.audiosharing.AudioSharingUtils;
@@ -332,6 +334,11 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
         if (mSourceFromQrCode == null) {
             return;
         }
+        if (Flags.enableLeAudioSharingDiscoveryFirst() && !hasLeAudioDeviceConnected()) {
+            showNoLeAudioDeviceDialog();
+            mSourceFromQrCode = null;
+            return;
+        }
         mBroadcastIdToPreferenceMap.compute(
                 mSourceFromQrCode.getBroadcastId(),
                 (k, existingPreference) -> {
@@ -598,11 +605,15 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
     }
 
     private void init() {
+        boolean isBtOn = mBluetoothManager != null
+                && mBluetoothManager.getBluetoothAdapter().isEnabled();
         boolean hasConnected =
                 AudioStreamsHelper.getCachedBluetoothDeviceInSharingOrLeConnected(mBluetoothManager)
                         .isPresent();
         Set<ComponentName> screenReaderServices = getEnabledScreenReaderServices(mContext);
-        if (hasConnected && screenReaderServices.isEmpty()) {
+        boolean canScan =
+                Flags.enableLeAudioSharingDiscoveryFirst() ? isBtOn : hasConnected;
+        if (canScan && screenReaderServices.isEmpty()) {
             startScanningIfNeeded();
             AudioSharingUtils.postOnMainThread(
                     mContext,
@@ -614,7 +625,11 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
                     });
         } else {
             stopScanningAndCleanUp();
-            if (!hasConnected) {
+            boolean showNoLeAudioDevice =
+                    Flags.enableLeAudioSharingDiscoveryFirst()
+                            ? (!isBtOn || !hasConnected)
+                            : !hasConnected;
+            if (showNoLeAudioDevice) {
                 AudioSharingUtils.postOnMainThread(
                         mContext,
                         () ->
@@ -796,6 +811,21 @@ public class AudioStreamsProgressCategoryController extends BasePreferenceContro
             Log.d(TAG, "Unsupported state:" + stateEnum);
         }
         return state;
+    }
+
+    boolean hasLeAudioDeviceConnected() {
+        return AudioStreamsHelper.getCachedBluetoothDeviceInSharingOrLeConnected(mBluetoothManager)
+                .isPresent();
+    }
+
+    void showNoLeAudioDeviceDialog() {
+        AudioSharingUtils.postOnMainThread(
+                mContext,
+                () ->
+                        AudioStreamsDialogFragment.show(
+                                mFragment,
+                                getNoLeDeviceDialog(),
+                                SettingsEnums.DIALOG_AUDIO_STREAM_MAIN_NO_LE_DEVICE));
     }
 
     private AudioStreamsDialogFragment.DialogBuilder getNoLeDeviceDialog() {

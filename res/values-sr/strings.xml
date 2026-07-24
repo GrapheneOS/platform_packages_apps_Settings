@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"NFC евидентирање детаља је намењено само у сврхе програмирања. Додатни NFC подаци уврштени су у извештаје о грешкама, који могу да садрже приватне податке. Рестартујте уређај да бисте променили ово подешавање."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Рестартуј"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Спољни екрани"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Уграђени екран"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Универзални курсор"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Померајте миш са једног екрана на други"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Заштита SIM-а"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Можете да заштитите SIM картицу PIN-ом, па неће моћи да се користи ако је уклоните са овог уређаја"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM не може да се уклони са овог уређаја"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Када заштитите SIM картицу PIN-ом, она ће се закључати при сваком поновном покретању, ресетовању на фабричка подешавања или уклањању SIM-а. Уређај подразумевано аутоматски откључава SIM када откључате уређај.\n\nМожете и да одаберете да ручно откључате SIM картицу уносом PIN-а. Ручна заштита је доступна и за eSIM картице.\n\nХитни позиви су омогућени чак и ако је SIM закључан."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Закључај SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Промени PIN за SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Подесите нови PIN за SIM картицу"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Ручно откључавање"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Подесите PIN за SIM и унесите га да бисте откључали SIM картицу"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Аутоматско откључавање"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Желите да промените на аутоматско откључавање?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Унесите PIN за SIM да бисте наставили."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Уређај подешава PIN за SIM и откључава SIM картицу када откључате уређај"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Подесите нови PIN за SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN за SIM мора да има 4–8 цифара"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN-ови се не подударају"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Погрешан PIN. Преостао је # покушај.}one{Погрешан PIN. Преостао је # покушај.}few{Погрешан PIN. Преостала су # покушаја.}other{Погрешан PIN. Преостало је # покушаја.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Унесите PIN за SIM"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Унесите нови PIN за SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Поново унесите нови PIN за SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Унесите актуелни PIN за SIM"</string>
@@ -2543,6 +2554,10 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"О увећању"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Сазнајте више о увећању"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Тип увећања"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_title" msgid="8724717629938555111">"Прикажи плутајуће окно са подешавањима"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_purpose" msgid="7718906925313289336">"Приказује дугме за брзо пребацивање подешавања увећања"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_summary" msgid="5382371868338048031">"Прикажите окно изнад садржаја који увећавате"</string>
+    <string name="accessibility_screen_magnification_show_panel_button_unavailable_summary" msgid="5111030323090856888">"Није доступно када се увећава само део екрана"</string>
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Увећајте цео екран, одређену област или прелазите са једне опције на другу"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Цео екран"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Део екрана"</string>
@@ -2874,8 +2889,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Пример мапе"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Пример имејла"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Добро јутро! Овде је &lt;a href=&gt;дељени документ&lt;/a&gt; за пројекат. Прегледајте &lt;font color=red&gt;хитне ставке&lt;/font&gt; означене црвеном бојом и &lt;font color=green&gt;довршене ставке&lt;/font&gt; означене зеленом бојом."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"погледајте оригиналне боје"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Црвено-зелено, делимично слепило за зелену"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Црвено-зелена (деутераномалија)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Црвено-зелено, делимично слепило за црвену"</string>
@@ -2973,10 +2987,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"спретност, моторика, старије особе, артритис, учестала трауматска истегнућа зглоба, мождани удар, тремор, мултипла склероза, церебрална парализа, дрхтавица, повреда изазвана понављајућим покретима, рука"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"одлагање, спретност, старија особа"</string>
     <string name="print_settings" msgid="8519810615863882491">"Штампање"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Штампање"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"штампање, штампач"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Искључено"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 услуга штампања је укључена}one{# услуга штампања је укључена}few{# услуге штампања су укључене}other{# услуга штампања је укључено}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 задатак штампања}one{# задатак штампања}few{# задатка штампања}other{# задатака штампања}}"</string>
@@ -3742,8 +3754,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Уређај и додатна опрема"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Тачпед, тастатура, екран, звук, штампање"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Осветљеност, боја, тамна тема, закључани екран, текст"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Осветљеност, боја, тамна тема, закључани екран, текст, додир"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Осветљеност, боја, тамна тема, закључани екран, текст, повезани екран"</string>
@@ -5139,6 +5150,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Промените подразумевани новчаник"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"покрети, пречица"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"плати, плаћање"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Трзај обрће камеру за селфи"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Режим навигације"</string>
@@ -6588,46 +6605,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Синхронизација личног контекста"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Синхронизујте контекст за персонализоване услуге"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ИД емитовања: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Аудио стрим"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Додирните да бисте слушали Auracast на LE Audio слушалицама"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Нема аудио стримова у близини"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Лозинка"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Неисправна лозинка"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Да бисте слушали аудио стрим, прво повежите слушалице које подржавају LE Audio са овим уређајем."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Обавештење"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Емитовање медијског садржаја"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth је искључен"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Слуша се <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Слуша се"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Покретање подешавања није успело"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Грешка"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Аудио стрим је додат"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Аудио стрим је заустављен"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Аудио стрим је завршен"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Проактивна помоћ"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Проактивна помоћ користи садржај на екрану, обавештења и информације из апликација које одаберете да би вам приказивала предлоге у правом тренутку."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Користи проактивну помоћ"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Уређај мора да подржава проактивну помоћ"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Проактивна помоћ није доступна на овом уређају"</string>
 </resources>

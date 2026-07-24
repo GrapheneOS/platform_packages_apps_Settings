@@ -41,13 +41,11 @@ import android.bluetooth.BluetoothStatusCodes;
 import android.bluetooth.BluetoothVolumeControl;
 import android.content.ContentResolver;
 import android.content.Context;
-import android.database.ContentObserver;
 import android.media.AudioManager;
 import android.os.Looper;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
-import android.provider.Settings;
 
 import androidx.lifecycle.LifecycleOwner;
 import androidx.preference.Preference;
@@ -61,7 +59,6 @@ import com.android.settings.connecteddevice.DevicePreferenceCallback;
 import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
-import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
 import com.android.settingslib.bluetooth.LeAudioProfile;
@@ -82,7 +79,6 @@ import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.Mock;
-import org.mockito.Spy;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
@@ -137,7 +133,6 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
     @Mock private AudioManager mAudioManager;
     @Mock private PreferenceManager mPreferenceManager;
     @Mock private ContentResolver mContentResolver;
-    @Spy private ContentObserver mContentObserver;
 
     private Context mContext;
     private AudioSharingDeviceVolumeGroupController mController;
@@ -198,7 +193,6 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
         when(mScreen.findPreference(PREF_KEY)).thenReturn(mPreferenceGroup);
         mController = new AudioSharingDeviceVolumeGroupController(mContext);
         mController.setDeviceUpdater(mDeviceUpdater);
-        mContentObserver = mController.getSettingsObserver();
     }
 
     @After
@@ -217,39 +211,12 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
         verify(mDeviceUpdater, never()).registerCallback();
         verify(mVolumeControl, never())
                 .registerCallback(any(Executor.class), any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver, never())
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
         verify(mLeAudio, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onStart_flagOn_registerCallbacksIncludingContentObserver() {
-        mController.onStart(mLifecycleOwner);
-        verify(mAssistant)
-                .registerServiceCallBack(
-                        any(Executor.class), any(BluetoothLeBroadcastAssistant.Callback.class));
-        verify(mDeviceUpdater).registerCallback();
-        verify(mVolumeControl)
-                .registerCallback(any(Executor.class), any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver)
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
-        verify(mLeAudio, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
-    }
-
-    @Test
-    @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onAudioSharingProfilesConnected_flagOn_registerCallbacksIncludingContentObserver() {
+    public void onAudioSharingProfilesConnected_flagOn_registerCallbacks() {
         mController.onAudioSharingProfilesConnected();
         verify(mAssistant)
                 .registerServiceCallBack(
@@ -257,34 +224,6 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
         verify(mDeviceUpdater).registerCallback();
         verify(mVolumeControl)
                 .registerCallback(any(Executor.class), any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver)
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
-        verify(mLeAudio, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
-    }
-
-    @Test
-    @EnableFlags({
-        Flags.FLAG_ENABLE_LE_AUDIO_SHARING,
-        Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2
-    })
-    public void onAudioSharingProfilesConnected_flagOn_registerCallbacksIncludingLeAudioProfile() {
-        mController.onAudioSharingProfilesConnected();
-        verify(mAssistant)
-                .registerServiceCallBack(
-                        any(Executor.class), any(BluetoothLeBroadcastAssistant.Callback.class));
-        verify(mDeviceUpdater).registerCallback();
-        verify(mVolumeControl)
-                .registerCallback(any(Executor.class), any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver, never())
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
         verify(mLeAudio).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
     }
 
@@ -297,7 +236,6 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
         verify(mDeviceUpdater, never()).unregisterCallback();
         verify(mVolumeControl, never())
                 .unregisterCallback(any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver, never()).unregisterContentObserver(mContentObserver);
         verify(mLeAudio, never()).unregisterCallback(any(BluetoothLeAudio.Callback.class));
     }
 
@@ -311,37 +249,18 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
         verify(mDeviceUpdater, never()).unregisterCallback();
         verify(mVolumeControl, never())
                 .unregisterCallback(any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver, never()).unregisterContentObserver(mContentObserver);
         verify(mLeAudio, never()).unregisterCallback(any(BluetoothLeAudio.Callback.class));
     }
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onStop_flagOn_callbacksRegistered_unregisterCallbacksIncludingContentObserver() {
+    public void onStop_flagOn_callbacksRegistered_unregisterCallbacks() {
         mController.setCallbacksRegistered(true);
         mController.onStop(mLifecycleOwner);
         verify(mAssistant)
                 .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
         verify(mDeviceUpdater).unregisterCallback();
         verify(mVolumeControl).unregisterCallback(any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver).unregisterContentObserver(mContentObserver);
-        verify(mLeAudio, never()).unregisterCallback(any(BluetoothLeAudio.Callback.class));
-    }
-
-    @Test
-    @EnableFlags({
-        Flags.FLAG_ENABLE_LE_AUDIO_SHARING,
-        Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2
-    })
-    public void onStop_flagOn_callbacksRegistered_unregisterCallbacksIncludingLeAudioProfile() {
-        mController.setCallbacksRegistered(true);
-        mController.onStop(mLifecycleOwner);
-        verify(mAssistant)
-                .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
-        verify(mDeviceUpdater).unregisterCallback();
-        verify(mVolumeControl).unregisterCallback(any(BluetoothVolumeControl.Callback.class));
-        verify(mContentResolver, never()).unregisterContentObserver(mContentObserver);
         verify(mLeAudio).unregisterCallback(any(BluetoothLeAudio.Callback.class));
     }
 
@@ -379,33 +298,11 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_BLUETOOTH_SETTINGS_EXPRESSIVE_DESIGN)
     public void onDeviceAdded_adoptApi_rankFallbackDeviceOnTop() {
         LeAudioProfile leAudioProfile = mock(LeAudioProfile.class);
         when(leAudioProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID2);
         when(mProfileManager.getLeAudioProfile()).thenReturn(leAudioProfile);
-        when(mPreference1.getProgress()).thenReturn(TEST_VOLUME_VALUE);
-        when(mPreference2.getProgress()).thenReturn(TEST_VOLUME_VALUE);
-        mController.setPreferenceGroup(mPreferenceGroup);
-        mController.onDeviceAdded(mPreference1);
-        mController.onDeviceAdded(mPreference2);
-        shadowOf(Looper.getMainLooper()).idle();
-
-        verify(mPreference1).setOrder(1);
-        verify(mPreference2).setOrder(0);
-    }
-
-    @Test
-    @DisableFlags({
-        Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2,
-        com.android.settings.flags.Flags.FLAG_ENABLE_BLUETOOTH_SETTINGS_EXPRESSIVE_DESIGN
-    })
-    public void onDeviceAdded_rankFallbackDeviceOnTop() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID2);
         when(mPreference1.getProgress()).thenReturn(TEST_VOLUME_VALUE);
         when(mPreference2.getProgress()).thenReturn(TEST_VOLUME_VALUE);
         mController.setPreferenceGroup(mPreferenceGroup);
@@ -565,7 +462,6 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_BLUETOOTH_SETTINGS_EXPRESSIVE_DESIGN)
     public void onBroadcastToUnicastFallbackGroupChanged_adoptApi_updatePreferenceOrder() {
         when(mLeAudio.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID2);
@@ -579,34 +475,6 @@ public class AudioSharingDeviceVolumeGroupControllerTest {
         when(mLeAudio.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID1);
         mController.mLeAudioCallback.onBroadcastToUnicastFallbackGroupChanged(
                 TEST_DEVICE_GROUP_ID1);
-        shadowOf(Looper.getMainLooper()).idle();
-
-        verify(mPreference1).setOrder(0);
-        verify(mPreference2).setOrder(1);
-    }
-
-    @Test
-    @DisableFlags({
-        Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2,
-        com.android.settings.flags.Flags.FLAG_ENABLE_BLUETOOTH_SETTINGS_EXPRESSIVE_DESIGN
-    })
-    public void settingsObserverOnChange_updatePreferenceOrder() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID2);
-        when(mPreference1.getProgress()).thenReturn(TEST_VOLUME_VALUE);
-        when(mPreference2.getProgress()).thenReturn(TEST_VOLUME_VALUE);
-        mController.setPreferenceGroup(mPreferenceGroup);
-        mController.onDeviceAdded(mPreference1);
-        mController.onDeviceAdded(mPreference2);
-        shadowOf(Looper.getMainLooper()).idle();
-
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        mContentObserver.onChange(true);
         shadowOf(Looper.getMainLooper()).idle();
 
         verify(mPreference1).setOrder(0);

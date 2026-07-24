@@ -30,12 +30,7 @@ import android.bluetooth.BluetoothLeBroadcastAssistant;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.bluetooth.BluetoothProfile;
-import android.content.ContentResolver;
 import android.content.Context;
-import android.database.ContentObserver;
-import android.os.Handler;
-import android.os.Looper;
-import android.provider.Settings;
 import android.util.Log;
 import android.util.Pair;
 
@@ -59,7 +54,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
-import com.android.settingslib.flags.Flags;
 import com.android.settingslib.utils.ThreadUtils;
 
 import com.google.common.collect.ImmutableList;
@@ -99,11 +93,9 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
     @Nullable private final LocalBluetoothManager mBtManager;
     @Nullable private final LeAudioProfile mLeAudio;
     @Nullable private final BluetoothEventManager mEventManager;
-    @Nullable private final ContentResolver mContentResolver;
     @Nullable private final LocalBluetoothLeBroadcastAssistant mAssistant;
     @Nullable private final CachedBluetoothDeviceManager mCacheManager;
     private final Executor mExecutor;
-    private final ContentObserver mSettingsObserver;
     private final MetricsFeatureProvider mMetricsFeatureProvider;
     @Nullable private Fragment mFragment;
     Map<Integer, List<BluetoothDevice>> mGroupedConnectedDevices = new HashMap<>();
@@ -169,7 +161,6 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
             new BluetoothLeAudio.Callback() {
                 @Override
                 public void onBroadcastToUnicastFallbackGroupChanged(int groupId) {
-                    if (!Flags.adoptPrimaryGroupManagementApiV2()) return;
                     Log.d(TAG, "onBroadcastToUnicastFallbackGroupChanged, group id = " + groupId);
                     var unused =
                             ThreadUtils.postOnBackgroundThread(
@@ -203,25 +194,7 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
                         : profileManager.getLeAudioBroadcastAssistantProfile();
         mCacheManager = mBtManager == null ? null : mBtManager.getCachedDeviceManager();
         mExecutor = Executors.newSingleThreadExecutor();
-        mContentResolver = context.getContentResolver();
-        mSettingsObserver = new FallbackDeviceGroupIdSettingsObserver();
         mMetricsFeatureProvider = FeatureFactory.getFeatureFactory().getMetricsFeatureProvider();
-    }
-
-    private class FallbackDeviceGroupIdSettingsObserver extends ContentObserver {
-        FallbackDeviceGroupIdSettingsObserver() {
-            super(new Handler(Looper.getMainLooper()));
-        }
-
-        @Override
-        public void onChange(boolean selfChange) {
-            if (Flags.adoptPrimaryGroupManagementApiV2()) return;
-            // TODO: remove content observer once switch to API
-            Log.d(TAG, "onChange, fallback device group id has been changed");
-            var unused =
-                    ThreadUtils.postOnBackgroundThread(
-                            AudioSharingCallAudioPreferenceController.this::updateSummary);
-        }
     }
 
     @Override
@@ -321,11 +294,6 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
         this.mFragment = fragment;
     }
 
-    @VisibleForTesting
-    ContentObserver getSettingsObserver() {
-        return mSettingsObserver;
-    }
-
     /** Test only: set callback registration status in tests. */
     @VisibleForTesting
     void setCallbacksRegistered(boolean registered) {
@@ -337,35 +305,14 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
             Log.d(TAG, "Skip registerCallbacks(). Feature is not available.");
             return;
         }
-        if (mEventManager == null
-                || mAssistant == null
-                || (Flags.adoptPrimaryGroupManagementApiV2()
-                        ? mLeAudio == null
-                        : mContentResolver == null)) {
-            Log.d(
-                    TAG,
-                    "Skip registerCallbacks(). Init is not ready: eventManager = "
-                            + (mEventManager == null)
-                            + ", contentResolver"
-                            + (mContentResolver == null));
+        if (mEventManager == null || mAssistant == null || mLeAudio == null) {
+            Log.d(TAG, "Skip registerCallbacks(). Init is not ready.");
             return;
         }
         if (!mCallbacksRegistered.get()) {
             Log.d(TAG, "registerCallbacks()");
             mEventManager.registerCallback(this);
-            if (Flags.adoptPrimaryGroupManagementApiV2()) {
-                if (mLeAudio != null) { // To pass nullability pre-submit
-                    mLeAudio.registerCallback(mExecutor, mLeAudioCallback);
-                }
-            } else {
-                if (mContentResolver != null) { // To pass nullability pre-submit
-                    mContentResolver.registerContentObserver(
-                            Settings.Secure.getUriFor(
-                                    BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                            false,
-                            mSettingsObserver);
-                }
-            }
+            mLeAudio.registerCallback(mExecutor, mLeAudioCallback);
             mAssistant.registerServiceCallBack(mExecutor, mBroadcastAssistantCallback);
             mIsAudioModeOngoingCall.set(isAudioModeOngoingCall(mContext));
             mCallbacksRegistered.set(true);
@@ -377,26 +324,14 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
             Log.d(TAG, "Skip unregisterCallbacks(). Feature is not available.");
             return;
         }
-        if (mEventManager == null
-                || mAssistant == null
-                || (Flags.adoptPrimaryGroupManagementApiV2()
-                        ? mLeAudio == null
-                        : mContentResolver == null)) {
+        if (mEventManager == null || mAssistant == null || mLeAudio == null) {
             Log.d(TAG, "Skip unregisterCallbacks(). Init is not ready.");
             return;
         }
         if (mCallbacksRegistered.get()) {
             Log.d(TAG, "unregisterCallbacks()");
             mEventManager.unregisterCallback(this);
-            if (Flags.adoptPrimaryGroupManagementApiV2()) {
-                if (mLeAudio != null) { // To pass nullability pre-submit
-                    mLeAudio.unregisterCallback(mLeAudioCallback);
-                }
-            } else {
-                if (mContentResolver != null) { // To pass nullability pre-submit
-                    mContentResolver.unregisterContentObserver(mSettingsObserver);
-                }
-            }
+            mLeAudio.unregisterCallback(mLeAudioCallback);
             mAssistant.unregisterServiceCallBack(mBroadcastAssistantCallback);
             mCallbacksRegistered.set(false);
         }
@@ -409,10 +344,8 @@ public class AudioSharingCallAudioPreferenceController extends AudioSharingBaseP
         if (lead != null) {
             String addr = lead.getDevice().getAnonymizedAddress();
             Log.d(TAG, "Set call audio device: " + addr);
-            LeAudioProfile leaProfile =
-                    mBtManager == null ? null : mBtManager.getProfileManager().getLeAudioProfile();
-            if (leaProfile != null) {
-                leaProfile.setBroadcastToUnicastFallbackGroup(groupId);
+            if (mLeAudio != null) { // null check added for null checker
+                mLeAudio.setBroadcastToUnicastFallbackGroup(groupId);
             }
             if (mIsAudioModeOngoingCall.get()) {
                 Log.d(TAG, "Set call audio device during call, set active for: " + addr);

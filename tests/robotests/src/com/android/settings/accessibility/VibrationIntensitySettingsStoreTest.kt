@@ -26,7 +26,7 @@ import androidx.core.content.getSystemService
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.accessibility.AccessibilityUtil.State
-import com.android.settings.accessibility.Flags
+import android.os.vibrator.Flags
 import com.android.settings.testutils.shadow.ShadowAudioManager
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.google.common.truth.Truth.assertThat

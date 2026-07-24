@@ -42,6 +42,7 @@ import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSystemStore
 import com.android.settingslib.metadata.PreferenceChangeReason
 import kotlin.math.min
+import android.os.vibrator.Flags
 
 /** SettingsStore for vibration intensity preferences with custom default value. */
 class VibrationIntensitySettingsStore(

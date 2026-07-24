@@ -733,7 +733,7 @@
     <string name="security_settings_face_preference_title" product="desktop" msgid="120316049914434185">"चेहरे से अनलॉक करने की सुविधा"</string>
     <string name="security_settings_face_profile_preference_title" product="default" msgid="1915373190432876537">"वर्क प्रोफ़ाइल के लिए, फ़ेस अनलॉक की सुविधा"</string>
     <string name="security_settings_face_profile_preference_title" product="desktop" msgid="4371857798884456701">"वर्क प्रोफ़ाइल के लिए, चेहरे से अनलॉक करने की सुविधा"</string>
-    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"फ़ेस अनलॉक की सुविधा सेट अप करने का तरीका"</string>
+    <string name="security_settings_face_enroll_education_title" product="default" msgid="8682081307863421676">"\'फ़ेस अनलॉक\' सुविधा सेट अप करने का तरीका"</string>
     <string name="security_settings_face_enroll_education_title" product="desktop" msgid="8858193013681141921">"चेहरे से अनलॉक करने की सुविधा सेट अप करने का तरीका"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="default" msgid="3901871844780048667">"फे़स अनलॉक की सुविधा सेट अप करें"</string>
     <string name="security_settings_face_enroll_education_title_accessibility" product="desktop" msgid="5399523062928830699">"चेहरे से अनलॉक करने की सुविधा सेट अप करें"</string>
@@ -820,4 +820,10 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"बिना पाबंदी वाला मोबाइल डेटा प्लान और सीमित डेटा वाला वाई-फ़ाई"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"डिवाइस अनलॉक होने पर, वही स्क्रीन दिखेगी जो पहले खुली थी. लॉक स्क्रीन पर सूचनाएं नहीं दिखेंगी. उन्हें देखने के लिए, ऊपर से नीचे की ओर स्वाइप करें."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"डिवाइस अनलॉक होने पर, वही स्क्रीन दिखेगी जो पहले खुली थी. लॉक स्क्रीन पर सूचनाएं नहीं दिखेंगी."</string>
+    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
+    <skip />
+    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
+    <skip />
+    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"अभी सेट अप करें"</string>
+    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"अभी सेट अप करें"</string>
 </resources>

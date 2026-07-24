@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"ការកត់ត្រា NFC លម្អិត​គឺសម្រាប់តែការអភិវឌ្ឍប៉ុណ្ណោះ។ ទិន្នន័យ NFC បន្ថែម​ត្រូវបានរួមបញ្ចូល​ក្នុងរបាយការណ៍អំពីបញ្ហា​ដែលអាចមានព័ត៌មានឯកជន។ ចាប់ផ្ដើមឧបករណ៍​របស់អ្នក​ឡើងវិញ ដើម្បីប្ដូរ​ការកំណត់នេះ។"</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"ចាប់ផ្ដើមឡើងវិញ"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"ផ្ទាំងអេក្រង់ខាងក្រៅ"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"ផ្ទាំង​អេក្រង់ដែលភ្ជាប់មក​ជាមួយ​ស្រាប់"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"ទស្សន៍ទ្រនិច​សកល"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"ផ្លាស់ទីម៉ៅស៍របស់អ្នករវាងផ្ទាំងអេក្រង់"</string>
@@ -1602,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"កូដ PIN មិន​ត្រូវគ្នាទេ"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{កូដ PIN ខុស។ អាចព្យាយាមបាន # ដងទៀត។}other{កូដ PIN ខុស។ អាច​ព្យាយាម​បាន # ដង​ទៀត។}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"បញ្ចូលកូដ PIN របស់ស៊ីមអ្នក"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"បញ្ចូលកូដ PIN នៃស៊ីមថ្មីរបស់អ្នក"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"បញ្ចូលកូដ PIN នៃស៊ីមថ្មីរបស់អ្នកឡើងវិញ"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"បញ្ចូលកូដ PIN នៃស៊ីមបច្ចុប្បន្នរបស់អ្នក"</string>
@@ -2540,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"អំពីការពង្រីក"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"ស្វែងយល់បន្ថែមអំពីការពង្រីក"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"ប្រភេទនៃ​ការពង្រីក"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"ពង្រីក​អេក្រង់ពេញ​របស់អ្នក តំបន់ជាក់លាក់ ឬប្ដូររវាង​ជម្រើសទាំងពីរ"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"អេក្រង់ពេញ"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"អេក្រង់ដោយផ្នែក"</string>
@@ -2871,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"ផែនទីគំរូ"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"អ៊ីមែលគំរូ"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"អរុណសួស្ដី! នេះគឺជា&lt;a href=&gt;ឯកសារដែលបានចែករំលែក&lt;/a&gt;សម្រាប់គម្រោង។ សូមពិនិត្យមើល&lt;font color=red&gt;កិច្ចការបន្ទាន់&lt;/font&gt;ដែលបានសម្គាល់ជាពណ៌ក្រហម និង&lt;font color=green&gt;កិច្ចការដែលបានបញ្ចប់&lt;/font&gt;ជាពណ៌បៃតង។"</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"មើលពណ៌ដើម"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"ខ្សោយពណ៌បៃតង ក្រហម-បៃតង"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ក្រហម-បៃតង (បញ្ហាងងឹតពណ៌បៃតង)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"ខ្សោយពណ៌ក្រហម ក្រហម-បៃតង"</string>
@@ -4099,8 +4120,8 @@
     <string name="notification_app_level_summarize_subtext" msgid="2064371198044287108">"ទទួលបានការសង្ខេបខ្លីៗអំពីសារវែងៗ"</string>
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"បច្ចុប្បន្ន កម្មវិធីដែលពាក់ព័ន្ធទាំងអស់កំពុងប្រើការសង្ខេបការជូនដំណឹង"</string>
     <string name="notification_intelligence_title" msgid="5107908098658839413">"ភាពឆ្លាតវៃក្នុងការជូនដំណឹង"</string>
-    <string name="notification_intelligence_summary" msgid="2166340448797352206">"ការសង្ខេប ឧបករណ៍រៀបចំ និងមុខងារ AI ផ្សេងទៀត"</string>
-    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"ការសង្ខេប ឧបករណ៍រៀបចំ និងមុខងារ AI ផ្សេងទៀត"</string>
+    <string name="notification_intelligence_summary" msgid="2166340448797352206">"ការសង្ខេប អ្នករៀបចំ និងមុខងារ AI ផ្សេងទៀត"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"ការសង្ខេប អ្នករៀបចំ និងមុខងារ AI ផ្សេងទៀត"</string>
     <string name="notification_intelligence_switch" msgid="5706026906607197337">"ប្រើភាពឆ្លាតវៃក្នុងការជូនដំណឹង"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"មុខងាររៀបចំការ​ជូនដំណឹង"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"ដាក់ជាក្រុម និងរំលេចការជូនដំណឹង"</string>
@@ -5133,6 +5154,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"ប្ដូរកាបូបលំនាំដើម"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"ចលនា, ផ្លូវ​កាត់"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"ទូទាត់ប្រាក់, ការទូទាត់ប្រាក់"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"ត្រឡប់​កាមេរ៉ា​ដើម្បីថត​សែលហ្វី"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"មុខងារ​រុករក"</string>
@@ -6597,14 +6624,9 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"បានបញ្ចូលការផ្សាយជាសំឡេង"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"ការផ្សាយជាសំឡេងបានឈប់"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"ការផ្សាយជាសំឡេងបានចប់"</string>
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"ជំនួយរហ័ស"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"ជំនួយរហ័សប្រើអ្វីដែលមាននៅលើអេក្រង់របស់អ្នក ការជូនដំណឹងរបស់អ្នក និងព័ត៌មានពីកម្មវិធីដែលអ្នកជ្រើសរើស ដើម្បីបង្ហាញការណែនាំដល់អ្នកនៅពេលសមស្រប។"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ប្រើជំនួយរហ័ស"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"ឧបករណ៍ត្រូវតែអាចប្រើជំនួយរហ័សបាន"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"មិនអាចប្រើជំនួយរហ័សនៅលើឧបករណ៍នេះបានទេ"</string>
 </resources>

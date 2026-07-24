@@ -220,7 +220,7 @@ public class SimProtectionModeViewModel extends AndroidViewModel {
         @Override
         public void onFailure(Throwable t) {
             Log.w(TAG, "Failure check PIN entries left: " + t.getMessage());
-            failFlow();
+            requestShowEnterCurrentPinDialog();
         }
     }
 

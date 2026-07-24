@@ -31,6 +31,7 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.preference.Preference;
 
 import com.android.settings.R;
+import com.android.settings.flags.Flags;
 import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.utils.ThreadUtils;
 
@@ -69,6 +70,10 @@ class SyncedState extends AudioStreamStateHandler {
                     TAG,
                     "preferenceClicked(): attempt to join broadcast id : "
                             + p.getAudioStreamBroadcastId());
+        }
+        if (Flags.enableLeAudioSharingDiscoveryFirst() && !controller.hasLeAudioDeviceConnected()) {
+            controller.showNoLeAudioDeviceDialog();
+            return true;
         }
         var source = p.getAudioStreamMetadata();
         if (source != null) {

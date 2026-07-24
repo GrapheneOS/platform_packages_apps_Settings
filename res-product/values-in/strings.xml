@@ -548,7 +548,7 @@
     <string name="data_usage_limit_dialog_mobile" product="default" msgid="4552449053646826676">"Ponsel akan menonaktifkan data seluler jika mencapai batas yang disetel.\n\nKarena penggunaan data ini diukur oleh ponsel dan mungkin berbeda dari perhitungan data oleh operator, sebaiknya setel batas secara berhati-hati."</string>
     <string name="data_usage_limit_dialog_mobile" product="desktop" msgid="407387299340649944">"Perangkat akan menonaktifkan data seluler jika mencapai batas yang disetel.\n\nKarena penggunaan data ini diukur oleh perangkat dan mungkin berbeda dari perhitungan data oleh operator, sebaiknya setel batas secara berhati-hati."</string>
     <string name="user_settings_footer_text" product="device" msgid="2791203606657204507">"Bagikan perangkat dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di perangkat Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
-    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Bagikan tablet dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di tablet Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
+    <string name="user_settings_footer_text" product="tablet" msgid="5802369292701845210">"Gunakan tablet bersama orang lain dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di tablet Anda, sehingga dapat menyesuaikan layar utama, akun, aplikasi, setelan, dan lainnya sendiri."</string>
     <string name="user_settings_footer_text" product="default" msgid="200224153696383918">"Bagikan ponsel dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di ponsel Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
     <string name="user_settings_footer_text" product="desktop" msgid="2791203606657204507">"Bagikan perangkat dengan menambahkan pengguna baru. Setiap pengguna memiliki ruang pribadi di perangkat Anda untuk layar utama kustom, akun, aplikasi, setelan, dan lainnya."</string>
     <string name="user_cannot_manage_message" product="tablet" msgid="5566619500245432179">"Hanya pemilik tablet yang dapat mengelola pengguna."</string>
@@ -820,4 +820,10 @@
     <string name="unrestricted_data_saver" product="desktop" msgid="5956878048531272717">"Data seluler tak terbatas dan Wi-Fi berkuota"</string>
     <string name="lockscreen_bypass_summary" product="default" msgid="5467133243288651427">"Setelah membuka kunci, langsung buka layar yang terakhir digunakan. Notifikasi tidak akan muncul di layar kunci. Geser layar dari atas ke bawah untuk melihat notifikasi."</string>
     <string name="lockscreen_bypass_summary" product="desktop" msgid="6179924222901803079">"Setelah membuka kunci, langsung buka layar yang terakhir digunakan. Notifikasi tidak akan ditampilkan di layar kunci."</string>
+    <!-- no translation found for user_add_user_message_long (101491891101180220) -->
+    <skip />
+    <!-- no translation found for user_add_user_message_short (4565227630786216440) -->
+    <skip />
+    <string name="user_add_user_button_done" product="desktop" msgid="4288771682387180576">"Siapkan sekarang"</string>
+    <string name="user_add_user_button_next" product="desktop" msgid="4342040361248882773">"Siapkan sekarang"</string>
 </resources>

@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Înregistrarea NFC detaliată este menită exclusiv pentru dezvoltare Datele NFC suplimentare sunt incluse în rapoartele de eroare, care pot conține informații private. Repornește dispozitivul ca să schimbi setarea."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Repornește"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Ecrane externe"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Ecran încorporat"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Cursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Mută mouse-ul între ecrane"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Protecția cardului SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Poți să-ți protejezi cardul SIM cu un PIN, astfel încât să nu poată fi folosit dacă este scos din acest dispozitiv"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"eSIM-ul nu poate fi eliminat de pe acest dispozitiv"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Când protejezi cardul SIM cu un PIN, acesta se va bloca atunci când repornești, revii la setările din fabrică sau scoți SIM-ul. În mod prestabilit, dispozitivul va debloca automat SIM-ul când deblochezi dispozitivul.\n\nPoți alege să deblochezi manual cardul SIM introducând un PIN. Protecția manuală este disponibilă și pentru eSIM-uri.\n\nApelarea de urgență este disponibilă chiar dacă SIM-ul este blocat."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Blochează cartela SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Schimbă codul PIN pentru SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Setează un nou PIN pentru cardul SIM"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Deblocare manuală"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Ai setat un PIN pentru SIM și îl introduci ca să-ți deblochezi cardul SIM"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Deblocare automată"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Treci la deblocarea automată?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Introdu codul PIN al cardului SIM pentru a continua."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Dispozitivul setează un PIN pentru SIM și deblochează cardul SIM când deblochezi dispozitivul"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Setează un nou cod PIN pentru SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Codul PIN pentru SIM trebuie să aibă între 4 și 8 cifre"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Codurile PIN nu corespund"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{Codul PIN este greșit. # încercare rămasă.}few{Codul PIN este greșit. # încercări rămase.}other{Codul PIN este greșit. # de încercări rămase.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Introdu codul PIN al cardului SIM"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Introdu noul cod PIN al cardului SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Reintrodu noul PIN al cardului SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Introdu codul PIN actual al cardului SIM"</string>
@@ -2543,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Despre mărire"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Află mai multe despre mărire"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Tip de mărire"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Mărește tot ecranul sau o anumită zonă ori comută între cele două opțiuni"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Ecran complet"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Ecran parțial"</string>
@@ -2973,10 +2992,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"dexteritate, abilități motorii, persoană în vârstă, artrită, leziuni de stres repetitiv, atac cerebral, tremor, scleroză multiplă, paralizie cerebrală, tremurat, mână"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"întârziere, dexteritate, persoană în vârstă"</string>
     <string name="print_settings" msgid="8519810615863882491">"Printare"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Printează"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"printează, printare, imprimantă"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Dezactivat"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{Un serviciu de printare activat}few{# servicii de printare activate}other{# de servicii de printare activate}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{O sarcină de printare}few{# sarcini de printare}other{# de sarcini de printare}}"</string>
@@ -3742,8 +3759,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Dispozitiv și accesorii"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Touchpad, tastatură, ecran, sunet, printare"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Luminozitate, culoare, temă întunecată, ecran de blocare, text"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Luminozitate, culoare, temă întunecată, ecran de blocare, text, atingere"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Luminozitate, culoare, temă întunecată, ecran de blocare, text, ecran conectat"</string>
@@ -4749,7 +4765,7 @@
     <string name="usb_control_device" msgid="527916783743021577">"Acest dispozitiv"</string>
     <string name="usb_switching" msgid="3654709188596609354">"Se comută…"</string>
     <string name="usb_switching_failed" msgid="5721262697715454137">"Nu s-a putut comuta"</string>
-    <string name="usb_summary_charging_only" msgid="678095599403565146">"Încărcarea acestui dispozitiv"</string>
+    <string name="usb_summary_charging_only" msgid="678095599403565146">"Încarcă acest dispozitiv"</string>
     <string name="usb_summary_power_only" msgid="4901734938857822887">"Se încarcă dispozitivul conectat"</string>
     <string name="usb_summary_file_transfers" msgid="5498487271972556431">"Transfer de fișiere"</string>
     <string name="usb_summary_tether" msgid="2554569836525075702">"Tethering prin USB"</string>
@@ -5139,6 +5155,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Schimbă portofelul prestabilit"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"gesturi, comandă rapidă"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"plată, plăți"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Întoarce camera foto pentru un selfie"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Mod de navigare"</string>
@@ -6588,46 +6610,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Sincronizarea contextului personal"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincronizează datele contextuale pentru servicii personalizate"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Codul difuzării: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Stream audio"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Atinge și ascultă Auracast pe căști intraauriculare LE Audio"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Nu există streamuri audio în apropiere"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Parolă"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Parolă incorectă"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Pentru a asculta un stream audio, mai întâi conectează un set de căști compatibil cu LE Audio la acest dispozitiv."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Anunț"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Difuzare de conținut media"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth este dezactivat"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Se ascultă <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Se ascultă"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Setările nu au putut fi deschise"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Eroare"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Streamul audio a fost adăugat"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Streamul audio s-a oprit"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Streamul audio s-a încheiat"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Asistență proactivă"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Asistența proactivă folosește conținutul de pe ecran, notificările și informațiile din aplicațiile pe care le alegi, astfel încât să primești sugestii la momentul potrivit."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Folosește Asistența proactivă"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Dispozitivul trebuie să accepte Asistența proactivă"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Asistența proactivă nu este disponibilă pe acest dispozitiv"</string>
 </resources>

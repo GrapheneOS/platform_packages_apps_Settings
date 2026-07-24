@@ -54,11 +54,14 @@ import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothLeAudioContentMetadata;
 import android.bluetooth.BluetoothLeBroadcastMetadata;
 import android.bluetooth.BluetoothLeBroadcastReceiveState;
+import android.bluetooth.BluetoothManager;
 import android.bluetooth.BluetoothProfile;
 import android.bluetooth.BluetoothStatusCodes;
 import android.content.ComponentName;
 import android.content.Context;
 import android.os.Looper;
+import android.platform.test.annotations.DisableFlags;
+import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
 import android.view.View;
 import android.view.accessibility.AccessibilityManager;
@@ -75,12 +78,12 @@ import com.android.settings.connecteddevice.audiosharing.audiostreams.AudioStrea
 import com.android.settings.connecteddevice.audiosharing.audiostreams.testshadows.ShadowAudioStreamScanHelper;
 import com.android.settings.connecteddevice.audiosharing.audiostreams.testshadows.ShadowAudioStreamsHelper;
 import com.android.settings.testutils.shadow.ShadowAlertDialogCompat;
-import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
 import com.android.settingslib.bluetooth.BluetoothEventManager;
 import com.android.settingslib.bluetooth.BluetoothLeBroadcastMetadataExt;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
+import com.android.settingslib.bluetooth.LocalBluetoothAdapter;
 import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.core.lifecycle.Lifecycle;
@@ -113,7 +116,6 @@ import java.util.Map;
                 ShadowAudioStreamScanHelper.class,
                 ShadowThreadUtils.class,
                 ShadowAlertDialogCompat.class,
-                ShadowBluetoothAdapter.class,
         })
 public class AudioStreamsProgressCategoryControllerTest {
     @Rule
@@ -134,6 +136,8 @@ public class AudioStreamsProgressCategoryControllerTest {
     private final Context mContext = spy(ApplicationProvider.getApplicationContext());
     @Mock
     private LocalBluetoothManager mLocalBtManager;
+    @Mock
+    private LocalBluetoothAdapter mLocalBluetoothAdapter;
     @Mock
     private BluetoothEventManager mBluetoothEventManager;
     @Mock
@@ -162,13 +166,6 @@ public class AudioStreamsProgressCategoryControllerTest {
     @Before
     public void setUp() {
         mContext.setTheme(androidx.appcompat.R.style.Theme_AppCompat);
-        ShadowBluetoothAdapter shadowBluetoothAdapter =
-                Shadow.extract(BluetoothAdapter.getDefaultAdapter());
-        shadowBluetoothAdapter.setEnabled(true);
-        shadowBluetoothAdapter.setIsLeAudioBroadcastSourceSupported(
-                BluetoothStatusCodes.FEATURE_SUPPORTED);
-        shadowBluetoothAdapter.setIsLeAudioBroadcastAssistantSupported(
-                BluetoothStatusCodes.FEATURE_SUPPORTED);
         ShadowAudioStreamsHelper.setUseMock(mAudioStreamsHelper);
         ShadowAudioStreamScanHelper.setUseMock(mAudioStreamScanHelper);
         when(mAudioStreamsHelper.getLeBroadcastAssistant()).thenReturn(mLeBroadcastAssistant);
@@ -176,6 +173,8 @@ public class AudioStreamsProgressCategoryControllerTest {
         mSetFlagsRule.disableFlags(FLAG_AUDIO_SHARING_HYSTERESIS_MODE_FIX);
 
         ShadowBluetoothUtils.sLocalBluetoothManager = mLocalBtManager;
+        when(mLocalBtManager.getBluetoothAdapter()).thenReturn(mLocalBluetoothAdapter);
+        when(mLocalBluetoothAdapter.isEnabled()).thenReturn(true);
         when(mLocalBtManager.getEventManager()).thenReturn(mBluetoothEventManager);
         when(mContext.getSystemService(AccessibilityManager.class)).thenReturn(
                 mAccessibilityManager);
@@ -239,6 +238,7 @@ public class AudioStreamsProgressCategoryControllerTest {
     }
 
     @Test
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
     public void testOnStart_initNoDevice_showDialog() {
         FragmentController.setupFragment(mFragment);
         mController.setFragment(mFragment);
@@ -275,6 +275,50 @@ public class AudioStreamsProgressCategoryControllerTest {
                 .isEqualTo(mContext.getString(R.string.audio_streams_dialog_no_le_device_button));
         assertThat(rightButton.hasOnClickListeners()).isTrue();
 
+        dialog.cancel();
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
+    public void testOnStart_initNoDevice_flagEnabled_startScanning() {
+        FragmentController.setupFragment(mFragment);
+        mController.setFragment(mFragment);
+        mController.displayPreference(mScreen);
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Under discovery-first flow, it starts scanning even when no device is connected.
+        verify(mAudioStreamScanHelper).startScanning();
+        verify(mPreference, times(2)).setVisible(true);
+
+        var dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
+        assertThat(dialog).isNull();
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
+    public void testOnStart_initNoDevice_flagEnabled_bluetoothOff_showDialog() {
+        // Turn Bluetooth OFF
+        when(mLocalBluetoothAdapter.isEnabled()).thenReturn(false);
+
+        FragmentController.setupFragment(mFragment);
+        mController.setFragment(mFragment);
+        mController.displayPreference(mScreen);
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Should not scan
+        verify(mAudioStreamScanHelper, never()).startScanning();
+
+        // Should show "No LE Device" dialog because Bluetooth is off
+        var dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
+        assertThat(dialog).isNotNull();
+        assertThat(dialog.isShowing()).isTrue();
+
+        TextView title = dialog.findViewById(R.id.dialog_title);
+        assertThat(title).isNotNull();
+        assertThat(title.getText().toString())
+                .isEqualTo(mContext.getString(R.string.audio_streams_dialog_no_le_device_title));
         dialog.cancel();
     }
 
@@ -616,6 +660,7 @@ public class AudioStreamsProgressCategoryControllerTest {
     }
 
     @Test
+    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
     public void testHandleSourceFound_sameIdWithSourceFromQrCode_updateMetadataAndState() {
         // Setup a device
         ShadowAudioStreamsHelper.setCachedBluetoothDeviceInSharingOrLeConnected(mDevice);
@@ -676,6 +721,42 @@ public class AudioStreamsProgressCategoryControllerTest {
         assertThat(newlyFoundSource.getAudioStreamMetadata().getBroadcastCode())
                 .isEqualTo(BROADCAST_CODE);
         assertThat(states.get(1)).isEqualTo(ADD_SOURCE_WAIT_FOR_RESPONSE_FROM_QR);
+    }
+
+    @Test
+    @EnableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
+    public void testOnStart_qrCode_flagEnabled_noDevice_showDialogImmediately() {
+        // Setup source from qr code with QR_CODE_BROADCAST_ID, BROADCAST_NAME_1 and BROADCAST_CODE.
+        var metadata =
+                BluetoothLeBroadcastMetadataExt.INSTANCE.convertToBroadcastMetadata(VALID_METADATA);
+        assertThat(metadata).isNotNull();
+        var metadataFromQrCode =
+                new BluetoothLeBroadcastMetadata.Builder(metadata)
+                        .setBroadcastId(QR_CODE_BROADCAST_ID)
+                        .setBroadcastName(BROADCAST_NAME_1)
+                        .setBroadcastCode(BROADCAST_CODE)
+                        .build();
+        mController.setSourceFromQrCode(metadataFromQrCode, SourceOriginForLogging.UNKNOWN);
+
+        // Handle the source from qr code in onStart
+        FragmentController.setupFragment(mFragment);
+        mController.setFragment(mFragment);
+        mController.displayPreference(mScreen);
+        mController.onStart(mLifecycleOwner);
+        shadowOf(Looper.getMainLooper()).idle();
+
+        // Verify "No LE Device" dialog is shown immediately on start (resume)
+        var dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
+        assertThat(dialog).isNotNull();
+        assertThat(dialog.isShowing()).isTrue();
+        TextView title = dialog.findViewById(R.id.dialog_title);
+        assertThat(title).isNotNull();
+        assertThat(title.getText().toString())
+                .isEqualTo(mContext.getString(R.string.audio_streams_dialog_no_le_device_title));
+        dialog.cancel();
+
+        // Verify no preference was added under WAIT_FOR_SYNC state
+        verify(mController, never()).moveToState(any(), any());
     }
 
     @Test

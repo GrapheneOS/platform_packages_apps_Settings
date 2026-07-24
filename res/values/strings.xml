@@ -3609,7 +3609,7 @@
     <!-- Title of the page that offers manual and automatic SIM protection  [CHAR LIMIT=60] -->
     <string name="sim_protection_title">SIM protection</string>
     <!-- Header of the SIM protection settings page.  [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_page_header">You can protect your SIM card with a PIN, so it can\u2019t be used if removed from this device</string>
+    <string name="sim_protection_page_header">You can protect your SIM by requiring a PIN to unlock it when it\u2019s removed from this device</string>
     <!-- Summary of the "Convert to eSim" preference in the SIM protection settings page  [CHAR LIMIT=80] -->
     <string name="convert_to_esim_summary">eSIM can\u2019t be removed from this device</string>
     <!-- Footer text for the SIM protection settings page  [CHAR LIMIT=NONE] -->
@@ -3687,11 +3687,11 @@
     <!-- Dialog for viewing the platform-managed PIN, text. [CHAR LIMIT=NONE] -->
     <string name="sim_view_platform_managed_pin_value">PIN: <xliff:g id="generated_sim_pin" example="1235">%1$s</xliff:g>\n\nDon\u2019t share this PIN with anyone.</string>
     <!-- Automatic SIM card lock protection screen, preference summary when nothing is set. [CHAR LIMIT=NONE] -->
-    <string name="sim_choose_protection_mode_title">Require PIN to use phone</string>
+    <string name="sim_choose_protection_mode_title">PIN not required to use SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is platform-managed. [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_mode_protected_by_platform">SIM PIN managed by Android</string>
+    <string name="sim_protection_mode_protected_by_platform">Unlock device to unlock SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when the SIM PIN is manually managed. [CHAR LIMIT=NONE] -->
-    <string name="sim_protection_mode_manually_managed">Require PIN to use phone</string>
+    <string name="sim_protection_mode_manually_managed">Enter PIN to unlock SIM</string>
     <!-- Automatic SIM card lock protection screen, preference summary when there is no lockscreen so the feature cannot be turned on. [CHAR LIMIT=NONE] -->
     <string name="sim_protection_mode_lskf_required">Lockscreen required for automatic SIM protection, manual only available now</string>
     <!-- Enrollment into automatic SIM PIN management dialog, title. [CHAR LIMIT=60] -->
@@ -8368,13 +8368,13 @@
     <!-- User (self) removal confirmation title [CHAR LIMIT=30] -->
     <string name="user_confirm_remove_self_title">Delete yourself?</string>
     <!-- User removal confirmation title [CHAR LIMIT=25] -->
-    <string name="user_confirm_remove_title">Delete this user?</string>
+    <string name="user_confirm_remove_title">Delete user?</string>
     <!-- Profile removal confirmation title [CHAR LIMIT=25] -->
     <string name="user_profile_confirm_remove_title">Remove this profile?</string>
     <!-- Work profile removal confirmation title [CHAR LIMIT=25] -->
     <string name="work_profile_confirm_remove_title">Remove work profile?</string>
     <!-- User removal confirmation message [CHAR LIMIT=none] -->
-    <string name="user_confirm_remove_message">All apps and data will be deleted.</string>
+    <string name="user_confirm_remove_message">All apps and data will be permanently deleted</string>
     <!-- Work profile removal confirmation message [CHAR LIMIT=none] -->
     <string name="work_profile_confirm_remove_message">All apps and data in this profile will be deleted if you continue.</string>
     <!-- Work profile removal confirmation message mentioning eSIM [CHAR LIMIT=none] -->
@@ -15072,7 +15072,7 @@
     <!-- Dialog title for device type info pairing screen [CHAR LIMIT = none] -->
     <string name="bluetooth_pairing_device_type_info_title">Select device type</string>
     <!-- Informational text explaining to the user to select the correct device type [CHAR LIMIT=none] -->
-    <string name="bluetooth_pairing_device_type_info_subtitle">Selecting the right device type helps this phone with auto connection logic</string>
+    <string name="bluetooth_pairing_device_type_info_subtitle">Selecting a device type helps route audio when multiple devices are connected</string>
 
     <!-- Developer Settings: Title for network bandwidth ingress rate limit [CHAR LIMIT=none] -->
     <string name="ingress_rate_limit_title">Network download rate limit</string>
@@ -16193,7 +16193,6 @@
     <!-- Manage Peripheral Customization end -->
 
     <!-- App Lock settings start -->
-    <!-- TODO(b/512919528): Finalize App Lock settings strings and remove translatable="false" tags -->
     <!-- Title for the App Lock entry point in Privacy settings and subpage header. [CHAR LIMIT=40] -->
     <string name="app_lock_page_title">App lock</string>
     <!-- Summary for the App Lock entry point in Privacy settings. [CHAR LIMIT=80] -->
@@ -16227,7 +16226,7 @@
     <!-- Intro text on the App Lock settings page explaining how to unlock apps when missing a screen lock. [CHAR LIMIT=NONE] -->
     <string name="app_lock_intro_auth_missing_lock">For your security, only you can access a locked app with your biometrics or screen lock</string>
     <!-- Footer text explaining the privacy behaviors and consequences of locking apps. [CHAR LIMIT=NONE] -->
-    <string name="app_lock_main_footer">&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you\'ve allowed to access locked apps will still be able to access its data&lt;/li&gt;&lt;/ul&gt;</string>
+    <string name="app_lock_main_footer">&lt;b&gt;About app lock&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;&lt;ul&gt;&lt;li&gt;Notification content will be hidden&lt;/li&gt;\n&lt;li&gt;Widgets and shortcuts will be removed&lt;/li&gt;\n&lt;li&gt;AI agents and services you’ve allowed to access locked apps will still be able to access their data&lt;/li&gt;&lt;/ul&gt;</string>
     <!-- Text for the help link about App Lock in the footer of the settings page. [CHAR LIMIT=NONE] -->
     <string name="app_lock_page_main_footer_learn_more">Learn more about app lock</string>
     <!-- Footer text explaining why the user might want to use private space. [CHAR LIMIT=NONE] -->

@@ -31,11 +31,7 @@ import android.bluetooth.BluetoothProfile;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
-import android.database.ContentObserver;
 import android.os.Bundle;
-import android.os.Handler;
-import android.os.Looper;
-import android.provider.Settings;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -70,7 +66,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.core.instrumentation.MetricsFeatureProvider;
-import com.android.settingslib.flags.Flags;
 import com.android.settingslib.utils.ThreadUtils;
 
 import java.util.Objects;
@@ -187,7 +182,6 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
     final BluetoothLeAudio.Callback mLeAudioCallback = new BluetoothLeAudio.Callback() {
         @Override
         public void onBroadcastToUnicastFallbackGroupChanged(int groupId) {
-            if (!Flags.adoptPrimaryGroupManagementApiV2()) return;
             Log.d(TAG, "onBroadcastToUnicastFallbackGroupChanged, group id = " + groupId);
             if (mBluetoothDeviceUpdater != null) {
                 mBluetoothDeviceUpdater.refreshPreference();
@@ -206,19 +200,6 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
 
         @Override
         public void onGroupStatusChanged(int i, int i1) {}
-    };
-
-    @VisibleForTesting
-    ContentObserver mSettingsObserver = new ContentObserver(new Handler(Looper.getMainLooper())) {
-        @Override
-        public void onChange(boolean selfChange) {
-            if (Flags.adoptPrimaryGroupManagementApiV2()) return;
-            // TODO: remove content observer once switch to API
-            Log.d(TAG, "onChange, primary group id has been changed, refresh list");
-            if (mBluetoothDeviceUpdater != null) {
-                mBluetoothDeviceUpdater.refreshPreference();
-            }
-        }
     };
 
     public AudioSharingDevicePreferenceController(Context context) {
@@ -254,8 +235,7 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
                     || mAssistant == null
                     || mDialogHandler == null
                     || mBluetoothDeviceUpdater == null
-                    || (Flags.adoptPrimaryGroupManagementApiV2() ? mLeAudio == null
-                    : mContentResolver == null)) {
+                    || mLeAudio == null) {
                 Log.d(TAG, "Skip onStart(), profile is not ready.");
                 return;
             }
@@ -263,19 +243,7 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
             mEventManager.registerCallback(this);
             mAssistant.registerServiceCallBack(mExecutor, mBroadcastAssistantCallback);
             mDialogHandler.registerCallbacks(mExecutor);
-            if (Flags.adoptPrimaryGroupManagementApiV2()) {
-                if (mLeAudio != null) { // To pass nullability pre-submit
-                    mLeAudio.registerCallback(mExecutor, mLeAudioCallback);
-                }
-            } else {
-                if (mContentResolver != null) { // To pass nullability pre-submit
-                    mContentResolver.registerContentObserver(
-                            Settings.Secure.getUriFor(
-                                    BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                            false,
-                            mSettingsObserver);
-                }
-            }
+            mLeAudio.registerCallback(mExecutor, mLeAudioCallback);
             mBluetoothDeviceUpdater.registerCallback();
             mBluetoothDeviceUpdater.refreshPreference();
             mIsAudioModeOngoingCall.set(isAudioModeOngoingCall(mContext));
@@ -297,8 +265,7 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
                     || mAssistant == null
                     || mDialogHandler == null
                     || mBluetoothDeviceUpdater == null
-                    || (Flags.adoptPrimaryGroupManagementApiV2() ? mLeAudio == null
-                    : mContentResolver == null)) {
+                    || mLeAudio == null) {
                 Log.d(TAG, "Skip onStop(), profile is not ready.");
                 return;
             }
@@ -306,15 +273,7 @@ public class AudioSharingDevicePreferenceController extends BasePreferenceContro
             mEventManager.unregisterCallback(this);
             mAssistant.unregisterServiceCallBack(mBroadcastAssistantCallback);
             mDialogHandler.unregisterCallbacks();
-            if (Flags.adoptPrimaryGroupManagementApiV2()) {
-                if (mLeAudio != null) { // To pass nullability pre-submit
-                    mLeAudio.unregisterCallback(mLeAudioCallback);
-                }
-            } else {
-                if (mContentResolver != null) { // To pass nullability pre-submit
-                    mContentResolver.unregisterContentObserver(mSettingsObserver);
-                }
-            }
+            mLeAudio.unregisterCallback(mLeAudioCallback);
             mBluetoothDeviceUpdater.unregisterCallback();
         });
     }

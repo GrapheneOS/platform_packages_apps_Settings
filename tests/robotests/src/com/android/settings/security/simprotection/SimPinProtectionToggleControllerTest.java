@@ -132,7 +132,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-
     public void isChecked_iccLockEnabled_manual() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -141,7 +140,6 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     }
 
     @Test
-
     public void isChecked_iccLockEnabled_platformManaged() {
         when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
         when(mAutoManagedSimPinHelper.isPinAutoManagedForSubscription(eq(SUBSCRIPTION_ID)))
@@ -268,6 +266,9 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
         mViewModel.handlePinEntered("1234");
         shadowOf(Looper.getMainLooper()).idle();
 
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
+        mController.updateState(mSimPinTogglePreference);
+
         assertThat(mSimPinTogglePreference.isChecked()).isTrue();
         assertThat(mSimPinTogglePreference.getSummary().toString())
                 .isEqualTo(
@@ -324,6 +325,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     @Test
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_unenrollFromManualEnrollment_correctPin() {
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
         configureControllerForUiTest(mController, mViewModel, true, false);
 
         when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(false), anyInt()))
@@ -333,6 +335,9 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
 
         mViewModel.handlePinEntered("1234");
         shadowOf(Looper.getMainLooper()).idle();
+
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(false);
+        mController.updateState(mSimPinTogglePreference);
 
         assertThat(mSimPinTogglePreference.isChecked()).isFalse();
         assertThat(mSimPinTogglePreference.getSummary().toString())
@@ -344,6 +349,7 @@ public class SimPinProtectionToggleControllerTest extends BaseSimProtectionContr
     @Test
     @DisableFlags(FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onPinEntered_unenrollFromManualEnrollment_failure_setsFailureString() {
+        when(mAutoManagedSimPinHelper.isIccLockEnabled(eq(SUBSCRIPTION_ID))).thenReturn(true);
         configureControllerForUiTest(mController, mViewModel, true, false);
 
         when(mAutoManagedSimPinHelper.setIccLockState(eq("1234"), eq(false), anyInt()))

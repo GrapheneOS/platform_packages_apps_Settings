@@ -36,7 +36,6 @@
         android:id="@+id/bluetooth_pairing_device_info_dialog_subtitle"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:gravity="center"
         android:layout_marginTop="@dimen/bluetooth_dialog_padding"
         android:layout_marginStart="@dimen/bluetooth_pairing_padding"
         android:layout_marginEnd="@dimen/bluetooth_pairing_padding"
