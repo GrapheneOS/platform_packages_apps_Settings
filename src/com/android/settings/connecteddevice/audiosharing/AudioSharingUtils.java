@@ -46,7 +46,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.bluetooth.VolumeControlProfile;
-import com.android.settingslib.flags.Flags;
 
 import com.google.common.collect.ImmutableList;
 
@@ -360,11 +359,9 @@ public class AudioSharingUtils {
         if (assistant == null || !assistant.isProfileReady()) {
             return false;
         }
-        if (Flags.adoptPrimaryGroupManagementApiV2()) {
-            LeAudioProfile leAudio = profileManager.getLeAudioProfile();
-            if (leAudio == null || !leAudio.isProfileReady()) {
-                return false;
-            }
+        LeAudioProfile leAudio = profileManager.getLeAudioProfile();
+        if (leAudio == null || !leAudio.isProfileReady()) {
+            return false;
         }
         VolumeControlProfile vc = profileManager.getVolumeControlProfile();
         return vc != null && vc.isProfileReady();

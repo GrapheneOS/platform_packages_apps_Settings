@@ -24,7 +24,6 @@ import static com.google.common.truth.Truth.assertThat;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyInt;
 import static org.mockito.ArgumentMatchers.eq;
-import static org.mockito.Mockito.mock;
 import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
@@ -42,13 +41,11 @@ import android.bluetooth.BluetoothProfile;
 import android.bluetooth.BluetoothStatusCodes;
 import android.content.ContentResolver;
 import android.content.Context;
-import android.database.ContentObserver;
 import android.media.AudioManager;
 import android.os.Looper;
 import android.platform.test.annotations.DisableFlags;
 import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
-import android.provider.Settings;
 import android.util.Pair;
 import android.view.View;
 import android.widget.CheckedTextView;
@@ -69,7 +66,6 @@ import com.android.settings.testutils.shadow.ShadowBluetoothAdapter;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
 import com.android.settings.testutils.shadow.ShadowThreadUtils;
 import com.android.settingslib.bluetooth.BluetoothEventManager;
-import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
 import com.android.settingslib.bluetooth.LeAudioProfile;
@@ -95,10 +91,8 @@ import org.mockito.Spy;
 import org.mockito.junit.MockitoJUnit;
 import org.mockito.junit.MockitoRule;
 import org.robolectric.RobolectricTestRunner;
-import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 import org.robolectric.shadow.api.Shadow;
-import org.robolectric.shadows.ShadowListView;
 import org.robolectric.shadows.androidx.fragment.FragmentController;
 
 import java.util.ArrayList;
@@ -143,7 +137,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     @Mock private ContentResolver mContentResolver;
     @Mock private AudioManager mAudioManager;
     private AudioSharingCallAudioPreferenceController mController;
-    @Spy private ContentObserver mContentObserver;
     private ShadowBluetoothAdapter mShadowBluetoothAdapter;
     private FakeFeatureFactory mFeatureFactory;
     private Lifecycle mLifecycle;
@@ -205,7 +198,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
         when(mCacheManager.findDevice(mDevice3)).thenReturn(mCachedDevice3);
         mController = new AudioSharingCallAudioPreferenceController(mContext);
         mController.init(null);
-        mContentObserver = mController.getSettingsObserver();
         mPreference = new Preference(mContext);
         when(mScreen.findPreference(PREF_KEY)).thenReturn(mPreference);
     }
@@ -222,12 +214,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     public void onStart_flagOff_doNothing() {
         mController.onStart(mLifecycleOwner);
         verify(mBtEventManager, never()).registerCallback(mController);
-        verify(mContentResolver, never())
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
         verify(mLeaProfile, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
         verify(mAssistant, never())
                 .registerServiceCallBack(any(), any(BluetoothLeBroadcastAssistant.Callback.class));
@@ -235,35 +221,9 @@ public class AudioSharingCallAudioPreferenceControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onStart_flagOn_registerCallbackIncludingContentObserver() {
+    public void onStart_flagOn_registerCallbacks() {
         mController.onStart(mLifecycleOwner);
         verify(mBtEventManager).registerCallback(mController);
-        verify(mContentResolver)
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
-        verify(mLeaProfile, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
-        verify(mAssistant)
-                .registerServiceCallBack(any(), any(BluetoothLeBroadcastAssistant.Callback.class));
-    }
-
-    @Test
-    @EnableFlags({
-        Flags.FLAG_ENABLE_LE_AUDIO_SHARING,
-        Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2
-    })
-    public void onStart_flagOn_registerCallbackIncludingLeaProfile() {
-        mController.onStart(mLifecycleOwner);
-        verify(mBtEventManager).registerCallback(mController);
-        verify(mContentResolver, never())
-                .registerContentObserver(
-                        Settings.Secure.getUriFor(
-                                BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                        false,
-                        mContentObserver);
         verify(mLeaProfile).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
         verify(mAssistant)
                 .registerServiceCallBack(any(), any(BluetoothLeBroadcastAssistant.Callback.class));
@@ -275,7 +235,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
         mController.setCallbacksRegistered(true);
         mController.onStop(mLifecycleOwner);
         verify(mBtEventManager, never()).unregisterCallback(mController);
-        verify(mContentResolver, never()).unregisterContentObserver(mContentObserver);
         verify(mLeaProfile, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
         verify(mAssistant, never())
                 .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
@@ -287,7 +246,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
         mController.setCallbacksRegistered(false);
         mController.onStop(mLifecycleOwner);
         verify(mBtEventManager, never()).unregisterCallback(mController);
-        verify(mContentResolver, never()).unregisterContentObserver(mContentObserver);
         verify(mLeaProfile, never()).registerCallback(any(), any(BluetoothLeAudio.Callback.class));
         verify(mAssistant, never())
                 .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
@@ -295,27 +253,10 @@ public class AudioSharingCallAudioPreferenceControllerTest {
 
     @Test
     @EnableFlags(Flags.FLAG_ENABLE_LE_AUDIO_SHARING)
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onStop_flagOn_registered_unregisterCallbackIncludingContentObserver() {
+    public void onStop_flagOn_registered_unregisterCallbacks() {
         mController.setCallbacksRegistered(true);
         mController.onStop(mLifecycleOwner);
         verify(mBtEventManager).unregisterCallback(mController);
-        verify(mContentResolver).unregisterContentObserver(mContentObserver);
-        verify(mLeaProfile, never()).unregisterCallback(any(BluetoothLeAudio.Callback.class));
-        verify(mAssistant)
-                .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
-    }
-
-    @Test
-    @EnableFlags({
-        Flags.FLAG_ENABLE_LE_AUDIO_SHARING,
-        Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2
-    })
-    public void onStop_flagOn_registered_unregisterCallbackIncludingLeaProfile() {
-        mController.setCallbacksRegistered(true);
-        mController.onStop(mLifecycleOwner);
-        verify(mBtEventManager).unregisterCallback(mController);
-        verify(mContentResolver, never()).unregisterContentObserver(mContentObserver);
         verify(mLeaProfile).unregisterCallback(any(BluetoothLeAudio.Callback.class));
         verify(mAssistant)
                 .unregisterServiceCallBack(any(BluetoothLeBroadcastAssistant.Callback.class));
@@ -386,7 +327,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onProfileConnectionStateChanged_adoptApi_noDeviceInSharing_updateSummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID1);
         when(mBroadcast.isEnabled(any())).thenReturn(true);
@@ -404,7 +344,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onFallbackDeviceChanged_adoptApi_updateSummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID1);
         when(mBroadcast.isEnabled(any())).thenReturn(true);
@@ -424,7 +363,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onActiveDeviceChanged_adoptApi_updateSummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup())
                 .thenReturn(BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
@@ -445,7 +383,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void displayPreference_adoptApi_fallbackDeviceInSharing_showCorrectSummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID1);
         when(mCachedDevice3.isActiveDevice(BluetoothProfile.LE_AUDIO)).thenReturn(true);
@@ -462,7 +399,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void displayPreference_adoptApi_activeDeviceInSharing_showCorrectSummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID2);
         when(mCachedDevice1.isActiveDevice(BluetoothProfile.LE_AUDIO)).thenReturn(true);
@@ -478,7 +414,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void displayPreference_adoptApi_noFallbackDeviceOrActiveInSharing_showEmptySummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID2);
         when(mBroadcast.isEnabled(any())).thenReturn(true);
@@ -490,7 +425,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void displayPreference_adoptApi_noFallbackOrActiveDevice_showEmptySummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup())
                 .thenReturn(BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
@@ -502,7 +436,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void displayPreference_adoptApi_clickToShowCorrectDialog() {
         AlertDialog latestAlertDialog = ShadowAlertDialogCompat.getLatestAlertDialog();
         if (latestAlertDialog != null) {
@@ -540,8 +473,7 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void testBluetoothLeBroadcastAssistantCallbacks_adoptApi_updateSummary() {
+    public void testBluetoothLeBroadcastAssistantCallbacks_updateSummary() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup())
                 .thenReturn(BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
         when(mBroadcast.isEnabled(any())).thenReturn(true);
@@ -564,8 +496,7 @@ public class AudioSharingCallAudioPreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void testBluetoothLeBroadcastAssistantCallbacks_adoptApi_doNothing() {
+    public void testBluetoothLeBroadcastAssistantCallbacks_doNothing() {
         when(mLeaProfile.getBroadcastToUnicastFallbackGroup())
                 .thenReturn(BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
         when(mBroadcast.isEnabled(any())).thenReturn(true);
@@ -599,241 +530,6 @@ public class AudioSharingCallAudioPreferenceControllerTest {
 
         // Above callbacks won't update summary.
         assertThat(mPreference.getSummary().toString()).isEmpty();
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onProfileConnectionStateChanged_noDeviceInSharing_updateSummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        mPreference.setSummary("test");
-
-        mController.onProfileConnectionStateChanged(
-                mCachedDevice1,
-                BluetoothAdapter.STATE_DISCONNECTED,
-                BluetoothProfile.LE_AUDIO_BROADCAST_ASSISTANT);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString()).isEmpty();
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onFallbackDeviceChanged_updateSummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(mDevice1));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        mPreference.setSummary("test");
-
-        mContentObserver.onChange(true);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString())
-                .isEqualTo(
-                        mContext.getString(
-                                R.string.audio_sharing_call_audio_description, TEST_DEVICE_NAME1));
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onActiveDeviceChanged_updateSummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
-        when(mCachedDevice1.isActiveDevice(BluetoothProfile.LE_AUDIO)).thenReturn(true);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(mDevice1));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        mPreference.setSummary("test");
-
-        mController.onActiveDeviceChanged(mCachedDevice1, BluetoothProfile.LE_AUDIO);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString())
-                .isEqualTo(
-                        mContext.getString(
-                                R.string.audio_sharing_call_audio_description, TEST_DEVICE_NAME1));
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void displayPreference_fallbackDeviceInSharing_showCorrectSummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        when(mCachedDevice3.isActiveDevice(BluetoothProfile.LE_AUDIO)).thenReturn(true);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices())
-                .thenReturn(ImmutableList.of(mDevice1, mDevice2, mDevice3));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString())
-                .isEqualTo(
-                        mContext.getString(
-                                R.string.audio_sharing_call_audio_description, TEST_DEVICE_NAME1));
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void displayPreference_activeDeviceInSharing_showCorrectSummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID2);
-        when(mCachedDevice1.isActiveDevice(BluetoothProfile.LE_AUDIO)).thenReturn(true);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(mDevice1, mDevice2));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString())
-                .isEqualTo(
-                        mContext.getString(
-                                R.string.audio_sharing_call_audio_description, TEST_DEVICE_NAME1));
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void displayPreference_noFallbackDeviceOrActiveInSharing_showEmptySummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID2);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(mDevice1, mDevice2));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString()).isEmpty();
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void displayPreference_noFallbackOrActiveDevice_showEmptySummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString()).isEmpty();
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void displayPreference_clickToShowCorrectDialog() {
-        AlertDialog latestAlertDialog = ShadowAlertDialogCompat.getLatestAlertDialog();
-        if (latestAlertDialog != null) {
-            latestAlertDialog.dismiss();
-            ShadowAlertDialogCompat.reset();
-        }
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        mShadowBluetoothAdapter.setMostRecentlyConnectedDevices(
-                List.of(mDevice1, mDevice2, mDevice3));
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices())
-                .thenReturn(ImmutableList.of(mDevice1, mDevice2, mDevice3));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.init(mParentFragment);
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        mPreference.performClick();
-        shadowOf(Looper.getMainLooper()).idle();
-        AlertDialog dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
-        assertThat(dialog.isShowing()).isTrue();
-        assertThat(dialog.getListView().getCount()).isEqualTo(2);
-        ShadowListView listView = Shadows.shadowOf(dialog.getListView());
-        View view1 = listView.findItemContainingText(TEST_DEVICE_NAME1);
-        assertThat(view1).isNotNull();
-        assertThat(view1 instanceof CheckedTextView).isTrue();
-        assertThat(((CheckedTextView) view1).isChecked()).isTrue();
-        View view2 = listView.findItemContainingText(TEST_DEVICE_NAME2);
-        assertThat(view2).isNotNull();
-        assertThat(view2 instanceof CheckedTextView).isTrue();
-        assertThat(((CheckedTextView) view2).isChecked()).isFalse();
-
-        verify(mFeatureFactory.metricsFeatureProvider)
-                .visible(
-                        /* context= */ eq(null),
-                        /* source= */ anyInt(),
-                        eq(SettingsEnums.DIALOG_AUDIO_SHARING_CALL_AUDIO),
-                        /* latency= */ anyInt());
-
-        LeAudioProfile leAudioProfile = mock(LeAudioProfile.class);
-        when(mBtProfileManager.getLeAudioProfile()).thenReturn(leAudioProfile);
-
-        // Perform click to switch call audio device with API
-        int index = listView.findIndexOfItemContainingText(TEST_DEVICE_NAME2);
-        listView.performItemClick(index);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(((CheckedTextView) view1).isChecked()).isFalse();
-        assertThat(((CheckedTextView) view2).isChecked()).isTrue();
-        verify(mCachedDevice1, never()).setActive();
-        verify(leAudioProfile).setBroadcastToUnicastFallbackGroup(TEST_DEVICE_GROUP_ID2);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void displayPreference_clickDuringOngoingCall_setsFallbackAndActiveDevice() {
-        AlertDialog latestAlertDialog = ShadowAlertDialogCompat.getLatestAlertDialog();
-        if (latestAlertDialog != null) {
-            latestAlertDialog.dismiss();
-            ShadowAlertDialogCompat.reset();
-        }
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        mShadowBluetoothAdapter.setMostRecentlyConnectedDevices(
-                List.of(mDevice1, mDevice2, mDevice3));
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices())
-                .thenReturn(ImmutableList.of(mDevice1, mDevice2, mDevice3));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.init(mParentFragment);
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-
-        // Simulate an ongoing call
-        when(mAudioManager.getMode()).thenReturn(AudioManager.MODE_IN_CALL);
-        mController.onAudioModeChanged();
-
-        mPreference.performClick();
-        shadowOf(Looper.getMainLooper()).idle();
-        AlertDialog dialog = ShadowAlertDialogCompat.getLatestAlertDialog();
-        assertThat(dialog.isShowing()).isTrue();
-        ShadowListView listView = Shadows.shadowOf(dialog.getListView());
-
-        LeAudioProfile leAudioProfile = mock(LeAudioProfile.class);
-        when(mBtProfileManager.getLeAudioProfile()).thenReturn(leAudioProfile);
-
-        // Perform click to switch call audio device
-        int index = listView.findIndexOfItemContainingText(TEST_DEVICE_NAME2);
-        listView.performItemClick(index);
-        shadowOf(Looper.getMainLooper()).idle();
-
-        // Verify that both fallback group is set and the device is set to active
-        verify(leAudioProfile).setBroadcastToUnicastFallbackGroup(TEST_DEVICE_GROUP_ID2);
-        verify(mCachedDevice3).setActive();
     }
 
     @Test
@@ -904,75 +600,5 @@ public class AudioSharingCallAudioPreferenceControllerTest {
                         eventData.toString());
     }
 
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void testBluetoothLeBroadcastAssistantCallbacks_updateSummary() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString()).isEmpty();
 
-        // onSourceAdded will update summary
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(mDevice1));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.mBroadcastAssistantCallback.onSourceAdded(
-                mDevice1, /* sourceId= */ 1, /* reason= */ 1);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString())
-                .isEqualTo(
-                        mContext.getString(
-                                R.string.audio_sharing_call_audio_description, TEST_DEVICE_NAME1));
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void testBluetoothLeBroadcastAssistantCallbacks_doNothing() {
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                BluetoothCsipSetCoordinator.GROUP_ID_INVALID);
-        when(mBroadcast.isEnabled(any())).thenReturn(true);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of());
-        mController.displayPreference(mScreen);
-        shadowOf(Looper.getMainLooper()).idle();
-        assertThat(mPreference.getSummary().toString()).isEmpty();
-
-        Settings.Secure.putInt(
-                mContentResolver,
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID1);
-        when(mAssistant.getAllConnectedDevices()).thenReturn(ImmutableList.of(mDevice1));
-        when(mAssistant.getAllSources(any())).thenReturn(ImmutableList.of(mState));
-        mController.mBroadcastAssistantCallback.onSearchStarted(/* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSearchStartFailed(/* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSearchStopped(/* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSearchStopFailed(/* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSourceAddFailed(
-                mDevice1, mSource, /* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSourceRemoved(
-                mDevice1, /* sourceId= */ 1, /* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSourceRemoveFailed(
-                mDevice1, /* sourceId= */ 1, /* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSourceModified(
-                mDevice1, /* sourceId= */ 1, /* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSourceModifyFailed(
-                mDevice1, /* sourceId= */ 1, /* reason= */ 1);
-        mController.mBroadcastAssistantCallback.onSourceFound(mSource);
-        mController.mBroadcastAssistantCallback.onSourceLost(/* broadcastId= */ 1);
-        shadowOf(Looper.getMainLooper()).idle();
-        mController.mBroadcastAssistantCallback.onReceiveStateChanged(
-                mDevice1, /* sourceId= */ 1, mState);
-
-        // Above callbacks won't update summary.
-        assertThat(mPreference.getSummary().toString()).isEmpty();
-    }
 }

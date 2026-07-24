@@ -27,11 +27,7 @@ import android.bluetooth.BluetoothLeBroadcastReceiveState;
 import android.bluetooth.BluetoothVolumeControl;
 import android.content.ContentResolver;
 import android.content.Context;
-import android.database.ContentObserver;
 import android.media.AudioManager;
-import android.os.Handler;
-import android.os.Looper;
-import android.provider.Settings;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -53,7 +49,6 @@ import com.android.settingslib.bluetooth.LocalBluetoothLeBroadcastAssistant;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.bluetooth.VolumeControlProfile;
-import com.android.settingslib.flags.Flags;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
@@ -75,7 +70,6 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
     @Nullable private final ContentResolver mContentResolver;
     @Nullable private BluetoothDeviceUpdater mBluetoothDeviceUpdater;
     private final Executor mExecutor;
-    private final ContentObserver mSettingsObserver;
     @Nullable private PreferenceGroup mPreferenceGroup;
     private CopyOnWriteArraySet<Preference> mVolumePreferences =
             new CopyOnWriteArraySet<>();
@@ -182,7 +176,6 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
     final BluetoothLeAudio.Callback mLeAudioCallback = new BluetoothLeAudio.Callback() {
         @Override
         public void onBroadcastToUnicastFallbackGroupChanged(int groupId) {
-            if (!Flags.adoptPrimaryGroupManagementApiV2()) return;
             Log.d(TAG, "onBroadcastToUnicastFallbackGroupChanged, group id = " + groupId);
             for (Preference preference : mVolumePreferences) {
                 int order = getPreferenceOrderForDevice(getCachedDevice(preference));
@@ -216,25 +209,6 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
         mVolumeControl = mProfileManager == null ? null : mProfileManager.getVolumeControlProfile();
         mExecutor = Executors.newSingleThreadExecutor();
         mContentResolver = context.getContentResolver();
-        mSettingsObserver = new SettingsObserver();
-    }
-
-    private class SettingsObserver extends ContentObserver {
-        SettingsObserver() {
-            super(new Handler(Looper.getMainLooper()));
-        }
-
-        @Override
-        public void onChange(boolean selfChange) {
-            if (Flags.adoptPrimaryGroupManagementApiV2()) return;
-            // TODO: remove content observer once switch to API
-            Log.d(TAG, "onChange, fallback device group id has been changed");
-            for (Preference preference : mVolumePreferences) {
-                int order = getPreferenceOrderForDevice(getCachedDevice(preference));
-                Log.d(TAG, "onChange: set order to " + order + " for " + preference);
-                AudioSharingUtils.postOnMainThread(mContext, () -> preference.setOrder(order));
-            }
-        }
     }
 
     @Override
@@ -380,11 +354,6 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
         mPreference = group;
     }
 
-    @VisibleForTesting
-    ContentObserver getSettingsObserver() {
-        return mSettingsObserver;
-    }
-
     private void registerCallbacks() {
         if (!isAvailable()) {
             Log.d(TAG, "Skip registerCallbacks(). Feature is not available.");
@@ -393,8 +362,7 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
         if (mAssistant == null
                 || mVolumeControl == null
                 || mBluetoothDeviceUpdater == null
-                || (Flags.adoptPrimaryGroupManagementApiV2() ? mLeAudio == null
-                : mContentResolver == null)
+                || mLeAudio == null
                 || !AudioSharingUtils.isAudioSharingProfileReady(mProfileManager)) {
             Log.d(TAG, "Skip registerCallbacks(). Profile is not ready.");
             return;
@@ -405,19 +373,7 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
             mVolumeControl.registerCallback(mExecutor, mVolumeControlCallback);
             mBluetoothDeviceUpdater.registerCallback();
             mBluetoothDeviceUpdater.refreshPreference();
-            if (Flags.adoptPrimaryGroupManagementApiV2()) {
-                if (mLeAudio != null) { // To pass nullability pre-submit
-                    mLeAudio.registerCallback(mExecutor, mLeAudioCallback);
-                }
-            } else {
-                if (mContentResolver != null) { // To pass nullability pre-submit
-                    mContentResolver.registerContentObserver(
-                            Settings.Secure.getUriFor(
-                                    BluetoothUtils.getPrimaryGroupIdUriForBroadcast()),
-                            false,
-                            mSettingsObserver);
-                }
-            }
+            mLeAudio.registerCallback(mExecutor, mLeAudioCallback);
             mCallbacksRegistered.set(true);
         }
     }
@@ -430,8 +386,7 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
         if (mAssistant == null
                 || mVolumeControl == null
                 || mBluetoothDeviceUpdater == null
-                || (Flags.adoptPrimaryGroupManagementApiV2() ? mLeAudio == null
-                : mContentResolver == null)
+                || mLeAudio == null
                 || !AudioSharingUtils.isAudioSharingProfileReady(mProfileManager)) {
             Log.d(TAG, "Skip unregisterCallbacks(). Profile is not ready.");
             return;
@@ -441,15 +396,7 @@ public class AudioSharingDeviceVolumeGroupController extends AudioSharingBasePre
             mAssistant.unregisterServiceCallBack(mBroadcastAssistantCallback);
             mVolumeControl.unregisterCallback(mVolumeControlCallback);
             mBluetoothDeviceUpdater.unregisterCallback();
-            if (Flags.adoptPrimaryGroupManagementApiV2()) {
-                if (mLeAudio != null) { // To pass nullability pre-submit
-                    mLeAudio.unregisterCallback(mLeAudioCallback);
-                }
-            } else {
-                if (mContentResolver != null) { // To pass nullability pre-submit
-                    mContentResolver.unregisterContentObserver(mSettingsObserver);
-                }
-            }
+            mLeAudio.unregisterCallback(mLeAudioCallback);
             mValueMap.clear();
             mCallbacksRegistered.set(false);
         }

@@ -35,10 +35,7 @@ import android.bluetooth.BluetoothDevice;
 import android.content.Context;
 import android.media.AudioManager;
 import android.os.Looper;
-import android.platform.test.annotations.DisableFlags;
-import android.platform.test.annotations.EnableFlags;
 import android.platform.test.flag.junit.SetFlagsRule;
-import android.provider.Settings;
 import android.widget.SeekBar;
 
 import androidx.test.core.app.ApplicationProvider;
@@ -47,14 +44,12 @@ import com.android.settings.R;
 import com.android.settings.bluetooth.Utils;
 import com.android.settings.testutils.FakeFeatureFactory;
 import com.android.settings.testutils.shadow.ShadowBluetoothUtils;
-import com.android.settingslib.bluetooth.BluetoothUtils;
 import com.android.settingslib.bluetooth.CachedBluetoothDevice;
 import com.android.settingslib.bluetooth.CachedBluetoothDeviceManager;
 import com.android.settingslib.bluetooth.LeAudioProfile;
 import com.android.settingslib.bluetooth.LocalBluetoothManager;
 import com.android.settingslib.bluetooth.LocalBluetoothProfileManager;
 import com.android.settingslib.bluetooth.VolumeControlProfile;
-import com.android.settingslib.flags.Flags;
 
 import com.google.common.collect.ImmutableList;
 
@@ -201,7 +196,6 @@ public class AudioSharingDeviceVolumePreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onStopTrackingTouch_adoptApi_fallbackDevice_setDeviceVolume() {
         when(mLeAudioProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID);
         mPreference.onStopTrackingTouch(mSeekBar);
@@ -219,7 +213,6 @@ public class AudioSharingDeviceVolumePreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onProgressChanged_adoptApi_fallbackDevice_fromUserNotInTouch_setDeviceVolume() {
         when(mLeAudioProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID);
         mPreference.onProgressChanged(mSeekBar, TEST_VOLUME_VALUE, /* fromUser= */ true);
@@ -237,7 +230,6 @@ public class AudioSharingDeviceVolumePreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onProgressChanged_adoptApi_fallbackDevice_fromUserInTouch_doNothing() {
         when(mLeAudioProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID);
         mPreference.onStartTrackingTouch(mSeekBar);
@@ -255,7 +247,6 @@ public class AudioSharingDeviceVolumePreferenceTest {
     }
 
     @Test
-    @EnableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
     public void onProgressChanged_adoptApi_fallbackDevice_notFromUserNotInTouch_doNothing() {
         when(mLeAudioProfile.getBroadcastToUnicastFallbackGroup()).thenReturn(TEST_DEVICE_GROUP_ID);
         mPreference.onProgressChanged(mSeekBar, TEST_VOLUME_VALUE, /* fromUser= */ false);
@@ -271,88 +262,6 @@ public class AudioSharingDeviceVolumePreferenceTest {
                         anyInt());
     }
 
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onStopTrackingTouch_fallbackDevice_setDeviceVolume() {
-        Settings.Secure.putInt(
-                mContext.getContentResolver(),
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID);
-        mPreference.onStopTrackingTouch(mSeekBar);
-
-        verifyNoInteractions(mVolumeControl);
-        verify(mAudioManager)
-                .setStreamVolume(AudioManager.STREAM_MUSIC, TEST_MAX_STREAM_VALUE, /* flags= */ 0);
-        verify(mFeatureFactory.metricsFeatureProvider)
-                .action(
-                        SettingsEnums.PAGE_UNKNOWN,
-                        SettingsEnums.ACTION_AUDIO_SHARING_CHANGE_MEDIA_DEVICE_VOLUME,
-                        SettingsEnums.PAGE_UNKNOWN,
-                        String.valueOf(METRIC_KEY_DEVICE_IS_PRIMARY.getId()),
-                        /* isPrimary */ 1);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onProgressChanged_fallbackDevice_fromUserNotInTouch_setDeviceVolume() {
-        Settings.Secure.putInt(
-                mContext.getContentResolver(),
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID);
-        mPreference.onProgressChanged(mSeekBar, TEST_VOLUME_VALUE, /* fromUser= */ true);
-
-        verifyNoInteractions(mVolumeControl);
-        verify(mAudioManager)
-                .setStreamVolume(AudioManager.STREAM_MUSIC, TEST_MAX_STREAM_VALUE, /* flags= */ 0);
-        verify(mFeatureFactory.metricsFeatureProvider)
-                .action(
-                        SettingsEnums.PAGE_UNKNOWN,
-                        SettingsEnums.ACTION_AUDIO_SHARING_CHANGE_MEDIA_DEVICE_VOLUME,
-                        SettingsEnums.PAGE_UNKNOWN,
-                        String.valueOf(METRIC_KEY_DEVICE_IS_PRIMARY.getId()),
-                        /* isPrimary */ 1);
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onProgressChanged_fallbackDevice_fromUserInTouch_doNothing() {
-        Settings.Secure.putInt(
-                mContext.getContentResolver(),
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID);
-        mPreference.onStartTrackingTouch(mSeekBar);
-        mPreference.onProgressChanged(mSeekBar, TEST_VOLUME_VALUE, /* fromUser= */ true);
-
-        verifyNoInteractions(mVolumeControl);
-        verifyNoInteractions(mAudioManager);
-        verify(mFeatureFactory.metricsFeatureProvider, never())
-                .action(
-                        eq(SettingsEnums.PAGE_UNKNOWN),
-                        eq(SettingsEnums.ACTION_AUDIO_SHARING_CHANGE_MEDIA_DEVICE_VOLUME),
-                        eq(SettingsEnums.PAGE_UNKNOWN),
-                        eq(String.valueOf(METRIC_KEY_DEVICE_IS_PRIMARY.getId())),
-                        anyInt());
-    }
-
-    @Test
-    @DisableFlags(Flags.FLAG_ADOPT_PRIMARY_GROUP_MANAGEMENT_API_V2)
-    public void onProgressChanged_fallbackDevice_notFromUserNotInTouch_doNothing() {
-        Settings.Secure.putInt(
-                mContext.getContentResolver(),
-                BluetoothUtils.getPrimaryGroupIdUriForBroadcast(),
-                TEST_DEVICE_GROUP_ID);
-        mPreference.onProgressChanged(mSeekBar, TEST_VOLUME_VALUE, /* fromUser= */ false);
-
-        verifyNoInteractions(mVolumeControl);
-        verifyNoInteractions(mAudioManager);
-        verify(mFeatureFactory.metricsFeatureProvider, never())
-                .action(
-                        eq(SettingsEnums.PAGE_UNKNOWN),
-                        eq(SettingsEnums.ACTION_AUDIO_SHARING_CHANGE_MEDIA_DEVICE_VOLUME),
-                        eq(SettingsEnums.PAGE_UNKNOWN),
-                        eq(String.valueOf(METRIC_KEY_DEVICE_IS_PRIMARY.getId())),
-                        anyInt());
-    }
 
     @Test
     public void equals_returnsTrue() {
