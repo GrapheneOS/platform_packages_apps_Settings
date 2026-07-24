@@ -16,10 +16,14 @@
 
 package com.android.settings.dashboard
 
+import android.platform.test.annotations.DisableFlags
 import android.platform.test.annotations.EnableFlags
 import android.platform.test.flag.junit.SetFlagsRule
 import com.android.settings.bluetooth.TopLevelBluetoothDashboardFragment
+import com.android.settings.connecteddevice.AdvancedConnectedDeviceDashboardFragment
+import com.android.settings.connecteddevice.ConnectedDeviceDashboardFragment
 import com.android.settings.flags.Flags
+import com.android.settingslib.drawer.CategoryKey
 import com.google.common.truth.Truth.assertThat
 import org.junit.Before
 import org.junit.Rule
@@ -41,6 +45,10 @@ class DashboardFragmentRegistryTopLevelBluetoothDisabledTest {
         DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP.remove(
             TopLevelBluetoothDashboardFragment::class.java.name
         )
+        DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
+                ConnectedDeviceDashboardFragment::class.java.name] = CategoryKey.CATEGORY_CONNECT
+        DashboardFragmentRegistry.CATEGORY_KEY_TO_PARENT_MAP[CategoryKey.CATEGORY_DEVICE] =
+            AdvancedConnectedDeviceDashboardFragment::class.java.name
     }
 
     @Test
@@ -50,5 +58,23 @@ class DashboardFragmentRegistryTopLevelBluetoothDisabledTest {
             DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
                     TopLevelBluetoothDashboardFragment::class.java.name]
         assertThat(categoryKey).isNull()
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun parentToCategoryKeyMap_desktopSettingsReorgDisabled_mapsConnectedDeviceFragmentToConnectCategory() {
+        val categoryKey =
+            DashboardFragmentRegistry.PARENT_TO_CATEGORY_KEY_MAP[
+                    ConnectedDeviceDashboardFragment::class.java.name]
+        assertThat(categoryKey).isEqualTo(CategoryKey.CATEGORY_CONNECT)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun categoryKeyToParentMap_desktopSettingsReorgDisabled_mapsDeviceCategoryToAdvancedConnectedDeviceFragment() {
+        val fragmentName =
+            DashboardFragmentRegistry.CATEGORY_KEY_TO_PARENT_MAP[CategoryKey.CATEGORY_DEVICE]
+        assertThat(fragmentName)
+            .isEqualTo(AdvancedConnectedDeviceDashboardFragment::class.java.name)
     }
 }

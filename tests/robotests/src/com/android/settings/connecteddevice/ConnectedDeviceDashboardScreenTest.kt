@@ -26,6 +26,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.android.settings.R
 import com.android.settings.Settings.ConnectedDeviceDashboardActivity
+import com.android.settings.flags.Flags
 import com.android.settingslib.widget.theme.flags.Flags.FLAG_IS_EXPRESSIVE_DESIGN_ENABLED
 import com.google.common.truth.Truth.assertThat
 import org.junit.Rule
@@ -34,8 +35,11 @@ import org.junit.runner.RunWith
 import org.mockito.kotlin.doReturn
 import org.mockito.kotlin.mock
 import org.mockito.kotlin.stub
+import org.robolectric.annotation.Config
+import org.robolectric.shadows.ShadowSystemProperties
 
 @RunWith(AndroidJUnit4::class)
+@Config(shadows = [ShadowSystemProperties::class])
 class ConnectedDeviceDashboardScreenTest {
     @get:Rule val setFlagsRule = SetFlagsRule()
     private val appContext: Context = ApplicationProvider.getApplicationContext()
@@ -89,5 +93,23 @@ class ConnectedDeviceDashboardScreenTest {
             on { getBoolean(R.bool.config_show_top_level_connected_devices) } doReturn false
         }
         assertThat(preferenceScreenCreator.isAvailable(context)).isEqualTo(false)
+    }
+
+    @Test
+    @EnableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun summary_desktopSettingsReorgEnabled_returnsDesktopSummary() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
+
+        assertThat(preferenceScreenCreator.summary)
+            .isEqualTo(R.string.connected_devices_dashboard_desktop_summary)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_DESKTOP_SETTINGS_REORG)
+    fun summary_desktopSettingsReorgDisabled_returnsDefaultSummary() {
+        ShadowSystemProperties.override("settings.bluetooth.top_level_bluetooth.enabled", "true")
+
+        assertThat(preferenceScreenCreator.summary)
+            .isEqualTo(R.string.connected_devices_dashboard_default_summary)
     }
 }

@@ -8922,6 +8922,8 @@
     <string name="connected_devices_dashboard_title">Connected devices</string>
     <!-- Summary for Connected devices settings, explaining default settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_default_summary">Bluetooth, pairing</string>
+    <!-- Summary for Connected Devices on Desktop (reorganized, no Bluetooth/USB) [CHAR LIMIT=none] -->
+    <string name="connected_devices_dashboard_desktop_summary">Cast, print, sharing, cross-device services</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
     <string name="connected_devices_dashboard_summary">Bluetooth, driving mode, NFC</string>
     <!-- Summary for Connected devices settings, explaning a few important settings under it [CHAR LIMIT=NONE]-->
