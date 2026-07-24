@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"詳細 NFC 記錄僅適用於開發用途。錯誤報告中有其他 NFC 資料，可能包含私人資料。重新啟動裝置即可變更此設定。"</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"重新啟動"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"外部顯示屏"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"內置顯示屏"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"通用游標"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"在不同顯示屏間移動滑鼠"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"SIM 卡保護"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"你可使用 PIN 保護 SIM 卡，確保卡片從此裝置移除後，其他人亦無法使用"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"無法從此裝置移除 eSIM 卡"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"當你使用 PIN 保護 SIM 卡時，在重新開機、將裝置回復原廠設定或移除 SIM 卡時，SIM 卡就會鎖定。根據預設，當你解鎖裝置時，裝置也會自動解鎖 SIM 卡。\n\n你也可以選擇手動解鎖 SIM 卡，即每次均須輸入 PIN。eSIM 卡亦支援手動保護功能。\n\n即使 SIM 卡已鎖定，你仍可撥打緊急電話。"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"鎖定 SIM 卡"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"變更 SIM 卡的 PIN"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"設定新的 SIM 卡 PIN"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"手動解鎖"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"由你自行設定 SIM 卡 PIN，輸入該 PIN 即可解鎖 SIM 卡"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"自動解鎖"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"要改用自動解鎖嗎？"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"輸入 SIM 卡 PIN 以繼續。"</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"裝置會在解鎖時設定 SIM 卡 PIN 並解鎖 SIM 卡"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"設定新的 SIM 卡 PIN"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"SIM 卡 PIN 必須為 4 至 8 位數字"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN 不符"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN 錯誤。剩餘嘗試次數：# 次。}other{PIN 錯誤。剩餘嘗試次數：# 次。}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"請輸入 SIM 卡 PIN"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"請輸入新的 SIM 卡 PIN"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"請重新輸入新的 SIM 卡 PIN"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"請輸入目前的 SIM 卡 PIN"</string>
@@ -2543,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"關於放大功能"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"進一步瞭解放大功能"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"放大類型"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"你可以放大整個畫面或局部放大，亦都可隨時切換模式"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"全螢幕"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"部分畫面"</string>
@@ -2874,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"範例地圖"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"電郵範例"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"早晨！這是項目的 &lt;a href=&gt;共用文件&lt;/a&gt;。請查看標示為紅色的&lt;font color=red&gt;緊急項目&lt;/font&gt;，以及標示為綠色的&lt;font color=green&gt;已完成項目&lt;/font&gt;。"</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"查看原始顏色"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"紅綠，綠色弱"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"紅綠不分 (綠色弱視)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"紅綠，紅色弱"</string>
@@ -2973,10 +2991,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"靈活性, 行動, 年長, 關節炎, rsi, 中風, 顫抖, 多發性硬化症, 大腦麻痺, 抖動, 重複性勞損, 手"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"延遲, 靈活度, 年長"</string>
     <string name="print_settings" msgid="8519810615863882491">"列印"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"列印"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"列印、正在列印、打印機"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"關閉"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{已啟用 1 項列印服務}other{已啟用 # 項列印服務}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 個列印工作}other{# 個列印工作}}"</string>
@@ -3742,8 +3758,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"藍牙、Android Auto、NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"藍牙、Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"裝置和配件"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"觸控板、鍵盤、顯示屏、音效、列印"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"亮度、顏色、深色主題、上鎖畫面、文字"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"亮度、顏色、深色主題、上鎖畫面、文字、輕觸"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"亮度、顏色、深色主題、上鎖畫面、文字、已連接的顯示屏"</string>
@@ -4110,7 +4125,7 @@
     <string name="notification_intelligence_switch" msgid="5706026906607197337">"使用智能通知功能"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"通知分類器"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"將通知分類並突顯"</string>
-    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"將優先順序較低的通知分類，並突顯緊急通知"</string>
+    <string name="notification_organizer_summary_long" msgid="8745211402487325502">"將優先順序較低的通知歸為一組，並突顯緊急通知"</string>
     <string name="notification_organizer_switch" msgid="8198162842453452138">"使用通知分類器"</string>
     <string name="notification_bundle_rule_title" msgid="6828378774191603051">"將優先順序較低的通知分類"</string>
     <string name="notification_rules_title" msgid="1464420620105337294">"通知規則"</string>
@@ -4856,7 +4871,7 @@
     <string name="computer_control_automation_apps_allowed" msgid="4270561215372482238">"{count,plural, =1{一律允許 1 個應用程式}other{一律允許 # 個應用程式}}"</string>
     <string name="computer_control_automation_agents_allowed" msgid="1671205541161504268">"{count,plural, =1{已允許 1 個應用程式}other{已允許 # 個應用程式}}"</string>
     <string name="computer_control_automation_agents_allowed_flag_per_app_consent_v2" msgid="1591576960356574827">"{count,plural, =1{1 個數碼助理}other{# 個數碼助理}}"</string>
-    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"沒有一律允許的應用程式"</string>
+    <string name="computer_control_automation_no_apps_allowed" msgid="3160253742711397898">"沒有任何應用程式設為一律允許"</string>
     <string name="computer_control_automation_no_agents_allowed" msgid="2325494696019481624">"沒有數碼助理"</string>
     <string name="computer_control_automation_target_list_header" msgid="8956761814111029312">"將應用程式設定為預設數碼助理後，該應用程式便可查看「<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>」並與之互動，協助你完成工作。"</string>
     <string name="computer_control_automation_agent_list_of_target_empty_title" msgid="3062988514237536481">"你沒有任何可透過「<xliff:g id="TARGET_APP_NAME">%1$s</xliff:g>」使用螢幕自動化操作的應用程式"</string>
@@ -5139,6 +5154,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"變更預設錢包"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"手勢, 快速鍵"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"付款"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"反轉相機自拍"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"導覽模式"</string>
@@ -6587,46 +6608,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"個人背景同步"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"同步處理背景資料以提供個人化服務"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"廣播 ID：<xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"音訊串流"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"輕按即可透過 LE Audio 耳塞收聽 Auracast"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"附近沒有音訊串流"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"密碼"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"密碼不正確"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"如要收聽音訊串流，請先將支援 LE Audio 的耳機連線至此裝置。"</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"通知"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"媒體廣播"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"藍牙已關閉"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"正在收聽 <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"正在收聽"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"無法啟動設定"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"錯誤"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"已新增音訊串流"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"音訊串流已停止"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"音訊串流已結束"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"主動協助"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"「主動協助」會使用畫面內容、通知以及你所選應用程式的資料，適時向你提供建議。"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"使用「主動協助」"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"裝置必須支援「主動協助」"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"此裝置無法使用「主動協助」"</string>
 </resources>

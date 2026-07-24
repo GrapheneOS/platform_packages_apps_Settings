@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"การบันทึกรายละเอียดของ NFC มีไว้เพื่อการพัฒนาเท่านั้น ข้อมูลเพิ่มเติมของ NFC จะรวมอยู่ในรายงานข้อบกพร่อง ซึ่งอาจมีข้อมูลส่วนตัว รีสตาร์ทอุปกรณ์เพื่อเปลี่ยนการตั้งค่านี้"</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"รีสตาร์ท"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"จอแสดงผลภายนอก"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"จอแสดงผลในตัว"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"เคอร์เซอร์ส่วนกลาง"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"เลื่อนเมาส์ระหว่างจอแสดงผล"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"การป้องกันซิม"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"คุณสามารถปกป้องซิมการ์ดด้วย PIN เพื่อไม่ให้ผู้อื่นนำไปใช้ได้หากนำออกจากอุปกรณ์นี้"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"นำ eSIM ออกจากอุปกรณ์นี้ไม่ได้"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"เมื่อปกป้องซิมการ์ดด้วย PIN ระบบจะล็อกเมื่อคุณรีสตาร์ท รีเซ็ตเป็นค่าเริ่มต้น หรือนำซิมออก โดยค่าเริ่มต้น อุปกรณ์จะปลดล็อกซิมโดยอัตโนมัติเมื่อคุณปลดล็อกอุปกรณ์\n\nคุณยังเลือกปลดล็อกซิมการ์ดด้วยตนเองได้โดยการป้อน PIN นอกจากนี้ยังมีการปกป้องด้วยตนเองสำหรับ eSIM ด้วย\n\nการโทรฉุกเฉินจะใช้งานได้แม้ว่าซิมจะล็อกอยู่"</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"ล็อกซิม"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"เปลี่ยน PIN ของซิม"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"ตั้งค่า PIN ใหม่สำหรับซิมการ์ด"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"ปลดล็อกด้วยตนเอง"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"คุณตั้งค่า PIN ของซิมและป้อนเพื่อปลดล็อกซิมการ์ด"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"ปลดล็อกอัตโนมัติ"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"เปลี่ยนเป็นการปลดล็อกอัตโนมัติใช่ไหม"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"ป้อน PIN ของซิมเพื่อดำเนินการต่อ"</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"อุปกรณ์จะตั้งค่า PIN ของซิมและปลดล็อกซิมการ์ดเมื่อคุณปลดล็อกอุปกรณ์"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"ตั้งค่า PIN ใหม่ของซิม"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"PIN ของซิมต้องเป็นตัวเลข 4 ถึง 8 หลัก"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN ไม่ตรงกัน"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}other{PIN ไม่ถูกต้อง ลองได้อีก # ครั้ง}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"ป้อน PIN ของซิม"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"ป้อน PIN ใหม่ของซิม"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"ป้อน PIN ใหม่ของซิมอีกครั้ง"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"ป้อน PIN ของซิมปัจจุบัน"</string>
@@ -2543,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"เกี่ยวกับการขยาย"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"ดูข้อมูลเพิ่มเติมเกี่ยวกับการขยาย"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"ประเภทการขยาย"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"ขยายเป็นเต็มหน้าจอ ขยายพื้นที่ที่เจาะจง หรือจะสลับไปมาระหว่างตัวเลือกทั้ง 2 อย่างก็ได้"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"เต็มหน้าจอ"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"หน้าจอบางส่วน"</string>
@@ -2874,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"แผนที่ตัวอย่าง"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"อีเมลตัวอย่าง"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"สวัสดียามเช้า นี่คือ&lt;a href=&gt;เอกสารที่แชร์&lt;/a&gt;เกี่ยวกับโปรเจ็กต์ โปรดตรวจสอบ&lt;font color=red&gt;รายการเร่งด่วน&lt;/font&gt;ที่ทำเครื่องหมายเป็นสีแดง และ&lt;font color=green&gt;รายการที่เสร็จสมบูรณ์&lt;/font&gt;ที่ทำเครื่องหมายเป็นสีเขียว"</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"ดูสีเดิม"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"สีแดง/เขียว เห็นสีเขียวได้น้อย"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"แดง-เขียว (ตาบอดสีเขียว)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"สีแดง/เขียว เห็นสีแดงได้น้อย"</string>
@@ -2944,7 +2962,7 @@
     <string name="accessibility_dialog_button_deny" msgid="2037249860078259284">"ปฏิเสธ"</string>
     <string name="accessibility_dialog_button_stop" msgid="7584815613743292151">"ปิด"</string>
     <string name="accessibility_dialog_button_cancel" msgid="8625997437316659966">"เปิดไว้"</string>
-    <string name="disable_service_title" msgid="8178020230162342801">"ปิด<xliff:g id="SERVICE">%1$s</xliff:g>ใช่ไหม"</string>
+    <string name="disable_service_title" msgid="8178020230162342801">"ปิด <xliff:g id="SERVICE">%1$s</xliff:g> ใช่ไหม"</string>
     <string name="accessibility_no_services_installed" msgid="3725569493860028593">"ไม่ได้ติดตั้งบริการใดไว้"</string>
     <string name="accessibility_no_service_selected" msgid="1310596127128379897">"ไม่ได้เลือกบริการ"</string>
     <string name="accessibility_service_default_description" msgid="7801435825448138526">"ไม่มีคำอธิบาย"</string>
@@ -2973,10 +2991,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"ความคล่องแคล่ว, การเคลื่อนไหว, ผู้สูงอายุ, ภาวะข้ออักเสบ, RSI, โรคหลอดเลือดสมอง, อาการสั่น, โรคปลอกประสาทเสื่อมแข็ง, ภาวะสมองพิการ, การสั่น, การบาดเจ็บจากการทำงานซ้ำๆ, มือ"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"ล่าช้า, ความคล่องแคล่ว, ผู้สูงอายุ"</string>
     <string name="print_settings" msgid="8519810615863882491">"การพิมพ์"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"พิมพ์"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"พิมพ์ การพิมพ์ เครื่องพิมพ์"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"ปิด"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{เปิดบริการพิมพ์ 1 รายการ}other{เปิดบริการพิมพ์ # รายการ}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 งานพิมพ์}other{# งานพิมพ์}}"</string>
@@ -3742,8 +3758,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"บลูทูธ, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"บลูทูธ, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"อุปกรณ์และอุปกรณ์เสริม"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"ทัชแพด แป้นพิมพ์ จอแสดงผล เสียง การพิมพ์"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ การแตะ"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"ความสว่าง สี ธีมมืด หน้าจอล็อก ข้อความ จอแสดงผลที่เชื่อมต่อ"</string>
@@ -5139,6 +5154,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"เปลี่ยนกระเป๋าเงินเริ่มต้น"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"ท่าทางสัมผัส, แป้นพิมพ์ลัด"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"ชำระเงิน, การชำระเงิน"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"พลิกกล้องเพื่อถ่ายเซลฟี"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"โหมดการไปยังส่วนต่างๆ"</string>
@@ -6587,46 +6608,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"การซิงค์บริบทส่วนบุคคล"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"ซิงค์ข้อมูลบริบทเพื่อบริการที่ปรับเปลี่ยนของคุณ"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"รหัสการแพร่ภาพ: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"สตรีมเสียง"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"แตะเพื่อฟัง Auracast บนหูฟังเอียร์บัด LE Audio"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"ไม่มีสตรีมเสียงในบริเวณใกล้เคียง"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"รหัสผ่าน"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"รหัสผ่านไม่ถูกต้อง"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"หากต้องการฟังสตรีมเสียง โปรดเชื่อมต่อหูฟังที่รองรับ LE Audio กับอุปกรณ์เครื่องนี้ก่อน"</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"ประกาศ"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"การออกอากาศสื่อ"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"บลูทูธปิดอยู่"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"กำลังฟัง <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"กำลังฟัง"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"เปิดการตั้งค่าไม่ได้"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"ข้อผิดพลาด"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"เพิ่มสตรีมเสียงแล้ว"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"หยุดสตรีมเสียงแล้ว"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"สตรีมเสียงสิ้นสุดแล้ว"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"การให้ความช่วยเหลือเชิงรุก"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"การให้ความช่วยเหลือเชิงรุกจะใช้ข้อมูลบนหน้าจอ การแจ้งเตือน และข้อมูลจากแอปที่คุณเลือกเพื่อแสดงคำแนะนำแก่คุณในเวลาที่เหมาะสม"</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"ใช้การให้ความช่วยเหลือเชิงรุก"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"อุปกรณ์ต้องรองรับการให้ความช่วยเหลือเชิงรุก"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"การให้ความช่วยเหลือเชิงรุกไม่พร้อมใช้งานในอุปกรณ์นี้"</string>
 </resources>

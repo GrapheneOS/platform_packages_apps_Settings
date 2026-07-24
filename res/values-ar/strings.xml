@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"‏تسجيل الدخول عبر اتصال قصير المدى (NFC) مفصَّل مصمَّم لأغراض التطوير فقط. يتم تضمين بيانات إضافية عن الاتصال القصير المدى (NFC) في تقارير الأخطاء وقد تحتوي على معلومات خاصة. عليك إعادة تشغيل جهازك لتغيير هذا الخيار."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"إعادة التشغيل"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"شاشات العرض الخارجية"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"الشاشة المضمَّنة"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"مؤشر الماوس العام"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"تحريك الماوس بين الشاشات"</string>
@@ -1602,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"رقما التعريف الشخصي غير متطابقَين"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{رقم التعريف الشخصي غير صحيح. تتبقّى محاولة واحدة.}zero{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}two{رقم التعريف الشخصي غير صحيح. تتبقّى محاولتان.}few{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولات.}many{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}other{رقم التعريف الشخصي غير صحيح. تتبقّى # محاولة.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"‏يُرجى إدخال رقم التعريف الشخصي لشريحة SIM"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"‏يُرجى إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"‏يُرجى إعادة إدخال رقم التعريف الشخصي الجديد لشريحة SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"‏يُرجى إدخال رقم التعريف الشخصي الحالي لشريحة SIM"</string>
@@ -2263,7 +2277,7 @@
     <string name="mouse_keys_click_summary" msgid="8271700153598258484">"استخدِم مفتاح \"<xliff:g id="CLICK_LABEL">%s</xliff:g>\" للنقر على زر الماوس الأساسي"</string>
     <string name="mouse_keys_press_hold_summary" msgid="112969663769147732">"استخدِم مفتاح \"<xliff:g id="PRESS_HOLD_LABEL">%s</xliff:g>\" للضغط مع الاستمرار على زر الماوس الأساسي"</string>
     <string name="mouse_keys_release_summary" msgid="7209370896835993434">"استخدِم مفتاح \"<xliff:g id="RELEASE_LABEL">%s</xliff:g>\" لتحرير زر الماوس الأساسي"</string>
-    <string name="mouse_keys_toggle_scroll_summary" msgid="7492663135290108272">"‏استخدِم مفتاح \"<xliff:g id="RELEASE_LABEL_1">%1$s</xliff:g>\" لتغيير اتجاه التمرير، وبالتالي سيؤدي الضغط على مفاتيح \"‎<xliff:g id="RELEASE_LABEL_2">%2$s</xliff:g>\" إلى الانتقال للأعلى أو الأسفل أو اليسار أو اليمين"</string>
+    <string name="mouse_keys_toggle_scroll_summary" msgid="7492663135290108272">"‏استخدِم مفتاح \"<xliff:g id="RELEASE_LABEL_1">%1$s</xliff:g>\" لتغيير اتجاه التمرير، ما يتيح لك استخدام المفاتيح \"‎<xliff:g id="RELEASE_LABEL_2">%2$s</xliff:g>\" للانتقال للأعلى أو الأسفل أو اليسار أو اليمين"</string>
     <string name="mouse_keys_release2_summary" msgid="5504548339731577210">"استخدِم مفتاح \"<xliff:g id="RELEASE_2_LABEL">%s</xliff:g>\" للنقر على زر الماوس الثانوي"</string>
     <string name="mouse_keys_acceleration_seekbar_title" msgid="2329098889930361504">"التسارع"</string>
     <string name="mouse_keys_acceleration_fast_icon_desc" msgid="4426188473271579794">"سريع"</string>
@@ -2540,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"لمحة عن التكبير"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"مزيد من المعلومات حول التكبير"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"نوع التكبير"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"تكبير الشاشة كلها أو جزء معيّن منها أو التبديل بين الخيارين"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"ملء الشاشة"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"جزء من الشاشة"</string>
@@ -2871,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"نموذج خريطة"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"نموذج رسالة إلكترونية"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"‏مرحبًا، في ما يلي &lt;a href=&gt;المستند المشترَك&lt;/a&gt; للمشروع. يُرجى مراجعة &lt;font color=red&gt;العناصر العاجلة&lt;/font&gt; المميّزة باللون الأحمر و&lt;font color=green&gt;العناصر المكتملة&lt;/font&gt; المميّزة باللون الأخضر."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"عرض الألوان الأصلية"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"الصعوبة في تمييز الأحمر من الأخضر، عمى الأخضر"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"ضعف رؤية اللون الأخضر"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"الصعوبة في تمييز الأحمر من الأخضر، عمى الأحمر"</string>
@@ -5133,6 +5154,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"تغيير المحفظة التلقائية"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"إيماءات، اختصار"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"الدفع، الدفعات"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"قلب الكاميرا لالتقاط سيلفي"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"وضع التنقّل"</string>
@@ -6601,14 +6628,9 @@
     <string name="auracast_toast_stream_added" msgid="125443245267176297">"تمت إضافة البث الصوتي"</string>
     <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"تم إيقاف البث الصوتي"</string>
     <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"انتهى البث الصوتي"</string>
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"المساعدة الاستباقية"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"تستعين ميزة \"المساعدة الاستباقية\" بالمحتوى المعروض على شاشتك والإشعارات والمعلومات من التطبيقات التي اخترتها لكي تعرض لك اقتراحات في الوقت المناسب."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"استخدام ميزة \"المساعدة الاستباقية\""</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"يجب أن يتوافق الجهاز مع ميزة \"المساعدة الاستباقية\""</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"ميزة \"المساعدة الاستباقية\" غير متاحة على هذا الجهاز"</string>
 </resources>

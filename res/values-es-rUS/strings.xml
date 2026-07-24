@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"El registro detallado de NFC está destinado únicamente a fines de desarrollo. Se incluyen datos de NFC adicionales en los informes de errores, que podrían contener información privada. Reinicia el dispositivo para cambiar la configuración."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Reiniciar"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Pantallas externas"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Pantalla integrada"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Cursor universal"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Mueve el mouse entre pantallas"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Protección de la SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Puedes proteger tu tarjeta SIM con un PIN para que no se pueda usar si la tarjeta se quita de este dispositivo"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"No se puede quitar la eSIM de este dispositivo"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Si proteges tu tarjeta SIM con un PIN, esta se bloqueará cuando la quites, reinicies el dispositivo o restablezcas la configuración de fábrica. Según la configuración predeterminada, cuando desbloquees el dispositivo, este desbloqueará automáticamente la tarjeta SIM.\n\nTambién puedes elegir desbloquearla de forma manual con un PIN. La protección manual también está disponible para las eSIM.\n\nPuedes realizar llamadas de emergencia incluso si la SIM está bloqueada."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Bloquear SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Cambia el PIN de la tarjeta SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Establece un nuevo PIN para tu tarjeta SIM"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Desbloqueo manual"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Estableces un PIN para la SIM y lo ingresas para desbloquear tu tarjeta SIM"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Desbloqueo automático"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"¿Quieres cambiar al desbloqueo automático?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Ingresa el PIN de la SIM para continuar."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Tu dispositivo establece un PIN para la SIM y desbloquea la tarjeta SIM cuando desbloqueas el dispositivo"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Establece un nuevo PIN de la SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"El PIN de la SIM debe tener entre 4 y 8 dígitos"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"Los PIN no coinciden"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN incorrecto. Queda # intento.}other{PIN incorrecto. Quedan # intentos.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Ingresa el PIN de la SIM"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Ingresa el nuevo PIN de la SIM"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Vuelve a ingresar el nuevo PIN de la SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Ingresa el PIN actual de la SIM"</string>
@@ -2543,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Acerca de la ampliación"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Más información sobre la ampliación"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Tipo de ampliación"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Amplía toda la pantalla o parte de ella, o bien alterna entre ambas opciones"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Pantalla completa"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Parte de la pantalla"</string>
@@ -2973,10 +2992,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"destreza, motriz, persona mayor, artritis, LER, accidente cerebrovascular, temblor, esclerosis múltiple, parálisis cerebral, temblores, lesiones por esfuerzo repetitivo, mano"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"retraso, destreza, persona mayor"</string>
     <string name="print_settings" msgid="8519810615863882491">"Impresión"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Impresión"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"imprimir, impresión, impresora"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Desactivado"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{1 servicio de impresión activado}other{# servicios de impresión activados}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{1 trabajo de impresión}other{# trabajos de impresión}}"</string>
@@ -3742,8 +3759,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Dispositivo y accesorios"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Panel táctil, teclado, pantalla, sonido, impresión"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Brillo, color, tema oscuro, pantalla de bloqueo, texto"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Brillo, color, tema oscuro, pantalla de bloqueo, texto, táctil"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Brillo, color, tema oscuro, pantalla de bloqueo, texto, pantalla conectada"</string>
@@ -4485,7 +4501,7 @@
     <string name="zen_mode_trigger_title_bedtime" msgid="3287241454965736913">"Rutina Hora de dormir"</string>
     <string name="zen_mode_trigger_title_driving" msgid="7890990983453164403">"Mientras conduces"</string>
     <string name="zen_mode_trigger_title_transit" msgid="8057977953808989285">"En el transporte público"</string>
-    <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Configuración de aplicación"</string>
+    <string name="zen_mode_trigger_title_generic" msgid="1347753445938095789">"Configuración de la app"</string>
     <string name="zen_mode_trigger_summary_settings_in_app" msgid="4860667191183702601">"Información y configuración en <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_trigger_summary_managed_by_app" msgid="8631011868193102098">"Administrador: <xliff:g id="APP_NAME">%1$s</xliff:g>"</string>
     <string name="zen_mode_confirm_disable_mode_title" msgid="7314998098582325018">"¿Quieres inhabilitar <xliff:g id="MODE_NAME">%1$s</xliff:g>?"</string>
@@ -5139,6 +5155,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Cambiar la billetera predeterminada"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"gestos, combinación de teclas"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"pagar, pagos"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Girar cámara para selfie"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Modo de navegación"</string>
@@ -6587,46 +6609,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Sincroniza contexto personal"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sincroniza datos en servicios personalizados"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"ID de transmisión: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Transmisión de audio"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Presiona para escuchar Auracast en auriculares LE Audio"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"No hay transmisiones de audio cerca"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Contraseña"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Contraseña incorrecta"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Para escuchar una transmisión de audio, primero conecta a este dispositivo auriculares que admitan LE Audio."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Aviso"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Transmisión multimedia"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth desactivado"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Escuchando <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Escuchando"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"No se pudo abrir la configuración"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Error"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Se agregó la transmisión de audio"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Se detuvo la transmisión de audio"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Finalizó la transmisión de audio"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Asistencia proactiva"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"La Asistencia proactiva usa lo que aparece en tu pantalla, tus notificaciones y la información de las apps que elijas para mostrarte sugerencias en el momento adecuado."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Usar Asistencia proactiva"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"El dispositivo debe admitir la Asistencia proactiva"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"La Asistencia proactiva no está disponible en este dispositivo"</string>
 </resources>

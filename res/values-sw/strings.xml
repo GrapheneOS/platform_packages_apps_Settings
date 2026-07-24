@@ -976,6 +976,16 @@
     <string name="nfc_reboot_dialog_message" msgid="4929353168157966992">"Uwekaji maelezo ya kumbukumbu ya NFC ni kwa madhumuni ya usanidi pekee. Vilevile data ya NFC inajumuishwa katika ripoti za hitilafu ambazo huenda zikawa na taarifa ya faragha. Zima kisha uwashe kifaa chako ili ubadili mipangilio hii."</string>
     <string name="nfc_reboot_dialog_confirm" msgid="4769763632008584567">"Zima kisha uwashe"</string>
     <string name="external_display_settings_title" msgid="3865786552022665355">"Skrini za nje"</string>
+    <!-- no translation found for connect_display_preference_title (3252761239843693647) -->
+    <skip />
+    <!-- no translation found for connect_wireless_display_page_title (3723434561185661164) -->
+    <skip />
+    <!-- no translation found for available_displays_category_title (6218006960990404737) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found (5884410208261569081) -->
+    <skip />
+    <!-- no translation found for wireless_display_no_devices_found_summary (7189339844819782658) -->
+    <skip />
     <string name="builtin_display_settings_category" msgid="3441388849060771885">"Skrini iliyojumuishwa"</string>
     <string name="builtin_display_settings_universal_cursor_title" msgid="209064877333151313">"Kiteuzi cha jumla"</string>
     <string name="builtin_display_settings_universal_cursor_description" msgid="4209129904885332824">"Tumia kipanya chako kusogeza kati ya skrini"</string>
@@ -1546,8 +1556,7 @@
     <string name="sim_protection_title" msgid="5847083181754796539">"Ulinzi wa SIM"</string>
     <string name="sim_protection_page_header" msgid="8091279884517092228">"Unaweza kulinda SIM kadi yako kwa kutumia PIN, ili isitumike ikiondolewa kwenye kifaa hiki"</string>
     <string name="convert_to_esim_summary" msgid="179303374667673353">"Huwezi kuondoa eSIM kwenye kifaa hiki"</string>
-    <!-- no translation found for sim_protection_page_footer (5525323469714592526) -->
-    <skip />
+    <string name="sim_protection_page_footer" msgid="5525323469714592526">"Unapolinda SIM kadi yako kwa kutumia PIN, itajifunga ukizima kisha uwashe kifaa, unaporejesha mipangilio iliyotoka nayo kiwandani au ukiondoa SIM. Kwa chaguomsingi, kifaa chako kitafungua SIM yako kiotomatiki unapofungua kifaa chako.\n\nUnaweza pia kuchagua kufungua SIM kadi yako mwenyewe kwa kuweka PIN. Mipangilio ya ulinzi unayoweka mwenyewe pia inapatikana kwenye eSIM.\n\nKipengele cha simu za dharura kinapatikana hata ikiwa SIM yako imefungwa."</string>
     <string name="sim_pin_toggle" msgid="6814489621760857328">"Funga SIM"</string>
     <string name="sim_pin_change" msgid="5978881209990507379">"Badilisha PIN ya SIM"</string>
     <string name="sim_pin_change_summary" msgid="4624598440261610277">"Weka PIN mpya ya SIM kadi yako"</string>
@@ -1594,10 +1603,8 @@
     <string name="sim_pin_protection_mode_manual" msgid="4570003085864893214">"Kufungua mwenyewe"</string>
     <string name="sim_pin_protection_mode_manual_summary" msgid="3649852100225979927">"Unaweka PIN ya SIM kisha uiweke ili ufungue SIM kadi yako"</string>
     <string name="sim_pin_protection_mode_automatic" msgid="3039513140724086896">"Kufungua kiotomatiki"</string>
-    <!-- no translation found for change_to_automatic_unlock_title (1461081999990481644) -->
-    <skip />
-    <!-- no translation found for enter_sim_pin_to_continue_message (7185888089553795223) -->
-    <skip />
+    <string name="change_to_automatic_unlock_title" msgid="1461081999990481644">"Ungependa kubadilisha iwe hali ya kufungua kiotomatiki?"</string>
+    <string name="enter_sim_pin_to_continue_message" msgid="7185888089553795223">"Weka PIN ya SIM yako ili uendelee."</string>
     <string name="sim_pin_protection_mode_automatic_summary" msgid="1158540826128012134">"Kifaa chako huweka PIN ya SIM na kufungua SIM kadi unapofungua kifaa"</string>
     <string name="provide_new_sim_pin_title" msgid="5888512981057253500">"Weka PIN mpya ya SIM"</string>
     <string name="provide_new_sim_pin" msgid="6135811999970321977">"Ni sharti PIN ya SIM iwe kati ya tarakimu 4 na 8"</string>
@@ -1605,6 +1612,10 @@
     <string name="confirm_new_sim_pin_after_mismatch" msgid="8450153486212676643">"PIN hazilingani"</string>
     <string name="enter_current_sim_pin_after_mismatch" msgid="4551303225366755048">"{count,plural, =1{PIN si sahihi. Umebakisha mara # ya kujaribu.}other{PIN si sahihi. Umebakisha mara # za kujaribu.}}"</string>
     <string name="enter_current_sim_pin_hint" msgid="4584217048377826423">"Weka PIN ya SIM yako"</string>
+    <!-- no translation found for sim_pin_attempts_left (5941834348285316689) -->
+    <skip />
+    <!-- no translation found for enter_sim_pin_to_continue_attempts_left (357697486792433603) -->
+    <skip />
     <string name="enter_new_sim_pin_hint" msgid="6300970498645807909">"Weka PIN mpya ya SIM yako"</string>
     <string name="confirm_enter_new_sim_pin_hint" msgid="4501784457361094117">"Weka tena PIN yako mpya ya SIM"</string>
     <string name="enter_current_sim_pin_hint_when_changing" msgid="6231111091919048577">"Weka PIN ya SIM unayotumia sasa"</string>
@@ -2543,6 +2554,14 @@
     <string name="accessibility_screen_magnification_about_title" msgid="8857919020223505415">"Kuhusu ukuzaji"</string>
     <string name="accessibility_screen_magnification_footer_learn_more_content_description" msgid="924848332575978463">"Pata maelezo zaidi kuhusu ukuzaji"</string>
     <string name="accessibility_magnification_mode_title" msgid="8446475127807168063">"Aina ya ukuzaji"</string>
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_title (8724717629938555111) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_purpose (7718906925313289336) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_summary (5382371868338048031) -->
+    <skip />
+    <!-- no translation found for accessibility_screen_magnification_show_panel_button_unavailable_summary (5111030323090856888) -->
+    <skip />
     <string name="accessibility_magnification_area_settings_message" msgid="8498648925928109462">"Kuza skrini yako nzima, sehemu mahususi au ubadilishe kati ya chaguo zote mbili"</string>
     <string name="accessibility_magnification_area_settings_full_screen_summary" msgid="2728962784113713010">"Skrini nzima"</string>
     <string name="accessibility_magnification_area_settings_window_screen_summary" msgid="9191632962955877019">"Sehemu ya skrini"</string>
@@ -2874,8 +2893,7 @@
     <string name="color_correction_preview_map_title" msgid="7116748930246716317">"Sampuli ya Ramani"</string>
     <string name="color_correction_preview_email_title" msgid="6625837873194392807">"Mfano wa Barua Pepe"</string>
     <string name="color_correction_preview_email_body" msgid="4185793422688088293">"Habari za asubuhi! Hii hapa &lt;a href=&gt;hati uliyotumiwa&lt;/a&gt; ya mradi. Tafadhali kagua &lt;rangi ya fonti=nyekundu&gt;vipengee vya dharura&lt;/fonti&gt; vilivyotiwa alama nyekundu na &lt;rangi ya fonti=kijani&gt;vipengee vilivyokamilika&lt;/fonti&gt; katika rangi ya kijani."</string>
-    <!-- no translation found for color_correction_preview_hold_action_description (822478427337181463) -->
-    <skip />
+    <string name="color_correction_preview_hold_action_description" msgid="822478427337181463">"angalia rangi halisi"</string>
     <string name="daltonizer_mode_deuteranomaly_title" msgid="3229433065035047931">"Nyekundu-kijani, kijani hafifu"</string>
     <string name="color_correction_deuteranomaly_title" msgid="2988876188146733340">"Nyekundu-kijani (Kutotambua rangi ya kijani)"</string>
     <string name="daltonizer_mode_protanomaly_title" msgid="2572040492905945405">"Nyekundu-kijani, nyekundu hafifu"</string>
@@ -2973,10 +2991,8 @@
     <string name="keywords_touch_and_hold_delay" msgid="7854640156419599912">"umahiri wa kutumia vidole, ulemavu wa misuli, ukongwe, yabisi-kavu, rsi, kiharusi, kutetema, kuathirika kwa mfumo wa neva, kupooza ubongo, kutetemeka, kuumia misuli"</string>
     <string name="keywords_accessibility_timeout" msgid="8903766864902000346">"kuchelewa, umahiri wa kutumia vidole, ukongwe"</string>
     <string name="print_settings" msgid="8519810615863882491">"Kuchapisha"</string>
-    <!-- no translation found for print_settings_accessories (3668684793588651063) -->
-    <skip />
-    <!-- no translation found for keywords_printing_accessories (7672942176912750626) -->
-    <skip />
+    <string name="print_settings_accessories" msgid="3668684793588651063">"Kuchapisha"</string>
+    <string name="keywords_printing_accessories" msgid="7672942176912750626">"kuchapisha, uchapishaji, printa"</string>
     <string name="print_settings_summary_no_service" msgid="6721731154917653862">"Imezimwa"</string>
     <string name="print_settings_summary" msgid="1458773840720811915">"{count,plural, =1{Huduma 1 ya kuchapisha imewashwa}other{Huduma # za kuchapisha zimewashwa}}"</string>
     <string name="print_jobs_summary" msgid="7040836482336577323">"{count,plural, =1{Kazi 1 ya kuchapisha}other{Kazi # za kuchapisha}}"</string>
@@ -3742,8 +3758,7 @@
     <string name="connected_devices_dashboard_android_auto_no_driving_mode_summary" msgid="6426996842202276640">"Bluetooth, Android Auto, NFC"</string>
     <string name="connected_devices_dashboard_android_auto_no_nfc_no_driving_mode" msgid="1672426693308438634">"Bluetooth, Android Auto"</string>
     <string name="device_dashboard_title" msgid="1632344734979021025">"Vifaa na vifuasi"</string>
-    <!-- no translation found for device_dashboard_summary (5428306106584549650) -->
-    <skip />
+    <string name="device_dashboard_summary" msgid="5428306106584549650">"Padi ya kugusa, kibodi, skrini, sauti, kuchapisha"</string>
     <string name="device_display_dashboard_summary" msgid="3247324964824296389">"Ung\'aavu, rangi, mandhari meusi, skrini iliyofungwa, maandishi"</string>
     <string name="device_display_dashboard_summary_with_touch" msgid="3084505212908473817">"Ung\'aavu, rangi, mandhari meusi, skrini iliyofungwa, maandishi, mguso"</string>
     <string name="device_display_dashboard_summary_with_external" msgid="7611181864276530737">"Ung\'aavu, rangi, mandhari meusi, skrini iliyofungwa, maandishi, skrini iliyounganishwa"</string>
@@ -4106,7 +4121,7 @@
     <string name="notification_summarization_no_apps_desc" msgid="6058658379217986963">"Programu zote zinazotumika kwa sasa zinatumia mihtasari ya arifa"</string>
     <string name="notification_intelligence_title" msgid="5107908098658839413">"Umahiri wa arifa"</string>
     <string name="notification_intelligence_summary" msgid="2166340448797352206">"Mihtasari, kipanga arifa na vipengele vingine vya AI"</string>
-    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Mihtasari, kipanga arifa na vipengele vingine vya AI"</string>
+    <string name="notification_intelligence_summary_long" msgid="5727610391094162043">"Mihtasari, kupanga arifa na vipengele vingine vya AI"</string>
     <string name="notification_intelligence_switch" msgid="5706026906607197337">"Tumia umahiri wa arifa"</string>
     <string name="notification_organizer_title" msgid="7890496007614798556">"Kipanga arifa"</string>
     <string name="notification_organizer_summary" msgid="6174732145552193241">"Weka pamoja na uangazie arifa"</string>
@@ -5139,6 +5154,12 @@
     <string name="double_tap_power_wallet_footer_learn_more_text" msgid="4871482943751760132">"Badilisha pochi chaguomsingi"</string>
     <string name="keywords_double_tap_power" msgid="1238828843085517844">"miguso, njia ya mkato"</string>
     <string name="keywords_double_tap_power_wallet_action" msgid="1118418868964220150">"lipa, malipo"</string>
+    <!-- no translation found for double_tap_screen_to_sleep_title (327114381146057305) -->
+    <skip />
+    <!-- no translation found for double_tap_screen_to_sleep_summary (595365600503532716) -->
+    <skip />
+    <!-- no translation found for keywords_double_tap_screen_to_sleep (2365534789075090227) -->
+    <skip />
     <string name="double_twist_for_camera_mode_title" msgid="472455236910935684">"Geuza kamera ili upige selfi"</string>
     <string name="double_twist_for_camera_mode_summary" msgid="592503740044744951"></string>
     <string name="system_navigation_title" msgid="4890381153527184636">"Hali ya kusogeza"</string>
@@ -6587,46 +6608,25 @@
     <string name="associated_device_proactive_assistance_title" msgid="4601089403315397035">"Kusawazisha Muktadha Binafsi"</string>
     <string name="associated_device_proactive_assistance_summary" msgid="7493189277577353586">"Sawazisha data ya muktadha ili upate huduma zilizowekewa mapendeleo"</string>
     <string name="auracast_broadcast_with_id" msgid="8081297340308257483">"Kitambulisho cha Arifa: <xliff:g id="BROADCAST_ID">%1$d</xliff:g>"</string>
-    <!-- no translation found for auracast_audio_stream (5926510573885978621) -->
-    <skip />
-    <!-- no translation found for auracast_tap_to_listen (7697372694182498913) -->
-    <skip />
-    <!-- no translation found for auracast_no_streams_nearby (6912286152036618826) -->
-    <skip />
-    <!-- no translation found for auracast_password (3575326031431054652) -->
-    <skip />
-    <!-- no translation found for auracast_incorrect_password (4864043351490456232) -->
-    <skip />
-    <!-- no translation found for auracast_no_headphones_message (7319238283147915852) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_announcement (2810113283858853394) -->
-    <skip />
-    <!-- no translation found for auracast_metadata_media_broadcast (318175370624572490) -->
-    <skip />
-    <!-- no translation found for auracast_bluetooth_off (8967694346365341441) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening_to (387964016459886378) -->
-    <skip />
-    <!-- no translation found for auracast_qs_tile_listening (5988619652191983262) -->
-    <skip />
-    <!-- no translation found for auracast_could_not_launch_settings (3062737232946141290) -->
-    <skip />
-    <!-- no translation found for auracast_error (4710924875107357346) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_added (125443245267176297) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_stopped (8835373442522960102) -->
-    <skip />
-    <!-- no translation found for auracast_toast_stream_ended (5538832255388411556) -->
-    <skip />
-    <!-- no translation found for personal_context_dashboard_title (4525710288122371983) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_summary (2245630093843987548) -->
-    <skip />
-    <!-- no translation found for personal_context_main_switch_title (8180045818716974016) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_preconditions (2220804528791931774) -->
-    <skip />
-    <!-- no translation found for personal_context_settings_unavailable (453894449118181064) -->
-    <skip />
+    <string name="auracast_audio_stream" msgid="5926510573885978621">"Mtiririko wa Maudhui ya Sauti"</string>
+    <string name="auracast_tap_to_listen" msgid="7697372694182498913">"Gusa ili usikilize Auracast kwenye vifaa vya sauti vya masikioni vya LE Audio"</string>
+    <string name="auracast_no_streams_nearby" msgid="6912286152036618826">"Hakuna mitiririko ya maudhui ya sauti karibu"</string>
+    <string name="auracast_password" msgid="3575326031431054652">"Nenosiri"</string>
+    <string name="auracast_incorrect_password" msgid="4864043351490456232">"Nenosiri si sahihi"</string>
+    <string name="auracast_no_headphones_message" msgid="7319238283147915852">"Kusikiliza mtiririko wa maudhui ya sauti, unganisha vipokea sauti vya kichwani vinavyotumia LE Audio kwenye kifaa hiki."</string>
+    <string name="auracast_metadata_announcement" msgid="2810113283858853394">"Tangazo"</string>
+    <string name="auracast_metadata_media_broadcast" msgid="318175370624572490">"Matangazo ya Maudhui"</string>
+    <string name="auracast_bluetooth_off" msgid="8967694346365341441">"Bluetooth imezimwa"</string>
+    <string name="auracast_qs_tile_listening_to" msgid="387964016459886378">"Inasikiliza <xliff:g id="STREAM_NAME">%1$s</xliff:g>"</string>
+    <string name="auracast_qs_tile_listening" msgid="5988619652191983262">"Inasikiliza"</string>
+    <string name="auracast_could_not_launch_settings" msgid="3062737232946141290">"Imeshindwa kuwasha mipangilio"</string>
+    <string name="auracast_error" msgid="4710924875107357346">"Hitilafu"</string>
+    <string name="auracast_toast_stream_added" msgid="125443245267176297">"Umeweka mtiririko wa maudhui ya sauti"</string>
+    <string name="auracast_toast_stream_stopped" msgid="8835373442522960102">"Mtiririko wa maudhui ya sauti umefungwa"</string>
+    <string name="auracast_toast_stream_ended" msgid="5538832255388411556">"Mtiririko wa maudhui ya sauti umekwisha"</string>
+    <string name="personal_context_dashboard_title" msgid="4525710288122371983">"Usaidizi Unaojituma"</string>
+    <string name="personal_context_settings_summary" msgid="2245630093843987548">"Kipengele cha Usaidizi Unaojituma hutumia maudhui yaliyo kwenye skrini yako, arifa na maelezo kutoka kwenye programu unazochagua ili kukuonyesha mapendekezo katika wakati unaofaa."</string>
+    <string name="personal_context_main_switch_title" msgid="8180045818716974016">"Tumia Usaidizi Unaojituma"</string>
+    <string name="personal_context_settings_preconditions" msgid="2220804528791931774">"Ni sharti kifaa kitumie Usaidizi Unaojituma"</string>
+    <string name="personal_context_settings_unavailable" msgid="453894449118181064">"Usaidizi Unaojituma haupatikani kwenye kifaa hiki"</string>
 </resources>
