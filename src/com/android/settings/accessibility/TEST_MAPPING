@@ -1,6 +1,14 @@
 {
   "presubmit": [
     {
+      "name": "SettingsRoboTests",
+      "options": [
+        {
+          "include-filter": "com.android.settings.accessibility"
+        }
+      ]
+    },
+    {
       "name": "SettingsUnitTests",
       "options": [
         {

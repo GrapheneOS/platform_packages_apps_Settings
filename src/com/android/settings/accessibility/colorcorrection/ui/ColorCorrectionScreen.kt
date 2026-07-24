@@ -28,6 +28,7 @@ import com.android.graphics.surfaceflinger.flags.Flags
 import com.android.internal.accessibility.AccessibilityShortcutController.DALTONIZER_COMPONENT_NAME
 import com.android.settings.R
 import com.android.settings.accessibility.AccessibilityUtil
+import com.android.settings.accessibility.ColorCorrectionSurveyButtonPreference
 import com.android.settings.accessibility.FeedbackManager
 import com.android.settings.accessibility.ToggleDaltonizerPreferenceFragment
 import com.android.settings.accessibility.colorcorrection.data.ColorCorrectionModeDataStore
@@ -351,6 +352,7 @@ class ColorCorrectionScreen :
                     }
                 +FooterPreference()
                 +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }
+                +ColorCorrectionSurveyButtonPreference(metricsCategory)
             } else {
                 +IntroPreference()
                 +ColorCorrectionPreviewPreference()
@@ -381,6 +383,7 @@ class ColorCorrectionScreen :
                     }
                 +FooterPreference()
                 +FeedbackButtonPreference { FeedbackManager(context, metricsCategory) }
+                +ColorCorrectionSurveyButtonPreference(metricsCategory)
             }
         }
 
