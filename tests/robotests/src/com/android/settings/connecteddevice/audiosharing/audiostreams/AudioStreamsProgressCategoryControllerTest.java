@@ -238,8 +238,10 @@ public class AudioStreamsProgressCategoryControllerTest {
     }
 
     @Test
-    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
     public void testOnStart_initNoDevice_showDialog() {
+        // Turn Bluetooth OFF so that "No LE Device" dialog is shown and clean up occurs
+        when(mLocalBluetoothAdapter.isEnabled()).thenReturn(false);
+
         FragmentController.setupFragment(mFragment);
         mController.setFragment(mFragment);
         mController.displayPreference(mScreen);
@@ -660,7 +662,6 @@ public class AudioStreamsProgressCategoryControllerTest {
     }
 
     @Test
-    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
     public void testHandleSourceFound_sameIdWithSourceFromQrCode_updateMetadataAndState() {
         // Setup a device
         ShadowAudioStreamsHelper.setCachedBluetoothDeviceInSharingOrLeConnected(mDevice);

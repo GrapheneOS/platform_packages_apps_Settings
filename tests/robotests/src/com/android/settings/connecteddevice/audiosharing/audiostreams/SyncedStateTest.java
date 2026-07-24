@@ -111,11 +111,11 @@ public class SyncedStateTest {
     }
 
     @Test
-    @DisableFlags(com.android.settings.flags.Flags.FLAG_ENABLE_LE_AUDIO_SHARING_DISCOVERY_FIRST)
     public void testGetOnClickListener_isNotEncrypted_handleSourceAddRequest() {
         Preference.OnPreferenceClickListener listener =
                 mInstance.getOnClickListener(mMockController);
         when(mMockPreference.getAudioStreamMetadata()).thenReturn(mMockMetadata);
+        when(mMockController.hasLeAudioDeviceConnected()).thenReturn(true);
 
         listener.onPreferenceClick(mMockPreference);
         shadowMainLooper().idle();
@@ -165,6 +165,7 @@ public class SyncedStateTest {
                                 ENCRYPTED_METADATA));
         when(mMockPreference.getContext()).thenReturn(mMockContext);
         when(mMockPreference.getTitle()).thenReturn(BROADCAST_TITLE);
+        when(mMockController.hasLeAudioDeviceConnected()).thenReturn(true);
 
         Preference.OnPreferenceClickListener listener =
                 mInstance.getOnClickListener(mMockController);
