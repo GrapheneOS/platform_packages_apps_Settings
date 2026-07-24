@@ -123,7 +123,7 @@ public class RingVibrationTogglePreferenceControllerTest {
     }
 
     @Test
-    @EnableFlags(com.android.settings.accessibility.Flags.FLAG_SYNC_VIBRATE_WHEN_RINGING_SETTING)
+    @EnableFlags(android.os.vibrator.Flags.FLAG_SYNC_VIBRATE_WHEN_RINGING_SETTING)
     public void updateState_vibrateWhenRingingOff_shouldBeUnchecked() {
         when(mAudioManager.isRampingRingerEnabled()).thenReturn(false);
         updateSetting(Settings.System.VIBRATE_WHEN_RINGING, OFF);

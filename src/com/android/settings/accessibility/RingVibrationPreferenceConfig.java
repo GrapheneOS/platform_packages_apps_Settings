@@ -25,6 +25,8 @@ import android.os.VibrationAttributes;
 import android.os.Vibrator;
 import android.provider.Settings;
 
+import android.os.vibrator.Flags;
+
 /** General configuration for ringtone vibration intensity settings. */
 public class RingVibrationPreferenceConfig extends VibrationPreferenceConfig {
     private final AudioManager mAudioManager;
