@@ -1531,6 +1531,42 @@ class ConfirmSupervisionCredentialsActivityTest {
     }
 
     @Test
+    @EnableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onAuthenticationSucceeded_forceConfirmation_doesNotStartAuthSession_returnsResultOK() {
+        setupDefaultMocks()
+        // Re-initialize the activity with forceConfirm = true
+        setUpActivity(forceConfirm = true)
+        mActivityController.setup()
+
+        mActivity.mAuthenticationCallback.onAuthenticationSucceeded(null)
+
+        // Verify that the auth session is NOT started because forceConfirmation is true
+        assertThat(
+                SupervisionSessionController.getInstance(context)
+                    .isSessionActive(SUPERVISION_AUTH_SESSION_KEY)
+            )
+            .isFalse()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+    }
+
+    @Test
+    @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_SESSION_UPDATES)
+    fun onAuthenticationSucceededUsingLegacyAuthController_forceConfirmation_startsAuthSession_returnsResultOK() {
+        setupDefaultMocks()
+        // Re-initialize the activity with forceConfirm = true
+        setUpActivity(forceConfirm = true)
+        setupDashboardAsRunningTask()
+        mActivityController.setup()
+
+        mActivity.mAuthenticationCallback.onAuthenticationSucceeded(null)
+
+        // Verify that the auth session IS started because the flag is disabled (legacy fallback)
+        assertThat(SupervisionAuthController.getInstance(context).isSessionActive(mActivity.taskId))
+            .isTrue()
+        assertThat(shadowActivity.resultCode).isEqualTo(Activity.RESULT_OK)
+    }
+
+    @Test
     @DisableFlags(Flags.FLAG_ENABLE_SUPERVISION_SETTINGS_UI_UPDATES)
     fun onCreate_noSupervisingUser_flagDisabled_triggersErrorHandler() {
         // Arrange: Return empty list so supervisingUserHandle() returns null

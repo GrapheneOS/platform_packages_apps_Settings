@@ -146,6 +146,10 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
         }
     }
 
+    private val forceConfirmation: Boolean by lazy {
+        intent.getBooleanExtra(EXTRA_FORCE_CONFIRMATION, false)
+    }
+
     @VisibleForTesting
     val mAuthenticationCallback =
         object : AuthenticationCallback() {
@@ -267,7 +271,6 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                     getResultLauncher.launch(setupIntent)
                     return
                 }
-                val forceConfirmation = intent.getBooleanExtra(EXTRA_FORCE_CONFIRMATION, false)
                 val isSessionActive =
                     if (Flags.enableSupervisionSettingsSessionUpdates())
                         SupervisionSessionController.getInstance(this)
@@ -304,7 +307,6 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
                 }
             } else {
                 // --- SUPERVISION CREDENTIAL IS SET ---
-                val forceConfirmation = intent.getBooleanExtra(EXTRA_FORCE_CONFIRMATION, false)
                 val isSessionActive =
                     if (Flags.enableSupervisionSettingsSessionUpdates())
                         SupervisionSessionController.getInstance(this)
@@ -503,7 +505,12 @@ class ConfirmSupervisionCredentialsActivity : FragmentActivity() {
     }
 
     private fun setSuccessfulAuthenticationResultAndFinish(resultData: Intent? = null) {
-        if (!restrictToCaller) {
+        // Only start a session if confirmation wasn't forced and the approval methods are not
+        // restricted to the caller.
+        if (
+            (!Flags.enableSupervisionSettingsSessionUpdates() || !forceConfirmation) &&
+                !restrictToCaller
+        ) {
             if (Flags.enableSupervisionSettingsSessionUpdates()) {
                 val sessionsRepository =
                     SupervisionSessionController.getInstance(
