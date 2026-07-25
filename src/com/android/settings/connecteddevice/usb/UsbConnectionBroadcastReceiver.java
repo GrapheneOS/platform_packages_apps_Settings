@@ -146,7 +146,7 @@ public class UsbConnectionBroadcastReceiver extends BroadcastReceiver implements
     /**
      * Interface definition for a callback to be invoked when usb connection is changed.
      */
-    interface UsbConnectionListener {
+    public interface UsbConnectionListener {
         void onUsbConnectionChanged(boolean connected, long functions, int powerRole, int dataRole,
                 boolean isUsbConfigured);
     }
