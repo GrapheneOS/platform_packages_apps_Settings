@@ -293,10 +293,8 @@ public class SettingsHomepageActivity extends FragmentActivity implements
             launchDeepLinkIntentToRight();
         }
 
-        // Settings app may be launched on an existing task. Reset SplitPairRule of SubSettings here
-        // to prevent SplitPairRule of an existing task applied on a new started Settings app.
-        if (mIsEmbeddingActivityEnabled
-                && (getIntent().getFlags() & Intent.FLAG_ACTIVITY_CLEAR_TOP) != 0) {
+        // Register split rules before the first layout so the homepage lays out two-pane.
+        if (shouldInitSplitPairRules()) {
             initSplitPairRules();
         }
 
@@ -359,6 +357,28 @@ public class SettingsHomepageActivity extends FragmentActivity implements
     public void onConfigurationChanged(Configuration newConfig) {
         super.onConfigurationChanged(newConfig);
         updateHomepageUI();
+    }
+
+    /**
+     * Whether to register the activity-embedding split rules from {@link #onCreate}, before the
+     * first layout, so the homepage lays out two-pane.
+     */
+    private boolean shouldInitSplitPairRules() {
+        // Activity embedding must be supported.
+        if (!mIsEmbeddingActivityEnabled) {
+            return false;
+        }
+
+        // CLEAR_TOP relaunch on an existing task: reset the rules for the new activity instance.
+        if ((getIntent().getFlags() & Intent.FLAG_ACTIVITY_CLEAR_TOP) != 0) {
+            return true;
+        }
+
+        // Post-Setup Wizard launch: if the process started during OOBE (rules are skipped), the
+        // async observer is too slow to prevent a single-pane layout on the first tap. Gated on the
+        // desktop-first search-in-primary-pane feature for safety.
+        // TODO(b/538947593): generalize beyond the desktop-first gate for all embedding.
+        return ActivityEmbeddingUtils.isSearchInPrimaryPaneEnabled(this);
     }
 
     private void updateSplitLayout() {
