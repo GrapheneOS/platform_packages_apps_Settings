@@ -40,6 +40,10 @@ public class CustomizableLockScreenQuickAffordancesPreferenceController extends
 
     @Override
     public int getAvailabilityStatus() {
+        if (mContext.getResources().getBoolean(
+                R.bool.config_hide_lockscreen_shortcuts_settings_page)) {
+            return UNSUPPORTED_ON_DEVICE;
+        }
         return CustomizableLockScreenUtils.isFeatureEnabled(mContext)
                 ? AVAILABLE
                 : UNSUPPORTED_ON_DEVICE;
