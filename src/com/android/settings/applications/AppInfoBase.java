@@ -338,14 +338,20 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
         args.putString(AppInfoBase.ARG_PACKAGE_NAME, pkg);
         args.putInt(AppInfoBase.ARG_PACKAGE_UID, uid);
 
-        new SubSettingLauncher(source.getContext())
+        SubSettingLauncher launcher = new SubSettingLauncher(source.getContext())
                 .setDestination(fragment.getName())
                 .setSourceMetricsCategory(sourceMetricsCategory)
                 .setTitleText(title)
                 .setArguments(args)
-                .setUserHandle(new UserHandle(UserHandle.getUserId(uid)))
-                .setResultListener(source, request)
-                .launch();
+                .setResultListener(source, request);
+
+        // For HSU apps, launch the activity in the current user's context (e.g. user 10)
+        // because user 0 (system user) is headless and cannot display UI.
+        if (!android.multiuser.Flags.hsuAppManagement()
+                || !HsuUtils.isHsuApp(source.getContext(), uid)) {
+            launcher.setUserHandle(UserHandle.getUserHandleForUid(uid));
+        }
+        launcher.launch();
     }
 
     /** Starts app info fragment from SPA pages. */
@@ -355,13 +361,19 @@ public abstract class AppInfoBase extends SettingsPreferenceFragment
         args.putString(AppInfoBase.ARG_PACKAGE_NAME, app.packageName);
         args.putInt(AppInfoBase.ARG_PACKAGE_UID, app.uid);
 
-        new SubSettingLauncher(context)
+        SubSettingLauncher launcher = new SubSettingLauncher(context)
                 .setDestination(fragment.getName())
                 .setSourceMetricsCategory(sourceMetricsCategory)
                 .setTitleText(title)
-                .setArguments(args)
-                .setUserHandle(UserHandle.getUserHandleForUid(app.uid))
-                .launch();
+                .setArguments(args);
+
+        // For HSU apps, launch the activity in the current user's context (e.g. user 10)
+        // because user 0 (system user) is headless and cannot display UI.
+        if (!android.multiuser.Flags.hsuAppManagement()
+                || !HsuUtils.isHsuApp(context, app)) {
+            launcher.setUserHandle(UserHandle.getUserHandleForUid(app.uid));
+        }
+        launcher.launch();
     }
 
     public static class MyAlertDialogFragment extends InstrumentedDialogFragment {
