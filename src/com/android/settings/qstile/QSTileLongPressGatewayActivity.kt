@@ -23,6 +23,7 @@ import android.os.Bundle
 import android.provider.Settings
 import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
+import com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicTileService
 import com.android.settings.core.SubSettingLauncher
 import com.android.settings.development.AdbWirelessDebuggingFragment
 import com.android.settings.development.AdbWirelessDebuggingPreferenceController
@@ -65,6 +66,17 @@ class QSTileLongPressGatewayActivity : AppCompatActivity() {
                     finish()
                     return
                 }
+            }
+            AuracastMicTileService::class.java.name -> {
+                Log.d(TAG, "Long press from AuracastMicTileService, opening Bluetooth settings")
+                val intent =
+                    Intent(Settings.ACTION_BLUETOOTH_SETTINGS).apply {
+                        setPackage(packageName)
+                        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                    }
+                startActivity(intent)
+                finish()
+                return
             }
         }
 
