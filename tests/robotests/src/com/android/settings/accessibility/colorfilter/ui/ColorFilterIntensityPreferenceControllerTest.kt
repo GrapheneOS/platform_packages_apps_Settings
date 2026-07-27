@@ -17,6 +17,7 @@
 package com.android.settings.accessibility.colorfilter.ui
 
 import android.content.Context
+import android.hardware.display.ColorDisplayManager
 import androidx.test.core.app.ApplicationProvider
 import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.core.BasePreferenceController.AVAILABLE
@@ -35,6 +36,9 @@ class ColorFilterIntensityPreferenceControllerTest {
 
     private val context: Context = ApplicationProvider.getApplicationContext()
     private val key = ColorFilterDataStore.PREF_KEY_INTENSITY
+    private val defaultIntensity by lazy {
+        ColorDisplayManager.getDefaultColorFilterIntensity(context)
+    }
     private lateinit var controller: ColorFilterIntensityPreferenceController
 
     @Before
@@ -49,7 +53,7 @@ class ColorFilterIntensityPreferenceControllerTest {
 
     @Test
     fun onPreferenceChange_updatesIntensitySetting() {
-        val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 10
+        val testIntensity = defaultIntensity + 10
 
         controller.onPreferenceChange(ColorFilterIntensitySliderPreference(context), testIntensity)
 
@@ -59,7 +63,7 @@ class ColorFilterIntensityPreferenceControllerTest {
 
     @Test
     fun updateState_intensitySavedInStore_updatesSliderValue() {
-        val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 20
+        val testIntensity = defaultIntensity + 20
         ColorFilterDataStore(context).setInt(ColorFilterDataStore.PREF_KEY_INTENSITY, testIntensity)
         val preference = ColorFilterIntensitySliderPreference(context)
 

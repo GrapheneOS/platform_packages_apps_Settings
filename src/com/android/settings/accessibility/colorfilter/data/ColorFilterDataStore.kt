@@ -18,6 +18,7 @@ package com.android.settings.accessibility.colorfilter.data
 
 import android.content.Context
 import android.graphics.Color
+import android.hardware.display.ColorDisplayManager
 import android.provider.Settings
 import android.util.Log
 import com.android.settings.R
@@ -47,7 +48,12 @@ open class ColorFilterDataStore(private val context: Context) :
     @Volatile private var lastColorFilterValue: Int? = secureStore.getInt(KEY_COLOR_FILTER)
     @Volatile private var lastEnabledValue: Boolean = secureStore.getBoolean(KEY_ENABLED) ?: false
 
-    private val defaultColor = DEFAULT_COLOR
+    private val defaultColor: Int by lazy {
+        ColorDisplayManager.getDefaultColorFilterColor(context)
+    }
+    private val defaultIntensity: Int by lazy {
+        ColorDisplayManager.getDefaultColorFilterIntensity(context)
+    }
 
     private val defaultHue: Int by lazy {
         val hsv = FloatArray(3)
@@ -93,13 +99,13 @@ open class ColorFilterDataStore(private val context: Context) :
         }
 
     protected fun getStoredBaseColor(): Int {
-        val currentValue = colorFilterValue ?: return DEFAULT_COLOR
+        val currentValue = colorFilterValue ?: return defaultColor
         val baseColor = getBaseColor(currentValue)
-        return if (baseColor == 0) DEFAULT_COLOR else baseColor
+        return if (baseColor == 0) defaultColor else baseColor
     }
 
     protected fun getStoredIntensity(): Int {
-        val currentValue = colorFilterValue ?: return DEFAULT_INTENSITY
+        val currentValue = colorFilterValue ?: return defaultIntensity
         return getIntensity(currentValue)
     }
 
@@ -120,10 +126,14 @@ open class ColorFilterDataStore(private val context: Context) :
         return combinedValue and MASK_RGB_COLOR
     }
 
-    /** Extracts alpha. Falls back to [DEFAULT_INTENSITY] if alpha is 0. */
+    /** Extracts alpha. Falls back to [defaultIntensity] if alpha is 0. */
     private fun getIntensity(combinedValue: Int): Int {
         val intensity = (combinedValue ushr SHIFT_ALPHA) and MASK_ALPHA_CHANNEL
-        return if (intensity == 0) DEFAULT_INTENSITY else intensity
+        return if (intensity == 0) defaultIntensity else intensity
+    }
+
+    private fun updateSystemColorFilter(baseColor: Int, intensity: Int) {
+        colorFilterValue = getCombinedColorFilterValue(baseColor, intensity)
     }
 
     private fun updateSystemColorFilter(baseColor: Int, intensity: Int, enabled: Boolean) {
@@ -157,13 +167,13 @@ open class ColorFilterDataStore(private val context: Context) :
             return false as? T
         }
         if (key == PREF_KEY_INTENSITY) {
-            return DEFAULT_INTENSITY as? T
+            return defaultIntensity as? T
         }
         if (key == PREF_KEY_HUE) {
             return defaultHue as? T
         }
         if (modeColorMap.containsKey(key)) {
-            return (modeColorMap[key] == DEFAULT_COLOR) as? T
+            return (modeColorMap[key] == defaultColor) as? T
         }
         return null
     }
@@ -190,7 +200,7 @@ open class ColorFilterDataStore(private val context: Context) :
         if (key == PREF_KEY_HUE) {
             if (currentValue == null) return null
             val currentBaseColor = getBaseColor(currentValue)
-            val baseColor = if (currentBaseColor == 0) DEFAULT_COLOR else currentBaseColor
+            val baseColor = if (currentBaseColor == 0) defaultColor else currentBaseColor
             val hsv = FloatArray(3)
             Color.colorToHSV(baseColor or MASK_OPAQUE_ALPHA, hsv)
             return (hsv[0].roundToInt() % 360) as? T
@@ -198,10 +208,8 @@ open class ColorFilterDataStore(private val context: Context) :
         if (modeColorMap.containsKey(key)) {
             if (currentValue == null) return null
             val baseColor = getBaseColor(currentValue)
-            if (baseColor == 0) {
-                return false as? T
-            }
-            return (baseColor == modeColorMap[key]) as? T
+            val effectiveBaseColor = if (baseColor == 0) defaultColor else baseColor
+            return (effectiveBaseColor == modeColorMap[key]) as? T
         }
         return null
     }
@@ -226,7 +234,7 @@ open class ColorFilterDataStore(private val context: Context) :
         if (key == PREF_KEY_INTENSITY) {
             val enabled = enabledValue ?: false
             if (value == null) {
-                updateSystemColorFilter(getStoredBaseColor(), DEFAULT_INTENSITY, enabled)
+                updateSystemColorFilter(getStoredBaseColor(), defaultIntensity)
                 return
             }
             if (value !is Int) return
@@ -246,7 +254,7 @@ open class ColorFilterDataStore(private val context: Context) :
             if (value == null || value == false) {
                 val currentValue = colorFilterValue
                 val currentBaseColor =
-                    if (currentValue != null) getBaseColor(currentValue) else DEFAULT_COLOR
+                    if (currentValue != null) getBaseColor(currentValue) else defaultColor
                 if (currentBaseColor == modeColorMap[key]) {
                     val enabled = enabledValue ?: false
                     updateSystemColorFilter(0, getStoredIntensity(), enabled)
@@ -298,12 +306,12 @@ open class ColorFilterDataStore(private val context: Context) :
             if (newValue != oldValue) {
                 lastColorFilterValue = newValue
 
-                val newBaseColor = if (newValue != null) getBaseColor(newValue) else DEFAULT_COLOR
-                val oldBaseColor = if (oldValue != null) getBaseColor(oldValue) else DEFAULT_COLOR
+                val newBaseColor = if (newValue != null) getBaseColor(newValue) else defaultColor
+                val oldBaseColor = if (oldValue != null) getBaseColor(oldValue) else defaultColor
                 val newIntensity =
-                    if (newValue != null) getIntensity(newValue) else DEFAULT_INTENSITY
+                    if (newValue != null) getIntensity(newValue) else defaultIntensity
                 val oldIntensity =
-                    if (oldValue != null) getIntensity(oldValue) else DEFAULT_INTENSITY
+                    if (oldValue != null) getIntensity(oldValue) else defaultIntensity
 
                 if (newIntensity != oldIntensity) {
                     notifyChange(PREF_KEY_INTENSITY, reason)
@@ -333,13 +341,6 @@ open class ColorFilterDataStore(private val context: Context) :
         internal const val SHIFT_ALPHA = 24
         // Bitmask to set the alpha channel to opaque (255).
         internal const val MASK_OPAQUE_ALPHA = 0xFF000000.toInt()
-
-        // TODO (b/531454847): Move to default in config, now using local value for default color
-        // for accessibility color filter (Blue, 0x0000FF).
-        private const val DEFAULT_COLOR = 0x0000FF
-        // TODO (b/531454847): Move to default in config, now using local value for intensity level
-        // for accessibility color filter (40%).
-        internal const val DEFAULT_INTENSITY = 40
 
         internal const val MIN_INTENSITY = 20
         internal const val MAX_INTENSITY = 100
