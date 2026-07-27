@@ -395,7 +395,9 @@
       "parameters": [],
       "sensitivity": "NoSensitivity",
       "permissions": [],
-      "preconditions": []
+      "preconditions": [
+        "User restriction 'no_config_screen_timeout' must not be set."
+      ]
     },
     {
       "screenKey": "api_screensaver",
@@ -3167,6 +3169,29 @@
         ]
       },
       "set": null
+    },
+    {
+      "screenKey": "api_screen_timeout",
+      "prefKey": "prf_screen_timeout_selector",
+      "type": "CustomEnum:com.android.settings.display.ScreenTimeoutOption",
+      "purpose": "The current screen timeout duration",
+      "parameters": [],
+      "sensitivity": "NoSensitivity",
+      "get": {
+        "permissions": [],
+        "preconditions": [
+          "User restriction 'no_config_screen_timeout' must not be set."
+        ]
+      },
+      "set": {
+        "permissions": [
+          "android.permission.WRITE_SETTINGS"
+        ],
+        "preconditions": [
+          "The selected screen timeout must not exceed the maximum allowed screen timeout.",
+          "User restriction 'no_config_screen_timeout' must not be set."
+        ]
+      }
     },
     {
       "screenKey": "api_screensaver",
