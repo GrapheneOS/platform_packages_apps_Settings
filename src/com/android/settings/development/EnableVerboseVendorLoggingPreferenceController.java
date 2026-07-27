@@ -27,6 +27,7 @@ import androidx.preference.Preference;
 import androidx.preference.TwoStatePreference;
 
 import com.android.settings.core.PreferenceControllerMixin;
+import com.android.settings.core.instrumentation.SettingsStatsLog;
 import com.android.settingslib.development.DeveloperOptionsPreferenceController;
 import com.android.settingslib.utils.ThreadUtils;
 
@@ -72,6 +73,16 @@ public class EnableVerboseVendorLoggingPreferenceController
         // Post to background thread to avoid ANR. Ignore the returned Future.
         ThreadUtils.postOnBackgroundThread(() ->
                 setVerboseLoggingEnabled(isEnabled));
+
+        // Log the state change
+        SettingsStatsLog.write(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED,
+                isEnabled
+                        ? SettingsStatsLog
+                                .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_ON
+                        : SettingsStatsLog
+                                .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_OFF);
+
         return true;
     }
 
@@ -93,6 +104,12 @@ public class EnableVerboseVendorLoggingPreferenceController
         ThreadUtils.postOnBackgroundThread(() ->
                 setVerboseLoggingEnabled(false));
         ((TwoStatePreference) mPreference).setChecked(false);
+
+        // Log OFF state when developer options are disabled
+        SettingsStatsLog.write(
+                SettingsStatsLog.VERBOSE_VENDOR_LOGGING_STATE_CHANGED,
+                SettingsStatsLog
+                        .VERBOSE_VENDOR_LOGGING_STATE_CHANGED__STATE__STATE_OFF);
     }
 
     @VisibleForTesting
