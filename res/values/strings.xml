@@ -1444,7 +1444,7 @@
     <!-- Title for the Private Space page. [CHAR LIMIT=60] -->
     <string name="private_space_title">Private space</string>
     <!-- Summary for the Private Space page. [CHAR LIMIT=NONE] -->
-    <string name="private_space_summary">Keep private apps locked and hidden</string>
+    <string name="private_space_summary">Create a separate space to hide apps even when sharing a device</string>
     <!-- Description for the Private Space page. [CHAR LIMIT=NONE] -->
     <string name="private_space_description">Keep private apps in a separate space that you can hide or lock</string>
     <!-- Title for the precondition to check if Private Space authentication is allowed. [CHAR LIMIT=NONE] -->
