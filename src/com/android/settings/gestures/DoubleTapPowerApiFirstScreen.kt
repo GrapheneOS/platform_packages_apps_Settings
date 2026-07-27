@@ -31,7 +31,6 @@ import com.android.settingslib.metadata.preferencesapi.preconditions.Custom
 import com.android.settingslib.metadata.preferencesapi.preconditions.HardwareUnsupported
 import com.android.settingslib.metadata.preferencesapi.preconditions.PreconditionStability
 import com.android.settingslib.metadata.preferencesapi.types.CustomEnum
-import com.android.settingslib.metadata.preferencesapi.types.EType
 import com.android.settingslib.metadata.preferencesapi.types.EnumApiWithRes
 
 // LINT.IfChange
@@ -55,7 +54,11 @@ class DoubleTapPowerApiFirstScreen :
         }
 
         precondition(R.string.double_press_power_gesture_precondition) {
-            if (DoubleTapPowerSettingsUtils.isMultiTargetDoubleTapPowerButtonGestureAvailable(context)) {
+            if (
+                DoubleTapPowerSettingsUtils.isMultiTargetDoubleTapPowerButtonGestureAvailable(
+                    context
+                )
+            ) {
                 Allowed
             } else {
                 HardwareUnsupported(R.string.api_double_tap_power_screen_gesture_unsupported)
@@ -101,8 +104,11 @@ class DoubleTapPowerApiFirstScreen :
                         )
                     }
                 }
-                precondition(R.string.wallet_service_available_precondition) {
-                    if (QuickAccessWalletClient.create(context).isWalletServiceAvailable) {
+                valuePrecondition(R.string.wallet_service_available_precondition) { value ->
+                    if (
+                        value != PowerButtonLaunchApp.WALLET.asApiValue ||
+                            QuickAccessWalletClient.create(context).isWalletServiceAvailable
+                    ) {
                         Allowed
                     } else {
                         Custom(

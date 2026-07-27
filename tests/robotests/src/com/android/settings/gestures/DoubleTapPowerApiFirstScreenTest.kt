@@ -176,13 +176,27 @@ class DoubleTapPowerApiFirstScreenTest {
 
     @Test
     @Config(shadows = [MyShadowQuickAccessWalletClientImpl::class])
-    fun setRadioPreference_walletServiceNotAvailable__throwsFailedPreconditionException() {
+    fun setRadioPreference_asLaunchCamera_walletServiceNotAvailable_returnCameraLaunchValue() {
+        MyShadowQuickAccessWalletClientImpl.setWalletServiceAvailable(false)
+
+        tester.set(
+            DoubleTapPowerApiFirstScreen.RADIO_PREFERENCE_KEY,
+            PowerButtonLaunchApp.CAMERA.asApiValue,
+        )
+
+        assertThat(Settings.Secure.getInt(context.contentResolver, DOUBLE_TAP_POWER_BUTTON_GESTURE))
+            .isEqualTo(DoubleTapPowerApiFirstScreen.CAMERA_LAUNCH_VALUE)
+    }
+
+    @Test
+    @Config(shadows = [MyShadowQuickAccessWalletClientImpl::class])
+    fun setRadioPreference_asLaunchWallet_walletServiceNotAvailable_throwsFailedPreconditionException() {
         MyShadowQuickAccessWalletClientImpl.setWalletServiceAvailable(false)
 
         assertFailsWith<FailedPreconditionException> {
             tester.set(
                 DoubleTapPowerApiFirstScreen.RADIO_PREFERENCE_KEY,
-                PowerButtonLaunchApp.CAMERA.asApiValue,
+                PowerButtonLaunchApp.WALLET.asApiValue,
             )
         }
     }
