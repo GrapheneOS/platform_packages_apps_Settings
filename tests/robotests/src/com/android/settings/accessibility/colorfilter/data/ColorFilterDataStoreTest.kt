@@ -263,6 +263,8 @@ class ColorFilterDataStoreTest {
                 -1,
             )
         assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0)
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue).isEqualTo(240)
     }
 
     @Test
@@ -299,6 +301,117 @@ class ColorFilterDataStoreTest {
         assertThat(getStoredIntensity(storedValue)).isEqualTo(initialIntensity)
     }
 
+    @Test
+    fun getValue_hueRoseColor_returns330() {
+        setSecureColorFilter(COLOR_ROSE)
+
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue).isEqualTo(HUE_ROSE)
+    }
+
+    @Test
+    fun setValue_hue330_storesRoseColor() {
+        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, HUE_ROSE)
+
+        val storedValue =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                ColorFilterDataStore.KEY_COLOR_FILTER,
+                0,
+            )
+        assertThat(getStoredBaseColor(storedValue)).isEqualTo(COLOR_ROSE)
+    }
+
+    @Test
+    fun setValue_hue360_storesRedAndPreserves360() {
+        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, HUE_RED_360)
+
+        val storedValue =
+            Settings.Secure.getInt(
+                appContext.contentResolver,
+                ColorFilterDataStore.KEY_COLOR_FILTER,
+                0,
+            )
+        assertThat(getStoredBaseColor(storedValue)).isEqualTo(COLOR_RED)
+
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue).isEqualTo(HUE_RED_360)
+    }
+
+    @Test
+    fun getValue_hue_whenBaseColorZero_returnsStoredHue() {
+        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, 180)
+        setSecureColorFilter(buildColorFilterValue(0, TEST_INTENSITY_MID))
+
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue).isEqualTo(180)
+    }
+
+    @Test
+    fun getValue_hue_whenBaseColorZeroAndNoStoredHue_returnsDefaultHue() {
+        Settings.Secure.putString(appContext.contentResolver, ColorFilterDataStore.KEY_HUE, null)
+        setSecureColorFilter(buildColorFilterValue(0, TEST_INTENSITY_MID))
+
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue)
+            .isEqualTo(
+                dataStore.getDefaultValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+            )
+    }
+
+    @Test
+    fun setValue_nullHue_removesHueKey() {
+        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, HUE_ROSE)
+        assertThat(
+                Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_HUE, -1)
+            )
+            .isEqualTo(HUE_ROSE)
+
+        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, null)
+        assertThat(
+                Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_HUE, -1)
+            )
+            .isEqualTo(-1)
+    }
+
+    @Test
+    fun getValue_uninitialized_returnsNull() {
+        Settings.Secure.putString(
+            appContext.contentResolver,
+            ColorFilterDataStore.KEY_COLOR_FILTER,
+            null,
+        )
+
+        val intensity =
+            dataStore.getValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType)
+        assertThat(intensity).isNull()
+
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue).isNull()
+
+        val isBlue = dataStore.getValue(KEY_MODE_BLUE, Boolean::class.javaObjectType)
+        assertThat(isBlue).isNull()
+    }
+
+    @Test
+    fun onKeyChanged_externalColorFilterChange_staleHueIgnored() {
+        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, HUE_ROSE)
+
+        assertThat(
+                Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_HUE, -1)
+            )
+            .isEqualTo(HUE_ROSE)
+
+        setSecureColorFilter(COLOR_BLUE)
+
+        val storedHue =
+            Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_HUE, -1)
+        assertThat(storedHue).isEqualTo(HUE_ROSE)
+
+        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        assertThat(hue).isEqualTo(240) // Blue hue is 240
+    }
+
     private fun setSecureColorFilter(value: Int) {
         Settings.Secure.putInt(
             appContext.contentResolver,
@@ -310,6 +423,9 @@ class ColorFilterDataStoreTest {
     private fun buildColorFilterValue(baseColor: Int, intensity: Int = 0): Int =
         ((intensity and ColorFilterDataStore.MASK_ALPHA_CHANNEL) shl
             ColorFilterDataStore.SHIFT_ALPHA) or (baseColor and ColorFilterDataStore.MASK_RGB_COLOR)
+
+    private fun getStoredBaseColor(storedValue: Int): Int =
+        storedValue and ColorFilterDataStore.MASK_RGB_COLOR
 
     private fun getStoredIntensity(storedValue: Int): Int =
         (storedValue ushr ColorFilterDataStore.SHIFT_ALPHA) and
@@ -323,6 +439,9 @@ class ColorFilterDataStoreTest {
         private const val KEY_MODE_ROSE = "color_filter_mode_rose"
         private const val KEY_MODE_BLUE = "color_filter_mode_blue"
         private const val KEY_MODE_INVALID = "invalid_key"
+
+        private const val HUE_ROSE = 330
+        private const val HUE_RED_360 = 360
 
         private const val TEST_INTENSITY_LOW = 20
         private const val TEST_INTENSITY_MID = 50

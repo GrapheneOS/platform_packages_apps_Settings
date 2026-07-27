@@ -17,6 +17,7 @@
 package com.android.settings.accessibility.colorfilter.data
 
 import android.content.Context
+import android.graphics.Color
 import android.provider.Settings
 import android.util.Log
 import com.android.settings.R
@@ -24,12 +25,13 @@ import com.android.settingslib.datastore.KeyValueStore
 import com.android.settingslib.datastore.KeyedDataObservable
 import com.android.settingslib.datastore.KeyedObserver
 import com.android.settingslib.datastore.SettingsSecureStore
+import kotlin.math.roundToInt
 
 /**
  * DataStore for accessibility color filter modes.
  *
  * Provides type-safe read and write access to color filter settings, handling base color and
- * intensity (persisted in the alpha channel of the system color filter setting).
+ * intensity (persisted in the alpha channel of the system color filter setting), and custom hue.
  *
  * Note: Base color 0 is reserved as a sentinel meaning 'no mode selected'. It should not be used as
  * a valid color in R.array.color_filter_type_values. When base color is 0, we still pack intensity
@@ -41,6 +43,14 @@ open class ColorFilterDataStore(private val context: Context) :
     KeyValueStore, KeyedDataObservable<String>(), KeyedObserver<String> {
 
     protected val secureStore = SettingsSecureStore.get(context)
+
+    private val defaultColor = DEFAULT_COLOR
+
+    private val defaultHue: Int by lazy {
+        val hsv = FloatArray(3)
+        Color.colorToHSV(defaultColor or MASK_OPAQUE_ALPHA, hsv)
+        hsv[0].roundToInt() % 360
+    }
 
     private val modeColorMap: Map<String, Int> by lazy {
         val keys = context.resources.getStringArray(R.array.color_filter_mode_keys)
@@ -105,13 +115,16 @@ open class ColorFilterDataStore(private val context: Context) :
     }
 
     override fun contains(key: String): Boolean {
-        return key == KEY_INTENSITY || modeColorMap.containsKey(key)
+        return key == KEY_INTENSITY || key == KEY_HUE || modeColorMap.containsKey(key)
     }
 
     @Suppress("UNCHECKED_CAST")
     override fun <T : Any> getDefaultValue(key: String, valueType: Class<T>): T? {
         if (key == KEY_INTENSITY) {
             return DEFAULT_INTENSITY as? T
+        }
+        if (key == KEY_HUE) {
+            return defaultHue as? T
         }
         if (modeColorMap.containsKey(key)) {
             return (modeColorMap[key] == DEFAULT_COLOR) as? T
@@ -126,6 +139,30 @@ open class ColorFilterDataStore(private val context: Context) :
             if (currentValue == null) return null
             val intensity = getIntensity(currentValue)
             return intensity.coerceIn(MIN_INTENSITY, MAX_INTENSITY) as? T
+        }
+        if (key == KEY_HUE) {
+            if (currentValue == null) return null
+            val currentBaseColor = getBaseColor(currentValue)
+
+            // Try to use stored hue if it matches the current base color (or if no base color is
+            // selected)
+            val storedHue = secureStore.getInt(KEY_HUE)
+            if (storedHue != null) {
+                if (currentBaseColor == 0) {
+                    return storedHue as? T
+                }
+                val expectedColor =
+                    Color.HSVToColor(floatArrayOf(storedHue.toFloat(), 1.0f, 1.0f)) and
+                        MASK_RGB_COLOR
+                if (expectedColor == currentBaseColor) {
+                    return storedHue as? T
+                }
+            }
+
+            val baseColor = if (currentBaseColor == 0) DEFAULT_COLOR else currentBaseColor
+            val hsv = FloatArray(3)
+            Color.colorToHSV(baseColor or MASK_OPAQUE_ALPHA, hsv)
+            return (hsv[0].roundToInt() % 360) as? T
         }
         if (modeColorMap.containsKey(key)) {
             if (currentValue == null) return null
@@ -146,6 +183,18 @@ open class ColorFilterDataStore(private val context: Context) :
             }
             if (value !is Int) return
             updateSystemColorFilter(getStoredBaseColor(), value)
+            return
+        }
+        if (key == KEY_HUE) {
+            if (value == null) {
+                secureStore.setInt(KEY_HUE, null)
+                return
+            }
+            if (value !is Int) return
+            val hsv = floatArrayOf(value.toFloat(), 1.0f, 1.0f)
+            val selectedBaseColor = Color.HSVToColor(hsv) and MASK_RGB_COLOR
+            secureStore.setInt(KEY_HUE, value)
+            updateSystemColorFilter(selectedBaseColor, getStoredIntensity())
             return
         }
         if (modeColorMap.containsKey(key)) {
@@ -191,6 +240,13 @@ open class ColorFilterDataStore(private val context: Context) :
         internal const val MAX_INTENSITY = 100
 
         internal const val KEY_COLOR_FILTER = Settings.Secure.ACCESSIBILITY_COLOR_FILTER
+
+        // The color_filter_intensity is not an official setting. It is a local preference key
+        // used by this data store to expose the intensity value, which is packed into the alpha
+        // channel of ACCESSIBILITY_COLOR_FILTER.
         internal const val KEY_INTENSITY = "color_filter_intensity"
+        // The color_filter_hue is a transient secure setting (not an official Setting, not part
+        // of Backup & Restore) and is only used for temporary 360 boundary preservation.
+        internal const val KEY_HUE = "color_filter_hue"
     }
 }
