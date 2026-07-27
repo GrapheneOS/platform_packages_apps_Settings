@@ -34,7 +34,7 @@ class ColorFilterIntensityPreferenceControllerTest {
     @get:Rule val settingsStoreRule = SettingsStoreRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val key = ColorFilterDataStore.KEY_INTENSITY
+    private val key = ColorFilterDataStore.PREF_KEY_INTENSITY
     private lateinit var controller: ColorFilterIntensityPreferenceController
 
     @Before
@@ -53,14 +53,14 @@ class ColorFilterIntensityPreferenceControllerTest {
 
         controller.onPreferenceChange(ColorFilterIntensitySliderPreference(context), testIntensity)
 
-        assertThat(ColorFilterDataStore(context).getInt(ColorFilterDataStore.KEY_INTENSITY))
+        assertThat(ColorFilterDataStore(context).getInt(ColorFilterDataStore.PREF_KEY_INTENSITY))
             .isEqualTo(testIntensity)
     }
 
     @Test
     fun updateState_intensitySavedInStore_updatesSliderValue() {
         val testIntensity = ColorFilterDataStore.DEFAULT_INTENSITY + 20
-        ColorFilterDataStore(context).setInt(ColorFilterDataStore.KEY_INTENSITY, testIntensity)
+        ColorFilterDataStore(context).setInt(ColorFilterDataStore.PREF_KEY_INTENSITY, testIntensity)
         val preference = ColorFilterIntensitySliderPreference(context)
 
         controller.updateState(preference)

@@ -162,7 +162,7 @@ class ColorFilterDataStoreTest {
     fun setValue_intensity_updatesColorFilterAlpha() {
         setSecureColorFilter(COLOR_RED)
         dataStore.setValue(
-            ColorFilterDataStore.KEY_INTENSITY,
+            ColorFilterDataStore.PREF_KEY_INTENSITY,
             Int::class.javaObjectType,
             TEST_INTENSITY_MID,
         )
@@ -180,7 +180,7 @@ class ColorFilterDataStoreTest {
         assertThat(
                 Settings.Secure.getString(
                     appContext.contentResolver,
-                    ColorFilterDataStore.KEY_INTENSITY,
+                    ColorFilterDataStore.PREF_KEY_INTENSITY,
                 )
             )
             .isNull()
@@ -189,7 +189,7 @@ class ColorFilterDataStoreTest {
     @Test
     fun setValue_intensityTooHigh_clampsToMax() {
         setSecureColorFilter(COLOR_RED)
-        dataStore.setValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType, 150)
+        dataStore.setValue(ColorFilterDataStore.PREF_KEY_INTENSITY, Int::class.javaObjectType, 150)
 
         val storedValue =
             Settings.Secure.getInt(
@@ -203,7 +203,7 @@ class ColorFilterDataStoreTest {
     @Test
     fun setValue_intensityTooLow_clampsToMin() {
         setSecureColorFilter(COLOR_RED)
-        dataStore.setValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType, 10)
+        dataStore.setValue(ColorFilterDataStore.PREF_KEY_INTENSITY, Int::class.javaObjectType, 10)
 
         val storedValue =
             Settings.Secure.getInt(
@@ -219,7 +219,7 @@ class ColorFilterDataStoreTest {
         setSecureColorFilter(buildColorFilterValue(COLOR_RED, 150))
 
         val intensity =
-            dataStore.getValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType)
+            dataStore.getValue(ColorFilterDataStore.PREF_KEY_INTENSITY, Int::class.javaObjectType)
         assertThat(intensity).isEqualTo(ColorFilterDataStore.MAX_INTENSITY)
     }
 
@@ -228,7 +228,7 @@ class ColorFilterDataStoreTest {
         setSecureColorFilter(buildColorFilterValue(COLOR_RED, 10))
 
         val intensity =
-            dataStore.getValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType)
+            dataStore.getValue(ColorFilterDataStore.PREF_KEY_INTENSITY, Int::class.javaObjectType)
         assertThat(intensity).isEqualTo(ColorFilterDataStore.MIN_INTENSITY)
     }
 
@@ -236,7 +236,7 @@ class ColorFilterDataStoreTest {
     fun setValue_nullIntensity_resetsIntensityToDefaultInFilterValue() {
         setSecureColorFilter(buildColorFilterValue(COLOR_RED, TEST_INTENSITY_MID))
 
-        dataStore.setValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType, null)
+        dataStore.setValue(ColorFilterDataStore.PREF_KEY_INTENSITY, Int::class.javaObjectType, null)
 
         val storedValue =
             Settings.Secure.getInt(
@@ -251,7 +251,7 @@ class ColorFilterDataStoreTest {
     @Test
     fun setValue_intensityWhenFilterUnset_preservesBaseColorZero() {
         dataStore.setValue(
-            ColorFilterDataStore.KEY_INTENSITY,
+            ColorFilterDataStore.PREF_KEY_INTENSITY,
             Int::class.javaObjectType,
             TEST_INTENSITY_MID,
         )
@@ -263,7 +263,7 @@ class ColorFilterDataStoreTest {
                 -1,
             )
         assertThat(storedValue and ColorFilterDataStore.MASK_RGB_COLOR).isEqualTo(0)
-        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        val hue = dataStore.getValue(ColorFilterDataStore.PREF_KEY_HUE, Int::class.javaObjectType)
         assertThat(hue).isEqualTo(240)
     }
 
@@ -305,13 +305,13 @@ class ColorFilterDataStoreTest {
     fun getValue_hueRoseColor_returns330() {
         setSecureColorFilter(COLOR_ROSE)
 
-        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        val hue = dataStore.getValue(ColorFilterDataStore.PREF_KEY_HUE, Int::class.javaObjectType)
         assertThat(hue).isEqualTo(HUE_ROSE)
     }
 
     @Test
     fun setValue_hue330_storesRoseColor() {
-        dataStore.setValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType, HUE_ROSE)
+        dataStore.setValue(ColorFilterDataStore.PREF_KEY_HUE, Int::class.javaObjectType, HUE_ROSE)
 
         val storedValue =
             Settings.Secure.getInt(
@@ -331,10 +331,10 @@ class ColorFilterDataStoreTest {
         )
 
         val intensity =
-            dataStore.getValue(ColorFilterDataStore.KEY_INTENSITY, Int::class.javaObjectType)
+            dataStore.getValue(ColorFilterDataStore.PREF_KEY_INTENSITY, Int::class.javaObjectType)
         assertThat(intensity).isNull()
 
-        val hue = dataStore.getValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+        val hue = dataStore.getValue(ColorFilterDataStore.PREF_KEY_HUE, Int::class.javaObjectType)
         assertThat(hue).isNull()
 
         val isBlue = dataStore.getValue(KEY_MODE_BLUE, Boolean::class.javaObjectType)
@@ -343,7 +343,11 @@ class ColorFilterDataStoreTest {
 
     @Test
     fun setValue_nullEnabled_removesKey() {
-        dataStore.setValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType, true)
+        dataStore.setValue(
+            ColorFilterDataStore.PREF_KEY_ENABLED,
+            Boolean::class.javaObjectType,
+            true,
+        )
         assertThat(
                 Settings.Secure.getInt(
                     appContext.contentResolver,
@@ -353,7 +357,11 @@ class ColorFilterDataStoreTest {
             )
             .isEqualTo(1)
 
-        dataStore.setValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType, null)
+        dataStore.setValue(
+            ColorFilterDataStore.PREF_KEY_ENABLED,
+            Boolean::class.javaObjectType,
+            null,
+        )
         assertThat(
                 Settings.Secure.getInt(
                     appContext.contentResolver,
@@ -366,29 +374,32 @@ class ColorFilterDataStoreTest {
 
     @Test
     fun contains_systemKeys_returnsTrue() {
-        assertThat(dataStore.contains(ColorFilterDataStore.KEY_ENABLED)).isTrue()
-        assertThat(dataStore.contains(ColorFilterDataStore.KEY_INTENSITY)).isTrue()
-        assertThat(dataStore.contains(ColorFilterDataStore.KEY_HUE)).isTrue()
+        assertThat(dataStore.contains(ColorFilterDataStore.PREF_KEY_ENABLED)).isTrue()
+        assertThat(dataStore.contains(ColorFilterDataStore.PREF_KEY_INTENSITY)).isTrue()
+        assertThat(dataStore.contains(ColorFilterDataStore.PREF_KEY_HUE)).isTrue()
     }
 
     @Test
     fun getDefaultValue_systemKeys_returnsExpectedType() {
         assertThat(
                 dataStore.getDefaultValue(
-                    ColorFilterDataStore.KEY_ENABLED,
+                    ColorFilterDataStore.PREF_KEY_ENABLED,
                     Boolean::class.javaObjectType,
                 )
             )
             .isNotNull()
         assertThat(
                 dataStore.getDefaultValue(
-                    ColorFilterDataStore.KEY_INTENSITY,
+                    ColorFilterDataStore.PREF_KEY_INTENSITY,
                     Int::class.javaObjectType,
                 )
             )
             .isNotNull()
         assertThat(
-                dataStore.getDefaultValue(ColorFilterDataStore.KEY_HUE, Int::class.javaObjectType)
+                dataStore.getDefaultValue(
+                    ColorFilterDataStore.PREF_KEY_HUE,
+                    Int::class.javaObjectType,
+                )
             )
             .isNotNull()
     }
@@ -396,7 +407,10 @@ class ColorFilterDataStoreTest {
     @Test
     fun getValue_enabledKey_returnsFalseByDefault() {
         assertThat(
-                dataStore.getValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType)
+                dataStore.getValue(
+                    ColorFilterDataStore.PREF_KEY_ENABLED,
+                    Boolean::class.javaObjectType,
+                )
             )
             .isFalse()
     }
@@ -405,14 +419,21 @@ class ColorFilterDataStoreTest {
     fun getValue_enabledKey_returnsTrueWhenEnabled() {
         Settings.Secure.putInt(appContext.contentResolver, ColorFilterDataStore.KEY_ENABLED, 1)
         assertThat(
-                dataStore.getValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType)
+                dataStore.getValue(
+                    ColorFilterDataStore.PREF_KEY_ENABLED,
+                    Boolean::class.javaObjectType,
+                )
             )
             .isTrue()
     }
 
     @Test
     fun setValue_enabledKey_updatesSetting() {
-        dataStore.setValue(ColorFilterDataStore.KEY_ENABLED, Boolean::class.javaObjectType, true)
+        dataStore.setValue(
+            ColorFilterDataStore.PREF_KEY_ENABLED,
+            Boolean::class.javaObjectType,
+            true,
+        )
         val enabled =
             Settings.Secure.getInt(appContext.contentResolver, ColorFilterDataStore.KEY_ENABLED, -1)
         assertThat(enabled).isEqualTo(1)

@@ -21,6 +21,7 @@ import android.provider.Settings
 import androidx.lifecycle.LifecycleOwner
 import androidx.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
+import com.android.settings.accessibility.colorfilter.data.ColorFilterDataStore
 import com.android.settings.core.BasePreferenceController.AVAILABLE
 import com.android.settings.testutils.SettingsStoreRule
 import com.android.settingslib.widget.MainSwitchPreference
@@ -40,7 +41,7 @@ class ColorFilterMainSwitchPreferenceControllerTest {
     @get:Rule val settingStoreRule = SettingsStoreRule()
 
     private val context: Context = ApplicationProvider.getApplicationContext()
-    private val key = Settings.Secure.ACCESSIBILITY_COLOR_FILTER_ENABLED
+    private val key = ColorFilterDataStore.PREF_KEY_ENABLED
     private lateinit var controller: ColorFilterMainSwitchPreferenceController
 
     @Before
