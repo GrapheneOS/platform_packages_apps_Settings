@@ -140,9 +140,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     // ==========================================
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void initialState_simProtectionOff_showsCorrectPreferences() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -165,9 +163,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void initialState_automaticModeOn_showsCorrectPreferences() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -204,9 +200,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void initialState_manualModeOn_showsCorrectPreferences() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -247,9 +241,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     // ==========================================
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void viewSimPin_biometricSuccess_showsPinDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -275,9 +267,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void viewSimPin_biometricFail_doesNotShowPinDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -301,9 +291,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void viewSimPin_telephonyError_showsFailureDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -336,9 +324,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     // ==========================================
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void changeSimPin_successFlow() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -393,9 +379,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void changeSimPin_invalidCurrentPinFormat_showsHint() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -425,9 +409,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void changeSimPin_incorrectCurrentPin_showsAttemptsRemaining() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -475,9 +457,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void changeSimPin_incorrectCurrentPinNoAttempts_dismissesDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -522,9 +502,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void changeSimPin_newPinMismatch_showsMismatchError() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -570,9 +548,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void changeSimPin_cancelDialog_doesNotChangeState() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -599,9 +575,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     // ==========================================
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchAutomaticToManual_success() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -661,9 +635,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchAutomaticToManual_biometricFail_doesNotChangeState() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -690,9 +662,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchManualToAutomatic_success() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -746,9 +716,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchManualToAutomatic_withDefaultPin_success() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -780,9 +748,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchManualToAutomatic_withDefaultPin_failsEnrollment_showsPinDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -811,9 +777,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchManualToAutomatic_supplyIccLockPinFails_showsPinDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -838,9 +802,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void switchAutomaticToManual_confirmMismatch_showsMismatchError() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -1083,9 +1045,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     // --- A. Switching Main Toggle OFF ---
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOffFromAutomatic_success() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -1108,9 +1068,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOffFromAutomatic_biometricFail_doesNotChangeState() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -1131,9 +1089,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOffFromManual_success() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_MANUALLY_MANAGED;
@@ -1165,9 +1121,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     // --- B. Switching Main Toggle ON (Off -> On) ---
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOn_toAutomaticMode_success() {
         // SIM protection is off
         CustomShadowTelephonyManager.sEnrollmentStatus =
@@ -1212,9 +1166,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOn_toManualMode_success() {
         // SIM protection is off, but we force manual only (e.g. carrier restrict or eSIM)
         forceManualOnlyFlow();
@@ -1316,9 +1268,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOn_toManualMode_wrongPin_showsIncorrectPinDialog() {
         // SIM protection is off, but we force manual only (e.g. carrier restrict or eSIM)
         forceManualOnlyFlow();
@@ -1373,9 +1323,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void toggleOffFromManual_wrongPin_showsIncorrectPinDialog() {
         // SIM protection is on, Manual Mode
         CustomShadowTelephonyManager.sEnrollmentStatus =
@@ -1432,9 +1380,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void simStateChange_monitoredSlot_finishesActivity() {
         Bundle args = new Bundle();
         args.putInt("slot_index", 1);
@@ -1453,9 +1399,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void simStateChange_otherSlot_doesNotFinishActivity() {
         Bundle args = new Bundle();
         args.putInt("slot_index", 0);
@@ -1474,9 +1418,7 @@ public class ControlAutoSimPinManagementFragmentTest {
     }
 
     @Test
-    @EnableFlags({
-        android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI
-    })
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void onCreate_showPinDialogExtraTrue_invalidSubId_doesNotFinishActivity() {
         setupActiveSimCards(/* count= */ 0, /* isEmbedded= */ false);
 
@@ -1681,6 +1623,43 @@ public class ControlAutoSimPinManagementFragmentTest {
             fragment.use(ChangeSimPinPreferenceController.class).onPreferenceClick(pref);
         }
         ShadowLooper.idleMainLooper();
+    }
+
+    // ==========================================
+    // Suite: Notification Launch Flow
+    // ==========================================
+
+    @Test
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void launchFromNotification_secondSim_initializesForSlotOneAndShowsBiometricPrompt() {
+        setupActiveSimCards(/* count= */ 2, /* isEmbedded= */ false);
+
+        // Initial state: platform managed
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putInt(
+                android.provider.Settings.EXTRA_SUB_ID,
+                2); // subId corresponds to SIM 2 (slot index 1)
+
+        launchFragment(
+                args,
+                fragment -> {
+                    // Verify mSlotIndex was correctly resolved to 1 by checking the populated
+                    // category title
+                    onView(withText("SIM 2")).check(matches(isDisplayed()));
+
+                    // Simulate biometric success that fires due to EXTRA_SHOW_PIN_DIALOG
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+                });
     }
 
     // ==========================================

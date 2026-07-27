@@ -54,6 +54,14 @@ public class ShadowAutoManagedSimPinHelper {
     }
 
     @Implementation
+    protected int getSlotIndexForSubscriptionId(int subId) {
+        if (SubscriptionManager.isValidSubscriptionId(subId) && subId <= sActiveSimCount) {
+            return subId - 1;
+        }
+        return SubscriptionManager.INVALID_SIM_SLOT_INDEX;
+    }
+
+    @Implementation
     protected int getSubscriptionIdForSlot(int slotIndex) {
         if (slotIndex < sActiveSimCount) {
             return slotIndex + 1;
