@@ -42,20 +42,13 @@ class ContextExtTest {
 
     @Test
     @TestParameters(
-        "{supportMagnificationArea: false, hasWindowMagnificationFeature: false, expectSupported: false}",
-        "{supportMagnificationArea: false, hasWindowMagnificationFeature: true, expectSupported: false}",
-        "{supportMagnificationArea: true, hasWindowMagnificationFeature: false, expectSupported: false}",
-        "{supportMagnificationArea: true, hasWindowMagnificationFeature: true, expectSupported: true}",
+        "{hasWindowMagnificationFeature: false, expectSupported: false}",
+        "{hasWindowMagnificationFeature: true, expectSupported: true}",
     )
     fun isWindowMagnificationSupported(
-        supportMagnificationArea: Boolean,
         hasWindowMagnificationFeature: Boolean,
         expectSupported: Boolean,
     ) {
-        SettingsShadowResources.overrideResource(
-            com.android.internal.R.bool.config_magnification_area,
-            supportMagnificationArea,
-        )
         shadowPackageManager.setSystemFeature(
             PackageManager.FEATURE_WINDOW_MAGNIFICATION,
             hasWindowMagnificationFeature,
