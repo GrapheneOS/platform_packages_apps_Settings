@@ -114,7 +114,7 @@ class ActionDisabledByAdvancedProtectionDialog : SpaDialogWindowTypeActivity() {
 
     /**
      * Creates a composable body text. If a valid onClickAction is provided, it appends a clickable
-     * "Learn more" link that executes that action.
+     * "Learn more about Advanced Protection" link that executes that action.
      */
     @Composable
     private fun WifiAutojoinDisabledText(onClickAction: (() -> Unit)?) {
@@ -136,7 +136,7 @@ class ActionDisabledByAdvancedProtectionDialog : SpaDialogWindowTypeActivity() {
                             textDecoration = TextDecoration.Underline,
                         )
                 ) {
-                    append(getString(R.string.learn_more))
+                    append(getString(R.string.learn_more_about_advanced_protection))
                 }
                 pop()
             }

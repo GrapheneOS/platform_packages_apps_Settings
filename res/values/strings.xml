@@ -12123,6 +12123,8 @@
     <string name="wifi_autojoin_disabled_positive_button">Back</string>
     <!-- Negative (acknowledgment) button text for the Wi-Fi auto-connect disabled dialog. [CHAR LIMIT=25] -->
     <string name="wifi_autojoin_disabled_negative_button">Turn on anyway</string>
+    <!-- Link text for the user to learn more about Advanced Protection. [CHAR LIMIT=NONE] -->
+    <string name="learn_more_about_advanced_protection">Learn more about Advanced Protection</string>
 
     <!-- Turn off a conditional state of the device (e.g. airplane mode, or hotspot) [CHAR LIMIT=30] -->
     <string name="condition_turn_off">Turn off</string>
