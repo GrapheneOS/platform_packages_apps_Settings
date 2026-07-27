@@ -21,6 +21,7 @@ import android.content.Context
 import android.content.Intent
 import android.provider.Settings
 import com.android.settings.SubSettings
+import com.android.settings.bluetooth.quicksettings.auracast_mic.AuracastMicTileService
 import com.android.settings.development.AdbWirelessDebuggingPreferenceController
 import com.android.settings.development.qstile.AdbWirelessDebuggingDevelopmentTile
 import com.android.settings.development.qstile.DevelopmentTiles
@@ -149,6 +150,34 @@ class QSTileLongPressGatewayActivityTest {
         assertThat(nextStartedActivity).isNotNull()
         assertThat(nextStartedActivity.action)
             .isEqualTo(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS)
+        assertThat(activity.isFinishing).isTrue()
+    }
+
+    @Test
+    fun onCreate_withAuracastMicTileComponent_launchesBluetoothSettings() {
+        val intent =
+            Intent().apply {
+                putExtra(
+                    Intent.EXTRA_COMPONENT_NAME,
+                    ComponentName("com.android.settings", AuracastMicTileService::class.java.name),
+                )
+            }
+
+        val activity =
+            Robolectric.buildActivity(QSTileLongPressGatewayActivity::class.java, intent)
+                .create()
+                .get()
+
+        val shadowApp = shadowOf(RuntimeEnvironment.getApplication())
+        val nextStartedActivity = shadowApp.nextStartedActivity
+        assertThat(nextStartedActivity).isNotNull()
+        assertThat(nextStartedActivity.action).isEqualTo(Settings.ACTION_BLUETOOTH_SETTINGS)
+        assertThat(nextStartedActivity.`package`).isEqualTo("com.android.settings")
+        assertThat(
+                nextStartedActivity.flags
+                    and (Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+            )
+            .isEqualTo(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
         assertThat(activity.isFinishing).isTrue()
     }
 
