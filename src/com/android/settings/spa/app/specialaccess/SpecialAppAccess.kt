@@ -103,5 +103,12 @@ object SpecialAppAccessPageProvider : SettingsPageProvider {
                         .build()
                 )
             }
+            .runIfManageContactsEnabled {
+                plus(
+                    ManageContactsAppListProvider.buildAppListInjectEntry()
+                        .setLink(fromPage = owner)
+                        .build()
+                )
+            }
     }
 }

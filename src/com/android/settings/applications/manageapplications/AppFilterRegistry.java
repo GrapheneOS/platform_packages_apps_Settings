@@ -22,6 +22,7 @@ import com.android.settings.R;
 import com.android.settings.applications.AppStateAlarmsAndRemindersBridge;
 import com.android.settings.applications.AppStateAppBatteryUsageBridge;
 import com.android.settings.applications.AppStateAssistantAudioBridge;
+import com.android.settings.applications.AppStateManageContactsBridge;
 import com.android.settings.applications.AppStateClonedAppsBridge;
 import com.android.settings.applications.AppStateInstallAppsBridge;
 import com.android.settings.applications.AppStateLocaleBridge;
@@ -71,6 +72,7 @@ public class AppFilterRegistry {
                 FILTER_APPS_NFC_TAG,
                 FILTER_APPS_TURN_SCREEN_ON,
                 FILTER_APPS_MANAGE_ASSISTANT_AUDIO,
+                FILTER_APPS_MANAGE_CONTACTS,
             })
     @interface FilterType {}
 
@@ -104,8 +106,9 @@ public class AppFilterRegistry {
     public static final int FILTER_APPS_NFC_TAG = 26;
     public static final int FILTER_APPS_TURN_SCREEN_ON = 27;
     public static final int FILTER_APPS_MANAGE_ASSISTANT_AUDIO = 28;
-    private static final int NUM_FILTER_ENTRIES = 29;
-    // Next id: 29. If you add an entry here, please change NUM_FILTER_ENTRIES.
+    public static final int FILTER_APPS_MANAGE_CONTACTS = 29;
+    private static final int NUM_FILTER_ENTRIES = 30;
+    // Next id: 30. If you add an entry here, please change NUM_FILTER_ENTRIES.
 
     private static AppFilterRegistry sRegistry;
 
@@ -288,6 +291,12 @@ public class AppFilterRegistry {
                 AppStateAssistantAudioBridge.FILTER_MANAGE_ASSISTANT_AUDIO,
                 FILTER_APPS_MANAGE_ASSISTANT_AUDIO,
                 R.string.manage_assistant_audio_title);
+
+        // Filter apps with Manage Contacts special app access
+        mFilters[FILTER_APPS_MANAGE_CONTACTS] = new AppFilterItem(
+                AppStateManageContactsBridge.FILTER_MANAGE_CONTACTS,
+                FILTER_APPS_MANAGE_CONTACTS,
+                R.string.manage_contacts_title);
     }
 
     public static AppFilterRegistry getInstance() {
@@ -334,6 +343,8 @@ public class AppFilterRegistry {
                 return FILTER_APPS_TURN_SCREEN_ON;
             case ManageApplications.LIST_TYPE_MANAGE_ASSISTANT_AUDIO:
                 return FILTER_APPS_MANAGE_ASSISTANT_AUDIO;
+            case ManageApplications.LIST_TYPE_MANAGE_CONTACTS:
+                return FILTER_APPS_MANAGE_CONTACTS;
             default:
                 return FILTER_APPS_ALL;
         }

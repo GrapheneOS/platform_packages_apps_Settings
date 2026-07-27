@@ -40,6 +40,7 @@ import com.android.settings.spa.app.specialaccess.HidAccessAppListProvider
 import com.android.settings.spa.app.specialaccess.InstallUnknownAppsListProvider
 import com.android.settings.spa.app.specialaccess.LongBackgroundTasksAppListProvider
 import com.android.settings.spa.app.specialaccess.ManageAssistantAudioAppListProvider
+import com.android.settings.spa.app.specialaccess.ManageContactsAppListProvider
 import com.android.settings.spa.app.specialaccess.MediaManagementAppsAppListProvider
 import com.android.settings.spa.app.specialaccess.MediaRoutingControlAppListProvider
 import com.android.settings.spa.app.specialaccess.ModifySystemSettingsAppListProvider
@@ -55,6 +56,7 @@ import com.android.settings.spa.app.specialaccess.WriteSystemPreferencesAppListP
 import com.android.settings.spa.app.specialaccess.runIfComputerControlEnabled
 import com.android.settings.spa.app.specialaccess.runIfHidAccessEnabled
 import com.android.settings.spa.app.specialaccess.runIfManageAssistantAudioEnabled
+import com.android.settings.spa.app.specialaccess.runIfManageContactsEnabled
 import com.android.settings.spa.app.specialaccess.runIfPeripheralCustomizationEnabled
 import com.android.settings.spa.app.storage.StorageAppListPageProvider
 import com.android.settings.spa.applock.AppLockPageProvider
@@ -102,6 +104,7 @@ open class SettingsSpaEnvironment(context: Context) : SpaEnvironment(context) {
             .runIfHidAccessEnabled { plus(HidAccessAppListProvider) }
             .runIfPeripheralCustomizationEnabled { plus(PeripheralCustomizationAppListProvider) }
             .runIfManageAssistantAudioEnabled { plus(ManageAssistantAudioAppListProvider) }
+            .runIfManageContactsEnabled { plus(ManageContactsAppListProvider) }
     }
 
     override val pageProviderRepository = lazy {
