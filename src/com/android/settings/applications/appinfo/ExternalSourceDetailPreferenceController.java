@@ -39,6 +39,11 @@ public class ExternalSourceDetailPreferenceController extends AppInfoPreferenceC
         if (UserManager.get(mContext).isManagedProfile()) {
             return DISABLED_FOR_USER;
         }
+        if (android.permission.flags.Flags.registeredAppStore()
+                && mPackageName != null
+                && mContext.getPackageManager().isQualifiedRegisteredAppStore(mPackageName)) {
+            return DISABLED_FOR_USER;
+        }
         return isPotentialAppSource() ? AVAILABLE : DISABLED_FOR_USER;
     }
 

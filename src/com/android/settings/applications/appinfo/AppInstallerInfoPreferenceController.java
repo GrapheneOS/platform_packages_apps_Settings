@@ -41,6 +41,11 @@ public class AppInstallerInfoPreferenceController extends AppInfoPreferenceContr
         if (AppUtils.isLimitedAppInfoPackage(mContext.getPackageManager(), mPackageName)) {
             return DISABLED_FOR_USER;
         }
+        if (android.permission.flags.Flags.registeredAppStore()
+                && mPackageName != null
+                && mContext.getPackageManager().isQualifiedRegisteredAppStore(mPackageName)) {
+            return DISABLED_FOR_USER;
+        }
 
         return mInstallerLabel != null ? AVAILABLE : DISABLED_FOR_USER;
     }

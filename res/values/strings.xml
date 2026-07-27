@@ -16792,16 +16792,14 @@
     <string name="personal_context_apps_category_title">Apps that Proactive Assistance can use</string>
 
     <!-- Registered App Store Settings UI -->
-    <!-- Title of the preference row in App Info settings that links to the store details screen, and also the screen title of the Store details screen itself. [CHAR_LIMIT=30] -->
+    <!-- Title of the preference row in App Info settings that links to the store details screen. [CHAR LIMIT=30] -->
     <string name="ras_store_details_title">Store details</string>
-    <!-- Summary/subtext shown under the "Store details" row in App Info settings. [CHAR_LIMIT=60] -->
-    <string name="ras_store_details_summary">This app store is registered with Android</string>
-    <!-- Title of the preference row in the Store details screen that links to the developer's website/terms. [CHAR_LIMIT=30] -->
-    <string name="ras_store_info_title">Store information</string>
-    <!-- Summary/subtext shown under the "Store information" row in the Store details screen. [CHAR_LIMIT=60] -->
-    <string name="ras_store_info_summary">Store terms, policies &amp; support</string>
-    <!-- Informational warning text shown in the footer of the Store details screen. [CHAR_LIMIT=NONE] -->
+    <!-- Summary/subtext shown under the "Store details" row in App Info settings. [CHAR LIMIT=60] -->
+    <string name="ras_store_details_summary">Store terms, policies &amp; support</string>
+    <!-- Informational warning text shown in the footer of App Info settings for registered app stores. [CHAR LIMIT=NONE] -->
     <string name="ras_store_description_text">This app store is registered with Android and can install and manage apps on your device. Any app reviews, downloads and updates are managed by the developer.</string>
-    <!-- Text for the hyperlink that opens a help page about registered app stores. [CHAR_LIMIT=20] -->
-    <string name="ras_store_learn_more_text">Learn more</string>
+    <!-- Learn more text shown on the footer link for registered app stores. [CHAR LIMIT=60] -->
+    <string name="ras_store_learn_more_text">Learn more about registered app stores</string>
+    <!-- URL for the registered app stores help page. [CHAR LIMIT=NONE] -->
+    <string name="ras_store_learn_more_url" translatable="false">https://support.google.com/android</string>
 </resources>

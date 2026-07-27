@@ -222,6 +222,12 @@
             android:title="@string/app_install_details_title"
             settings:controller="com.android.settings.applications.appinfo.AppInstallerInfoPreferenceController" />
 
+        <Preference
+            android:key="ras_store_details"
+            android:title="@string/ras_store_details_title"
+            android:summary="@string/ras_store_details_summary"
+            settings:controller="com.android.settings.applications.appinfo.RegisteredAppStoreDetailsPreferenceController" />
+
     </PreferenceCategory>
 
     <Preference
@@ -232,4 +238,11 @@
         settings:allowDividerAbove="true"
         settings:enableCopying="true"/>
 
+    <com.android.settingslib.widget.FooterPreference
+        android:key="ras_store_footer"
+        android:title="@string/ras_store_description_text"
+        android:order="10000"
+        settings:controller="com.android.settings.applications.appinfo.RegisteredAppStoreFooterPreferenceController" />
+
 </PreferenceScreen>
+
