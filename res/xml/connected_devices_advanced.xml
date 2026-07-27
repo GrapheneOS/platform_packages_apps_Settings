@@ -81,7 +81,8 @@
         android:key="connected_device_printing"
         android:order="-3"
         android:summary="@string/summary_placeholder"
-        android:title="@string/print_settings" />
+        android:title="@string/print_settings"
+        settings:controller="com.android.settings.print.PrintSettingPreferenceController" />
 
     <com.android.settingslib.RestrictedSwitchPreference
         android:key="uwb_settings"

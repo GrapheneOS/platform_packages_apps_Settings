@@ -76,5 +76,6 @@
         android:key="device_dashboard_print"
         android:summary="@string/summary_placeholder"
         android:title="@string/print_settings_accessories"
-        settings:keywords="@string/keywords_printing_accessories" />
+        settings:keywords="@string/keywords_printing_accessories"
+        settings:controller="com.android.settings.print.PrintSettingPreferenceController" />
 </PreferenceScreen>
