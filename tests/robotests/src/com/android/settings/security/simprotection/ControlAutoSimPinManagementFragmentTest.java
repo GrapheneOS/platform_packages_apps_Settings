@@ -268,6 +268,31 @@ public class ControlAutoSimPinManagementFragmentTest {
 
     @Test
     @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void viewSimPin_dismissPinDialog_doesNotFinishActivity() {
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        launchFragment(
+                fragment -> {
+                    clickPreference(fragment, KEY_VIEW_PIN);
+
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    assertThat(fragment.getActivity().isFinishing()).isFalse();
+                });
+    }
+
+    @Test
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
     public void viewSimPin_biometricFail_doesNotShowPinDialog() {
         CustomShadowTelephonyManager.sEnrollmentStatus =
                 TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
@@ -1659,6 +1684,114 @@ public class ControlAutoSimPinManagementFragmentTest {
                     ShadowLooper.idleMainLooper();
 
                     onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+                });
+    }
+
+    @Test
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void launchFromNotification_dismissPinDialog_finishesActivity() {
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
+
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putInt(android.provider.Settings.EXTRA_SUB_ID, 1);
+
+        launchFragment(
+                args,
+                fragment -> {
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+
+                    onView(withId(R.id.ok_button)).inRoot(isDialog()).perform(click());
+                    ShadowLooper.idleMainLooper();
+
+                    assertThat(fragment.getActivity().isFinishing()).isTrue();
+                });
+    }
+
+    @Test
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void launchFromNotification_invalidSubIdExtra_finishesActivity() {
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putInt(
+                android.provider.Settings.EXTRA_SUB_ID,
+                SubscriptionManager.INVALID_SUBSCRIPTION_ID);
+
+        launchFragment(
+                args,
+                fragment -> {
+                    assertThat(fragment.getActivity().isFinishing()).isTrue();
+                });
+    }
+
+    @Test
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void launchFromNotification_configurationChange_doesNotFinishActivity() {
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
+
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+        CustomShadowTelephonyManager.sPlatformManagedPin = "9999";
+
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putInt(android.provider.Settings.EXTRA_SUB_ID, 1);
+
+        FragmentScenario<TestFragment> scenario =
+                FragmentScenario.launchInContainer(
+                        TestFragment.class, args, R.style.Theme_Settings);
+
+        scenario.onFragment(
+                fragment -> {
+                    ShadowLooper.idleMainLooper();
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationSucceeded(null);
+                    ShadowLooper.idleMainLooper();
+
+                    onView(withSubstring("9999")).inRoot(isDialog()).check(matches(isDisplayed()));
+                });
+
+        scenario.recreate();
+
+        scenario.onFragment(
+                fragment -> {
+                    ShadowLooper.idleMainLooper();
+                    assertThat(fragment.getActivity().isFinishing()).isFalse();
+                });
+    }
+
+    @Test
+    @EnableFlags(android.security.Flags.FLAG_ENABLE_AUTO_SIM_PIN_UI)
+    public void launchFromNotification_biometricCancel_finishesActivity() {
+        setupActiveSimCards(/* count= */ 1, /* isEmbedded= */ false);
+
+        CustomShadowTelephonyManager.sEnrollmentStatus =
+                TelephonyManager.SIM_PIN_ENROLLMENT_STATUS_PLATFORM_MANAGED;
+        mShadowTelephonyManager.setIccLockEnabled(true, UNUSED_PIN);
+
+        Bundle args = new Bundle();
+        args.putBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, true);
+        args.putInt(android.provider.Settings.EXTRA_SUB_ID, 1);
+
+        launchFragment(
+                args,
+                fragment -> {
+                    assertThat(ShadowAutoManagedSimPinHelper.sAuthCallback).isNotNull();
+                    ShadowAutoManagedSimPinHelper.sAuthCallback.onAuthenticationError(
+                            BiometricPrompt.BIOMETRIC_ERROR_USER_CANCELED, "Canceled");
+                    ShadowLooper.idleMainLooper();
+
+                    assertThat(fragment.getActivity().isFinishing()).isTrue();
                 });
     }
 

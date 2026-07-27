@@ -106,6 +106,16 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
+        getChildFragmentManager()
+                .setFragmentResultListener(
+                        DisplaySimPinDialogFragment.ACTION_DISPLAY_SIM_PIN_DISMISSED,
+                        this,
+                        (requestKey, bundle) -> {
+                            if (isShowPinDialogRequested()) {
+                                finishActivityIfAlive();
+                            }
+                        });
+
         if (!isShowPinDialogRequested()
                 && mAutoManagedSimPinHelper.getSubscriptionIdForSlot(mSlotIndex)
                         == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
@@ -141,7 +151,8 @@ public class ControlAutoSimPinManagementFragment extends DashboardFragment {
                         .getInt(
                                 android.provider.Settings.EXTRA_SUB_ID,
                                 SubscriptionManager.INVALID_SUBSCRIPTION_ID);
-        if (subId == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+        if (!SubscriptionManager.isValidSubscriptionId(subId)) {
+            finishActivityIfAlive();
             return;
         }
 

@@ -19,6 +19,7 @@ package com.android.settings.security.simprotection;
 import android.app.Dialog;
 import android.app.settings.SettingsEnums;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.os.Bundle;
 import android.os.CancellationSignal;
 import android.telephony.PhoneNumberUtils;
@@ -43,10 +44,10 @@ import androidx.credentials.CredentialManagerCallback;
 import androidx.credentials.exceptions.CreateCredentialException;
 import androidx.credentials.exceptions.CreateCredentialNoCreateOptionException;
 
-import java.util.Locale;
-
 import com.android.settings.R;
 import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
+
+import java.util.Locale;
 
 /**
  * Dialog fragment for showing the generated SIM PIN to the user (the user needs this PIN to use the
@@ -54,6 +55,9 @@ import com.android.settings.core.instrumentation.InstrumentedDialogFragment;
  */
 public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private static final String TAG = "DisplaySimPinDialog";
+
+    public static final String ACTION_DISPLAY_SIM_PIN_DISMISSED =
+            "action_display_sim_pin_dismissed";
 
     private static final String ARG_TITLE = "title";
     private static final String ARG_MESSAGE = "message";
@@ -169,6 +173,16 @@ public class DisplaySimPinDialogFragment extends InstrumentedDialogFragment {
     private void dismissSafely() {
         if (isAdded()) {
             dismissAllowingStateLoss();
+        }
+    }
+
+    @Override
+    public void onDismiss(@NonNull DialogInterface dialog) {
+        super.onDismiss(dialog);
+        if (isAdded()) {
+            Bundle result = new Bundle();
+            result.putBoolean(ACTION_DISPLAY_SIM_PIN_DISMISSED, true);
+            getParentFragmentManager().setFragmentResult(ACTION_DISPLAY_SIM_PIN_DISMISSED, result);
         }
     }
 

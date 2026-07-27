@@ -44,6 +44,7 @@ import org.robolectric.shadows.ShadowSubscriptionManager;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.atomic.AtomicBoolean;
 
 @RunWith(RobolectricTestRunner.class)
 @Config(shadows = {ShadowAutoManagedSimPinHelper.class})
@@ -293,6 +294,28 @@ public class DisplaySimPinDialogFragmentTest {
         scenario.onFragment(fragment -> {
             String username = fragment.getSimUsername(mContext, SUB_ID);
             assertThat(username).isEqualTo("SIM Carrier +16505551234");
+        });
+    }
+
+    @Test
+    public void onDismiss_publishesFragmentResult() {
+        FragmentScenario<DisplaySimPinDialogFragment> scenario = FragmentScenario.launch(
+                DisplaySimPinDialogFragment.class,
+                DisplaySimPinDialogFragment.newInstance(TITLE, MESSAGE, PIN, SUB_ID).getArguments(),
+                R.style.Theme_Settings,
+                (FragmentFactory) null
+        );
+        scenario.onFragment(fragment -> {
+            AtomicBoolean resultReceived = new AtomicBoolean(false);
+            fragment.getParentFragmentManager().setFragmentResultListener(
+                    DisplaySimPinDialogFragment.ACTION_DISPLAY_SIM_PIN_DISMISSED,
+                    fragment,
+                    (requestKey, bundle) -> resultReceived.set(bundle.getBoolean(
+                            DisplaySimPinDialogFragment.ACTION_DISPLAY_SIM_PIN_DISMISSED)));
+
+            fragment.onDismiss(fragment.getDialog());
+
+            assertThat(resultReceived.get()).isTrue();
         });
     }
 

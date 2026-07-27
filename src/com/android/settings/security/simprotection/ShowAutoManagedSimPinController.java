@@ -20,8 +20,10 @@ import static com.google.common.base.Preconditions.checkNotNull;
 
 import android.content.Context;
 import android.hardware.biometrics.BiometricPrompt;
+import android.os.Bundle;
 import android.telephony.SubscriptionInfo;
 import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyManager;
 import android.util.Log;
 
 import androidx.annotation.NonNull;
@@ -182,16 +184,29 @@ public class ShowAutoManagedSimPinController extends BasePreferenceController
                                         + errorCode
                                         + " message: "
                                         + errString);
+                        if (isShowPinDialogRequested()
+                                && mFragment != null
+                                && mFragment.getActivity() != null
+                                && !mFragment.getActivity().isFinishing()) {
+                            mFragment.getActivity().finish();
+                        }
                     }
                 };
 
         mAutoManagedSimPinHelper.showAuthenticationPromptForCallback(authenticationCallback);
     }
 
+    private boolean isShowPinDialogRequested() {
+        if (mFragment == null) {
+            return false;
+        }
+        Bundle args = mFragment.getArguments();
+        return args != null && args.getBoolean(TelephonyManager.EXTRA_SHOW_PIN_DIALOG, false);
+    }
+
     private String getCarrierName() {
         SubscriptionInfo info = mSubscriptionManager.getActiveSubscriptionInfo(mSubId);
-        CharSequence displayName =
-                mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex);
+        CharSequence displayName = mAutoManagedSimPinHelper.getSubscriptionName(info, mSlotIndex);
         return displayName != null ? displayName.toString() : "";
     }
 
