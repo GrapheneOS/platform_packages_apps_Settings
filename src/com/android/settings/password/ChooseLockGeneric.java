@@ -366,7 +366,9 @@ public class ChooseLockGeneric extends SettingsActivity {
                     activity.getActivityToken(),
                     UserManager.get(activity),
                     arguments,
-                    intent.getExtras()).getIdentifier();
+                    intent.getExtras(),
+                    /* enabledProfilesOnly= */ !Flags.includeDisabledProfilesNewPasswordController()
+            ).getIdentifier();
             mIsManagedProfile = UserManager.get(getActivity()).isManagedProfile(mUserId);
             mController = new ChooseLockGenericController.Builder(
                     getContext(), mUserId, mLockPatternUtils)

@@ -126,6 +126,7 @@ import com.android.settings.applications.AppStateAlarmsAndRemindersBridge;
 import com.android.settings.applications.AppStateAppBatteryUsageBridge;
 import com.android.settings.applications.AppStateAppOpsBridge.PermissionState;
 import com.android.settings.applications.AppStateAssistantAudioBridge;
+import com.android.settings.applications.AppStateManageContactsBridge;
 import com.android.settings.applications.AppStateBaseBridge;
 import com.android.settings.applications.AppStateClonedAppsBridge;
 import com.android.settings.applications.AppStateInstallAppsBridge;
@@ -150,6 +151,7 @@ import com.android.settings.applications.appinfo.AssistantAudioDetails;
 import com.android.settings.applications.appinfo.DrawOverlayDetails;
 import com.android.settings.applications.appinfo.ExternalSourcesDetails;
 import com.android.settings.applications.appinfo.LongBackgroundTasksDetails;
+import com.android.settings.applications.appinfo.ManageContactsDetails;
 import com.android.settings.applications.appinfo.ManageExternalStorageDetails;
 import com.android.settings.applications.appinfo.MediaManagementAppsDetails;
 import com.android.settings.applications.appinfo.TurnScreenOnDetails;
@@ -288,6 +290,7 @@ public class ManageApplications extends InstrumentedFragment
     public static final int LIST_TYPE_NOTIFICATION_EXCLUDE_CLASSIFICATION = 22;
     public static final int LIST_TYPE_NOTIFICATION_EXCLUDE_SYSTEM_HIGHLIGHT = 23;
     public static final int LIST_TYPE_MANAGE_ASSISTANT_AUDIO = 24;
+    public static final int LIST_TYPE_MANAGE_CONTACTS = 25;
 
     // List types that should show instant apps.
     public static final Set<Integer> LIST_TYPES_WITH_INSTANT = new ArraySet<>(Arrays.asList(
@@ -608,6 +611,8 @@ public class ManageApplications extends InstrumentedFragment
                 return SettingsEnums.SETTINGS_TURN_SCREEN_ON_ACCESS;
             case LIST_TYPE_MANAGE_ASSISTANT_AUDIO:
                 return SettingsEnums.PAGE_UNKNOWN; // No specific metric enum yet
+            case LIST_TYPE_MANAGE_CONTACTS:
+                return SettingsEnums.MANAGE_CONTACTS;
             default:
                 return SettingsEnums.PAGE_UNKNOWN;
         }
@@ -791,6 +796,10 @@ public class ManageApplications extends InstrumentedFragment
             case LIST_TYPE_MANAGE_ASSISTANT_AUDIO:
                 startAppInfoFragment(AssistantAudioDetails.class,
                         R.string.manage_assistant_audio_title);
+                break;
+            case LIST_TYPE_MANAGE_CONTACTS:
+                startAppInfoFragment(ManageContactsDetails.class,
+                        R.string.manage_contacts_title);
                 break;
             // TODO: Figure out if there is a way where we can spin up the profile's settings
             // process ahead of time, to avoid a long load of data when user clicks on a managed
@@ -1428,6 +1437,8 @@ public class ManageApplications extends InstrumentedFragment
                 mExtraInfoBridge = new AppStateTurnScreenOnBridge(mContext, mState, this);
             } else if (mManageApplications.mListType == LIST_TYPE_MANAGE_ASSISTANT_AUDIO) {
                 mExtraInfoBridge = new AppStateAssistantAudioBridge(mContext, mState, this);
+            } else if (mManageApplications.mListType == LIST_TYPE_MANAGE_CONTACTS) {
+                mExtraInfoBridge = new AppStateManageContactsBridge(mContext, mState, this);
             } else {
                 mExtraInfoBridge = null;
             }
@@ -1987,6 +1998,9 @@ public class ManageApplications extends InstrumentedFragment
                     break;
                 case LIST_TYPE_MANAGE_ASSISTANT_AUDIO:
                     holder.setSummary(AssistantAudioDetails.getSummary(mContext, entry));
+                    break;
+                case LIST_TYPE_MANAGE_CONTACTS:
+                    holder.setSummary(ManageContactsDetails.getSummary(mContext, entry));
                     break;
                 default:
                     holder.updateSizeText(entry, mManageApplications.mInvalidSizeStr, mWhichSize);

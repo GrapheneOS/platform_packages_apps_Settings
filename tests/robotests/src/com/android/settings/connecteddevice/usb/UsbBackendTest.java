@@ -24,8 +24,10 @@ import static android.hardware.usb.UsbPortStatus.POWER_ROLE_SOURCE;
 import static com.google.common.truth.Truth.assertThat;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.anyLong;
 import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
@@ -389,5 +391,31 @@ public class UsbBackendTest {
                                         secondUsbDevice)));
 
         assertThat(usbBackend.isUsbDeviceConnected(usbDevice)).isFalse();
+    }
+
+    @Test
+    public void setDefaultUsbFunctions_withAdb_stripsAdbAndSetsFunctions() {
+        // High-level purpose: Verifies that ADB flag is removed when setting default USB functions.
+        // Scenario: Input functions include both MTP and ADB flags.
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+
+        usbBackend.setDefaultUsbFunctions(UsbManager.FUNCTION_MTP | UsbManager.FUNCTION_ADB);
+
+        // Expected outcome: setScreenUnlockedFunctions is called with only FUNCTION_MTP
+        // (ADB stripped).
+        verify(mUsbManager).setScreenUnlockedFunctions(UsbManager.FUNCTION_MTP);
+    }
+
+    @Test
+    public void setDefaultUsbFunctions_invalidFunctions_doesNotSetFunctions() {
+        // High-level purpose: Verifies that invalid/unsettable USB functions are rejected.
+        // Scenario: Input combination (e.g. MTP | PTP) is not a settable default USB function.
+        final UsbBackend usbBackend = new UsbBackend(mContext, mUserManager);
+
+        usbBackend.setDefaultUsbFunctions(UsbManager.FUNCTION_MTP | UsbManager.FUNCTION_PTP);
+
+        // Expected outcome: setScreenUnlockedFunctions is never called for invalid
+        // function combinations.
+        verify(mUsbManager, never()).setScreenUnlockedFunctions(anyLong());
     }
 }

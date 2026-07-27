@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="manage_contacts_permission_detail_settings"
+    android:title="@string/manage_contacts_title">
+
+    <com.android.settings.widget.FilterTouchesSwitchPreference
+        android:key="app_ops_settings_switch"
+        android:title="@string/allow_manage_contacts"/>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:title="@string/allow_manage_contacts_description" />
+</PreferenceScreen>

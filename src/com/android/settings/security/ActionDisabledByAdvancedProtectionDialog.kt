@@ -36,6 +36,8 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.foundation.layout.requiredWidth
+import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
@@ -46,6 +48,7 @@ import com.android.settings.R
 import com.android.settingslib.spa.SpaDialogWindowTypeActivity
 import com.android.settingslib.spa.widget.dialog.AlertDialogButton
 import com.android.settingslib.spa.widget.dialog.SettingsAlertDialogContent
+import com.android.settingslib.spa.widget.dialog.getDialogWidth
 import com.android.settingslib.wifi.WifiUtils.Companion.DIALOG_WINDOW_TYPE
 
 class ActionDisabledByAdvancedProtectionDialog : SpaDialogWindowTypeActivity() {
@@ -83,6 +86,7 @@ class ActionDisabledByAdvancedProtectionDialog : SpaDialogWindowTypeActivity() {
                     },
                 title = getString(R.string.wifi_autojoin_disabled_title),
                 icon = dialogIcon,
+                modifier = androidx.compose.ui.Modifier.wrapContentWidth().requiredWidth(getDialogWidth()),
                 text = { WifiAutojoinDisabledText(supportButton?.onClick) },
             )
         } else {
@@ -114,7 +118,7 @@ class ActionDisabledByAdvancedProtectionDialog : SpaDialogWindowTypeActivity() {
 
     /**
      * Creates a composable body text. If a valid onClickAction is provided, it appends a clickable
-     * "Learn more" link that executes that action.
+     * "Learn more about Advanced Protection" link that executes that action.
      */
     @Composable
     private fun WifiAutojoinDisabledText(onClickAction: (() -> Unit)?) {
@@ -136,7 +140,7 @@ class ActionDisabledByAdvancedProtectionDialog : SpaDialogWindowTypeActivity() {
                             textDecoration = TextDecoration.Underline,
                         )
                 ) {
-                    append(getString(R.string.learn_more))
+                    append(getString(R.string.learn_more_about_advanced_protection))
                 }
                 pop()
             }

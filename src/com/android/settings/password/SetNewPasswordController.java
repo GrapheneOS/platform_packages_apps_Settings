@@ -38,6 +38,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
 import com.android.settings.Utils;
+import com.android.settings.flags.Flags;
 
 /**
  * Business logic for {@link SetNewPasswordActivity}.
@@ -73,8 +74,13 @@ final class SetNewPasswordController {
         // setting new password.
         final int userId;
         if (ACTION_SET_NEW_PASSWORD.equals(intent.getAction())) {
-            userId = Utils.getSecureTargetUser(activityToken,
-                    UserManager.get(context), null, intent.getExtras()).getIdentifier();
+            userId = Utils.getSecureTargetUser(
+                    activityToken,
+                    UserManager.get(context),
+                    null,
+                    intent.getExtras(),
+                    !Flags.includeDisabledProfilesNewPasswordController()
+            ).getIdentifier();
         } else {
             userId = ActivityManager.getCurrentUser();
         }

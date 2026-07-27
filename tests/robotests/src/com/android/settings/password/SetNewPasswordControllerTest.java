@@ -39,20 +39,39 @@ import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.hardware.face.FaceManager;
 import android.hardware.fingerprint.FingerprintManager;
+import android.os.Binder;
 import android.os.Bundle;
+import android.os.IBinder;
+import android.os.UserHandle;
+import android.os.UserManager;
+import android.platform.test.flag.junit.SetFlagsRule;
+
+import androidx.test.core.app.ApplicationProvider;
+
+import com.android.settings.Utils;
+import com.android.settings.flags.Flags;
 
 import org.junit.Before;
+import org.junit.Rule;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import org.mockito.ArgumentCaptor;
 import org.mockito.Mock;
 import org.mockito.MockitoAnnotations;
 import org.robolectric.RobolectricTestRunner;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.Implementation;
+import org.robolectric.annotation.Implements;
 
 @RunWith(RobolectricTestRunner.class)
 public final class SetNewPasswordControllerTest {
 
     private static final int CURRENT_USER_ID = 101;
+    private static final int TARGET_USER_ID_ENABLED_PROFILES = 10;
+    private static final int TARGET_USER_ID_DISABLED_PROFILES = 20;
+
+    @Rule
+    public final SetFlagsRule mSetFlagsRule = new SetFlagsRule();
 
     @Mock
     private PackageManager mPackageManager;
@@ -296,5 +315,64 @@ public final class SetNewPasswordControllerTest {
     private void assertBundleContainsUserIdOnly(Bundle actualBundle) {
         assertThat(actualBundle.size()).isEqualTo(1);
         assertThat(actualBundle.getInt(Intent.EXTRA_USER_ID)).isEqualTo(CURRENT_USER_ID);
+    }
+
+    @Test
+    @Config(shadows = {ShadowUtils.class})
+    public void create_actionSetNewPassword_flagDisabled_shouldOnlyIncludeEnabledProfiles() {
+        mSetFlagsRule.disableFlags(Flags.FLAG_INCLUDE_DISABLED_PROFILES_NEW_PASSWORD_CONTROLLER);
+        Intent intent = new Intent(DevicePolicyManager.ACTION_SET_NEW_PASSWORD);
+
+        SetNewPasswordController controller = SetNewPasswordController.create(
+                ApplicationProvider.getApplicationContext(), mUi, intent, new Binder());
+        controller.dispatchSetNewPasswordIntent();
+
+        ArgumentCaptor<Bundle> captor = ArgumentCaptor.forClass(Bundle.class);
+        verify(mUi).launchChooseLock(captor.capture());
+        assertThat(captor.getValue().getInt(Intent.EXTRA_USER_ID))
+                .isEqualTo(TARGET_USER_ID_ENABLED_PROFILES);
+    }
+
+    @Test
+    @Config(shadows = {ShadowUtils.class})
+    public void create_actionSetNewPassword_flagEnabled_shouldIncludeDisabledProfiles() {
+        mSetFlagsRule.enableFlags(Flags.FLAG_INCLUDE_DISABLED_PROFILES_NEW_PASSWORD_CONTROLLER);
+        Intent intent = new Intent(DevicePolicyManager.ACTION_SET_NEW_PASSWORD);
+
+        SetNewPasswordController controller = SetNewPasswordController.create(
+                ApplicationProvider.getApplicationContext(), mUi, intent, new Binder());
+        controller.dispatchSetNewPasswordIntent();
+
+        ArgumentCaptor<Bundle> captor = ArgumentCaptor.forClass(Bundle.class);
+        verify(mUi).launchChooseLock(captor.capture());
+        assertThat(captor.getValue().getInt(Intent.EXTRA_USER_ID))
+                .isEqualTo(TARGET_USER_ID_DISABLED_PROFILES);
+    }
+
+    @Test
+    @Config(shadows = {ShadowUtils.class})
+    public void create_otherAction_shouldNotCallGetSecureTargetUser() {
+        Intent intent = new Intent("some_other_action");
+
+        SetNewPasswordController controller = SetNewPasswordController.create(
+                ApplicationProvider.getApplicationContext(), mUi, intent, new Binder());
+        controller.dispatchSetNewPasswordIntent();
+
+        ArgumentCaptor<Bundle> captor = ArgumentCaptor.forClass(Bundle.class);
+        verify(mUi).launchChooseLock(captor.capture());
+        int userId = captor.getValue().getInt(Intent.EXTRA_USER_ID);
+        assertThat(userId).isNotEqualTo(TARGET_USER_ID_ENABLED_PROFILES);
+        assertThat(userId).isNotEqualTo(TARGET_USER_ID_DISABLED_PROFILES);
+    }
+
+    @Implements(Utils.class)
+    public static class ShadowUtils {
+        @Implementation
+        protected static UserHandle getSecureTargetUser(IBinder activityToken,
+                UserManager um, Bundle arguments, Bundle intentExtras,
+                boolean enabledProfilesOnly) {
+            return new UserHandle(enabledProfilesOnly ? TARGET_USER_ID_ENABLED_PROFILES
+                    : TARGET_USER_ID_DISABLED_PROFILES);
+        }
     }
 }

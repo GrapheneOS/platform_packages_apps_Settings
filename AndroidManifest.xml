@@ -5181,6 +5181,21 @@
         </activity>
 
         <activity
+            android:name="Settings$ManageContactsActivity"
+            android:knownActivityEmbeddingCerts="@array/config_known_host_certs"
+            android:exported="true"
+            android:featureFlag="android.permission.flags.manage_contacts_permission_enabled"
+            android:label="@string/manage_contacts_title">
+            <intent-filter android:priority="1">
+                <action android:name="android.settings.MANAGE_CONTACTS" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="package" />
+            </intent-filter>
+            <meta-data android:name="com.android.settings.FRAGMENT_CLASS"
+                       android:value="com.android.settings.applications.manageapplications.ManageApplications" />
+        </activity>
+
+        <activity
             android:name="Settings$AppManageExternalStorageActivity"
             android:exported="true"
             android:label="@string/manage_external_storage_title">

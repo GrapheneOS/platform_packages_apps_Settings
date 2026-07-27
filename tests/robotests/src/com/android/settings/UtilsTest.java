@@ -16,6 +16,9 @@
 
 package com.android.settings;
 
+import static android.app.admin.flags.Flags.FLAG_POLICY_STREAMLINING;
+import static android.content.Intent.EXTRA_USER;
+import static android.content.Intent.EXTRA_USER_ID;
 import static android.hardware.biometrics.SensorProperties.STRENGTH_CONVENIENCE;
 import static android.hardware.biometrics.SensorProperties.STRENGTH_STRONG;
 import static android.hardware.biometrics.SensorProperties.STRENGTH_WEAK;
@@ -49,6 +52,7 @@ import static java.util.Collections.emptyList;
 import static java.util.Collections.singletonList;
 
 import android.app.ActionBar;
+import android.app.IActivityManager;
 import android.app.KeyguardManager;
 import android.app.admin.DevicePolicyIdentifiers;
 import android.app.admin.DevicePolicyManager;
@@ -79,6 +83,8 @@ import android.net.LinkProperties;
 import android.net.Network;
 import android.net.wifi.WifiManager;
 import android.os.Bundle;
+import android.os.IBinder;
+import android.os.RemoteException;
 import android.os.UserHandle;
 import android.os.UserManager;
 import android.os.storage.DiskInfo;
@@ -100,6 +106,7 @@ import androidx.fragment.app.FragmentActivity;
 import com.android.internal.widget.LockPatternUtils;
 import com.android.settings.password.ChooseLockSettingsHelper;
 import com.android.settings.password.ConfirmDeviceCredentialActivity;
+import com.android.settings.testutils.shadow.ShadowActivityManager;
 import com.android.settings.testutils.shadow.ShadowDevicePolicyManager;
 import com.android.settings.testutils.shadow.ShadowLockPatternUtils;
 import com.android.settingslib.datastore.SettingsGlobalStore;
@@ -124,7 +131,12 @@ import java.util.Arrays;
 import java.util.List;
 
 @RunWith(RobolectricTestRunner.class)
-@Config(shadows = {ShadowLockPatternUtils.class, ShadowDevicePolicyManager.class})
+@Config(
+        shadows = {
+            ShadowLockPatternUtils.class,
+            ShadowDevicePolicyManager.class,
+            ShadowActivityManager.class
+        })
 public class UtilsTest {
 
     @Rule
@@ -132,6 +144,9 @@ public class UtilsTest {
 
     private static final String PACKAGE_NAME = "com.android.app";
     private static final int USER_ID = 1;
+    private static final int CURRENT_USER_ID = 0;
+    private static final int OTHER_USER_ID = 10;
+    private static final int OTHER_UID = 10 * 100000;
 
     @Mock
     private WifiManager wifiManager;
@@ -155,6 +170,13 @@ public class UtilsTest {
     private Fragment mFragment;
     @Mock
     private DeviceStateManager mMockDeviceStateManager;
+    @Mock
+    private IBinder mMockActivityToken;
+    @Mock
+    private IActivityManager mMockActivityManager;
+
+    private UserHandle mCurrentUserHandle;
+    private UserHandle mOtherUserHandle;
 
     private Context mContext;
 
@@ -180,11 +202,43 @@ public class UtilsTest {
                 .thenReturn(connectivityManager);
         when(mContext.getPackageManager()).thenReturn(mPackageManager);
         when(mContext.getSystemService(BiometricManager.class)).thenReturn(mBiometricManager);
+        when(mContext.getSystemService(UserManager.class)).thenReturn(mMockUserManager);
+    }
+
+    private void setUpForGetSecureTargetUserTests(boolean enabledProfilesOnly)
+            throws RemoteException {
+        mCurrentUserHandle = UserHandle.of(CURRENT_USER_ID);
+        mOtherUserHandle = UserHandle.of(OTHER_USER_ID);
+
+        if (enabledProfilesOnly) {
+            when(mMockUserManager.getUserProfiles()).thenReturn(
+                    Arrays.asList(mCurrentUserHandle, mOtherUserHandle));
+        } else {
+            when(mMockUserManager.getProfileIdsWithDisabled(CURRENT_USER_ID)).thenReturn(
+                    new int[]{CURRENT_USER_ID, OTHER_USER_ID});
+        }
+
+        UserInfo currentUserInfo = new UserInfo();
+        currentUserInfo.id = CURRENT_USER_ID;
+        when(mMockUserManager.getUserInfo(CURRENT_USER_ID)).thenReturn(currentUserInfo);
+
+        UserInfo otherUserInfo = new UserInfo();
+        otherUserInfo.id = OTHER_USER_ID;
+        otherUserInfo.userType = UserManager.USER_TYPE_FULL_SECONDARY;
+        when(mMockUserManager.getUserInfo(OTHER_USER_ID)).thenReturn(otherUserInfo);
+
+        ShadowActivityManager.setService(mMockActivityManager);
+        when(mMockActivityManager.getLaunchedFromPackage(mMockActivityToken)).thenReturn(
+                Utils.SETTINGS_PACKAGE_NAME);
+        when(mMockActivityManager.getLaunchedFromUid(mMockActivityToken)).thenReturn(
+                UserHandle.getUid(CURRENT_USER_ID, 12345));
     }
 
     @After
     public void tearDown() {
         ShadowLockPatternUtils.reset();
+        ShadowDevicePolicyManager.reset();
+        ShadowActivityManager.reset();
     }
 
     @Test
@@ -1032,6 +1086,215 @@ public class UtilsTest {
                 () -> Utils.enforceSameOwner(mContext, unrelatedUserId));
     }
 
+    @Test
+    public void getSecureTargetUser_noExtras_returnsCurrentUser() throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, null, true);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_launchedFromOtherUser_returnsOtherUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        when(mMockActivityManager.getLaunchedFromUid(mMockActivityToken)).thenReturn(OTHER_UID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, null, true);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_intentExtraUser_returnsOtherUser() throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        Bundle intentExtras = new Bundle();
+        intentExtras.putParcelable(EXTRA_USER, mOtherUserHandle);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, true);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_intentExtraUserId_returnsOtherUser() throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        Bundle intentExtras = new Bundle();
+        intentExtras.putInt(EXTRA_USER_ID, OTHER_USER_ID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, true);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_argsExtraUser_returnsOtherUser() throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        Bundle arguments = new Bundle();
+        arguments.putParcelable(EXTRA_USER, mOtherUserHandle);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, arguments, null, true);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_launchedFromOtherPackage_extrasIgnored()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        when(mMockActivityManager.getLaunchedFromPackage(mMockActivityToken)).thenReturn(
+                "com.other.package");
+
+        Bundle intentExtras = new Bundle();
+        intentExtras.putParcelable(EXTRA_USER, mOtherUserHandle);
+        Bundle arguments = new Bundle();
+        arguments.putInt(EXTRA_USER_ID, OTHER_USER_ID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, arguments, intentExtras, true);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_remoteException_returnsCurrentUser() throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        when(mMockActivityManager.getLaunchedFromPackage(mMockActivityToken))
+                .thenThrow(new RemoteException());
+
+        Bundle intentExtras = new Bundle();
+        intentExtras.putParcelable(EXTRA_USER, mOtherUserHandle);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, true);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_noExtras_includeDisabled_returnsCurrentUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, null, false);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_launchedFromOtherUser_includeDisabled_returnsOtherUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        when(mMockActivityManager.getLaunchedFromUid(mMockActivityToken)).thenReturn(OTHER_UID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, null, false);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_intentExtraUser_includeDisabled_returnsOtherUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        Bundle intentExtras = new Bundle();
+        intentExtras.putParcelable(EXTRA_USER, mOtherUserHandle);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, false);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_intentExtraUserId_includeDisabled_returnsOtherUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        Bundle intentExtras = new Bundle();
+        intentExtras.putInt(EXTRA_USER_ID, OTHER_USER_ID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, false);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_argsExtraUser_includeDisabled_returnsOtherUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        Bundle arguments = new Bundle();
+        arguments.putParcelable(EXTRA_USER, mOtherUserHandle);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, arguments, null, false);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_extrasIgnored_includeDisabled_returnsCurrentUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        when(mMockActivityManager.getLaunchedFromPackage(mMockActivityToken)).thenReturn(
+                "com.other.package");
+
+        Bundle intentExtras = new Bundle();
+        intentExtras.putParcelable(EXTRA_USER, mOtherUserHandle);
+        Bundle arguments = new Bundle();
+        arguments.putInt(EXTRA_USER_ID, OTHER_USER_ID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, arguments, intentExtras, false);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_remoteException_includeDisabled_returnsCurrentUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        when(mMockActivityManager.getLaunchedFromPackage(mMockActivityToken))
+                .thenThrow(new RemoteException());
+
+        Bundle intentExtras = new Bundle();
+        intentExtras.putParcelable(EXTRA_USER, mOtherUserHandle);
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, false);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_otherUserIsDisabledProfile_includeDisabled_returnsOtherUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(false);
+        when(mMockUserManager.getUserProfiles()).thenReturn(Arrays.asList(mCurrentUserHandle));
+
+        Bundle intentExtras = new Bundle();
+        intentExtras.putInt(EXTRA_USER_ID, OTHER_USER_ID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, false);
+        assertThat(targetUser).isEqualTo(mOtherUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_otherUserIsDisabledProfile_enabledOnly_returnsCurrentUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        when(mMockUserManager.getUserProfiles()).thenReturn(Arrays.asList(mCurrentUserHandle));
+
+        Bundle intentExtras = new Bundle();
+        intentExtras.putInt(EXTRA_USER_ID, OTHER_USER_ID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, intentExtras, true);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
+
+    @Test
+    public void getSecureTargetUser_launchedFromUidIsInvalid_returnsCurrentUser()
+            throws RemoteException {
+        setUpForGetSecureTargetUserTests(true);
+        when(mMockActivityManager.getLaunchedFromUid(mMockActivityToken)).thenReturn(
+                android.os.Process.INVALID_UID);
+
+        UserHandle targetUser = Utils.getSecureTargetUser(
+                mMockActivityToken, mMockUserManager, null, null, true);
+        assertThat(targetUser).isEqualTo(mCurrentUserHandle);
+    }
     private void setUpForConfirmCredentialString(boolean isEffectiveUserManagedProfile) {
         when(mContext.getSystemService(Context.USER_SERVICE)).thenReturn(mMockUserManager);
         when(mMockUserManager.getCredentialOwnerProfile(USER_ID)).thenReturn(USER_ID);
